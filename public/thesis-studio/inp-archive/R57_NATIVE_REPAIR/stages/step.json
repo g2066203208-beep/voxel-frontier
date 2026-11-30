@@ -1,0 +1,35 @@
+{
+ "whitepaper_version": "3.19",
+ "stage": "step",
+ "record_type": "completed-stage evidence archived retrospectively",
+ "summary": "恢复零初速及原始场/历程范围，消除 OP 混用，钢筋场输出由 2 个区间增加至 10 个。还原各步全局接触控制。R57_07_output、R57_08_contact 通过。",
+ "observed": {
+  "steps": [
+   "PT_BALANCE",
+   "Gravity",
+   "GRAVITY_CHECK",
+   "MODAL_30",
+   "NTM_PILOT"
+  ],
+  "PT_initial_before": 0.001,
+  "PT_initial_retry": 0.05,
+  "PT_min": 1e-08,
+  "PT_max": 0.05,
+  "dynamic": [
+   0.025,
+   20,
+   1e-07,
+   0.025
+  ],
+  "fixed": [
+   "CSEG_01-1.FACE_BOTTOM U1-U3",
+   "PT_36X15P2-1.SET_PT_BOTTOM_GEOM U1-U3"
+  ],
+  "field_intervals": {
+   "R56_import_export": 0,
+   "R57": 10
+  },
+  "historyFrequency": 1,
+  "outputOverrideWarningsAfter": 0
+ }
+}

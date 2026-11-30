@@ -40,5 +40,12 @@
   "evidence": "stages/mesh.json",
   "sha256": "6e09487fbd2cb979899d354f45fe269a749cb1b5394d43347fc2146878489f53",
   "summary": "保留 6912 个 C3D8I 单元。36 个孔各有 6 个边界节点，初始状态 55296 个积分点均为正 Jacobian。原生质量检查无失败或警告。"
+ },
+ {
+  "version": "V3.19",
+  "stage": "分析步、边界与输出",
+  "evidence": "stages/step.json",
+  "sha256": "6fb9f383c1e3597038aa25e1d85dcf49a29fa4c4b599e47add08d5c033b92261",
+  "summary": "恢复零初速及原始场/历程范围，消除 OP 混用，钢筋场输出由 2 个区间增加至 10 个。还原各步全局接触控制。R57_07_output、R57_08_contact 通过。"
  }
 ]

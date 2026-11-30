@@ -330,3 +330,9 @@ CAE SHA-256：8f0d357667e317913efcc25ed5d2392209bd6fe1b1b89919164cada507c3acef�
 保留 6912 个 C3D8I 单元。36 个孔各有 6 个边界节点，初始状态 55296 个积分点均为正 Jacobian。原生质量检查无失败或警告。 本条从已保存的原生作业与参数补录。
 
 [逐项数值与收据](../../../public/thesis-studio/inp-archive/R57_NATIVE_REPAIR/stages/mesh.json)
+
+## V3.19 · R57 分析步、边界与输出
+
+恢复零初速及原始场/历程范围，消除 OP 混用，钢筋场输出由 2 个区间增加至 10 个。还原各步全局接触控制。R57_07_output、R57_08_contact 通过。 本条从已保存的原生作业与参数补录。
+
+[逐项数值与收据](../../../public/thesis-studio/inp-archive/R57_NATIVE_REPAIR/stages/step.json)
