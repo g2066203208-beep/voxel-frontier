@@ -15,9 +15,36 @@
 
 ```
 STEP INC ATT SEVERE EQUIL TOTAL TOTAL_TIME STEP_TIME INC
-1    12   1     0     1     1  0.600      0.600      0.05000
+5    89   1     0     1     1  5.23       2.22       0.02500
 ```
 
 每个作业的 DAT、MSG、STA、LOG（按实际生成）、CAE 截图、修复前后值及逐项对照见证据包。诊断作业 R57_blank_probe 为预期失败。几何质量指标对应初始构形。各求解阶段以 STA 与 ODB 的有效收敛帧为准。
 
 依据：[DTU 10 MW HAWC2 模型](https://www.hawc2.dk/models/dtu-10-mw)，[DTU 集中质量与轴向惯量定义](https://toolbox.pages.windenergy.dtu.dk/WindEnergyToolbox/notebooks/hawc2/InputFileWriting.html)，[项目 R39 配筋表](https://github.com/g2066203208-beep/voxel-frontier/blob/8990f763845e1498ceb603eb256038c06dc8a1b4/public/thesis-studio/rebar-verification/r39-cage-layout.csv)。
+
+## ODB 验证
+
+|步|已写入帧数|末帧或最高模态|附加核对|
+|---|---:|---:|---|
+|PT_BALANCE|3|1|ΣRF_Y = -2.00 N；法兰最大位移 0.00377623 m|
+|Gravity|4|1|ΣRF_Y = 27456641.00 N；法兰最大位移 0.0342831 m|
+|GRAVITY_CHECK|3|1|ΣRF_Y = 27456641.00 N；法兰最大位移 0.0342831 m|
+|MODAL_30|31|30|前两阶 0.15404、0.15457 Hz，提取 30 阶；法兰最大位移 0.00048018 m|
+|NTM_PILOT|2|2|ΣRF_Y = 0.00 N；法兰最大位移 0.0186213 m|
+
+求解器打印总质量 2798843 kg；完整重力步支反力与该质量乘以 9.81 的差约 8.83 N（质量打印值含舍入）。导出后检查全部 150 个幅值时标无偏差，幅值差相对各自峰值最大约 4.15×10⁻¹⁵。CAE 写入集中载荷系数时使用常规输出精度。
+
+原生 Data Check 的 10 条警告保留在 DAT：轮毂局部轴信息写入 ODB 的限制（求解器明确指出不影响分析）、二维厚度通用提示、两处 Tie 网格密度提示、三处钢段微调、继承 NLGEOM，以及两项叶片梁曲率/扭转提示。对 5 个 Tie 的全部次表面节点到主表面独立量距，最大 5×10⁻⁸ m。
+
+|阶段作业|原生结果|
+|---|---|
+|R57_01_load|失败，见 DAT/LOG|
+|R57_02_beam|完成|
+|R57_03_hub|完成|
+|R57_04_material|完成|
+|R57_07_output|完成|
+|R57_08_contact|完成|
+|R57_09_precision|完成|
+|R57_blank_probe|失败，见 DAT/LOG|
+
+CAE SHA-256：8f0d357667e317913efcc25ed5d2392209bd6fe1b1b89919164cada507c3acef；完整 INP SHA-256：5eb50f015b4137af578eeeba3680646f022c5b3bd613c65710d017cf5cd4744f。
