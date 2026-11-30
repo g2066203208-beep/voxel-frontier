@@ -352,3 +352,9 @@ Pages 首次下载核验中，CAE 与证据 ZIP 逐字节一致；Git 文本换�
 36 个法兰开孔的网格边界各有六个节点。逐孔面积为 899.999～900.002 mm²，等面积圆直径 33.8514 mm。R56 标注的名义 30 mm 多边形孔不可作为精确 Φ30 mm 圆孔。动力 ODB 在 4.00751 s 的孔周截图保留原始网格；截至该帧法兰未出现非正 Jacobian。未据此更改几何或作出局部强度结论。
 
 [逐孔节点、面积及跨距](../../../public/thesis-studio/inp-archive/R57_NATIVE_REPAIR/stages/flange_holes.json) · [4.00751 s 原始视口图](../../../public/thesis-studio/inp-archive/R57_NATIVE_REPAIR/screenshots/ODB_flange_hole_local.png)
+
+## V3.23 · R58 分析协议与正式工况放行门槛（2026-11-30）
+
+已直接读取R57完整INP（blob 8cf61e0cd09713ff59df6345291a39e7dd116555）及原生阶段收据，依据NB/T 10907—2021、NB/T 11600—2024、IEC 61400-1及混塔/风震耦合文献，建立研究模型与正式设计的分层门槛。保留R57当前试算，不覆盖。明确实际阻尼验证、0.025/0.0125s风与0.005/0.0025s地震增量对照、全质量惯性及方向验证、法兰局部子模型、预应力与配筋设计校核。将额定发电、急停、无风及切出风速停机/空转纳入运行状态筛选；原25工况仅作研究诊断，不直接代表规范组合。尚缺NB/T 11600完整条文、IEC最新合订原条文、场址批准地震参数、最终ODB与实际运行荷载，正式长时放行HOLD；无虚构计算结果。
+
+[完整分析协议及文献链接](../../../public/thesis-studio/inp-archive/R57_NATIVE_REPAIR/R58_ANALYSIS_PROTOCOL.md)，提交6c01b49557684e26d67f05c2027fa1174a13eeef。
