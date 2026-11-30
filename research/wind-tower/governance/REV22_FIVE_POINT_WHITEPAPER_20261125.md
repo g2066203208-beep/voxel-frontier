@@ -306,3 +306,9 @@ CAE SHA-256：8f0d357667e317913efcc25ed5d2392209bd6fe1b1b89919164cada507c3acef�
 恢复 150 套 B31 广义截面、方向、剪切刚度与剪切中心。CAE 通过 KeywordBlock 写入，R57_02_beam 原生预检通过。 本条从已保存的原生作业与参数补录。
 
 [逐项数值与收据](../../../public/thesis-studio/inp-archive/R57_NATIVE_REPAIR/stages/blade.json)
+
+## V3.15 · R57 集中质量与惯量
+
+310 个节点惯性特征逐项对照。J_810001 使用 DTU 5° 主轴恢复 I23；其余各节点保持源值。R57_03_hub 通过，R57_09_precision 确认导出精度。 本条从已保存的原生作业与参数补录。
+
+[逐项数值与收据](../../../public/thesis-studio/inp-archive/R57_NATIVE_REPAIR/stages/inertia.json)

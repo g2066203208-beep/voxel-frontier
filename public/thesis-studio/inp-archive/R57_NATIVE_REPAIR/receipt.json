@@ -1,6 +1,6 @@
 {
  "version": "R57",
- "whitepaper_version": "V3.14",
+ "whitepaper_version": "V3.15",
  "solver": "Abaqus/Standard 2025",
  "status": "20 s 动力试算运行中；见已保存的 ODB 验证记录",
  "initial_state_only": false,
@@ -19,8 +19,8 @@
    "bytes": 919120
   },
   "versions.json": {
-   "sha256": "adea185bfbebb358b7aa91f98656546e7bd04c0237eec0a4efe043311fcabd67",
-   "bytes": 711
+   "sha256": "80639e5bf04d39f19ef4a1db48d7849bd28c010343c1fe7e1846ce2d02c2be98",
+   "bytes": 1087
   }
  },
  "warnings": 10

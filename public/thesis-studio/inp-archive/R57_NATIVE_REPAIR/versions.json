@@ -12,5 +12,12 @@
   "evidence": "stages/blade.json",
   "sha256": "25cc7c0208dfe848f0c2c3d31b05b027a3b2f0a82794a37bd7c437b3909e38c1",
   "summary": "恢复 150 套 B31 广义截面、方向、剪切刚度与剪切中心。CAE 通过 KeywordBlock 写入，R57_02_beam 原生预检通过。"
+ },
+ {
+  "version": "V3.15",
+  "stage": "集中质量与惯量",
+  "evidence": "stages/inertia.json",
+  "sha256": "a44bdc49f5e23a1e636065afdb6f0d5d2fc20ab82eaa881326a1be43aec3dde9",
+  "summary": "310 个节点惯性特征逐项对照。J_810001 使用 DTU 5° 主轴恢复 I23；其余各节点保持源值。R57_03_hub 通过，R57_09_precision 确认导出精度。"
  }
 ]
