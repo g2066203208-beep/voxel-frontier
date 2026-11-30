@@ -1,0 +1,12 @@
+{
+ "version": "V3.24",
+ "summary": "按研究任务调整，纯风作业在动力步第 1078 个收敛增量后由用户授权停止；STA 步时间约 4.96 s。预应力、重力、重力复核和 30 阶模态完成。5 s 对照算例在相同硬件上通过原生 Data Check，正在验证接触时间算法。完整 NTM_EQ01 的源时长为 229.995 s，含前 30 s 风载和 199.995 s 地震记录。",
+ "comparisonChanges": [
+  "IMPACT=NO",
+  "Pilot duration 5 s"
+ ],
+ "noncommentLinesChecked": 195540,
+ "originalLogs": "terminated_pilot.zip",
+ "originalLogsSHA256": "21963cb835d70282ca6a6d2a70f4fe814bf17156d3a8dfca2699651fb2ef7c16",
+ "productionValidation": "pending"
+}

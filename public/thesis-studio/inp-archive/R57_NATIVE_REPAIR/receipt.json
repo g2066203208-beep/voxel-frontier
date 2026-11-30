@@ -1,8 +1,8 @@
 {
  "version": "R57",
- "whitepaper_version": "V3.22",
+ "whitepaper_version": "V3.24",
  "solver": "Abaqus/Standard 2025",
- "status": "20 s 动力试算运行中；见已保存的 ODB 验证记录",
+ "status": "纯风基线按用户指示停止，风震联合结果待验证",
  "initial_state_only": false,
  "sourceCommit": "8990f763845e1498ceb603eb256038c06dc8a1b4",
  "files": {
@@ -19,8 +19,8 @@
    "bytes": 919120
   },
   "versions.json": {
-   "sha256": "35125a6aba545a0e3b538bcfa8617b8a1c5f81c5a1ab161663d4b3e46582b93a",
-   "bytes": 4081
+   "sha256": "f5885ed0cc2ee10b1c4c68a8225424683982b074043ce0c809780e5d8d53eb7b",
+   "bytes": 4672
   }
  },
  "warnings": 10

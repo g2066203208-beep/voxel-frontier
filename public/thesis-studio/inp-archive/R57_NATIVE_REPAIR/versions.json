@@ -68,5 +68,12 @@
   "evidence": "stages/flange_holes.json",
   "sha256": "68525fc460a8c8db23cc1810b54bfc9e73af682afae91b3bd49c6039bb7afbaf",
   "summary": "36 个法兰开孔的网格边界各有六个节点。逐孔面积为 899.999～900.002 mm²，等面积圆直径 33.8514 mm。R56 标注的名义 30 mm 多边形孔不可作为精确 Φ30 mm 圆孔。动力 ODB 在 4.00751 s 的孔周截图保留原始网格；截至该帧法兰未出现非正 Jacobian。未据此更改几何或作出局部强度结论。"
+ },
+ {
+  "version": "V3.24",
+  "stage": "风震联合工况与纯风对照",
+  "evidence": "stages/wind_eq_switch.json",
+  "sha256": "282f8a7ea4eacc920099b0893950433eff2acef12fad74b60a5f0ffcf6ba9f7d",
+  "summary": "按研究任务调整，纯风作业在动力步第 1078 个收敛增量后由用户授权停止；STA 步时间约 4.96 s。预应力、重力、重力复核和 30 阶模态完成。5 s 对照算例在相同硬件上通过原生 Data Check，正在验证接触时间算法。完整 NTM_EQ01 的源时长为 229.995 s，含前 30 s 风载和 199.995 s 地震记录。"
  }
 ]
