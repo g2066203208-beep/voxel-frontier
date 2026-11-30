@@ -318,3 +318,9 @@ CAE SHA-256：8f0d357667e317913efcc25ed5d2392209bd6fe1b1b89919164cada507c3acef�
 晚于 T077 的 R39 布置与 R44 构建均采用 D50、D40。保持 76 根/层的研究候选；未取得最终施工定版。恢复了 CAE 遗漏的两张混凝土拉伸损伤表，R57_04_material 通过。 本条从已保存的原生作业与参数补录。
 
 [逐项数值与收据](../../../public/thesis-studio/inp-archive/R57_NATIVE_REPAIR/stages/rebar.json)
+
+## V3.17 · R57 法兰与顶锚
+
+两道法兰 Tie、三道钢段 Tie 与 108 条锚固方程均保留。法兰两侧全部 192 个次面节点至主面的最大距离约 5×10⁻⁸ m。原生预检未报未绑定或过约束错误。 本条从已保存的原生作业与参数补录。
+
+[逐项数值与收据](../../../public/thesis-studio/inp-archive/R57_NATIVE_REPAIR/stages/connection.json)
