@@ -336,3 +336,9 @@ CAE SHA-256：8f0d357667e317913efcc25ed5d2392209bd6fe1b1b89919164cada507c3acef�
 恢复零初速及原始场/历程范围，消除 OP 混用，钢筋场输出由 2 个区间增加至 10 个。还原各步全局接触控制。R57_07_output、R57_08_contact 通过。 本条从已保存的原生作业与参数补录。
 
 [逐项数值与收据](../../../public/thesis-studio/inp-archive/R57_NATIVE_REPAIR/stages/step.json)
+
+## V3.20 · R57 原生求解阶段记录
+
+首轮预应力平衡未收敛；复算完成预应力、重力、重力复核、30 阶模态，并取得 2 s 动力场。完整 20 s 状态另据最终收据更新。 本条从已保存的原生作业与参数补录。
+
+[逐项数值与收据](../../../public/thesis-studio/inp-archive/R57_NATIVE_REPAIR/stages/trial.json)

@@ -47,5 +47,12 @@
   "evidence": "stages/step.json",
   "sha256": "6fb9f383c1e3597038aa25e1d85dcf49a29fa4c4b599e47add08d5c033b92261",
   "summary": "恢复零初速及原始场/历程范围，消除 OP 混用，钢筋场输出由 2 个区间增加至 10 个。还原各步全局接触控制。R57_07_output、R57_08_contact 通过。"
+ },
+ {
+  "version": "V3.20",
+  "stage": "原生求解阶段记录",
+  "evidence": "stages/trial.json",
+  "sha256": "2dbc7f17313ceb9ec1e2879fb437eddb93221a22529c51669dfe9f9aff04379f",
+  "summary": "首轮预应力平衡未收敛；复算完成预应力、重力、重力复核、30 阶模态，并取得 2 s 动力场。完整 20 s 状态另据最终收据更新。"
  }
 ]
