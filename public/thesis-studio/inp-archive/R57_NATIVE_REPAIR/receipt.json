@@ -1,8 +1,8 @@
 {
  "version": "R57",
- "whitepaper_version": "V3.24",
+ "whitepaper_version": "V3.25",
  "solver": "Abaqus/Standard 2025",
- "status": "纯风基线按用户指示停止，风震联合结果待验证",
+ "status": "5 秒纯风算法对照完成，完整联合输入已预检，风震求解未放行",
  "initial_state_only": false,
  "sourceCommit": "8990f763845e1498ceb603eb256038c06dc8a1b4",
  "files": {
@@ -19,8 +19,8 @@
    "bytes": 919120
   },
   "versions.json": {
-   "sha256": "f5885ed0cc2ee10b1c4c68a8225424683982b074043ce0c809780e5d8d53eb7b",
-   "bytes": 4672
+   "sha256": "b0821523a78fa1e9040c5651f0d3384d28d1445bf8b4409b79ad3f3c188a44cf",
+   "bytes": 5296
   }
  },
  "warnings": 10

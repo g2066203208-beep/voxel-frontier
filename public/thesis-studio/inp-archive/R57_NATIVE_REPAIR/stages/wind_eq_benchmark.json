@@ -1,0 +1,17 @@
+{
+ "version": "V3.25",
+ "summary": "本机四核对照：原动力步 4.96031 s / 作业墙钟 28389 s；IMPACT=NO 对照动力步 5 s / 作业墙钟 4351 s。共同时间窗的塔顶 U1/U3 峰值差分别 +0.0028%、−0.0031%，基底 M1/M3 峰值差 −0.163%、+3.539%，基底剪力 F1 峰值差 +13.628%。未通过项目整体峰值 5% 研究门槛。NTM_EQ01 完整输入及原生预检已完成，尚无联合求解结果。",
+ "sharedTime_s": 4.96031141281128,
+ "numberOfSeries": 283,
+ "initialDynamicWalltime_s": 300.06,
+ "initialDynamicIncrements": 20,
+ "eqDuration_s": 229.995,
+ "eqMaximumIncrement_s": 0.005,
+ "minimumIncrements": 45999,
+ "datacheckWarnings": 10,
+ "package": "R57_wind_EQ01_benchmark.zip",
+ "sha256": "38384d25d44687210a431d9929aa9bf244708062218cc0e5309db737439689c4",
+ "nativeCAE": "10752678df6b1692b79982a9d9663474103195c81dc5b41d283b5b24fda9aaa9",
+ "nativeInput": "ea5b55049e86cb1b8931fea244277050cc2bb31272f2b868c679d97f50af2cc0",
+ "details": "Peak differences on original common sample times after linear interpolation; all support-node reaction forces integrated about the global origin. Partial wind test only."
+}
