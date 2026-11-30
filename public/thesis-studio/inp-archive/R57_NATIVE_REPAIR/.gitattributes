@@ -1,0 +1,8 @@
+# Preserve exact native export and verification bytes.
+*.inp -text
+*.cae -text
+*.json -text
+*.dat -text
+*.msg -text
+*.sta -text
+*.log -text
