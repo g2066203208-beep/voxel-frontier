@@ -342,3 +342,7 @@ CAE SHA-256：8f0d357667e317913efcc25ed5d2392209bd6fe1b1b89919164cada507c3acef�
 首轮预应力平衡未收敛；复算完成预应力、重力、重力复核、30 阶模态，并取得 2 s 动力场。完整 20 s 状态另据最终收据更新。 本条从已保存的原生作业与参数补录。
 
 [逐项数值与收据](../../../public/thesis-studio/inp-archive/R57_NATIVE_REPAIR/stages/trial.json)
+
+## V3.21 · R57 原生归档字节一致性
+
+Pages 首次下载核验中，CAE 与证据 ZIP 逐字节一致；Git 文本换行转换造成独立 INP 与 JSON 收据校验值不符。对本目录设置原生导出与收据字节保留规则。模型参数与求解进程均未变更。

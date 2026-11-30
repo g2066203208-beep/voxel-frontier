@@ -1,0 +1,41 @@
+{
+ "check_before": {
+  "url": "https://g2066203208-beep.github.io/voxel-frontier/thesis-studio/inp-archive/R57_NATIVE_REPAIR/",
+  "commit": "7f0deee938d581acce7504b406403600ef0d7ec6",
+  "checked": "2026-11-30T11:04:07.126249+08:00",
+  "files": {
+   "index.html": {
+    "http": 200,
+    "sha256Match": true,
+    "bytes": 2617
+   },
+   "versions.json": {
+    "http": 200,
+    "sha256Match": false,
+    "bytes": 2983
+   },
+   "receipt.json": {
+    "http": 200,
+    "sha256Match": false,
+    "bytes": 793
+   },
+   "R57_NTM_PILOT.inp": {
+    "http": 200,
+    "sha256Match": false,
+    "bytes": 9364436
+   },
+   "R57.cae": {
+    "http": 200,
+    "sha256Match": true,
+    "bytes": 7340032
+   },
+   "R57_evidence.zip": {
+    "http": 200,
+    "sha256Match": true,
+    "bytes": 919120
+   }
+  }
+ },
+ "local_INP_SHA256": "5eb50f015b4137af578eeeba3680646f022c5b3bd613c65710d017cf5cd4744f",
+ "change": "Preserve native CRLF bytes for solver files and evidence records."
+}
