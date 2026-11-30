@@ -61,5 +61,12 @@
   "evidence": "stages/archive-bytes.json",
   "sha256": "25d53790a20edda42d631d36b2c9a1d554024270070f2ac075273efdfb3a3b30",
   "summary": "Pages 首次下载核验中，CAE 与证据 ZIP 逐字节一致；Git 文本换行转换造成独立 INP 与 JSON 收据校验值不符。对本目录设置原生导出与收据字节保留规则。模型参数与求解进程均未变更。"
+ },
+ {
+  "version": "V3.22",
+  "stage": "法兰孔边界与已收敛动力帧",
+  "evidence": "stages/flange_holes.json",
+  "sha256": "68525fc460a8c8db23cc1810b54bfc9e73af682afae91b3bd49c6039bb7afbaf",
+  "summary": "36 个法兰开孔的网格边界各有六个节点。逐孔面积为 899.999～900.002 mm²，等面积圆直径 33.8514 mm。R56 标注的名义 30 mm 多边形孔不可作为精确 Φ30 mm 圆孔。动力 ODB 在 4.00751 s 的孔周截图保留原始网格；截至该帧法兰未出现非正 Jacobian。未据此更改几何或作出局部强度结论。"
  }
 ]

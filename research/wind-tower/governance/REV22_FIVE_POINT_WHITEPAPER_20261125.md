@@ -346,3 +346,9 @@ CAE SHA-256：8f0d357667e317913efcc25ed5d2392209bd6fe1b1b89919164cada507c3acef�
 ## V3.21 · R57 原生归档字节一致性
 
 Pages 首次下载核验中，CAE 与证据 ZIP 逐字节一致；Git 文本换行转换造成独立 INP 与 JSON 收据校验值不符。对本目录设置原生导出与收据字节保留规则。模型参数与求解进程均未变更。
+
+## V3.22 · R57 法兰孔周与动力场核查
+
+36 个法兰开孔的网格边界各有六个节点。逐孔面积为 899.999～900.002 mm²，等面积圆直径 33.8514 mm。R56 标注的名义 30 mm 多边形孔不可作为精确 Φ30 mm 圆孔。动力 ODB 在 4.00751 s 的孔周截图保留原始网格；截至该帧法兰未出现非正 Jacobian。未据此更改几何或作出局部强度结论。
+
+[逐孔节点、面积及跨距](../../../public/thesis-studio/inp-archive/R57_NATIVE_REPAIR/stages/flange_holes.json) · [4.00751 s 原始视口图](../../../public/thesis-studio/inp-archive/R57_NATIVE_REPAIR/screenshots/ODB_flange_hole_local.png)

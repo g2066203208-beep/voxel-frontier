@@ -1,0 +1,1586 @@
+{
+ "PT_BALANCE": {
+  "flangeFrames": [
+   {
+    "time": 0.5,
+    "negativeOrZero": 0,
+    "minDet": 2.134112625965494e-06,
+    "minScaled": 0.9979748004981326,
+    "element": 5922,
+    "undeformedCenter": [
+     -1.7639857828617096,
+     112.08333206176758,
+     1.028540089726448
+    ]
+   },
+   {
+    "time": 1.0,
+    "negativeOrZero": 0,
+    "minDet": 2.1340153770100242e-06,
+    "minScaled": 0.9979739822062186,
+    "element": 6030,
+    "undeformedCenter": [
+     1.7639857828617096,
+     112.08333206176758,
+     -1.028540089726448
+    ]
+   }
+  ],
+  "contactArea": {
+   "CAREA    ASSEMBLY_CSEG_02-1_SURF_BOTTOM/ASSEMBLY_CSEG_01-1_SURF_TOP": {
+    "first": [
+     0.0,
+     0.0
+    ],
+    "last": [
+     1.0,
+     6.920673847198486
+    ],
+    "minimum": 0.0,
+    "maximum": 6.920673847198486
+   },
+   "CAREA    ASSEMBLY_CSEG_03-1_SURF_BOTTOM/ASSEMBLY_CSEG_02-1_SURF_TOP": {
+    "first": [
+     0.0,
+     0.0
+    ],
+    "last": [
+     1.0,
+     6.780348777770996
+    ],
+    "minimum": 0.0,
+    "maximum": 6.780348777770996
+   },
+   "CAREA    ASSEMBLY_CSEG_04-1_SURF_BOTTOM/ASSEMBLY_CSEG_03-1_SURF_TOP": {
+    "first": [
+     0.0,
+     0.0
+    ],
+    "last": [
+     1.0,
+     6.640000820159912
+    ],
+    "minimum": 0.0,
+    "maximum": 6.640000820159912
+   },
+   "CAREA    ASSEMBLY_CSEG_05-1_SURF_BOTTOM/ASSEMBLY_CSEG_04-1_SURF_TOP": {
+    "first": [
+     0.0,
+     0.0
+    ],
+    "last": [
+     1.0,
+     6.564315319061279
+    ],
+    "minimum": 0.0,
+    "maximum": 6.564315319061279
+   },
+   "CAREA    ASSEMBLY_CSEG_06-1_SURF_BOTTOM/ASSEMBLY_CSEG_05-1_SURF_TOP": {
+    "first": [
+     0.0,
+     0.0
+    ],
+    "last": [
+     1.0,
+     6.531891822814941
+    ],
+    "minimum": 0.0,
+    "maximum": 6.531891822814941
+   },
+   "CAREA    ASSEMBLY_CSEG_07-1_SURF_BOTTOM/ASSEMBLY_CSEG_06-1_SURF_TOP": {
+    "first": [
+     0.0,
+     0.0
+    ],
+    "last": [
+     1.0,
+     6.529018402099609
+    ],
+    "minimum": 0.0,
+    "maximum": 6.529018402099609
+   },
+   "CAREA    ASSEMBLY_CSEG_08-1_SURF_BOTTOM/ASSEMBLY_CSEG_07-1_SURF_TOP": {
+    "first": [
+     0.0,
+     0.0
+    ],
+    "last": [
+     1.0,
+     6.555236339569092
+    ],
+    "minimum": 0.0,
+    "maximum": 6.555236339569092
+   },
+   "CAREA    ASSEMBLY_CSEG_09-1_SURF_BOTTOM/ASSEMBLY_CSEG_08-1_SURF_TOP": {
+    "first": [
+     0.0,
+     0.0
+    ],
+    "last": [
+     1.0,
+     6.504636764526367
+    ],
+    "minimum": 0.0,
+    "maximum": 6.504636764526367
+   },
+   "CAREA    ASSEMBLY_CSEG_10-1_SURF_BOTTOM/ASSEMBLY_CSEG_09-1_SURF_TOP": {
+    "first": [
+     0.0,
+     0.0
+    ],
+    "last": [
+     1.0,
+     6.448876857757568
+    ],
+    "minimum": 0.0,
+    "maximum": 6.448876857757568
+   },
+   "CAREA    ASSEMBLY_CSEG_11-1_SURF_BOTTOM/ASSEMBLY_CSEG_10-1_SURF_TOP": {
+    "first": [
+     0.0,
+     0.0
+    ],
+    "last": [
+     1.0,
+     6.435737609863281
+    ],
+    "minimum": 0.0,
+    "maximum": 6.435737609863281
+   },
+   "CAREA    ASSEMBLY_CSEG_12-1_SURF_BOTTOM/ASSEMBLY_CSEG_11-1_SURF_TOP": {
+    "first": [
+     0.0,
+     0.0
+    ],
+    "last": [
+     1.0,
+     6.414725303649902
+    ],
+    "minimum": 0.0,
+    "maximum": 6.414725303649902
+   },
+   "CAREA    ASSEMBLY_CSEG_13-1_SURF_BOTTOM/ASSEMBLY_CSEG_12-1_SURF_TOP": {
+    "first": [
+     0.0,
+     0.0
+    ],
+    "last": [
+     1.0,
+     6.34079647064209
+    ],
+    "minimum": 0.0,
+    "maximum": 6.34079647064209
+   },
+   "CAREA    ASSEMBLY_CSEG_14-1_SURF_BOTTOM/ASSEMBLY_CSEG_13-1_SURF_TOP": {
+    "first": [
+     0.0,
+     0.0
+    ],
+    "last": [
+     1.0,
+     6.261697769165039
+    ],
+    "minimum": 0.0,
+    "maximum": 6.261697769165039
+   },
+   "CAREA    ASSEMBLY_CSEG_15-1_SURF_BOTTOM/ASSEMBLY_CSEG_14-1_SURF_TOP": {
+    "first": [
+     0.0,
+     0.0
+    ],
+    "last": [
+     1.0,
+     6.219817638397217
+    ],
+    "minimum": 0.0,
+    "maximum": 6.219817638397217
+   },
+   "CAREA    ASSEMBLY_CSEG_16-1_SURF_BOTTOM/ASSEMBLY_CSEG_15-1_SURF_TOP": {
+    "first": [
+     0.0,
+     0.0
+    ],
+    "last": [
+     1.0,
+     6.170065402984619
+    ],
+    "minimum": 0.0,
+    "maximum": 6.170065402984619
+   },
+   "CAREA    ASSEMBLY_CSEG_17-1_SURF_BOTTOM/ASSEMBLY_CSEG_16-1_SURF_TOP": {
+    "first": [
+     0.0,
+     0.0
+    ],
+    "last": [
+     1.0,
+     6.072800636291504
+    ],
+    "minimum": 0.0,
+    "maximum": 6.072800636291504
+   },
+   "CAREA    ASSEMBLY_CSEG_18-1_SURF_BOTTOM/ASSEMBLY_CSEG_17-1_SURF_TOP": {
+    "first": [
+     0.0,
+     0.0
+    ],
+    "last": [
+     1.0,
+     6.0222272872924805
+    ],
+    "minimum": 0.0,
+    "maximum": 6.0222272872924805
+   },
+   "CAREA    ASSEMBLY_CSEG_19-1_SURF_BOTTOM/ASSEMBLY_CSEG_18-1_SURF_TOP": {
+    "first": [
+     0.0,
+     0.0
+    ],
+    "last": [
+     1.0,
+     6.022233009338379
+    ],
+    "minimum": 0.0,
+    "maximum": 6.022233009338379
+   },
+   "CAREA    ASSEMBLY_CSEG_20-1_SURF_BOTTOM/ASSEMBLY_CSEG_19-1_SURF_TOP": {
+    "first": [
+     0.0,
+     0.0
+    ],
+    "last": [
+     1.0,
+     6.0222392082214355
+    ],
+    "minimum": 0.0,
+    "maximum": 6.0222392082214355
+   },
+   "CAREA    ASSEMBLY_CSEG_21-1_SURF_BOTTOM/ASSEMBLY_CSEG_20-1_SURF_TOP": {
+    "first": [
+     0.0,
+     0.0
+    ],
+    "last": [
+     1.0,
+     5.708985805511475
+    ],
+    "minimum": 0.0,
+    "maximum": 5.708985805511475
+   },
+   "CAREA    ASSEMBLY_CSEG_22-1_SURF_BOTTOM/ASSEMBLY_CSEG_21-1_SURF_TOP": {
+    "first": [
+     0.0,
+     0.0
+    ],
+    "last": [
+     1.0,
+     5.39323091506958
+    ],
+    "minimum": 0.0,
+    "maximum": 5.39323091506958
+   },
+   "CAREA    ASSEMBLY_CSEG_23-1_SURF_BOTTOM/ASSEMBLY_CSEG_22-1_SURF_TOP": {
+    "first": [
+     0.0,
+     0.0
+    ],
+    "last": [
+     1.0,
+     5.393248081207275
+    ],
+    "minimum": 0.0,
+    "maximum": 5.393248081207275
+   },
+   "CAREA    ASSEMBLY_CSEG_24-1_SURF_BOTTOM/ASSEMBLY_CSEG_23-1_SURF_TOP": {
+    "first": [
+     0.0,
+     0.0
+    ],
+    "last": [
+     1.0,
+     5.3932719230651855
+    ],
+    "minimum": 0.0,
+    "maximum": 5.3932719230651855
+   },
+   "CAREA    ASSEMBLY_CSEG_25-1_SURF_BOTTOM/ASSEMBLY_CSEG_24-1_SURF_TOP": {
+    "first": [
+     0.0,
+     0.0
+    ],
+    "last": [
+     1.0,
+     5.393294811248779
+    ],
+    "minimum": 0.0,
+    "maximum": 5.393294811248779
+   },
+   "CAREA    ASSEMBLY_CSEG_26-1_SURF_BOTTOM/ASSEMBLY_CSEG_25-1_SURF_TOP": {
+    "first": [
+     0.0,
+     0.0
+    ],
+    "last": [
+     1.0,
+     4.914918899536133
+    ],
+    "minimum": 0.0,
+    "maximum": 4.914918899536133
+   },
+   "CAREA    ASSEMBLY_CSEG_27-1_SURF_BOTTOM/ASSEMBLY_CSEG_26-1_SURF_TOP": {
+    "first": [
+     0.0,
+     0.0
+    ],
+    "last": [
+     1.0,
+     4.4309587478637695
+    ],
+    "minimum": 0.0,
+    "maximum": 4.4309587478637695
+   },
+   "CAREA    ASSEMBLY_CSEG_28-1_SURF_BOTTOM/ASSEMBLY_CSEG_27-1_SURF_TOP": {
+    "first": [
+     0.0,
+     0.0
+    ],
+    "last": [
+     1.0,
+     4.431002140045166
+    ],
+    "minimum": 0.0,
+    "maximum": 4.431002140045166
+   },
+   "CAREA    ASSEMBLY_CSEG_29-1_SURF_BOTTOM/ASSEMBLY_CSEG_28-1_SURF_TOP": {
+    "first": [
+     0.0,
+     0.0
+    ],
+    "last": [
+     1.0,
+     4.431117057800293
+    ],
+    "minimum": 0.0,
+    "maximum": 4.431117057800293
+   },
+   "CAREA    ASSEMBLY_CSEG_30-1_SURF_BOTTOM/ASSEMBLY_CSEG_29-1_SURF_TOP": {
+    "first": [
+     0.0,
+     0.0
+    ],
+    "last": [
+     1.0,
+     5.929079532623291
+    ],
+    "minimum": 0.0,
+    "maximum": 5.929079532623291
+   },
+   "CAREA    ASSEMBLY_CSEG_31-1_SURF_BOTTOM/ASSEMBLY_CSEG_30-1_SURF_TOP": {
+    "first": [
+     0.0,
+     0.0
+    ],
+    "last": [
+     1.0,
+     6.5306572914123535
+    ],
+    "minimum": 0.0,
+    "maximum": 6.531198501586914
+   }
+  }
+ },
+ "Gravity": {
+  "flangeFrames": [
+   {
+    "time": 0.3412500023841858,
+    "negativeOrZero": 0,
+    "minDet": 2.1340183373563914e-06,
+    "minScaled": 0.9979739833599409,
+    "element": 5851,
+    "undeformedCenter": [
+     1.7639857828617096,
+     112.08333206176758,
+     1.028540089726448
+    ]
+   },
+   {
+    "time": 0.8412500023841858,
+    "negativeOrZero": 0,
+    "minDet": 2.134022426233842e-06,
+    "minScaled": 0.9979738951499845,
+    "element": 6642,
+    "undeformedCenter": [
+     -0.010237481910735369,
+     112.08333206176758,
+     -2.389328956604004
+    ]
+   },
+   {
+    "time": 1.0,
+    "negativeOrZero": 0,
+    "minDet": 2.1340236192538537e-06,
+    "minScaled": 0.9979735367301075,
+    "element": 6643,
+    "undeformedCenter": [
+     0.010237481910735369,
+     112.08333206176758,
+     -2.389328956604004
+    ]
+   }
+  ],
+  "contactArea": {
+   "CAREA    ASSEMBLY_CSEG_02-1_SURF_BOTTOM/ASSEMBLY_CSEG_01-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.920673847198486
+    ],
+    "last": [
+     1.0,
+     6.92100715637207
+    ],
+    "minimum": 6.920673847198486,
+    "maximum": 6.92100715637207
+   },
+   "CAREA    ASSEMBLY_CSEG_03-1_SURF_BOTTOM/ASSEMBLY_CSEG_02-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.780348777770996
+    ],
+    "last": [
+     1.0,
+     6.7807135581970215
+    ],
+    "minimum": 6.780348777770996,
+    "maximum": 6.7807135581970215
+   },
+   "CAREA    ASSEMBLY_CSEG_04-1_SURF_BOTTOM/ASSEMBLY_CSEG_03-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.640000820159912
+    ],
+    "last": [
+     1.0,
+     6.640353679656982
+    ],
+    "minimum": 6.640000820159912,
+    "maximum": 6.640353679656982
+   },
+   "CAREA    ASSEMBLY_CSEG_05-1_SURF_BOTTOM/ASSEMBLY_CSEG_04-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.564315319061279
+    ],
+    "last": [
+     1.0,
+     6.564629554748535
+    ],
+    "minimum": 6.564315319061279,
+    "maximum": 6.564629554748535
+   },
+   "CAREA    ASSEMBLY_CSEG_06-1_SURF_BOTTOM/ASSEMBLY_CSEG_05-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.531891822814941
+    ],
+    "last": [
+     1.0,
+     6.53218412399292
+    ],
+    "minimum": 6.531891822814941,
+    "maximum": 6.53218412399292
+   },
+   "CAREA    ASSEMBLY_CSEG_07-1_SURF_BOTTOM/ASSEMBLY_CSEG_06-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.529018402099609
+    ],
+    "last": [
+     1.0,
+     6.529286861419678
+    ],
+    "minimum": 6.529018402099609,
+    "maximum": 6.529286861419678
+   },
+   "CAREA    ASSEMBLY_CSEG_08-1_SURF_BOTTOM/ASSEMBLY_CSEG_07-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.555236339569092
+    ],
+    "last": [
+     1.0,
+     6.555501937866211
+    ],
+    "minimum": 6.555236339569092,
+    "maximum": 6.555501937866211
+   },
+   "CAREA    ASSEMBLY_CSEG_09-1_SURF_BOTTOM/ASSEMBLY_CSEG_08-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.504636764526367
+    ],
+    "last": [
+     1.0,
+     6.504879951477051
+    ],
+    "minimum": 6.504636764526367,
+    "maximum": 6.504879951477051
+   },
+   "CAREA    ASSEMBLY_CSEG_10-1_SURF_BOTTOM/ASSEMBLY_CSEG_09-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.448876857757568
+    ],
+    "last": [
+     1.0,
+     6.449103355407715
+    ],
+    "minimum": 6.448876857757568,
+    "maximum": 6.449103355407715
+   },
+   "CAREA    ASSEMBLY_CSEG_11-1_SURF_BOTTOM/ASSEMBLY_CSEG_10-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.435737609863281
+    ],
+    "last": [
+     1.0,
+     6.435947418212891
+    ],
+    "minimum": 6.435737609863281,
+    "maximum": 6.435947418212891
+   },
+   "CAREA    ASSEMBLY_CSEG_12-1_SURF_BOTTOM/ASSEMBLY_CSEG_11-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.414725303649902
+    ],
+    "last": [
+     1.0,
+     6.4149169921875
+    ],
+    "minimum": 6.414725303649902,
+    "maximum": 6.4149169921875
+   },
+   "CAREA    ASSEMBLY_CSEG_13-1_SURF_BOTTOM/ASSEMBLY_CSEG_12-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.34079647064209
+    ],
+    "last": [
+     1.0,
+     6.340975761413574
+    ],
+    "minimum": 6.34079647064209,
+    "maximum": 6.340975761413574
+   },
+   "CAREA    ASSEMBLY_CSEG_14-1_SURF_BOTTOM/ASSEMBLY_CSEG_13-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.261697769165039
+    ],
+    "last": [
+     1.0,
+     6.261865139007568
+    ],
+    "minimum": 6.261697769165039,
+    "maximum": 6.261865139007568
+   },
+   "CAREA    ASSEMBLY_CSEG_15-1_SURF_BOTTOM/ASSEMBLY_CSEG_14-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.219817638397217
+    ],
+    "last": [
+     1.0,
+     6.219973087310791
+    ],
+    "minimum": 6.219817638397217,
+    "maximum": 6.219973087310791
+   },
+   "CAREA    ASSEMBLY_CSEG_16-1_SURF_BOTTOM/ASSEMBLY_CSEG_15-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.170065402984619
+    ],
+    "last": [
+     1.0,
+     6.170212268829346
+    ],
+    "minimum": 6.170065402984619,
+    "maximum": 6.170212268829346
+   },
+   "CAREA    ASSEMBLY_CSEG_17-1_SURF_BOTTOM/ASSEMBLY_CSEG_16-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.072800636291504
+    ],
+    "last": [
+     1.0,
+     6.072939872741699
+    ],
+    "minimum": 6.072800636291504,
+    "maximum": 6.072939872741699
+   },
+   "CAREA    ASSEMBLY_CSEG_18-1_SURF_BOTTOM/ASSEMBLY_CSEG_17-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.0222272872924805
+    ],
+    "last": [
+     1.0,
+     6.022369384765625
+    ],
+    "minimum": 6.0222272872924805,
+    "maximum": 6.022369384765625
+   },
+   "CAREA    ASSEMBLY_CSEG_19-1_SURF_BOTTOM/ASSEMBLY_CSEG_18-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.022233009338379
+    ],
+    "last": [
+     1.0,
+     6.0223822593688965
+    ],
+    "minimum": 6.022233009338379,
+    "maximum": 6.0223822593688965
+   },
+   "CAREA    ASSEMBLY_CSEG_20-1_SURF_BOTTOM/ASSEMBLY_CSEG_19-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.0222392082214355
+    ],
+    "last": [
+     1.0,
+     6.022388935089111
+    ],
+    "minimum": 6.0222392082214355,
+    "maximum": 6.022388935089111
+   },
+   "CAREA    ASSEMBLY_CSEG_21-1_SURF_BOTTOM/ASSEMBLY_CSEG_20-1_SURF_TOP": {
+    "first": [
+     0.0,
+     5.708985805511475
+    ],
+    "last": [
+     1.0,
+     5.709139347076416
+    ],
+    "minimum": 5.708985805511475,
+    "maximum": 5.709139347076416
+   },
+   "CAREA    ASSEMBLY_CSEG_22-1_SURF_BOTTOM/ASSEMBLY_CSEG_21-1_SURF_TOP": {
+    "first": [
+     0.0,
+     5.39323091506958
+    ],
+    "last": [
+     1.0,
+     5.393392562866211
+    ],
+    "minimum": 5.39323091506958,
+    "maximum": 5.393392562866211
+   },
+   "CAREA    ASSEMBLY_CSEG_23-1_SURF_BOTTOM/ASSEMBLY_CSEG_22-1_SURF_TOP": {
+    "first": [
+     0.0,
+     5.393248081207275
+    ],
+    "last": [
+     1.0,
+     5.393415927886963
+    ],
+    "minimum": 5.393248081207275,
+    "maximum": 5.393415927886963
+   },
+   "CAREA    ASSEMBLY_CSEG_24-1_SURF_BOTTOM/ASSEMBLY_CSEG_23-1_SURF_TOP": {
+    "first": [
+     0.0,
+     5.3932719230651855
+    ],
+    "last": [
+     1.0,
+     5.393449783325195
+    ],
+    "minimum": 5.3932719230651855,
+    "maximum": 5.393449783325195
+   },
+   "CAREA    ASSEMBLY_CSEG_25-1_SURF_BOTTOM/ASSEMBLY_CSEG_24-1_SURF_TOP": {
+    "first": [
+     0.0,
+     5.393294811248779
+    ],
+    "last": [
+     1.0,
+     5.393479347229004
+    ],
+    "minimum": 5.393294811248779,
+    "maximum": 5.393479347229004
+   },
+   "CAREA    ASSEMBLY_CSEG_26-1_SURF_BOTTOM/ASSEMBLY_CSEG_25-1_SURF_TOP": {
+    "first": [
+     0.0,
+     4.914918899536133
+    ],
+    "last": [
+     1.0,
+     4.915041446685791
+    ],
+    "minimum": 4.914918899536133,
+    "maximum": 4.915041446685791
+   },
+   "CAREA    ASSEMBLY_CSEG_27-1_SURF_BOTTOM/ASSEMBLY_CSEG_26-1_SURF_TOP": {
+    "first": [
+     0.0,
+     4.4309587478637695
+    ],
+    "last": [
+     1.0,
+     4.431094646453857
+    ],
+    "minimum": 4.4309587478637695,
+    "maximum": 4.431094646453857
+   },
+   "CAREA    ASSEMBLY_CSEG_28-1_SURF_BOTTOM/ASSEMBLY_CSEG_27-1_SURF_TOP": {
+    "first": [
+     0.0,
+     4.431002140045166
+    ],
+    "last": [
+     1.0,
+     4.431147575378418
+    ],
+    "minimum": 4.431002140045166,
+    "maximum": 4.431147575378418
+   },
+   "CAREA    ASSEMBLY_CSEG_29-1_SURF_BOTTOM/ASSEMBLY_CSEG_28-1_SURF_TOP": {
+    "first": [
+     0.0,
+     4.431117057800293
+    ],
+    "last": [
+     1.0,
+     4.431267738342285
+    ],
+    "minimum": 4.431117057800293,
+    "maximum": 4.431267738342285
+   },
+   "CAREA    ASSEMBLY_CSEG_30-1_SURF_BOTTOM/ASSEMBLY_CSEG_29-1_SURF_TOP": {
+    "first": [
+     0.0,
+     5.929079532623291
+    ],
+    "last": [
+     1.0,
+     5.929265022277832
+    ],
+    "minimum": 5.929079532623291,
+    "maximum": 5.929265022277832
+   },
+   "CAREA    ASSEMBLY_CSEG_31-1_SURF_BOTTOM/ASSEMBLY_CSEG_30-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.5306572914123535
+    ],
+    "last": [
+     1.0,
+     6.530631065368652
+    ],
+    "minimum": 6.530631065368652,
+    "maximum": 6.5306572914123535
+   }
+  }
+ },
+ "GRAVITY_CHECK": {
+  "flangeFrames": [
+   {
+    "time": 0.5178124904632568,
+    "negativeOrZero": 0,
+    "minDet": 2.134023649768146e-06,
+    "minScaled": 0.9979735410477352,
+    "element": 6643,
+    "undeformedCenter": [
+     0.010237481910735369,
+     112.08333206176758,
+     -2.389328956604004
+    ]
+   },
+   {
+    "time": 1.0,
+    "negativeOrZero": 0,
+    "minDet": 2.134023649763294e-06,
+    "minScaled": 0.9979735410477298,
+    "element": 6643,
+    "undeformedCenter": [
+     0.010237481910735369,
+     112.08333206176758,
+     -2.389328956604004
+    ]
+   }
+  ],
+  "contactArea": {
+   "CAREA    ASSEMBLY_CSEG_02-1_SURF_BOTTOM/ASSEMBLY_CSEG_01-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.92100715637207
+    ],
+    "last": [
+     1.0,
+     6.92100715637207
+    ],
+    "minimum": 6.92100715637207,
+    "maximum": 6.92100715637207
+   },
+   "CAREA    ASSEMBLY_CSEG_03-1_SURF_BOTTOM/ASSEMBLY_CSEG_02-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.7807135581970215
+    ],
+    "last": [
+     1.0,
+     6.7807135581970215
+    ],
+    "minimum": 6.7807135581970215,
+    "maximum": 6.7807135581970215
+   },
+   "CAREA    ASSEMBLY_CSEG_04-1_SURF_BOTTOM/ASSEMBLY_CSEG_03-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.640353679656982
+    ],
+    "last": [
+     1.0,
+     6.640353679656982
+    ],
+    "minimum": 6.640353679656982,
+    "maximum": 6.640353679656982
+   },
+   "CAREA    ASSEMBLY_CSEG_05-1_SURF_BOTTOM/ASSEMBLY_CSEG_04-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.564629554748535
+    ],
+    "last": [
+     1.0,
+     6.564629554748535
+    ],
+    "minimum": 6.564629554748535,
+    "maximum": 6.564629554748535
+   },
+   "CAREA    ASSEMBLY_CSEG_06-1_SURF_BOTTOM/ASSEMBLY_CSEG_05-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.53218412399292
+    ],
+    "last": [
+     1.0,
+     6.53218412399292
+    ],
+    "minimum": 6.53218412399292,
+    "maximum": 6.53218412399292
+   },
+   "CAREA    ASSEMBLY_CSEG_07-1_SURF_BOTTOM/ASSEMBLY_CSEG_06-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.529286861419678
+    ],
+    "last": [
+     1.0,
+     6.529286861419678
+    ],
+    "minimum": 6.529286861419678,
+    "maximum": 6.529286861419678
+   },
+   "CAREA    ASSEMBLY_CSEG_08-1_SURF_BOTTOM/ASSEMBLY_CSEG_07-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.555501937866211
+    ],
+    "last": [
+     1.0,
+     6.555501937866211
+    ],
+    "minimum": 6.555501937866211,
+    "maximum": 6.555501937866211
+   },
+   "CAREA    ASSEMBLY_CSEG_09-1_SURF_BOTTOM/ASSEMBLY_CSEG_08-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.504879951477051
+    ],
+    "last": [
+     1.0,
+     6.504879951477051
+    ],
+    "minimum": 6.504879951477051,
+    "maximum": 6.504879951477051
+   },
+   "CAREA    ASSEMBLY_CSEG_10-1_SURF_BOTTOM/ASSEMBLY_CSEG_09-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.449103355407715
+    ],
+    "last": [
+     1.0,
+     6.449103355407715
+    ],
+    "minimum": 6.449103355407715,
+    "maximum": 6.449103355407715
+   },
+   "CAREA    ASSEMBLY_CSEG_11-1_SURF_BOTTOM/ASSEMBLY_CSEG_10-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.435947418212891
+    ],
+    "last": [
+     1.0,
+     6.435947418212891
+    ],
+    "minimum": 6.435947418212891,
+    "maximum": 6.435947418212891
+   },
+   "CAREA    ASSEMBLY_CSEG_12-1_SURF_BOTTOM/ASSEMBLY_CSEG_11-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.4149169921875
+    ],
+    "last": [
+     1.0,
+     6.4149169921875
+    ],
+    "minimum": 6.4149169921875,
+    "maximum": 6.4149169921875
+   },
+   "CAREA    ASSEMBLY_CSEG_13-1_SURF_BOTTOM/ASSEMBLY_CSEG_12-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.340975761413574
+    ],
+    "last": [
+     1.0,
+     6.340975761413574
+    ],
+    "minimum": 6.340975761413574,
+    "maximum": 6.340975761413574
+   },
+   "CAREA    ASSEMBLY_CSEG_14-1_SURF_BOTTOM/ASSEMBLY_CSEG_13-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.261865139007568
+    ],
+    "last": [
+     1.0,
+     6.261865139007568
+    ],
+    "minimum": 6.261865139007568,
+    "maximum": 6.261865139007568
+   },
+   "CAREA    ASSEMBLY_CSEG_15-1_SURF_BOTTOM/ASSEMBLY_CSEG_14-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.219973087310791
+    ],
+    "last": [
+     1.0,
+     6.219973087310791
+    ],
+    "minimum": 6.219973087310791,
+    "maximum": 6.219973087310791
+   },
+   "CAREA    ASSEMBLY_CSEG_16-1_SURF_BOTTOM/ASSEMBLY_CSEG_15-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.170212268829346
+    ],
+    "last": [
+     1.0,
+     6.170212268829346
+    ],
+    "minimum": 6.170212268829346,
+    "maximum": 6.170212268829346
+   },
+   "CAREA    ASSEMBLY_CSEG_17-1_SURF_BOTTOM/ASSEMBLY_CSEG_16-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.072939872741699
+    ],
+    "last": [
+     1.0,
+     6.072939872741699
+    ],
+    "minimum": 6.072939872741699,
+    "maximum": 6.072939872741699
+   },
+   "CAREA    ASSEMBLY_CSEG_18-1_SURF_BOTTOM/ASSEMBLY_CSEG_17-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.022369384765625
+    ],
+    "last": [
+     1.0,
+     6.022369384765625
+    ],
+    "minimum": 6.022369384765625,
+    "maximum": 6.022369384765625
+   },
+   "CAREA    ASSEMBLY_CSEG_19-1_SURF_BOTTOM/ASSEMBLY_CSEG_18-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.0223822593688965
+    ],
+    "last": [
+     1.0,
+     6.0223822593688965
+    ],
+    "minimum": 6.0223822593688965,
+    "maximum": 6.0223822593688965
+   },
+   "CAREA    ASSEMBLY_CSEG_20-1_SURF_BOTTOM/ASSEMBLY_CSEG_19-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.022388935089111
+    ],
+    "last": [
+     1.0,
+     6.022388935089111
+    ],
+    "minimum": 6.022388935089111,
+    "maximum": 6.022388935089111
+   },
+   "CAREA    ASSEMBLY_CSEG_21-1_SURF_BOTTOM/ASSEMBLY_CSEG_20-1_SURF_TOP": {
+    "first": [
+     0.0,
+     5.709139347076416
+    ],
+    "last": [
+     1.0,
+     5.709139347076416
+    ],
+    "minimum": 5.709139347076416,
+    "maximum": 5.709139347076416
+   },
+   "CAREA    ASSEMBLY_CSEG_22-1_SURF_BOTTOM/ASSEMBLY_CSEG_21-1_SURF_TOP": {
+    "first": [
+     0.0,
+     5.393392562866211
+    ],
+    "last": [
+     1.0,
+     5.393392562866211
+    ],
+    "minimum": 5.393392562866211,
+    "maximum": 5.393392562866211
+   },
+   "CAREA    ASSEMBLY_CSEG_23-1_SURF_BOTTOM/ASSEMBLY_CSEG_22-1_SURF_TOP": {
+    "first": [
+     0.0,
+     5.393415927886963
+    ],
+    "last": [
+     1.0,
+     5.393415927886963
+    ],
+    "minimum": 5.393415927886963,
+    "maximum": 5.393415927886963
+   },
+   "CAREA    ASSEMBLY_CSEG_24-1_SURF_BOTTOM/ASSEMBLY_CSEG_23-1_SURF_TOP": {
+    "first": [
+     0.0,
+     5.393449783325195
+    ],
+    "last": [
+     1.0,
+     5.393449783325195
+    ],
+    "minimum": 5.393449783325195,
+    "maximum": 5.393449783325195
+   },
+   "CAREA    ASSEMBLY_CSEG_25-1_SURF_BOTTOM/ASSEMBLY_CSEG_24-1_SURF_TOP": {
+    "first": [
+     0.0,
+     5.393479347229004
+    ],
+    "last": [
+     1.0,
+     5.393479347229004
+    ],
+    "minimum": 5.393479347229004,
+    "maximum": 5.393479347229004
+   },
+   "CAREA    ASSEMBLY_CSEG_26-1_SURF_BOTTOM/ASSEMBLY_CSEG_25-1_SURF_TOP": {
+    "first": [
+     0.0,
+     4.915041446685791
+    ],
+    "last": [
+     1.0,
+     4.915041446685791
+    ],
+    "minimum": 4.915041446685791,
+    "maximum": 4.915041446685791
+   },
+   "CAREA    ASSEMBLY_CSEG_27-1_SURF_BOTTOM/ASSEMBLY_CSEG_26-1_SURF_TOP": {
+    "first": [
+     0.0,
+     4.431094646453857
+    ],
+    "last": [
+     1.0,
+     4.431094646453857
+    ],
+    "minimum": 4.431094646453857,
+    "maximum": 4.431094646453857
+   },
+   "CAREA    ASSEMBLY_CSEG_28-1_SURF_BOTTOM/ASSEMBLY_CSEG_27-1_SURF_TOP": {
+    "first": [
+     0.0,
+     4.431147575378418
+    ],
+    "last": [
+     1.0,
+     4.431147575378418
+    ],
+    "minimum": 4.431147575378418,
+    "maximum": 4.431147575378418
+   },
+   "CAREA    ASSEMBLY_CSEG_29-1_SURF_BOTTOM/ASSEMBLY_CSEG_28-1_SURF_TOP": {
+    "first": [
+     0.0,
+     4.431267738342285
+    ],
+    "last": [
+     1.0,
+     4.431267738342285
+    ],
+    "minimum": 4.431267738342285,
+    "maximum": 4.431267738342285
+   },
+   "CAREA    ASSEMBLY_CSEG_30-1_SURF_BOTTOM/ASSEMBLY_CSEG_29-1_SURF_TOP": {
+    "first": [
+     0.0,
+     5.929265022277832
+    ],
+    "last": [
+     1.0,
+     5.929265022277832
+    ],
+    "minimum": 5.929265022277832,
+    "maximum": 5.929265022277832
+   },
+   "CAREA    ASSEMBLY_CSEG_31-1_SURF_BOTTOM/ASSEMBLY_CSEG_30-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.530631065368652
+    ],
+    "last": [
+     1.0,
+     6.530631065368652
+    ],
+    "minimum": 6.530631065368652,
+    "maximum": 6.530631065368652
+   }
+  }
+ },
+ "NTM_PILOT": {
+  "flangeFrames": [
+   {
+    "time": 2.0,
+    "negativeOrZero": 0,
+    "minDet": 2.1340269383879025e-06,
+    "minScaled": 0.9979738211610082,
+    "element": 6642,
+    "undeformedCenter": [
+     -0.010237481910735369,
+     112.08333206176758,
+     -2.389328956604004
+    ]
+   },
+   {
+    "time": 4.007510185241699,
+    "negativeOrZero": 0,
+    "minDet": 2.134015585765031e-06,
+    "minScaled": 0.9979725544040099,
+    "element": 6535,
+    "undeformedCenter": [
+     -0.010237481910735369,
+     112.08333206176758,
+     2.389328956604004
+    ]
+   },
+   {
+    "time": 4.007510185241699,
+    "negativeOrZero": 0,
+    "minDet": 2.134015585765031e-06,
+    "minScaled": 0.9979725544040099,
+    "element": 6535,
+    "undeformedCenter": [
+     -0.010237481910735369,
+     112.08333206176758,
+     2.389328956604004
+    ]
+   }
+  ],
+  "contactArea": {
+   "CAREA    ASSEMBLY_CSEG_02-1_SURF_BOTTOM/ASSEMBLY_CSEG_01-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.92100715637207
+    ],
+    "last": [
+     4.3262739181518555,
+     6.92101526260376
+    ],
+    "minimum": 6.92100715637207,
+    "maximum": 6.921015739440918
+   },
+   "CAREA    ASSEMBLY_CSEG_03-1_SURF_BOTTOM/ASSEMBLY_CSEG_02-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.7807135581970215
+    ],
+    "last": [
+     4.3262739181518555,
+     6.78071928024292
+    ],
+    "minimum": 6.7807135581970215,
+    "maximum": 6.780723571777344
+   },
+   "CAREA    ASSEMBLY_CSEG_04-1_SURF_BOTTOM/ASSEMBLY_CSEG_03-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.640353679656982
+    ],
+    "last": [
+     4.3262739181518555,
+     6.640352725982666
+    ],
+    "minimum": 6.640347480773926,
+    "maximum": 6.64036226272583
+   },
+   "CAREA    ASSEMBLY_CSEG_05-1_SURF_BOTTOM/ASSEMBLY_CSEG_04-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.564629554748535
+    ],
+    "last": [
+     4.3262739181518555,
+     6.494293689727783
+    ],
+    "minimum": 6.494293689727783,
+    "maximum": 6.564639091491699
+   },
+   "CAREA    ASSEMBLY_CSEG_06-1_SURF_BOTTOM/ASSEMBLY_CSEG_05-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.53218412399292
+    ],
+    "last": [
+     4.3262739181518555,
+     6.392049312591553
+    ],
+    "minimum": 6.39204740524292,
+    "maximum": 6.532194137573242
+   },
+   "CAREA    ASSEMBLY_CSEG_07-1_SURF_BOTTOM/ASSEMBLY_CSEG_06-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.529286861419678
+    ],
+    "last": [
+     4.3262739181518555,
+     5.980928421020508
+    ],
+    "minimum": 5.98092794418335,
+    "maximum": 6.529294490814209
+   },
+   "CAREA    ASSEMBLY_CSEG_08-1_SURF_BOTTOM/ASSEMBLY_CSEG_07-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.555501937866211
+    ],
+    "last": [
+     4.3262739181518555,
+     5.802124977111816
+    ],
+    "minimum": 5.802124977111816,
+    "maximum": 6.555507659912109
+   },
+   "CAREA    ASSEMBLY_CSEG_09-1_SURF_BOTTOM/ASSEMBLY_CSEG_08-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.504879951477051
+    ],
+    "last": [
+     4.3262739181518555,
+     5.6217169761657715
+    ],
+    "minimum": 5.6217169761657715,
+    "maximum": 6.504885673522949
+   },
+   "CAREA    ASSEMBLY_CSEG_10-1_SURF_BOTTOM/ASSEMBLY_CSEG_09-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.449103355407715
+    ],
+    "last": [
+     4.3262739181518555,
+     5.374278545379639
+    ],
+    "minimum": 5.374278545379639,
+    "maximum": 6.449108123779297
+   },
+   "CAREA    ASSEMBLY_CSEG_11-1_SURF_BOTTOM/ASSEMBLY_CSEG_10-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.435947418212891
+    ],
+    "last": [
+     4.3262739181518555,
+     5.293763160705566
+    ],
+    "minimum": 5.293763160705566,
+    "maximum": 6.4359517097473145
+   },
+   "CAREA    ASSEMBLY_CSEG_12-1_SURF_BOTTOM/ASSEMBLY_CSEG_11-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.4149169921875
+    ],
+    "last": [
+     4.3262739181518555,
+     5.078498363494873
+    ],
+    "minimum": 5.078498363494873,
+    "maximum": 6.414920330047607
+   },
+   "CAREA    ASSEMBLY_CSEG_13-1_SURF_BOTTOM/ASSEMBLY_CSEG_12-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.340975761413574
+    ],
+    "last": [
+     4.3262739181518555,
+     4.88515043258667
+    ],
+    "minimum": 4.88515043258667,
+    "maximum": 6.340978145599365
+   },
+   "CAREA    ASSEMBLY_CSEG_14-1_SURF_BOTTOM/ASSEMBLY_CSEG_13-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.261865139007568
+    ],
+    "last": [
+     4.3262739181518555,
+     4.696419715881348
+    ],
+    "minimum": 4.696419715881348,
+    "maximum": 6.261867046356201
+   },
+   "CAREA    ASSEMBLY_CSEG_15-1_SURF_BOTTOM/ASSEMBLY_CSEG_14-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.219973087310791
+    ],
+    "last": [
+     4.3262739181518555,
+     4.631145000457764
+    ],
+    "minimum": 4.631145000457764,
+    "maximum": 6.219974994659424
+   },
+   "CAREA    ASSEMBLY_CSEG_16-1_SURF_BOTTOM/ASSEMBLY_CSEG_15-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.170212268829346
+    ],
+    "last": [
+     4.3262739181518555,
+     4.370589733123779
+    ],
+    "minimum": 4.370589733123779,
+    "maximum": 6.17021369934082
+   },
+   "CAREA    ASSEMBLY_CSEG_17-1_SURF_BOTTOM/ASSEMBLY_CSEG_16-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.072939872741699
+    ],
+    "last": [
+     4.3262739181518555,
+     4.301682949066162
+    ],
+    "minimum": 4.301682949066162,
+    "maximum": 6.072940349578857
+   },
+   "CAREA    ASSEMBLY_CSEG_18-1_SURF_BOTTOM/ASSEMBLY_CSEG_17-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.022369384765625
+    ],
+    "last": [
+     4.3262739181518555,
+     4.140397071838379
+    ],
+    "minimum": 4.140397071838379,
+    "maximum": 6.022369384765625
+   },
+   "CAREA    ASSEMBLY_CSEG_19-1_SURF_BOTTOM/ASSEMBLY_CSEG_18-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.0223822593688965
+    ],
+    "last": [
+     4.3262739181518555,
+     4.265875339508057
+    ],
+    "minimum": 4.265875339508057,
+    "maximum": 6.0223822593688965
+   },
+   "CAREA    ASSEMBLY_CSEG_20-1_SURF_BOTTOM/ASSEMBLY_CSEG_19-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.022388935089111
+    ],
+    "last": [
+     4.3262739181518555,
+     4.3913445472717285
+    ],
+    "minimum": 4.3913445472717285,
+    "maximum": 6.022388935089111
+   },
+   "CAREA    ASSEMBLY_CSEG_21-1_SURF_BOTTOM/ASSEMBLY_CSEG_20-1_SURF_TOP": {
+    "first": [
+     0.0,
+     5.709139347076416
+    ],
+    "last": [
+     4.3262739181518555,
+     4.2818732261657715
+    ],
+    "minimum": 4.2818732261657715,
+    "maximum": 5.709139823913574
+   },
+   "CAREA    ASSEMBLY_CSEG_22-1_SURF_BOTTOM/ASSEMBLY_CSEG_21-1_SURF_TOP": {
+    "first": [
+     0.0,
+     5.393392562866211
+    ],
+    "last": [
+     4.3262739181518555,
+     4.157421588897705
+    ],
+    "minimum": 4.157421588897705,
+    "maximum": 5.393393039703369
+   },
+   "CAREA    ASSEMBLY_CSEG_23-1_SURF_BOTTOM/ASSEMBLY_CSEG_22-1_SURF_TOP": {
+    "first": [
+     0.0,
+     5.393415927886963
+    ],
+    "last": [
+     4.3262739181518555,
+     4.296627044677734
+    ],
+    "minimum": 4.296627044677734,
+    "maximum": 5.393415927886963
+   },
+   "CAREA    ASSEMBLY_CSEG_24-1_SURF_BOTTOM/ASSEMBLY_CSEG_23-1_SURF_TOP": {
+    "first": [
+     0.0,
+     5.393449783325195
+    ],
+    "last": [
+     4.3262739181518555,
+     4.435839653015137
+    ],
+    "minimum": 4.435839653015137,
+    "maximum": 5.3934502601623535
+   },
+   "CAREA    ASSEMBLY_CSEG_25-1_SURF_BOTTOM/ASSEMBLY_CSEG_24-1_SURF_TOP": {
+    "first": [
+     0.0,
+     5.393479347229004
+    ],
+    "last": [
+     4.3262739181518555,
+     4.660564422607422
+    ],
+    "minimum": 4.660564422607422,
+    "maximum": 5.393479824066162
+   },
+   "CAREA    ASSEMBLY_CSEG_26-1_SURF_BOTTOM/ASSEMBLY_CSEG_25-1_SURF_TOP": {
+    "first": [
+     0.0,
+     4.915041446685791
+    ],
+    "last": [
+     4.3262739181518555,
+     4.525777816772461
+    ],
+    "minimum": 4.525777816772461,
+    "maximum": 4.915041923522949
+   },
+   "CAREA    ASSEMBLY_CSEG_27-1_SURF_BOTTOM/ASSEMBLY_CSEG_26-1_SURF_TOP": {
+    "first": [
+     0.0,
+     4.431094646453857
+    ],
+    "last": [
+     4.3262739181518555,
+     4.430963516235352
+    ],
+    "minimum": 4.430963516235352,
+    "maximum": 4.431094646453857
+   },
+   "CAREA    ASSEMBLY_CSEG_28-1_SURF_BOTTOM/ASSEMBLY_CSEG_27-1_SURF_TOP": {
+    "first": [
+     0.0,
+     4.431147575378418
+    ],
+    "last": [
+     4.3262739181518555,
+     4.431035041809082
+    ],
+    "minimum": 4.431035041809082,
+    "maximum": 4.431147575378418
+   },
+   "CAREA    ASSEMBLY_CSEG_29-1_SURF_BOTTOM/ASSEMBLY_CSEG_28-1_SURF_TOP": {
+    "first": [
+     0.0,
+     4.431267738342285
+    ],
+    "last": [
+     4.3262739181518555,
+     4.431173801422119
+    ],
+    "minimum": 4.431173801422119,
+    "maximum": 4.431267738342285
+   },
+   "CAREA    ASSEMBLY_CSEG_30-1_SURF_BOTTOM/ASSEMBLY_CSEG_29-1_SURF_TOP": {
+    "first": [
+     0.0,
+     5.929265022277832
+    ],
+    "last": [
+     4.3262739181518555,
+     5.929169654846191
+    ],
+    "minimum": 5.929169654846191,
+    "maximum": 5.92926549911499
+   },
+   "CAREA    ASSEMBLY_CSEG_31-1_SURF_BOTTOM/ASSEMBLY_CSEG_30-1_SURF_TOP": {
+    "first": [
+     0.0,
+     6.530631065368652
+    ],
+    "last": [
+     4.3262739181518555,
+     5.714268684387207
+    ],
+    "minimum": 5.714268684387207,
+    "maximum": 6.530631065368652
+   }
+  }
+ }
+}
