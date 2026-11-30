@@ -1,0 +1,42 @@
+1
+
+   Abaqus 2025                                  Date 30-11ÔÂ-2026   Time 10:09:26
+   For use by Supplied by Team-SolidSQUAD under license from Dassault Systemes or its subsidiary.
+
+                                                                                 
+ Equilibrate original prestress with contact; numerical stabilization limited to 
+ STEP    1     INCREMENT     1     STEP TIME    0.00    
+
+
+                        A N A L Y S I S    D A T A C H E C K
+
+
+
+
+                        S T E P       1     S T A T I C   A N A L Y S I S
+
+
+          Equilibrate original prestress with contact; numerical stabilization limited to 
+
+     AUTOMATIC TIME CONTROL WITH -
+          A SUGGESTED INITIAL TIME INCREMENT OF                5.000E-02
+          AND A TOTAL TIME PERIOD OF                            1.00    
+          THE MINIMUM TIME INCREMENT ALLOWED IS                1.000E-08
+          THE MAXIMUM TIME INCREMENT ALLOWED IS                5.000E-02
+
+     LINEAR EQUATION SOLVER TYPE         DIRECT SPARSE
+
+     COLLECTING MODEL CONSTRAINT INFORMATION FOR OVERCONSTRAINT CHECKS
+
+     COLLECTING STEP CONSTRAINT INFORMATION FOR OVERCONSTRAINT CHECKS
+ 
+     CONTACT INITIAL STRESS CALCULATIONS ARE TURNED ON IN ZEROINC
+
+
+
+     JOB TIME SUMMARY
+       USER TIME (SEC)      =      5.5    
+       SYSTEM TIME (SEC)    =     0.20    
+       TOTAL CPU TIME (SEC) =      5.7    
+       WALLCLOCK TIME (SEC) =           13
+       MEMORY PEAK (GB)     =            0

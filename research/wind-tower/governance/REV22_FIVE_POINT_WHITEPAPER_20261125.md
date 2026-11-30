@@ -294,3 +294,9 @@ STEP INC ATT SEVERE EQUIL TOTAL TOTAL_TIME STEP_TIME INC
 CAE SHA-256：8f0d357667e317913efcc25ed5d2392209bd6fe1b1b89919164cada507c3acef；完整 INP SHA-256：5eb50f015b4137af578eeeba3680646f022c5b3bd613c65710d017cf5cd4744f。
 
 [论文工作室模型与日志](../../../public/thesis-studio/inp-archive/R57_NATIVE/index.html)
+
+## V3.13 · R57 风载与节点 0
+
+150 个有效载荷对象的 Region、DOF 和幅值均保留。原卡后的空行在独立对照作业中复现节点 0 错误，R57 重新生成载荷卡后该错误消失。 本条从已保存的原生作业与参数补录。
+
+[逐项数值与收据](../../../public/thesis-studio/inp-archive/R57_NATIVE_REPAIR/stages/wind.json)

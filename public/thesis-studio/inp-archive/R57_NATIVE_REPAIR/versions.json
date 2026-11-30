@@ -1,0 +1,9 @@
+[
+ {
+  "version": "V3.13",
+  "stage": "风载与节点 0",
+  "evidence": "stages/wind.json",
+  "sha256": "8f35c642699d2466d9d3c8ea46a46fa6b880f62b0600887e772b2e67de421047",
+  "summary": "150 个有效载荷对象的 Region、DOF 和幅值均保留。原卡后的空行在独立对照作业中复现节点 0 错误，R57 重新生成载荷卡后该错误消失。"
+ }
+]

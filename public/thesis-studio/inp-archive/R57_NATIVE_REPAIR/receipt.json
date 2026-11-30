@@ -1,0 +1,27 @@
+{
+ "version": "R57",
+ "whitepaper_version": "V3.13",
+ "solver": "Abaqus/Standard 2025",
+ "status": "20 s 动力试算运行中；见已保存的 ODB 验证记录",
+ "initial_state_only": false,
+ "sourceCommit": "8990f763845e1498ceb603eb256038c06dc8a1b4",
+ "files": {
+  "R57.cae": {
+   "sha256": "8f0d357667e317913efcc25ed5d2392209bd6fe1b1b89919164cada507c3acef",
+   "bytes": 7340032
+  },
+  "R57_NTM_PILOT.inp": {
+   "sha256": "5eb50f015b4137af578eeeba3680646f022c5b3bd613c65710d017cf5cd4744f",
+   "bytes": 9561785
+  },
+  "R57_evidence.zip": {
+   "sha256": "09633ddb6712d178d7dbb48bab3bfe004ea090acbf46ef25e8bb67d164fd1371",
+   "bytes": 919120
+  },
+  "versions.json": {
+   "sha256": "f00afdf0cfaeed16c955c1095907d698ed9f01391a75b588213d77d1ce4399f2",
+   "bytes": 378
+  }
+ },
+ "warnings": 10
+}
