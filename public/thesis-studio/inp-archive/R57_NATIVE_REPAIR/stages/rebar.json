@@ -1,0 +1,65 @@
+{
+ "whitepaper_version": "3.16",
+ "stage": "rebar",
+ "record_type": "completed-stage evidence archived retrospectively",
+ "summary": "晚于 T077 的 R39 布置与 R44 构建均采用 D50、D40。保持 76 根/层的研究候选；未取得最终施工定版。恢复了 CAE 遗漏的两张混凝土拉伸损伤表，R57_04_material 通过。",
+ "observed": {
+  "beforeAfter": [
+   {
+    "segment": 25,
+    "T077_BF1_mm": 40,
+    "R39_R44_R57_mm": 50,
+    "area_m2": 0.00196349540849362
+   },
+   {
+    "segment": 28,
+    "T077_BF1_mm": 36,
+    "R39_R44_R57_mm": 40,
+    "area_m2": 0.00125663706143592
+   }
+  ],
+  "source": "public/thesis-studio/rebar-verification/r39-cage-layout.csv",
+  "curveLengths": {
+   "('C65', '*CONCRETE DAMAGED PLASTICITY')": [
+    5,
+    5
+   ],
+   "('C65', '*CONCRETE COMPRESSION HARDENING')": [
+    52,
+    52
+   ],
+   "('C65', '*CONCRETE TENSION STIFFENING')": [
+    48,
+    48
+   ],
+   "('C65', '*CONCRETE COMPRESSION DAMAGE')": [
+    52,
+    52
+   ],
+   "('C65', '*CONCRETE TENSION DAMAGE')": [
+    48,
+    48
+   ],
+   "('C70', '*CONCRETE DAMAGED PLASTICITY')": [
+    5,
+    5
+   ],
+   "('C70', '*CONCRETE COMPRESSION HARDENING')": [
+    52,
+    52
+   ],
+   "('C70', '*CONCRETE TENSION STIFFENING')": [
+    48,
+    48
+   ],
+   "('C70', '*CONCRETE COMPRESSION DAMAGE')": [
+    52,
+    52
+   ],
+   "('C70', '*CONCRETE TENSION DAMAGE')": [
+    48,
+    48
+   ]
+  }
+ }
+}
