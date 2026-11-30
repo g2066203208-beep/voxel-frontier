@@ -324,3 +324,9 @@ CAE SHA-256：8f0d357667e317913efcc25ed5d2392209bd6fe1b1b89919164cada507c3acef�
 两道法兰 Tie、三道钢段 Tie 与 108 条锚固方程均保留。法兰两侧全部 192 个次面节点至主面的最大距离约 5×10⁻⁸ m。原生预检未报未绑定或过约束错误。 本条从已保存的原生作业与参数补录。
 
 [逐项数值与收据](../../../public/thesis-studio/inp-archive/R57_NATIVE_REPAIR/stages/connection.json)
+
+## V3.18 · R57 法兰与孔周网格
+
+保留 6912 个 C3D8I 单元。36 个孔各有 6 个边界节点，初始状态 55296 个积分点均为正 Jacobian。原生质量检查无失败或警告。 本条从已保存的原生作业与参数补录。
+
+[逐项数值与收据](../../../public/thesis-studio/inp-archive/R57_NATIVE_REPAIR/stages/mesh.json)

@@ -1,0 +1,44 @@
+{
+ "whitepaper_version": "3.18",
+ "stage": "mesh",
+ "record_type": "completed-stage evidence archived retrospectively",
+ "summary": "保留 6912 个 C3D8I 单元。36 个孔各有 6 个边界节点，初始状态 55296 个积分点均为正 Jacobian。原生质量检查无失败或警告。",
+ "observed": {
+  "native": {
+   "native": {
+    "failedElements": [],
+    "naElements": [],
+    "numElements": "6912",
+    "warningElements": []
+   },
+   "aspect10": {
+    "average": "3.52269172668457",
+    "failedElements": [],
+    "naElements": [],
+    "numElements": "6912",
+    "worst": "7.29163360595703",
+    "worstElement": "({'connectivity': (23, 24, 240, 239, 2615, 2616, 2832, 2831), 'instanceName': None, 'label': 24, 'type': C3D8I})"
+   },
+   "angle10": {
+    "average": "88.1326370239258",
+    "failedElements": [],
+    "naElements": [],
+    "numElements": "6912",
+    "worst": "86.2495574951172",
+    "worstElement": "({'connectivity': (1512, 1513, 1729, 1728, 4104, 4105, 4321, 4320), 'instanceName': None, 'label': 1441, 'type': C3D8I})"
+   }
+  },
+  "gauss": {
+   "count": 55296,
+   "nonpositive": 0,
+   "minDet": 2.134240375172381e-06,
+   "minScaled": 0.9979753265563478,
+   "worstElement": 1710,
+   "centerInPart": [
+    0.009766300674527875,
+    0.01666666753590105,
+    2.279359817504883
+   ]
+  }
+ }
+}
