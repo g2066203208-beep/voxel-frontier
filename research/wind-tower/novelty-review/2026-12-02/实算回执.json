@@ -1,0 +1,61 @@
+{
+ "sha": "5cb6697920597b1feeec7097dcd1b17bfc4ca147",
+ "archive_sha256": "7a3e980e4567e4bfb3aefc873ea56201a2c27282a3b838e05737cc6b8e1aaafe",
+ "files": {
+  "screen.csv": "117ccbb6923877148ed332cd3474ccfddba603fe72452f83ba6662fa23e96045",
+  "baseline.csv": "32df2093a4ef696207119a078e73c17a7eef79abe59d06edd1dc850fe76ad78c",
+  "base_moment.csv": "cdf3a6b8d7c4538ede2a7d3a0e7b5448592afcb1b020060ed3f8e663b343230d",
+  "rankings.csv": "d86443404b2a623b07fd9ce064ae2afb69b83b7ed0a4ae38dfdfc5a2be86f067",
+  "reference_test.csv": "64a4aa0679a9bc163f39b19be6abf80c76532b1ebf9ca1e9f9639f12f1279269",
+  "step_test.csv": "ae92be83f005b173a160a9186efa1f30aea45575d611aabacbadb57bd01b0cd9",
+  "independent_controls.csv": "80ad6ee6675b9d856aac76f5510072f04caeba18d5aa459957a7f49f452c7590",
+  "receipt.json": "aefa73a59cacfe555bcd2dc2acde32160e7b130c56e51838653c3204fb5f76d6",
+  "study.py": "0bb376a033ad1094d837f131b3dfa8112e07246bf04092c2e1bed751fb34c267",
+  "paper.py": "257ecc6b74490488bfc9bf8f4174cfd609f46740ba06163307f9b2643dfeface"
+ },
+ "baseline": 25,
+ "unique_combinations": 378,
+ "rank_gap_range_pct": {
+  "min": {
+   "commonA": 0.0003531390741939866,
+   "commonU": 0.0,
+   "commonV": 0.00018070353070553935,
+   "postA": 0.0003531390741939866,
+   "postU": 0.06440154500921835,
+   "postV": 0.00018070353070553935
+  },
+  "max": {
+   "commonA": 11.251327832462653,
+   "commonU": 3.1986947985095937,
+   "commonV": 10.6426368337881,
+   "postA": 11.251327832462653,
+   "postU": 3.1986947985095937,
+   "postV": 10.6426368337881
+  }
+ },
+ "modal20to30_max_pct": {
+  "postU": 0.009468668341832081,
+  "postA": 30.053856143821122,
+  "postV": 12.094299809449547
+ },
+ "moment_top3": [
+  {
+   "case": "1ETM_EQ01",
+   "M_resultant_MNm": 330.6261779182223,
+   "Mx_MNm": 330.22882233576814,
+   "Mz_MNm": 49.802775095747904
+  },
+  {
+   "case": "1ETM_EQ03",
+   "M_resultant_MNm": 330.6177269118064,
+   "Mx_MNm": 330.2203959603875,
+   "Mz_MNm": 51.92636107926958
+  },
+  {
+   "case": "1ETM_EQ07",
+   "M_resultant_MNm": 330.6175338708788,
+   "Mx_MNm": 330.22009312977934,
+   "Mz_MNm": 71.4217890579795
+  }
+ ]
+}
