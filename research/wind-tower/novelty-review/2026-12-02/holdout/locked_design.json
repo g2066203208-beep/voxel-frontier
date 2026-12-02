@@ -1,0 +1,272 @@
+{
+  "modes": [
+    15,
+    25
+  ],
+  "damping": [
+    0.03,
+    0.04
+  ],
+  "onset_s": [
+    22.5,
+    45,
+    52.5
+  ],
+  "step": 0.005,
+  "source_sha": "0bb376a033ad1094d837f131b3dfa8112e07246bf04092c2e1bed751fb34c267",
+  "training_sha": "117ccbb6923877148ed332cd3474ccfddba603fe72452f83ba6662fa23e96045",
+  "selected": [
+    {
+      "metric": "postU",
+      "k": 1,
+      "rule": "minimax",
+      "cases": [
+        "1ETM_EQ07"
+      ],
+      "train_max_pct": 3.2442747183216714
+    },
+    {
+      "metric": "postU",
+      "k": 1,
+      "rule": "baseline_topk",
+      "cases": [
+        "1ETM_EQ05"
+      ],
+      "train_max_pct": 4.693773721874061
+    },
+    {
+      "metric": "postU",
+      "k": 2,
+      "rule": "minimax",
+      "cases": [
+        "1ETM_EQ01",
+        "1ETM_EQ05"
+      ],
+      "train_max_pct": 1.5263612353266898
+    },
+    {
+      "metric": "postU",
+      "k": 2,
+      "rule": "baseline_topk",
+      "cases": [
+        "1ETM_EQ05",
+        "1ETM_EQ06"
+      ],
+      "train_max_pct": 3.621435972892162
+    },
+    {
+      "metric": "postU",
+      "k": 3,
+      "rule": "minimax",
+      "cases": [
+        "1ETM_EQ01",
+        "1ETM_EQ04",
+        "1ETM_EQ05"
+      ],
+      "train_max_pct": 0.07625062879335065
+    },
+    {
+      "metric": "postU",
+      "k": 3,
+      "rule": "baseline_topk",
+      "cases": [
+        "1ETM_EQ05",
+        "1ETM_EQ06",
+        "1ETM_EQ01"
+      ],
+      "train_max_pct": 1.5263612353266898
+    },
+    {
+      "metric": "postU",
+      "k": 4,
+      "rule": "minimax",
+      "cases": [
+        "1ETM_EQ01",
+        "1ETM_EQ04",
+        "1ETM_EQ05",
+        "1ETM_EQ07"
+      ],
+      "train_max_pct": 0.0
+    },
+    {
+      "metric": "postU",
+      "k": 4,
+      "rule": "baseline_topk",
+      "cases": [
+        "1ETM_EQ05",
+        "1ETM_EQ06",
+        "1ETM_EQ01",
+        "1ETM_EQ07"
+      ],
+      "train_max_pct": 1.1890627863710868
+    },
+    {
+      "metric": "postA",
+      "k": 1,
+      "rule": "minimax",
+      "cases": [
+        "1ETM_EQ07"
+      ],
+      "train_max_pct": 13.141248218380486
+    },
+    {
+      "metric": "postA",
+      "k": 1,
+      "rule": "baseline_topk",
+      "cases": [
+        "1ETM_EQ04"
+      ],
+      "train_max_pct": 15.602890090129751
+    },
+    {
+      "metric": "postA",
+      "k": 2,
+      "rule": "minimax",
+      "cases": [
+        "1ETM_EQ01",
+        "1ETM_EQ04"
+      ],
+      "train_max_pct": 4.289839078238233
+    },
+    {
+      "metric": "postA",
+      "k": 2,
+      "rule": "baseline_topk",
+      "cases": [
+        "1ETM_EQ04",
+        "1ETM_EQ02"
+      ],
+      "train_max_pct": 8.52495981155299
+    },
+    {
+      "metric": "postA",
+      "k": 3,
+      "rule": "minimax",
+      "cases": [
+        "1ETM_EQ01",
+        "1ETM_EQ02",
+        "1ETM_EQ04"
+      ],
+      "train_max_pct": 1.8609819232478508
+    },
+    {
+      "metric": "postA",
+      "k": 3,
+      "rule": "baseline_topk",
+      "cases": [
+        "1ETM_EQ04",
+        "1ETM_EQ02",
+        "1ETM_EQ06"
+      ],
+      "train_max_pct": 7.963451850857961
+    },
+    {
+      "metric": "postA",
+      "k": 4,
+      "rule": "minimax",
+      "cases": [
+        "1ETM_EQ01",
+        "1ETM_EQ02",
+        "1ETM_EQ03",
+        "1ETM_EQ04"
+      ],
+      "train_max_pct": 0.36610018621074936
+    },
+    {
+      "metric": "postA",
+      "k": 4,
+      "rule": "baseline_topk",
+      "cases": [
+        "1ETM_EQ04",
+        "1ETM_EQ02",
+        "1ETM_EQ06",
+        "1ETM_EQ07"
+      ],
+      "train_max_pct": 7.9041431372448345
+    },
+    {
+      "metric": "postV",
+      "k": 1,
+      "rule": "minimax",
+      "cases": [
+        "1ETM_EQ05"
+      ],
+      "train_max_pct": 16.216035313305767
+    },
+    {
+      "metric": "postV",
+      "k": 1,
+      "rule": "baseline_topk",
+      "cases": [
+        "NTM_EQ04"
+      ],
+      "train_max_pct": 30.65673791209057
+    },
+    {
+      "metric": "postV",
+      "k": 2,
+      "rule": "minimax",
+      "cases": [
+        "1ETM_EQ05",
+        "NTM_EQ04"
+      ],
+      "train_max_pct": 9.710882293126133
+    },
+    {
+      "metric": "postV",
+      "k": 2,
+      "rule": "baseline_topk",
+      "cases": [
+        "NTM_EQ04",
+        "1ETM_EQ06"
+      ],
+      "train_max_pct": 17.202100914919928
+    },
+    {
+      "metric": "postV",
+      "k": 3,
+      "rule": "minimax",
+      "cases": [
+        "1ETM_EQ04",
+        "NTM_EQ04",
+        "NTM_EQ05"
+      ],
+      "train_max_pct": 4.893751939577262
+    },
+    {
+      "metric": "postV",
+      "k": 3,
+      "rule": "baseline_topk",
+      "cases": [
+        "NTM_EQ04",
+        "1ETM_EQ06",
+        "1ETM_EQ01"
+      ],
+      "train_max_pct": 12.397047697866181
+    },
+    {
+      "metric": "postV",
+      "k": 4,
+      "rule": "minimax",
+      "cases": [
+        "1ETM_EQ04",
+        "1ETM_EQ06",
+        "NTM_EQ04",
+        "NTM_EQ05"
+      ],
+      "train_max_pct": 0.9573216091851022
+    },
+    {
+      "metric": "postV",
+      "k": 4,
+      "rule": "baseline_topk",
+      "cases": [
+        "NTM_EQ04",
+        "1ETM_EQ06",
+        "1ETM_EQ01",
+        "1ETM_EQ03"
+      ],
+      "train_max_pct": 12.397047697866181
+    }
+  ]
+}
