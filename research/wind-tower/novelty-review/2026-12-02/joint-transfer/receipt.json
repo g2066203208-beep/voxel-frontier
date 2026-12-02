@@ -1,0 +1,27 @@
+{
+  "history_end_s": 4.960311412811279,
+  "unique_times": 656,
+  "direct_field_times": [
+    0.0,
+    2.0,
+    4.007510185241699,
+    4.007510185241699
+  ],
+  "direct_field_max_error_MPa": [
+    0.29972671258554595,
+    0.00010364971942777856
+  ],
+  "native_max_abs_increment_MPa": 21.576319999999896,
+  "wind_model_max_abs_timepoint_error_MPa": [
+    3.562266087302068,
+    2.7182256567490857
+  ],
+  "native_mean_at_peak_MPa": 3.165991111111105,
+  "input_SHA256": {
+    "study.py": "0bb376a033ad1094d837f131b3dfa8112e07246bf04092c2e1bed751fb34c267",
+    "simple_modes.npz": "28606531f7d696a1f1f48c19211c3f882746565ce1de49b23f0fbd3343d96873",
+    "participation.txt": "5d37d5e33b673da108c923e5ce95264e6d3e4c72910bbfb815b3f1c2d9560913",
+    "R56_ALL_CASES_DELIVERY.zip": "a03d6674c3ec162123d2f1e7fe6e93d0583109658e09edd310a6f1e418d6f732",
+    "section_modes.npz": "575cb76aa2056db417721bb6932afb899d52a2428881836db8098ee1fc6bb84b"
+  }
+}
