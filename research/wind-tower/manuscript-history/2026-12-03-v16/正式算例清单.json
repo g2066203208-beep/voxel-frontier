@@ -1,0 +1,23 @@
+[
+  {
+    "case": "NTM_EQ01",
+    "duration_s": 229.995,
+    "amplitudes": 152,
+    "input_sha256": "c0482048aa7550258319efe25d85b19ee03ca8cb8abf468b0348f8b751e90810",
+    "url": "https://github.com/g2066203208-beep/voxel-frontier/blob/d9ec4b23b19b9a142b8b60bfe4c41d0ed3aec086/research/wind-tower/novelty-review/2026-12-03/BF8-EQ01/BF8_EQ01_native.zip"
+  },
+  {
+    "case": "1ETM_EQ04",
+    "duration_s": 109.995,
+    "amplitudes": 152,
+    "input_sha256": "de8918bb811351440e35ab48a5b7d022d7a5989e323346d2a63af0f531ad9f08",
+    "url": "https://github.com/g2066203208-beep/voxel-frontier/blob/d9ec4b23b19b9a142b8b60bfe4c41d0ed3aec086/research/wind-tower/simplified-study/2026-12-03/native/BF8_ETM_EQ04.inp"
+  },
+  {
+    "case": "1ETM_EQ05",
+    "duration_s": 114.995,
+    "amplitudes": 152,
+    "input_sha256": "4993af93a700c2890d03ef327b7bb3161d3a923dfcc23ce655d9d608564a2e27",
+    "url": "https://github.com/g2066203208-beep/voxel-frontier/blob/d9ec4b23b19b9a142b8b60bfe4c41d0ed3aec086/research/wind-tower/simplified-study/2026-12-03/native/BF8_ETM_EQ05.inp"
+  }
+]

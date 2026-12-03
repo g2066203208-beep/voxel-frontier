@@ -66,7 +66,7 @@
           "id": "b0139",
           "kind": "text",
           "style": "Normal",
-          "text": "以158 m预应力分节混合塔架为对象，研究提高钢绞线有效预压力和截面积后，塔顶位移、绝对加速度及筋束应力增量的变化。采用同一组塔架模态，分别更新筋束质量、材料刚度与张力几何刚度，在2条风时程、7组双水平地震动及其14个组合下进行时程分析。在1%模态阻尼、起震时刻30 s的联合输入下，设计配置使塔顶位移包络降低7.07%，钢绞线最大拉应力增量降低7.49%，塔顶绝对加速度包络增加1.72%。在低预压整塔纯风算例中，最低接缝首次损失1%接触面积时，61.88 m接缝的面积损失已达约38%。在5 s同期截面内力下，该处局部模型的剩余接触面积为初始面积的50.00%，整塔结果为50.55%。据此分别讨论控制记录选择、沿高接缝监测位置及线性内力回代的平衡条件。",
+          "text": "以158 m预应力分节混合塔架为对象，研究提高钢绞线有效预压力和截面积后，塔顶位移、绝对加速度及筋束应力增量的变化。采用同一组塔架模态，分别更新筋束质量、材料刚度与张力几何刚度，在2条风时程、7组双水平地震动及其14个组合下进行时程分析。在1%模态阻尼、起震时刻30 s的联合输入下，设计配置使塔顶位移包络降低7.07%，钢绞线最大拉应力增量降低7.49%，塔顶绝对加速度包络增加1.72%。在低预压整塔纯风算例中，最低接缝首次损失1%接触面积时，61.88 m接缝的面积损失已达约38%。在5 s同期截面内力下，该处局部模型的剩余接触面积为初始面积的50.00%，整塔结果为50.55%。同一截面的试件半长由0.91 m增至2.73 m，最大开口由0.475 mm增至1.375 mm，跨过整塔值0.852 mm。面积接近不足以验证最大开口。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 139
@@ -93,7 +93,7 @@
           "id": "b0142",
           "kind": "text",
           "style": "Normal",
-          "text": "The influence of tendon area and effective prestress on the response of a 158 m segmental hybrid tower was evaluated in a common modal basis. Tendon mass, material stiffness and geometric stiffness were updated separately. The input set comprised two wind histories, seven pairs of horizontal ground motions and fourteen combined cases. At 1% modal damping and an earthquake onset of 30 s, the design configuration reduced the combined-case envelopes of tower-top displacement and incremental tendon tensile stress by 7.07% and 7.49%, respectively, while increasing the absolute acceleration envelope by 1.72%. In a short wind-only analysis of the lower-prestress tower, the joint at 61.88 m had lost approximately 38% of its contact area when the lowest joint first lost 1%. Under concurrent section forces at 5 s, the local model retained 50.00% of its initial contact area at 61.88 m, compared with 50.55% in the tower model. These results inform record selection, joint monitoring and equilibrium checks on sectional demands recovered from linear response.",
+          "text": "The influence of tendon area and effective prestress on the response of a 158 m segmental hybrid tower was evaluated in a common modal basis. Tendon mass, material stiffness and geometric stiffness were updated separately. The input set comprised two wind histories, seven pairs of horizontal ground motions and fourteen combined cases. At 1% modal damping and an earthquake onset of 30 s, the design configuration reduced the combined-case envelopes of tower-top displacement and incremental tendon tensile stress by 7.07% and 7.49%, respectively, while increasing the absolute acceleration envelope by 1.72%. In a short wind-only analysis of the lower-prestress tower, the joint at 61.88 m had lost approximately 38% of its contact area when the lowest joint first lost 1%. Under concurrent section forces at 5 s, the local model retained 50.00% of its initial contact area at 61.88 m, compared with 50.55% in the tower model. At that section, increasing the specimen half-length from 0.91 to 2.73 m increased the maximum opening from 0.475 to 1.375 mm, spanning the tower prediction of 0.852 mm. Agreement in contact area therefore did not establish accuracy in maximum opening.",
           "has_media": false,
           "has_math": false,
           "word_body_index": 142
@@ -891,7 +891,7 @@
           "id": "b0175",
           "kind": "text",
           "style": "Normal",
-          "text": "上述研究分别提供了整体动力计算、局部接缝试验和多约束设计的方法。本文关注同一塔架中的两个具体问题。首先，在相同输入下增加筋束面积与有效预压力，各项需求是否由同一记录控制，位移的变化能否指示加速度的变化？其次，最低接缝开始脱开时，中部接缝已损失多少接触面积？前者采用成对风震时程比较，后者通过逐缝接触面积历程与同期截面内力检验。",
+          "text": "上述研究分别提供了整体动力计算、局部接缝试验和多约束设计的方法。本文关注同一塔架中的两个具体问题。首先，在相同输入下增加筋束面积与有效预压力，各项需求是否由同一记录控制，位移的变化能否指示加速度的变化？其次，最低接缝开始脱开时，中部接缝已损失多少接触面积？前者采用成对风震时程比较，后者通过逐缝接触面积历程与同期截面内力检验。何泽瑜[1]已按地震记录分别对照塔顶位移与加速度（图5-7、图5-8）。本文将比较对象限定为同一输入集，进一步计算参数改变时冻结候选名单对响应包络的低估，并报告前两名的相对间距。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 175
@@ -7607,7 +7607,7 @@
           "id": "b0391",
           "kind": "h3",
           "style": "Normal",
-          "text": "3.4.6 OpenFAST结构动力一致性验证与通过验证",
+          "text": "3.4.6 结构动力等效结果",
           "has_media": false,
           "has_math": false,
           "word_body_index": 536
@@ -8404,7 +8404,7 @@
           "id": "b0447",
           "kind": "h3",
           "style": "Normal",
-          "text": "3.4.8 计算文件版本、哈希与可复现性记录",
+          "text": "3.4.8 结构等效参数汇总",
           "has_media": false,
           "has_math": false,
           "word_body_index": 592
@@ -8413,19 +8413,10 @@
           "id": "b0448",
           "kind": "text",
           "style": "Normal",
-          "text": "为保证整机分析可复现，保存OpenFAST主文件、ElastoDyn/AeroDyn/InflowWind/ServoDyn输入、控制器参数、塔架文件、TurbSim风场及各软件版本，并记录原始输出与后处理脚本的校验值。缺少可追溯原始输入或输出的历史结果不用于新的物理验证结论。",
+          "text": "表3-8汇总Abaqus与OpenFAST之间的结构等效量。塔身质量、弯曲刚度与振型采用同一高程基准；频率及其差值按模型配置分别列示。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 593
-        },
-        {
-          "id": "b0449",
-          "kind": "text",
-          "style": "Normal",
-          "text": "文件校验值用于确认计算输入与输出的版本一致性；其作用是补充数值研究的可复现性记录，不能替代模型适用性与物理结果验证。",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 594
         },
         {
           "id": "b0450",
@@ -9225,7 +9216,7 @@
           "id": "b0505",
           "kind": "h3",
           "style": "论文二级标题",
-          "text": "3.5.2 历史分区阻尼36工况正式重算与运行质量判定条件",
+          "text": "3.5.2 分区阻尼工况与响应统计",
           "has_media": false,
           "has_math": false,
           "word_body_index": 648
@@ -9243,7 +9234,7 @@
           "id": "b0507",
           "kind": "text",
           "style": "Normal",
-          "text": "36组OpenFAST工况均计算至700 s，状态记录显示退出码为0、ROSCO加载成功、输出文件存在且未检测到NaN/Inf。阻尼参数回读与两组代表工况的48项统计指标交叉核对一致。上述检查支持筛选支路的数值运行质量；外气动力完整性及精细混塔映射仍需独立验证。",
+          "text": "36个分区阻尼工况均计算至700 s。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 650
@@ -9334,7 +9325,7 @@
           "id": "b0516",
           "kind": "text",
           "style": "Normal",
-          "text": "为保证响应统计所用通道正确，逐项核验OpenFAST二进制.outb文件的名称、单位和数据列对应关系。由于数据矩阵不包含Time列，物理通道列索引相对于names应减1。对三个风速等级的代表工况共33项通道映射检查均通过，后续统计统一采用校正后的通道数据。六随机种子的统计仅用于本研究筛选层，不构成极值概率收敛证明。",
+          "text": "各通道按输出名称和单位读取。对三个风速等级的代表工况复核了33项通道映射。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 659
@@ -9898,15 +9889,6 @@
           "word_body_index": 687
         },
         {
-          "id": "b0545",
-          "kind": "text",
-          "style": "Normal",
-          "text": "历史研究中采用Simpack Rotor Blade Generator建立柔性叶片结构模型，并对叶片模态及部分机械响应开展分析。该模型用于考察柔性叶片动力学表示，其输入载荷和运行条件与OpenFAST气动弹性工况分别记录。后续塔架载荷分析采用来源明确的OpenFAST历史输出及独立气动力接口定义。",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 688
-        },
-        {
           "id": "b0546",
           "kind": "h3",
           "style": "论文二级标题",
@@ -10026,15 +10008,6 @@
           "word_body_index": 697
         },
         {
-          "id": "b0555",
-          "kind": "text",
-          "style": "证据链",
-          "text": "Sayed等[123]在Renewable Energy 140 (2019)第307—308页（PDF第4—5页）直接以generic DTU 10 MW为对象建立SIMPACK结构模型：单片叶片采用50个two-node Timoshenko flexible beam elements，每个节点6 DOF，并由剪切中心、弹性中心、质心、几何扭角及结构/材料属性生成；作者首先以孤立叶片固有频率对照HAWC2完成结构验证，随后在2.6节才启用集成于SIMPACK的NREL AeroDyn v13。本文继承的是上述建模变量体系、RBG柔性梁思想和“先结构V&V再AeroDyn”的先后顺序；本文实际生产R5模型不冒充文献的50单元离散，而按已生成RBG源模型保留103节点、102单元/片。R3-P与R5的特征频率一致性用于证明离散变化未破坏主要低阶物理模态。公式（3-1a）为官方截面参数到梁刚度的定义性换算；公式（3-1b）仅表示气动几何量在不同展向离散之间的确定性插值原则，正式AeroDyn阶段须按R5实际节点重新建立映射账本。",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 698
-        },
-        {
           "id": "b0560",
           "kind": "h3",
           "style": "论文二级标题",
@@ -10051,15 +10024,6 @@
           "has_media": false,
           "has_math": false,
           "word_body_index": 704
-        },
-        {
-          "id": "b0562",
-          "kind": "text",
-          "style": "证据链",
-          "text": "Berroth等[124]论文页2—3（PDF第3—4页）给出Simpack整机与变桨系统的直接拓扑证据：Fig.1b中叶片为flexible body并设置Aerodyn co-simulation接口；“Wind turbine model”段明确rotor blade→blade-bearing outer ring为0 DOF，outer ring→inner ring仅保留1个转动DOF，inner ring→hub为0 DOF。本文R4三叶片装配直接继承该0/1R/0自由度逻辑以及三片叶片独立变桨的空间关系；不再采用前期FBI retained-node修补作为生产接口，也不移植Berroth的2 MW齿轮箱、齿隙、轴承摩擦或控制参数。",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 705
         },
         {
           "id": "b0567",
@@ -10109,24 +10073,6 @@
           "word_body_index": 714,
           "equation_label": "3-1d",
           "equation_latex": "\\delta_m=\\frac{\\lvert m_{\\rm HAWC2}-m_{\\rm OpenFAST}\\rvert}{m_{\\rm HAWC2}}\\times100\\%=0.039\\%"
-        },
-        {
-          "id": "b0572",
-          "kind": "text",
-          "style": "证据链",
-          "text": "柔性叶片结构模型需依据叶片几何和材料分布建立，并通过独立模态分析检验其结构特性，相关方法参见Sayed等[123]和Guma等[125]。本文对DTU官方HAWC2结构文件中51个站点的单位长度质量进行积分，得到单叶片质量41,722.411 kg；按所用OpenFAST叶片输入独立积分得到41,738.744 kg，两种来源的差异约为0.039%。质量一致性分析与RNA完整惯量校核分别进行。",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 715
-        },
-        {
-          "id": "b0575",
-          "kind": "text",
-          "style": "证据链",
-          "text": "柔性叶片建模方法依据Sayed等[123]（DTU 10 MW柔性叶片、孤立叶片模态验证及AeroDyn耦合）、Berroth等[124]（柔性叶片—变桨轴承—轮毂自由度拓扑）和Guma等[125]（SIMBEAM、重力与离心作用及气动弹性前的结构验证）。本文计算结果由Simpack模型、求解输出和模态对比数据给出；文献用于说明建模方法，本文计算用于报告本研究的验证结果。",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 718
         },
         {
           "id": "b0576",
@@ -10271,7 +10217,7 @@
           "id": "b0585",
           "kind": "h3",
           "style": "论文二级标题",
-          "text": "3.6.6 叶根六分量反力闭合验证",
+          "text": "3.6.6 叶根六分量反力的平衡条件",
           "has_media": false,
           "has_math": false,
           "word_body_index": 728
@@ -10280,7 +10226,7 @@
           "id": "b0586",
           "kind": "text",
           "style": "Normal",
-          "text": "单片叶片结构模态验证和三叶片拓扑检查不包括独立单位力或纯力矩静力试验。本文将在真实RNA的重力、旋转及气动短时计算中检查三片叶根载荷、轮毂合力与合矩，以及塔顶六分量的方向、单位和作用点。该接口平衡检查仍需在Simpack—Abaqus双向联合计算前完成。",
+          "text": "三片叶根的六分量反力须先转换至相同轴系，再按力臂移置至轮毂参考点。固定根特征值与三叶片对称性用于核查结构装配，两者均不提供运行时叶根反力的独立观测。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 729
@@ -10298,7 +10244,7 @@
           "id": "b0588",
           "kind": "h3",
           "style": "论文二级标题",
-          "text": "3.6.7 旋转叶片离心刚化验证",
+          "text": "3.6.7 旋转叶片的离心轴力",
           "has_media": false,
           "has_math": false,
           "word_body_index": 731
@@ -10331,15 +10277,6 @@
           "has_media": false,
           "has_math": false,
           "word_body_index": 734
-        },
-        {
-          "id": "b0592",
-          "kind": "text",
-          "style": "证据链",
-          "text": "Guma等[125]将重力与离心效应纳入柔性叶片结构验证，并在结构特性确认后开展气动计算。本研究保存了Simpack柔性叶片的模态和短时机械响应记录；其中使用的外部六分量载荷为既有时程输入，其物理来源与AeroDyn叶片展向分布气动力存在差别。因而叶片结构结果和风轮气动计算在本文中分别讨论。",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 735
         },
         {
           "id": "b0593",
@@ -10425,15 +10362,6 @@
           "word_body_index": 739
         },
         {
-          "id": "b0597",
-          "kind": "text",
-          "style": "证据链",
-          "text": "Sayed等[123]采用三片柔性叶片建立DTU 10 MW整机模型，Berroth等[124]给出了叶片及独立变桨接口拓扑。本文的三叶片装配呈现预期的对称模态簇；真实RNA模型在重力、8.837 r/min旋转及几何刚化下也完成特征值求解和1 s动力积分。当前模型仍有变桨阻尼力元作用于未变形标记点、转子轴承力元小角度计算超过10°的告警，须在原生AeroDyn长时计算前查明并处理。现有结果仅支持结构装配和机械短时计算，不支持气动弹性或长时运行结论。",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 740
-        },
-        {
           "id": "b0598",
           "kind": "h2",
           "style": "论文一级标题",
@@ -10443,85 +10371,9 @@
           "word_body_index": 741
         },
         {
-          "id": "b0599",
-          "kind": "h3",
-          "style": "论文二级标题",
-          "text": "3.7.1 AeroDyn气动力计算与风场输入",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 742
-        },
-        {
-          "id": "b0600",
           "kind": "text",
-          "style": "证据链",
-          "text": "AeroDyn模块边界采用OpenFAST官方[121]，Simpack风机/AeroDyn能力采用SIMULIA官方[109]，柔性叶片+AeroDyn直接依据为Sayed等[123]、Guma等[125]。现有.bts能否由Simpack 2021直接读取仍以本机实测为准。",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 743
-        },
-        {
-          "id": "b0601",
-          "kind": "h3",
-          "style": "论文二级标题",
-          "text": "3.7.2 气动节点—柔性结构节点映射",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 744
-        },
-        {
-          "id": "b0602",
-          "kind": "text",
-          "style": "证据链",
-          "text": "Guma等[125]支持气动/结构离散的对应关系。本文必须输出节点、局部弦长/扭角、坐标轴与载荷映射账本，并以合力/合矩闭合验证映射，不能以“求解器成功运行”替代载荷守恒。",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 745
-        },
-        {
-          "id": "b0603",
-          "kind": "h3",
-          "style": "论文二级标题",
-          "text": "3.7.3 叶片变形—气动力反馈机制",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 746
-        },
-        {
-          "id": "b0604",
-          "kind": "text",
-          "style": "证据链",
-          "text": "柔性叶片改变瞬时姿态、局部入流和气动力的气动弹性机理由Sayed等[123]、Guma等[125]直接支持；本文只采用该机理，不复制其风速、CFD网格或数值结果。",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 747
-        },
-        {
-          "id": "b0605",
-          "kind": "h3",
-          "style": "论文二级标题",
-          "text": "3.7.4 叶片气动弹性计算的模型与接口要求",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 748
-        },
-        {
-          "id": "b0606",
-          "kind": "text",
-          "style": "证据链",
-          "text": "采用同一气动定义与工况比较推力、转矩、功率、叶根载荷及主要频率；一对一气动弹性验证思路见Brown等[28]，模型保真度比较见Papi等[112]。接口、坐标和风输入未统一前不比较百分比。",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 749
-        },
-        {
-          "id": "b0607",
-          "kind": "text",
-          "style": "Normal",
-          "text": "柔性叶片的气动弹性计算包含气动力与结构变形之间的相互作用。气动模块由局部来流和叶片姿态确定截面气动力，结构模块据此计算运动与变形；更新后的截面位置和速度进一步影响气动求解。AeroDyn与多体系统之间的这一耦合关系用于说明分布气动力和结构自由度的交换原理。",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 750
+          "id": "v16-interface",
+          "text": "气动弹性计算中，结构位移和转动改变叶素的瞬时来流与攻角，截面气动力经坐标变换传回结构网格[123,125]。比较两类网格上的载荷时，合力和合矩应换算至同一参考点。第四至六章使用预先计算的风载时程，塔架在地震下的运动不反馈至该时程。"
         },
         {
           "id": "b0608",
@@ -12454,7 +12306,7 @@
         {
           "id": "deg26-26",
           "kind": "text",
-          "text": "在两道接缝仍闭合的3.5 s，最低缝和61.88 m缝的压力一阶谐波幅值分别为2.278和2.273 MPa，环向平均压力则为4.783和3.734 MPa。中部缝具有更小的初始压紧余量。96个周向单元的局部试件中，中部缝低预压剩余接触面积为50.00%，提高中心预压力后为100%。其最大开口约0.475 mm，低于整塔的0.852 mm，试件的面积吻合不能同时证明开口吻合。Tan等[86]以压弯扭接缝试件的受压区分析截面传力。为区分受压范围与局部变形，本文在相同高程和时刻分别报告接触面积、峰值压力与最大开口（表6-1、表6-2及图6-3）。",
+          "text": "在两道接缝仍闭合的3.5 s，最低缝和61.88 m缝的压力一阶谐波幅值分别为2.278和2.273 MPa，环向平均压力则为4.783和3.734 MPa。中部缝具有更小的初始压紧余量。96个周向单元的局部试件中，中部缝低预压剩余接触面积为50.00%，提高中心预压力后为100%。其最大开口约0.475 mm，低于整塔的0.852 mm，试件的面积吻合不能同时证明开口吻合。Tan等[86]以压弯扭接缝试件的受压区分析截面传力。为区分受压范围与局部变形，本文在相同高程和时刻分别报告接触面积、峰值压力与最大开口（表6-1、表6-2及图6-3）。Ren等[88]的压弯试件在循环加载中逐筋监测预应力变化（图18）。本文试件的附加中心压力为给定量，评价范围仅含规定截面需求下的局部响应。",
           "style": "Normal",
           "has_media": false,
           "has_math": false
@@ -12768,6 +12620,18 @@
           "text": "保持同期轴力、双向弯矩、材料、接触关系及各向单元尺寸一致，将接缝至两端边界的距离依次取0.91、1.82和2.73 m，轴向单元层数分别为4、8和12。最大开口由0.475 mm依次增至0.942和1.375 mm，整塔对应值为0.852 mm。表6-4分别列示接触面积、开口和压力，以检验端部截断位置对不同观测量的影响。延长试件后开口继续增长。尽管中间长度的计算值接近整塔结果，单一工况下的接近不足以确定通用截断长度。试件保留平截面端部约束及弹性本构。"
         },
         {
+          "kind": "figure",
+          "id": "v16-comparison",
+          "figure_asset": "./thesis-figures/整塔与截面试件同期比较.png",
+          "figure_caption_match": "图6-5　两种截断长度下截面试件与整塔在同期截面需求下的响应比较",
+          "text": "图6-5　两种截断长度下截面试件与整塔在同期截面需求下的响应比较"
+        },
+        {
+          "kind": "text",
+          "id": "v16-cross",
+          "text": "图6-5取3.64、58.24、61.88及109.20 m四道接缝，分别比较纯风步4.5与5.0 s的截面状态。每个试件施加从同期整塔法向压力分布积分所得的轴力和双向弯矩，四个高度、两个时刻等权。半段长度从0.91 m增至1.82 m后，剩余面积比例的平均绝对误差由2.12变为2.75个百分点，最大开口的平均绝对误差由0.154变为0.057 mm，峰值压力的平均绝对误差由0.39变为0.45 MPa。图中虚线表示试件与整塔预测相等。上述八组截面状态共享一条风时程；压力积分提供了试件输入，因此本比较评价由截面合力恢复局部响应的误差。"
+        },
+        {
           "id": "v12-joint-counts",
           "kind": "figure",
           "text": "图6-4　两种冲击事件算法下接缝累计首次越限数随时间的变化",
@@ -12829,7 +12693,7 @@
           "id": "b0797",
           "kind": "text",
           "style": "Normal",
-          "text": "（1）在同塔同输入的模态子空间内，分离钢绞线面积与质量更新、张力刚度更新的响应贡献。基准设定中两项更新对绝对加速度包络的影响方向相反，合并更新使位移包络降低7.07%、加速度包络上升1.72%。改变阻尼后，加速度差降至−0.36%，所检位移改善不能替代加速度验算。以基准设定冻结候选名单，在共享风、震输入的12套留出参数、14个组合中，绝对加速度最大低估13.35%。该幅度表征同一记录集内的参数外推误差。",
+          "text": "（1）在同塔同输入的模态子空间内，分离钢绞线面积与质量更新、张力刚度更新的响应贡献。基准设定中两项更新对绝对加速度包络的影响方向相反，合并更新使位移包络降低7.07%、加速度包络上升1.72%。改变阻尼后，加速度差降至−0.36%，所检位移改善不能替代加速度验算。另在低预压模型中，以训练集冻结四工况候选名单，在共享风、震输入的12套留出参数、14个组合中，绝对加速度最大低估13.35%。该幅度表征同一记录集内的参数外推误差。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 942
@@ -12845,7 +12709,7 @@
         {
           "id": "ed10-claim3",
           "kind": "text",
-          "text": "（3）将干缝非负压力的合力位置条件用于线性风震内力回代检验。61.88 m接缝在14个联合输入的受检时刻，压力合力偏心距与截面外半径之比为1.95～2.45。该结果定位了单靠干缝法向压力无法平衡回代内力的截面和时刻，为详细模型中核对筋束分担与接触压力提供了具体工况。这里检验的是既定内力分配下的静力必要条件。判定干缝损伤仍需同期接触压力、开口和钢绞线轴力。在61.88 m截面的短程纯风对照中，截面需求保持不变，接缝至端部约束的距离从0.91 m增至2.73 m，最大开口从0.475 mm增至1.375 mm，剩余接触面积比例仅从50.00%变为47.44%。即使截面合力一致，局部开口估计仍对端部边界位置敏感。",
+          "text": "（3）量化了截面合力传递至干接缝试件时，端部截断对局部预测的影响。固定61.88 m缝在5.0 s的轴力和双向弯矩，半段长度由0.91 m增至2.73 m，剩余接触面积由50.00%变为47.44%，最大开口由0.475 mm增至1.375 mm，分别低于和高于整塔值0.852 mm。四道缝、两个时刻的同期对照见图6-5。该结果说明以面积吻合选定试件长度可能掩盖开口误差。截面压力合力的位置条件用于筛除不容许的内力分配。",
           "style": "Normal",
           "has_media": false,
           "has_math": false
@@ -12863,7 +12727,7 @@
           "id": "b0799",
           "kind": "text",
           "style": "Normal",
-          "text": "设计预压支路的完整非线性联合响应尚待验证。钢绞线更新采用原有模态子空间，未同步更新混凝土构形与接触刚度；两条风时程、七组地震和阻尼假设限定了结果的外推范围。独立风种子及地震、设计预压平衡后的模态和接缝时程，是验证控制输入和中部脱开规律的必要对照。",
+          "text": "设计预压支路的完整非线性联合响应尚待验证。钢绞线更新采用原有模态子空间，未同步更新混凝土构形与接触刚度；两条风时程、七组地震和阻尼假设限定了结果的外推范围。独立风种子及地震、设计预压平衡后的模态和接缝时程，是验证控制输入和中部脱开规律的必要对照。局部试件在同一条纯风时程上的截面对照用于识别传递误差。设计预压改变后的接缝开口及控制记录须由更新后整塔的同期结果确定。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 944
@@ -14155,7 +14019,7 @@
     }
   ],
   "online_revision": {
-    "version": "V15",
+    "version": "V16",
     "date": "2026-12-03",
     "scope": "23 deterministic reduced-order cases; detailed design-prestress full time histories pending",
     "source_gate": "74fb3aee9dfef058b972a3f0e03aa571319c2fe2",

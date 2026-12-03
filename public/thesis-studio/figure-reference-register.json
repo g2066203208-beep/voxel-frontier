@@ -1,10 +1,10 @@
 {
-  "version": "V12",
+  "version": "V16",
   "scope": "登记在线正文中明确标记的图件（包括旧版figure块及新图题）；无显式图件标记的历史文本需另核查。ARCHIVED只表示仓库有对应拼图，未代表网页实际显示验收。 R51补录三张此前漏登记的RNA图，保留两张历史图（原登记块ID对应旧图）待核；METHOD_ONLY不计同类完成。",
   "rule": "每幅正文图必须具有独立同类型文献真实原图对照拼图及来源，未通过不定稿；不强行匹配不同物理量。原创图如无完全对应图，注明最接近的参考、差异及理由，经审阅后决定。",
   "counts": {
     "ARCHIVED": 13,
-    "UNREVIEWED": 45
+    "UNREVIEWED": 46
   },
   "figures": [
     {
@@ -602,6 +602,15 @@
       "status": "UNREVIEWED",
       "quality": "PROJECT_DATA_OR_METHOD_DIAGRAM",
       "note": "两套原生作业。每道缝以保存帧首次越限时间计一次，独立终止于各作业最后保存帧。"
+    },
+    {
+      "id": "v16-comparison",
+      "chapter": "06",
+      "asset": "./thesis-figures/整塔与截面试件同期比较.png",
+      "caption": "图6-5　两种截断长度下截面试件与整塔在同期截面需求下的响应比较",
+      "status": "UNREVIEWED",
+      "quality": "PROJECT_DATA_OR_METHOD_DIAGRAM",
+      "note": "四道缝两个时刻的配对模型数据，原始值及误差见V16研究目录。"
     }
   ],
   "quality_counts": {
@@ -611,7 +620,7 @@
     "R53_RAW_RECOMPUTED_VISUAL_INSPECTED": 8,
     "SOURCE_PAGE_COMPARED": 11,
     "R24_SOURCE_REDRAW_UNRENDERED": 2,
-    "PROJECT_DATA_OR_METHOD_DIAGRAM": 9,
+    "PROJECT_DATA_OR_METHOD_DIAGRAM": 10,
     "R51_RENDERED_SOURCE_COMPARISON": 4,
     "MISSING_EXPLICIT_ASSET": 2,
     "R43_SOURCE_REDRAW_RENDERED_VISUAL_REVIEW_PENDING": 4,
