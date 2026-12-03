@@ -66,7 +66,7 @@
           "id": "b0139",
           "kind": "text",
           "style": "Normal",
-          "text": "以158 m预应力分节混合塔架为对象，研究提高钢绞线有效预压力和截面积后，塔顶位移、绝对加速度及筋束应力增量的变化。采用同一组塔架模态，分别更新筋束质量、材料刚度与张力几何刚度，在2条风时程、7组双水平地震动及其14个组合下进行时程分析。在1%模态阻尼、起震时刻30 s的联合输入下，设计配置使塔顶位移包络降低7.07%，钢绞线最大拉应力增量降低7.49%，塔顶绝对加速度包络增加1.72%。在低预压整塔纯风算例中，最低接缝首次损失1%接触面积时，61.88 m接缝的面积损失已达约38%。在5 s同期截面内力下，该处局部模型的剩余接触面积为初始面积的50.00%，整塔结果为50.55%。同一截面的试件半长由0.91 m增至2.73 m，最大开口由0.475 mm增至1.375 mm，跨过整塔值0.852 mm。面积接近不足以验证最大开口。在相同有效预压力的三种配置中，以最少筋材、最小化最坏加速度、最小化相对同期最优配置的最大损失为目标，分别选出八、十和九股。",
+          "text": "以158 m预应力分节混合塔架为对象，研究提高钢绞线有效预压力和截面积后，塔顶位移、绝对加速度及筋束应力增量的变化。采用同一组塔架模态，分别更新筋束质量、材料刚度与张力几何刚度，在2条风时程、7组双水平地震动及其14个组合下进行时程分析。在1%模态阻尼、起震时刻30 s的联合输入下，设计配置使塔顶位移包络降低7.07%，钢绞线最大拉应力增量降低7.49%，塔顶绝对加速度包络增加1.72%。在低预压整塔纯风算例中，最低接缝首次损失1%接触面积时，61.88 m接缝的面积损失已达约38%。在5 s同期截面内力下，该处局部模型的剩余接触面积为初始面积的50.00%，整塔结果为50.55%。同一截面的试件半长由0.91 m增至2.73 m，最大开口由0.475 mm增至1.375 mm，跨过整塔值0.852 mm。面积接近不足以验证最大开口。在相同有效预压力的三种配置中，以最少筋材、最小化最坏加速度、最小化相对同期最优配置的最大损失为目标，分别选出八、十和九股。在2%阻尼的四个附加台站中，合并包络以九股的最大相对损失最低，三个台站单独计算则以十股最低。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 139
@@ -93,7 +93,7 @@
           "id": "b0142",
           "kind": "text",
           "style": "Normal",
-          "text": "The influence of tendon area and effective prestress on the response of a 158 m segmental hybrid tower was evaluated in a common modal basis. Tendon mass, material stiffness and geometric stiffness were updated separately. The input set comprised two wind histories, seven pairs of horizontal ground motions and fourteen combined cases. At 1% modal damping and an earthquake onset of 30 s, the design configuration reduced the combined-case envelopes of tower-top displacement and incremental tendon tensile stress by 7.07% and 7.49%, respectively, while increasing the absolute acceleration envelope by 1.72%. In a short wind-only analysis of the lower-prestress tower, the joint at 61.88 m had lost approximately 38% of its contact area when the lowest joint first lost 1%. Under concurrent section forces at 5 s, the local model retained 50.00% of its initial contact area at 61.88 m, compared with 50.55% in the tower model. At that section, increasing the specimen half-length from 0.91 to 2.73 m increased the maximum opening from 0.475 to 1.375 mm, spanning the tower prediction of 0.852 mm. Agreement in contact area therefore did not establish accuracy in maximum opening. For three configurations with equal effective prestress, minimizing tendon mass, the worst acceleration, and the largest relative penalty against the best design at each onset selected eight, ten, and nine strands per tendon, respectively.",
+          "text": "The influence of tendon area and effective prestress on the response of a 158 m segmental hybrid tower was evaluated in a common modal basis. Tendon mass, material stiffness and geometric stiffness were updated separately. The input set comprised two wind histories, seven pairs of horizontal ground motions and fourteen combined cases. At 1% modal damping and an earthquake onset of 30 s, the design configuration reduced the combined-case envelopes of tower-top displacement and incremental tendon tensile stress by 7.07% and 7.49%, respectively, while increasing the absolute acceleration envelope by 1.72%. In a short wind-only analysis of the lower-prestress tower, the joint at 61.88 m had lost approximately 38% of its contact area when the lowest joint first lost 1%. Under concurrent section forces at 5 s, the local model retained 50.00% of its initial contact area at 61.88 m, compared with 50.55% in the tower model. At that section, increasing the specimen half-length from 0.91 to 2.73 m increased the maximum opening from 0.475 to 1.375 mm, spanning the tower prediction of 0.852 mm. Agreement in contact area therefore did not establish accuracy in maximum opening. For three configurations with equal effective prestress, minimizing tendon mass, the worst acceleration, and the largest relative penalty against the best design at each onset selected eight, ten, and nine strands per tendon, respectively. At 2% modal damping, nine strands minimized the maximum relative penalty for the envelope of the four additional stations, whereas separate evaluation selected ten strands at three stations.",
           "has_media": false,
           "has_math": false,
           "word_body_index": 142
@@ -899,7 +899,7 @@
           "id": "b0175",
           "kind": "text",
           "style": "Normal",
-          "text": "上述研究分别提供了整体动力计算、局部接缝试验和多约束设计的方法。本文关注同一塔架中的两个具体问题。首先，在相同输入下增加筋束面积与有效预压力，各项需求是否由同一记录控制，位移的变化能否指示加速度的变化？其次，最低接缝开始脱开时，中部接缝已损失多少接触面积？前者采用成对风震时程比较，后者通过逐缝接触面积历程与同期截面内力检验。何泽瑜[1]已按地震记录分别对照塔顶位移与加速度（图5-7、图5-8）。本文将比较对象限定为同一输入集，进一步计算参数改变时冻结候选名单对响应包络的低估，并报告前两名的相对间距。",
+          "text": "上述研究分别提供了整体动力计算、局部接缝试验和多约束设计的方法。本文关注同一塔架中的两个具体问题。首先，在相同输入下增加筋束面积与有效预压力，各项需求是否由同一记录控制，位移的变化能否指示加速度的变化？其次，最低接缝开始脱开时，中部接缝已损失多少接触面积？前者采用成对风震时程比较，后者通过逐缝接触面积历程与同期截面内力检验。何泽瑜[1]已按地震记录分别对照塔顶位移与加速度（图5-7、图5-8）。本文将比较对象限定为同一输入集，进一步计算参数改变时冻结候选名单对响应包络的低估，并报告前两名的相对间距。对于同一有效预压力下的可行筋束，材料用量、绝对加速度峰值和相对同期最优方案的损失分别指向哪一配置？选型结果对阻尼取值与地震动分组的敏感程度如何？",
           "has_media": false,
           "has_math": false,
           "word_body_index": 175
@@ -917,7 +917,7 @@
           "id": "b0177",
           "kind": "text",
           "style": "Normal",
-          "text": "本文以DTU 10 MW参考机组与158 m分节混塔的研究组合为对象，通过成对时程计算考察预应力配置对位移、加速度和钢绞线拉应力增量的影响；进一步通过全塔接触输出和局部实体试件，检验从整体响应向接缝验算传递需求的适用范围。对61.88 m接缝，固定同一时刻的截面需求和单元尺寸，改变接缝至试件边界的距离，以区分接触面积与开口幅值对截断位置的敏感性。",
+          "text": "本文以DTU 10 MW参考机组与158 m分节混塔的研究组合为对象，通过成对时程计算考察预应力配置对位移、加速度和钢绞线拉应力增量的影响；进一步通过全塔接触输出和局部实体试件，检验从整体响应向接缝验算传递需求的适用范围。对61.88 m接缝，固定同一时刻的截面需求和单元尺寸，改变接缝至试件边界的距离，以区分接触面积与开口幅值对截断位置的敏感性。对八、九、十股配置，分别按逐台站与跨记录包络计算最大相对损失，并在三个模态阻尼比下检验选型次序。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 177
@@ -12386,6 +12386,88 @@
           "id": "v18-why",
           "kind": "text",
           "text": "为辨认加速度排序反向的来源，在控制峰值时刻将水平加速度平方分解为风响应平方、震响应平方以及风震响应点积的两倍。30 s和60 s起震时，八股与十股均由1ETM_EQ04控制，且两配置各自达到峰值的时刻分别重合于69.085 s和93.030 s。以十股减八股，30 s起震时三项变化依次为−0.03998、+0.00196和+0.00754 m²/s⁴，合计−0.03048 m²/s⁴；60 s起震时依次为+0.02391、−0.00048和+0.01665 m²/s⁴，合计+0.04007 m²/s⁴。此处风响应平方项变号，交叉项在两个时刻均为正；交叉项变号并非这两个工况排序反向的原因。"
+        },
+        {
+          "kind": "caption",
+          "id": "v19-caption",
+          "text": "表5-8　模态阻尼与地震动分组对筋束选型的影响（每组121个起震时刻）"
+        },
+        {
+          "kind": "table",
+          "id": "v19-design-table",
+          "rows": [
+            [
+              "模态阻尼比",
+              "地震记录组",
+              "八股损失/%",
+              "九股损失/%",
+              "十股损失/%",
+              "最小峰值股数"
+            ],
+            [
+              "0.5%",
+              "基准组",
+              "4.180",
+              "2.169",
+              "4.396",
+              "10"
+            ],
+            [
+              "0.5%",
+              "附加组",
+              "1.377",
+              "0.724",
+              "1.288",
+              "10"
+            ],
+            [
+              "1%",
+              "基准组",
+              "2.471",
+              "1.491",
+              "2.980",
+              "10"
+            ],
+            [
+              "1%",
+              "附加组",
+              "0.929",
+              "0.473",
+              "0.769",
+              "10"
+            ],
+            [
+              "2%",
+              "基准组",
+              "1.393",
+              "0.911",
+              "1.847",
+              "10"
+            ],
+            [
+              "2%",
+              "附加组",
+              "0.382",
+              "0.342",
+              "0.669",
+              "8"
+            ]
+          ]
+        },
+        {
+          "kind": "text",
+          "id": "v19-scope",
+          "text": "表5-8中，每个时刻先对各记录的峰值取包络，再以该时刻三种配置中的最小包络为参照；表列损失为各时刻相对差值的最大值。固定有效预压力和两条风时程，各组均以九股的最大相对损失最低。按绝对加速度峰值选型时，基准组在三个阻尼比下均取十股；附加组在2%阻尼下则取八股，八、九、十股的峰值分别为4.2662、4.2698、4.2728 m/s²。"
+        },
+        {
+          "kind": "text",
+          "id": "v19-record",
+          "text": "2%阻尼下，将四个附加台站分开计算，COR1、T1215与ZOVE分别以十股的最大相对损失最低，仅DSLC以九股最低。四站合并时，振幅未经调节的DSLC记录控制包络。逐站结果中出现的最优配置差异，表明跨站取包络后所得配置受记录振幅和分组影响。"
+        },
+        {
+          "kind": "text",
+          "id": "v19-check",
+          "text": "2%阻尼附加组采用半步长平均加速度Newmark法复核，八、九、十股的最大相对损失分别为0.382%、0.338%和0.670%，按损失取9股，按绝对峰值取8股。在此组的60个半秒复核点，八股与九股的最大相对损失为0.322%和0.330%，排序反转；半步长复核也选出八股。两种积分采用同一组模态与输入，复核范围限于离散时间积分。"
         }
       ]
     },
@@ -12847,6 +12929,14 @@
           "word_body_index": 940
         },
         {
+          "id": "ed10-claim2",
+          "kind": "text",
+          "text": "以各接缝相对初始接触面积首次减少1%的保存帧为比较基准，量化最低缝对中部脱开的指示滞后。低预压整塔在同一短段纯风输入下，两个冲击事件算法作业中，61.88 m缝均先于最低缝越限，按保存帧计的时间差分别为0.617 s和0.625 s。该工况中仅监测底缝会漏掉中部脱开的起始过程。",
+          "style": "Normal",
+          "has_media": false,
+          "has_math": false
+        },
+        {
           "id": "b0796",
           "kind": "h2",
           "style": "论文一级标题",
@@ -12859,23 +12949,15 @@
           "id": "b0797",
           "kind": "text",
           "style": "Normal",
-          "text": "（1）针对同一有效预压力下的筋束配置，定量区分了用钢量、最坏加速度与时序适应性三种目标对设计选择的影响。在八、九、十股三个可达设计中，最少用钢量对应八股；在15～75 s的121个起震时刻中，七条记录的最坏加速度最小值对应十股。以各时刻的同期最优设计为参照，最大相对损失最小的配置为九股，在半秒复核集和四条附加记录集中的最大相对损失分别为1.49%和0.47%。该结论限于所检输入、离散配置及30阶塔架模型。",
+          "text": "（1）在总有效预压力固定的分节混塔上，比较了地震到达时刻未知时筋束选型对设计目标及记录分组的依赖性。八、九、十股配置中，八股用钢量最少。七条基准记录在0.5%、1%和2%阻尼下均以十股的最坏塔顶加速度最低，以九股相对于同期最优方案的最大损失最低。更换四条台站记录后，在2%阻尼下，绝对峰值最优配置转为八股；四站包络的最大相对损失仍以九股最低，但其中三个台站单独验算时以十股最低。该差异界定了从记录包络推及单站设计的适用范围（图5-3、表5-7和表5-8）。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 942
         },
         {
-          "id": "ed10-claim2",
-          "kind": "text",
-          "text": "（2）以各接缝相对初始接触面积首次减少1%的保存帧为比较基准，量化最低缝对中部脱开的指示滞后。低预压整塔在同一短段纯风输入下，两个冲击事件算法作业中，61.88 m缝均先于最低缝越限，按保存帧计的时间差分别为0.617 s和0.625 s。该工况中仅监测底缝会漏掉中部脱开的起始过程。",
-          "style": "Normal",
-          "has_media": false,
-          "has_math": false
-        },
-        {
           "id": "ed10-claim3",
           "kind": "text",
-          "text": "（3）量化了截面合力传递至干接缝试件时，端部截断对局部预测的影响。固定61.88 m缝在5.0 s的轴力和双向弯矩，半段长度由0.91 m增至2.73 m，剩余接触面积由50.00%变为47.44%，最大开口由0.475 mm增至1.375 mm，分别低于和高于整塔值0.852 mm。四道缝、两个时刻的同期对照见图6-5。该结果说明以面积吻合选定试件长度可能掩盖开口误差。截面压力合力的位置条件用于筛除不容许的内力分配。",
+          "text": "（2）量化了截面合力传递至干接缝试件时，端部截断对局部预测的影响。固定61.88 m缝在5.0 s的轴力和双向弯矩，半段长度由0.91 m增至2.73 m，剩余接触面积由50.00%变为47.44%，最大开口由0.475 mm增至1.375 mm，分别低于和高于整塔值0.852 mm。四道缝、两个时刻的同期对照见图6-5。该结果说明以面积吻合选定试件长度可能掩盖开口误差。截面压力合力的位置条件用于筛除不容许的内力分配。",
           "style": "Normal",
           "has_media": false,
           "has_math": false
@@ -14190,7 +14272,7 @@
     }
   ],
   "online_revision": {
-    "version": "V18",
+    "version": "V19",
     "date": "2026-12-03",
     "scope": "23 deterministic reduced-order cases; detailed design-prestress full time histories pending",
     "source_gate": "74fb3aee9dfef058b972a3f0e03aa571319c2fe2",
