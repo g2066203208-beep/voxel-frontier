@@ -1522,30 +1522,30 @@
           "id": "r16-cdp-eq-t",
           "kind": "text",
           "style": "Normal",
-          "text": "（2.2-1）",
+          "text": "（2-4）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "2.2-1",
+          "equation_label": "2-4",
           "equation_latex": "\\sigma_t=f_t\\begin{cases}x(1.2-0.2x^5),&0\\le x\\le1\\\\\\frac{x}{\\alpha_t(x-1)^{1.7}+x},&x>1\\end{cases}"
         },
         {
           "id": "r16-cdp-eq-c",
           "kind": "text",
           "style": "Normal",
-          "text": "（2.2-2）",
+          "text": "（2-5）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "2.2-2",
+          "equation_label": "2-5",
           "equation_latex": "\\sigma_c=f_c\\begin{cases}\\frac{nx}{n-1+x^n},&0\\le x\\le1\\\\\\frac{x}{\\alpha_c(x-1)^2+x},&x>1\\end{cases}"
         },
         {
           "id": "r16-cdp-eq-n",
           "kind": "text",
           "style": "Normal",
-          "text": "（2.2-3）",
+          "text": "（2-6）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "2.2-3",
+          "equation_label": "2-6",
           "equation_latex": "n=\\frac{1}{1-f_c/(E_0\\varepsilon_{p,c})}"
         },
         {
@@ -2226,60 +2226,60 @@
           "id": "r32-eq-2.3-1",
           "kind": "text",
           "style": "Normal",
-          "text": "（2.3-1）",
+          "text": "（2-7）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "2.3-1",
+          "equation_label": "2-7",
           "equation_latex": "V_{R,1}=\\frac{1.75f_tbh_0}{\\lambda+1}+f_{yv}\\frac{A_{sv}}{s}h_0+0.07\\min(N,0.3f_cA)"
         },
         {
           "id": "r32-eq-2.3-2",
           "kind": "text",
           "style": "Normal",
-          "text": "（2.3-2）",
+          "text": "（2-8）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "2.3-2",
+          "equation_label": "2-8",
           "equation_latex": "\\lambda=\\frac{M}{Vh_0}"
         },
         {
           "id": "r32-eq-2.3-3",
           "kind": "text",
           "style": "Normal",
-          "text": "（2.3-3）",
+          "text": "（2-9）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "2.3-3",
+          "equation_label": "2-9",
           "equation_latex": "V_{R,2}=(1.5-\\beta_t)\\left(\\frac{1.75f_tbh_0}{\\lambda+1}+0.05N_{p0}\\right)+f_{yv}\\frac{A_{sv}}s h_0"
         },
         {
           "id": "r32-eq-2.3-4",
           "kind": "text",
           "style": "Normal",
-          "text": "（2.3-4）",
+          "text": "（2-10）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "2.3-4",
+          "equation_label": "2-10",
           "equation_latex": "\\beta_t=\\min\\left(1,\\max\\left(0.5,\\frac{1.5}{1+0.2(\\lambda+1)VW_t/(Tbh_0)}\\right)\\right)"
         },
         {
           "id": "r32-eq-2.3-5",
           "kind": "text",
           "style": "Normal",
-          "text": "（2.3-5）",
+          "text": "（2-11）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "2.3-5",
+          "equation_label": "2-11",
           "equation_latex": "T_R=\\beta_t\\left(0.35f_t+0.05\\frac{N_{p0}}{A_0}\\right)W_t+1.2\\sqrt{\\zeta}f_{yv}\\frac{A_{st1}A_{cor}}s"
         },
         {
           "id": "r32-eq-2.3-6",
           "kind": "text",
           "style": "Normal",
-          "text": "（2.3-6）",
+          "text": "（2-12）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "2.3-6",
+          "equation_label": "2-12",
           "equation_latex": "\\zeta=\\frac{f_yA_{stl}s}{f_{yv}A_{st1}u_{cor}}"
         },
         {
@@ -2616,10 +2616,10 @@
           "id": "r34-eq-1",
           "kind": "text",
           "style": "Normal",
-          "text": "（2.3-7）",
+          "text": "（2-13）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "2.3-7",
+          "equation_label": "2-13",
           "equation_latex": "q_V=\\frac{V}{\\pi R},\\quad q_T=\\frac{|T|}{2\\pi R^2}"
         },
         {
@@ -2634,10 +2634,10 @@
           "id": "r34-eq-2",
           "kind": "text",
           "style": "Normal",
-          "text": "（2.3-8）",
+          "text": "（2-14）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "2.3-8",
+          "equation_label": "2-14",
           "equation_latex": "s_{\\max}=\\frac{2 A_h f_{yv}}{q_u}"
         },
         {
@@ -3845,11 +3845,11 @@
           "id": "b0214",
           "kind": "text",
           "style": "Normal",
-          "text": "（2-4）",
+          "text": "（2-15）",
           "has_media": false,
           "has_math": true,
           "word_body_index": 223,
-          "equation_label": "2-4",
+          "equation_label": "2-15",
           "equation_latex": "U_{\\rm top}=(4.0\\,\\mathrm m)t_{\\rm step}=(4.0\\,\\mathrm m)(0.2252814472)=0.9011257888\\,\\mathrm m"
         },
         {
@@ -4225,11 +4225,11 @@
           "id": "b0248",
           "kind": "text",
           "style": "Normal",
-          "text": "（2-7）",
+          "text": "（2-16）",
           "has_media": false,
           "has_math": true,
           "word_body_index": 261,
-          "equation_label": "2-7",
+          "equation_label": "2-16",
           "equation_latex": "(\\mathbf K-\\omega_j^2\\mathbf M)\\boldsymbol\\phi_j=\\mathbf0,\\qquad f_j=\\omega_j/(2\\pi)"
         },
         {
@@ -4263,11 +4263,11 @@
           "id": "b0254",
           "kind": "text",
           "style": "Normal",
-          "text": "（2-8）",
+          "text": "（2-17）",
           "has_media": false,
           "has_math": true,
           "word_body_index": 265,
-          "equation_label": "2-8",
+          "equation_label": "2-17",
           "equation_latex": "I_c(x)=\\frac{\\pi}{64}\\left[D_o^4(x)-D_i^4(x)\\right]"
         },
         {
@@ -4283,11 +4283,11 @@
           "id": "b0256",
           "kind": "text",
           "style": "Normal",
-          "text": "（2-9）",
+          "text": "（2-18）",
           "has_media": false,
           "has_math": true,
           "word_body_index": 267,
-          "equation_label": "2-9",
+          "equation_label": "2-18",
           "equation_latex": "I_{\\rm rb}(x)=\\sum_k A_{s,k}d_k^2"
         },
         {
@@ -4303,11 +4303,11 @@
           "id": "b0258",
           "kind": "text",
           "style": "Normal",
-          "text": "（2-10）",
+          "text": "（2-19）",
           "has_media": false,
           "has_math": true,
           "word_body_index": 269,
-          "equation_label": "2-10",
+          "equation_label": "2-19",
           "equation_latex": "K_{\\rm eff}(x)=E_c(x)I_c(x)+\\sum_k E_s A_{s,k}d_k^2,\\quad 0\\le x\\le112\\,\\mathrm m"
         },
         {
@@ -4381,11 +4381,11 @@
           "id": "b0264",
           "kind": "text",
           "style": "Normal",
-          "text": "（2-11）",
+          "text": "（2-20）",
           "has_media": false,
           "has_math": true,
           "word_body_index": 275,
-          "equation_label": "2-11",
+          "equation_label": "2-20",
           "equation_latex": "\\mathcal L_j(x)=\\frac{\\mathrm d^2}{\\mathrm dx^2}\\left(K(x)\\frac{\\mathrm d^2 y_j}{\\mathrm dx^2}\\right)"
         },
         {
@@ -4401,11 +4401,11 @@
           "id": "b0266",
           "kind": "text",
           "style": "Normal",
-          "text": "（2-12）",
+          "text": "（2-21）",
           "has_media": false,
           "has_math": true,
           "word_body_index": 277,
-          "equation_label": "2-12",
+          "equation_label": "2-21",
           "equation_latex": "\\xi_{e,j}=\\frac{\\xi_c\\int_0^{112}\\mathcal L_j y_j\\,\\mathrm dx+\\xi_s\\int_{112}^{158}\\mathcal L_j y_j\\,\\mathrm dx}{\\int_0^{158}\\mathcal L_j y_j\\,\\mathrm dx}"
         },
         {
@@ -4421,11 +4421,11 @@
           "id": "b0268",
           "kind": "text",
           "style": "Normal",
-          "text": "（2-13）",
+          "text": "（2-22）",
           "has_media": false,
           "has_math": true,
           "word_body_index": 279,
-          "equation_label": "2-13",
+          "equation_label": "2-22",
           "equation_latex": "D_{r,j}=\\int_{\\Omega_r}K(x)(y_j'')^2\\,\\mathrm dx+\\left[y_j V_j-y_j'M_j\\right]_{\\partial\\Omega_r}"
         },
         {
@@ -4441,11 +4441,11 @@
           "id": "b0270",
           "kind": "text",
           "style": "Normal",
-          "text": "（2-14）",
+          "text": "（2-23）",
           "has_media": false,
           "has_math": true,
           "word_body_index": 281,
-          "equation_label": "2-14",
+          "equation_label": "2-23",
           "equation_latex": "D_{{\\rm RNA},j}=\\omega_j^2\\mathbf q_j^{\\mathsf T}\\mathbf M_{2,j}\\mathbf q_j"
         },
         {
@@ -4535,11 +4535,11 @@
           "id": "b0276",
           "kind": "text",
           "style": "Normal",
-          "text": "（2-15）",
+          "text": "（2-24）",
           "has_media": false,
           "has_math": true,
           "word_body_index": 287,
-          "equation_label": "2-15",
+          "equation_label": "2-24",
           "equation_latex": "\\xi_{\\rm SS1}=\\frac{0.05(2.838524\\times10^7)+0.02(3.942571\\times10^6)}{3.232781\\times10^7}"
         },
         {
@@ -4573,11 +4573,11 @@
           "id": "b0280",
           "kind": "text",
           "style": "Normal",
-          "text": "（2-16）",
+          "text": "（2-25）",
           "has_media": false,
           "has_math": true,
           "word_body_index": 291,
-          "equation_label": "2-16",
+          "equation_label": "2-25",
           "equation_latex": "\\mathbf C=\\alpha_R\\mathbf M+\\beta_R\\mathbf K"
         },
         {
@@ -4593,11 +4593,11 @@
           "id": "b0282",
           "kind": "text",
           "style": "Normal",
-          "text": "（2-17）",
+          "text": "（2-26）",
           "has_media": false,
           "has_math": true,
           "word_body_index": 293,
-          "equation_label": "2-17",
+          "equation_label": "2-26",
           "equation_latex": "\\xi_j=\\frac{\\alpha_R}{2\\omega_j}+\\frac{\\beta_R\\omega_j}{2}"
         },
         {
@@ -4622,18 +4622,18 @@
           "id": "b0285",
           "kind": "text",
           "style": "Normal",
-          "text": "（2-18）",
+          "text": "（2-27）",
           "has_media": false,
           "has_math": true,
           "word_body_index": 296,
-          "equation_label": "2-18",
+          "equation_label": "2-27",
           "equation_latex": "\\beta_R=\\frac{2(\\xi_2\\omega_2-\\xi_1\\omega_1)}{\\omega_2^2-\\omega_1^2},\\qquad\\alpha_R=2\\xi_1\\omega_1-\\beta_R\\omega_1^2"
         },
         {
           "id": "b0286",
           "kind": "text",
           "style": "Normal",
-          "text": "取f₁=0.13883184 Hz、f₄=0.74848855 Hz，并设两个控制模态的阻尼比均为1.0%，由式（2-17）和式（2-18）求得α=0.0147164697 s⁻¹、β=0.00358731628 s。另设0.80%、1.25%、1.50%和2.00%阻尼比，用于评价响应对阻尼取值的敏感性。",
+          "text": "取f₁=0.13883184 Hz、f₄=0.74848855 Hz，并设两个控制模态的阻尼比均为1.0%，由式（2-26）和式（2-27）求得α=0.0147164697 s⁻¹、β=0.00358731628 s。另设0.80%、1.25%、1.50%和2.00%阻尼比，用于评价响应对阻尼取值的敏感性。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 297
@@ -4756,11 +4756,11 @@
           "id": "b0296",
           "kind": "text",
           "style": "Normal",
-          "text": "（2-19）",
+          "text": "（2-28）",
           "has_media": false,
           "has_math": true,
           "word_body_index": 307,
-          "equation_label": "2-19",
+          "equation_label": "2-28",
           "equation_latex": "\\delta_{1/2}=-bT/2"
         },
         {
@@ -4776,11 +4776,11 @@
           "id": "b0298",
           "kind": "text",
           "style": "Normal",
-          "text": "（2-20）",
+          "text": "（2-29）",
           "has_media": false,
           "has_math": true,
           "word_body_index": 309,
-          "equation_label": "2-20",
+          "equation_label": "2-29",
           "equation_latex": "\\xi=\\frac{\\delta_{1/2}}{\\sqrt{\\pi^2+\\delta_{1/2}^2}}"
         },
         {
@@ -4887,7 +4887,7 @@
         {
           "id": "deg26-2",
           "kind": "text",
-          "text": "取原配置的质量归一化模态为基底。对单根筋束，B为端部相对平移与模态坐标之间的变换矩阵，l为平衡构形下的轴线单位向量，L为筋长。面积增量ΔA影响材料刚度和一致质量，轴力增量ΔT影响横向切线刚度。在底端固定条件下，单束的投影增量分别由式（2.7-1）～（2.7-3）给出。将36束的贡献累加至原模态质量与刚度矩阵，求解更新后的广义特征问题。一阶频率由0.15404 Hz增至0.16059 Hz。该计算保留原塔身平衡构形及接触切线刚度。",
+          "text": "取原配置的质量归一化模态为基底。对单根筋束，B为端部相对平移与模态坐标之间的变换矩阵，l为平衡构形下的轴线单位向量，L为筋长。面积增量ΔA影响材料刚度和一致质量，轴力增量ΔT影响横向切线刚度。在底端固定条件下，单束的投影增量分别由式（2-30）～（2-32）给出。将36束的贡献累加至原模态质量与刚度矩阵，求解更新后的广义特征问题。一阶频率由0.15404 Hz增至0.16059 Hz。该计算保留原塔身平衡构形及接触切线刚度。",
           "style": "Normal",
           "has_media": false,
           "has_math": false
@@ -4895,8 +4895,8 @@
         {
           "id": "meq-2.7-1",
           "kind": "text",
-          "text": "（2.7-1）",
-          "equation_label": "2.7-1",
+          "text": "（2-30）",
+          "equation_label": "2-30",
           "equation_latex": "\\Delta\\mathbf K_m=\\frac{E\\Delta A}{L}\\mathbf B^{\\mathsf T}\\boldsymbol l\\boldsymbol l^{\\mathsf T}\\mathbf B",
           "has_math": true,
           "has_media": false,
@@ -4905,8 +4905,8 @@
         {
           "id": "meq-2.7-2",
           "kind": "text",
-          "text": "（2.7-2）",
-          "equation_label": "2.7-2",
+          "text": "（2-31）",
+          "equation_label": "2-31",
           "equation_latex": "\\Delta\\mathbf K_g=\\frac{\\Delta T}{L}\\mathbf B^{\\mathsf T}(\\mathbf I-\\boldsymbol l\\boldsymbol l^{\\mathsf T})\\mathbf B",
           "has_math": true,
           "has_media": false,
@@ -4915,8 +4915,8 @@
         {
           "id": "meq-2.7-3",
           "kind": "text",
-          "text": "（2.7-3）",
-          "equation_label": "2.7-3",
+          "text": "（2-32）",
+          "equation_label": "2-32",
           "equation_latex": "\\Delta\\mathbf M=\\frac{\\rho\\Delta A L}{3}\\mathbf B^{\\mathsf T}\\mathbf B",
           "has_math": true,
           "has_media": false,
@@ -5059,10 +5059,10 @@
           "id": "v7-0317-01",
           "kind": "text",
           "style": "Normal",
-          "text": "（3.1-1）",
+          "text": "（3-1）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.1-1",
+          "equation_label": "3-1",
           "equation_latex": "U_{10}(t)=\\sqrt{u_{10}^{2}(t)+v_{10}^{2}(t)}",
           "word_body_index": 330
         },
@@ -5070,10 +5070,10 @@
           "id": "v7-0317-02",
           "kind": "text",
           "style": "Normal",
-          "text": "（3.1-2）",
+          "text": "（3-2）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.1-2",
+          "equation_label": "3-2",
           "equation_latex": "U_{100}(t)=\\sqrt{u_{100}^{2}(t)+v_{100}^{2}(t)}",
           "word_body_index": 331
         },
@@ -5081,10 +5081,10 @@
           "id": "v7-0317-03",
           "kind": "text",
           "style": "Normal",
-          "text": "（3.1-3）",
+          "text": "（3-3）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.1-3",
+          "equation_label": "3-3",
           "equation_latex": "\\alpha(t)=\\frac{\\ln[U_{100}(t)/U_{10}(t)]}{\\ln(100/10)}",
           "word_body_index": 332
         },
@@ -5092,10 +5092,10 @@
           "id": "v7-0317-04",
           "kind": "text",
           "style": "Normal",
-          "text": "（3.1-4）",
+          "text": "（3-4）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.1-4",
+          "equation_label": "3-4",
           "equation_latex": "U_{\\mathrm{hub}}(t)=U_{100}(t)\\left(\\frac{z_{\\mathrm{hub}}}{100\\,\\mathrm{m}}\\right)^{\\alpha(t)}",
           "word_body_index": 333
         },
@@ -5344,11 +5344,11 @@
           "id": "b0338",
           "kind": "text",
           "style": "Normal",
-          "text": "（3.1-5）",
+          "text": "（3-5）",
           "has_media": false,
           "has_math": true,
           "word_body_index": 348,
-          "equation_label": "3.1-5",
+          "equation_label": "3-5",
           "equation_latex": "P_{\\rm Jiayu}(B_k)=N_k/N"
         },
         {
@@ -5579,10 +5579,10 @@
           "id": "v7-0352-03",
           "kind": "text",
           "style": "Normal",
-          "text": "（3.2-1）",
+          "text": "（3-6）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.2-1",
+          "equation_label": "3-6",
           "equation_latex": "\\mathbf V(y,z,t)=[\\overline U(z)+u',\\,v',\\,w']^{\\mathsf T}",
           "word_body_index": 371
         },
@@ -5599,10 +5599,10 @@
           "id": "v7-0352-05",
           "kind": "text",
           "style": "Normal",
-          "text": "（3.2-2）",
+          "text": "（3-7）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.2-2",
+          "equation_label": "3-7",
           "equation_latex": "\\overline U(z)=U_{\\mathrm{ref}}\\left(\\frac{z}{z_{\\mathrm{hub}}}\\right)^{\\alpha_p}",
           "word_body_index": 373
         },
@@ -5637,10 +5637,10 @@
           "id": "v7-0352-09",
           "kind": "text",
           "style": "Normal",
-          "text": "（3.2-3）",
+          "text": "（3-8）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.2-3",
+          "equation_label": "3-8",
           "equation_latex": "\\sigma_{u,\\mathrm{NTM}}=I_{\\mathrm{ref}}(0.75U_{\\mathrm{ref}}+5.6\\,\\mathrm{m/s})",
           "word_body_index": 377
         },
@@ -5648,10 +5648,10 @@
           "id": "v7-0352-10",
           "kind": "text",
           "style": "Normal",
-          "text": "（3.2-4）",
+          "text": "（3-9）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.2-4",
+          "equation_label": "3-9",
           "equation_latex": "\\sigma_{u,\\mathrm{ETM}}=cI_{\\mathrm{ref}}\\left[0.072\\left(\\frac{V_{\\mathrm{ave}}}{c}+3\\right)\\left(\\frac{U_{\\mathrm{ref}}}{c}-4\\right)+10\\right]",
           "word_body_index": 378
         },
@@ -5686,10 +5686,10 @@
           "id": "v7-0352-14",
           "kind": "text",
           "style": "Normal",
-          "text": "（3.2-5）",
+          "text": "（3-10）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.2-5",
+          "equation_label": "3-10",
           "equation_latex": "S_k(f)=\\frac{4\\sigma_k^2L_k/U_{\\mathrm{ref}}}{(1+6fL_k/U_{\\mathrm{ref}})^{5/3}},\\quad k=u,v,w",
           "word_body_index": 382
         },
@@ -5697,10 +5697,10 @@
           "id": "v7-0352-15",
           "kind": "text",
           "style": "Normal",
-          "text": "（3.2-6）",
+          "text": "（3-11）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.2-6",
+          "equation_label": "3-11",
           "equation_latex": "\\sigma_k^2=\\int_0^\\infty S_k(f)\\,\\mathrm df",
           "word_body_index": 383
         },
@@ -5717,10 +5717,10 @@
           "id": "v7-0352-17",
           "kind": "text",
           "style": "Normal",
-          "text": "（3.2-7）",
+          "text": "（3-12）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.2-7",
+          "equation_label": "3-12",
           "equation_latex": "\\Lambda_u=0.7\\min(z_{\\mathrm{hub}},60\\,\\mathrm m)",
           "word_body_index": 385
         },
@@ -5728,10 +5728,10 @@
           "id": "v7-0352-18",
           "kind": "text",
           "style": "Normal",
-          "text": "（3.2-8）",
+          "text": "（3-13）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.2-8",
+          "equation_label": "3-13",
           "equation_latex": "(L_u,L_v,L_w)=(8.1,2.7,0.66)\\Lambda_u",
           "word_body_index": 386
         },
@@ -5739,10 +5739,10 @@
           "id": "v7-0352-19",
           "kind": "text",
           "style": "Normal",
-          "text": "（3.2-9）",
+          "text": "（3-14）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.2-9",
+          "equation_label": "3-14",
           "equation_latex": "(\\sigma_v,\\sigma_w)=(0.8,0.5)\\sigma_u",
           "word_body_index": 387
         },
@@ -5759,7 +5759,7 @@
           "id": "wind-r11-001",
           "kind": "text",
           "style": "Normal",
-          "text": "以额定风速11.4 m/s和A类参考湍流强度0.16为例，按式（3.2-3）计算NTM纵向脉动风速目标标准差为2.264 m/s，横向及竖向分别为1.8112和1.132 m/s。式（3.2-5）所示三分量目标谱用于随机风速的谱特性检验。",
+          "text": "以额定风速11.4 m/s和A类参考湍流强度0.16为例，按式（3-8）计算NTM纵向脉动风速目标标准差为2.264 m/s，横向及竖向分别为1.8112和1.132 m/s。式（3-10）所示三分量目标谱用于随机风速的谱特性检验。",
           "has_media": false,
           "has_math": false,
           "online_only": true
@@ -5777,10 +5777,10 @@
           "id": "v7-0352-22",
           "kind": "text",
           "style": "Normal",
-          "text": "（3.2-10）",
+          "text": "（3-15）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.2-10",
+          "equation_label": "3-15",
           "equation_latex": "r_{ij}=\\sqrt{(y_i-y_j)^2+(z_i-z_j)^2}",
           "word_body_index": 390
         },
@@ -5797,10 +5797,10 @@
           "id": "v7-0352-24",
           "kind": "text",
           "style": "Normal",
-          "text": "（3.2-11）",
+          "text": "（3-16）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.2-11",
+          "equation_label": "3-16",
           "equation_latex": "\\gamma_{ij}(f)=\\exp\\left[-12\\sqrt{(fr_{ij}/U_{\\mathrm{ref}})^2+(0.12r_{ij}/L_u)^2}\\right]",
           "word_body_index": 392
         },
@@ -5808,10 +5808,10 @@
           "id": "v7-0352-25",
           "kind": "text",
           "style": "Normal",
-          "text": "（3.2-12）",
+          "text": "（3-17）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.2-12",
+          "equation_label": "3-17",
           "equation_latex": "S_{ij}(f)=\\gamma_{ij}(f)\\sqrt{S_{ii}(f)S_{jj}(f)}",
           "word_body_index": 393
         },
@@ -5828,7 +5828,7 @@
           "id": "wind-r11-003",
           "kind": "text",
           "style": "Normal",
-          "text": "由式（3.2-11）可知，空间间距增大时，同频率下的纵向风速目标相干程度降低；同一间距下，高频脉动的空间相干程度低于低频脉动。",
+          "text": "由式（3-16）可知，空间间距增大时，同频率下的纵向风速目标相干程度降低；同一间距下，高频脉动的空间相干程度低于低频脉动。",
           "has_media": false,
           "has_math": false,
           "online_only": true
@@ -5855,10 +5855,10 @@
           "id": "v7-0352-29",
           "kind": "text",
           "style": "Normal",
-          "text": "（3.2-13）",
+          "text": "（3-18）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.2-13",
+          "equation_label": "3-18",
           "equation_latex": "\\mathbf S(f_n)=\\mathbf H(f_n)\\mathbf H^{\\mathsf H}(f_n)",
           "word_body_index": 397
         },
@@ -5875,10 +5875,10 @@
           "id": "v7-0352-31",
           "kind": "text",
           "style": "Normal",
-          "text": "（3.2-14）",
+          "text": "（3-19）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.2-14",
+          "equation_label": "3-19",
           "equation_latex": "\\Delta y=\\frac{W}{N_y-1},\\quad\\Delta z=\\frac{H}{N_z-1}",
           "word_body_index": 399
         },
@@ -6028,10 +6028,10 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "（3.3-1）",
+          "text": "（3-20）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.3-1",
+          "equation_label": "3-20",
           "equation_latex": "U_d=U_\\infty(1-a),\\quad U_w=U_\\infty(1-2a)",
           "id": "v8-005",
           "word_body_index": 407
@@ -6048,10 +6048,10 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "（3.3-2）",
+          "text": "（3-21）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.3-2",
+          "equation_label": "3-21",
           "equation_latex": "\\mathrm d\\dot m=2\\pi\\rho rU_\\infty(1-a)\\,\\mathrm dr",
           "id": "v8-007",
           "word_body_index": 409
@@ -6068,10 +6068,10 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "（3.3-3）",
+          "text": "（3-22）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.3-3",
+          "equation_label": "3-22",
           "equation_latex": "\\mathrm dT=4\\pi\\rho U_\\infty^2a(1-a)r\\,\\mathrm dr",
           "id": "v8-009",
           "word_body_index": 411
@@ -6079,10 +6079,10 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "（3.3-4）",
+          "text": "（3-23）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.3-4",
+          "equation_label": "3-23",
           "equation_latex": "\\mathrm dQ=4\\pi\\rho U_\\infty\\Omega a'(1-a)r^3\\,\\mathrm dr",
           "id": "v8-010",
           "word_body_index": 412
@@ -6128,10 +6128,10 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "（3.3-5）",
+          "text": "（3-24）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.3-5",
+          "equation_label": "3-24",
           "equation_latex": "V_{n,b}=\\mathbf e_n^{\\mathsf T}(\\mathbf v_w-\\mathbf v_s),\\quad V_{t,b}=\\mathbf e_t^{\\mathsf T}(\\mathbf v_w-\\mathbf v_s)",
           "id": "v8-015",
           "word_body_index": 418
@@ -6148,10 +6148,10 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "（3.3-6）",
+          "text": "（3-25）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.3-6",
+          "equation_label": "3-25",
           "equation_latex": "W_n=V_n(1-a),\\quad W_t=V_t(1+a')",
           "id": "v8-017",
           "word_body_index": 420
@@ -6159,10 +6159,10 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "（3.3-7）",
+          "text": "（3-26）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.3-7",
+          "equation_label": "3-26",
           "equation_latex": "W=\\sqrt{W_n^2+W_t^2},\\quad \\phi=\\operatorname{atan2}(W_n,W_t)",
           "id": "v8-018",
           "word_body_index": 421
@@ -6179,10 +6179,10 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "（3.3-8）",
+          "text": "（3-27）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.3-8",
+          "equation_label": "3-27",
           "equation_latex": "\\alpha_b(r,t)=\\phi_b(r,t)-\\theta(r)-\\beta_b(t)-\\theta_{\\mathrm{el},b}(r,t)",
           "id": "v8-020",
           "word_body_index": 423
@@ -6219,10 +6219,10 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "（3.3-9）",
+          "text": "（3-28）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.3-9",
+          "equation_label": "3-28",
           "equation_latex": "q_L=\\frac{1}{2}\\rho W^2cC_L,\\quad q_D=\\frac{1}{2}\\rho W^2cC_D",
           "id": "v8-024",
           "word_body_index": 428
@@ -6239,10 +6239,10 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "（3.3-10）",
+          "text": "（3-29）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.3-10",
+          "equation_label": "3-29",
           "equation_latex": "C_n=C_L\\cos\\phi+C_D\\sin\\phi,\\quad C_\\tau=C_L\\sin\\phi-C_D\\cos\\phi",
           "id": "v8-026",
           "word_body_index": 430
@@ -6259,10 +6259,10 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "（3.3-11）",
+          "text": "（3-30）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.3-11",
+          "equation_label": "3-30",
           "equation_latex": "q_n=\\frac{1}{2}\\rho W^2cC_n,\\quad q_\\tau=\\frac{1}{2}\\rho W^2cC_\\tau",
           "id": "v8-028",
           "word_body_index": 432
@@ -6270,10 +6270,10 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "（3.3-12）",
+          "text": "（3-31）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.3-12",
+          "equation_label": "3-31",
           "equation_latex": "m_a=\\frac{1}{2}\\rho W^2c^2C_m",
           "id": "v8-029",
           "word_body_index": 433
@@ -6290,10 +6290,10 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "（3.3-13）",
+          "text": "（3-32）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.3-13",
+          "equation_label": "3-32",
           "equation_latex": "\\mathrm dT=Bq_n\\,\\mathrm dr,\\quad \\mathrm dQ=Brq_\\tau\\,\\mathrm dr",
           "id": "v8-031",
           "word_body_index": 435
@@ -6319,10 +6319,10 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "（3.3-14）",
+          "text": "（3-33）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.3-14",
+          "equation_label": "3-33",
           "equation_latex": "\\sigma_r=\\frac{Bc}{2\\pi r}",
           "id": "v8-034",
           "word_body_index": 438
@@ -6339,10 +6339,10 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "（3.3-15）",
+          "text": "（3-34）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.3-15",
+          "equation_label": "3-34",
           "equation_latex": "F_{\\mathrm{tip}}=\\frac{2}{\\pi}\\arccos\\!\\left[\\exp\\!\\left(-\\frac{B(R-r)}{2r|\\sin\\phi|}\\right)\\right]",
           "id": "v8-036",
           "word_body_index": 440
@@ -6350,10 +6350,10 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "（3.3-16）",
+          "text": "（3-35）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.3-16",
+          "equation_label": "3-35",
           "equation_latex": "F_{\\mathrm{hub}}=\\frac{2}{\\pi}\\arccos\\!\\left[\\exp\\!\\left(-\\frac{B(r-R_h)}{2R_h|\\sin\\phi|}\\right)\\right]",
           "id": "v8-037",
           "word_body_index": 441
@@ -6361,10 +6361,10 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "（3.3-17）",
+          "text": "（3-36）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.3-17",
+          "equation_label": "3-36",
           "equation_latex": "F=F_{\\mathrm{tip}}F_{\\mathrm{hub}}",
           "id": "v8-038",
           "word_body_index": 442
@@ -6372,7 +6372,7 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "式中，R为风轮半径，Rh为轮毂半径；Ftip和Fhub分别为叶尖与叶根损失因子。将动量方程（3.3-3）、（3.3-4）乘以F，并与叶素方程（3.3-13）联立，在正常发电、低诱导及分母非零的条件下可得",
+          "text": "式中，R为风轮半径，Rh为轮毂半径；Ftip和Fhub分别为叶尖与叶根损失因子。将动量方程（3-22）、（3-23）乘以F，并与叶素方程（3-32）联立，在正常发电、低诱导及分母非零的条件下可得",
           "has_media": false,
           "has_math": false,
           "id": "v8-039",
@@ -6381,10 +6381,10 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "（3.3-18）",
+          "text": "（3-37）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.3-18",
+          "equation_label": "3-37",
           "equation_latex": "a=\\frac{\\sigma_r C_n}{4F\\sin^2\\phi+\\sigma_r C_n}",
           "id": "v8-040",
           "word_body_index": 444
@@ -6392,10 +6392,10 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "（3.3-19）",
+          "text": "（3-38）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.3-19",
+          "equation_label": "3-38",
           "equation_latex": "a'=\\frac{\\sigma_r C_\\tau}{4F\\sin\\phi\\cos\\phi-\\sigma_r C_\\tau}",
           "id": "v8-041",
           "word_body_index": 445
@@ -6412,10 +6412,10 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "（3.3-20）",
+          "text": "（3-39）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.3-20",
+          "equation_label": "3-39",
           "equation_latex": "C_{T,r}=\\frac{\\mathrm dT}{\\frac12\\rho U_\\infty^2(2\\pi r\\,\\mathrm dr)}=\\frac{\\sigma_r C_n(1-a)^2}{\\sin^2\\phi}",
           "id": "v8-043",
           "word_body_index": 447
@@ -6432,10 +6432,10 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "（3.3-21）",
+          "text": "（3-40）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.3-21",
+          "equation_label": "3-40",
           "equation_latex": "C_{T,r}=\\begin{cases}4Fa(1-a),&0\\le a\\le0.4\\\\(\\frac{50}{9}-4F)a^2-(\\frac{40}{9}-4F)a+\\frac89,&0.4<a<1\\end{cases}",
           "id": "v8-045",
           "word_body_index": 449
@@ -6470,10 +6470,10 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "（3.3-22）",
+          "text": "（3-41）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.3-22",
+          "equation_label": "3-41",
           "equation_latex": "\\mathcal R(\\phi)=\\frac{\\sin\\phi}{1-a(\\phi)}-\\frac{\\cos\\phi}{\\lambda_r[1+a'(\\phi)]}=0",
           "id": "v8-049",
           "word_body_index": 453
@@ -6508,10 +6508,10 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "（3.3-23）",
+          "text": "（3-42）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.3-23",
+          "equation_label": "3-42",
           "equation_latex": "T(t)=\\sum_{b=1}^{B}\\int_{R_h}^{R}q_{n,b}(r,t)\\,\\mathrm dr",
           "id": "v8-053",
           "word_body_index": 457
@@ -6519,10 +6519,10 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "（3.3-24）",
+          "text": "（3-43）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.3-24",
+          "equation_label": "3-43",
           "equation_latex": "Q(t)=\\sum_{b=1}^{B}\\int_{R_h}^{R}r q_{\\tau,b}(r,t)\\,\\mathrm dr",
           "id": "v8-054",
           "word_body_index": 458
@@ -6539,10 +6539,10 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "（3.3-25）",
+          "text": "（3-44）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.3-25",
+          "equation_label": "3-44",
           "equation_latex": "P_{\\mathrm a}(t)=\\Omega(t)Q(t)",
           "id": "v8-056",
           "word_body_index": 460
@@ -6559,10 +6559,10 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "（3.3-26）",
+          "text": "（3-45）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.3-26",
+          "equation_label": "3-45",
           "equation_latex": "\\mathbf F_O=\\sum_{b=1}^{B}\\int\\mathbf\\Phi_b\\mathbf f_b\\,\\mathrm ds",
           "id": "v8-058",
           "word_body_index": 462
@@ -6570,10 +6570,10 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "（3.3-27）",
+          "text": "（3-46）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.3-27",
+          "equation_label": "3-46",
           "equation_latex": "\\mathbf M_O=\\sum_{b=1}^{B}\\int[(\\mathbf x_b-\\mathbf x_O)\\times(\\mathbf\\Phi_b\\mathbf f_b)+\\mathbf\\Phi_b\\mathbf m_b]\\,\\mathrm ds",
           "id": "v8-059",
           "word_body_index": 463
@@ -6705,10 +6705,10 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "（3.3-28）",
+          "text": "（3-47）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.3-28",
+          "equation_label": "3-47",
           "equation_latex": "\\delta W_{\\mathrm a}(t)=\\sum_{b=1}^{B}\\int_{s_h}^{s_R}\\left[\\left(\\mathbf f_b^{G}\\right)^{\\mathsf T}\\delta\\mathbf u_b+\\left(\\mathbf m_b^{G}\\right)^{\\mathsf T}\\delta\\boldsymbol\\vartheta_b\\right]\\,\\mathrm ds",
           "id": "v8-068",
           "word_body_index": 473
@@ -6725,10 +6725,10 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "（3.3-29）",
+          "text": "（3-48）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.3-29",
+          "equation_label": "3-48",
           "equation_latex": "\\delta\\mathbf u_b=\\mathbf J_{u,b}\\,\\delta\\mathbf q,\\qquad\\delta\\boldsymbol\\vartheta_b=\\mathbf J_{\\vartheta,b}\\,\\delta\\mathbf q",
           "id": "v8-070",
           "word_body_index": 475
@@ -6736,7 +6736,7 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "将式（3.3-29）代入式（3.3-28），利用虚功对广义虚位移的功共轭关系，得到气动广义力：",
+          "text": "将式（3-48）代入式（3-47），利用虚功对广义虚位移的功共轭关系，得到气动广义力：",
           "has_media": false,
           "has_math": false,
           "id": "v8-071",
@@ -6745,10 +6745,10 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "（3.3-30）",
+          "text": "（3-49）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.3-30",
+          "equation_label": "3-49",
           "equation_latex": "\\mathbf Q_{\\mathrm a}(t)=\\sum_{b=1}^{B}\\int_{s_h}^{s_R}\\left[\\mathbf J_{u,b}^{\\mathsf T}\\mathbf f_b^{G}+\\mathbf J_{\\vartheta,b}^{\\mathsf T}\\mathbf m_b^{G}\\right]\\,\\mathrm ds",
           "id": "v8-072",
           "word_body_index": 477
@@ -6774,10 +6774,10 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "（3.3-31）",
+          "text": "（3-50）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.3-31",
+          "equation_label": "3-50",
           "equation_latex": "\\delta W_T=\\mathbf F_T^{\\mathsf T}\\delta\\mathbf u_T+\\mathbf M_T^{\\mathsf T}\\delta\\boldsymbol\\vartheta_T=\\mathbf w_T^{\\mathsf T}\\delta\\mathbf x_T",
           "id": "v8-075",
           "word_body_index": 480
@@ -6794,10 +6794,10 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "（3.3-32）",
+          "text": "（3-51）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.3-32",
+          "equation_label": "3-51",
           "equation_latex": "\\mathbf F_T^{\\mathrm a}=\\mathbf F_O,\\qquad\\mathbf M_T^{\\mathrm a}=\\mathbf M_O+(\\mathbf x_O-\\mathbf x_T)\\times\\mathbf F_O",
           "id": "v8-077",
           "word_body_index": 482
@@ -6859,10 +6859,10 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "（3.3-33）",
+          "text": "（3-52）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.3-33",
+          "equation_label": "3-52",
           "equation_latex": "\\mathbf p_{\\mathrm t}(z,t)=\\frac12\\rho C_{D,\\mathrm t}(z)D(z)\\left\\|\\mathbf v_{\\mathrm{rel},\\perp}(z,t)\\right\\|\\mathbf v_{\\mathrm{rel},\\perp}(z,t)",
           "id": "v8-083",
           "word_body_index": 488
@@ -6888,10 +6888,10 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "（3.3-34）",
+          "text": "（3-53）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.3-34",
+          "equation_label": "3-53",
           "equation_latex": "\\mathbf F_{T}^{\\mathrm t}(t)=\\int_{z_0}^{z_H}\\mathbf p_{\\mathrm t}(z,t)\\,\\mathrm dz,\\qquad \\mathbf M_{T}^{\\mathrm t}(t)=\\int_{z_0}^{z_H}[\\mathbf x(z)-\\mathbf x_T]\\times\\mathbf p_{\\mathrm t}(z,t)\\,\\mathrm dz",
           "id": "v8-086",
           "word_body_index": 491
@@ -6899,7 +6899,7 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "式中，z_0和z_H分别为塔身受风区间的下、上边界。式（3.3-34）表示分布外力对塔顶参考点的静力等效关系；计算塔架局部响应时，应按结构离散保留相应高程上的分布载荷。历史模型的塔架气动节点设置不构成完整158 m塔身外风载时程。",
+          "text": "式中，z_0和z_H分别为塔身受风区间的下、上边界。式（3-53）表示分布外力对塔顶参考点的静力等效关系；计算塔架局部响应时，应按结构离散保留相应高程上的分布载荷。历史模型的塔架气动节点设置不构成完整158 m塔身外风载时程。",
           "has_media": false,
           "has_math": false,
           "id": "v8-087",
@@ -6917,10 +6917,10 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "（3.3-35）",
+          "text": "（3-54）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.3-35",
+          "equation_label": "3-54",
           "equation_latex": "\\mathbf w_{T}^{\\mathrm{RNA}\\to\\mathrm{tower}}=\\mathbf w_{T}^{\\mathrm a}+\\mathbf w_{T}^{\\mathrm g}+\\mathbf w_{T}^{\\mathrm{other}}-\\mathbf w_{T}^{\\mathrm{in}}",
           "id": "v8-089",
           "word_body_index": 494
@@ -6928,7 +6928,7 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "式（3.3-35）中各力系均采用相同惯性坐标、参考点和载荷正方向。RNA重力与惯性贡献由结构质量表示及接口力系的定义共同确定；采用显式RNA质量的结构模型时，应扣除接口中重复包含的对应惯性与重力项。",
+          "text": "式（3-54）中各力系均采用相同惯性坐标、参考点和载荷正方向。RNA重力与惯性贡献由结构质量表示及接口力系的定义共同确定；采用显式RNA质量的结构模型时，应扣除接口中重复包含的对应惯性与重力项。",
           "has_media": false,
           "has_math": false,
           "id": "v8-090",
@@ -6946,10 +6946,10 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "（3.3-36）",
+          "text": "（3-55）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.3-36",
+          "equation_label": "3-55",
           "equation_latex": "\\mathbf r_F(t)=\\mathbf F_T^{\\mathrm{int}}(t)-\\mathbf F_T^{\\mathrm{bal}}(t),\\qquad \\mathbf r_M(t)=\\mathbf M_T^{\\mathrm{int}}(t)-\\mathbf M_T^{\\mathrm{bal}}(t)",
           "id": "v8-092",
           "word_body_index": 497
@@ -6975,10 +6975,10 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "（3.3-37）",
+          "text": "（3-56）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.3-37",
+          "equation_label": "3-56",
           "equation_latex": "\\mathcal P_T(t)=\\mathbf F_T^{\\mathsf T}\\mathbf v_T+\\mathbf M_T^{\\mathsf T}\\boldsymbol\\omega_T=\\mathbf Q_T^{\\mathsf T}\\dot{\\mathbf q},\\qquad \\mathbf Q_T=\\mathbf J_T^{\\mathsf T}\\mathbf w_T",
           "id": "v8-095",
           "word_body_index": 500
@@ -6986,7 +6986,7 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "式中，J_T表示塔顶六维速度对结构广义速度的雅可比矩阵，Q_T为相应广义作用力。式（3.3-37）给出力系与运动变量的功共轭条件，离散时程计算中还需考虑时间积分和数值插值误差。",
+          "text": "式中，J_T表示塔顶六维速度对结构广义速度的雅可比矩阵，Q_T为相应广义作用力。式（3-56）给出力系与运动变量的功共轭条件，离散时程计算中还需考虑时间积分和数值插值误差。",
           "has_media": false,
           "has_math": false,
           "id": "v8-096",
@@ -7014,7 +7014,7 @@
           "id": "wind-r14-002",
           "kind": "text",
           "style": "Normal",
-          "text": "Galhardo等[132]在塔身阻力建模中采用0.5的常值阻力系数，Al-Sanad等[133]采用0.7。本文以历史AeroDyn输入及文献[132]的0.5为基准，以0.7为敏感性对照，空气密度取1.225 kg/m³。上述系数用于研究性计算，尚未依据本文钢材和混凝土表面粗糙度完成规范取值校核。忽略塔身运动反馈，采用式（3.3-33）分别计算纵向及横向风阻线荷载，在几何与风速插值节点划分的区间内进行三点Gauss积分。",
+          "text": "Galhardo等[132]在塔身阻力建模中采用0.5的常值阻力系数，Al-Sanad等[133]采用0.7。本文以历史AeroDyn输入及文献[132]的0.5为基准，以0.7为敏感性对照，空气密度取1.225 kg/m³。上述系数用于研究性计算，尚未依据本文钢材和混凝土表面粗糙度完成规范取值校核。忽略塔身运动反馈，采用式（3-52）分别计算纵向及横向风阻线荷载，在几何与风速插值节点划分的区间内进行三点Gauss积分。",
           "has_media": false,
           "has_math": false,
           "online_only": true
@@ -7189,10 +7189,10 @@
           "id": "r55-rna-003",
           "kind": "text",
           "style": "Normal",
-          "text": "（3.3-38）",
+          "text": "（3-57）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.3-38",
+          "equation_label": "3-57",
           "equation_latex": "\\mathbf M_Q=\\mathbf M_P+(\\mathbf r_{P0}-\\mathbf r_{Q0})\\times\\mathbf F",
           "online_only": true
         },
@@ -7200,7 +7200,7 @@
           "id": "r55-rna-004",
           "kind": "text",
           "style": "正文",
-          "text": "式（3.3-38）以有限元名义几何为参考，不将实际旋转风轮的瞬时位置视为已知。两组时程关于统一坐标原点的力矩最大平衡残差均为5.96×10⁻⁸ N·m。表3.3-3给出移置后各分量独立绝对峰值，各峰值不一定在同一时刻出现。",
+          "text": "式（3-57）以有限元名义几何为参考，不将实际旋转风轮的瞬时位置视为已知。两组时程关于统一坐标原点的力矩最大平衡残差均为5.96×10⁻⁸ N·m。表3.3-3给出移置后各分量独立绝对峰值，各峰值不一定在同一时刻出现。",
           "has_media": false,
           "has_math": false,
           "online_only": true
@@ -7341,11 +7341,11 @@
           "id": "b0625",
           "kind": "text",
           "style": "Normal",
-          "text": "（3-2）",
+          "text": "（3-58）",
           "has_media": false,
           "has_math": true,
           "word_body_index": 768,
-          "equation_label": "3-2",
+          "equation_label": "3-58",
           "equation_latex": "\\mathbf M_B=\\mathbf M_A+\\mathbf r_{BA}\\times\\mathbf F"
         },
         {
@@ -7388,10 +7388,10 @@
           "id": "v8r9-he28-01",
           "kind": "text",
           "style": "Normal",
-          "text": "（3.4-1）",
+          "text": "（3-59）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.4-1",
+          "equation_label": "3-59",
           "equation_latex": "\\psi_j(t)=\\psi_0+\\int_{0}^{t}\\Omega(\\tau)\\,\\mathrm d\\tau+\\frac{2\\pi}{3}(j-1),\\qquad j=1,2,3",
           "word_body_index": 511
         },
@@ -7399,7 +7399,7 @@
           "id": "v8r9-he28-02",
           "kind": "text",
           "style": "Normal",
-          "text": "式中，ψ_j(t)为第j片叶片相对于统一轮毂方位基准的转角，Ω(t)为转子瞬时角速度，ψ₀为第1片叶片的初始方位角。对恒定转速Ω，式（3.4-1）的积分项可简化为Ωt；对变速变桨运行，应采用与实际输出相一致的瞬时转速。转子方位角描述叶片绕主轴的公转位置，桨距角则描述叶片绕自身变桨轴的转动，二者分别参与叶片位置和气动截面姿态变换。轮毂及叶片局部坐标关系采用OpenFAST的相应右手坐标定义[130,131]。",
+          "text": "式中，ψ_j(t)为第j片叶片相对于统一轮毂方位基准的转角，Ω(t)为转子瞬时角速度，ψ₀为第1片叶片的初始方位角。对恒定转速Ω，式（3-59）的积分项可简化为Ωt；对变速变桨运行，应采用与实际输出相一致的瞬时转速。转子方位角描述叶片绕主轴的公转位置，桨距角则描述叶片绕自身变桨轴的转动，二者分别参与叶片位置和气动截面姿态变换。轮毂及叶片局部坐标关系采用OpenFAST的相应右手坐标定义[130,131]。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 512
@@ -7417,10 +7417,10 @@
           "id": "v8r9-he28-04",
           "kind": "text",
           "style": "Normal",
-          "text": "（3.4-2）",
+          "text": "（3-60）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3.4-2",
+          "equation_label": "3-60",
           "equation_latex": "\\mathbf M(\\mathbf q)\\ddot{\\mathbf q}+\\mathbf h(\\mathbf q,\\dot{\\mathbf q},t)=\\mathbf Q_{\\mathrm a}+\\mathbf Q_{\\mathrm g}+\\mathbf Q_{\\mathrm{other}}",
           "word_body_index": 514
         },
@@ -7428,7 +7428,7 @@
           "id": "v8r9-he28-05",
           "kind": "text",
           "style": "Normal",
-          "text": "式中，M(q)为广义质量矩阵，h包含与速度相关的惯性耦合、结构内力及耗能项；Q_a、Q_g和Q_other分别为气动力、重力及其他外部作用对应的广义力。广义气动力与叶片截面载荷之间的虚功关系见式（3.3-28）—（3.3-30）。式（3.4-2）用于说明整机动力平衡的变量组织方式，其自由度数量由所采用的结构模块及实际输入确定；塔架精细有限元模型则按自身离散自由度建立动力方程，两者通过明确的塔顶参考点与接口运动、载荷变量相联系。",
+          "text": "式中，M(q)为广义质量矩阵，h包含与速度相关的惯性耦合、结构内力及耗能项；Q_a、Q_g和Q_other分别为气动力、重力及其他外部作用对应的广义力。广义气动力与叶片截面载荷之间的虚功关系见式（3-47）—（3-49）。式（3-60）用于说明整机动力平衡的变量组织方式，其自由度数量由所采用的结构模块及实际输入确定；塔架精细有限元模型则按自身离散自由度建立动力方程，两者通过明确的塔顶参考点与接口运动、载荷变量相联系。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 515
@@ -7527,11 +7527,11 @@
           "id": "b0381",
           "kind": "text",
           "style": "Normal",
-          "text": "（3-1）",
+          "text": "（3-61）",
           "has_media": false,
           "has_math": true,
           "word_body_index": 526,
-          "equation_label": "3-1",
+          "equation_label": "3-61",
           "equation_latex": "\\phi(x)=\\sum_{k=2}^6 a_k x^k,\\qquad x=z/H"
         },
         {
@@ -7648,44 +7648,44 @@
           "id": "b0395",
           "kind": "text",
           "style": "Normal",
-          "text": "（3.4-3）",
+          "text": "（3-62）",
           "has_media": false,
           "has_math": true,
           "word_body_index": 540,
-          "equation_label": "3.4-3",
+          "equation_label": "3-62",
           "equation_latex": "\\mathbf r_{G/T}=(x_G,y_G,z_G)^{\\mathsf T}"
         },
         {
           "id": "b0396",
           "kind": "text",
           "style": "Normal",
-          "text": "（3.4-4）",
+          "text": "（3-63）",
           "has_media": false,
           "has_math": true,
           "word_body_index": 541,
-          "equation_label": "3.4-4",
+          "equation_label": "3-63",
           "equation_latex": "\\mathbf S(\\mathbf r)=\\begin{bmatrix}0&-z_G&y_G\\\\z_G&0&-x_G\\\\-y_G&x_G&0\\end{bmatrix}"
         },
         {
           "id": "b0397",
           "kind": "text",
           "style": "Normal",
-          "text": "（3.4-5）",
+          "text": "（3-64）",
           "has_media": false,
           "has_math": true,
           "word_body_index": 542,
-          "equation_label": "3.4-5",
+          "equation_label": "3-64",
           "equation_latex": "\\mathbf J_T=\\mathbf J_G+m[(\\mathbf r^{\\mathsf T}\\mathbf r)\\mathbf I-\\mathbf r\\mathbf r^{\\mathsf T}]"
         },
         {
           "id": "b0398",
           "kind": "text",
           "style": "Normal",
-          "text": "（3.4-6）",
+          "text": "（3-65）",
           "has_media": false,
           "has_math": true,
           "word_body_index": 543,
-          "equation_label": "3.4-6",
+          "equation_label": "3-65",
           "equation_latex": "\\mathbf M_6=\\begin{bmatrix}m\\mathbf I&-m\\mathbf S(\\mathbf r)\\\\m\\mathbf S(\\mathbf r)&\\mathbf J_T\\end{bmatrix}"
         },
         {
@@ -7755,55 +7755,55 @@
           "id": "b0408",
           "kind": "text",
           "style": "Normal",
-          "text": "（3.4-7）",
+          "text": "（3-66）",
           "has_media": false,
           "has_math": true,
           "word_body_index": 553,
-          "equation_label": "3.4-7",
+          "equation_label": "3-66",
           "equation_latex": "\\mathbf u_6=(F_x,F_y,F_z,M_x,M_y,M_z)^{\\mathsf T}"
         },
         {
           "id": "b0409",
           "kind": "text",
           "style": "Normal",
-          "text": "（3.4-8）",
+          "text": "（3-67）",
           "has_media": false,
           "has_math": true,
           "word_body_index": 554,
-          "equation_label": "3.4-8",
+          "equation_label": "3-67",
           "equation_latex": "\\mathbf a_6=(a_x,a_y,a_z,\\alpha_x,\\alpha_y,\\alpha_z)^{\\mathsf T}"
         },
         {
           "id": "b0410",
           "kind": "text",
           "style": "Normal",
-          "text": "（3.4-9）",
+          "text": "（3-68）",
           "has_media": false,
           "has_math": true,
           "word_body_index": 555,
-          "equation_label": "3.4-9",
+          "equation_label": "3-68",
           "equation_latex": "\\mathbf a_6=\\mathbf M_6^{-1}\\mathbf u_6"
         },
         {
           "id": "b0411",
           "kind": "text",
           "style": "Normal",
-          "text": "（3.4-10）",
+          "text": "（3-69）",
           "has_media": false,
           "has_math": true,
           "word_body_index": 556,
-          "equation_label": "3.4-10",
+          "equation_label": "3-69",
           "equation_latex": "\\mathbf D_6=\\mathbf M_6^{-1},\\qquad \\mathbf M_{6,D}=\\mathbf D_6^{-1}"
         },
         {
           "id": "b0412",
           "kind": "text",
           "style": "Normal",
-          "text": "（3.4-11）",
+          "text": "（3-70）",
           "has_media": false,
           "has_math": true,
           "word_body_index": 557,
-          "equation_label": "3.4-11",
+          "equation_label": "3-70",
           "equation_latex": "\\mathbf M_{6,B}=\\mathbf B_6^{-1}"
         },
         {
@@ -7855,11 +7855,11 @@
           "id": "b0418",
           "kind": "text",
           "style": "Normal",
-          "text": "（3.4-12）",
+          "text": "（3-71）",
           "has_media": false,
           "has_math": true,
           "word_body_index": 563,
-          "equation_label": "3.4-12",
+          "equation_label": "3-71",
           "equation_latex": "\\mathbf R_{\\rm OF\\to A}=\\begin{bmatrix}0&1&0\\\\0&0&1\\\\1&0&0\\end{bmatrix},\\qquad\\mathbf v_A=\\mathbf R_{\\rm OF\\to A}\\mathbf v_{\\rm OF}"
         },
         {
@@ -8880,7 +8880,7 @@
           "id": "v7-0470-00",
           "kind": "text",
           "style": "Normal",
-          "text": "正常湍流与极端湍流模型的目标标准差见式（3.2-3）与式（3.2-4）。两类工况在相同平均风速下对比；ETM对应IEC DLC 1.3的相关研究条件[6,9]。",
+          "text": "正常湍流与极端湍流模型的目标标准差见式（3-8）与式（3-9）。两类工况在相同平均风速下对比；ETM对应IEC DLC 1.3的相关研究条件[6,9]。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 629
@@ -9257,22 +9257,22 @@
           "id": "b0509",
           "kind": "text",
           "style": "Normal",
-          "text": "（3.5-1）",
+          "text": "（3-72）",
           "has_media": false,
           "has_math": true,
           "word_body_index": 652,
-          "equation_label": "3.5-1",
+          "equation_label": "3-72",
           "equation_latex": "u_{\\rm top}(t)=\\sqrt{\\mathrm{YawBrTDxp}(t)^2+\\mathrm{YawBrTDyp}(t)^2}"
         },
         {
           "id": "b0510",
           "kind": "text",
           "style": "Normal",
-          "text": "（3.5-2）",
+          "text": "（3-73）",
           "has_media": false,
           "has_math": true,
           "word_body_index": 653,
-          "equation_label": "3.5-2",
+          "equation_label": "3-73",
           "equation_latex": "M_b(t)=\\sqrt{\\mathrm{TwrBsMxt}(t)^2+\\mathrm{TwrBsMyt}(t)^2}"
         },
         {
@@ -9288,22 +9288,22 @@
           "id": "b0512",
           "kind": "text",
           "style": "Normal",
-          "text": "（3.5-3）",
+          "text": "（3-74）",
           "has_media": false,
           "has_math": true,
           "word_body_index": 655,
-          "equation_label": "3.5-3",
+          "equation_label": "3-74",
           "equation_latex": "R_{\\max}=\\max_{100\\,{\\rm s}\\le t\\le700\\,{\\rm s}}R(t),\\qquad R_{\\rm rms}=\\sqrt{\\frac1N\\sum_{k=1}^N R_k^2}"
         },
         {
           "id": "b0513",
           "kind": "text",
           "style": "Normal",
-          "text": "（3.5-4）",
+          "text": "（3-75）",
           "has_media": false,
           "has_math": true,
           "word_body_index": 656,
-          "equation_label": "3.5-4",
+          "equation_label": "3-75",
           "equation_latex": "\\bar R=\\frac16\\sum_{s=1}^6 R_s,\\qquad s_R=\\sqrt{\\frac15\\sum_{s=1}^6(R_s-\\bar R)^2}"
         },
         {
@@ -9319,11 +9319,11 @@
           "id": "b0515",
           "kind": "text",
           "style": "Normal",
-          "text": "（3.5-5）",
+          "text": "（3-76）",
           "has_media": false,
           "has_math": true,
           "word_body_index": 658,
-          "equation_label": "3.5-5",
+          "equation_label": "3-76",
           "equation_latex": "\\eta_{\\rm ETM/NTM}=\\frac{\\bar R_{\\rm ETM}-\\bar R_{\\rm NTM}}{\\bar R_{\\rm NTM}}\\times100\\%"
         },
         {
@@ -9803,11 +9803,11 @@
           "id": "b0533",
           "kind": "text",
           "style": "Normal",
-          "text": "（3.5-6）",
+          "text": "（3-77）",
           "has_media": false,
           "has_math": true,
           "word_body_index": 676,
-          "equation_label": "3.5-6",
+          "equation_label": "3-77",
           "equation_latex": "R_i=\\lvert x_{\\max,i}-x_{\\min,i}\\rvert,\\qquad A_i=R_i/2,\\qquad M_i=(x_{\\max,i}+x_{\\min,i})/2"
         },
         {
@@ -9823,11 +9823,11 @@
           "id": "b0535",
           "kind": "text",
           "style": "Normal",
-          "text": "（3.5-7）",
+          "text": "（3-78）",
           "has_media": false,
           "has_math": true,
           "word_body_index": 678,
-          "equation_label": "3.5-7",
+          "equation_label": "3-78",
           "equation_latex": "\\mathrm{DEL}_m=\\left(\\frac{\\sum_i n_i R_i^m}{N_{\\rm eq}}\\right)^{1/m},\\qquad m=4,\\quad N_{\\rm eq}=10^5"
         },
         {
@@ -10299,12 +10299,12 @@
           "id": "eq-r10-028",
           "kind": "text",
           "style": "Normal",
-          "text": "（3-地震1）",
+          "text": "（3-79）",
           "has_media": false,
           "has_math": false,
           "online_only": true,
           "equation_latex": "\\mathbf M\\ddot{\\mathbf u}+\\mathbf C\\dot{\\mathbf u}+\\mathbf f_{\\mathrm{int}}(\\mathbf u;\\mathbf z)-\\mathbf f_{\\mathrm{int}}(\\mathbf 0;\\mathbf z_0)=-\\mathbf M(\\mathbf r_X a_X+\\mathbf r_Z a_Z)",
-          "equation_label": "3-地震1"
+          "equation_label": "3-79"
         },
         {
           "id": "eq-r10-029",
@@ -10415,7 +10415,7 @@
         {
           "id": "deg26-5",
           "kind": "text",
-          "text": "在质量归一化坐标下，第j阶模态方程见式（3.10-1）。右端第一项为第j阶广义风力，第二项由水平地面加速度与模态参与系数组成。以1ETM_EQ05为例，将两类广义力合并后直接积分，与分别积分再叠加所得40个通道结果比较。逐通道按自身幅值归一化，最大差为2.84×10⁻¹²。该数值检验积分与叠加的一致性；整塔接触、筋束受力及加速度参考系分别核对。Brown等[28]采用2.8 MW实机的同期来流和运行观测分区间检验模拟载荷。本文使用同一方程的两种积分结果核查叠加运算，另以低预压详细模型的纯风起始段对照结构响应；两项比较的参照量和时窗分别报告。",
+          "text": "在质量归一化坐标下，第j阶模态方程见式（3-80）。右端第一项为第j阶广义风力，第二项由水平地面加速度与模态参与系数组成。以1ETM_EQ05为例，将两类广义力合并后直接积分，与分别积分再叠加所得40个通道结果比较。逐通道按自身幅值归一化，最大差为2.84×10⁻¹²。该数值检验积分与叠加的一致性；整塔接触、筋束受力及加速度参考系分别核对。Brown等[28]采用2.8 MW实机的同期来流和运行观测分区间检验模拟载荷。本文使用同一方程的两种积分结果核查叠加运算，另以低预压详细模型的纯风起始段对照结构响应；两项比较的参照量和时窗分别报告。",
           "style": "Normal",
           "has_media": false,
           "has_math": false
@@ -10435,8 +10435,8 @@
         {
           "id": "meq-3.10-1",
           "kind": "text",
-          "text": "（3.10-1）",
-          "equation_label": "3.10-1",
+          "text": "（3-80）",
+          "equation_label": "3-80",
           "equation_latex": "\\ddot q_j+2\\xi_j\\omega_j\\dot q_j+\\omega_j^2q_j=p_{w,j}(t)-\\boldsymbol\\Gamma_j^{\\mathsf T}\\mathbf a_g(t)",
           "has_math": true,
           "has_media": false,
@@ -13395,7 +13395,7 @@
     }
   ],
   "online_revision": {
-    "version": "V22",
+    "version": "V23",
     "date": "2026-12-03",
     "scope": "23 deterministic reduced-order cases; detailed design-prestress full time histories pending",
     "source_gate": "74fb3aee9dfef058b972a3f0e03aa571319c2fe2",
