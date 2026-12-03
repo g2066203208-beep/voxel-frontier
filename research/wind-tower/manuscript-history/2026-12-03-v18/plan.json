@@ -1,0 +1,23 @@
+{
+  "basis": "V16 four known heights, two times; candidate chosen after viewing prior results",
+  "test_upper": [
+    8,
+    14,
+    20,
+    26
+  ],
+  "selection": "fixed 6-segment spacing; all outside V16",
+  "time_s": 5,
+  "primary_error": "absolute gap difference between short model and detailed model, mm",
+  "indicator": "absolute difference between short and long model gaps, mm",
+  "baselines": [
+    "short model opening",
+    "absolute difference of short and long area fractions"
+  ],
+  "score": [
+    "Spearman rank correlation with primary error",
+    "whether single highest-risk joint is captured",
+    "MAE from scaling indicator by one factor fit without intercept on eight historical states"
+  ],
+  "no_tuning": true
+}
