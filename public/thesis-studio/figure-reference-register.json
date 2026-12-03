@@ -1,10 +1,10 @@
 {
-  "version": "V18",
+  "version": "V20",
   "scope": "登记在线正文中明确标记的图件（包括旧版figure块及新图题）；无显式图件标记的历史文本需另核查。ARCHIVED只表示仓库有对应拼图，未代表网页实际显示验收。 R51补录三张此前漏登记的RNA图，保留两张历史图（原登记块ID对应旧图）待核；METHOD_ONLY不计同类完成。",
   "rule": "每幅正文图必须具有独立同类型文献真实原图对照拼图及来源，未通过不定稿；不强行匹配不同物理量。原创图如无完全对应图，注明最接近的参考、差异及理由，经审阅后决定。",
   "counts": {
     "ARCHIVED": 13,
-    "UNREVIEWED": 48
+    "UNREVIEWED": 50
   },
   "figures": [
     {
@@ -629,6 +629,24 @@
       "status": "UNREVIEWED",
       "quality": "PROJECT_DATA_OR_METHOD_DIAGRAM",
       "note": "起震时移121点，三种股数，七条基准及四条复核地震记录。"
+    },
+    {
+      "id": "v20-intensity",
+      "chapter": "05",
+      "asset": "./thesis-figures/地震动幅值与控制台站.png",
+      "caption": "图5-4　四条地震记录的幅值处理对控制台站与筋束加速度排序的影响（阻尼比2%）",
+      "status": "UNREVIEWED",
+      "quality": "PROJECT_DATA_OR_METHOD_DIAGRAM",
+      "note": "本项目时程结果及原生ODB场数据。"
+    },
+    {
+      "id": "v20-damage",
+      "chapter": "06",
+      "asset": "./thesis-figures/预压过程中顶节混凝土受拉损伤.png",
+      "caption": "图6-6　预压平衡过程中第31节混凝土塔段的受拉损伤变量分布（步进度0.388281）",
+      "status": "UNREVIEWED",
+      "quality": "PROJECT_DATA_OR_METHOD_DIAGRAM",
+      "note": "本项目时程结果及原生ODB场数据。"
     }
   ],
   "quality_counts": {
@@ -638,7 +656,7 @@
     "R53_RAW_RECOMPUTED_VISUAL_INSPECTED": 8,
     "SOURCE_PAGE_COMPARED": 11,
     "R24_SOURCE_REDRAW_UNRENDERED": 2,
-    "PROJECT_DATA_OR_METHOD_DIAGRAM": 12,
+    "PROJECT_DATA_OR_METHOD_DIAGRAM": 14,
     "R51_RENDERED_SOURCE_COMPARISON": 4,
     "MISSING_EXPLICIT_ASSET": 2,
     "R43_SOURCE_REDRAW_RENDERED_VISUAL_REVIEW_PENDING": 4,

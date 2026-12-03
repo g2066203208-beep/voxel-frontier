@@ -1,0 +1,24 @@
+Analysis initiated from SIMULIA established products
+Abaqus JOB P9_EQ04
+Abaqus 2025
+Abaqus License Manager checked out the following licenses:
+Abaqus/Standard checked out 8 tokens from Flexnet server DESKTOP-1MEIMCL.
+<9991 out of 9999 licenses remain available>.
+Begin Analysis Input File Processor
+12/3/2026 5:27:24 PM
+Run pre.exe
+12/3/2026 5:27:44 PM
+End Analysis Input File Processor
+Begin Abaqus/Standard Analysis
+12/3/2026 5:27:44 PM
+Run standard.exe
+Thu 03 Dec 2026 05:36:07 PM 中国标准时间: Terminate request received from REME on DESKTOP-1MEIMCL
+12/3/2026 5:36:53 PM
+Abaqus Error: Abaqus/Standard Analysis exited with an error - Please see the 
+message file for possible error messages if the file exists.
+Begin SIM Wrap-up
+12/3/2026 5:36:53 PM
+Run SMASimUtility.exe
+12/3/2026 5:36:54 PM
+End SIM Wrap-up
+Abaqus/Analysis exited with errors
