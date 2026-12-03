@@ -1,0 +1,23 @@
+*Heading
+Tangent comparisons at converged low-prestress gravity equilibrium
+*Restart, read, step=3, inc=15, end step
+*Step,name=RingX,perturbation
+*Static
+*Cload
+SET_TOWER_TOP,1,20.8333333333333
+*Output,field
+*Node Output,nset=SET_TOWER_TOP
+U
+*Node Output,nset=SET_RNA_RP
+U
+*End Step
+*Step,name=RnaX,perturbation
+*Static
+*Cload
+SET_RNA_RP,1,1000
+*Output,field
+*Node Output,nset=SET_TOWER_TOP
+U
+*Node Output,nset=SET_RNA_RP
+U
+*End Step
