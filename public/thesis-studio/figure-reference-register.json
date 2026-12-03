@@ -1,10 +1,10 @@
 {
-  "version": "V8-R55-WIND-EQ-DIAGNOSTIC",
+  "version": "V10",
   "scope": "登记在线正文中明确标记的图件（包括旧版figure块及新图题）；无显式图件标记的历史文本需另核查。ARCHIVED只表示仓库有对应拼图，未代表网页实际显示验收。 R51补录三张此前漏登记的RNA图，保留两张历史图（原登记块ID对应旧图）待核；METHOD_ONLY不计同类完成。",
   "rule": "每幅正文图必须具有独立同类型文献真实原图对照拼图及来源，未通过不定稿；不强行匹配不同物理量。原创图如无完全对应图，注明最接近的参考、差异及理由，经审阅后决定。",
   "counts": {
     "ARCHIVED": 16,
-    "UNREVIEWED": 29
+    "UNREVIEWED": 34
   },
   "figures": [
     {
@@ -219,26 +219,29 @@
     {
       "chapter": "03",
       "id": "b0384",
-      "caption": "图3-6  Abaqus ODB提取的低阶弯曲模态候选结果",
-      "asset": null,
+      "caption": "图3-6　混塔截面振型提取与降阶拟合方法",
+      "asset": "./degree-plates-v10/mode-fit.png",
       "status": "UNREVIEWED",
-      "quality": "MISSING_EXPLICIT_ASSET"
+      "quality": "PROJECT_DATA_OR_METHOD_DIAGRAM",
+      "note": "主稿V10实际图件；独立文献对照按原登记规则单列。"
     },
     {
       "chapter": "03",
       "id": "b0401",
-      "caption": "图3-7  Abaqus与OpenFAST RNA双6×6空间动力身份验证流程",
-      "asset": null,
+      "caption": "图3-7　统一塔顶参考点的RNA空间惯性核对方法",
+      "asset": "./degree-plates-v10/rna-check.png",
       "status": "UNREVIEWED",
-      "quality": "MISSING_EXPLICIT_ASSET"
+      "quality": "PROJECT_DATA_OR_METHOD_DIAGRAM",
+      "note": "主稿V10实际图件；独立文献对照按原登记规则单列。"
     },
     {
       "chapter": "03",
       "id": "b0462",
-      "caption": "图3-9  五个代表ROSCO工作点的OpenFAST运行Campbell阶段结果",
-      "asset": null,
+      "caption": "图3-9　五个运行风速下塔架前后向及侧向弯曲模态频率",
+      "asset": "./degree-plates-v10/operating-modes.png",
       "status": "UNREVIEWED",
-      "quality": "MISSING_EXPLICIT_ASSET"
+      "quality": "PROJECT_DATA_OR_METHOD_DIAGRAM",
+      "note": "主稿V10实际图件；独立文献对照按原登记规则单列。"
     },
     {
       "chapter": "03",
@@ -286,10 +289,11 @@
     {
       "chapter": "03",
       "id": "b0541",
-      "caption": "图3-10 多体柔性RNA与混合塔架分区动力学模型示意",
-      "asset": null,
+      "caption": "图3-10　上部机组与混合塔架的塔顶荷载接口",
+      "asset": "./degree-plates-v10/interface.png",
       "status": "UNREVIEWED",
-      "quality": "MISSING_EXPLICIT_ASSET"
+      "quality": "PROJECT_DATA_OR_METHOD_DIAGRAM",
+      "note": "主稿V10实际图件；独立文献对照按原登记规则单列。"
     },
     {
       "chapter": "03",
@@ -453,6 +457,51 @@
       "quality": "R55_SOURCE_VERIFIED_FIGURE",
       "note": "真实R54时程，按名义RNA几何移置至SET_RNA_RP，原生求解未执行。既有Qiu等图A4轮毂六分量原图是候选参考，参考点不同，尚未完成独立拼图及适用性审查。",
       "receipt": "inp-archive/R55_FULL_WIND_EQ_DIAGNOSTIC/receipt.json"
+    },
+    {
+      "id": "deg26-8",
+      "chapter": "04",
+      "caption": "图4-1 两种风输入下七组地震对应的震后峰值",
+      "asset": "./simplified-study-20261203/combined.png",
+      "status": "UNREVIEWED",
+      "quality": "PROJECT_DATA_OR_METHOD_DIAGRAM",
+      "note": "主稿V10实际图件；独立文献对照按原登记规则单列。"
+    },
+    {
+      "id": "results-4-2",
+      "chapter": "04",
+      "caption": "图4-2　设计配置下14个联合工况在三项需求中的名次（1为最大）",
+      "asset": "./degree-plates-v10/ranks.png",
+      "status": "UNREVIEWED",
+      "quality": "PROJECT_DATA_OR_METHOD_DIAGRAM",
+      "note": "主稿V10实际图件；独立文献对照按原登记规则单列。"
+    },
+    {
+      "id": "ed10-fig-5-1",
+      "chapter": "05",
+      "caption": "图5-1　阻尼及起震时刻对三项联合响应包络变化率的影响",
+      "asset": "./degree-plates-v10/sensitivity.png",
+      "status": "UNREVIEWED",
+      "quality": "PROJECT_DATA_OR_METHOD_DIAGRAM",
+      "note": "主稿V10实际图件；独立文献对照按原登记规则单列。"
+    },
+    {
+      "id": "deg26-22",
+      "chapter": "06",
+      "caption": "图6-1 接缝面积损失的时序、沿高分布与局部试件对照",
+      "asset": "./simplified-study-20261203/joint_evidence.png",
+      "status": "UNREVIEWED",
+      "quality": "PROJECT_DATA_OR_METHOD_DIAGRAM",
+      "note": "主稿V10实际图件；独立文献对照按原登记规则单列。"
+    },
+    {
+      "id": "ed10-fig-6-2",
+      "chapter": "06",
+      "caption": "图6-2　低预压整塔风载步中四道接缝的接触面积时程",
+      "asset": "./degree-plates-v10/contact-time.png",
+      "status": "UNREVIEWED",
+      "quality": "PROJECT_DATA_OR_METHOD_DIAGRAM",
+      "note": "主稿V10实际图件；独立文献对照按原登记规则单列。"
     }
   ],
   "quality_counts": {
@@ -462,8 +511,9 @@
     "R53_RAW_RECOMPUTED_VISUAL_INSPECTED": 8,
     "R23_SOURCE_REDRAW_UNRENDERED": 1,
     "R24_SOURCE_REDRAW_UNRENDERED": 3,
-    "MISSING_EXPLICIT_ASSET": 6,
+    "PROJECT_DATA_OR_METHOD_DIAGRAM": 9,
     "R51_RENDERED_SOURCE_COMPARISON": 4,
+    "MISSING_EXPLICIT_ASSET": 2,
     "R43_SOURCE_REDRAW_RENDERED_VISUAL_REVIEW_PENDING": 4,
     "R27_SOURCE_RECEIPT_REREAD": 2,
     "FULL_INTERVAL_PAIR_PENDING": 1,

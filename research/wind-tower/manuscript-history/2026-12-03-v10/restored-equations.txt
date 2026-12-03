@@ -1,0 +1,42 @@
+b0214|2-4|U_{\rm top}=(4.0\,\mathrm m)t_{\rm step}=(4.0\,\mathrm m)(0.2252814472)=0.9011257888\,\mathrm m
+b0248|2-7|(\mathbf K-\omega_j^2\mathbf M)\boldsymbol\phi_j=\mathbf0,\qquad f_j=\omega_j/(2\pi)
+b0254|2-8|I_c(x)=\frac{\pi}{64}\left[D_o^4(x)-D_i^4(x)\right]
+b0256|2-9|I_{\rm rb}(x)=\sum_k A_{s,k}d_k^2
+b0258|2-10|K_{\rm eff}(x)=E_c(x)I_c(x)+\sum_k E_s A_{s,k}d_k^2,\quad 0\le x\le112\,\mathrm m
+b0264|2-11|\mathcal L_j(x)=\frac{\mathrm d^2}{\mathrm dx^2}\left(K(x)\frac{\mathrm d^2 y_j}{\mathrm dx^2}\right)
+b0266|2-12|\xi_{e,j}=\frac{\xi_c\int_0^{112}\mathcal L_j y_j\,\mathrm dx+\xi_s\int_{112}^{158}\mathcal L_j y_j\,\mathrm dx}{\int_0^{158}\mathcal L_j y_j\,\mathrm dx}
+b0268|2-13|D_{r,j}=\int_{\Omega_r}K(x)(y_j'')^2\,\mathrm dx+\left[y_j V_j-y_j'M_j\right]_{\partial\Omega_r}
+b0270|2-14|D_{{\rm RNA},j}=\omega_j^2\mathbf q_j^{\mathsf T}\mathbf M_{2,j}\mathbf q_j
+b0276|2-15|\xi_{\rm SS1}=\frac{0.05(2.838524\times10^7)+0.02(3.942571\times10^6)}{3.232781\times10^7}
+b0280|2-16|\mathbf C=\alpha_R\mathbf M+\beta_R\mathbf K
+b0282|2-17|\xi_j=\frac{\alpha_R}{2\omega_j}+\frac{\beta_R\omega_j}{2}
+b0285|2-18|\beta_R=\frac{2(\xi_2\omega_2-\xi_1\omega_1)}{\omega_2^2-\omega_1^2},\qquad\alpha_R=2\xi_1\omega_1-\beta_R\omega_1^2
+b0296|2-19|\delta_{1/2}=-bT/2
+b0298|2-20|\xi=\frac{\delta_{1/2}}{\sqrt{\pi^2+\delta_{1/2}^2}}
+b0338|3.1-5|P_{\rm Jiayu}(B_k)=N_k/N
+b0381|3-1|\phi(x)=\sum_{k=2}^6 a_k x^k,\qquad x=z/H
+b0395|3.4-1|\mathbf r_{G/T}=(x_G,y_G,z_G)^{\mathsf T}
+b0396|3.4-2|\mathbf S(\mathbf r)=\begin{bmatrix}0&-z_G&y_G\\z_G&0&-x_G\\-y_G&x_G&0\end{bmatrix}
+b0397|3.4-3|\mathbf J_T=\mathbf J_G+m[(\mathbf r^{\mathsf T}\mathbf r)\mathbf I-\mathbf r\mathbf r^{\mathsf T}]
+b0398|3.4-4|\mathbf M_6=\begin{bmatrix}m\mathbf I&-m\mathbf S(\mathbf r)\\m\mathbf S(\mathbf r)&\mathbf J_T\end{bmatrix}
+b0408|3.4-5|\mathbf u_6=(F_x,F_y,F_z,M_x,M_y,M_z)^{\mathsf T}
+b0409|3.4-6|\mathbf a_6=(a_x,a_y,a_z,\alpha_x,\alpha_y,\alpha_z)^{\mathsf T}
+b0410|3.4-7|\mathbf a_6=\mathbf M_6^{-1}\mathbf u_6
+b0411|3.4-8|\mathbf D_6=\mathbf M_6^{-1},\qquad \mathbf M_{6,D}=\mathbf D_6^{-1}
+b0412|3.4-9|\mathbf M_{6,B}=\mathbf B_6^{-1}
+b0418|3.4-10|\mathbf R_{\rm OF\to A}=\begin{bmatrix}0&1&0\\0&0&1\\1&0&0\end{bmatrix},\qquad\mathbf v_A=\mathbf R_{\rm OF\to A}\mathbf v_{\rm OF}
+b0509|3.5-1|u_{\rm top}(t)=\sqrt{\mathrm{YawBrTDxp}(t)^2+\mathrm{YawBrTDyp}(t)^2}
+b0510|3.5-2|M_b(t)=\sqrt{\mathrm{TwrBsMxt}(t)^2+\mathrm{TwrBsMyt}(t)^2}
+b0512|3.5-3|R_{\max}=\max_{100\,{\rm s}\le t\le700\,{\rm s}}R(t),\qquad R_{\rm rms}=\sqrt{\frac1N\sum_{k=1}^N R_k^2}
+b0513|3.5-4|\bar R=\frac16\sum_{s=1}^6 R_s,\qquad s_R=\sqrt{\frac15\sum_{s=1}^6(R_s-\bar R)^2}
+b0515|3.5-5|\eta_{\rm ETM/NTM}=\frac{\bar R_{\rm ETM}-\bar R_{\rm NTM}}{\bar R_{\rm NTM}}\times100\%
+b0533|3.5-6|R_i=\lvert x_{\max,i}-x_{\min,i}\rvert,\qquad A_i=R_i/2,\qquad M_i=(x_{\max,i}+x_{\min,i})/2
+b0535|3.5-7|\mathrm{DEL}_m=\left(\frac{\sum_i n_i R_i^m}{N_{\rm eq}}\right)^{1/m},\qquad m=4,\quad N_{\rm eq}=10^5
+b0549|3-1a|EI_x(r_i)=E(r_i)I_x(r_i),\quad EI_y(r_i)=E(r_i)I_y(r_i),\quad GJ(r_i)=G(r_i)K_t(r_i)
+b0551|3-1b|g(r_i)=g(r_a)+\frac{r_i-r_a}{r_b-r_a}[g(r_b)-g(r_a)]
+b0570|3-1c|m_b=\sum_{i=1}^{50}\frac{m(r_i)+m(r_{i+1})}{2}(r_{i+1}-r_i)
+b0571|3-1d|\delta_m=\frac{\lvert m_{\rm HAWC2}-m_{\rm OpenFAST}\rvert}{m_{\rm HAWC2}}\times100\%=0.039\%
+b0578|3-1e|\mathbf K\boldsymbol\phi_j=\omega_j^2\mathbf M\boldsymbol\phi_j,\qquad f_j=\omega_j/(2\pi)
+b0580|3-1f|\delta_{f,j}=\frac{\lvert f_{{\rm SP},j}-f_{{\rm ref},j}\rvert}{f_{{\rm ref},j}}\times100\%
+b0590|3-1g|N_c(r)=\int_r^R m(s)\Omega^2s\,\mathrm ds
+b0625|3-2|\mathbf M_B=\mathbf M_A+\mathbf r_{BA}\times\mathbf F
