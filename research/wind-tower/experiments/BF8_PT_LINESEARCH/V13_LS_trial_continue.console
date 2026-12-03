@@ -1,0 +1,21 @@
+Begin SIM to Input File Converter
+12/3/2026 11:48:08 AM
+Run inpST_sim2inp.exe
+!!! THE API HAS DETECTED AN INTERNAL LOGIC ERROR.
+!!! id.Category() == SMASimCategoryDataRecord
+!!! TRACEBACK:
+!!!   SMASimPosition::GetDataRecord
+!!!   inpS_printStaticStep
+!!!   inpS_printStatic
+!!!   inpS_printStep
+!!!   inpS_Sim2Inp::PrintSteps
+!!!   inpS_Sim2Inp::Print
+!!!   <stack frame not available>
+!!!   <stack frame not available>
+!!!   <stack frame not available>
+!!!   BaseThreadInitThunk
+!!!   RtlUserThreadStart
+ERROR: Unknown error occured during sim->inp conversion.
+12/3/2026 11:48:09 AM
+Abaqus Error: SIM to Input File Converter exited with an error.
+Abaqus continue procedure exited with error(s).
