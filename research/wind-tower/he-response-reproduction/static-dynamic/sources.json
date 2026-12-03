@@ -1,0 +1,42 @@
+[
+  {
+    "station": "San Onofre",
+    "component": "N33E",
+    "file": 157,
+    "sha256": "54ba9197150b8310bdb4eaa00bd3c19738ce397572ccab838e8d064ba2d1cae6",
+    "duration": 52.46,
+    "peak_header_cm_s2": 11.95063,
+    "dt": 0.02,
+    "url": "https://www.ngdc.noaa.gov/hazard/data/cdroms/EQ_StrongMotion_v1/data/usaca13/records/usaca13.157"
+  },
+  {
+    "station": "San Onofre",
+    "component": "N57W",
+    "file": 158,
+    "sha256": "e6f8d25f81aaac391e45910cb0864ce8a69215075886c6c0cb9d9b30a2ea7e53",
+    "duration": 52.5,
+    "peak_header_cm_s2": -15.87194,
+    "dt": 0.02,
+    "url": "https://www.ngdc.noaa.gov/hazard/data/cdroms/EQ_StrongMotion_v1/data/usaca13/records/usaca13.158"
+  },
+  {
+    "station": "Whittier Narrows Dam",
+    "component": "S37E",
+    "file": 202,
+    "sha256": "2b643c9ff46dc5a1a86eca18190099c807b04bb84cf04fde7f58e92722a016fc",
+    "duration": 58.68,
+    "peak_header_cm_s2": 95.72147,
+    "dt": 0.02,
+    "url": "https://www.ngdc.noaa.gov/hazard/data/cdroms/EQ_StrongMotion_v1/data/usaca13/records/usaca13.202"
+  },
+  {
+    "station": "Whittier Narrows Dam",
+    "component": "S53W",
+    "file": 203,
+    "sha256": "e1df55180b0f49a42d4ddb220a2afcd974175db9fe182ee3bb7e3f7b5970b1a1",
+    "duration": 58.7,
+    "peak_header_cm_s2": -96.6835,
+    "dt": 0.02,
+    "url": "https://www.ngdc.noaa.gov/hazard/data/cdroms/EQ_StrongMotion_v1/data/usaca13/records/usaca13.203"
+  }
+]
