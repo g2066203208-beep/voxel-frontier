@@ -1,0 +1,320 @@
+[
+  [
+    "图2-1",
+    "低预压整塔承重塔身及第17节混凝土塔段有限元网格",
+    "new:mesh",
+    "图2-1 低预压整塔承重塔身及第17节混凝土塔段有限元网格.png"
+  ],
+  [
+    "图2-2",
+    "C65与C70混凝土应力—应变及损伤因子—应变曲线",
+    "./inp-archive/REV22_REVIEW/cdp-matched-total-strain.svg",
+    "图2-2 C65与C70混凝土应力—应变及损伤因子—应变曲线.svg"
+  ],
+  [
+    "图2-3",
+    "CSEG01混凝土塔节钢筋布置候选",
+    "./rebar-verification/r43-fig-cage.svg",
+    "图2-3 CSEG01混凝土塔节钢筋布置候选.svg"
+  ],
+  [
+    "图2-4",
+    "有效厚度及斜压折减系数对需求比的影响",
+    "./rebar-verification/r43-fig-strut.svg",
+    "图2-4 有效厚度及斜压折减系数对需求比的影响.svg"
+  ],
+  [
+    "图2-5",
+    "S06选定组合状态的逐段需求比",
+    "./rebar-verification/r43-fig-section.svg",
+    "图2-5 S06选定组合状态的逐段需求比.svg"
+  ],
+  [
+    "图2-6",
+    "三种假定预应力水平的最大应变比",
+    "./rebar-verification/r43-fig-pt.svg",
+    "图2-6 三种假定预应力水平的最大应变比.svg"
+  ],
+  [
+    "图2-7",
+    "两组历史推覆算例塔顶反力—位移曲线（归档图数字化重绘）",
+    "./editor-data/manuscript-figures-v6/FIG_2_1.png",
+    "图2-7 两组历史推覆算例塔顶反力—位移曲线（归档图数字化重绘）.png"
+  ],
+  [
+    "图2-8",
+    "两组历史推覆算例人工能占内能比例（归档图数字化重绘）",
+    "./editor-data/manuscript-figures-v6/FIG_2_2.png",
+    "图2-8 两组历史推覆算例人工能占内能比例（归档图数字化重绘）.png"
+  ],
+  [
+    "图2-9",
+    "一阶水平弯曲频率对比",
+    "./editor-data/manuscript-figures-v6/FIG_2_3.png",
+    "图2-9 一阶水平弯曲频率对比.png"
+  ],
+  [
+    "图2-10",
+    "前30阶模态累计有效质量参与率",
+    "./editor-data/manuscript-figures-v6/FIG_2_4.png",
+    "图2-10 前30阶模态累计有效质量参与率.png"
+  ],
+  [
+    "图3-1",
+    "2005—2025年ERA5年平均风速变化",
+    "./figure-audit/R53/b0332.svg",
+    "图3-1 2005—2025年ERA5年平均风速变化.svg"
+  ],
+  [
+    "图3-2",
+    "2005—2025年ERA5 100 m逐小时风速经验超越曲线",
+    "./figure-audit/R53/b0335.svg",
+    "图3-2 2005—2025年ERA5 100 m逐小时风速经验超越曲线.svg"
+  ],
+  [
+    "图3-3",
+    "2005—2025年ERA5月平均风速气候态",
+    "./figure-audit/R53/b0341.svg",
+    "图3-3 2005—2025年ERA5月平均风速气候态.svg"
+  ],
+  [
+    "图3-4",
+    "2005—2025年ERA5 100 m风速—风向联合频率玫瑰图",
+    "./figure-audit/R53/b0344.svg",
+    "图3-4 2005—2025年ERA5 100 m风速—风向联合频率玫瑰图.svg"
+  ],
+  [
+    "图3-5",
+    "ERA5高风样本（V100≥P95=8.385 m/s）方向玫瑰图",
+    "./figure-audit/R53/b0346.svg",
+    "图3-5 ERA5高风样本（V100≥P95=8.385 m-s）方向玫瑰图.svg"
+  ],
+  [
+    "图3-6",
+    "ERA5 10—100 m逐时风切变指数分布",
+    "./figure-audit/R53/b0349.svg",
+    "图3-6 ERA5 10—100 m逐时风切变指数分布.svg"
+  ],
+  [
+    "图3-7",
+    "160 m风速外推与项目公开值交叉核查",
+    "./figure-audit/R53/b0351.svg",
+    "图3-7 160 m风速外推与项目公开值交叉核查.svg"
+  ],
+  [
+    "图3-8",
+    "ERA5年最大风速GEV返回水平敏感性",
+    "./figure-audit/R53/b0354.svg",
+    "图3-8 ERA5年最大风速GEV返回水平敏感性.svg"
+  ],
+  [
+    "图3-9",
+    "随机风场离散示意图",
+    "./wind-figures/core/01_wind_grid.svg",
+    "图3-9 随机风场离散示意图.svg"
+  ],
+  [
+    "图3-10",
+    "轮毂中心纵向风速时程",
+    "new:wind-history",
+    "图3-10 轮毂中心纵向风速时程.png"
+  ],
+  [
+    "图3-11",
+    "轮毂中心风速自谱与Kaimal目标谱对比",
+    "new:wind-spectrum",
+    "图3-11 轮毂中心风速自谱与Kaimal目标谱对比.png"
+  ],
+  [
+    "图3-12",
+    "额定风速下两种湍流输入的平均纵向风速和湍流强度剖面",
+    "new:profiles",
+    "图3-12 额定风速下两种湍流输入的平均纵向风速和湍流强度剖面.png"
+  ],
+  [
+    "图3-13",
+    "环形流管与叶片展向离散示意图",
+    "./downloads/bem-streamtube-rotor-v9.svg",
+    "图3-13 环形流管与叶片展向离散示意图.svg"
+  ],
+  [
+    "图3-14",
+    "叶素相对速度、攻角及气动力分解示意图",
+    "./downloads/bem-airfoil-velocity-force-v9.svg",
+    "图3-14 叶素相对速度、攻角及气动力分解示意图.svg"
+  ],
+  [
+    "图3-15",
+    "额定风速下塔身纵向风阻线荷载沿高程分布",
+    "./wind-figures/tower-drag/01_heightwise_drag.svg",
+    "图3-15 额定风速下塔身纵向风阻线荷载沿高程分布.svg"
+  ],
+  [
+    "图3-16",
+    "额定风速下塔身风阻合力及基底一阶矩时程",
+    "./wind-figures/tower-drag/02_resultant_histories.svg",
+    "图3-16 额定风速下塔身风阻合力及基底一阶矩时程.svg"
+  ],
+  [
+    "图3-17",
+    "不同参考风速下塔身风阻峰值及阻力系数敏感性",
+    "./wind-figures/tower-drag/03_cd_sensitivity_r24.svg",
+    "图3-17 不同参考风速下塔身风阻峰值及阻力系数敏感性.svg"
+  ],
+  [
+    "图3-18",
+    "额定风速下RNA参考点六分量等效气动荷载时程",
+    "./inp-archive/R55_FULL_WIND_EQ_DIAGNOSTIC/rna_RP_wrench.svg",
+    "图3-18 额定风速下RNA参考点六分量等效气动荷载时程.svg"
+  ],
+  [
+    "图3-19",
+    "前两阶水平弯曲振型的截面平均值与多项式拟合",
+    "new:mode-fit",
+    "图3-19 前两阶水平弯曲振型的截面平均值与多项式拟合.png"
+  ],
+  [
+    "图3-20",
+    "五个运行风速下塔架前后向及侧向弯曲模态频率",
+    "./degree-plates-v10/operating-modes.png",
+    "图3-20 五个运行风速下塔架前后向及侧向弯曲模态频率.png"
+  ],
+  [
+    "图3-21",
+    "三组参考风速下NTM与ETM整机峰值响应比较",
+    "./wind-figures/04_archived_response.svg",
+    "图3-21 三组参考风速下NTM与ETM整机峰值响应比较.svg"
+  ],
+  [
+    "图3-22",
+    "额定风速下运行状态与塔底弯矩同步时程",
+    "./wind-figures/historical-control/01_synchronous_control_response.svg",
+    "图3-22 额定风速下运行状态与塔底弯矩同步时程.svg"
+  ],
+  [
+    "图3-23",
+    "额定风速下发电机功率与转子推力通道时程",
+    "./wind-figures/historical-control/02_power_rotor_thrust.svg",
+    "图3-23 额定风速下发电机功率与转子推力通道时程.svg"
+  ],
+  [
+    "图3-24",
+    "不同参考风速下气动推力系数的六种子统计",
+    "./wind-figures/historical-control/03_aerodynamic_ct_r24.svg",
+    "图3-24 不同参考风速下气动推力系数的六种子统计.svg"
+  ],
+  [
+    "图3-25",
+    "塔底及叶根双向弯矩绝对峰值统计",
+    "./wind-figures/historical-control/04_structural_peak_loads.svg",
+    "图3-25 塔底及叶根双向弯矩绝对峰值统计.svg"
+  ],
+  [
+    "图3-26",
+    "额定风速下三叶片展向气动力及转矩密度分布（名义几何近似）",
+    "./wind-figures/blade-aero/r27/blade_span_r27.svg",
+    "图3-26 额定风速下三叶片展向气动力及转矩密度分布（名义几何近似）.svg"
+  ],
+  [
+    "图3-27",
+    "额定风速下轮毂坐标系气动力及气动力矩时程",
+    "./wind-figures/blade-aero/r27/rotor_wrench_r27_full.svg",
+    "图3-27 额定风速下轮毂坐标系气动力及气动力矩时程.svg"
+  ],
+  [
+    "图3-28",
+    "轮毂气动力及力矩六分量时程局部（100～140 s）",
+    "./wind-figures/blade-aero/r27/rotor_wrench_r27_40s.svg",
+    "图3-28 轮毂气动力及力矩六分量时程局部（100～140 s）.svg"
+  ],
+  [
+    "图3-29",
+    "七组基准地震动双水平加速度时程",
+    "./seismic-archive/journal-figures/V7_backup_01_acceleration.png",
+    "图3-29 七组基准地震动双水平加速度时程.png"
+  ],
+  [
+    "图3-30",
+    "七组基准地震动功率谱密度",
+    "./seismic-archive/journal-figures/V7_backup_02_PSD.png",
+    "图3-30 七组基准地震动功率谱密度.png"
+  ],
+  [
+    "图3-31",
+    "七组基准地震动反应谱及参数化研究目标谱",
+    "./seismic-archive/journal-figures/V7_backup_03_response_spectra.png",
+    "图3-31 七组基准地震动反应谱及参数化研究目标谱.png"
+  ],
+  [
+    "图3-32",
+    "两组近断层脉冲候选记录速度时程（研究诊断）",
+    "./seismic-archive/second-suite/qualification/05_pulse_candidate_velocity_screening.png",
+    "图3-32 两组近断层脉冲候选记录速度时程（研究诊断）.png"
+  ],
+  [
+    "图3-33",
+    "低预压配置下纯风起始段的塔顶位移和加速度对照",
+    "new:wind-validation",
+    "图3-33 低预压配置下纯风起始段的塔顶位移和加速度对照.png"
+  ],
+  [
+    "图4-1",
+    "两种风输入下七组地震对应的震后峰值",
+    "./simplified-study-20261203/combined.png",
+    "图4-1 两种风输入下七组地震对应的震后峰值.png"
+  ],
+  [
+    "图4-2",
+    "设计配置下14个联合工况在三项需求中的名次（1为最大）",
+    "./degree-plates-v10/ranks.png",
+    "图4-2 设计配置下14个联合工况在三项需求中的名次（1为最大）.png"
+  ],
+  [
+    "图4-3",
+    "极端湍流与EQ01～EQ04联合作用下两种预压配置的塔顶水平相对位移时程",
+    "new:displacement-1",
+    "图4-3 极端湍流与EQ01～EQ04联合作用下两种预压配置的塔顶水平相对位移时程.png"
+  ],
+  [
+    "图4-4",
+    "极端湍流与EQ05～EQ07联合作用下两种预压配置的塔顶水平相对位移时程",
+    "new:displacement-2",
+    "图4-4 极端湍流与EQ05～EQ07联合作用下两种预压配置的塔顶水平相对位移时程.png"
+  ],
+  [
+    "图4-5",
+    "极端湍流与EQ01～EQ04联合作用下两种预压配置的塔顶水平绝对加速度时程",
+    "new:acceleration-1",
+    "图4-5 极端湍流与EQ01～EQ04联合作用下两种预压配置的塔顶水平绝对加速度时程.png"
+  ],
+  [
+    "图4-6",
+    "极端湍流与EQ05～EQ07联合作用下两种预压配置的塔顶水平绝对加速度时程",
+    "new:acceleration-2",
+    "图4-6 极端湍流与EQ05～EQ07联合作用下两种预压配置的塔顶水平绝对加速度时程.png"
+  ],
+  [
+    "图5-1",
+    "阻尼及起震时刻对三项联合响应包络变化率的影响",
+    "./degree-plates-v10/sensitivity.png",
+    "图5-1 阻尼及起震时刻对三项联合响应包络变化率的影响.png"
+  ],
+  [
+    "图6-1",
+    "接缝面积损失的时序、沿高分布与局部试件对照",
+    "./simplified-study-20261203/joint_evidence.png",
+    "图6-1 接缝面积损失的时序、沿高分布与局部试件对照.png"
+  ],
+  [
+    "图6-2",
+    "低预压整塔风载步中四道接缝的接触面积时程",
+    "./degree-plates-v10/contact-time.png",
+    "图6-2 低预压整塔风载步中四道接缝的接触面积时程.png"
+  ],
+  [
+    "图6-3",
+    "61.88 m接缝中径处法向接触压力和开口的周向分布",
+    "new:joint-circumference",
+    "图6-3 61.88 m接缝中径处法向接触压力和开口的周向分布.png"
+  ]
+]

@@ -383,3 +383,8 @@ Pages 首次下载核验中，CAE 与证据 ZIP 逐字节一致；Git 文本换�
 补入原始 Word 的42处公式，出版稿共125个公式块、48幅配图和62张表。第四至六章补列各工况名次、截断偏差与30道接缝的面积损失阈值。目录与全文分页复核，设计预压整塔复算字段独立归档。
 
 [论文排印版](../../../public/thesis-studio/degree-plates-v10/thesis-v10.pdf) · [计算结果回填清单](../manuscript-history/2026-12-03-v10/full-model-handoff.md)
+
+
+## 学位论文插图修订 V11
+
+从R57原生网格和模态、风场及响应时程重绘11幅插图。两种配置的46个工况峰值按原结果表复核。参考论文页码、对应量及方法差异见[插图文献对照](../../../public/thesis-studio/thesis-figure-comparison.html)。
