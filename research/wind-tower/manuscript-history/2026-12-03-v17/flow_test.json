@@ -1,0 +1,52 @@
+{
+  "1ETM_EQ04": {
+    "status": "compared",
+    "metrics": {
+      "U_m": {
+        "reference": 1.855807096491073,
+        "candidate": 1.855799078102324,
+        "difference": -8.01838874897598e-06,
+        "relative_pct": -0.0004320701631144175
+      },
+      "A_ms2": {
+        "reference": 1.0448300144088793,
+        "candidate": 1.0445768329409917,
+        "difference": -0.00025318146788766427,
+        "relative_pct": -0.024231833350507603
+      },
+      "delta_MPa": {
+        "reference": 48.4269049319505,
+        "candidate": 48.424746749487696,
+        "difference": -0.00215818246280719,
+        "relative_pct": -0.004456577321720889
+      }
+    }
+  },
+  "1ETM_EQ05": {
+    "status": "compared",
+    "metrics": {
+      "U_m": {
+        "reference": 1.9179576596123804,
+        "candidate": 1.9179608792446092,
+        "difference": 3.219632228823599e-06,
+        "relative_pct": 0.00016786774268418014
+      },
+      "A_ms2": {
+        "reference": 0.9488443690647108,
+        "candidate": 0.9493769679648225,
+        "difference": 0.0005325989001117026,
+        "relative_pct": 0.0561313232681826
+      },
+      "delta_MPa": {
+        "reference": 50.31495083162495,
+        "candidate": 50.31415575250396,
+        "difference": -0.0007950791209907493,
+        "relative_pct": -0.0015802045075008486
+      }
+    }
+  },
+  "incomplete_native": {
+    "status": "incomplete",
+    "candidate_status": "incomplete"
+  }
+}
