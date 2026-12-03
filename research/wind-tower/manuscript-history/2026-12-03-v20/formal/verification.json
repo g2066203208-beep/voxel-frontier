@@ -1,0 +1,46 @@
+[
+  {
+    "strands": 8,
+    "job": "S8_EQ04",
+    "area_m2": 0.00112,
+    "initial_axial_stress_Pa": 985950957.361661,
+    "nominal_MN": 39.753542600822165,
+    "amps": 152,
+    "changed_cards": [
+      "*initial conditions, type=stress"
+    ],
+    "seconds": 72.84742519999782,
+    "datacheck": true,
+    "sha256": "0409b0415f6c11e3e631c0388cf229346670aed132761db4e7542af152756ae7"
+  },
+  {
+    "strands": 9,
+    "job": "S9_EQ04",
+    "area_m2": 0.0012599999999999998,
+    "initial_axial_stress_Pa": 876400850.9881431,
+    "nominal_MN": 39.753542600822165,
+    "amps": 152,
+    "changed_cards": [
+      "*solid section, elset=set_pt_all_geom, material=strand_1860",
+      "*initial conditions, type=stress"
+    ],
+    "seconds": 52.54567389999647,
+    "datacheck": true,
+    "sha256": "903e39b91964a1ccecfb0decfad503a883f3582bac8e17014b3541fba1848186"
+  },
+  {
+    "strands": 10,
+    "job": "S10_EQ04",
+    "area_m2": 0.0013999999999999998,
+    "initial_axial_stress_Pa": 788760765.8893287,
+    "nominal_MN": 39.753542600822165,
+    "amps": 152,
+    "changed_cards": [
+      "*solid section, elset=set_pt_all_geom, material=strand_1860",
+      "*initial conditions, type=stress"
+    ],
+    "seconds": 53.521452100001625,
+    "datacheck": true,
+    "sha256": "21cbda62a280c26160e62c733d0b5a669733b621d40b2df71f8000d431c08fb8"
+  }
+]
