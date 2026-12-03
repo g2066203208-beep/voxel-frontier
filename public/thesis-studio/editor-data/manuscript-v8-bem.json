@@ -309,41 +309,9 @@
           "has_math": false
         },
         {
-          "id": "deg-evidence-35",
-          "kind": "text",
-          "text": "3.6 DTU 10 MW柔性RNA多体动力学模型",
-          "style": "Normal",
-          "has_media": false,
-          "has_math": false
-        },
-        {
-          "id": "deg-evidence-36",
-          "kind": "text",
-          "text": "3.7 柔性RNA结构模型与气动弹性耦合理论",
-          "style": "Normal",
-          "has_media": false,
-          "has_math": false
-        },
-        {
-          "id": "deg-evidence-37",
-          "kind": "text",
-          "text": "3.8 RNA—混合塔架分区动力学接口",
-          "style": "Normal",
-          "has_media": false,
-          "has_math": false
-        },
-        {
-          "id": "deg-evidence-38",
-          "kind": "text",
-          "text": "3.9 刚性RNA与柔性RNA动力学对照",
-          "style": "Normal",
-          "has_media": false,
-          "has_math": false
-        },
-        {
           "id": "deg-evidence-39",
           "kind": "text",
-          "text": "3.10 地震动选取与地震荷载输入",
+          "text": "3.6 地震动选取与地震荷载输入",
           "style": "Normal",
           "has_media": false,
           "has_math": false
@@ -351,7 +319,7 @@
         {
           "id": "deg-evidence-40",
           "kind": "text",
-          "text": "3.10.1 确定性风震工况矩阵与数值闭合",
+          "text": "3.6.6 确定性风震工况矩阵与数值闭合",
           "style": "Normal",
           "has_media": false,
           "has_math": false
@@ -359,7 +327,7 @@
         {
           "id": "deg-evidence-41",
           "kind": "text",
-          "text": "3.11 本章小结",
+          "text": "3.7 本章小结",
           "style": "Normal",
           "has_media": false,
           "has_math": false
@@ -623,7 +591,7 @@
           "id": "b0153",
           "kind": "text",
           "style": "证据链",
-          "text": "OpenFAST一对一载荷验证见Brown等[28]；塔架/基础结构完整性要求见GB/T 42600—2023与IEC 61400-6[117,118]；混塔动力响应及P–Δ方法见李守振等[116]。正文只引用这些文献实际支持的知识点，不把设计规范扩大解释为本文已完成认证。",
+          "text": "OpenFAST一对一载荷验证见Brown等[28]；塔架/基础结构完整性要求见GB/T 42600—2023与IEC 61400-6[115,116]；混塔动力响应及P–Δ方法见李守振等[114]。正文只引用这些文献实际支持的知识点，不把设计规范扩大解释为本文已完成认证。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 153
@@ -650,7 +618,7 @@
           "id": "b0156",
           "kind": "h3",
           "style": "论文二级标题",
-          "text": "1.3.3 大型风机柔性叶片与多体动力学研究现状",
+          "text": "1.3.3 风轮柔性与变桨载荷",
           "has_media": false,
           "has_math": false,
           "word_body_index": 156
@@ -659,7 +627,7 @@
           "id": "b0157",
           "kind": "text",
           "style": "证据链",
-          "text": "Sayed等[123]比较了不同气动模型下柔性风轮的响应，Berroth等[124]研究了整机多体模型中的变桨系统载荷，Guma等[125]分析了湍流入流下的气动弹性响应。这些研究分别涉及气动力分辨率、轮毂连接和叶片变形对整机载荷的影响。",
+          "text": "Sayed等[121]比较了不同气动模型下柔性风轮的响应，Berroth等[122]研究了整机多体模型中的变桨系统载荷，Guma等[123]分析了湍流入流下的气动弹性响应。这些研究分别涉及气动力分辨率、轮毂连接和叶片变形对整机载荷的影响。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 157
@@ -677,7 +645,7 @@
           "id": "b0159",
           "kind": "text",
           "style": "证据链",
-          "text": "本文按AeroDyn文档[121]定义气动输入与输出变量，按Simpack风机模块文档[109]定义柔性叶片的结构自由度。不同气动力离散方法对叶片响应的影响见文献[123,125]。",
+          "text": "AeroDyn按叶素位置计算入流和气动力[119]。气动力模型的空间分辨率及叶片变形对载荷预测的影响见文献[121,123]。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 159
@@ -704,7 +672,7 @@
           "id": "b0162",
           "kind": "text",
           "style": "Normal",
-          "text": "Wang等[20]采用多体动力学与非线性有限元联合计算风轮、机舱和混塔响应。Xu等[100]研究了叶片与塔架子系统之间的力交换和迭代耦合。本文用OpenFAST—ROSCO计算正常湍流与极端湍流工况下的整机响应，并将预先计算的载荷时程施加于塔架。第四至第六章比较同一组输入下各预应力配置的响应。Simpack柔性叶片与局部装配算例的计算范围见第三章。",
+          "text": "本文采用OpenFAST—ROSCO计算两类湍流条件下的整机响应，再将同步风载时程施加于Abaqus塔架。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 162
@@ -731,7 +699,7 @@
           "id": "b0165",
           "kind": "text",
           "style": "证据链",
-          "text": "Huang等[95]直接针对160 m节段预制后张混凝土风机塔开展运行风载疲劳分析；Guma等[125]由载荷时程开展DEL/疲劳比较；Liverud Krathe等[111]研究湍流模型对疲劳估计的敏感性。本文采用“正式随机时程→雨流/DEL→材料适用S–N/Miner”，不以CDP损伤变量替代疲劳损伤。",
+          "text": "Huang等[95]直接针对160 m节段预制后张混凝土风机塔开展运行风载疲劳分析；Guma等[123]由载荷时程开展DEL/疲劳比较；Liverud Krathe等[109]研究湍流模型对疲劳估计的敏感性。本文采用“正式随机时程→雨流/DEL→材料适用S–N/Miner”，不以CDP损伤变量替代疲劳损伤。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 165
@@ -888,7 +856,7 @@
               "以现场频率和振型共同验证模型后再开展参数研究"
             ],
             [
-              "[116] 李守振等 (2024)",
+              "[114] 李守振等 (2024)",
               "钢—混凝土混合风机塔；等效阻尼、Rayleigh、P–Δ理论与Abaqus验证",
               "建立直接面向混合风机塔的分材料耗能等效阻尼公式，并讨论塔身风荷载、塔顶推力和P–Δ"
             ]
@@ -1592,7 +1560,7 @@
           "id": "r16-cdp-points",
           "kind": "text",
           "style": "Normal",
-          "text": "参照Chen等[136]的材料本构图表达方式，将应力和损伤因子统一表示为总应变的函数，如图2-2所示。C65、C70各设置26个受压及24个受拉离散点。依据式（2-2）恢复总应变，曲线连接实际材料输入点，原点至首点为弹性段。",
+          "text": "参照Chen等[134]的材料本构图表达方式，将应力和损伤因子统一表示为总应变的函数，如图2-2所示。C65、C70各设置26个受压及24个受拉离散点。依据式（2-2）恢复总应变，曲线连接实际材料输入点，原点至首点为弹性段。",
           "has_media": false,
           "has_math": false
         },
@@ -1718,7 +1686,7 @@
           "id": "rev25-rebar-intro",
           "kind": "text",
           "style": "Normal",
-          "text": "何泽瑜[1]给出了混凝土塔段纵向钢筋根数及钢筋网建模方式，但未给出环向钢筋直径、间距和拉结筋的具体构造参数。本文将普通钢筋构造补全与截面承载力验算分开。依据NB/T 10907—2021《风电机组混凝土—钢混合塔筒设计规范》[140]第6.3.1、6.3.2条进行抗剪和剪扭验算，并以GB 50135—2019《高耸结构设计标准》[141]第6.5.3、6.5.5～6.5.8条作为构造核查的补充依据。双层钢筋网、拉筋直径和间距、保护层及连接构造应分别核查；高耸结构标准的适用性不能替代风机混塔专项规范验算。",
+          "text": "何泽瑜[1]给出了混凝土塔段纵向钢筋根数及钢筋网建模方式，但未给出环向钢筋直径、间距和拉结筋的具体构造参数。本文将普通钢筋构造补全与截面承载力验算分开。依据NB/T 10907—2021《风电机组混凝土—钢混合塔筒设计规范》[138]第6.3.1、6.3.2条进行抗剪和剪扭验算，并以GB 50135—2019《高耸结构设计标准》[139]第6.5.3、6.5.5～6.5.8条作为构造核查的补充依据。双层钢筋网、拉筋直径和间距、保护层及连接构造应分别核查；高耸结构标准的适用性不能替代风机混塔专项规范验算。",
           "has_media": false,
           "has_math": false
         },
@@ -3026,7 +2994,7 @@
           "id": "r43-thesis-method",
           "kind": "text",
           "style": "正文",
-          "text": "为补充上述模型的配筋构造信息，参考Wu等[142]对160 m后张预应力混塔的描述方式，将钢筋截面布置、逐段钢筋参数与数值离散方法分别列示。该研究的C80塔段、配筋和预应力构造不同于本文对象，不直接采用其参数。何泽瑜[1]图3-3、表3-2给出原型截面及纵筋数量，图4-6展示纤维截面建模；本文在保持原型几何及纵筋根数的基础上，独立提出双层环筋、纵筋直径和拉筋布置候选。",
+          "text": "为补充上述模型的配筋构造信息，参考Wu等[140]对160 m后张预应力混塔的描述方式，将钢筋截面布置、逐段钢筋参数与数值离散方法分别列示。该研究的C80塔段、配筋和预应力构造不同于本文对象，不直接采用其参数。何泽瑜[1]图3-3、表3-2给出原型截面及纵筋数量，图4-6展示纤维截面建模；本文在保持原型几何及纵筋根数的基础上，独立提出双层环筋、纵筋直径和拉筋布置候选。",
           "has_media": false,
           "has_math": false
         },
@@ -3778,7 +3746,7 @@
           "id": "b0203",
           "kind": "text",
           "style": "Normal",
-          "text": "RNA采用B31空间梁骨架模拟，并通过调整截面与密度使其质量分布与参考组件一致。等效骨架与塔顶参考点耦合，保留组件质心偏心和转动惯量对整塔振动特性的影响。对于空间偏心质量，其动力惯性由总质量、质心位置和绕参考点的转动惯量共同确定。 对于柔性RNA的后续对照模型，梁单元离散与独立质量、转动惯量定义需分别核对；其适用性由整机模态及动力响应对照确定，不以实体几何外观作为精度判据。",
+          "text": "RNA采用B31空间梁骨架模拟，并通过调整截面与密度使其质量分布与参考组件一致。等效骨架与塔顶参考点耦合，保留组件质心偏心和转动惯量对整塔振动特性的影响。对于空间偏心质量，其动力惯性由总质量、质心位置和绕参考点的转动惯量共同确定。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 212
@@ -4028,7 +3996,7 @@
           "id": "b0229",
           "kind": "h3",
           "style": "论文二级标题",
-          "text": "2.6.4 与参考模型的静力分析比较",
+          "text": "2.6.4 与文献模型的静力响应对照",
           "has_media": false,
           "has_math": false,
           "word_body_index": 238
@@ -4037,7 +4005,7 @@
           "id": "b0230",
           "kind": "text",
           "style": "Normal",
-          "text": "何泽瑜[1]采用OpenSees和Abaqus对混合塔进行4 m位移控制推覆，并结合混凝土塔身应力云图比较两种有限元离散方法。本模型的推覆曲线在已收敛的约0.9 m范围内具有较好重复性，但尚未取得4 m全程曲线和独立应力场对照。因此，本节以初始平衡、低位移阶段刚度及既有损伤响应为主要分析结果，未计算极限承载力。",
+          "text": "文献[1]采用OpenSees纤维截面模型与Abaqus实体模型开展目标位移4 m的水平推覆计算，并比较混凝土塔身的应力分布。其图4-9所示计算结果中，两模型的最大压应力分别为29.7 MPa和33.8 MPa，最大拉应力分别为4.88 MPa和1.899 MPa。鉴于模型离散、本构和应力提取方式的差异，上述数据仅用于表征文献算例的应力响应。\n\n本文BF1接触模型的基准算例及收敛控制复核算例，其最后收敛位移分别为0.901126 m和0.928000 m，对应塔顶水平反力分别为555.694 kN和558.319 kN。两组反力—位移曲线在共同收敛区间内基本一致。由于计算尚未达到4 m目标位移，且缺少相同位移水平下的塔身应力场及局部接缝响应数据，本节仅对已收敛区间内的整体静力响应进行比较，不对极限承载力、局部应力峰值及破坏模式开展定量评价。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 239
@@ -4248,7 +4216,7 @@
           "id": "b0247",
           "kind": "text",
           "style": "Normal",
-          "text": "混合塔由混凝土段和钢塔段组成，两类材料的耗能特性不同。参考李守振等[116]的模态耗能加权方法，按混凝土与钢塔在各阶弯曲振型中的刚度贡献计算等效阻尼比。",
+          "text": "混合塔由混凝土段和钢塔段组成，两类材料的耗能特性不同。参考李守振等[114]的模态耗能加权方法，按混凝土与钢塔在各阶弯曲振型中的刚度贡献计算等效阻尼比。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 260
@@ -4404,7 +4372,7 @@
           "id": "b0263",
           "kind": "text",
           "style": "Normal",
-          "text": "采用第j阶横向位移振型yⱼ(x)及分段弯曲刚度K(x)，按文献[116]的弯曲耗能积分式确定混凝土段和钢塔段的广义耗能量。相应弯曲算子为：",
+          "text": "采用第j阶横向位移振型yⱼ(x)及分段弯曲刚度K(x)，按文献[114]的弯曲耗能积分式确定混凝土段和钢塔段的广义耗能量。相应弯曲算子为：",
           "has_media": false,
           "has_math": false,
           "word_body_index": 274
@@ -5082,7 +5050,7 @@
           "id": "v7-0317-00",
           "kind": "text",
           "style": "Normal",
-          "text": "采用Ma等[114]与Jourdier[115]的两高度幂律方法，将ERA5水平风速外推至研究机组轮毂高度。10 m和100 m高度的水平风速分别为",
+          "text": "采用Ma等[112]与Jourdier[113]的两高度幂律方法，将ERA5水平风速外推至研究机组轮毂高度。10 m和100 m高度的水平风速分别为",
           "has_media": false,
           "has_math": false,
           "word_body_index": 329
@@ -5551,7 +5519,7 @@
             [
               "正式高度换算",
               "Uhub(t)=U100(t)(161.368806/100)^α(t)",
-              "Ma[114]+Jourdier[115]直接方法依据；P95/P99/max在Uhub(t)上重算"
+              "Ma[112]+Jourdier[113]直接方法依据；P95/P99/max在Uhub(t)上重算"
             ],
             [
               "161.368806 m HubHt长期均值",
@@ -5575,7 +5543,7 @@
           "id": "b0357",
           "kind": "text",
           "style": "Normal",
-          "text": "ERA5数据的来源与用途依据C3S[7]和Hersbach等[39]；两高度幂律外推方法参照Ma等[114]、Jourdier[115]，风切变指数的时空变化参照Yang等[8]。IEC 61400-1[6]用于确定设计湍流模型及载荷工况的基本框架。场址逐时风速统计、风切变分布与代表风速均由本文ERA5数据计算得到，具体结果见表3-2至表3-4。",
+          "text": "ERA5数据的来源与用途依据C3S[7]和Hersbach等[39]；两高度幂律外推方法参照Ma等[112]、Jourdier[113]，风切变指数的时空变化参照Yang等[8]。IEC 61400-1[6]用于确定设计湍流模型及载荷工况的基本框架。场址逐时风速统计、风切变分布与代表风速均由本文ERA5数据计算得到，具体结果见表3-2至表3-4。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 367
@@ -6033,7 +6001,7 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "风轮气动力是混合塔架风致振动的主要激励之一。本文采用OpenFAST中的AeroDyn模块，基于叶素动量理论（Blade Element Momentum Theory，BEM）计算叶片分布气动力。BEM将环形流管的动量守恒与叶素截面的二维翼型气动力相结合，通过诱导因子建立来流速度与叶片荷载之间的关系[128-130]。",
+          "text": "风轮气动力是混合塔架风致振动的主要激励之一。本文采用OpenFAST中的AeroDyn模块，基于叶素动量理论（Blade Element Momentum Theory，BEM）计算叶片分布气动力。BEM将环形流管的动量守恒与叶素截面的二维翼型气动力相结合，通过诱导因子建立来流速度与叶片荷载之间的关系[126–128]。",
           "has_media": false,
           "has_math": false,
           "id": "v8-002",
@@ -6362,7 +6330,7 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "有限叶片数使叶尖与叶根附近的环量及诱导速度分布不同于无限叶片圆盘。AeroDyn采用Prandtl叶尖、叶根损失修正[129]，对应损失因子为",
+          "text": "有限叶片数使叶尖与叶根附近的环量及诱导速度分布不同于无限叶片圆盘。AeroDyn采用Prandtl叶尖、叶根损失修正[127]，对应损失因子为",
           "has_media": false,
           "has_math": false,
           "id": "v8-035",
@@ -6455,7 +6423,7 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "对于高诱导工况，采用含有限叶片数修正的Glauert–Buhl推力关系[128-130]：",
+          "text": "对于高诱导工况，采用含有限叶片数修正的Glauert–Buhl推力关系[126–128]：",
           "has_media": false,
           "has_math": false,
           "id": "v8-044",
@@ -6475,7 +6443,7 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "高诱导区采用分段推力关系与叶素侧气动力方程联立求解。该表达在轴向诱导因子a=0.4处保持函数及一阶导数连续。对于偏航或倾斜来流引起的尾流偏斜，采用AeroDyn相应的Pitt/Peters修正方法[121,129]；反向流动、制动及数值奇异情形按照软件实现的对应分支处理。",
+          "text": "高诱导区采用分段推力关系与叶素侧气动力方程联立求解。该表达在轴向诱导因子a=0.4处保持函数及一阶导数连续。对于偏航或倾斜来流引起的尾流偏斜，采用AeroDyn相应的Pitt/Peters修正方法[119,127]；反向流动、制动及数值奇异情形按照软件实现的对应分支处理。",
           "has_media": false,
           "has_math": false,
           "id": "v8-046",
@@ -6493,7 +6461,7 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "由于诱导因子影响入流角，而入流角又决定攻角与气动力系数，叶素动量方程构成非线性耦合方程。AeroDyn采用Ning提出的入流角单变量求根方法[128,129]。在正常发电且速度分量非零的条件下，令λr=Vt/Vn，可将局部速度三角形的几何约束写为",
+          "text": "由于诱导因子影响入流角，而入流角又决定攻角与气动力系数，叶素动量方程构成非线性耦合方程。AeroDyn采用Ning提出的入流角单变量求根方法[126,127]。在正常发电且速度分量非零的条件下，令λr=Vt/Vn，可将局部速度三角形的几何约束写为",
           "has_media": false,
           "has_math": false,
           "id": "v8-048",
@@ -6865,7 +6833,7 @@
           "id": "wind-r22-load-reference",
           "kind": "text",
           "style": "Normal",
-          "text": "Zheng等[137]采用TurbSim生成入流，通过OpenFAST计算叶片及塔身荷载，并等效施加至有限元模型。本文历史整机气动计算与新风场塔身风阻计算分别进行，以下给出塔身分布风阻的计算与离散方法。",
+          "text": "Zheng等[135]采用TurbSim生成入流，通过OpenFAST计算叶片及塔身荷载，并等效施加至有限元模型。本文历史整机气动计算与新风场塔身风阻计算分别进行，以下给出塔身分布风阻的计算与离散方法。",
           "has_media": false,
           "has_math": false,
           "online_only": true
@@ -6873,7 +6841,7 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "除风轮叶片气动力外，混合塔架表面还受到沿高程分布的风作用。采用阻力型近似表示塔身横向气动力时，风速应取相对于结构运动的局部来流。AeroDyn输入参数TwrAero控制是否计算塔身气动阻力[129,131]；在本文归档的历史工况中，该参数为False。",
+          "text": "除风轮叶片气动力外，混合塔架表面还受到沿高程分布的风作用。采用阻力型近似表示塔身横向气动力时，风速应取相对于结构运动的局部来流。AeroDyn输入参数TwrAero控制是否计算塔身气动阻力[127,129]；在本文归档的历史工况中，该参数为False。",
           "has_media": false,
           "has_math": false,
           "id": "v8-081",
@@ -7046,7 +7014,7 @@
           "id": "wind-r14-002",
           "kind": "text",
           "style": "Normal",
-          "text": "Galhardo等[134]在塔身阻力建模中采用0.5的常值阻力系数，Al-Sanad等[135]采用0.7。本文以历史AeroDyn输入及文献[134]的0.5为基准，以0.7为敏感性对照，空气密度取1.225 kg/m³。上述系数用于研究性计算，尚未依据本文钢材和混凝土表面粗糙度完成规范取值校核。忽略塔身运动反馈，采用式（3.3-33）分别计算纵向及横向风阻线荷载，在几何与风速插值节点划分的区间内进行三点Gauss积分。",
+          "text": "Galhardo等[132]在塔身阻力建模中采用0.5的常值阻力系数，Al-Sanad等[133]采用0.7。本文以历史AeroDyn输入及文献[132]的0.5为基准，以0.7为敏感性对照，空气密度取1.225 kg/m³。上述系数用于研究性计算，尚未依据本文钢材和混凝土表面粗糙度完成规范取值校核。忽略塔身运动反馈，采用式（3.3-33）分别计算纵向及横向风阻线荷载，在几何与风速插值节点划分的区间内进行三点Gauss积分。",
           "has_media": false,
           "has_math": false,
           "online_only": true
@@ -7337,7 +7305,7 @@
           "id": "b0366",
           "kind": "h3",
           "style": "Normal",
-          "text": "3.4.1 Abaqus精细混塔、RNA多体动力学与OpenFAST基准模型的建模边界",
+          "text": "3.4.1 Abaqus塔架模型与OpenFAST整机模型",
           "has_media": false,
           "has_math": false,
           "word_body_index": 505
@@ -7355,10 +7323,39 @@
           "id": "b0368",
           "kind": "text",
           "style": "Normal",
-          "text": "按分析目的，本文采用三个相互关联的模型层次。其一为包含混凝土、普通钢筋、预应力筋、连接构件及钢塔的塔架有限元模型，用于表征塔身结构特性；其二为采用分布式B31构件表示的RNA空间等效模型，用于描述上部机组质量、质心及转动惯量；其三为以DTU 10 MW参考风机为基础的OpenFAST—ROSCO整机模型，用于风轮气动、控制与随机风响应分析。三种模型具有不同的自由度组织及计算对象，彼此之间的质量属性和连接载荷需在相同参考点下进行比较。历史Simpack柔性叶片结果作为单独的结构模型资料使用。",
+          "text": "Abaqus模型包含混凝土塔段、钢塔段、普通钢筋、预应力筋及连接构件，上部风轮和机舱用B31梁、集中质量及转动惯量等效。OpenFAST—ROSCO模型用于计算整机气动弹性响应。两套模型在相同参考点和坐标轴下比较塔顶质量属性及六分量载荷。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 507
+        },
+        {
+          "id": "b0623",
+          "kind": "text",
+          "style": "Normal",
+          "text": "不同计算模型的塔顶作用采用同一参考点、坐标系、载荷正方向及同步时间轴表达。参考点改变时，合力保持不变，合矩按力臂叉乘关系转换；相应位移与转动速度需作一致的运动学变换。RNA惯性与塔架结构质量的归属在力系转换前分别确定。",
+          "has_media": false,
+          "has_math": false,
+          "word_body_index": 766
+        },
+        {
+          "id": "b0625",
+          "kind": "text",
+          "style": "Normal",
+          "text": "（3-2）",
+          "has_media": false,
+          "has_math": true,
+          "word_body_index": 768,
+          "equation_label": "3-2",
+          "equation_latex": "\\mathbf M_B=\\mathbf M_A+\\mathbf r_{BA}\\times\\mathbf F"
+        },
+        {
+          "id": "b0626",
+          "kind": "text",
+          "style": "Normal",
+          "text": "式中，A、B为同一力系的两个参考点，rBA为从B指向A的位矢，F为合力。转换参考点时合力保持不变，合矩需计入力臂项。",
+          "has_media": false,
+          "has_math": false,
+          "word_body_index": 769
         },
         {
           "id": "b0369",
@@ -7402,7 +7399,7 @@
           "id": "v8r9-he28-02",
           "kind": "text",
           "style": "Normal",
-          "text": "式中，ψ_j(t)为第j片叶片相对于统一轮毂方位基准的转角，Ω(t)为转子瞬时角速度，ψ₀为第1片叶片的初始方位角。对恒定转速Ω，式（3.4-1）的积分项可简化为Ωt；对变速变桨运行，应采用与实际输出相一致的瞬时转速。转子方位角描述叶片绕主轴的公转位置，桨距角则描述叶片绕自身变桨轴的转动，二者分别参与叶片位置和气动截面姿态变换。轮毂及叶片局部坐标关系采用OpenFAST的相应右手坐标定义[132,133]。",
+          "text": "式中，ψ_j(t)为第j片叶片相对于统一轮毂方位基准的转角，Ω(t)为转子瞬时角速度，ψ₀为第1片叶片的初始方位角。对恒定转速Ω，式（3.4-1）的积分项可简化为Ωt；对变速变桨运行，应采用与实际输出相一致的瞬时转速。转子方位角描述叶片绕主轴的公转位置，桨距角则描述叶片绕自身变桨轴的转动，二者分别参与叶片位置和气动截面姿态变换。轮毂及叶片局部坐标关系采用OpenFAST的相应右手坐标定义[130,131]。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 512
@@ -7411,7 +7408,7 @@
           "id": "v8r9-he28-03",
           "kind": "text",
           "style": "Normal",
-          "text": "参考文献[1]依据八个指定广义坐标构建Euler–Lagrange动力学方程。本文整机气动弹性模型采用OpenFAST的ElastoDyn结构动力学模块，其多体运动学和动力平衡按Kane方法组织[132]。对于具有广义坐标q的受约束多体动力系统，消去约束反力后，其运动方程可用以下一般形式表示：",
+          "text": "参考文献[1]依据八个指定广义坐标构建Euler–Lagrange动力学方程。本文整机气动弹性模型采用OpenFAST的ElastoDyn结构动力学模块，其多体运动学和动力平衡按Kane方法组织[130]。对于具有广义坐标q的受约束多体动力系统，消去约束反力后，其运动方程可用以下一般形式表示：",
           "has_media": false,
           "has_math": false,
           "word_body_index": 513
@@ -8120,7 +8117,7 @@
           "id": "b0435",
           "kind": "text",
           "style": "Normal",
-          "text": "既有36组随机风筛选采用AeroDyn设置WakeMod=1、AFAeroMod=1、TwrPotent=0、TwrShadow=0、TwrAero=False。该组计算用于比较叶轮入流和控制状态对响应的影响。塔身气动力在单独的映射算例中给出。动态入流和非定常翼型气动的影响见文献[121]。",
+          "text": "既有36组随机风筛选采用AeroDyn设置WakeMod=1、AFAeroMod=1、TwrPotent=0、TwrShadow=0、TwrAero=False。该组计算用于比较叶轮入流和控制状态对响应的影响。塔身气动力在单独的映射算例中给出。动态入流和非定常翼型气动的影响见文献[119]。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 580
@@ -8129,7 +8126,7 @@
           "id": "b0436",
           "kind": "text",
           "style": "Normal",
-          "text": "AeroDyn官方文档[121]说明WakeMod、AFAeroMod及塔架气动开关的物理含义与适用条件。对本研究而言，既有筛选支路的主要限制是未开启TwrAero及相关塔架局部气流影响；在完成相同随机风场下的气动设置敏感性核查前，不将其塔底结果量解释为可直接施加于精细塔身的外气动力时程。",
+          "text": "AeroDyn官方文档[119]说明WakeMod、AFAeroMod及塔架气动开关的物理含义与适用条件。对本研究而言，既有筛选支路的主要限制是未开启TwrAero及相关塔架局部气流影响；在完成相同随机风场下的气动设置敏感性核查前，不将其塔底结果量解释为可直接施加于精细塔身的外气动力时程。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 581
@@ -8763,7 +8760,7 @@
           "id": "b0476",
           "kind": "text",
           "style": "Normal",
-          "text": "表3-11进一步比较DTU官方HAWC2公开实现、本文Abaqus B31空间等效RNA及经组件质量恢复后的OpenFAST RNA。三者在总质量量级上保持一致，同时报告级673,998.5 kg数值因组件定义口径不同仅作为物理参考，不作为实现模型的强制总质量目标。后续Simpack MBD RNA应继承同一组件级质量、一阶矩和惯量来源，并在统一tower-top参考点下完成质量、质心、惯量及静止/低阶动力交叉验证。",
+          "text": "表3-11给出DTU公开HAWC2实现、Abaqus等效模型和OpenFAST模型的RNA质量。报告值673 998.5 kg采用不同组件范围，比较时分别列出各模型计入的部件。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 621
@@ -8951,13 +8948,13 @@
             ],
             [
               "空间网格",
-              "Liverud Krathe等[111]直接针对DTU 10 MW研究合成湍流空间分辨率对弹性结构响应的影响。",
+              "Liverud Krathe等[109]直接针对DTU 10 MW研究合成湍流空间分辨率对弹性结构响应的影响。",
               "本文正式采用200 m×200 m、51×51、Δ=4.0 m；51由200/4+1确定，历史非正式网格不进入论文生产链。"
             ],
             [
               "不能照抄的量",
               "Jeong的0.2剪切指数、0.03 m粗糙度、2 m/s风速步长及具体网格/时长均属于其研究设置。",
-              "嘉鱼HubHt换算回到Ma[114]/Jourdier[115]/Yang[8]；正式NTM/ETM回到IEC/TurbSim；禁止复制他人海上参数或把2 m/s步长写成规定。"
+              "嘉鱼HubHt换算回到Ma[112]/Jourdier[113]/Yang[8]；正式NTM/ETM回到IEC/TurbSim；禁止复制他人海上参数或把2 m/s步长写成规定。"
             ]
           ],
           "word_body_index": 633
@@ -8975,7 +8972,7 @@
           "id": "b0492",
           "kind": "text",
           "style": "Normal",
-          "text": "DTU 10 MW参考风机的转子直径为178.3 m[2]。依据TurbSim对扫掠区域覆盖的要求[10]，取风场宽度和高度均为200 m。Liverud Krathe等[111]指出，约4 m的空间分辨率有助于解析柔性构件响应及3P附近的风场空间变化；本文取Δy=Δz=4.0 m，对应每方向51个网格点。关键输入参数与来源见表3-14。",
+          "text": "DTU 10 MW参考风机的转子直径为178.3 m[2]。依据TurbSim对扫掠区域覆盖的要求[10]，取风场宽度和高度均为200 m。Liverud Krathe等[109]指出，约4 m的空间分辨率有助于解析柔性构件响应及3P附近的风场空间变化；本文取Δy=Δz=4.0 m，对应每方向51个网格点。关键输入参数与来源见表3-14。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 635
@@ -9021,7 +9018,7 @@
             [
               "URef",
               "U_SITE=9.343881 m/s；U_RATED=11.400000 m/s；U_HIST=19.202140 m/s。",
-              "U_SITE与U_HIST由DTU(6).zip内184080 h ERA5按Ma[114]/Jourdier[115]逐时10/100 m→161.368806 m实算；11.4来自DTU[2]。P95为本文筛选定义，URef不要求2 m/s倍数。"
+              "U_SITE与U_HIST由DTU(6).zip内184080 h ERA5按Ma[112]/Jourdier[113]逐时10/100 m→161.368806 m实算；11.4来自DTU[2]。P95为本文筛选定义，URef不要求2 m/s倍数。"
             ],
             [
               "RefHt / HubHt",
@@ -9036,7 +9033,7 @@
             [
               "NumGrid_Y / Z",
               "51 × 51；Δy=Δz=4.000 m。",
-              "DTU 10 MW对象级结构响应尺度[111]+200 m物理域确定；历史粗网格不进入正式论文生产链。"
+              "DTU 10 MW对象级结构响应尺度[109]+200 m物理域确定；历史粗网格不进入正式论文生产链。"
             ],
             [
               "TurbSim TimeStep",
@@ -9066,7 +9063,7 @@
             [
               "PLExp",
               "ERA5场址高度换算用逐时α(t)；TurbSim标准NTM/ETM使用冻结的IEC/TurbSim风剖面设置。",
-              "Ma[114]/Jourdier[115]负责ERA5 HubHt外推；IEC/TurbSim[6,10]负责标准随机风。两类α用途必须分离。"
+              "Ma[112]/Jourdier[113]负责ERA5 HubHt外推；IEC/TurbSim[6,10]负责标准随机风。两类α用途必须分离。"
             ],
             [
               "Z0",
@@ -9080,7 +9077,7 @@
           "id": "b0495",
           "kind": "text",
           "style": "Normal",
-          "text": "200 m风场在4.0 m空间间距下包含50个网格间隔，因此每个方向设置51个网格点，构成51×51全场风网格。该网格属于本文由风场覆盖范围与空间分辨率要求确定的数值离散方案[10,111]。",
+          "text": "200 m风场在4.0 m空间间距下包含50个网格间隔，因此每个方向设置51个网格点，构成51×51全场风网格。该网格属于本文由风场覆盖范围与空间分辨率要求确定的数值离散方案[10,109]。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 638
@@ -9137,7 +9134,7 @@
               "逐小时U10、U100",
               "ERA5 10 m / 100 m",
               "U=√(u²+v²)",
-              "[7,114,115]",
+              "[7,112,113]",
               "构造每小时两高度风速",
               "已由原始NetCDF具备"
             ],
@@ -9145,7 +9142,7 @@
               "逐小时α(t)",
               "同一小时U10/U100",
               "ln(U100/U10)/ln(100/10)",
-              "[8,114,115]",
+              "[8,112,113]",
               "反映时变风切变",
               "正式方法"
             ],
@@ -9153,7 +9150,7 @@
               "逐小时Uhub(t)",
               "100 m→161.368806 m",
               "U100·(161.368806/100)^α(t)；184080 h",
-              "[114,115]",
+              "[112,113]",
               "形成场址HubHt长期序列",
               "已实算冻结"
             ],
@@ -9161,7 +9158,7 @@
               "U_SITE",
               "HubHt P95",
               "9.344 m/s",
-              "[112,113]",
+              "[110,111]",
               "高风上尾正常运行代表点",
               "已冻结"
             ],
@@ -9177,7 +9174,7 @@
               "U_HIST",
               "HubHt max",
               "19.202 m/s",
-              "[114,115]",
+              "[112,113]",
               "历史高小时平均风速锚点",
               "已冻结"
             ]
@@ -9342,7 +9339,7 @@
           "id": "b0517",
           "kind": "text",
           "style": "证据链",
-          "text": "多随机实现和600 s有效统计窗参照Hannesdóttir等[9]、Jeong等[108]；TurbSim与OpenFAST输入语义依据官方文档[10,17,121]。36组工况运行状态、阻尼参数及通道映射结果均由本研究的原始输出与质量核查记录支持，其中通道索引偏移已经修正，相关统计以修正后的数据为准。",
+          "text": "多随机实现和600 s有效统计窗参照Hannesdóttir等[9]、Jeong等[108]；TurbSim与OpenFAST输入语义依据官方文档[10,17,119]。36组工况运行状态、阻尼参数及通道映射结果均由本研究的原始输出与质量核查记录支持，其中通道索引偏移已经修正，相关统计以修正后的数据为准。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 660
@@ -9579,7 +9576,7 @@
           "id": "wind-r26-001",
           "kind": "text",
           "style": "Normal",
-          "text": "对100～700 s内三片叶片各对应展向节点的气动力进行时均统计。AeroDyn的Fx、Fy为旧式局部输出坐标系下的面外、面内单位长度气动力，区别于弦向坐标系下的Fn、Ft[133]。参照Sun等[138]的展向分布表达方式，图3-26采用三片叶片同一展向节点的时均合力密度，名义半径r取轮毂半径2.8 m与叶根展向距离之和，名义切向力、轴向力及转矩密度分别取Fy的三叶片合计、Fx的三叶片合计及名义半径与前者的乘积。由于未输出变形后的局部极坐标节点位置和相应气动力分量，该分布为名义几何近似，不能作为精确转矩积分或有限元载荷映射依据。",
+          "text": "对100～700 s内三片叶片各对应展向节点的气动力进行时均统计。AeroDyn的Fx、Fy为旧式局部输出坐标系下的面外、面内单位长度气动力，区别于弦向坐标系下的Fn、Ft[131]。参照Sun等[136]的展向分布表达方式，图3-26采用三片叶片同一展向节点的时均合力密度，名义半径r取轮毂半径2.8 m与叶根展向距离之和，名义切向力、轴向力及转矩密度分别取Fy的三叶片合计、Fx的三叶片合计及名义半径与前者的乘积。由于未输出变形后的局部极坐标节点位置和相应气动力分量，该分布为名义几何近似，不能作为精确转矩积分或有限元载荷映射依据。",
           "has_media": false,
           "has_math": false,
           "online_only": true
@@ -9654,7 +9651,7 @@
           "id": "wind-r26-002",
           "kind": "text",
           "style": "Normal",
-          "text": "图3-27给出了有效时段内的轮毂坐标系气动力时程，图3-28按Qiu等[139]的六分量表达形式展示有效时段起始40 s的细部变化。表3.5-1列出完整有效时段的轴向气动力及转矩统计值。额定风速下，NTM与1ETM的轮毂坐标系轴向气动力均值分别为1.139 MN和1.034 MN，标准差分别为0.169 MN和0.221 MN，最大值分别为1.739 MN和1.954 MN；轴向气动力矩均值分别为9.569 MN·m和9.252 MN·m，最大值分别为16.360 MN·m和19.583 MN·m。在本组随机实现中，极端湍流工况虽具有较低的轴向气动力均值，但波动幅度与极值较大。上述六分量均为AeroDyn原生轮毂旋转坐标系气动合力及合力矩，并非塔顶结构反力；在实施结构荷载传递前，仍需依据方位角及轮毂运动进行坐标转换、作用点移置及合力与合力矩守恒校核。",
+          "text": "图3-27给出了有效时段内的轮毂坐标系气动力时程，图3-28按Qiu等[137]的六分量表达形式展示有效时段起始40 s的细部变化。表3.5-1列出完整有效时段的轴向气动力及转矩统计值。额定风速下，NTM与1ETM的轮毂坐标系轴向气动力均值分别为1.139 MN和1.034 MN，标准差分别为0.169 MN和0.221 MN，最大值分别为1.739 MN和1.954 MN；轴向气动力矩均值分别为9.569 MN·m和9.252 MN·m，最大值分别为16.360 MN·m和19.583 MN·m。在本组随机实现中，极端湍流工况虽具有较低的轴向气动力均值，但波动幅度与极值较大。上述六分量均为AeroDyn原生轮毂旋转坐标系气动合力及合力矩，并非塔顶结构反力；在实施结构荷载传递前，仍需依据方位角及轮毂运动进行坐标转换、作用点移置及合力与合力矩守恒校核。",
           "has_media": false,
           "has_math": false,
           "online_only": true
@@ -9779,7 +9776,7 @@
           "id": "b0530",
           "kind": "text",
           "style": "证据链",
-          "text": "Hannesdóttir等[9]和Jeong等[108]支持多随机实现下比较不同运行风况；Brown等[28]、Mackojc等[29]支持以多响应量、统计量和频域特征共同评价整机模型。Guma等[125]明确由时变载荷进行rainflow识别并用统一等效循环数比较DEL；ASTM E1049-85(2017)[127]提供循环计数定义。本文具体极值、RMS和DEL控制case均由CORRECTED统计与03_RAINFLOW_CYCLE_LEDGER.csv、07_DEL_CONTROL_RANKING.csv逐项排序得到，属于本文实算结果。",
+          "text": "Hannesdóttir等[9]和Jeong等[108]支持多随机实现下比较不同运行风况；Brown等[28]、Mackojc等[29]支持以多响应量、统计量和频域特征共同评价整机模型。Guma等[123]明确由时变载荷进行rainflow识别并用统一等效循环数比较DEL；ASTM E1049-85(2017)[125]提供循环计数定义。本文具体极值、RMS和DEL控制case均由CORRECTED统计与03_RAINFLOW_CYCLE_LEDGER.csv、07_DEL_CONTROL_RANKING.csv逐项排序得到，属于本文实算结果。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 673
@@ -9837,7 +9834,7 @@
           "id": "b0536",
           "kind": "text",
           "style": "Normal",
-          "text": "其中m=4对应Huang等[65]钢塔疲劳S–N关系logN_s=13.9−4logΔS_s的斜率；N_eq=10^5采用Guma等[125]DEL比较中的统一等效循环数。Guma同时指出N_eq属于用户选择的比较常数，只要各信号采用相同常数，DEL即可进行一致的相对比较；因此本文的绝对DEL值仅用于36工况排序，不等同于材料疲劳寿命。",
+          "text": "其中m=4对应Huang等[65]钢塔疲劳S–N关系logN_s=13.9−4logΔS_s的斜率；N_eq=10^5采用Guma等[123]DEL比较中的统一等效循环数。Guma同时指出N_eq属于用户选择的比较常数，只要各信号采用相同常数，DEL即可进行一致的相对比较；因此本文的绝对DEL值仅用于36工况排序，不等同于材料疲劳寿命。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 679
@@ -9855,911 +9852,16 @@
           "id": "b0538",
           "kind": "text",
           "style": "证据链",
-          "text": "按ASTM E1049[127]进行雨流计数，并以相同的等效循环次数比较疲劳等效载荷[125]。Huang等[65]在钢塔段疲劳约束中采用S–N关系与Miner累积损伤准则。本文从整机载荷时程提取57 286条循环记录，计算72个疲劳等效载荷，并按风速、湍流类型和六个随机种子分组比较。",
+          "text": "按ASTM E1049[125]进行雨流计数，并以相同的等效循环次数比较疲劳等效载荷[123]。Huang等[65]在钢塔段疲劳约束中采用S–N关系与Miner累积损伤准则。本文从整机载荷时程提取57 286条循环记录，计算72个疲劳等效载荷，并按风速、湍流类型和六个随机种子分组比较。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 681
         },
         {
-          "id": "b0539",
-          "kind": "h2",
-          "style": "论文一级标题",
-          "text": "3.6 DTU 10 MW柔性RNA多体动力学模型",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 682
-        },
-        {
-          "id": "b0542",
-          "kind": "text",
-          "style": "Normal",
-          "text": "上部机组与塔架在塔顶参考点传递三向力与三向力矩。荷载由叶轮坐标变换至塔架坐标，再按作用点偏置换算力矩。风震时程采用预计算风载。",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 685
-        },
-        {
-          "id": "b0543",
-          "kind": "h3",
-          "style": "论文二级标题",
-          "text": "3.6.1 RNA多体系统拓扑、柔性叶片及结构V&V",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 686
-        },
-        {
-          "id": "b0544",
-          "kind": "text",
-          "style": "Normal",
-          "text": "本文依据DTU 10 MW官方结构参数，采用Simpack Rotor Blade Generator建立原生SIMBEAM柔性叶片。单片叶片的固定根模态经与公开参考结果比较后，再将三片叶片按0°、120°和240°方位装配并检查模态对称性。上述结果验证了柔性叶片结构模型及三叶片空间装配；它们不代表重力、旋转、离心刚化、气动弹性或Simpack—Abaqus联合计算均已完成。",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 687
-        },
-        {
-          "id": "b0546",
-          "kind": "h3",
-          "style": "论文二级标题",
-          "text": "3.6.2 柔性叶片模型建立及研究目的",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 689
-        },
-        {
-          "id": "b0547",
-          "kind": "text",
-          "style": "Normal",
-          "text": "大型风机叶片在运行中并非刚体。叶片柔性会改变瞬时空间位置、局部入流和气动力，并通过重力、离心刚化、变桨和转子惯性进一步影响轮毂及塔顶载荷。Sayed等[123]针对generic DTU 10 MW，在SIMPACK中采用50个两节点Timoshenko柔性梁单元建立单片叶片，每个节点具有3个平移和3个转动自由度；建模数据包括剪切中心、弹性中心、质心、几何扭角以及叶片结构/材料参数，并利用Rotor Blade Generator生成叶片子结构。本文直接继承“官方展向结构参数→Timoshenko柔性梁→Rotor Blade Generator→先结构V&V再气动”的方法链，但不把Sayed的50单元数机械规定为本文生产离散。R3-P阶段以官方DTU结构数据完成原生柔性叶片结构V&V；进入R5真实RNA副本时，构建脚本按实际RBG源模型完整保留其离散，实机清单为每片103个节点、102个两节点SIMBEAM单元。该离散只改变数值离散密度，不改变官方质量、刚度、质心、剪切中心、弹性中心和结构扭角等物理输入；R5运行态特征值仍与R3-P/Sayed参考序列保持一致。",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 690
-        },
-        {
-          "id": "b0548",
-          "kind": "text",
-          "style": "Normal",
-          "text": "对于第i个结构站点，HAWC2截面量在Simpack输入中按物理定义转换为弯曲和扭转刚度；本文只做确定性的单位/坐标转换：",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 691
-        },
-        {
-          "id": "b0549",
-          "kind": "text",
-          "style": "Normal",
-          "text": "（3-1a）",
-          "has_media": false,
-          "has_math": true,
-          "word_body_index": 692,
-          "equation_label": "3-1a",
-          "equation_latex": "EI_x(r_i)=E(r_i)I_x(r_i),\\quad EI_y(r_i)=E(r_i)I_y(r_i),\\quad GJ(r_i)=G(r_i)K_t(r_i)"
-        },
-        {
-          "id": "b0550",
-          "kind": "text",
-          "style": "Normal",
-          "text": "叶片气动输入包含40个展向站点。初始结构算例将弦长、气动扭角及翼型编号映射至51个结构站点；后续柔性体采用103个节点、102个单元。两套结构离散对应不同的载荷作用点。连续几何量在相邻站点间按下式线性插值：",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 693
-        },
-        {
-          "id": "b0551",
-          "kind": "text",
-          "style": "Normal",
-          "text": "（3-1b）",
-          "has_media": false,
-          "has_math": true,
-          "word_body_index": 694,
-          "equation_label": "3-1b",
-          "equation_latex": "g(r_i)=g(r_a)+\\frac{r_i-r_a}{r_b-r_a}[g(r_b)-g(r_a)]"
-        },
-        {
-          "id": "b0552",
-          "kind": "text",
-          "style": "Normal",
-          "text": "其中g表示弦长、气动扭角或翼型编号映射所需的连续几何量。FFA-W3-24.1、30.1、36.0和48.0官方坐标仅进行点序反转及有限尾缘端点闭合后转换为Simpack RBX语法，不进行平滑、拟合或尺度重构；根部BlAFID 1采用最近的FFA-W3-24.1轮廓只作为可视化/截面形状映射，不改变结构质量和刚度。",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 695
-        },
-        {
-          "id": "b0553",
-          "kind": "caption",
-          "style": "表题",
-          "text": "表3-18  DTU 10 MW原生Simpack柔性叶片的数据来源、离散与转换边界",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 696
-        },
-        {
-          "id": "b0554",
-          "kind": "table",
-          "rows": [
-            [
-              "项目",
-              "本文实际输入/结果",
-              "来源与处理",
-              "边界"
-            ],
-            [
-              "结构站点",
-              "R3-P结构V&V后，R5生产模型实际103节点→102个两节点SIMBEAM单元/片",
-              "DTU官方结构数据；Rotor Blade Generator源模型原样保留实际离散",
-              "Sayed[123]的50单元为文献离散参考，不冒充本文生产单元数"
-            ],
-            [
-              "结构截面量",
-              "m、CG、剪切中心、弹性中心、E、G、Ix、Iy、Kt、结构扭角",
-              "HAWC2官方结构表直接读取",
-              "不拟合、不调EI/GJ"
-            ],
-            [
-              "气动几何",
-              "官方40气动站点；R5 AeroDyn阶段重新映射至实际生产作用点",
-              "DTU_10MW_AeroDyn15_blade.dat；按半径确定性插值/映射",
-              "不修改结构刚度；不得沿用旧40→51表代替R5实际映射账本"
-            ],
-            [
-              "翼型轮廓",
-              "FFA-W3-24.1/30.1/36.0/48.0",
-              "DTU公开坐标→RBX；点序反转+有限尾缘端点闭合",
-              "无平滑、无拟合、无Simpack样例翼型"
-            ],
-            [
-              "软件实现",
-              "Simpack 2021 Build 101",
-              "RBG日志：Rotorblade has finished successfully",
-              "母版不修改，使用隔离副本"
-            ]
-          ],
-          "word_body_index": 697
-        },
-        {
-          "id": "b0560",
-          "kind": "h3",
-          "style": "论文二级标题",
-          "text": "3.6.3 叶根—变桨—轮毂接口建模",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 703
-        },
-        {
-          "id": "b0561",
-          "kind": "text",
-          "style": "Normal",
-          "text": "柔性叶片结构验证通过后，叶根接口采用与Berroth等[124]一致的物理自由度关系：叶片与变桨轴承外圈之间0 DOF，外圈与内圈之间仅保留绕pitch axis的1个转动自由度，内圈与轮毂之间0 DOF。R4装配清单中Blade1、Blade2和Blade3均采用“blade—0DOF→outer ring—1R pitch→inner ring—0DOF→hub”的拓扑，并分别布置于0°、120°和240°。本文不建立Berroth 2 MW机组中的详细齿轮箱、齿隙和轴承摩擦模型；对塔顶RNA动力学而言，保留唯一1R变桨运动学自由度即可完成本阶段的叶片—轮毂拓扑闭合。",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 704
-        },
-        {
-          "id": "b0567",
-          "kind": "h3",
-          "style": "论文二级标题",
-          "text": "3.6.4 单片柔性叶片质量、质心与惯量验证",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 710
-        },
-        {
-          "id": "b0568",
-          "kind": "text",
-          "style": "Normal",
-          "text": "对51个HAWC2结构站点的单位长度质量作梯形积分，所得单叶片质量为41 722.411 kg；由OpenFAST ElastoDyn叶片属性表积分得41 738.744 kg，差16.333 kg（约0.039%）。叶片沿展向的质心、剪切中心和弹性中心取自Blade_st.dat。该项比较检验叶片质量积分，RNA惯量另在装配模型上核对。",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 711
-        },
-        {
-          "id": "b0569",
-          "kind": "text",
-          "style": "Normal",
-          "text": "离散质量积分及相对差按下式计算：",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 712
-        },
-        {
-          "id": "b0570",
-          "kind": "text",
-          "style": "Normal",
-          "text": "（3-1c）",
-          "has_media": false,
-          "has_math": true,
-          "word_body_index": 713,
-          "equation_label": "3-1c",
-          "equation_latex": "m_b=\\sum_{i=1}^{50}\\frac{m(r_i)+m(r_{i+1})}{2}(r_{i+1}-r_i)"
-        },
-        {
-          "id": "b0571",
-          "kind": "text",
-          "style": "Normal",
-          "text": "（3-1d）",
-          "has_media": false,
-          "has_math": true,
-          "word_body_index": 714,
-          "equation_label": "3-1d",
-          "equation_latex": "\\delta_m=\\frac{\\lvert m_{\\rm HAWC2}-m_{\\rm OpenFAST}\\rvert}{m_{\\rm HAWC2}}\\times100\\%=0.039\\%"
-        },
-        {
-          "id": "b0576",
-          "kind": "h3",
-          "style": "论文二级标题",
-          "text": "3.6.5 单片柔性叶片模态验证",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 719
-        },
-        {
-          "id": "b0577",
-          "kind": "text",
-          "style": "Normal",
-          "text": "单片叶片在叶根六自由度固定、无AeroDyn、无转子旋转和无离心几何刚化条件下进行特征值分析。线性化结构模态满足广义特征值问题，本文采用求解器输出的undamped frequency f0作为与Sayed等[123]及既有Abaqus固定根叶片的比较量。Simpack日志同时显示本阶段模型存在2%的临时模态阻尼，但频率对比使用无阻尼频率f0；该2%不作为DTU官方生产阻尼，正式随机风阶段另按本文对象化阻尼证据闭合。",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 720
-        },
-        {
-          "id": "b0578",
-          "kind": "text",
-          "style": "Normal",
-          "text": "（3-1e）",
-          "has_media": false,
-          "has_math": true,
-          "word_body_index": 721,
-          "equation_label": "3-1e",
-          "equation_latex": "\\mathbf K\\boldsymbol\\phi_j=\\omega_j^2\\mathbf M\\boldsymbol\\phi_j,\\qquad f_j=\\omega_j/(2\\pi)"
-        },
-        {
-          "id": "b0579",
-          "kind": "text",
-          "style": "Normal",
-          "text": "模态频率误差采用同一物理模态的一一比较：",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 722
-        },
-        {
-          "id": "b0580",
-          "kind": "text",
-          "style": "Normal",
-          "text": "（3-1f）",
-          "has_media": false,
-          "has_math": true,
-          "word_body_index": 723,
-          "equation_label": "3-1f",
-          "equation_latex": "\\delta_{f,j}=\\frac{\\lvert f_{{\\rm SP},j}-f_{{\\rm ref},j}\\rvert}{f_{{\\rm ref},j}}\\times100\\%"
-        },
-        {
-          "id": "b0581",
-          "kind": "caption",
-          "style": "表题",
-          "text": "表3-19  DTU 10 MW单片原生Simpack柔性叶片固定根模态验证",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 724
-        },
-        {
-          "id": "b0582",
-          "kind": "table",
-          "rows": [
-            [
-              "物理模态",
-              "Sayed SIMPACK/Hz",
-              "本文Simpack/Hz",
-              "相对Sayed误差/%",
-              "既有Abaqus固定根/Hz",
-              "Simpack-Abaqus差/%"
-            ],
-            [
-              "1F",
-              "0.6178",
-              "0.6122",
-              "0.906",
-              "0.610830",
-              "0.224"
-            ],
-            [
-              "1E",
-              "0.9541",
-              "0.9524",
-              "0.178",
-              "0.961390",
-              "0.935"
-            ],
-            [
-              "2F",
-              "1.7738",
-              "1.7649",
-              "0.502",
-              "1.752600",
-              "0.702"
-            ],
-            [
-              "2E",
-              "2.8752",
-              "2.8739",
-              "0.045",
-              "2.876800",
-              "0.101"
-            ],
-            [
-              "3F",
-              "3.6853",
-              "3.6756",
-              "0.263",
-              "3.581800",
-              "2.619"
-            ],
-            [
-              "第6阶高阶/耦合模态",
-              "—",
-              "6.0937",
-              "—",
-              "5.709500",
-              "6.73*"
-            ]
-          ],
-          "word_body_index": 725
-        },
-        {
-          "id": "b0583",
-          "kind": "text",
-          "style": "Normal",
-          "text": "注：前五阶按Sayed等[123]Table 3的同序物理模态1F、1E、2F、2E和3F进行比较；第6阶仅作高阶/耦合模态记录，不纳入前五阶5%工程判定条件。本文前五阶相对Sayed最大误差为0.906%，相对既有Abaqus固定根基准最大误差为2.619%。",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 726
-        },
-        {
-          "id": "b0584",
-          "kind": "text",
-          "style": "证据链",
-          "text": "Simpack 2021 Build 101固定根求解得到无阻尼频率0.6122、0.9524、1.7649、2.8739、3.6756和6.0937 Hz。前五阶相对Sayed等[123]对应SIMPACK结果的误差分别为0.906%、0.178%、0.502%、0.045%和0.263%；与既有Abaqus固定根基准的前五阶差异均小于3%。据此，本文单片柔性叶片前五阶模态与参考结果相符。",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 727
-        },
-        {
-          "id": "b0585",
-          "kind": "h3",
-          "style": "论文二级标题",
-          "text": "3.6.6 叶根六分量反力的平衡条件",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 728
-        },
-        {
-          "id": "b0586",
-          "kind": "text",
-          "style": "Normal",
-          "text": "三片叶根的六分量反力须先转换至相同轴系，再按力臂移置至轮毂参考点。固定根特征值与三叶片对称性用于核查结构装配，两者均不提供运行时叶根反力的独立观测。",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 729
-        },
-        {
-          "id": "b0587",
-          "kind": "text",
-          "style": "证据链",
-          "text": "六分量平衡属于公共接口载荷守恒问题，其理论依据为刚体力系平衡及Abaqus Free Body/Integrated Output定义[51,52]；Berroth等[124]给出叶片—轴承—轮毂的真实自由度传力拓扑。本文不再把独立单位载荷试验设置成柔性叶片结构通过的额外阻塞判定条件，而是在R5真实RNA短时计算中同时核对ΣF、ΣM、叶根三片载荷与hub/tower-top合六分量。只有六分量方向、单位、作用点和质量/重力去重均闭合后，才允许进入双向联合。",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 730
-        },
-        {
-          "id": "b0588",
-          "kind": "h3",
-          "style": "论文二级标题",
-          "text": "3.6.7 旋转叶片的离心轴力",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 731
-        },
-        {
-          "id": "b0589",
-          "kind": "text",
-          "style": "Normal",
-          "text": "R3-P固定根模态阶段显式关闭几何刚化，用于先验证零转速结构本体。旋转后叶片任意截面r处受到外侧叶片质量产生的离心轴力，其一维表达可写为：",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 732
-        },
-        {
-          "id": "b0590",
-          "kind": "text",
-          "style": "Normal",
-          "text": "（3-1g）",
-          "has_media": false,
-          "has_math": true,
-          "word_body_index": 733,
-          "equation_label": "3-1g",
-          "equation_latex": "N_c(r)=\\int_r^R m(s)\\Omega^2s\\,\\mathrm ds"
-        },
-        {
-          "id": "b0591",
-          "kind": "text",
-          "style": "Normal",
-          "text": "在隔离的真实RNA模型中，三片原生SIMBEAM叶片与机舱、轮毂、主轴和变桨关节共同装配，并保留各部件质量、质心与惯量。重力方向设为[0,-9.81,0]，转子初始转速为8.837 r/min，并启用几何刚化。每片叶片采用103节点、102个单元。testcall、特征值求解及1 s动力积分均正常结束，实际积分236步。运行态无阻尼代表频率为0.6312、0.9533、1.7751、2.8805、3.6929和6.1206 Hz。与零转速单片基线前五阶相比，频率变化约为+3.10%、+0.09%、+0.58%、+0.23%和+0.47%。该结果表明当前模型在所设机械状态下保持主要低阶模态连续；由于外载来自外部六分量时程而非原生AeroDyn，本计算不构成气动弹性验证。",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 734
-        },
-        {
-          "id": "b0593",
-          "kind": "h3",
-          "style": "论文二级标题",
-          "text": "3.6.8 三叶片空间布置及对称性验证",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 736
-        },
-        {
-          "id": "b0594",
-          "kind": "text",
-          "style": "Normal",
-          "text": "将同一柔性叶片按0°、120°和240°方位装配后，特征值求解正常完成。未约束整体刚体运动时出现的6个零频自由度属于装配诊断模型的刚体运动；柔性频率以三重简并形式出现，与三片相同叶片的空间对称性一致。",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 737
-        },
-        {
-          "id": "b0595",
-          "kind": "caption",
-          "style": "表题",
-          "text": "表3-20  R4三叶片装配的柔性模态三重对称性",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 738
-        },
-        {
-          "id": "b0596",
-          "kind": "table",
-          "rows": [
-            [
-              "柔性模态簇",
-              "单片R3-P/Hz",
-              "R4三叶片/Hz",
-              "R4重复数",
-              "判定"
-            ],
-            [
-              "第1簇",
-              "0.6122",
-              "0.6309",
-              "3",
-              "三重对称"
-            ],
-            [
-              "第2簇",
-              "0.9524",
-              "0.9524",
-              "3",
-              "三重对称"
-            ],
-            [
-              "第3簇",
-              "1.7649",
-              "1.7731",
-              "3",
-              "三重对称"
-            ],
-            [
-              "第4簇",
-              "2.8739",
-              "2.8737",
-              "3",
-              "三重对称"
-            ],
-            [
-              "第5簇",
-              "3.6756",
-              "3.6854",
-              "3",
-              "三重对称"
-            ],
-            [
-              "第6簇",
-              "6.0937",
-              "6.0925",
-              "3",
-              "三重对称"
-            ]
-          ],
-          "word_body_index": 739
-        },
-        {
-          "id": "b0598",
-          "kind": "h2",
-          "style": "论文一级标题",
-          "text": "3.7 柔性RNA结构模型与气动弹性耦合理论",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 741
-        },
-        {
-          "kind": "text",
-          "id": "v16-interface",
-          "text": "气动弹性计算中，结构位移和转动改变叶素的瞬时来流与攻角，截面气动力经坐标变换传回结构网格[123,125]。比较两类网格上的载荷时，合力和合矩应换算至同一参考点。第四至六章使用预先计算的风载时程，塔架在地震下的运动不反馈至该时程。"
-        },
-        {
-          "id": "b0608",
-          "kind": "text",
-          "style": "证据链",
-          "text": "Guma等[125]和Sayed等[123]分别针对其研究对象开展柔性叶片气动弹性计算。本文归档的Simpack R3-P、R4和R5试验涵盖叶片结构、局部装配及短时机械响应。R5试验采用历史U11p4_ETM_S04的外部六分量时程，属于已知载荷输入条件下的结构响应分析，与由AeroDyn同步计算叶片分布气动力的双向气动弹性过程不同。",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 751
-        },
-        {
-          "id": "b0609",
-          "kind": "h2",
-          "style": "论文一级标题",
-          "text": "3.8 RNA—混合塔架分区动力学接口",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 752
-        },
-        {
-          "id": "b0610",
-          "kind": "text",
-          "style": "Normal",
-          "text": "在分区耦合方法中，RNA与塔架可通过公共塔顶的六维位移、速度及对应力系交换信息。接口计算需要统一时间离散、坐标轴、力矩参考点和载荷正方向，同时明确RNA质量与惯性项由哪个子系统承担。上述条件构成多体系统与精细塔架之间进行动力学比较的接口要求。",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 753
-        },
-        {
-          "id": "b0611",
-          "kind": "caption",
-          "style": "Normal",
-          "text": "表3-21  Simpack柔性叶片—AeroDyn路线的直接参考依据与本文采用边界",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 754
-        },
-        {
-          "id": "b0612",
-          "kind": "table",
-          "rows": [
-            [
-              "文献/资料",
-              "直接支持内容",
-              "本文采用边界"
-            ],
-            [
-              "Sayed等[123], 2019",
-              "DTU 10 MW；SIMPACK；50个两节点Timoshenko柔性梁；Rotor Blade Generator；isolated-blade模态V&V；AeroDyn/BEM",
-              "主参考：继承RBG柔性梁变量体系与“先结构V&V再AeroDyn”顺序；Sayed的50单元是其文献设置，本文R5实际为103节点/102单元，不复制FLOWer/CFD结果"
-            ],
-            [
-              "Berroth等[124], 2016",
-              "Simpack柔性叶片；AeroDyn；叶片—轴承—轮毂0/1R/0 DOF拓扑",
-              "直接约束R4原生叶片—变桨—轮毂拓扑；不移植2 MW齿轮箱/摩擦参数"
-            ],
-            [
-              "Guma等[125], 2021",
-              "SIMBEAM；重力/离心；先固有频率V&V；AeroDyn与结构模型耦合",
-              "支持R5“结构V&V→重力/离心→AeroDyn”顺序；本文R5已完成重力/旋转机械预检，不复制NM80的22单元、Rayleigh参数或极曲线"
-            ],
-            [
-              "SIMULIA[109]",
-              "Rotor Blade Generator；SIMBEAM柔性叶片；AeroDyn接口",
-              "软件能力依据；本文已在Simpack 2021 Build 101实机完成RBG生成和特征值求解"
-            ],
-            [
-              "Wang等[20]、Xu等[100]",
-              "RNA多体子系统—精细塔架双向联合",
-              "支持MBD–FE分工；本文外部宏步桥为自主实现，待R5后接入"
-            ]
-          ],
-          "word_body_index": 755
-        },
-        {
-          "id": "b0620",
-          "kind": "h3",
-          "style": "论文二级标题",
-          "text": "3.8.1 公共塔顶接口、坐标与作用点统一",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 763
-        },
-        {
-          "id": "b0621",
-          "kind": "text",
-          "style": "Normal",
-          "text": "上部RNA和下部混合塔架可分别视为具有独立动力学自由度的子系统，其公共连接边界位于塔顶。历史转子风场网格下边界高程为61.369 m，未覆盖完整塔高；新风场启用塔身补充节点后，已按3.3.4节建立六组静止塔架准定常分布风阻。该载荷与RNA独立气动力的统一时间、坐标及作用点映射仍需在同态联合模型中核验。",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 764
-        },
-        {
-          "id": "b0622",
-          "kind": "h3",
-          "style": "论文二级标题",
-          "text": "3.8.2 塔顶运动与六分量载荷的参考点变换",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 765
-        },
-        {
-          "id": "b0623",
-          "kind": "text",
-          "style": "Normal",
-          "text": "不同计算模型的塔顶作用采用同一参考点、坐标系、载荷正方向及同步时间轴表达。参考点改变时，合力保持不变，合矩按力臂叉乘关系转换；相应位移与转动速度需作一致的运动学变换。RNA惯性与塔架结构质量的归属在力系转换前分别确定。",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 766
-        },
-        {
-          "id": "b0624",
-          "kind": "text",
-          "style": "Normal",
-          "text": "四个历史控制工况的存档资料包含TurbSim/OpenFAST输入及摘要信息，但相应原始.bts和.outb文件并未全部随该批资料保留。存档可用于识别TwrBsFxt/Fyt/Fzt和TwrBsMxt/Myt/Mzt等塔底截面响应通道的定义及单位；逐时刻六分量、坐标轴变换和作用点一致性需由对应原始时程数据确定。塔底截面反力与外部气动力属于不同的力学量，其分解关系按统一RNA自由体及塔架模型建立。",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 767
-        },
-        {
-          "id": "b0625",
-          "kind": "text",
-          "style": "Normal",
-          "text": "（3-2）",
-          "has_media": false,
-          "has_math": true,
-          "word_body_index": 768,
-          "equation_label": "3-2",
-          "equation_latex": "\\mathbf M_B=\\mathbf M_A+\\mathbf r_{BA}\\times\\mathbf F"
-        },
-        {
-          "id": "b0626",
-          "kind": "text",
-          "style": "Normal",
-          "text": "式（3-2）仅用于OpenFAST基准量与Simpack—Abaqus公共接口不在同一点时的参考点统一。MA和MB为同一力系关于A、B两点的合矩，rBA为从B指向A的位矢，F为合力。该公式属于刚体力系等效，不用于给联合仿真结果添加经验修正项。若三个模型的接口点已经一致，则不进行额外力矩运输。",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 769
-        },
-        {
-          "id": "b0627",
-          "kind": "h3",
-          "style": "论文二级标题",
-          "text": "3.8.3 自编分区宏步联合求解方法",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 770
-        },
-        {
-          "id": "b0628",
-          "kind": "text",
-          "style": "Normal",
-          "text": "分区动力学的短时机械试验采用刚性或柔性RNA模型与外部载荷输入，主要用于研究接口变量及子系统动力特性。对随机风作用下的精细塔架，载荷输入还包括沿塔身分布的外部气动力及RNA接口作用，其时程同步与动力平衡关系应结合实际工况分别建立。",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 771
-        },
-        {
-          "id": "b0629",
-          "kind": "text",
-          "style": "Normal",
-          "text": "三组平均风速分别与两类湍流条件组合，每组采用六个随机种子，共36个随机风算例。按塔顶运动、塔底截面内力及疲劳等效载荷分别识别代表工况。各指标的控制工况可不同，选取结果限于这六个随机实现。",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 772
-        },
-        {
-          "id": "b0630",
-          "kind": "caption",
-          "style": "表题",
-          "text": "表3-22  第三章关键计算环节、验证结果及适用边界",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 773
-        },
-        {
-          "id": "b0631",
-          "kind": "table",
-          "rows": [
-            [
-              "关键环节",
-              "本文已有结果/证据",
-              "验证结论",
-              "进入后续分析的条件"
-            ],
-            [
-              "嘉鱼场址与ERA5",
-              "84季度、184080小时原始数据质量控制；长期风速、风切变、方向和GEV敏感性已重算",
-              "已达到再分析研究所需的数据完整性",
-              "无需重复计算；场址专有测风资料到位后可提升证据等级"
-            ],
-            [
-              "风况与控制工况组织",
-              "HubHt=161.368806 m逐时场址换算与三URef冻结；36个200 m×200 m、51×51、NTM/ETM×6-seed .bts已完成；对象化阻尼OpenFAST 36/36完成，通道索引已修正，控制器/推力/功率与rainflow+load-DEL均已正确重提取。",
-              "风况身份、正式随机风矩阵、极值/RMS/循环载荷筛选均闭合。",
-              "按4个代表case进入Simpack/Abaqus；不重跑TurbSim/OpenFAST。"
-            ],
-            [
-              "结构降阶",
-              "塔架质量/刚度、仅塔架状态与含RNA状态边界专用假定模态基函数及实际运行输入已经形成并核对。",
-              "结构降阶输入已通过同状态动力一致性验证。",
-              "后续冻结TMassDen、EI和模态系数，不再通过结构参数调谐追求更小频率差。"
-            ],
-            [
-              "RNA空间动力身份",
-              "Abaqus B31空间等效RNA与OpenFAST RNA的质量/CG/JG/JT/M6及低阶动力身份已核实；该B31模型保留为FE等效基线，不再作为正式MBD模型。",
-              "现有空间等效RNA验证成立；下一阶段用同一组件账本建立Simpack MBD RNA，并补OpenFAST—Simpack—Abaqus三方身份对比。",
-              "禁止退回塔顶点质量；Simpack RNA必须继承DTU/OpenFAST质量—质心—惯量与空间几何来源。"
-            ],
-            [
-              "动力一致性与运行Campbell",
-              "零重力同状态动力一致性与8/11/12/14/20 m/s运行Campbell已完成；FA/SS分支由状态描述符/特征向量识别。12/14/20 m/s下SS1与1P高度接近。",
-              "频率接近是物理结果，不等于已发生共振；Campbell系统阻尼也不等于ElastoDyn输入结构阻尼。",
-              "对象化结构阻尼、随机风强迫响应及基础柔度边界共同用于判断接近1P的实际动力后果。"
-            ],
-            [
-              "湍流风场离散",
-              "正式TurbSim空间设置为200 m×200 m、51×51、Δ=4.0 m、统一6 seed；36个原始.bts已完成。",
-              "对转子盘覆盖和Hub点统计已经具备完整生产输入身份。",
-              "该200 m高风场下边界约61.37 m；若Abaqus施加全塔塔身风，必须另建/验证全高度相干入流，不能把转子风场直接等同全塔风场。"
-            ],
-            [
-              "RNA MBD–FE联合接口",
-              "R3-P原生柔性叶片结构V&V通过；R4三叶片装配通过；R5真实RNA副本保留真实机舱/轮毂/主轴/变桨质量惯量，每片103节点/102单元，重力+8.837 r/min+几何刚化下testcall/eigen/1 s积分均成功，2E=2.8805 Hz。当前外载仍为U11p4_ETM_S04六分量表，非原生AeroDyn。",
-              "柔性RNA结构与旋转机械求解链已闭合；原生AeroDyn气动弹性尚未闭合。",
-              "修正/隔离pitch-damping与rotor-bearing短时告警→原生AeroDyn定常短时V&V→同运行点OpenFAST交叉验证→双向接口V&V→第四章。"
-            ],
-            [
-              "整机—精细模型分析链",
-              "36个正式对象化阻尼OpenFAST工况、corrected统计、控制通道及rainflow/load-DEL已闭合；Simpack柔性叶片结构、三叶片装配及R5真实RNA旋转机械预检已闭合。原生AeroDyn与Simpack—Abaqus双向接口仍待闭合。",
-              "OpenFAST筛选层已形成极值、RMS与循环载荷4-case并集；剩余关键为原生AeroDyn和公共接口生产边界。",
-              "R5-AeroDyn→4-case Simpack RNA→双向联合V&V→第四章高保真响应与材料疲劳。"
-            ]
-          ],
-          "word_body_index": 774
-        },
-        {
-          "id": "b0632",
-          "kind": "text",
-          "style": "Normal",
-          "text": "表3-22汇总了本章归档研究成果：ERA5长期风况数据及轮毂高度换算、组合塔架与RNA质量惯量表示、结构降阶对照、OpenFAST—ROSCO输入身份及运行状态、历史分区阻尼设置和36组随机风响应。36组分区阻尼工况均完成700 s OpenFAST计算，并在100～700 s时窗内采用修正后的输出通道进行统计。塔底弯矩时程的雨流计数和载荷DEL与极值、均方根值共同用于筛选代表工况。对完整混合塔架的外部风载，塔身分布气动力及RNA接口的同步动力作用仍须独立界定。",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 775
-        },
-        {
-          "id": "b0633",
-          "kind": "caption",
-          "style": "表题",
-          "text": "表3-23  六分量载荷映射与验证定义",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 776
-        },
-        {
-          "id": "b0634",
-          "kind": "h3",
-          "style": "论文二级标题",
-          "text": "3.8.4 质量、重力与气动载荷去重",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 777
-        },
-        {
-          "id": "b0635",
-          "kind": "text",
-          "style": "证据链",
-          "text": "RNA空间惯性比较采用统一参考点下的总质量、质心及完整转动惯量。塔架动力方程中的RNA重力与惯性项按模型中的质量表示确定；当RNA质量显式包含于结构模型时，接口等效载荷不再重复计入相同贡献。OpenFAST塔底反力为整机结构响应量，与塔架所受分布外风载具有不同的物理含义。",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 778
-        },
-        {
-          "id": "b0636",
-          "kind": "h3",
-          "style": "论文二级标题",
-          "text": "3.8.5 联合模型逐级V&V",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 779
-        },
-        {
-          "id": "b0637",
-          "kind": "text",
-          "style": "证据链",
-          "text": "联合求解V&V采用0.1 s→1 s→5 s→30 s→正式长时的分级路线，逐级核查通信次数、拒步、塔顶位移/转角连续性、六分量平衡、参考点转换和接口功率/能量符号。高保真联合分工由Wang等[20]、Xu等[100]直接支持；逐级时长判定条件和本文external partitioned bridge属于本文数值实现，不表述为文献原有算法。",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 780
-        },
-        {
-          "id": "b0638",
-          "kind": "h2",
-          "style": "论文一级标题",
-          "text": "3.9 刚性RNA与柔性RNA动力学对照",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 781
-        },
-        {
-          "id": "b0639",
-          "kind": "text",
-          "style": "Normal",
-          "text": "本节设置质量、质心、惯量及公共塔顶身份一致的刚性RNA基线，与通过结构V&V和AeroDyn判定条件后的柔性RNA配对比较。比较量至少包括tower-top六分量、RotorSpeed/Pitch、推力/转矩、塔顶位移/加速度及PSD；同一随机风、控制器和统计窗口保持一致。",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 782
-        },
-        {
-          "id": "b0640",
-          "kind": "text",
-          "style": "证据链",
-          "text": "柔性叶片与模型保真度直接依据为Sayed等[123]、Guma等[125]、Papi等[112]；Brown等[28]支持同一对象一对一验证。差异必须同时与6-seed随机离散比较，不能只报告单一seed百分比。",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 783
-        },
-        {
-          "id": "b0641",
-          "kind": "table",
-          "rows": [
-            [
-              "目标分量",
-              "物理量/单位",
-              "坐标与作用点处理",
-              "Abaqus验证量",
-              "验证状态"
-            ],
-            [
-              "Fx",
-              "轴向/顺风向合力，N",
-              "旋转矩阵+参考点统一",
-              "目标参考点反力/反力矩及塔底自由体平衡",
-              "待真实通道与单位载荷实算"
-            ],
-            [
-              "Fy",
-              "侧向合力，N",
-              "旋转矩阵+参考点统一",
-              "目标参考点反力/反力矩及塔底自由体平衡",
-              "待真实通道与单位载荷实算"
-            ],
-            [
-              "Fz",
-              "竖向合力，N",
-              "旋转矩阵+重力/惯性去重",
-              "目标参考点反力/反力矩及塔底自由体平衡",
-              "待真实通道与单位载荷实算"
-            ],
-            [
-              "Mx",
-              "绕x轴合矩，N·m",
-              "旋转矩阵+力矩运输",
-              "目标参考点反力/反力矩及塔底自由体平衡",
-              "待真实通道与单位载荷实算"
-            ],
-            [
-              "My",
-              "绕y轴合矩，N·m",
-              "旋转矩阵+力矩运输",
-              "目标参考点反力/反力矩及塔底自由体平衡",
-              "待真实通道与单位载荷实算"
-            ],
-            [
-              "Mz",
-              "绕z轴合矩，N·m",
-              "旋转矩阵+力矩运输",
-              "目标参考点反力/反力矩及塔底自由体平衡",
-              "待真实通道与单位载荷实算"
-            ]
-          ],
-          "word_body_index": 784
-        },
-        {
           "id": "eq-r10-001",
           "kind": "h2",
           "style": "论文一级标题",
-          "text": "3.10 地震动选取与地震荷载输入",
+          "text": "3.6 地震动选取与地震荷载输入",
           "has_media": false,
           "has_math": false,
           "online_only": true
@@ -10768,7 +9870,7 @@
           "id": "eq-r10-002",
           "kind": "h3",
           "style": "论文二级标题",
-          "text": "3.10.1 场址地震环境与研究工况",
+          "text": "3.6.1 场址地震环境与研究工况",
           "has_media": false,
           "has_math": false,
           "online_only": true
@@ -10795,7 +9897,7 @@
           "id": "eq-r10-005",
           "kind": "h3",
           "style": "论文二级标题",
-          "text": "3.10.2 实测地震动记录及调幅",
+          "text": "3.6.2 实测地震动记录及调幅",
           "has_media": false,
           "has_math": false,
           "online_only": true
@@ -10804,7 +9906,7 @@
           "id": "eq-r10-006",
           "kind": "text",
           "style": "Normal",
-          "text": "从欧洲强震数据库（Engineering Strong-Motion Database，ESM）和新西兰GeoNet强震数据库选取七个不同事件的双水平加速度记录，构成参数化地震响应研究的基准波组。各记录的采样间隔、采样点数、记录时长及统一分量调幅系数列于表3-24。两水平分量采用同一倍率，峰值加速度取两分量绝对峰值中的较大值；不对已调幅的输入记录重复调幅。各记录的完整数据及来源元数据随研究数据归档。",
+          "text": "从欧洲强震数据库（Engineering Strong-Motion Database，ESM）和新西兰GeoNet强震数据库选取七个不同事件的双水平加速度记录，构成参数化地震响应研究的基准波组。各记录的采样间隔、采样点数、记录时长及统一分量调幅系数列于表3-18。两水平分量采用同一倍率，峰值加速度取两分量绝对峰值中的较大值；不对已调幅的输入记录重复调幅。各记录的完整数据及来源元数据随研究数据归档。",
           "has_media": false,
           "has_math": false,
           "online_only": true
@@ -10813,7 +9915,7 @@
           "id": "eq-r10-007",
           "kind": "caption",
           "style": "Caption",
-          "text": "表3-24  基准地震动记录及调幅参数",
+          "text": "表3-18  基准地震动记录及调幅参数",
           "has_media": false,
           "has_math": false,
           "online_only": true
@@ -10976,7 +10078,7 @@
           "id": "eq-r10-013",
           "kind": "h3",
           "style": "论文二级标题",
-          "text": "3.10.3 长周期反应谱及匹配评价",
+          "text": "3.6.3 长周期反应谱及匹配评价",
           "has_media": false,
           "has_math": false,
           "online_only": true
@@ -10994,7 +10096,7 @@
           "id": "eq-r10-015",
           "kind": "text",
           "style": "Normal",
-          "text": "对七条调幅记录的5%阻尼RotD50谱取算术平均。相对偏差为平均谱与目标谱之差除以目标谱。分别以历史模型的一阶周期7.3937 s及设计配置一阶频率0.16059 Hz对应的周期6.2270 s评价同一波组。表3-25中，非采样周期的谱值按相邻周期点线性插值；频带最大值在0.2倍相应一阶周期至10 s的原始离散点上统计。",
+          "text": "对七条调幅记录的5%阻尼RotD50谱取算术平均。相对偏差为平均谱与目标谱之差除以目标谱。分别以历史模型的一阶周期7.3937 s及设计配置一阶频率0.16059 Hz对应的周期6.2270 s评价同一波组。表3-19中，非采样周期的谱值按相邻周期点线性插值；频带最大值在0.2倍相应一阶周期至10 s的原始离散点上统计。",
           "has_media": false,
           "has_math": false,
           "online_only": true
@@ -11014,7 +10116,7 @@
           "id": "eq-r10-017",
           "kind": "caption",
           "style": "Caption",
-          "text": "表3-25  长周期目标谱参数敏感性",
+          "text": "表3-19  长周期目标谱参数敏感性",
           "has_media": false,
           "has_math": false,
           "online_only": true
@@ -11098,7 +10200,7 @@
           "id": "eq-r10-020",
           "kind": "h3",
           "style": "论文二级标题",
-          "text": "3.10.4 近断层脉冲地震动候选记录",
+          "text": "3.6.4 近断层脉冲地震动候选记录",
           "has_media": false,
           "has_math": false,
           "online_only": true
@@ -11116,7 +10218,7 @@
           "id": "eq-r10-022",
           "kind": "caption",
           "style": "Caption",
-          "text": "表3-26  近断层脉冲候选地震动",
+          "text": "表3-20  近断层脉冲候选地震动",
           "has_media": false,
           "has_math": false,
           "online_only": true
@@ -11179,7 +10281,7 @@
           "id": "eq-r10-026",
           "kind": "h3",
           "style": "论文二级标题",
-          "text": "3.10.5 固定基底相对坐标动力方程",
+          "text": "3.6.5 固定基底相对坐标动力方程",
           "has_media": false,
           "has_math": false,
           "online_only": true
@@ -11235,7 +10337,7 @@
           "id": "r50-eq-002",
           "kind": "caption",
           "style": "表题",
-          "text": "表3-27  风荷载、地震及风震联合诊断的动力分析参数",
+          "text": "表3-21  风荷载、地震及风震联合诊断的动力分析参数",
           "has_media": false,
           "has_math": false,
           "online_only": true
@@ -11297,7 +10399,7 @@
         {
           "id": "deg26-3",
           "kind": "h3",
-          "text": "3.10.1 确定性风震工况矩阵与数值闭合",
+          "text": "3.6.6 确定性风震工况矩阵与数值闭合",
           "style": "论文一级标题",
           "has_media": false,
           "has_math": false
@@ -11344,7 +10446,7 @@
           "id": "b0642",
           "kind": "h2",
           "style": "论文一级标题",
-          "text": "3.11 本章小结",
+          "text": "3.7 本章小结",
           "has_media": false,
           "has_math": false,
           "word_body_index": 785,
@@ -12328,7 +11430,7 @@
         {
           "id": "v18-prior",
           "kind": "text",
-          "text": "Padrón等[143]在考虑土–结构相互作用的海上风机模型中考察了地震到达时刻和运行状态。本文固定陆上混塔有效预压力、阻尼比及候选束位，以加速度为比较指标，考察到时未知时筋束选择是否随设计目标而改变。起震时刻在15～75 s内每0.5 s取一点，每个时刻均比较两条风时程与七条地震记录的14个组合。"
+          "text": "Padrón等[141]在考虑土–结构相互作用的海上风机模型中考察了地震到达时刻和运行状态。本文固定陆上混塔有效预压力、阻尼比及候选束位，以加速度为比较指标，考察到时未知时筋束选择是否随设计目标而改变。起震时刻在15～75 s内每0.5 s取一点，每个时刻均比较两条风时程与七条地震记录的14个组合。"
         },
         {
           "id": "v18-metric",
@@ -14001,28 +13103,10 @@
           "word_body_index": 1053
         },
         {
-          "id": "b0909",
-          "kind": "text",
-          "style": "Normal",
-          "text": "[109] DASSAULT SYSTÈMES SIMULIA. Simpack Wind Modules: Wind Turbine Design and Analysis; Rotorblade Generator[EB/OL]. Dassault Systèmes, 2026. https://www.3ds.com/products/simulia/simpack/wind [2026-08-28].",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 1054
-        },
-        {
-          "id": "b0910",
-          "kind": "text",
-          "style": "Normal",
-          "text": "[110] DASSAULT SYSTÈMES SIMULIA. SIMULIA Co-simulation: Abaqus–Simpack solver compatibility and support[EB/OL]. Dassault Systèmes, 2026. https://www.3ds.com/support/hardware-and-software/simulia-systems-information/simulia-co-simulation [2026-08-28].",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 1055
-        },
-        {
           "id": "b0911",
           "kind": "text",
           "style": "Normal",
-          "text": "[111] LIVERUD KRATHE V, JONKMAN J, GEBEL J, RIVERA-ARREBA I, NEJAD A R, BACHYNSKI-POLIĆ E. Investigation of Main Bearing Fatigue Estimate Sensitivity to Synthetic Turbulence Models Using a Novel Drivetrain Model Implemented in OpenFAST[J]. Wind Energy, 2025, 28(3): e70005. DOI:10.1002/we.70005.",
+          "text": "[109] LIVERUD KRATHE V, JONKMAN J, GEBEL J, RIVERA-ARREBA I, NEJAD A R, BACHYNSKI-POLIĆ E. Investigation of Main Bearing Fatigue Estimate Sensitivity to Synthetic Turbulence Models Using a Novel Drivetrain Model Implemented in OpenFAST[J]. Wind Energy, 2025, 28(3): e70005. DOI:10.1002/we.70005.",
           "has_media": false,
           "has_math": false,
           "word_body_index": 1056
@@ -14031,7 +13115,7 @@
           "id": "b0912",
           "kind": "text",
           "style": "Normal",
-          "text": "[112] PAPI F, TROISE G, BEHRENS DE LUNA R, SAVERIN J, PEREZ-BECKER S, MARTEN D, DUCASSE M L, BIANCHINI A. Quantifying the impact of modeling fidelity on different substructure concepts – Part 2: Code-to-code comparison in realistic environmental conditions[J]. Wind Energy Science, 2024, 9:981-1004. DOI:10.5194/wes-9-981-2024.",
+          "text": "[110] PAPI F, TROISE G, BEHRENS DE LUNA R, SAVERIN J, PEREZ-BECKER S, MARTEN D, DUCASSE M L, BIANCHINI A. Quantifying the impact of modeling fidelity on different substructure concepts – Part 2: Code-to-code comparison in realistic environmental conditions[J]. Wind Energy Science, 2024, 9:981-1004. DOI:10.5194/wes-9-981-2024.",
           "has_media": false,
           "has_math": false,
           "word_body_index": 1057
@@ -14040,7 +13124,7 @@
           "id": "b0913",
           "kind": "text",
           "style": "Normal",
-          "text": "[113] BROK M, BARKATI M L, AMOUR A, ARBAOUI A. Pre-qualification method for offshore wind turbines under normal operating conditions in the Moroccan Atlantic metocean[J]. Results in Engineering, 2026, 32:112484. DOI:10.1016/j.rineng.2026.112484.",
+          "text": "[111] BROK M, BARKATI M L, AMOUR A, ARBAOUI A. Pre-qualification method for offshore wind turbines under normal operating conditions in the Moroccan Atlantic metocean[J]. Results in Engineering, 2026, 32:112484. DOI:10.1016/j.rineng.2026.112484.",
           "has_media": false,
           "has_math": false,
           "word_body_index": 1058
@@ -14049,7 +13133,7 @@
           "id": "b0914",
           "kind": "text",
           "style": "Normal",
-          "text": "[114] MA Y, XU J, WU Y, LI M Z, STANLEY R, LAW B, SKINNER M. Wind dataset assessment and energy estimation for potential future offshore wind farm development areas on the Scotian Shelf[J]. Wind Energy Science, 2025, 10:2965-2999. DOI:10.5194/wes-10-2965-2025.",
+          "text": "[112] MA Y, XU J, WU Y, LI M Z, STANLEY R, LAW B, SKINNER M. Wind dataset assessment and energy estimation for potential future offshore wind farm development areas on the Scotian Shelf[J]. Wind Energy Science, 2025, 10:2965-2999. DOI:10.5194/wes-10-2965-2025.",
           "has_media": false,
           "has_math": false,
           "word_body_index": 1059
@@ -14058,7 +13142,7 @@
           "id": "b0915",
           "kind": "text",
           "style": "Normal",
-          "text": "[115] JOURDIER B. Evaluation of ERA5, MERRA-2, COSMO-REA6, NEWA and AROME to simulate wind power production over France[J]. Advances in Science and Research, 2020, 17:63-77. DOI:10.5194/asr-17-63-2020.",
+          "text": "[113] JOURDIER B. Evaluation of ERA5, MERRA-2, COSMO-REA6, NEWA and AROME to simulate wind power production over France[J]. Advances in Science and Research, 2020, 17:63-77. DOI:10.5194/asr-17-63-2020.",
           "has_media": false,
           "has_math": false,
           "word_body_index": 1060
@@ -14067,7 +13151,7 @@
           "id": "b0916",
           "kind": "text",
           "style": "Normal",
-          "text": "[116] 李守振, 周绪红, 王宇航, 甘丹, 朱嵘华. 考虑P–Δ效应的钢混凝土混合塔筒动力响应分析[J]. 东南大学学报(自然科学版), 2024, 54(1):9-16. DOI:10.3969/j.issn.1001-0505.2024.01.002.",
+          "text": "[114] 李守振, 周绪红, 王宇航, 甘丹, 朱嵘华. 考虑P–Δ效应的钢混凝土混合塔筒动力响应分析[J]. 东南大学学报(自然科学版), 2024, 54(1):9-16. DOI:10.3969/j.issn.1001-0505.2024.01.002.",
           "has_media": false,
           "has_math": false,
           "word_body_index": 1061
@@ -14076,7 +13160,7 @@
           "id": "b0917",
           "kind": "text",
           "style": "Normal",
-          "text": "[117] 国家市场监督管理总局, 国家标准化管理委员会. 风能发电系统 风力发电机组塔架和基础设计要求: GB/T 42600—2023[S]. 北京: 中国标准出版社, 2023.（等同采用IEC 61400-6:2020）",
+          "text": "[115] 国家市场监督管理总局, 国家标准化管理委员会. 风能发电系统 风力发电机组塔架和基础设计要求: GB/T 42600—2023[S]. 北京: 中国标准出版社, 2023.（等同采用IEC 61400-6:2020）",
           "has_media": false,
           "has_math": false,
           "word_body_index": 1062
@@ -14085,7 +13169,7 @@
           "id": "b0918",
           "kind": "text",
           "style": "Normal",
-          "text": "[118] INTERNATIONAL ELECTROTECHNICAL COMMISSION. IEC 61400-6:2020+AMD1:2025 CSV, Wind energy generation systems—Part 6: Tower and foundation design requirements[S]. Geneva: IEC, 2025.",
+          "text": "[116] INTERNATIONAL ELECTROTECHNICAL COMMISSION. IEC 61400-6:2020+AMD1:2025 CSV, Wind energy generation systems—Part 6: Tower and foundation design requirements[S]. Geneva: IEC, 2025.",
           "has_media": false,
           "has_math": false,
           "word_body_index": 1063
@@ -14094,7 +13178,7 @@
           "id": "b0919",
           "kind": "text",
           "style": "Normal",
-          "text": "[119] DASSAULT SYSTÈMES SIMULIA. Material damping[EB/OL]. Abaqus 2025 Documentation, 2025.",
+          "text": "[117] DASSAULT SYSTÈMES SIMULIA. Material damping[EB/OL]. Abaqus 2025 Documentation, 2025.",
           "has_media": false,
           "has_math": false,
           "word_body_index": 1064
@@ -14103,7 +13187,7 @@
           "id": "b0920",
           "kind": "text",
           "style": "Normal",
-          "text": "[120] DASSAULT SYSTÈMES SIMULIA. Linear perturbation steps; *DYNAMIC; Configuring a dynamic, implicit procedure[EB/OL]. Abaqus 2025 Documentation, 2025.",
+          "text": "[118] DASSAULT SYSTÈMES SIMULIA. Linear perturbation steps; *DYNAMIC; Configuring a dynamic, implicit procedure[EB/OL]. Abaqus 2025 Documentation, 2025.",
           "has_media": false,
           "has_math": false,
           "word_body_index": 1065
@@ -14112,7 +13196,7 @@
           "id": "b0921",
           "kind": "text",
           "style": "Normal",
-          "text": "[121] OpenFAST Developers. AeroDyn v3.5.3: Input Files and Modeling Considerations[EB/OL]. OpenFAST Documentation, 2023.",
+          "text": "[119] OpenFAST Developers. AeroDyn v3.5.3: Input Files and Modeling Considerations[EB/OL]. OpenFAST Documentation, 2023.",
           "has_media": false,
           "has_math": false,
           "word_body_index": 1066
@@ -14121,7 +13205,7 @@
           "id": "b0922",
           "kind": "text",
           "style": "Normal",
-          "text": "[122] CLOUGH R W, PENZIEN J. Dynamics of Structures[M]. 3rd ed. Berkeley, CA: Computers & Structures, Inc., 2003.",
+          "text": "[120] CLOUGH R W, PENZIEN J. Dynamics of Structures[M]. 3rd ed. Berkeley, CA: Computers & Structures, Inc., 2003.",
           "has_media": false,
           "has_math": false,
           "word_body_index": 1067
@@ -14130,7 +13214,7 @@
           "id": "b0923",
           "kind": "text",
           "style": "Normal",
-          "text": "[123] SAYED M, KLEIN L, LUTZ T, KRÄMER E. The impact of the aerodynamic model fidelity on the aeroelastic response of a multi-megawatt wind turbine[J]. Renewable Energy, 2019, 140:304-318. DOI:10.1016/j.renene.2019.03.046.",
+          "text": "[121] SAYED M, KLEIN L, LUTZ T, KRÄMER E. The impact of the aerodynamic model fidelity on the aeroelastic response of a multi-megawatt wind turbine[J]. Renewable Energy, 2019, 140:304-318. DOI:10.1016/j.renene.2019.03.046.",
           "has_media": false,
           "has_math": false,
           "word_body_index": 1068
@@ -14139,7 +13223,7 @@
           "id": "b0924",
           "kind": "text",
           "style": "Normal",
-          "text": "[124] BERROTH J, JACOBS G, KROLL T, SCHELENZ R. Investigation on pitch system loads by means of an integral multi body simulation approach[J]. Journal of Physics: Conference Series, 2016, 753:112002. DOI:10.1088/1742-6596/753/11/112002.",
+          "text": "[122] BERROTH J, JACOBS G, KROLL T, SCHELENZ R. Investigation on pitch system loads by means of an integral multi body simulation approach[J]. Journal of Physics: Conference Series, 2016, 753:112002. DOI:10.1088/1742-6596/753/11/112002.",
           "has_media": false,
           "has_math": false,
           "word_body_index": 1069
@@ -14148,7 +13232,7 @@
           "id": "b0925",
           "kind": "text",
           "style": "Normal",
-          "text": "[125] GUMA G, BANGGA G, LUTZ T, KRÄMER E. Aeroelastic analysis of wind turbines under turbulent inflow conditions[J]. Wind Energy Science, 2021, 6:93-110. DOI:10.5194/wes-6-93-2021.",
+          "text": "[123] GUMA G, BANGGA G, LUTZ T, KRÄMER E. Aeroelastic analysis of wind turbines under turbulent inflow conditions[J]. Wind Energy Science, 2021, 6:93-110. DOI:10.5194/wes-6-93-2021.",
           "has_media": false,
           "has_math": false,
           "word_body_index": 1070
@@ -14157,7 +13241,7 @@
           "id": "b0926",
           "kind": "text",
           "style": "Normal",
-          "text": "[126] MINER M A. Cumulative damage in fatigue[J]. Journal of Applied Mechanics, 1945, 12(3): A159-A164.",
+          "text": "[124] MINER M A. Cumulative damage in fatigue[J]. Journal of Applied Mechanics, 1945, 12(3): A159-A164.",
           "has_media": false,
           "has_math": false,
           "word_body_index": 1071
@@ -14166,7 +13250,7 @@
           "id": "b0927",
           "kind": "text",
           "style": "Normal",
-          "text": "[127] ASTM INTERNATIONAL. ASTM E1049-85(2017), Standard Practices for Cycle Counting in Fatigue Analysis[S]. West Conshohocken, PA: ASTM International, 2017.",
+          "text": "[125] ASTM INTERNATIONAL. ASTM E1049-85(2017), Standard Practices for Cycle Counting in Fatigue Analysis[S]. West Conshohocken, PA: ASTM International, 2017.",
           "has_media": false,
           "has_math": false,
           "word_body_index": 1072
@@ -14175,7 +13259,7 @@
           "id": "v8-ref-128",
           "kind": "text",
           "style": "Normal",
-          "text": "[128] NING S A. A simple solution method for the blade element momentum equations with guaranteed convergence[J]. Wind Energy, 2014, 17(9): 1327-1345. DOI: 10.1002/we.1636.",
+          "text": "[126] NING S A. A simple solution method for the blade element momentum equations with guaranteed convergence[J]. Wind Energy, 2014, 17(9): 1327-1345. DOI: 10.1002/we.1636.",
           "has_media": false,
           "has_math": false,
           "word_body_index": 1073
@@ -14184,7 +13268,7 @@
           "id": "v8-ref-129",
           "kind": "text",
           "style": "Normal",
-          "text": "[129] NING S A, HAYMAN G, DAMIANI R, JONKMAN J. Development and validation of a new blade element momentum skewed-wake model within AeroDyn[R]. NREL/CP-5000-63217, 2014.",
+          "text": "[127] NING S A, HAYMAN G, DAMIANI R, JONKMAN J. Development and validation of a new blade element momentum skewed-wake model within AeroDyn[R]. NREL/CP-5000-63217, 2014.",
           "has_media": false,
           "has_math": false,
           "word_body_index": 1074
@@ -14193,7 +13277,7 @@
           "id": "v8-ref-130",
           "kind": "text",
           "style": "Normal",
-          "text": "[130] BUHL M L Jr. A new empirical relationship between thrust coefficient and induction factor for the turbulent windmill state[R]. NREL/TP-500-36834, 2005.",
+          "text": "[128] BUHL M L Jr. A new empirical relationship between thrust coefficient and induction factor for the turbulent windmill state[R]. NREL/TP-500-36834, 2005.",
           "has_media": false,
           "has_math": false,
           "word_body_index": 1075
@@ -14202,7 +13286,7 @@
           "id": "v8-ref-131",
           "kind": "text",
           "style": "Normal",
-          "text": "[131] OPENFAST. AeroDyn input file documentation (TwrAero option)[EB/OL]. https://openfast.readthedocs.io/en/v3.5.3/source/user/aerodyn/input.html.",
+          "text": "[129] OPENFAST. AeroDyn input file documentation (TwrAero option)[EB/OL]. https://openfast.readthedocs.io/en/v3.5.3/source/user/aerodyn/input.html.",
           "has_media": false,
           "has_math": false,
           "word_body_index": 1076
@@ -14211,7 +13295,7 @@
           "id": "v8-ref-132",
           "kind": "text",
           "style": "Normal",
-          "text": "[132] OPENFAST. ElastoDyn Users Guide and Theory Manual (v3.5.3): Kane's dynamics, kinematics and structural degrees of freedom[EB/OL]. https://openfast.readthedocs.io/en/v3.5.3/source/user/elastodyn/.",
+          "text": "[130] OPENFAST. ElastoDyn Users Guide and Theory Manual (v3.5.3): Kane's dynamics, kinematics and structural degrees of freedom[EB/OL]. https://openfast.readthedocs.io/en/v3.5.3/source/user/elastodyn/.",
           "has_media": false,
           "has_math": false,
           "word_body_index": 1077
@@ -14220,7 +13304,7 @@
           "id": "v8-ref-133",
           "kind": "text",
           "style": "Normal",
-          "text": "[133] OPENFAST. AeroDyn v3.5.3 Coordinate Systems: inertial, hub and blade azimuthal offsets[EB/OL]. https://openfast.readthedocs.io/en/v3.5.3/source/user/aerodyn/coordsys.html.",
+          "text": "[131] OPENFAST. AeroDyn v3.5.3 Coordinate Systems: inertial, hub and blade azimuthal offsets[EB/OL]. https://openfast.readthedocs.io/en/v3.5.3/source/user/aerodyn/coordsys.html.",
           "has_media": false,
           "has_math": false,
           "word_body_index": 1078
@@ -14229,7 +13313,7 @@
           "id": "wind-r14-ref134",
           "kind": "text",
           "style": "Normal",
-          "text": "[134] GALHARDO A, BISCAYA A, SANTOS J P, et al. Predicting wind turbine aerodynamic loads using laser-scanned blade geometry with validation based on operational and structural data[J]. Wind Energy Science, 2026, 11: 4059–4075. DOI: 10.5194/wes-11-4059-2026.",
+          "text": "[132] GALHARDO A, BISCAYA A, SANTOS J P, et al. Predicting wind turbine aerodynamic loads using laser-scanned blade geometry with validation based on operational and structural data[J]. Wind Energy Science, 2026, 11: 4059–4075. DOI: 10.5194/wes-11-4059-2026.",
           "has_media": false,
           "has_math": false,
           "online_only": true
@@ -14238,7 +13322,7 @@
           "id": "wind-r14-ref135",
           "kind": "text",
           "style": "Normal",
-          "text": "[135] AL-SANAD S, PAROL J, WANG L, et al. Structural optimisation framework for onshore wind turbine towers considering multiple design constraints[J]. International Journal of Sustainable Energy, 2022, 41(5): 469–491. DOI: 10.1080/14786451.2021.1953495.",
+          "text": "[133] AL-SANAD S, PAROL J, WANG L, et al. Structural optimisation framework for onshore wind turbine towers considering multiple design constraints[J]. International Journal of Sustainable Energy, 2022, 41(5): 469–491. DOI: 10.1080/14786451.2021.1953495.",
           "has_media": false,
           "has_math": false,
           "online_only": true
@@ -14247,7 +13331,7 @@
           "id": "r20-ref136",
           "kind": "text",
           "style": "Normal",
-          "text": "[136] CHEN J, XU Y, LI J. Numerical investigation of the strengthening method by circumferential prestressing to improve the fatigue life of embedded-ring concrete foundation for onshore wind turbine tower[J]. Energies, 2020, 13(3): 533. DOI:10.3390/en13030533.",
+          "text": "[134] CHEN J, XU Y, LI J. Numerical investigation of the strengthening method by circumferential prestressing to improve the fatigue life of embedded-ring concrete foundation for onshore wind turbine tower[J]. Energies, 2020, 13(3): 533. DOI:10.3390/en13030533.",
           "has_media": false,
           "has_math": false
         },
@@ -14255,7 +13339,7 @@
           "id": "wind-r21-ref137",
           "kind": "text",
           "style": "Normal",
-          "text": "[137] ZHENG C, WANG Y, WENG J, DING B, ZHONG J. Dynamic characteristics analysis of a multi-pile wind turbine under the action of wind–seismic coupling[J]. Energies, 2025, 18(11): 2833. DOI:10.3390/en18112833.",
+          "text": "[135] ZHENG C, WANG Y, WENG J, DING B, ZHONG J. Dynamic characteristics analysis of a multi-pile wind turbine under the action of wind–seismic coupling[J]. Energies, 2025, 18(11): 2833. DOI:10.3390/en18112833.",
           "has_media": false,
           "has_math": false,
           "online_only": true
@@ -14264,7 +13348,7 @@
           "id": "wind-r28-ref138",
           "kind": "text",
           "style": "Normal",
-          "text": "[138] SUN Z, ZHU W J, SHEN W Z, et al. Aerodynamic analysis of coning effects on the DTU 10 MW wind turbine rotor[J]. Energies, 2020, 13(21): 5753. DOI:10.3390/en13215753.",
+          "text": "[136] SUN Z, ZHU W J, SHEN W Z, et al. Aerodynamic analysis of coning effects on the DTU 10 MW wind turbine rotor[J]. Energies, 2020, 13(21): 5753. DOI:10.3390/en13215753.",
           "has_media": false,
           "has_math": false,
           "online_only": true
@@ -14273,7 +13357,7 @@
           "id": "wind-r28-ref139",
           "kind": "text",
           "style": "Normal",
-          "text": "[139] QIU C, YOSHIDA S, HU Z, et al. A coupled aero-hydro-elastic-mooring simulation framework for floating offshore multi-rotor wind turbines[J]. Journal of Marine Science and Engineering, 2026, 14(16): 1489. DOI:10.3390/jmse14161489.",
+          "text": "[137] QIU C, YOSHIDA S, HU Z, et al. A coupled aero-hydro-elastic-mooring simulation framework for floating offshore multi-rotor wind turbines[J]. Journal of Marine Science and Engineering, 2026, 14(16): 1489. DOI:10.3390/jmse14161489.",
           "has_media": false,
           "has_math": false,
           "online_only": true
@@ -14282,7 +13366,7 @@
           "id": "rev25-ref140",
           "kind": "text",
           "style": "Normal",
-          "text": "[140] 国家能源局. 风电机组混凝土—钢混合塔筒设计规范: NB/T 10907—2021[S]. 北京: 中国水利水电出版社, 2022.",
+          "text": "[138] 国家能源局. 风电机组混凝土—钢混合塔筒设计规范: NB/T 10907—2021[S]. 北京: 中国水利水电出版社, 2022.",
           "has_media": false,
           "has_math": false
         },
@@ -14290,7 +13374,7 @@
           "id": "rev25-ref141",
           "kind": "text",
           "style": "Normal",
-          "text": "[141] 中华人民共和国住房和城乡建设部. 高耸结构设计标准: GB 50135—2019[S]. 2019.",
+          "text": "[139] 中华人民共和国住房和城乡建设部. 高耸结构设计标准: GB 50135—2019[S]. 2019.",
           "has_media": false,
           "has_math": false
         },
@@ -14298,20 +13382,20 @@
           "id": "r43-ref142",
           "kind": "text",
           "style": "正文",
-          "text": "[142] WU X G, ZHANG X S, ZHANG Q T, et al. Design and behavior of 160 m-tall post-tensioned precast concrete-steel hybrid wind turbine tower[J]. Steel and Composite Structures, 2022, 44(3): 407–421. DOI:10.12989/scs.2022.44.3.407.",
+          "text": "[140] WU X G, ZHANG X S, ZHANG Q T, et al. Design and behavior of 160 m-tall post-tensioned precast concrete-steel hybrid wind turbine tower[J]. Steel and Composite Structures, 2022, 44(3): 407–421. DOI:10.12989/scs.2022.44.3.407.",
           "has_media": false,
           "has_math": false
         },
         {
           "id": "v18-ref",
           "kind": "text",
-          "text": "[143] PADRÓN L A, CARBONARI S, DEZI F, et al. Seismic response of large offshore wind turbines on monopile foundations including dynamic soil–structure interaction[J]. Ocean Engineering, 2022, 257:111653. DOI:10.1016/j.oceaneng.2022.111653."
+          "text": "[141] PADRÓN L A, CARBONARI S, DEZI F, et al. Seismic response of large offshore wind turbines on monopile foundations including dynamic soil–structure interaction[J]. Ocean Engineering, 2022, 257:111653. DOI:10.1016/j.oceaneng.2022.111653."
         }
       ]
     }
   ],
   "online_revision": {
-    "version": "V21",
+    "version": "V22",
     "date": "2026-12-03",
     "scope": "23 deterministic reduced-order cases; detailed design-prestress full time histories pending",
     "source_gate": "74fb3aee9dfef058b972a3f0e03aa571319c2fe2",
