@@ -1,0 +1,39 @@
+*Heading
+He 8DOF first-mode free-decay surrogate, unit modal mass
+*Node
+1,0.,0.,0.
+*Element,type=MASS,elset=M
+1,1
+*Mass,elset=M
+1.
+*Element,type=SPRING1,elset=K
+2,1
+*Spring,elset=K
+1
+0.762762506534
+*Element,type=DASHPOT1,elset=C
+3,1
+*Dashpot,elset=C
+1
+0.0251261143668
+*Nset,nset=RP
+1
+*Boundary
+1,2,3
+*Step,name=Initialize
+*Static
+1.,1.
+*Boundary
+1,1,1,1.52
+*End Step
+*Step,name=Release,inc=10000,nlgeom=NO,amplitude=STEP
+*Dynamic,direct,alpha=0
+0.05,160.
+*Boundary,op=NEW
+1,2,3
+*Cload
+1,1,0.
+*Output,history,frequency=1
+*Node Output,nset=RP
+U1
+*End Step
