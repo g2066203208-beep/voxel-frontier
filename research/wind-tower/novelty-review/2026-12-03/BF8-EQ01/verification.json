@@ -1,0 +1,32 @@
+{
+  "source_SHA256": "ea5b55049e86cb1b8931fea244277050cc2bb31272f2b868c679d97f50af2cc0",
+  "trial_SHA256": "c0482048aa7550258319efe25d85b19ee03ca8cb8abf468b0348f8b751e90810",
+  "diff": [
+    [
+      53570,
+      "0.00014,",
+      "0.00112,"
+    ],
+    [
+      372264,
+      "PT_36X15P2-1.SET_PT_ALL_ELEMS, 1.28e+09, 0., 0.,",
+      "PT_36X15P2-1.SET_PT_ALL_ELEMS, 985950957.361661, 0., 0.,"
+    ]
+  ],
+  "amplitudes": 152,
+  "duration_s": 229.995,
+  "max_increment_s": 0.005,
+  "min_increments": 45999,
+  "warning_lines": [
+    "WITH     10 WARNING MESSAGES ON THE DAT FILE"
+  ],
+  "data_check": "completed",
+  "equilibrium": "unverified",
+  "dynamic": "not run",
+  "last_step": "PT_BALANCE",
+  "last_converged_increment": 14,
+  "last_step_time": 0.394,
+  "job_stop": "local time budget",
+  "input_stress_MPa": 985.950957361661,
+  "target_effective_stress_MPa": 985.951362961661
+}
