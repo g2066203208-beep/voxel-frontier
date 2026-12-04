@@ -11069,6 +11069,60 @@
           "style": "Normal"
         },
         {
+          "id": "fat25-bin-0",
+          "kind": "text",
+          "style": "Normal",
+          "text": "2005—2025年ERA5衍生轮毂高度风速频数表共含184,080个小时。已有正常湍流记录覆盖9～10、11～12和19～20 m/s三个风速箱，每箱含6个随机种子，单条有效时长600 s。三个箱合计折合340.92 h/年，占全年3.89%。表4-4按各箱年小时数等权分配给箱内种子，逐循环累加塔底y向弯矩范围的四次方。",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "fat25-bin-1",
+          "kind": "caption",
+          "style": "Normal",
+          "text": "表4-4　已有正常湍流样本的风速箱年小时数及载荷谱贡献",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "fat25-bin-2",
+          "kind": "table",
+          "style": "Normal",
+          "text": "",
+          "has_math": false,
+          "has_media": false,
+          "rows": [
+            [
+              "风速区间 / (m·s⁻¹)",
+              "年等效小时 / h",
+              "塔底y向弯矩四次方和占比 / %"
+            ],
+            [
+              "9～10",
+              "272.965",
+              "59.138"
+            ],
+            [
+              "11～12",
+              "67.860",
+              "40.787"
+            ],
+            [
+              "19～20",
+              "0.095",
+              "0.075"
+            ]
+          ]
+        },
+        {
+          "id": "fat25-bin-3",
+          "kind": "text",
+          "style": "Normal",
+          "text": "在这三个风速箱内，9～10 m/s箱的年小时数占80.07%，对加权四次方和的贡献为59.14%。两列分别反映风况出现时间和循环载荷强度。统计量仅覆盖三个风速箱，且未区分机组实际可利用率与风向条件；将其外推为构件全年损伤会遗漏其他工况及截面局部应力转换。",
+          "has_math": false,
+          "has_media": false
+        },
+        {
           "id": "ch4-fat-39",
           "kind": "h2",
           "text": "4.8 本章小结",
@@ -13527,7 +13581,7 @@
     }
   ],
   "online_revision": {
-    "version": "V24",
+    "version": "V25",
     "date": "2026-12-03",
     "scope": "23 deterministic reduced-order cases; detailed design-prestress full time histories pending",
     "source_gate": "74fb3aee9dfef058b972a3f0e03aa571319c2fe2",
