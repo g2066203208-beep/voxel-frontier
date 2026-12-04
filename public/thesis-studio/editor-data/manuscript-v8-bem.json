@@ -335,7 +335,7 @@
         {
           "id": "deg-evidence-42",
           "kind": "text",
-          "text": "第四章 设计配置下整塔风震响应",
+          "text": "第四章 混合塔架风震动力响应与随机风疲劳寿命评价",
           "style": "Normal",
           "has_media": false,
           "has_math": false
@@ -11007,6 +11007,20 @@
           "style": "Normal"
         },
         {
+          "id": "fat24-range",
+          "kind": "text",
+          "text": "以50 MN·m为组距，逐循环统计次数及其对Σnᵢ(ΔMᵢ)⁴的贡献。图4-8中，350～400 MN·m组占总循环数的0.15%，贡献加权总量的30.31%。组内直接累加原始循环范围的四次方，保留剩余半循环的权重。该分布描述载荷谱，材料损伤还取决于局部应力与材料疲劳曲线。",
+          "style": "Normal"
+        },
+        {
+          "id": "fat24-fig",
+          "kind": "figure",
+          "text": "图4-8　控制记录塔底弯矩循环范围与等效载荷贡献（11.4 m/s，ETM，第4号种子，塔底y向弯矩）",
+          "figure_asset": "./thesis-figures/图4-8 塔底弯矩循环谱.png",
+          "figure_caption_match": "图4-8　控制记录塔底弯矩循环范围与等效载荷贡献（11.4 m/s，ETM，第4号种子，塔底y向弯矩）",
+          "style": "图题"
+        },
+        {
           "id": "ch4-fat-33",
           "kind": "h2",
           "text": "4.6 关键截面与疲劳应力的提取",
@@ -11017,7 +11031,7 @@
         {
           "id": "ch4-fat-34",
           "kind": "text",
-          "text": "钢塔环焊缝与法兰邻近焊趾按截面方位固定测线。名义应力法以截面膜应力和弯曲应力确定应力范围；选用热点应力曲线时，应根据相应外推规则定义表面取点并检验网格收敛。两种方法分别使用与其应力定义配套的焊接细节曲线。Zhao等以实测应变重构焊接细节热点应力，再由小时损伤和风况分布评价长期损伤。",
+          "text": "钢塔环焊缝与法兰邻近焊趾按截面方位固定测线。名义应力法以截面膜应力和弯曲应力确定应力范围；选用热点应力曲线时，应根据相应外推规则定义表面取点并检验网格收敛。两种方法分别使用与其应力定义配套的焊接细节曲线。Zhao等[142]以实测应变重构焊接细节热点应力，再由小时损伤和风况分布评价长期损伤。",
           "has_media": false,
           "has_math": false,
           "style": "Normal"
@@ -11049,7 +11063,7 @@
         {
           "id": "ch4-fat-38",
           "kind": "text",
-          "text": "正常运行、停机和启停分别按年运行时间或年事件次数加权。极端湍流样本用于辨识大幅循环，直接赋予其正常运行风频会改变年损伤。地震工况用于评价瞬态动力需求；若计入寿命期地震损伤，须另给地震事件率、条件损伤及震后状态。Qu等按风速分别列出单根预应力筋及混凝土观察区的年损伤，说明两类材料应分别汇总。",
+          "text": "正常运行、停机和启停分别按年运行时间或年事件次数加权。极端湍流样本用于辨识大幅循环，直接赋予其正常运行风频会改变年损伤。地震工况用于评价瞬态动力需求；若计入寿命期地震损伤，须另给地震事件率、条件损伤及震后状态。Qu等[143]按风速分别列出单根预应力筋及混凝土观察区的年损伤，说明两类材料应分别汇总。",
           "has_media": false,
           "has_math": false,
           "style": "Normal"
@@ -13496,12 +13510,24 @@
           "id": "v18-ref",
           "kind": "text",
           "text": "[141] PADRÓN L A, CARBONARI S, DEZI F, et al. Seismic response of large offshore wind turbines on monopile foundations including dynamic soil–structure interaction[J]. Ocean Engineering, 2022, 257:111653. DOI:10.1016/j.oceaneng.2022.111653."
+        },
+        {
+          "id": "fat24-ref0",
+          "kind": "text",
+          "text": "[142] ZHAO Y, LI X, WANG X, et al. Fatigue Life Evaluation of Wind Turbine Tower Based on Measured Data[J]. Advances in Civil Engineering, 2023, 2023: 1100725. DOI: 10.1155/2023/1100725.",
+          "style": "Normal"
+        },
+        {
+          "id": "fat24-ref1",
+          "kind": "text",
+          "text": "[143] QU C, MIAO P, LI C, et al. Fatigue Life Evaluation of a Steel–Prestressed Concrete Hybrid Tower Under Prestress Relaxation Using a Bidirectionally Coupled Damage Model and Neural Network Surrogate[J]. Buildings, 2026, 16(19): 3854. DOI: 10.3390/buildings16193854.",
+          "style": "Normal"
         }
       ]
     }
   ],
   "online_revision": {
-    "version": "V23",
+    "version": "V24",
     "date": "2026-12-03",
     "scope": "23 deterministic reduced-order cases; detailed design-prestress full time histories pending",
     "source_gate": "74fb3aee9dfef058b972a3f0e03aa571319c2fe2",
