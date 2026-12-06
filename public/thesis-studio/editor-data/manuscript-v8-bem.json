@@ -5647,7 +5647,7 @@
         {
           "id": "deg26-21",
           "kind": "text",
-          "text": "在低预压整塔的短时纯风算例中，沿塔高提取30道干接缝的法向接触面积。为按同一尺度比较各道接缝的接触变化，将初始接触面积的1%作为本算例的面积减少阈值，并按首个达到该阈值的保存帧计时。61.88 m处接缝和最低一道接缝对应的输出时刻分别为3.923 s和4.540 s；最低一道接缝达到阈值时，61.88 m处接缝的接触面积已减少约38%。所列时刻不是接缝开始脱开的精确时刻，1%也不是开裂、滑移或承载失效的判据。",
+          "text": "Ren等[146]在塔段与基础之间设水平接缝，对预应力混凝土塔段开展循环压弯试验，观察到受拉侧接缝张开，并在反向加载时闭合。本文以下讨论的是低预压整塔短时纯风算例中的法向接触变化，考察不同高程处接缝的响应。在低预压整塔的短时纯风算例中，沿塔高提取30道干接缝的法向接触面积。为按同一尺度比较各道接缝的接触变化，将初始接触面积的1%作为本算例的面积减少阈值，并按首个达到该阈值的保存帧计时。61.88 m处接缝和最低一道接缝对应的输出时刻分别为3.923 s和4.540 s；最低一道接缝达到阈值时，61.88 m处接缝的接触面积已减少约38%。所列时刻不是接缝开始脱开的精确时刻，1%也不是开裂、滑移或承载失效的判据。",
           "style": "Normal",
           "has_media": false,
           "has_math": false
@@ -5773,7 +5773,7 @@
         {
           "id": "deg26-26",
           "kind": "text",
-          "text": "Peng等[146]以环形截面的轴力和弯矩计算水平接缝的法向脱开范围与接触应力；Fürll等[145]以切向位移识别干接缝滑移。本文研究的是法向接触，故分别比较剩余接触面积、最大开口和峰值接触压力，不采用切向滑移的判据。作为开口前的对照，在3.5 s两道接缝仍闭合时，最低接缝和61.88 m处接缝的平均接触压力分别为4.783 MPa和3.734 MPa，环向压力一阶谐波幅值分别为2.278 MPa和2.273 MPa。在该算例中，61.88 m处接缝的平均压紧水平较低。",
+          "text": "Fürll等[145]以切向位移识别干接缝滑移；本文关注接缝法向脱开，不采用切向滑移判据。整塔与局部模型分别比较剩余接触面积、最大开口和峰值接触压力。Ren等[146]的试验用于对照接缝张开现象，不作为本文局部模型计算精度的验证。作为开口前的对照，在3.5 s两道接缝仍闭合时，最低接缝和61.88 m处接缝的平均接触压力分别为4.783 MPa和3.734 MPa，环向压力一阶谐波幅值分别为2.278 MPa和2.273 MPa。在该算例中，61.88 m处接缝的平均压紧水平较低。",
           "style": "Normal",
           "has_media": false,
           "has_math": false
@@ -7653,7 +7653,7 @@
         {
           "id": "v25-ch4-ref-146",
           "kind": "text",
-          "text": "[146] PENG W, WANG Z, LI Z. Calculation method for the detachment range and contact stress of horizontal joints of precast concrete wind turbine tower[J]. The Structural Design of Tall and Special Buildings, 2026, 35(8):e70169. DOI:10.1002/tal.70169."
+          "text": "[146] REN W, ZHOU X H, DENG R, et al. Compression-bending behavior of thin-walled prestressed concrete tower with horizontal joint for wind turbines: Experimental study and calculation model[J]. Thin-Walled Structures, 2025, 211: 113154. DOI:10.1016/j.tws.2025.113154."
         },
         {
           "id": "v26-ch4-meng-ref147",
