@@ -1,3 +1,6 @@
+## 2026-12-06｜六章正文与图表配置 · END
+- main 8b17294ef2c9691330c2e0dc08e550de38b19851 已提交并回读：47项末级写作单元的正文顺序、图表配置、执行要求、文献依据；工作室首页已增加入口 `public/thesis-studio/writing-plan-20261206/index.html`，研究记录 `research/wind-tower/manuscript-history/2026-12-06-writing-plan/README.md`。并行新增正立面图 a1517eaa 已继承。现50图件条目（含分图）、41表，所有图件路径在仓库树存在。未改主稿正文、图表编号、数据或INP；未执行Abaqus、未合并PR，Pages浏览器和Word/PDF未验。下一步第一章独立正文整合，第二章配筋/接缝/RNA图及第5章真实循环/方法图按配置表实施。
+
 ## 2026-12-06｜六章正文与图表配置 · START
 - 网页版GPT；READ_BASE_SHA=b53fb9b21c846c2cded373b25120980152978dc9；main=50f7a930095507dd8333c0b768ecd7676256fa2e。继承60项标题核对及第一章独立修订。已回读最新主稿六章全部图表条目、所在小节及关联说明；复核Li、Wang、Ren、Huang、Ning、Hersbach出版商页面。拟建立逐节论证顺序、图表原件/数据来源及待补项，并公开于工作室独立审阅页；不增加虚构数值、不改INP、不执行Abaqus、不覆盖正文或合并分支。下一增量按配置表实施。
 
