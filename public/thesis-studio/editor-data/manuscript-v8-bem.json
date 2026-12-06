@@ -285,62 +285,62 @@
         {
           "id": "v25-ch4-toc-b0647",
           "kind": "text",
-          "text": "第四章 风震动力响应与干接缝开口"
+          "text": "第四章 混合塔架风震动力响应与水平干接缝张开"
         },
         {
           "id": "v25-ch4-toc-deg26-9",
           "kind": "text",
-          "text": "　4.1 整塔风震动力响应"
+          "text": "　4.1 不同荷载工况下的塔架动力响应"
         },
         {
           "id": "v25-ch4-toc-deg26-11",
           "kind": "text",
-          "text": "　　4.1.1 纯风、纯震与联合工况的响应"
+          "text": "　　4.1.1 单独作用与联合作用下的响应峰值"
         },
         {
           "id": "v25-ch4-toc-deg26-12",
           "kind": "text",
-          "text": "　　4.1.2 代表性时程与控制工况"
+          "text": "　　4.1.2 代表性工况的响应时程"
         },
         {
           "id": "v25-ch4-toc-b0728",
           "kind": "text",
-          "text": "　4.2 预应力与计算参数敏感性"
+          "text": "　4.2 预应力及计算参数对动力响应的影响"
         },
         {
           "id": "v25-ch4-toc-deg26-19",
           "kind": "text",
-          "text": "　　4.2.1 筋束面积、质量与几何刚度的影响"
+          "text": "　　4.2.1 筋束截面积、质量与张力几何刚度的影响"
         },
         {
           "id": "v25-ch4-toc-deg26-20",
           "kind": "text",
-          "text": "　　4.2.2 阻尼、起震时刻与模态截断"
+          "text": "　　4.2.2 模态阻尼、地震动输入时刻及截断阶数的影响"
         },
         {
           "id": "v25-ch4-toc-v17-heading",
           "kind": "text",
-          "text": "　　4.2.3 同有效预压力下的配置对照"
+          "text": "　　4.2.3 相同有效预压力下不同筋束配置的响应比较"
         },
         {
           "id": "v25-ch4-toc-b0757",
           "kind": "text",
-          "text": "　4.3 干接缝开口与局部模型对照"
+          "text": "　4.3 水平干接缝张开与局部模型对比"
         },
         {
           "id": "v25-ch4-toc-deg26-24",
           "kind": "text",
-          "text": "　　4.3.1 整塔接缝沿高响应"
+          "text": "　　4.3.1 低预压下不同高程接缝的法向脱开"
         },
         {
           "id": "v25-ch4-toc-deg-evidence-8",
           "kind": "text",
-          "text": "　　4.3.2 同期截面内力下的局部响应"
+          "text": "　　4.3.2 同一时刻截面内力下的接触面积与最大开口"
         },
         {
           "id": "v25-ch4-toc-deg26-29",
           "kind": "text",
-          "text": "　　4.3.3 截面内力传递条件与验证边界"
+          "text": "　　4.3.3 截面内力传递的平衡条件与适用范围"
         },
         {
           "id": "v25-ch4-toc-v25-ch4-summary-title",
@@ -350,7 +350,7 @@
         {
           "id": "v25-layout-toc-v25-layout-fatigue-heading",
           "kind": "text",
-          "text": "第五章 风致疲劳分析",
+          "text": "第五章 风荷载循环统计与构件疲劳评价方法",
           "style": "Normal",
           "has_media": false,
           "has_math": false
@@ -358,7 +358,23 @@
         {
           "id": "v25-layout-toc-ch4-fat-28",
           "kind": "text",
-          "text": "　5.1 塔底弯矩循环统计与等效载荷",
+          "text": "　5.1 塔底弯矩的循环计数与等效弯矩",
+          "style": "Normal",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "v25-layout-toc-v26-ch5-511",
+          "kind": "text",
+          "text": "　　5.1.1 弯矩时程与雨流计数",
+          "style": "Normal",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "v25-layout-toc-v26-ch5-512",
+          "kind": "text",
+          "text": "　　5.1.2 等效弯矩及循环幅值贡献",
           "style": "Normal",
           "has_media": false,
           "has_math": false
@@ -366,7 +382,23 @@
         {
           "id": "v25-layout-toc-ch4-fat-33",
           "kind": "text",
-          "text": "　5.2 基于整塔有限元结果的构件疲劳评价方法",
+          "text": "　5.2 基于局部应力历程的构件疲劳评价方法",
+          "style": "Normal",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "v25-layout-toc-v26-ch5-521",
+          "kind": "text",
+          "text": "　　5.2.1 基于整塔有限元结果的应力历程提取",
+          "style": "Normal",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "v25-layout-toc-v26-ch5-522",
+          "kind": "text",
+          "text": "　　5.2.2 焊接细节、钢绞线与混凝土的疲劳评价参数",
           "style": "Normal",
           "has_media": false,
           "has_math": false
@@ -374,7 +406,23 @@
         {
           "id": "v25-layout-toc-ch4-fat-36",
           "kind": "text",
-          "text": "　5.3 风况加权方法与现有样本覆盖范围",
+          "text": "　5.3 年疲劳损伤的加权方法与风况覆盖",
+          "style": "Normal",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "v25-layout-toc-v26-ch5-531",
+          "kind": "text",
+          "text": "　　5.3.1 分工况损伤累积与年化方法",
+          "style": "Normal",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "v25-layout-toc-v26-ch5-532",
+          "kind": "text",
+          "text": "　　5.3.2 风速区间的样本覆盖与加权示例",
           "style": "Normal",
           "has_media": false,
           "has_math": false
@@ -4723,13 +4771,13 @@
     },
     {
       "id": "04",
-      "title": "第四章 风震动力响应与干接缝开口",
+      "title": "第四章 混合塔架风震动力响应与水平干接缝张开",
       "blocks": [
         {
           "id": "b0647",
           "kind": "h1",
           "style": "论文章标题",
-          "text": "第四章 风震动力响应与干接缝开口",
+          "text": "第四章 混合塔架风震动力响应与水平干接缝张开",
           "has_media": false,
           "has_math": false,
           "word_body_index": 792,
@@ -4738,7 +4786,7 @@
         {
           "id": "deg26-9",
           "kind": "h2",
-          "text": "4.1 整塔风震动力响应",
+          "text": "4.1 不同荷载工况下的塔架动力响应",
           "style": "论文一级标题",
           "has_media": false,
           "has_math": false
@@ -4782,7 +4830,7 @@
         {
           "id": "deg26-11",
           "kind": "h3",
-          "text": "4.1.1 纯风、纯震与联合工况的响应",
+          "text": "4.1.1 单独作用与联合作用下的响应峰值",
           "style": "论文一级标题",
           "has_media": false,
           "has_math": false
@@ -5002,7 +5050,7 @@
         {
           "id": "deg26-12",
           "kind": "h3",
-          "text": "4.1.2 代表性时程与控制工况",
+          "text": "4.1.2 代表性工况的响应时程",
           "style": "论文一级标题",
           "has_media": false,
           "has_math": false
@@ -5167,7 +5215,7 @@
           "id": "b0728",
           "kind": "h2",
           "style": "论文一级标题",
-          "text": "4.2 预应力与计算参数敏感性",
+          "text": "4.2 预应力及计算参数对动力响应的影响",
           "has_media": false,
           "has_math": false,
           "word_body_index": 873
@@ -5175,7 +5223,7 @@
         {
           "id": "deg26-19",
           "kind": "h3",
-          "text": "4.2.1 筋束面积、质量与几何刚度的影响",
+          "text": "4.2.1 筋束截面积、质量与张力几何刚度的影响",
           "style": "论文二级标题",
           "has_media": false,
           "has_math": false
@@ -5239,7 +5287,7 @@
         {
           "id": "deg26-20",
           "kind": "h3",
-          "text": "4.2.2 阻尼、起震时刻与模态截断",
+          "text": "4.2.2 模态阻尼、地震动输入时刻及截断阶数的影响",
           "style": "论文二级标题",
           "has_media": false,
           "has_math": false
@@ -5336,7 +5384,7 @@
         {
           "id": "v17-heading",
           "kind": "h3",
-          "text": "4.2.3 同有效预压力下的配置对照",
+          "text": "4.2.3 相同有效预压力下不同筋束配置的响应比较",
           "style": "论文二级标题"
         },
         {
@@ -5575,7 +5623,7 @@
           "id": "b0757",
           "kind": "h2",
           "style": "论文一级标题",
-          "text": "4.3 干接缝开口与局部模型对照",
+          "text": "4.3 水平干接缝张开与局部模型对比",
           "has_media": false,
           "has_math": false,
           "word_body_index": 902
@@ -5583,7 +5631,7 @@
         {
           "id": "deg26-24",
           "kind": "h3",
-          "text": "4.3.1 整塔接缝沿高响应",
+          "text": "4.3.1 低预压下不同高程接缝的法向脱开",
           "style": "论文二级标题",
           "has_media": false,
           "has_math": false
@@ -5709,7 +5757,7 @@
         {
           "id": "deg-evidence-8",
           "kind": "h3",
-          "text": "4.3.2 同期截面内力下的局部响应",
+          "text": "4.3.2 同一时刻截面内力下的接触面积与最大开口",
           "style": "论文二级标题",
           "has_media": false,
           "has_math": false
@@ -5912,7 +5960,7 @@
         {
           "id": "deg26-29",
           "kind": "h3",
-          "text": "4.3.3 截面内力传递条件与验证边界",
+          "text": "4.3.3 截面内力传递的平衡条件与适用范围",
           "style": "论文二级标题",
           "has_media": false,
           "has_math": false
@@ -5970,13 +6018,13 @@
     },
     {
       "id": "05",
-      "title": "第五章 风致疲劳分析",
+      "title": "第五章 风荷载循环统计与构件疲劳评价方法",
       "blocks": [
         {
           "id": "v25-layout-fatigue-heading",
           "kind": "h1",
           "style": "论文章标题",
-          "text": "第五章 风致疲劳分析",
+          "text": "第五章 风荷载循环统计与构件疲劳评价方法",
           "has_media": false,
           "has_math": false,
           "online_revision": true
@@ -5984,10 +6032,18 @@
         {
           "id": "ch4-fat-28",
           "kind": "h2",
-          "text": "5.1 塔底弯矩循环统计与等效载荷",
+          "text": "5.1 塔底弯矩的循环计数与等效弯矩",
           "has_media": false,
           "has_math": false,
           "style": "论文一级标题"
+        },
+        {
+          "id": "v26-ch5-511",
+          "kind": "h3",
+          "text": "5.1.1 弯矩时程与雨流计数",
+          "style": "论文二级标题",
+          "has_media": false,
+          "has_math": false
         },
         {
           "id": "ch4-fat-29",
@@ -6004,6 +6060,14 @@
           "has_media": false,
           "has_math": false,
           "style": "Normal"
+        },
+        {
+          "id": "v26-ch5-512",
+          "kind": "h3",
+          "text": "5.1.2 等效弯矩及循环幅值贡献",
+          "style": "论文二级标题",
+          "has_media": false,
+          "has_math": false
         },
         {
           "id": "ch4-fat-31",
@@ -6040,15 +6104,31 @@
         {
           "id": "ch4-fat-33",
           "kind": "h2",
-          "text": "5.2 基于整塔有限元结果的构件疲劳评价方法",
+          "text": "5.2 基于局部应力历程的构件疲劳评价方法",
           "has_media": false,
           "has_math": false,
           "style": "论文一级标题"
         },
         {
+          "id": "v26-ch5-521",
+          "kind": "h3",
+          "text": "5.2.1 基于整塔有限元结果的应力历程提取",
+          "style": "论文二级标题",
+          "has_media": false,
+          "has_math": false
+        },
+        {
           "id": "v25-fatigue-odb-fesafe-workflow",
           "kind": "text",
           "text": "构件疲劳评价以纳入评价的各运行工况所对应的Abaqus整塔输出数据库（ODB）为输入。首先应逐工况核对求解完成状态、有效时段、应力输出时间间隔及关键位置的应力分量。对适用fe-safe的构造细节，按分析步和时间顺序读取所需应力数据，定义载荷序列，并选取与应力定义相配套的疲劳模型和材料参数；其余材料采用与受力状态相符的独立疲劳模型。在代表性工况中核对材料点编号、应力时序、循环统计和损伤输出后，再对其余评价工况逐一计算，按第5.3节汇总。焊接细节、预应力钢绞线与混凝土不共用同一应力定义或疲劳曲线。"
+        },
+        {
+          "id": "v26-ch5-522",
+          "kind": "h3",
+          "text": "5.2.2 焊接细节、钢绞线与混凝土的疲劳评价参数",
+          "style": "论文二级标题",
+          "has_media": false,
+          "has_math": false
         },
         {
           "id": "ch4-fat-34",
@@ -6069,10 +6149,18 @@
         {
           "id": "ch4-fat-36",
           "kind": "h2",
-          "text": "5.3 风况加权方法与现有样本覆盖范围",
+          "text": "5.3 年疲劳损伤的加权方法与风况覆盖",
           "has_media": false,
           "has_math": false,
           "style": "论文一级标题"
+        },
+        {
+          "id": "v26-ch5-531",
+          "kind": "h3",
+          "text": "5.3.1 分工况损伤累积与年化方法",
+          "style": "论文二级标题",
+          "has_media": false,
+          "has_math": false
         },
         {
           "id": "ch4-fat-37",
@@ -6089,6 +6177,14 @@
           "has_media": false,
           "has_math": false,
           "style": "Normal"
+        },
+        {
+          "id": "v26-ch5-532",
+          "kind": "h3",
+          "text": "5.3.2 风速区间的样本覆盖与加权示例",
+          "style": "论文二级标题",
+          "has_media": false,
+          "has_math": false
         },
         {
           "id": "fat25-bin-0",
