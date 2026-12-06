@@ -1462,6 +1462,19 @@
           "word_body_index": 210
         },
         {
+          "id": "r57-prestress-anchorage-reference",
+          "kind": "text",
+          "style": "Normal",
+          "text": "图2-4示意设计配置下预应力筋的布置与顶部锚固。钢绞线穿过钢混过渡段下法兰，由夹片锚头锚固；穿束方式参考Dong等[148]。"
+        },
+        {
+          "id": "r57-prestress-anchorage-detail",
+          "kind": "figure",
+          "text": "图2-4　预应力筋布置及顶部夹片锚固构造示意",
+          "figure_asset": "./thesis-figures/R57_prestress_anchorage_detail.jpg",
+          "figure_caption_match": "图2-4　预应力筋布置及顶部夹片锚固构造示意"
+        },
+        {
           "id": "b0202",
           "kind": "h3",
           "style": "论文一级标题",
@@ -1537,7 +1550,7 @@
           "id": "b0216",
           "kind": "text",
           "style": "Normal",
-          "text": "为考察求解控制对非线性响应的影响，在相同几何、材料、网格与荷载条件下调整推覆分析步的收敛控制，并与基准算例比较。图2-4为历史归档图的数字化重绘，原始ODB尚未取得；曲线用于描述已记录的响应趋势，不是重新求解结果，表2-6所列末端结果沿用历史求解记录。",
+          "text": "为考察求解控制对非线性响应的影响，在相同几何、材料、网格与荷载条件下调整推覆分析步的收敛控制，并与基准算例比较。图2-5为历史归档图的数字化重绘，原始ODB尚未取得；曲线用于描述已记录的响应趋势，不是重新求解结果，表2-6所列末端结果沿用历史求解记录。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 225
@@ -1555,18 +1568,18 @@
           "id": "b0219",
           "kind": "figure",
           "style": "图题",
-          "text": "图2-4　两组历史推覆算例塔顶反力—位移曲线（归档图数字化重绘）",
+          "text": "图2-5　两组历史推覆算例塔顶反力—位移曲线（归档图数字化重绘）",
           "has_media": false,
           "has_math": false,
           "word_body_index": 229,
           "figure_asset": "./thesis-figures/图2-7 两组历史推覆算例塔顶反力—位移曲线（归档图数字化重绘）.png",
-          "figure_caption_match": "图2-4　两组历史推覆算例塔顶反力—位移曲线（归档图数字化重绘）"
+          "figure_caption_match": "图2-5　两组历史推覆算例塔顶反力—位移曲线（归档图数字化重绘）"
         },
         {
           "id": "b0220",
           "kind": "text",
           "style": "Normal",
-          "text": "图2-4显示，模型在初始阶段的反力随位移近似线性增加，随后曲线斜率逐渐降低，表明结构切线刚度发生退化。两组计算均在约0.9 m附近出现收敛终止，现有曲线尚未覆盖设定的4 m位移，因而未获得完整的后峰承载过程。",
+          "text": "图2-5显示，模型在初始阶段的反力随位移近似线性增加，随后曲线斜率逐渐降低，表明结构切线刚度发生退化。两组计算均在约0.9 m附近出现收敛终止，现有曲线尚未覆盖设定的4 m位移，因而未获得完整的后峰承载过程。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 230
@@ -1713,7 +1726,7 @@
           "id": "b0233",
           "kind": "text",
           "style": "Normal",
-          "text": "在重力及预应力平衡状态下，采用Lanczos法提取前30阶无阻尼模态。原型复现算例的一阶水平弯曲频率为0.13718 Hz，与文献[1]所给Abaqus结果0.1361 Hz相比，相对偏差为0.79%。模态频率对比见图2-5，相关质量与模态参数列于表2-8。",
+          "text": "在重力及预应力平衡状态下，采用Lanczos法提取前30阶无阻尼模态。原型复现算例的一阶水平弯曲频率为0.13718 Hz，与文献[1]所给Abaqus结果0.1361 Hz相比，相对偏差为0.79%。模态频率对比见图2-6，相关质量与模态参数列于表2-8。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 244
@@ -1774,12 +1787,12 @@
           "id": "b0237",
           "kind": "figure",
           "style": "图题",
-          "text": "图2-5　一阶水平弯曲频率对比",
+          "text": "图2-6　一阶水平弯曲频率对比",
           "has_media": false,
           "has_math": false,
           "word_body_index": 249,
           "figure_asset": "./thesis-figures/图2-9 一阶水平弯曲频率对比.png",
-          "figure_caption_match": "图2-5　一阶水平弯曲频率对比"
+          "figure_caption_match": "图2-6　一阶水平弯曲频率对比"
         },
         {
           "id": "b0238",
@@ -1794,18 +1807,18 @@
           "id": "b0240",
           "kind": "text",
           "style": "Normal",
-          "text": "图2-6　前30阶模态累计有效质量参与率",
+          "text": "图2-7　前30阶模态累计有效质量参与率",
           "has_media": false,
           "has_math": false,
           "word_body_index": 253,
           "figure_asset": "./thesis-figures/图2-10 前30阶模态累计有效质量参与率.png",
-          "figure_caption_match": "图2-6　前30阶模态累计有效质量参与率"
+          "figure_caption_match": "图2-7　前30阶模态累计有效质量参与率"
         },
         {
           "id": "b0241",
           "kind": "text",
           "style": "Normal",
-          "text": "图2-6给出X、Z两个水平方向的累计有效质量参与率，前30阶分别达到94.8322%和94.8341%，表明该阶数包含了整塔主要的水平惯性贡献。",
+          "text": "图2-7给出X、Z两个水平方向的累计有效质量参与率，前30阶分别达到94.8322%和94.8341%，表明该阶数包含了整塔主要的水平惯性贡献。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 254
@@ -7669,6 +7682,12 @@
           "has_media": false,
           "has_math": false,
           "text": "[147] MENG J, DAI K, ZHAO Z, et al. Study on the aerodynamic damping for the seismic analysis of wind turbines in operation[J]. Renewable Energy, 2020, 159: 1224–1242. DOI:10.1016/j.renene.2020.05.181."
+        },
+        {
+          "id": "r57-anchorage-dong-ref148",
+          "kind": "text",
+          "style": "参考文献",
+          "text": "[148] DONG Y, HE M, ZENG K, et al. Structural analysis methods and key influencing factors on the performance of segmented steel–concrete hybrid wind turbine towers[J]. Buildings, 2025, 15(20): 3786. DOI:10.3390/buildings15203786."
         }
       ]
     }
