@@ -1,3 +1,8 @@
+## 2026-12-06｜CH1-R20261206.2（第一章图件及分节更新）
+
+- [新版第一章](chapters/01_绪论.md)；[四幅图的来源核验](CH1_FIGURE_SOURCE_AUDIT_20261206.md)；[装机统计SVG](figures/FIG1_WIND_CAPACITY_2015_2025_20261206.svg)与[数据CSV](figures/FIG1_WIND_CAPACITY_2015_2025_20261206.csv)；[新版技术路线SVG](figures/FIG1_RESEARCH_ROUTE_HORIZONTAL_20261206.svg)。
+- 4幅图已进入正文源文件，其中2幅期刊原图以出版社地址嵌入，尚未离线归档。11月14日完整PDF/Word仍为历史稿；新版未装配、未部署。
+
 ## 2026-12-06｜CH1-R20261206.1 第一章学术修订（独立研究分支）
 
 - [新版第一章正文](chapters/01_绪论.md)；[逐页修改及文献核查记录](CH1_PAGE_BY_PAGE_REVISION_20261206.md)；[完整旧章及地震专项方法归档](drafts/CH1_PRE_REVISION_SEISMIC_METHODS_20261206.md)；[研究技术路线图](figures/FIG1_RESEARCH_ROUTE_20261206.svg)。
