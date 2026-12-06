@@ -1,3 +1,9 @@
+## 2026-12-06｜CH1-R20261206.1 第一章学术修订（独立研究分支）
+
+- [新版第一章正文](chapters/01_绪论.md)；[逐页修改及文献核查记录](CH1_PAGE_BY_PAGE_REVISION_20261206.md)；[完整旧章及地震专项方法归档](drafts/CH1_PRE_REVISION_SEISMIC_METHODS_20261206.md)；[研究技术路线图](figures/FIG1_RESEARCH_ROUTE_20261206.svg)。
+- 第一章已重新组织为背景及意义、国内外研究现状、研究问题、主要研究内容及技术路线。纳入2026年12月3日新发表的混塔实测研究；引用编号46项均已登记，新增REF164–172。
+- 下方186页Word/PDF为2026-11-14既有完整归档，并非此次更新后的全文。其余五章保持原样；尚未重新构建、逐页排版验收及部署在线工作室。绪论列出的研究任务不等同已完成物理结果。
+
 ## 2026-11-14 21:30后｜新版186页研究稿（替代下方185页历史状态）
 
 - **当前唯一六章可编辑论文**：[Word](deliverables/20261114/DTU10MW_158m_CURRENT_six_chapter_research_20261114.docx)｜[PDF](deliverables/20261114/DTU10MW_158m_CURRENT_six_chapter_research_20261114.pdf)｜[源及页QA](deliverables/20261114/)。最新真正[构建Actions #43600833734](https://github.com/g2066203208-beep/voxel-frontier/actions/runs/43600833734)与[永久归档Actions #43601210801](https://github.com/g2066203208-beep/voxel-frontier/actions/runs/43601210801)均SUCCESS。六章Ch4新增2026-11-14原始疲劳循环身份核验：1574行ETM/2880行NTM的真实数据源准入及BF1/BF8互斥，非材料寿命。源提交`cf1c1573`，DOCX SHA256 `ec6af12b40f26163dbd45a83a430590c88aa6ae7fddd2dee9f2e37c73a5136a5`、5,265,685字节，47图/63表/812 OMML，PDF **186页**、10,033,981字节，自动0空白/0越界与表头横排验证通过；**尚非送审终稿**。
