@@ -1,3 +1,6 @@
+## 2026-12-06｜六章正文与图表配置 · START
+- 网页版GPT；READ_BASE_SHA=b53fb9b21c846c2cded373b25120980152978dc9；main=50f7a930095507dd8333c0b768ecd7676256fa2e。继承60项标题核对及第一章独立修订。已回读最新主稿六章全部图表条目、所在小节及关联说明；复核Li、Wang、Ren、Huang、Ning、Hersbach出版商页面。拟建立逐节论证顺序、图表原件/数据来源及待补项，并公开于工作室独立审阅页；不增加虚构数值、不改INP、不执行Abaqus、不覆盖正文或合并分支。下一增量按配置表实施。
+
 ## 2026-12-06｜六章三级标题文献核对 · END
 - main 50f7a930095507dd8333c0b768ecd7676256fa2e 已提交并回读：六章共60项正文标题与目录顺序完全一致，改29项；非标题正文块等值，新增逐项原标题/新标题/文献或方法依据/本文范围报告 `research/wind-tower/manuscript-history/2026-12-06-six-chapter-heading-audit/README.md`。第四章保留已有逐项原文核对；补查Li、Xing、Wang、Ren、Meng、Hersbach、Ning、Huang、ASTM等出版商/官方页面，区分既有全文核验与本次摘要核验。第一章独立修订仍待完整REF及图号整合；原稿[88]/[146]重复DOI及4.4同窗结果同步列待办。不改INP、不执行求解、不合并PR；Word/PDF与Pages视觉未验。下一增量：逐节原文页级对照并整合第一章。
 
