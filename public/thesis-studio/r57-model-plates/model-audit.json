@@ -1,0 +1,22 @@
+{
+  "parts": 100,
+  "instances": 100,
+  "nodes": 99516,
+  "elementTypesRendered": {
+    "C3D8R": 11904,
+    "C3D8I": 7296,
+    "T3D2": 49052,
+    "B31": 150
+  },
+  "solidBoundaryFaces": 25368,
+  "c31Long": 152,
+  "c31Hoop": 1130,
+  "pt": 36,
+  "concreteParts": 31,
+  "steelParts": 4,
+  "svgChars": 2149283,
+  "source": "public/thesis-studio/inp-archive/R57_NATIVE_REPAIR/R57_NTM_PILOT.inp",
+  "sourceBlob": "8cf61e0cd09713ff59df6345291a39e7dd116555",
+  "sourceBytes": 9561785,
+  "method": "Actual INP nodes, hexahedral boundary faces and B31/T3D2 connectivity; orthographic projection; independent panel scales; no generative imaging."
+}
