@@ -742,7 +742,7 @@
           "id": "b0186",
           "kind": "text",
           "style": "Normal",
-          "text": "混合塔总高158 m，由下部112 m预应力混凝土塔和上部46 m钢塔组成，混凝土段分为31节，钢塔分为4节。塔筒分段尺寸采用何泽瑜[1]的混合塔原型参数；风轮、机舱及运行特性采用DTU 10 MW参考风机[2]。两者组合构成本文研究机组，主要结构参数见表2-1，混凝土及钢塔分节参数分别列于表2-2和表2-3。整机结构及塔架分段见图2-1，整体与局部有限元网格见图2-2。",
+          "text": "混合塔总高158 m，由下部112 m预应力混凝土塔和上部46 m钢塔组成，混凝土段分为31节，钢塔分为4节。塔筒分段尺寸采用何泽瑜[1]的混合塔原型参数；风轮、机舱及运行特性采用DTU 10 MW参考风机[2]。两者组合构成本文研究机组，主要结构参数见表2-1，混凝土及钢塔分节参数分别列于表2-2和表2-3。整机结构与塔筒外形尺寸分别见图2-1(a)和(b)，有限元网格见图2-2。计算模型在塔底施加固定约束，不单独建立基础实体。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 186
@@ -786,9 +786,16 @@
         {
           "id": "v25-hybrid-tower-overview",
           "kind": "figure",
-          "text": "图2-1　研究机组及混合塔架结构示意图",
+          "text": "图2-1(a)　研究机组及混合塔架结构",
           "figure_asset": "./thesis-figures/V25-混合塔架结构示意图.svg",
-          "figure_caption_match": "图2-1　研究机组及混合塔架结构示意图"
+          "figure_caption_match": "图2-1(a)　研究机组及混合塔架结构"
+        },
+        {
+          "id": "r57-dimensioned-front-elevation",
+          "kind": "figure",
+          "text": "图2-1(b)　混合塔筒正立面及主要尺寸",
+          "figure_asset": "./thesis-figures/R57_front_elevation_annotated.jpg",
+          "figure_caption_match": "图2-1(b)　混合塔筒正立面及主要尺寸"
         },
         {
           "id": "v11-mesh",
