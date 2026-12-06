@@ -140,22 +140,22 @@
         {
           "id": "v25-intro-toc-b0152",
           "kind": "text",
-          "text": "　　1.2.1 混塔建模与风震响应"
+          "text": "　　1.2.1 混合塔架建模与风震动力响应研究"
         },
         {
           "id": "v25-intro-toc-b0158",
           "kind": "text",
-          "text": "　　1.2.2 节段干接缝"
+          "text": "　　1.2.2 预应力混凝土塔架水平接缝研究"
         },
         {
           "id": "v25-intro-toc-b0164",
           "kind": "text",
-          "text": "　　1.2.3 风致疲劳"
+          "text": "　　1.2.3 混合塔架风致疲劳研究"
         },
         {
           "id": "v25-intro-toc-b0171",
           "kind": "text",
-          "text": "　1.3 现有研究不足"
+          "text": "　1.3 现有研究不足与本文研究问题"
         },
         {
           "id": "v25-intro-toc-b0176",
@@ -165,12 +165,12 @@
         {
           "id": "v25-ch2-toc-b0183",
           "kind": "text",
-          "text": "第二章 混合塔架有限元建模与基线验证"
+          "text": "第二章 混合塔架有限元建模与静动力校核"
         },
         {
           "id": "v25-ch2-toc-b0185",
           "kind": "text",
-          "text": "　2.1 研究对象与结构参数"
+          "text": "　2.1 研究对象及结构参数"
         },
         {
           "id": "v25-ch2-toc-b0189",
@@ -180,32 +180,32 @@
         {
           "id": "v25-ch2-toc-v4_ch2_subheading_01",
           "kind": "text",
-          "text": "　　2.2.1 网格划分与材料本构"
+          "text": "　　2.2.1 单元离散与材料本构"
         },
         {
           "id": "v25-ch2-toc-v4_ch2_subheading_02",
           "kind": "text",
-          "text": "　　2.2.2 钢筋、预应力与节段连接"
+          "text": "　　2.2.2 钢筋、预应力筋与节段连接模拟"
         },
         {
           "id": "v25-ch2-toc-b0202",
           "kind": "text",
-          "text": "　　2.2.3 上部质量、边界条件与初始平衡"
+          "text": "　　2.2.3 风轮—机舱组件等效、边界条件与初始平衡"
         },
         {
           "id": "v25-ch2-toc-b0208",
           "kind": "text",
-          "text": "　2.3 模型基线验证"
+          "text": "　2.3 模型静动力校核"
         },
         {
           "id": "v25-ch2-toc-b0211",
           "kind": "text",
-          "text": "　　2.3.1 静力平衡与推覆对照"
+          "text": "　　2.3.1 初始静力平衡与推覆响应对比"
         },
         {
           "id": "v25-ch2-toc-b0232",
           "kind": "text",
-          "text": "　　2.3.2 模态特性与阻尼取值"
+          "text": "　　2.3.2 自振特性与阻尼参数"
         },
         {
           "id": "v25-ch2-toc-b0309",
@@ -215,7 +215,7 @@
         {
           "id": "v25-ch3-toc-b0311",
           "kind": "text",
-          "text": "第三章 风震输入、整机载荷与结构分析接口"
+          "text": "第三章 风荷载计算与地震动输入"
         },
         {
           "id": "v25-ch3-toc-b0313",
@@ -225,37 +225,37 @@
         {
           "id": "v25-ch3-toc-v7-0352-01",
           "kind": "text",
-          "text": "　　3.1.1 场址长期风况与代表风速"
+          "text": "　　3.1.1 场址风况统计与代表风速选取"
         },
         {
           "id": "v25-ch3-toc-v7-0352-00",
           "kind": "text",
-          "text": "　　3.1.2 随机风场生成与校核"
+          "text": "　　3.1.2 随机风场模拟与统计校核"
         },
         {
           "id": "v25-ch3-toc-b0358",
           "kind": "text",
-          "text": "　3.2 整机风载与结构传递"
+          "text": "　3.2 整机气动力计算与塔架荷载传递"
         },
         {
           "id": "v25-ch3-toc-v8-001",
           "kind": "text",
-          "text": "　　3.2.1 风轮气动力与整机模型"
+          "text": "　　3.2.1 叶素动量理论与整机动力学模型"
         },
         {
           "id": "v25-ch3-toc-v8-080",
           "kind": "text",
-          "text": "　　3.2.2 风轮外载和塔身风阻的等效传递"
+          "text": "　　3.2.2 风轮气动力与塔身风阻的等效加载"
         },
         {
           "id": "v25-ch3-toc-b0364",
           "kind": "text",
-          "text": "　　3.2.3 结构等效与接口核对"
+          "text": "　　3.2.3 整机模型等效与载荷接口校核"
         },
         {
           "id": "v25-ch3-toc-b0452",
           "kind": "text",
-          "text": "　　3.2.4 历史随机风工况的载荷统计"
+          "text": "　　3.2.4 随机风工况下的整机载荷统计"
         },
         {
           "id": "v25-ch3-toc-eq-r10-001",
@@ -265,17 +265,17 @@
         {
           "id": "v25-ch3-toc-eq-r10-005",
           "kind": "text",
-          "text": "　　3.3.1 基准记录、调幅与目标谱"
+          "text": "　　3.3.1 地震动记录选取、调幅与反应谱校核"
         },
         {
           "id": "v25-ch3-toc-eq-r10-026",
           "kind": "text",
-          "text": "　　3.3.2 双水平分量的坐标转换与施加"
+          "text": "　　3.3.2 双水平地震动的坐标转换与基底输入"
         },
         {
           "id": "v25-ch3-toc-deg26-3",
           "kind": "text",
-          "text": "　3.4 风震工况矩阵与输入核查"
+          "text": "　3.4 风震荷载工况与输入校核"
         },
         {
           "id": "v25-ch3-toc-b0642",
@@ -366,7 +366,7 @@
         {
           "id": "v25-layout-toc-v26-ch5-511",
           "kind": "text",
-          "text": "　　5.1.1 弯矩时程与雨流计数",
+          "text": "　　5.1.1 塔底弯矩时程与雨流计数",
           "style": "Normal",
           "has_media": false,
           "has_math": false
@@ -390,7 +390,7 @@
         {
           "id": "v25-layout-toc-v26-ch5-521",
           "kind": "text",
-          "text": "　　5.2.1 基于整塔有限元结果的应力历程提取",
+          "text": "　　5.2.1 有限元材料点应力历程提取方法",
           "style": "Normal",
           "has_media": false,
           "has_math": false
@@ -398,7 +398,7 @@
         {
           "id": "v25-layout-toc-v26-ch5-522",
           "kind": "text",
-          "text": "　　5.2.2 焊接细节、钢绞线与混凝土的疲劳评价参数",
+          "text": "　　5.2.2 焊接细节、钢绞线与混凝土疲劳评价参数",
           "style": "Normal",
           "has_media": false,
           "has_math": false
@@ -406,7 +406,7 @@
         {
           "id": "v25-layout-toc-ch4-fat-36",
           "kind": "text",
-          "text": "　5.3 年疲劳损伤的加权方法与风况覆盖",
+          "text": "　5.3 年疲劳损伤累积方法与风况覆盖",
           "style": "Normal",
           "has_media": false,
           "has_math": false
@@ -414,7 +414,7 @@
         {
           "id": "v25-layout-toc-v26-ch5-531",
           "kind": "text",
-          "text": "　　5.3.1 分工况损伤累积与年化方法",
+          "text": "　　5.3.1 分工况疲劳损伤累积与年化方法",
           "style": "Normal",
           "has_media": false,
           "has_math": false
@@ -422,7 +422,7 @@
         {
           "id": "v25-layout-toc-v26-ch5-532",
           "kind": "text",
-          "text": "　　5.3.2 风速区间的样本覆盖与加权示例",
+          "text": "　　5.3.2 风速区间样本覆盖与载荷加权",
           "style": "Normal",
           "has_media": false,
           "has_math": false
@@ -530,7 +530,7 @@
           "id": "b0152",
           "kind": "h3",
           "style": "论文二级标题",
-          "text": "1.2.1 混塔建模与风震响应",
+          "text": "1.2.1 混合塔架建模与风震动力响应研究",
           "has_media": false,
           "has_math": false,
           "word_body_index": 152
@@ -548,7 +548,7 @@
           "id": "b0158",
           "kind": "h3",
           "style": "论文二级标题",
-          "text": "1.2.2 节段干接缝",
+          "text": "1.2.2 预应力混凝土塔架水平接缝研究",
           "has_media": false,
           "has_math": false,
           "word_body_index": 158
@@ -566,7 +566,7 @@
           "id": "b0164",
           "kind": "h3",
           "style": "论文二级标题",
-          "text": "1.2.3 风致疲劳",
+          "text": "1.2.3 混合塔架风致疲劳研究",
           "has_media": false,
           "has_math": false,
           "word_body_index": 164
@@ -655,7 +655,7 @@
           "id": "b0171",
           "kind": "h2",
           "style": "论文一级标题",
-          "text": "1.3 现有研究不足",
+          "text": "1.3 现有研究不足与本文研究问题",
           "has_media": false,
           "has_math": false,
           "word_body_index": 171
@@ -709,13 +709,13 @@
     },
     {
       "id": "02",
-      "title": "第二章 混合塔架有限元建模与基线验证",
+      "title": "第二章 混合塔架有限元建模与静动力校核",
       "blocks": [
         {
           "id": "b0183",
           "kind": "h1",
           "style": "论文章标题",
-          "text": "第二章 混合塔架有限元建模与基线验证",
+          "text": "第二章 混合塔架有限元建模与静动力校核",
           "has_media": false,
           "has_math": false,
           "word_body_index": 183
@@ -733,7 +733,7 @@
           "id": "b0185",
           "kind": "h2",
           "style": "论文一级标题",
-          "text": "2.1 研究对象与结构参数",
+          "text": "2.1 研究对象及结构参数",
           "has_media": false,
           "has_math": false,
           "word_body_index": 185
@@ -1161,7 +1161,7 @@
           "id": "v4_ch2_subheading_01",
           "kind": "h3",
           "style": "论文二级标题",
-          "text": "2.2.1 网格划分与材料本构",
+          "text": "2.2.1 单元离散与材料本构",
           "has_math": false,
           "has_media": false,
           "word_body_index": 207
@@ -1407,7 +1407,7 @@
           "id": "v4_ch2_subheading_02",
           "kind": "h3",
           "style": "论文二级标题",
-          "text": "2.2.2 钢筋、预应力与节段连接",
+          "text": "2.2.2 钢筋、预应力筋与节段连接模拟",
           "has_math": false,
           "has_media": false,
           "word_body_index": 209
@@ -1458,7 +1458,7 @@
           "id": "b0202",
           "kind": "h3",
           "style": "论文一级标题",
-          "text": "2.2.3 上部质量、边界条件与初始平衡",
+          "text": "2.2.3 风轮—机舱组件等效、边界条件与初始平衡",
           "has_media": false,
           "has_math": false,
           "word_body_index": 211
@@ -1494,7 +1494,7 @@
           "id": "b0208",
           "kind": "h2",
           "style": "论文一级标题",
-          "text": "2.3 模型基线验证",
+          "text": "2.3 模型静动力校核",
           "has_media": false,
           "has_math": false,
           "word_body_index": 217
@@ -1503,7 +1503,7 @@
           "id": "b0211",
           "kind": "h3",
           "style": "Normal",
-          "text": "2.3.1 静力平衡与推覆对照",
+          "text": "2.3.1 初始静力平衡与推覆响应对比",
           "has_media": false,
           "has_math": false,
           "word_body_index": 220
@@ -1697,7 +1697,7 @@
           "id": "b0232",
           "kind": "h3",
           "style": "论文二级标题",
-          "text": "2.3.2 模态特性与阻尼取值",
+          "text": "2.3.2 自振特性与阻尼参数",
           "has_media": false,
           "has_math": false,
           "word_body_index": 243
@@ -1895,13 +1895,13 @@
     },
     {
       "id": "03",
-      "title": "第三章 风震输入、整机载荷与结构分析接口",
+      "title": "第三章 风荷载计算与地震动输入",
       "blocks": [
         {
           "id": "b0311",
           "kind": "h1",
           "style": "论文章标题",
-          "text": "第三章 风震输入、整机载荷与结构分析接口",
+          "text": "第三章 风荷载计算与地震动输入",
           "has_media": false,
           "has_math": false,
           "word_body_index": 321
@@ -1928,7 +1928,7 @@
           "id": "v7-0352-01",
           "kind": "h3",
           "style": "论文二级标题",
-          "text": "3.1.1 场址长期风况与代表风速",
+          "text": "3.1.1 场址风况统计与代表风速选取",
           "has_media": false,
           "has_math": false,
           "word_body_index": 369
@@ -2564,7 +2564,7 @@
           "id": "v7-0352-00",
           "kind": "h3",
           "style": "论文一级标题",
-          "text": "3.1.2 随机风场生成与校核",
+          "text": "3.1.2 随机风场模拟与统计校核",
           "has_media": false,
           "has_math": false,
           "word_body_index": 368
@@ -2845,7 +2845,7 @@
           "id": "b0358",
           "kind": "h2",
           "style": "论文一级标题",
-          "text": "3.2 整机风载与结构传递",
+          "text": "3.2 整机气动力计算与塔架荷载传递",
           "has_media": false,
           "has_math": false,
           "word_body_index": 401
@@ -2862,7 +2862,7 @@
         {
           "kind": "h3",
           "style": "论文二级标题",
-          "text": "3.2.1 风轮气动力与整机模型",
+          "text": "3.2.1 叶素动量理论与整机动力学模型",
           "has_media": false,
           "has_math": false,
           "id": "v8-001",
@@ -3292,7 +3292,7 @@
         {
           "kind": "h3",
           "style": "论文二级标题",
-          "text": "3.2.2 风轮外载和塔身风阻的等效传递",
+          "text": "3.2.2 风轮气动力与塔身风阻的等效加载",
           "has_media": false,
           "has_math": false,
           "id": "v8-080",
@@ -3642,7 +3642,7 @@
           "id": "b0364",
           "kind": "h3",
           "style": "论文一级标题",
-          "text": "3.2.3 结构等效与接口核对",
+          "text": "3.2.3 整机模型等效与载荷接口校核",
           "has_media": false,
           "has_math": false,
           "word_body_index": 503
@@ -3908,7 +3908,7 @@
           "id": "b0452",
           "kind": "h3",
           "style": "论文一级标题",
-          "text": "3.2.4 历史随机风工况的载荷统计",
+          "text": "3.2.4 随机风工况下的整机载荷统计",
           "has_media": false,
           "has_math": false,
           "word_body_index": 597
@@ -4206,7 +4206,7 @@
           "id": "eq-r10-005",
           "kind": "h3",
           "style": "论文二级标题",
-          "text": "3.3.1 基准记录、调幅与目标谱",
+          "text": "3.3.1 地震动记录选取、调幅与反应谱校核",
           "has_media": false,
           "has_math": false,
           "online_only": true
@@ -4590,7 +4590,7 @@
           "id": "eq-r10-026",
           "kind": "h3",
           "style": "论文二级标题",
-          "text": "3.3.2 双水平分量的坐标转换与施加",
+          "text": "3.3.2 双水平地震动的坐标转换与基底输入",
           "has_media": false,
           "has_math": false,
           "online_only": true
@@ -4636,7 +4636,7 @@
         {
           "id": "deg26-3",
           "kind": "h2",
-          "text": "3.4 风震工况矩阵与输入核查",
+          "text": "3.4 风震荷载工况与输入校核",
           "style": "论文一级标题",
           "has_media": false,
           "has_math": false
@@ -6048,7 +6048,7 @@
         {
           "id": "v26-ch5-511",
           "kind": "h3",
-          "text": "5.1.1 弯矩时程与雨流计数",
+          "text": "5.1.1 塔底弯矩时程与雨流计数",
           "style": "论文二级标题",
           "has_media": false,
           "has_math": false
@@ -6120,7 +6120,7 @@
         {
           "id": "v26-ch5-521",
           "kind": "h3",
-          "text": "5.2.1 基于整塔有限元结果的应力历程提取",
+          "text": "5.2.1 有限元材料点应力历程提取方法",
           "style": "论文二级标题",
           "has_media": false,
           "has_math": false
@@ -6133,7 +6133,7 @@
         {
           "id": "v26-ch5-522",
           "kind": "h3",
-          "text": "5.2.2 焊接细节、钢绞线与混凝土的疲劳评价参数",
+          "text": "5.2.2 焊接细节、钢绞线与混凝土疲劳评价参数",
           "style": "论文二级标题",
           "has_media": false,
           "has_math": false
@@ -6157,7 +6157,7 @@
         {
           "id": "ch4-fat-36",
           "kind": "h2",
-          "text": "5.3 年疲劳损伤的加权方法与风况覆盖",
+          "text": "5.3 年疲劳损伤累积方法与风况覆盖",
           "has_media": false,
           "has_math": false,
           "style": "论文一级标题"
@@ -6165,7 +6165,7 @@
         {
           "id": "v26-ch5-531",
           "kind": "h3",
-          "text": "5.3.1 分工况损伤累积与年化方法",
+          "text": "5.3.1 分工况疲劳损伤累积与年化方法",
           "style": "论文二级标题",
           "has_media": false,
           "has_math": false
@@ -6189,7 +6189,7 @@
         {
           "id": "v26-ch5-532",
           "kind": "h3",
-          "text": "5.3.2 风速区间的样本覆盖与加权示例",
+          "text": "5.3.2 风速区间样本覆盖与载荷加权",
           "style": "论文二级标题",
           "has_media": false,
           "has_math": false
@@ -7766,6 +7766,15 @@
       "scope": "第四章按整塔动力响应、参数敏感性、干接缝及小结重组；详细留出检验和预压求解诊断留档，新增可核查原文引用。",
       "original_blocks": 121,
       "revised_blocks": 97
+    },
+    "heading_review": {
+      "date": "2026-12-06",
+      "base": "7ac441036ccac42f4593acc5ba1fca0d83ba5908",
+      "headings": 60,
+      "changed": 29,
+      "toc_entries": 60,
+      "report": "https://github.com/g2066203208-beep/voxel-frontier/blob/main/research/wind-tower/manuscript-history/2026-12-06-six-chapter-heading-audit/README.md",
+      "scope": "只同步正文标题、章节名与目录；正文非标题块、数据、图表、公式保持原样。第一章独立修订分支未合并。"
     }
   }
 }
