@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="760" viewBox="0 0 980 760">
+<title>本文研究技术路线</title><desc>结构建模与验证、风环境及地震输入并行、动力响应、长期风致疲劳和结构参数性能协调</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="#333"/></marker></defs>
+<rect width="980" height="760" fill="white"/>
+<g stroke="#333" stroke-width="1.8" fill="white">
+<rect x="225" y="20" width="530" height="60" rx="4"/>
+<rect x="225" y="110" width="530" height="74" rx="4"/>
+<rect x="42" y="225" width="422" height="112" rx="4"/>
+<rect x="516" y="225" width="422" height="112" rx="4"/>
+<rect x="160" y="377" width="660" height="80" rx="4"/>
+<rect x="160" y="496" width="660" height="80" rx="4"/>
+<rect x="160" y="615" width="660" height="90" rx="4"/>
+</g>
+<g fill="none" stroke="#333" stroke-width="2" marker-end="url(#arrow)">
+<path d="M490 80V110"/><path d="M490 184V204H253V225"/><path d="M490 184V204H727V225"/>
+<path d="M253 337V357H490V377"/><path d="M727 337V357H490V377"/>
+<path d="M490 457V496"/><path d="M490 576V615"/>
+</g>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, sans-serif" text-anchor="middle" fill="#171717">
+<g font-size="23" font-weight="600"><text x="490" y="57">10 MW、158 m 预应力混合塔架</text><text x="490" y="142">精细有限元建模与验证</text><text x="253" y="257">风环境与气动载荷</text><text x="727" y="257">地震输入</text><text x="490" y="410">风、震及风震共同作用下的动力响应</text><text x="490" y="529">长期风致疲劳性能</text><text x="490" y="649">结构参数敏感性与性能协调</text></g>
+<g font-size="17"><text x="490" y="169">几何与材料 · 预应力 · 静力平衡 · 模态与局部响应</text><text x="253" y="286">长期风况统计 · 三维湍流风场</text><text x="253" y="312">OpenFAST 外部风荷载</text><text x="727" y="286">参考场址 · 目标谱 · 地震记录</text><text x="727" y="312">分量、幅值及支承输入</text><text x="490" y="437">整体位移及内力 · 局部应力 · 接缝响应</text><text x="490" y="556">应力循环 · 材料疲劳关系 · 长期风况概率</text><text x="490" y="680">控制部位识别 · 参数对照 · 约束评价 · 独立复核</text></g>
+</g></svg>
