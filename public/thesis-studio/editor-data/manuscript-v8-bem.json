@@ -66,7 +66,7 @@
           "id": "b0139",
           "kind": "text",
           "style": "Normal",
-          "text": "以10 MW、158 m钢—混凝土混合式风力机塔筒为研究对象，围绕预制混凝土筒节水平干接缝的动力张开及局部模型预测精度开展数值研究。建立整塔有限元模型，基于历史静力平衡、推覆及模态结果开展校核；采用TurbSim与OpenFAST研究随机风场及整机响应，构建额定风速下两条风荷载记录、七组双水平地震动及十四个联合输入工况。采用30阶模态模型考察风震整体动力响应及预应力配置的影响，并利用低预压整塔短时纯风算例提取30道接缝的接触面积和局部开口。在两个接触冲击处理算法的对照中，61.88 m处接缝达到初始接触面积损失1%的阈值分别比最低接缝提前0.617 s和0.625 s。以同期截面轴力和双向弯矩作为局部模型输入，61.88 m接缝在5 s时的整塔剩余接触面积比与最大张开量分别为50.55%和0.852 mm；半段长度0.91 m的局部模型相应为50.00%和0.475 mm，面积比仅相差0.55个百分点，张开量却低估44.25%。四道接缝、两个时刻的对照表明，半段长度由0.91 m增至1.82 m后，面积比平均绝对误差由2.12增至2.75个百分点，最大张开量平均绝对误差由0.154降至0.057 mm。上述结果表明，仅凭接触面积的一致性不能判定局部模型的张开量预测精度。依据截面脱压条件及双响应误差建立关键接缝筛选与局部模型精度评价框架；其跨工况有效性和设计预压下的非线性风震张开规律仍需进一步验证。",
+          "text": "以10 MW、158 m钢—混凝土混合式风力机塔筒为研究对象，围绕预制混凝土筒节水平干接缝的动力张开及局部模型预测精度开展数值研究。建立整塔有限元模型，基于历史静力平衡、推覆及模态结果开展校核；采用TurbSim与OpenFAST研究随机风场及整机响应，构建额定风速下两条风荷载记录、七组双水平地震动及十四个联合输入工况。采用30阶模态模型考察风震整体动力响应及预应力配置的影响，并利用低预压整塔短时纯风算例提取30道接缝的接触面积及代表接缝的局部开口。在两个接触冲击处理算法的对照中，61.88 m处接缝达到初始接触面积损失1%的阈值分别比最低接缝提前0.617 s和0.625 s。以同期截面轴力和双向弯矩作为局部模型输入，61.88 m接缝在5 s时的整塔剩余接触面积比与最大张开量分别为50.55%和0.852 mm；半段长度0.91 m的局部模型相应为50.00%和0.475 mm，面积比仅相差0.55个百分点，张开量却低估44.25%。四道接缝、两个时刻的对照表明，半段长度由0.91 m增至1.82 m后，面积比平均绝对误差由2.12增至2.75个百分点，最大张开量平均绝对误差由0.154降至0.057 mm。上述结果表明，仅凭接触面积的一致性不能判定局部模型的张开量预测精度。依据截面脱压条件及双响应误差建立关键接缝筛选与局部模型精度评价框架；其跨工况有效性和设计预压下的非线性风震张开规律仍需进一步验证。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 139
@@ -93,7 +93,7 @@
           "id": "b0142",
           "kind": "text",
           "style": "Normal",
-          "text": "A 158 m steel–concrete hybrid tower supporting a 10 MW wind turbine is investigated to characterize horizontal dry-joint opening and the prediction accuracy of local models. A whole-tower finite element model is assessed against available static equilibrium, pushover and modal results. TurbSim and OpenFAST are used for turbulent inflow and wind turbine response studies. Two wind load histories at rated wind speed, seven pairs of horizontal ground motions and fourteen combined input cases are considered in a 30-mode model for global dynamic response and prestress sensitivity analysis. Contact area and local opening are examined for 30 joints in a short wind-only nonlinear analysis of the lower-prestress tower. With two contact impact treatments, the joint at 61.88 m reaches a 1% reduction from its initial contact area 0.617 s and 0.625 s earlier than the lowest joint, respectively. Under concurrent axial force and biaxial bending moments at 5 s, the whole-tower model predicts a retained contact area of 50.55% and a maximum opening of 0.852 mm at this joint. The local model with a half-length of 0.91 m predicts 50.00% and 0.475 mm, respectively: an area difference of only 0.55 percentage points accompanies a 44.25% underestimation of opening. Across four joint elevations and two time instants, increasing the half-length from 0.91 to 1.82 m increases the mean absolute contact-area error from 2.12 to 2.75 percentage points, while decreasing the mean absolute opening error from 0.154 to 0.057 mm. Agreement in contact area alone is thus insufficient to establish opening prediction accuracy. A framework for critical-joint screening and dual-response error assessment is formulated. Its performance across independent loading cases and the nonlinear wind–seismic opening response under design prestress remain to be verified.",
+          "text": "A 158 m steel–concrete hybrid tower supporting a 10 MW wind turbine is investigated to characterize horizontal dry-joint opening and the prediction accuracy of local models. A whole-tower finite element model is assessed against available static equilibrium, pushover and modal results. TurbSim and OpenFAST are used for turbulent inflow and wind turbine response studies. Two wind load histories at rated wind speed, seven pairs of horizontal ground motions and fourteen combined input cases are considered in a 30-mode model for global dynamic response and prestress sensitivity analysis. Contact area histories are examined for 30 joints, with local opening examined at representative joints in a short wind-only nonlinear analysis of the lower-prestress tower. With two contact impact treatments, the joint at 61.88 m reaches a 1% reduction from its initial contact area 0.617 s and 0.625 s earlier than the lowest joint, respectively. Under concurrent axial force and biaxial bending moments at 5 s, the whole-tower model predicts a retained contact area of 50.55% and a maximum opening of 0.852 mm at this joint. The local model with a half-length of 0.91 m predicts 50.00% and 0.475 mm, respectively: an area difference of only 0.55 percentage points accompanies a 44.25% underestimation of opening. Across four joint elevations and two time instants, increasing the half-length from 0.91 to 1.82 m increases the mean absolute contact-area error from 2.12 to 2.75 percentage points, while decreasing the mean absolute opening error from 0.154 to 0.057 mm. Agreement in contact area alone is thus insufficient to establish opening prediction accuracy. A framework for critical-joint screening and dual-response error assessment is formulated. Its performance across independent loading cases and the nonlinear wind–seismic opening response under design prestress remain to be verified.",
           "has_media": false,
           "has_math": false,
           "word_body_index": 142
@@ -224,7 +224,7 @@
           "id": "toc-b0183",
           "kind": "text",
           "style": "Normal",
-          "text": "第二章 混合塔架有限元建模与静动力校核",
+          "text": "第二章 混合塔筒有限元建模与静动力校核",
           "has_media": false,
           "has_math": false
         },
@@ -1012,13 +1012,13 @@
     },
     {
       "id": "02",
-      "title": "第二章 混合塔架有限元建模与静动力校核",
+      "title": "第二章 混合塔筒有限元建模与静动力校核",
       "blocks": [
         {
           "id": "b0183",
           "kind": "h1",
           "style": "论文章标题",
-          "text": "第二章 混合塔架有限元建模与静动力校核",
+          "text": "第二章 混合塔筒有限元建模与静动力校核",
           "has_media": false,
           "has_math": false,
           "word_body_index": 183
@@ -4293,6 +4293,14 @@
           "has_media": false,
           "has_math": false,
           "word_body_index": 639
+        },
+        {
+          "id": "v30-wind36-original-channel-audit",
+          "kind": "text",
+          "style": "Normal",
+          "has_media": false,
+          "has_math": false,
+          "text": "对36个归档OpenFAST二进制输出逐个核对原文件SHA-256、完整通道表及采样时序，各算例均包含100～700 s、0.05 s间隔的12001个输出时刻。36个算例均未输出完整轮毂坐标系或惯性坐标系风轮气动力六分量。对应的36份原始TurbSim输入均采用51×51网格、200 m网格高度、0.025 s风场步长，且WrADTWR=False；按161.368806 m轮毂高度和网格高度计算，网格下缘约61.37 m，不能据此取得完整塔筒近地风速。原始BTS的LFS指针与归档哈希记录一致，但本次未下载原始BTS有效载荷核验其实际覆盖范围。因而，历史整机结果用于响应及载荷统计；扩展整塔风荷载样本需补足同一随机风场下的气动六分量和全高度风速，并重新完成外荷载映射。核查收据见研究档案WIND36_FE_20261207。"
         },
         {
           "id": "b0504",
@@ -8294,7 +8302,7 @@
     }
   ],
   "online_revision": {
-    "version": "V29",
+    "version": "V30",
     "title_revision": {
       "date": "2026-12-07",
       "previous_title": "风震作用下钢—混凝土混合式风力机塔架水平接缝张开特性研究",
@@ -8343,7 +8351,7 @@
     "r55_gallery": "./inp-archive/R55_FULL_WIND_EQ_DIAGNOSTIC/index.html",
     "r56_eq_source": "./inp-archive/R56_SEVEN_EQ_DELIVERY/source_audit.json",
     "layout_revision": "seven-chapter-joint-opening-2026-12-07",
-    "content_revision": "V29-joint-opening-evidence-reorganization",
+    "content_revision": "V30-wind36-source-audit-and-joint-restructure",
     "evidence_revision_note": "统一第3、5章36组归档载荷复算口径；限定降阶筋束敏感性、短时接缝算例与疲劳成果的适用范围。原图、工况数据及六章顺序保留。",
     "chapter_flow_revision": {
       "date": "2026-12-05",
@@ -8470,6 +8478,16 @@
         159,
         160
       ]
+    },
+    "wind36_source_header_audit": {
+      "run_id": 47790861974,
+      "receipt": "./wind-figures/wind36-fe/receipt.json",
+      "verified_outb": 36,
+      "complete_hub_six": 0,
+      "complete_global_six": 0,
+      "original_tower_wind_output_false": 36,
+      "bts_payload_verified": 0,
+      "scope": "核查原始二进制输出和原始TurbSim输入，不是新计算或载荷转换结果"
     }
   }
 }
