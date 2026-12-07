@@ -39,7 +39,7 @@
           "id": "b0002",
           "kind": "text",
           "style": "Normal",
-          "text": "风震作用下钢—混凝土混合式风力机塔架水平接缝张开特性研究",
+          "text": "风震作用下钢—混凝土混合式风力机塔筒水平接缝张开特性研究",
           "has_media": false,
           "has_math": false,
           "word_body_index": 2
@@ -66,7 +66,7 @@
           "id": "b0139",
           "kind": "text",
           "style": "Normal",
-          "text": "以158 m预应力分节混合塔架为对象，研究提高钢绞线有效预压力和截面积后，塔顶位移、绝对加速度及筋束应力增量的变化。采用相同的30阶塔架模态基，分别更新筋束质量、材料刚度与张力几何刚度，输入包括2条风时程、7组双水平地震动及其14个联合工况。在1%模态阻尼、起震时刻30 s的联合输入下，设计配置使塔顶位移包络降低7.07%，钢绞线最大拉应力增量降低7.49%，塔顶绝对加速度包络增加1.72%。上述包络为模态降阶计算结果。在低预压整塔纯风算例中，最低接缝首次损失1%接触面积时，61.88 m接缝的面积损失已达约38%。在5 s同期截面内力下，该处局部模型的剩余接触面积为初始面积的50.00%，整塔结果为50.55%。同一截面的试件半长由0.91 m增至2.73 m，最大开口由0.475 mm增至1.375 mm，分别低于和高于整塔预测值0.852 mm。接触面积接近不能作为最大开口预测准确的依据。在相同有效预压力的三种配置中，以最少筋材、最小化塔顶绝对加速度包络、最小化相对同期最优配置的最大损失为目标，分别选出八、十和九股。在2%阻尼的四个附加台站中，合并包络以九股的最大相对损失最低，三个台站单独计算则以十股最低。四条地震记录统一至其中位水平合成峰值加速度后，绝对峰值最优方案由八股转为十股。筋束股数比较限于所设参数和降阶模型，不作为工程选型；接缝开口对照限于短时纯风算例。",
+          "text": "以10 MW、158 m钢—混凝土混合式风力机塔筒为研究对象，围绕预制混凝土筒节水平干接缝的动力张开及局部模型预测精度开展数值研究。建立整塔有限元模型，基于历史静力平衡、推覆及模态结果开展校核；采用TurbSim与OpenFAST研究随机风场及整机响应，构建额定风速下两条风荷载记录、七组双水平地震动及十四个联合输入工况。采用30阶模态模型考察风震整体动力响应及预应力配置的影响，并利用低预压整塔短时纯风算例提取30道接缝的接触面积和局部开口。在两个接触冲击处理算法的对照中，61.88 m处接缝达到初始接触面积损失1%的阈值分别比最低接缝提前0.617 s和0.625 s。以同期截面轴力和双向弯矩作为局部模型输入，61.88 m接缝在5 s时的整塔剩余接触面积比与最大张开量分别为50.55%和0.852 mm；半段长度0.91 m的局部模型相应为50.00%和0.475 mm，面积比仅相差0.55个百分点，张开量却低估44.25%。四道接缝、两个时刻的对照表明，半段长度由0.91 m增至1.82 m后，面积比平均绝对误差由2.12增至2.75个百分点，最大张开量平均绝对误差由0.154降至0.057 mm。上述结果表明，仅凭接触面积的一致性不能判定局部模型的张开量预测精度。依据截面脱压条件及双响应误差建立关键接缝筛选与局部模型精度评价框架；其跨工况有效性和设计预压下的非线性风震张开规律仍需进一步验证。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 139
@@ -75,7 +75,7 @@
           "id": "b0140",
           "kind": "text",
           "style": "Normal",
-          "text": "关键词：预应力分节混塔；风震联合输入；模态降阶；接触面积；多指标响应",
+          "text": "关键词：钢—混凝土混合塔筒；风震作用；水平干接缝；接缝张开；局部模型；预测误差",
           "has_media": false,
           "has_math": false,
           "word_body_index": 140
@@ -93,7 +93,7 @@
           "id": "b0142",
           "kind": "text",
           "style": "Normal",
-          "text": "The influence of tendon area and effective prestress on the response of a 158 m segmental hybrid tower was evaluated using a common basis of 30 modes. Tendon mass, material stiffness and geometric stiffness were updated separately. The input set comprised two wind histories, seven pairs of horizontal ground motions and fourteen combined cases. At 1% modal damping and an earthquake onset of 30 s, the design configuration reduced the combined-case envelopes of tower-top displacement and incremental tendon tensile stress by 7.07% and 7.49%, respectively, while increasing the absolute acceleration envelope by 1.72%. In a short wind-only analysis of the lower-prestress tower, the joint at 61.88 m had lost approximately 38% of its contact area when the lowest joint first lost 1%. Under concurrent section forces at 5 s, the local model retained 50.00% of its initial contact area at 61.88 m, compared with 50.55% in the tower model. At that section, increasing the specimen half-length from 0.91 to 2.73 m increased the maximum opening from 0.475 to 1.375 mm, spanning the tower prediction of 0.852 mm. Agreement in contact area therefore did not establish accuracy in maximum opening. For three configurations with equal effective prestress, minimizing tendon mass, the envelope of absolute tower-top acceleration, and the largest relative penalty against the best design at each onset selected eight, ten, and nine strands per tendon, respectively. At 2% modal damping, nine strands minimized the maximum relative penalty for the envelope of the four additional stations, whereas separate evaluation selected ten strands at three stations. Scaling the four motions to their median peak horizontal acceleration changed the configuration minimizing the absolute peak from eight to ten strands. The strand comparison is a reduced-order sensitivity study, not a design recommendation. The opening comparison is limited to the short wind-only case.",
+          "text": "A 158 m steel–concrete hybrid tower supporting a 10 MW wind turbine is investigated to characterize horizontal dry-joint opening and the prediction accuracy of local models. A whole-tower finite element model is assessed against available static equilibrium, pushover and modal results. TurbSim and OpenFAST are used for turbulent inflow and wind turbine response studies. Two wind load histories at rated wind speed, seven pairs of horizontal ground motions and fourteen combined input cases are considered in a 30-mode model for global dynamic response and prestress sensitivity analysis. Contact area and local opening are examined for 30 joints in a short wind-only nonlinear analysis of the lower-prestress tower. With two contact impact treatments, the joint at 61.88 m reaches a 1% reduction from its initial contact area 0.617 s and 0.625 s earlier than the lowest joint, respectively. Under concurrent axial force and biaxial bending moments at 5 s, the whole-tower model predicts a retained contact area of 50.55% and a maximum opening of 0.852 mm at this joint. The local model with a half-length of 0.91 m predicts 50.00% and 0.475 mm, respectively: an area difference of only 0.55 percentage points accompanies a 44.25% underestimation of opening. Across four joint elevations and two time instants, increasing the half-length from 0.91 to 1.82 m increases the mean absolute contact-area error from 2.12 to 2.75 percentage points, while decreasing the mean absolute opening error from 0.154 to 0.057 mm. Agreement in contact area alone is thus insufficient to establish opening prediction accuracy. A framework for critical-joint screening and dual-response error assessment is formulated. Its performance across independent loading cases and the nonlinear wind–seismic opening response under design prestress remain to be verified.",
           "has_media": false,
           "has_math": false,
           "word_body_index": 142
@@ -102,7 +102,7 @@
           "id": "b0143",
           "kind": "text",
           "style": "Normal",
-          "text": "Keywords: hybrid tower; prestress; wind and seismic loading; reduced-order model; dry joint",
+          "text": "Keywords: steel–concrete hybrid tower; wind and seismic loads; horizontal dry joint; joint opening; local model; prediction error",
           "has_media": false,
           "has_math": false,
           "word_body_index": 143
@@ -119,378 +119,568 @@
         {
           "id": "toc-ch1-integrated-20261206-001",
           "kind": "text",
-          "text": "第一章 绪论"
+          "style": "Normal",
+          "text": "第一章 绪论",
+          "has_media": false,
+          "has_math": false
         },
         {
           "id": "toc-ch1-integrated-20261206-002",
           "kind": "text",
-          "text": "　1.1 研究背景与意义"
+          "style": "Normal",
+          "text": "　1.1 研究背景与意义",
+          "has_media": false,
+          "has_math": false
         },
         {
           "id": "toc-ch1-integrated-20261206-009",
           "kind": "text",
-          "text": "　1.2 国内外研究现状"
+          "style": "Normal",
+          "text": "　1.2 国内外研究现状",
+          "has_media": false,
+          "has_math": false
         },
         {
           "id": "toc-ch1-integrated-20261206-010",
           "kind": "text",
-          "text": "　　1.2.1 混合塔架结构与连接构造研究"
+          "style": "Normal",
+          "text": "　　1.2.1 混合塔筒结构与连接构造研究",
+          "has_media": false,
+          "has_math": false
         },
         {
           "id": "toc-ch1-integrated-20261206-014",
           "kind": "text",
-          "text": "　　1.2.2 混塔动力学建模与有限元分析研究"
+          "style": "Normal",
+          "text": "　　1.2.2 混塔动力学建模与有限元分析研究",
+          "has_media": false,
+          "has_math": false
         },
         {
           "id": "toc-ch1-integrated-20261206-020",
           "kind": "text",
-          "text": "　　1.2.3 风环境、气动荷载及风致动力响应研究"
+          "style": "Normal",
+          "text": "　　1.2.3 风环境、气动荷载及风致动力响应研究",
+          "has_media": false,
+          "has_math": false
         },
         {
           "id": "toc-ch1-integrated-20261206-024",
           "kind": "text",
-          "text": "　　1.2.4 地震动力响应及抗震性能研究"
+          "style": "Normal",
+          "text": "　　1.2.4 地震动力响应及抗震性能研究",
+          "has_media": false,
+          "has_math": false
         },
         {
           "id": "toc-ch1-integrated-20261206-027",
           "kind": "text",
-          "text": "　　1.2.5 风震联合作用研究"
+          "style": "Normal",
+          "text": "　　1.2.5 风震联合作用研究",
+          "has_media": false,
+          "has_math": false
         },
         {
           "id": "toc-ch1-integrated-20261206-030",
           "kind": "text",
-          "text": "　　1.2.6 混塔风致疲劳研究"
+          "style": "Normal",
+          "text": "　　1.2.6 水平接缝张开与脱开范围研究",
+          "has_media": false,
+          "has_math": false
         },
         {
           "id": "toc-ch1-integrated-20261206-033",
           "kind": "text",
-          "text": "　　1.2.7 混塔结构参数与优化研究"
+          "style": "Normal",
+          "text": "　　1.2.7 整塔与局部模型的响应预测研究",
+          "has_media": false,
+          "has_math": false
         },
         {
           "id": "toc-ch1-integrated-20261206-038",
           "kind": "text",
-          "text": "　1.3 现有研究不足与本文研究问题"
+          "style": "Normal",
+          "text": "　1.3 现有研究不足与本文研究问题",
+          "has_media": false,
+          "has_math": false
         },
         {
           "id": "toc-ch1-integrated-20261206-043",
           "kind": "text",
-          "text": "　1.4 本文主要研究内容"
+          "style": "Normal",
+          "text": "　1.4 本文主要研究内容",
+          "has_media": false,
+          "has_math": false
         },
         {
           "id": "toc-ch1-integrated-20261206-048",
           "kind": "text",
-          "text": "　1.5 研究技术路线"
-        },
-        {
-          "id": "v25-ch2-toc-b0183",
-          "kind": "text",
-          "text": "第二章 混合塔架有限元建模与静动力校核"
-        },
-        {
-          "id": "v25-ch2-toc-b0185",
-          "kind": "text",
-          "text": "　2.1 研究对象及结构参数"
-        },
-        {
-          "id": "v25-ch2-toc-b0189",
-          "kind": "text",
-          "text": "　2.2 有限元模型建立"
-        },
-        {
-          "id": "v25-ch2-toc-v4_ch2_subheading_01",
-          "kind": "text",
-          "text": "　　2.2.1 单元离散与材料本构"
-        },
-        {
-          "id": "v25-ch2-toc-v4_ch2_subheading_02",
-          "kind": "text",
-          "text": "　　2.2.2 钢筋、预应力筋与节段连接模拟"
-        },
-        {
-          "id": "v25-ch2-toc-b0202",
-          "kind": "text",
-          "text": "　　2.2.3 风轮—机舱组件等效、边界条件与初始平衡"
-        },
-        {
-          "id": "v25-ch2-toc-b0208",
-          "kind": "text",
-          "text": "　2.3 模型静动力校核"
-        },
-        {
-          "id": "v25-ch2-toc-b0211",
-          "kind": "text",
-          "text": "　　2.3.1 初始静力平衡与推覆响应对比"
-        },
-        {
-          "id": "v25-ch2-toc-b0232",
-          "kind": "text",
-          "text": "　　2.3.2 自振特性与阻尼参数"
-        },
-        {
-          "id": "v25-ch2-toc-b0309",
-          "kind": "text",
-          "text": "　2.4 本章小结"
-        },
-        {
-          "id": "v25-ch3-toc-b0311",
-          "kind": "text",
-          "text": "第三章 风荷载计算与地震动输入"
-        },
-        {
-          "id": "v25-ch3-toc-b0313",
-          "kind": "text",
-          "text": "　3.1 场址风况与随机风场"
-        },
-        {
-          "id": "v25-ch3-toc-v7-0352-01",
-          "kind": "text",
-          "text": "　　3.1.1 场址风况统计与代表风速选取"
-        },
-        {
-          "id": "v25-ch3-toc-v7-0352-00",
-          "kind": "text",
-          "text": "　　3.1.2 随机风场模拟与统计校核"
-        },
-        {
-          "id": "v25-ch3-toc-b0358",
-          "kind": "text",
-          "text": "　3.2 整机气动力计算与塔架荷载传递"
-        },
-        {
-          "id": "v25-ch3-toc-v8-001",
-          "kind": "text",
-          "text": "　　3.2.1 叶素动量理论与整机动力学模型"
-        },
-        {
-          "id": "v25-ch3-toc-v8-080",
-          "kind": "text",
-          "text": "　　3.2.2 风轮气动力与塔身风阻的等效加载"
-        },
-        {
-          "id": "v25-ch3-toc-b0364",
-          "kind": "text",
-          "text": "　　3.2.3 整机模型等效与载荷接口校核"
-        },
-        {
-          "id": "v25-ch3-toc-b0452",
-          "kind": "text",
-          "text": "　　3.2.4 历史OpenFAST整机算例的载荷统计"
-        },
-        {
-          "id": "v25-ch3-toc-eq-r10-001",
-          "kind": "text",
-          "text": "　3.3 地震动选取与输入"
-        },
-        {
-          "id": "v25-ch3-toc-eq-r10-005",
-          "kind": "text",
-          "text": "　　3.3.1 地震动记录选取、调幅与反应谱校核"
-        },
-        {
-          "id": "v25-ch3-toc-eq-r10-026",
-          "kind": "text",
-          "text": "　　3.3.2 双水平地震动的坐标转换与基底输入"
-        },
-        {
-          "id": "v25-ch3-toc-deg26-3",
-          "kind": "text",
-          "text": "　3.4 风震荷载工况与输入校核"
-        },
-        {
-          "id": "v25-ch3-toc-b0642",
-          "kind": "text",
-          "text": "　3.5 本章小结"
-        },
-        {
-          "id": "v25-ch4-toc-b0647",
-          "kind": "text",
-          "text": "第四章 混合塔架风震动力响应与水平干接缝张开"
-        },
-        {
-          "id": "v25-ch4-toc-deg26-9",
-          "kind": "text",
-          "text": "　4.1 不同荷载工况下的塔架动力响应"
-        },
-        {
-          "id": "v25-ch4-toc-deg26-11",
-          "kind": "text",
-          "text": "　　4.1.1 单独作用与联合作用下的响应峰值"
-        },
-        {
-          "id": "v25-ch4-toc-deg26-12",
-          "kind": "text",
-          "text": "　　4.1.2 代表性工况的响应时程"
-        },
-        {
-          "id": "v25-ch4-toc-b0728",
-          "kind": "text",
-          "text": "　4.2 预应力及计算参数对动力响应的影响"
-        },
-        {
-          "id": "v25-ch4-toc-deg26-19",
-          "kind": "text",
-          "text": "　　4.2.1 筋束截面积与质量、张力几何刚度的影响"
-        },
-        {
-          "id": "v25-ch4-toc-deg26-20",
-          "kind": "text",
-          "text": "　　4.2.2 模态阻尼、地震动输入时刻及截断阶数的影响"
-        },
-        {
-          "id": "v25-ch4-toc-v17-heading",
-          "kind": "text",
-          "text": "　　4.2.3 相同有效预压力下不同筋束配置的响应比较"
-        },
-        {
-          "id": "v25-ch4-toc-b0757",
-          "kind": "text",
-          "text": "　4.3 水平干接缝张开与局部模型对比"
-        },
-        {
-          "id": "v25-ch4-toc-deg26-24",
-          "kind": "text",
-          "text": "　　4.3.1 低预压纯风作用下的接缝脱开"
-        },
-        {
-          "id": "v25-ch4-toc-deg-evidence-8",
-          "kind": "text",
-          "text": "　　4.3.2 整塔与局部模型的接缝响应对比"
-        },
-        {
-          "id": "v25-ch4-toc-deg26-29",
-          "kind": "text",
-          "text": "　　4.3.3 局部模型的内力传递条件"
-        },
-        {
-          "id": "v25-ch4-toc-v25-ch4-summary-title",
-          "kind": "text",
-          "text": "　4.4 本章小结"
-        },
-        {
-          "id": "v25-layout-toc-v25-layout-fatigue-heading",
-          "kind": "text",
-          "text": "第五章 风荷载循环统计与构件疲劳评价方法",
           "style": "Normal",
+          "text": "　1.5 研究技术路线",
           "has_media": false,
           "has_math": false
         },
         {
-          "id": "v25-layout-toc-ch4-fat-28",
+          "id": "toc-b0183",
           "kind": "text",
-          "text": "　5.1 塔底弯矩的循环计数与等效弯矩",
           "style": "Normal",
+          "text": "第二章 混合塔架有限元建模与静动力校核",
           "has_media": false,
           "has_math": false
         },
         {
-          "id": "v25-layout-toc-v26-ch5-511",
+          "id": "toc-b0185",
           "kind": "text",
-          "text": "　　5.1.1 塔底弯矩时程与雨流计数",
           "style": "Normal",
+          "text": "　2.1 研究对象及结构参数",
           "has_media": false,
           "has_math": false
         },
         {
-          "id": "v25-layout-toc-v26-ch5-512",
+          "id": "toc-b0189",
           "kind": "text",
-          "text": "　　5.1.2 等效弯矩及循环幅值贡献",
           "style": "Normal",
+          "text": "　2.2 有限元模型建立",
           "has_media": false,
           "has_math": false
         },
         {
-          "id": "v25-layout-toc-ch4-fat-33",
+          "id": "toc-v4_ch2_subheading_01",
           "kind": "text",
-          "text": "　5.2 基于局部应力历程的构件疲劳评价方法",
           "style": "Normal",
+          "text": "　　2.2.1 单元离散与材料本构",
           "has_media": false,
           "has_math": false
         },
         {
-          "id": "v25-layout-toc-v26-ch5-521",
+          "id": "toc-v4_ch2_subheading_02",
           "kind": "text",
-          "text": "　　5.2.1 有限元材料点应力历程提取方法",
           "style": "Normal",
+          "text": "　　2.2.2 钢筋、预应力筋与节段连接模拟",
           "has_media": false,
           "has_math": false
         },
         {
-          "id": "v25-layout-toc-v26-ch5-522",
+          "id": "toc-b0202",
           "kind": "text",
-          "text": "　　5.2.2 焊接细节、钢绞线与混凝土疲劳评价参数",
           "style": "Normal",
+          "text": "　　2.2.3 风轮—机舱组件等效、边界条件与初始平衡",
           "has_media": false,
           "has_math": false
         },
         {
-          "id": "v25-layout-toc-ch4-fat-36",
+          "id": "toc-b0208",
           "kind": "text",
-          "text": "　5.3 年疲劳损伤累积方法与风况覆盖",
           "style": "Normal",
+          "text": "　2.3 模型静动力校核",
           "has_media": false,
           "has_math": false
         },
         {
-          "id": "v25-layout-toc-v26-ch5-531",
+          "id": "toc-b0211",
           "kind": "text",
-          "text": "　　5.3.1 分工况疲劳损伤累积与年化方法",
           "style": "Normal",
+          "text": "　　2.3.1 初始静力平衡与推覆响应对比",
           "has_media": false,
           "has_math": false
         },
         {
-          "id": "v25-layout-toc-v26-ch5-532",
+          "id": "toc-b0232",
           "kind": "text",
-          "text": "　　5.3.2 风速区间样本覆盖与载荷加权",
           "style": "Normal",
+          "text": "　　2.3.2 自振特性与阻尼参数",
           "has_media": false,
           "has_math": false
         },
         {
-          "id": "v25-layout-toc-ch4-fat-39",
+          "id": "toc-b0309",
           "kind": "text",
-          "text": "　5.4 本章小结",
           "style": "Normal",
+          "text": "　2.4 本章小结",
           "has_media": false,
           "has_math": false
         },
         {
-          "id": "deg-evidence-57",
+          "id": "toc-b0311",
           "kind": "text",
-          "text": "第六章 结论与展望",
           "style": "Normal",
+          "text": "第三章 风荷载计算与地震动输入",
           "has_media": false,
           "has_math": false
         },
         {
-          "id": "deg-evidence-58",
+          "id": "toc-b0313",
           "kind": "text",
-          "text": "　6.1 主要结论",
           "style": "Normal",
+          "text": "　3.1 场址风况与随机风场",
           "has_media": false,
           "has_math": false
         },
         {
-          "id": "deg-evidence-59",
+          "id": "toc-v7-0352-01",
           "kind": "text",
-          "text": "　6.2 主要研究贡献",
           "style": "Normal",
+          "text": "　　3.1.1 场址风况统计与代表风速选取",
           "has_media": false,
           "has_math": false
         },
         {
-          "id": "deg-evidence-60",
+          "id": "toc-v7-0352-00",
           "kind": "text",
-          "text": "　6.3 研究不足与展望",
           "style": "Normal",
+          "text": "　　3.1.2 随机风场模拟与统计校核",
           "has_media": false,
           "has_math": false
         },
         {
-          "id": "deg-evidence-61",
+          "id": "toc-b0358",
           "kind": "text",
+          "style": "Normal",
+          "text": "　3.2 整机气动力计算与塔架荷载传递",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "toc-v8-001",
+          "kind": "text",
+          "style": "Normal",
+          "text": "　　3.2.1 叶素动量理论与整机动力学模型",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "toc-v8-080",
+          "kind": "text",
+          "style": "Normal",
+          "text": "　　3.2.2 风轮气动力与塔身风阻的等效加载",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "toc-b0364",
+          "kind": "text",
+          "style": "Normal",
+          "text": "　　3.2.3 整机模型等效与载荷接口校核",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "toc-b0452",
+          "kind": "text",
+          "style": "Normal",
+          "text": "　　3.2.4 历史OpenFAST整机算例的载荷统计",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "toc-eq-r10-001",
+          "kind": "text",
+          "style": "Normal",
+          "text": "　3.3 地震动选取与输入",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "toc-eq-r10-005",
+          "kind": "text",
+          "style": "Normal",
+          "text": "　　3.3.1 地震动记录选取、调幅与反应谱校核",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "toc-eq-r10-026",
+          "kind": "text",
+          "style": "Normal",
+          "text": "　　3.3.2 双水平地震动的坐标转换与基底输入",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "toc-deg26-3",
+          "kind": "text",
+          "style": "Normal",
+          "text": "　3.4 风震荷载工况与输入校核",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "toc-b0642",
+          "kind": "text",
+          "style": "Normal",
+          "text": "　3.5 本章小结",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "toc-b0647",
+          "kind": "text",
+          "style": "Normal",
+          "text": "第四章 风震作用下混合塔筒动力响应",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "toc-deg26-9",
+          "kind": "text",
+          "style": "Normal",
+          "text": "　4.1 不同荷载工况下的塔筒动力响应",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "toc-deg26-11",
+          "kind": "text",
+          "style": "Normal",
+          "text": "　　4.1.1 单独作用与联合作用下的响应峰值",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "toc-deg26-12",
+          "kind": "text",
+          "style": "Normal",
+          "text": "　　4.1.2 代表性工况的响应时程",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "toc-b0728",
+          "kind": "text",
+          "style": "Normal",
+          "text": "　4.2 预应力及计算参数对动力响应的影响",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "toc-deg26-19",
+          "kind": "text",
+          "style": "Normal",
+          "text": "　　4.2.1 筋束截面积与质量、张力几何刚度的影响",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "toc-deg26-20",
+          "kind": "text",
+          "style": "Normal",
+          "text": "　　4.2.2 模态阻尼、地震动输入时刻及截断阶数的影响",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "toc-v17-heading",
+          "kind": "text",
+          "style": "Normal",
+          "text": "　　4.2.3 相同有效预压力下不同筋束配置的响应比较",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "toc-v25-ch4-summary-title",
+          "kind": "text",
+          "style": "Normal",
+          "text": "　4.3 本章小结",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "toc-v29-ch5-h1",
+          "kind": "text",
+          "style": "Normal",
+          "text": "第五章 水平接缝张开规律与关键接缝识别",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "toc-v29-ch5-51",
+          "kind": "text",
+          "style": "Normal",
+          "text": "　5.1 接缝张开评价指标与脱压筛选条件",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "toc-v29-ch5-511",
+          "kind": "text",
+          "style": "Normal",
+          "text": "　　5.1.1 接触面积与最大张开量",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "toc-v29-ch5-512",
+          "kind": "text",
+          "style": "Normal",
+          "text": "　　5.1.2 环形截面弹性脱压判据",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "toc-v29-ch5-52",
+          "kind": "text",
+          "style": "Normal",
+          "text": "　5.2 低预压整塔接缝张开与越限时序",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "toc-v29-ch5-521",
+          "kind": "text",
+          "style": "Normal",
+          "text": "　　5.2.1 接触面积时程及控制接缝",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "toc-v29-ch5-522",
+          "kind": "text",
+          "style": "Normal",
+          "text": "　　5.2.2 不同面积阈值下的沿高分布",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "toc-v29-ch5-53",
+          "kind": "text",
+          "style": "Normal",
+          "text": "　5.3 动力条件下关键接缝识别框架",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "toc-v29-ch5-54",
+          "kind": "text",
+          "style": "Normal",
+          "text": "　5.4 设计预压下的计算条件与验证范围",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "toc-v29-ch5-55",
+          "kind": "text",
+          "style": "Normal",
+          "text": "　5.5 本章小结",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "toc-v29-ch6-h1",
+          "kind": "text",
+          "style": "Normal",
+          "text": "第六章 水平接缝局部模型预测误差与控制方法",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "toc-v29-ch6-61",
+          "kind": "text",
+          "style": "Normal",
+          "text": "　6.1 局部模型及同期截面内力传递",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "toc-v29-ch6-62",
+          "kind": "text",
+          "style": "Normal",
+          "text": "　6.2 接触面积与张开量预测误差",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "toc-v29-ch6-621",
+          "kind": "text",
+          "style": "Normal",
+          "text": "　　6.2.1 网格敏感性与双响应误差",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "toc-v29-ch6-622",
+          "kind": "text",
+          "style": "Normal",
+          "text": "　　6.2.2 截断长度对局部响应的影响",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "toc-v29-ch6-63",
+          "kind": "text",
+          "style": "Normal",
+          "text": "　6.3 接缝张开预测误差的形成条件",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "toc-v29-ch6-64",
+          "kind": "text",
+          "style": "Normal",
+          "text": "　6.4 局部模型张开量误差控制框架",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "toc-v29-ch6-641",
+          "kind": "text",
+          "style": "Normal",
+          "text": "　　6.4.1 双指标误差定义与现有算例评价",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "toc-v29-ch6-642",
+          "kind": "text",
+          "style": "Normal",
+          "text": "　　6.4.2 模型选取及独立工况验证",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "toc-v29-ch6-65",
+          "kind": "text",
+          "style": "Normal",
+          "text": "　6.5 本章小结",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "toc-b0792",
+          "kind": "text",
+          "style": "Normal",
+          "text": "第七章 结论与展望",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "toc-b0794",
+          "kind": "text",
+          "style": "Normal",
+          "text": "　7.1 主要结论",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "toc-b0796",
+          "kind": "text",
+          "style": "Normal",
+          "text": "　7.2 主要研究贡献",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "toc-b0798",
+          "kind": "text",
+          "style": "Normal",
+          "text": "　7.3 研究不足与展望",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "toc-b0800",
+          "kind": "text",
+          "style": "Normal",
           "text": "参考文献",
-          "style": "Normal",
           "has_media": false,
           "has_math": false
         }
@@ -551,7 +741,7 @@
         {
           "id": "ch1-integrated-20261206-010",
           "kind": "h3",
-          "text": "1.2.1 混合塔架结构与连接构造研究"
+          "text": "1.2.1 混合塔筒结构与连接构造研究"
         },
         {
           "id": "ch1-integrated-20261206-011",
@@ -657,27 +847,27 @@
         {
           "id": "ch1-integrated-20261206-030",
           "kind": "h3",
-          "text": "1.2.6 混塔风致疲劳研究"
+          "text": "1.2.6 水平接缝张开与脱开范围研究"
         },
         {
           "id": "ch1-integrated-20261206-031",
           "kind": "text",
-          "text": "风力机长期承受随机循环荷载，疲劳分析包括局部应力历程提取、循环计数、材料疲劳关系选取及损伤累积。雨流计数可将不规则时程分解为应力循环[125]，Miner线性累积损伤准则为基于循环损伤的评价提供基础[124]。混塔的混凝土、预应力钢材及钢塔焊接细节具有不同疲劳特征，需采用相应的应力定义与疲劳模型。"
+          "text": "Huang等[157]建立能够描述接缝开闭的混塔悬臂梁模型，并利用有限元模型进行校准，开展远场及近断层地震时程分析。丁力等[158]通过精细有限元推覆分析发现，首次脱开可发生于塔筒高度59.5%处，表明接缝控制位置不能仅依据塔底截面预先确定。静力加载路径与风震动力时程不同，动力条件下需结合各道接缝的同期受力、开口和接触面积识别控制位置及越限时序。"
         },
         {
           "id": "ch1-integrated-20261206-032",
           "kind": "text",
-          "text": "Huang等[95]针对分节后张预应力混凝土塔架开展运行风荷载下的疲劳分析，讨论预应力、应力状态与随机样本等因素。Qu等[143]研究预应力松弛条件下混塔混凝土和预应力筋的疲劳损伤。Zhao等[142]利用实测数据与数值分析评价钢塔疲劳，为钢塔焊接细节应力计算及长期风况加权提供参考。整体载荷等效值可描述循环载荷特征，但材料疲劳必须依据固定材料点应力历程及相应疲劳关系计算，混凝土损伤塑性变量亦不能直接作为长期疲劳损伤。"
+          "text": "孟亮等[159]基于环形截面静力平衡建立筒节接触传力计算模型，扩展GB 50135—2019中的基底压力计算系数，并利用有限元计算验证脱开范围与接触应力算法。Peng等[160]提出水平接缝脱开范围及接触应力的计算方法。上述研究为截面脱压与接触区计算提供依据；对于动力作用下的接缝张开量，还需考虑相邻筒节的变形、边界约束以及预应力传递条件。"
         },
         {
           "id": "ch1-integrated-20261206-033",
           "kind": "h3",
-          "text": "1.2.7 混塔结构参数与优化研究"
+          "text": "1.2.7 整塔与局部模型的响应预测研究"
         },
         {
           "id": "ch1-integrated-20261206-034",
           "kind": "text",
-          "text": "混塔结构参数研究通常考虑几何、材料及预应力对质量、成本、动力特性与承载性能的影响。Kenna[156]及李泽宇[155]从混塔响应与参数优化角度开展研究，Cheng等[66,67]分别采用演化算法和数据驱动方法进行混塔设计研究。Wang等[144]考察提高预应力对结构响应的影响。由于不同荷载和响应指标可能对应不同控制条件，结构参数比较应明确控制变量与评价目标，并在满足相应构造和承载约束后开展设计验收。本文的筋束配置对比限于既定有效预压力和降阶模型，不作为完整工程优化。"
+          "text": "Li等[63]结合试验和双尺度数值分析研究混塔受力行为，说明整体模型与局部精细模型结合具有工程价值。Kenna[156]及李泽宇[155]开展混塔动力响应与结构参数研究。对于水平干接缝，将整塔截面内力作为局部模型输入时，接触区范围、法向压力分布及开口量并非同一评价量；局部模型的端部截断及传力约束可能影响不同响应的恢复精度。因此，有必要在相同截面状态下分别评价接触面积与张开量的误差，并检验局部模型长度及边界选取的适用条件。"
         },
         {
           "id": "ch1-integrated-20261206-035",
@@ -734,14 +924,19 @@
               "压弯、接缝开口及承载机制"
             ],
             [
-              "Huang等[95]、Qu等[143]",
-              "预应力混塔运行风疲劳",
-              "材料疲劳及预应力影响"
+              "Huang等[157]",
+              "考虑接缝开闭的梁模型及有限元校准",
+              "远场、近断层地震动力响应"
             ],
             [
-              "李泽宇[155]、Cheng等[66,67]",
-              "混塔结构性能及设计研究",
-              "多尺度分析及参数优化"
+              "丁力等[158]",
+              "精细模型与静力推覆",
+              "沿塔高接缝脱开位置与失效过程"
+            ],
+            [
+              "孟亮等[159]、Peng等[160]",
+              "接触传力理论及计算方法",
+              "脱开范围与接触应力"
             ]
           ]
         },
@@ -753,22 +948,22 @@
         {
           "id": "ch1-integrated-20261206-039",
           "kind": "text",
-          "text": "已有研究为混塔建模、风震响应分析及材料疲劳评价提供了方法基础。针对本文10 MW、158 m混塔及所采用的荷载输入，需要进一步明确以下问题。"
+          "text": "已有研究已涉及混塔风震动力响应、接缝开闭、静力脱开位置及双尺度建模。针对动力条件下水平接缝张开的识别和预测，本文重点考察以下三个相互关联的问题。"
         },
         {
           "id": "ch1-integrated-20261206-040",
           "kind": "text",
-          "text": "（1）多响应量的控制工况及其对模型参数的敏感性。塔顶水平位移、绝对加速度和筋束应力增量可能由不同荷载组合控制，应考察不同响应量的排序及预应力、阻尼、起震时刻和模态截断的影响。"
+          "text": "（1）接触面积与张开量的预测误差差异。接触面积描述接缝压区范围，最大张开量反映相邻筒节的相对法向变形。需在同期截面内力条件下分别评价两种响应，考察截断边界及变形约束对误差的影响。"
         },
         {
           "id": "ch1-integrated-20261206-041",
           "kind": "text",
-          "text": "（2）整塔与局部接缝模型的响应一致性。将整塔同期截面内力传递至局部模型时，接触面积的吻合不必然保证最大开口的准确性，有必要分别评价两类响应，并考察截断长度及内力传递条件的影响。"
+          "text": "（2）动力条件下关键水平接缝的识别。塔底截面不一定控制接缝最早脱开；不同高度的初始压紧状态、截面几何和动力内力共同影响张开。需检验常规截面脱压指标与沿高接触响应之间的一致性，并区分首次分离、面积越限及最大开口的控制位置。"
         },
         {
           "id": "ch1-integrated-20261206-042",
           "kind": "text",
-          "text": "（3）风荷载循环统计与材料疲劳评价的衔接。已有整机弯矩循环统计可用于载荷特征分析；构件疲劳仍需固定材料点应力历程、材料适用疲劳模型以及与运行状态相匹配的风况权重，不能直接由塔底等效弯矩推定寿命。"
+          "text": "（3）局部模型张开量预测的误差控制。局部模型长度、端部边界及截面内力分配均可能影响开口预测，单一响应的吻合不足以确定适宜的模型参数。需建立接触面积和张开量的联合误差评价方法，并利用独立工况检验其适用范围。"
         },
         {
           "id": "ch1-integrated-20261206-043",
@@ -788,12 +983,12 @@
         {
           "id": "ch1-integrated-20261206-046",
           "kind": "text",
-          "text": "（3）采用同一模态基开展预应力配置和计算参数敏感性分析，比较塔顶位移、绝对加速度与筋束应力增量的控制工况。在低预压短时纯风算例中考察沿高接缝接触变化，利用同期截面内力对比整塔与局部试件的接触面积、最大开口和压力分布，并分析局部模型传力条件。"
+          "text": "（3）采用30阶模态模型比较风、震及风震联合输入下的塔顶位移、绝对加速度和筋束应力增量，分析预应力、阻尼、起震时刻和模态截断的影响，为关键接缝分析提供整体响应与截面需求的计算基础。"
         },
         {
           "id": "ch1-integrated-20261206-047",
           "kind": "text",
-          "text": "（4）对归档随机风荷载开展塔底弯矩雨流计数与等效弯矩统计，说明代表风速箱的时间加权方法；建立面向焊接细节、钢绞线和混凝土的局部应力提取与疲劳评价方法。构件年损伤及疲劳寿命仍需完整局部应力历程和适用疲劳参数。"
+          "text": "（4）提取低预压整塔30道水平干接缝的接触面积时程，研究面积越限的沿高分布与时序，建立关键接缝的脱压筛选及直接接触响应评价框架；将同期截面内力传递至局部模型，分别量化接触面积与最大张开量误差，考察截断长度和传力条件，形成局部预测误差控制的验证方案。设计预压下风震张开及方法的独立工况验证尚待完成。"
         },
         {
           "id": "ch1-integrated-20261206-048",
@@ -803,13 +998,13 @@
         {
           "id": "ch1-integrated-20261206-049",
           "kind": "text",
-          "text": "本文首先进行塔架模型建立与静动力校核，继而构建风荷载及地震动输入。在给定荷载条件下分析整体响应和预应力配置敏感性，并利用已有短时原生算例开展干接缝局部响应对照。疲劳研究以归档风载循环统计为基础，进一步建立局部材料应力及年损伤评价方法。研究技术路线见图1-4。"
+          "text": "本文依次开展混合塔筒建模与校核、风荷载及地震动输入、整体动力响应分析、沿高接缝张开识别和局部模型预测精度研究。关键接缝筛选以同期截面需求与直接接触响应对照为基础，局部模型采用接触面积和最大张开量联合评价。研究技术路线见图1-4。"
         },
         {
           "id": "ch1-integrated-20261206-050",
           "kind": "figure",
           "text": "图1-4　本文研究技术路线",
-          "figure_asset": "./thesis-figures/CH1-hybrid-tower-research-roadmap.svg",
+          "figure_asset": "./thesis-figures/CH1-joint-opening-roadmap-v29.svg",
           "figure_caption_match": "图1-4　本文研究技术路线",
           "has_media": true
         }
@@ -4282,7 +4477,7 @@
           "id": "b0525",
           "kind": "text",
           "style": "Normal",
-          "text": "按塔顶最大合位移、塔底最大合弯矩、塔底合弯矩均方根及塔底双向等效弯矩分别比较历史工况。不同统计指标可由不同工况控制；该排序不用于排除第五章需要计算局部应力的工况。",
+          "text": "按塔顶最大合位移、塔底最大合弯矩、塔底合弯矩均方根及塔底双向等效弯矩分别比较历史OpenFAST工况。不同统计指标可由不同工况控制；该排序仅供历史整机响应比较，不能代替接缝张开工况筛选。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 668
@@ -4380,7 +4575,7 @@
           "id": "b0529",
           "kind": "text",
           "style": "Normal",
-          "text": "采用OpenFAST Toolbox按通道名读取36个归档.outb文件的100～700 s有效段，对两个塔底弯矩通道进行雨流计数，共得到48,070条循环记录、72个DEL及12个六种子分组。第5章采用同一数据源和计数口径。",
+          "text": "采用OpenFAST Toolbox按通道名读取36个归档.outb文件的100～700 s有效段，对两个塔底弯矩通道进行雨流计数，共得到48,070条循环记录、72个DEL及12个六种子分组。该统计仅作为历史载荷特征的补充，不作为接缝张开计算结果。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 672
@@ -4947,7 +5142,7 @@
           "id": "r50-eq-004",
           "kind": "text",
           "style": "正文",
-          "text": "风荷载有效时段从原始100 s起重新计时，以r=3(t/10)²−2(t/10)³在0～10 s内渐增，随后保持原始幅值。七组双水平地震幅值共217264个时刻，逐条核对时间轴与峰值，最大时间误差为2.84×10⁻¹⁴ s。联合诊断中原地震动时程平移30 s，事件前加速度为零，不重复调幅。上述启动过渡、地震发生时刻及分析增量属于研究性参数，并非规范规定的组合时序。采用名义RNA几何的风轮合力系，不等同于转动叶片分布气动力耦合；继承阻尼未校准。第四章报告已核实的降阶结果和有限的整塔对照；其余工况不能仅凭输入文件存在就认定求解完成。",
+          "text": "风荷载有效时段从原始100 s起重新计时，以r=3(t/10)²−2(t/10)³在0～10 s内渐增，随后保持原始幅值。七组双水平地震幅值共217264个时刻，逐条核对时间轴与峰值，最大时间误差为2.84×10⁻¹⁴ s。联合诊断中原地震动时程平移30 s，事件前加速度为零，不重复调幅。上述启动过渡、地震发生时刻及分析增量属于研究性参数，并非规范规定的组合时序。采用名义RNA几何的风轮合力系，不等同于转动叶片分布气动力耦合；继承阻尼未校准。第四章报告降阶结果，第五、六章报告有限的低预压整塔及局部对照；其余工况不能仅凭输入文件存在就认定求解完成。",
           "has_media": false,
           "has_math": false,
           "online_only": true
@@ -5010,13 +5205,13 @@
     },
     {
       "id": "04",
-      "title": "第四章 混合塔架风震动力响应与水平干接缝张开",
+      "title": "第四章 风震作用下混合塔筒动力响应",
       "blocks": [
         {
           "id": "b0647",
           "kind": "h1",
           "style": "论文章标题",
-          "text": "第四章 混合塔架风震动力响应与水平干接缝张开",
+          "text": "第四章 风震作用下混合塔筒动力响应",
           "has_media": false,
           "has_math": false,
           "word_body_index": 792,
@@ -5025,7 +5220,7 @@
         {
           "id": "deg26-9",
           "kind": "h2",
-          "text": "4.1 不同荷载工况下的塔架动力响应",
+          "text": "4.1 不同荷载工况下的塔筒动力响应",
           "style": "论文一级标题",
           "has_media": false,
           "has_math": false
@@ -5033,7 +5228,7 @@
         {
           "id": "deg26-10",
           "kind": "text",
-          "text": "Wang等[144]分别计算了强风与各级地震作用下混合塔架的塔顶位移和主要部位应力，并比较了提高预应力前后的响应；Meng等[147]对比了单独风荷载、单独地震和风震同时作用下的风机响应。本文采用30阶降阶模型计算纯风、纯震及风震联合工况，比较塔顶水平位移、绝对加速度和筋束拉应力增量。位移和加速度先按同一时刻的两个水平分量求合量，再在各工况规定的时段内取最大值；筋束应力增量在36个束位及相应时段内取最大值。第4.3节的接缝结果另取自低预压短时纯风整塔算例。",
+          "text": "Wang等[144]分别计算了强风与各级地震作用下混合塔架的塔顶位移和主要部位应力，并比较了提高预应力前后的响应；Meng等[147]对比了单独风荷载、单独地震和风震同时作用下的风机响应。本文采用30阶降阶模型计算纯风、纯震及风震联合工况，比较塔顶水平位移、绝对加速度和筋束拉应力增量。位移和加速度先按同一时刻的两个水平分量求合量，再在各工况规定的时段内取最大值；筋束应力增量在36个束位及相应时段内取最大值。第五章的接缝结果另取自低预压短时纯风整塔算例。",
           "style": "Normal",
           "has_media": false,
           "has_math": false
@@ -5867,19 +6062,128 @@
           "kind": "text"
         },
         {
-          "id": "b0757",
+          "id": "v25-ch4-summary-title",
           "kind": "h2",
-          "style": "论文一级标题",
-          "text": "4.3 水平干接缝张开与局部模型对比",
-          "has_media": false,
-          "has_math": false,
-          "word_body_index": 902
+          "text": "4.3 本章小结"
         },
         {
-          "id": "deg26-24",
+          "id": "v25-ch4-summary",
+          "kind": "text",
+          "text": "（1）在所计算的风震联合工况中，塔顶位移、塔顶绝对加速度和筋束拉应力增量的最大值并非都对应同一组地震动。各工况峰值取自相应评价时段，不直接用于定量判断叠加地震动引起的变化。\n（2）在所比较的模态阶数内，塔顶绝对加速度比塔顶位移对高阶模态更敏感。等有效预压力下筋束配置的响应排序随输入记录和计算参数改变，现有对照不构成工程配筋推荐。\n（3）固定模态子空间中的整体响应仅提供动力需求分析基础，不能直接给出非线性接缝开口。水平干接缝沿高接触响应及局部模型误差分别见第五、六章。"
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "第五章 水平接缝张开规律与关键接缝识别",
+      "blocks": [
+        {
+          "id": "v29-ch5-h1",
+          "kind": "h1",
+          "style": "论文章标题",
+          "text": "第五章 水平接缝张开规律与关键接缝识别",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "v29-ch5-51",
+          "kind": "h2",
+          "style": "论文一级标题",
+          "text": "5.1 接缝张开评价指标与脱压筛选条件",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "v29-ch5-511",
           "kind": "h3",
-          "text": "4.3.1 低预压纯风作用下的接缝脱开",
           "style": "论文二级标题",
+          "text": "5.1.1 接触面积与最大张开量",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "v29-ch5-p1",
+          "kind": "text",
+          "style": "Normal",
+          "text": "水平干接缝法向采用允许分离的接触关系，接缝张开表示相邻筒节接触面的相对法向间隙，不等同于混凝土材料裂缝或切向滑移。以风载步起点接触面积为参考，定义剩余接触面积比ηA；另以接缝各观测点非负法向间隙的最大值定义最大张开量。",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "ed10-eq-6-1",
+          "kind": "text",
+          "text": "（5-1）",
+          "style": "Normal",
+          "has_media": false,
+          "has_math": true,
+          "equation_label": "5-1",
+          "equation_latex": "\\eta_A(z,t)=100\\frac{A_{\\rm contact}(z,t)}{A_{\\rm contact}(z,0)}\\,\\%"
+        },
+        {
+          "id": "v29-ch5-eq2",
+          "kind": "text",
+          "style": "Normal",
+          "text": "（5-2）",
+          "has_media": false,
+          "has_math": true,
+          "equation_label": "5-2",
+          "equation_latex": "d_A(z,t)=100-\\eta_A(z,t),\\qquad w_{\\max}(z,t)=\\max_{i\\in\\Gamma_z}\\max(0,w_i(t))"
+        },
+        {
+          "id": "v29-ch5-p2",
+          "kind": "text",
+          "style": "Normal",
+          "text": "式中dA为初始接触面积损失率（%），Γz为高程z处接缝的统一观测位置集合，wi为对应法向间隙。面积越限采用首个满足阈值的保存帧，时刻受输出间隔影响；开口量比较需采用一致的空间取样与输出定义。",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "v29-ch5-512",
+          "kind": "h3",
+          "style": "论文二级标题",
+          "text": "5.1.2 环形截面弹性脱压判据",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "v29-ch5-p3",
+          "kind": "text",
+          "style": "Normal",
+          "text": "作为初始完全接触、截面线弹性条件下的筛选基准，取环形截面外半径Ro、内半径Ri，压缩合力N>0、合弯矩M。采用平截面假定，最小压应力及无量纲脱压指标为",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "v29-ch5-eq3",
+          "kind": "text",
+          "style": "Normal",
+          "text": "（5-3）",
+          "has_media": false,
+          "has_math": true,
+          "equation_label": "5-3",
+          "equation_latex": "A=\\pi(R_o^2-R_i^2),\\quad I=\\frac{\\pi}{4}(R_o^4-R_i^4),\\quad \\sigma_{\\min}=\\frac{N}{A}-\\frac{MR_o}{I},\\quad \\chi=\\frac{MAR_o}{NI}"
+        },
+        {
+          "id": "v29-ch5-p4",
+          "kind": "text",
+          "style": "Normal",
+          "text": "其中M为同期双向弯矩的合量。χ达到1表示理想弹性完整接触截面边缘压应力降至零；χ大于1表示完全接触假设下出现名义拉应力。该条件属于经典截面力学关系，不是新提出的接缝开口模型。N、M应为与接缝法向接触相对应的截面需求，并一致处理预应力及其他传力路径；N非正时不采用上述比值。接缝开口后的接触区域变化及非线性响应仍须直接计算。",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "v29-ch5-52",
+          "kind": "h2",
+          "style": "论文一级标题",
+          "text": "5.2 低预压整塔接缝张开与越限时序",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "v29-ch5-521",
+          "kind": "h3",
+          "style": "论文二级标题",
+          "text": "5.2.1 接触面积时程及控制接缝",
           "has_media": false,
           "has_math": false
         },
@@ -5894,7 +6198,7 @@
         {
           "id": "deg26-22",
           "kind": "figure",
-          "text": "图4-11　接缝面积损失的时序、沿高分布与局部试件对照",
+          "text": "图5-1　接缝面积损失的时序、沿高分布与局部试件对照",
           "style": "图题",
           "has_media": false,
           "has_math": false,
@@ -5904,7 +6208,7 @@
         {
           "id": "ed10-fig-6-2",
           "kind": "figure",
-          "text": "图4-12　低预压整塔风载步中四道接缝的接触面积时程",
+          "text": "图5-2　低预压整塔风载步中四道接缝的接触面积时程",
           "style": "Normal",
           "has_media": false,
           "has_math": false,
@@ -5912,19 +6216,9 @@
           "figure_caption_match": "图6-2　低预压整塔风载步中四道接缝的接触面积时程"
         },
         {
-          "id": "ed10-eq-6-1",
-          "kind": "text",
-          "text": "（4-4）",
-          "style": "Normal",
-          "has_media": false,
-          "has_math": true,
-          "equation_label": "4-4",
-          "equation_latex": "\\eta_A(z,t)=100\\frac{A_{\\rm contact}(z,t)}{A_{\\rm contact}(z,0)}\\,\\%"
-        },
-        {
           "id": "ed10-area",
           "kind": "text",
-          "text": "图4-12给出采用第一种接触冲击处理方法所得的低预压整塔接触面积时程，统计时段为3.5 s至末个保存帧4.960311 s。各接缝面积取自相应接触对的CAREA历程，并以风载步起点的接触面积归一化。表4-9依据同一计算结果统计各道接缝首次达到相应阈值的时刻。",
+          "text": "图5-2给出采用第一种接触冲击处理方法所得的低预压整塔接触面积时程，统计时段为3.5 s至末个保存帧4.960311 s。各接缝面积取自相应接触对的CAREA历程，并以风载步起点的接触面积归一化。表5-1依据同一计算结果统计各道接缝首次达到相应阈值的时刻。",
           "style": "Normal",
           "has_media": false,
           "has_math": false
@@ -5932,7 +6226,7 @@
         {
           "id": "caption-6-3",
           "kind": "caption",
-          "text": "表4-9　低预压整塔各接缝达到接触面积损失阈值的时刻"
+          "text": "表5-1　低预压整塔各接缝达到接触面积损失阈值的时刻"
         },
         {
           "id": "table-6-3",
@@ -5990,22 +6284,131 @@
           ]
         },
         {
+          "id": "v29-ch5-522",
+          "kind": "h3",
+          "style": "论文二级标题",
+          "text": "5.2.2 不同面积阈值下的沿高分布",
+          "has_media": false,
+          "has_math": false
+        },
+        {
           "id": "results-threshold",
           "kind": "text",
-          "text": "表4-9以首个达到阈值的保存帧计时。图4-13的每次阶梯上升表示又有接缝首次达到相应阈值。第一种处理方法在4.960311 s内达到30%和40%面积损失阈值的接缝分别有17道和10道；第二种处理方法截至同一时刻分别为17道和9道，统计至5.000 s时分别为19道和11道。两组结果的保存帧不完全同步，现有对照不能分离接触冲击处理方法与输出时间分辨率对统计结果的影响。第4.3.2节5.000 s的整塔与局部模型对照采用第二种处理方法所得的整塔结果。"
+          "text": "表5-1以首个达到阈值的保存帧计时。图5-3的每次阶梯上升表示又有接缝首次达到相应阈值。第一种处理方法在4.960311 s内达到30%和40%面积损失阈值的接缝分别有17道和10道；第二种处理方法截至同一时刻分别为17道和9道，统计至5.000 s时分别为19道和11道。两组结果的保存帧不完全同步，现有对照不能分离接触冲击处理方法与输出时间分辨率对统计结果的影响。第六章5.000 s的整塔与局部模型对照采用第二种处理方法所得的整塔结果。"
         },
         {
           "id": "v12-joint-counts",
           "kind": "figure",
-          "text": "图4-13　两种冲击事件算法下接缝累计首次越限数随时间的变化",
+          "text": "图5-3　两种冲击事件算法下接缝累计首次越限数随时间的变化",
           "figure_asset": "./thesis-figures/接缝累计首次越限数.png",
           "figure_caption_match": "图6-4　两种冲击事件算法下接缝累计首次越限数随时间的变化"
         },
         {
-          "id": "deg-evidence-8",
-          "kind": "h3",
-          "text": "4.3.2 整塔与局部模型的接缝响应对比",
-          "style": "论文二级标题",
+          "id": "v29-ch5-53",
+          "kind": "h2",
+          "style": "论文一级标题",
+          "text": "5.3 动力条件下关键接缝识别框架",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "v29-ch5-p5",
+          "kind": "text",
+          "style": "Normal",
+          "text": "以各道接缝的χ峰值和首次达到1的时刻作为初步筛选量，以直接接触面积损失和最大张开量作为校核量。对于面积阈值α或有工程依据的开口阈值β，分别记录每道接缝首次越限的时刻及全过程峰值，并保留未越限状态。最早越限位置、最大脱开面积位置与最大张开量位置应分别确定，不能预设为同一道接缝。",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "v29-ch5-eq4",
+          "kind": "text",
+          "style": "Normal",
+          "text": "（5-4）",
+          "has_media": false,
+          "has_math": true,
+          "equation_label": "5-4",
+          "equation_latex": "\\mathcal{J}_A(\\alpha)=\\{j:\\max_t d_{A,j}(t)\\ge\\alpha\\},\\qquad \\mathcal{J}_w(\\beta)=\\{j:\\max_t w_{\\max,j}(t)\\ge\\beta\\}"
+        },
+        {
+          "id": "v29-ch5-p6",
+          "kind": "text",
+          "style": "Normal",
+          "text": "对候选筛选集合S，分别统计其对直接接触计算所得集合JA、Jw的覆盖程度。当直接越限集合非空时，可按漏判数除以该集合大小计算漏判率；空集合单独报告。还应记录候选集合规模及计算成本，避免以全选所有接缝造成表面零漏判。筛选条件和阈值应利用独立风种子及地震动进行验证。目前仅有低预压短时纯风时程，尚不足以标定或验证修正筛选指标。",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "v29-ch5-54",
+          "kind": "h2",
+          "style": "论文一级标题",
+          "text": "5.4 设计预压下的计算条件与验证范围",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "deg26-23",
+          "kind": "text",
+          "text": "详细整塔的响应对照目前限于低预压短时纯风。设计预压详细整塔只完成部分预压平衡试算及输入核对，未得到重力平衡后的有效张力和完整风震接触时程。因此，不把前述30阶模型的动力响应或局部附加中心压力结果等同于设计预压整塔的非线性接缝结果。",
+          "style": "Normal",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "v13-equilibrium",
+          "kind": "paragraph",
+          "text": "设计预压详细整塔采用36束钢绞线，每束截面积1120 mm²，有效预压力设计值为39.7536 MN。该详细模型在预压平衡步的最后收敛步时间为0.394（目标步时间1.0）；末个已保存场帧位于0.388281。由该帧36束钢绞线的轴向应力和当前方向计算，竖向力合计39.1927 MN，较目标值低1.41%。该差值属于预压施加过程。重力步尚无场帧，故重力平衡后的有效张力及其对风震响应的影响均未取得。"
+        },
+        {
+          "id": "v29-ch5-p7",
+          "kind": "text",
+          "style": "Normal",
+          "text": "上述两种接触冲击处理结果使用同一风输入，不能作为独立随机样本。设计预压下的风、震与联合输入须在预应力和重力平衡状态得到确认后提取30道接缝同期响应。历史36组OpenFAST结果尚不具备一一对应的完整Abaqus外气动力时程，不能计入本章非线性接缝工况。",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "v29-ch5-55",
+          "kind": "h2",
+          "style": "论文一级标题",
+          "text": "5.5 本章小结",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "v29-ch5-summary",
+          "kind": "text",
+          "style": "Normal",
+          "text": "低预压短时纯风算例中，61.88 m处接缝达到1%面积损失阈值早于最低接缝；不同阈值下的最早越限位置并不完全相同。本文据此区分接触面积、最大张开量及越限时序，并建立以弹性脱压判据为基准、以直接接触计算为校核的关键接缝筛选框架。其在设计预压、多风种子和地震输入下的识别准确性尚待验证。",
+          "has_media": false,
+          "has_math": false
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "第六章 水平接缝局部模型预测误差与控制方法",
+      "blocks": [
+        {
+          "id": "v29-ch6-h1",
+          "kind": "h1",
+          "style": "论文章标题",
+          "text": "第六章 水平接缝局部模型预测误差与控制方法",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "v29-ch6-61",
+          "kind": "h2",
+          "style": "论文一级标题",
+          "text": "6.1 局部模型及同期截面内力传递",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "v29-ch6-p1",
+          "kind": "text",
+          "style": "Normal",
+          "text": "局部模型以代表性水平接缝为中心截取相邻筒节，并将整塔同期法向压力分布积分所得轴力和双向弯矩作为输入。整塔数值结果用于模型间对照，而非独立试验真值。比较采用相同高程、保存时刻和响应定义，重点分析端部截断及传力条件对开口量的影响。",
           "has_media": false,
           "has_math": false
         },
@@ -6020,7 +6423,7 @@
         {
           "id": "ed10-tab-6-1",
           "kind": "caption",
-          "text": "表4-10　风载步5 s时各接缝的剩余接触面积比",
+          "text": "表6-1　风载步5 s时各接缝的剩余接触面积比",
           "style": "Normal",
           "has_media": false,
           "has_math": false
@@ -6066,9 +6469,25 @@
           ]
         },
         {
+          "id": "v29-ch6-62",
+          "kind": "h2",
+          "style": "论文一级标题",
+          "text": "6.2 接触面积与张开量预测误差",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "v29-ch6-621",
+          "kind": "h3",
+          "style": "论文二级标题",
+          "text": "6.2.1 网格敏感性与双响应误差",
+          "has_media": false,
+          "has_math": false
+        },
+        {
           "id": "deg-evidence-10",
           "kind": "text",
-          "text": "各接缝的剩余接触面积以相应模型的初始接触面积为分母。表4-10中的整塔结果及局部模型所用的同期轴力和双向弯矩，均对应第二种接触冲击处理方法的5.000 s保存状态。局部模型的粗、细网格分别设置48和96个周向单元。在保持双向弯矩及其他条件不变的情况下，将重力平衡力6.36 MN与设计有效力39.75 MN之差作为附加中心压力，四个试件均恢复全面接触。该对照只表明局部模型对附加中心压力的响应，未重新求解整塔内力或刚度，不能用于估计设计预压下风震联合作用时的最小接触面积。",
+          "text": "各接缝的剩余接触面积以相应模型的初始接触面积为分母。表6-1中的整塔结果及局部模型所用的同期轴力和双向弯矩，均对应第二种接触冲击处理方法的5.000 s保存状态。局部模型的粗、细网格分别设置48和96个周向单元。在保持双向弯矩及其他条件不变的情况下，将重力平衡力6.36 MN与设计有效力39.75 MN之差作为附加中心压力，四个试件均恢复全面接触。该对照只表明局部模型对附加中心压力的响应，未重新求解整塔内力或刚度，不能用于估计设计预压下风震联合作用时的最小接触面积。",
           "style": "Normal",
           "has_media": false,
           "has_math": false
@@ -6076,7 +6495,7 @@
         {
           "id": "mesh-cap",
           "kind": "caption",
-          "text": "表4-11　周向网格划分对接缝局部响应的影响"
+          "text": "表6-2　周向网格划分对接缝局部响应的影响"
         },
         {
           "id": "mesh-tab",
@@ -6127,7 +6546,7 @@
         {
           "id": "v11-ring",
           "kind": "figure",
-          "text": "图4-14　61.88 m接缝中径处法向接触压力和开口的周向分布",
+          "text": "图6-1　61.88 m接缝中径处法向接触压力和开口的周向分布",
           "figure_asset": "./thesis-figures/图6-3 61.88 m接缝中径处法向接触压力和开口的周向分布.png",
           "figure_caption_match": "图6-3　61.88 m接缝中径处法向接触压力和开口的周向分布"
         },
@@ -6137,9 +6556,17 @@
           "text": "周向角以全局X正向为零，向Z正向递增。取上节段底面中径的48个节点，在同一风载步分别读取3.5、4.5及5.0 s的CPRESS和COPEN。三条曲线采用同一空间位置，便于辨认压力卸载与开口出现的区段。"
         },
         {
+          "id": "v29-ch6-622",
+          "kind": "h3",
+          "style": "论文二级标题",
+          "text": "6.2.2 截断长度对局部响应的影响",
+          "has_media": false,
+          "has_math": false
+        },
+        {
           "kind": "caption",
           "id": "v14-cap",
-          "text": "表4-12　局部模型长度对61.88 m处干接缝响应的影响"
+          "text": "表6-3　局部模型长度对61.88 m处干接缝响应的影响"
         },
         {
           "kind": "table",
@@ -6190,25 +6617,25 @@
         {
           "kind": "paragraph",
           "id": "v14-length",
-          "text": "保持同期轴力、双向弯矩、材料、接触关系及各向单元尺寸一致，将接缝至两端边界的距离依次取0.91、1.82和2.73 m，轴向单元层数分别为4、8和12。最大开口由0.475 mm依次增至0.942和1.375 mm，整塔对应值为0.852 mm。表4-12分别列示接触面积、开口和压力，以检验端部截断位置对不同观测量的影响。延长试件后开口继续增长。尽管中间长度的计算值接近整塔结果，单一工况下的接近不足以确定通用截断长度。试件保留平截面端部约束及弹性本构。"
+          "text": "保持同期轴力、双向弯矩、材料、接触关系及各向单元尺寸一致，将接缝至两端边界的距离依次取0.91、1.82和2.73 m，轴向单元层数分别为4、8和12。最大开口由0.475 mm依次增至0.942和1.375 mm，整塔对应值为0.852 mm。表6-3分别列示接触面积、开口和压力，以检验端部截断位置对不同观测量的影响。延长试件后开口继续增长。尽管中间长度的计算值接近整塔结果，单一工况下的接近不足以确定通用截断长度。试件保留平截面端部约束及弹性本构。"
         },
         {
           "kind": "figure",
           "id": "v16-comparison",
           "figure_asset": "./thesis-figures/整塔与截面试件同期比较.png",
           "figure_caption_match": "图6-5　两种截断长度下截面试件与整塔在同期截面需求下的响应比较",
-          "text": "图4-15　两种截断长度下截面试件与整塔在同期截面需求下的响应比较"
+          "text": "图6-2　两种截断长度下截面试件与整塔在同期截面需求下的响应比较"
         },
         {
           "kind": "text",
           "id": "v16-cross",
-          "text": "图4-15取3.64、58.24、61.88及109.20 m四道接缝，分别比较纯风步4.5与5.0 s的截面状态。每个试件施加从同期整塔法向压力分布积分所得的轴力和双向弯矩，四个高度、两个时刻等权。半段长度从0.91 m增至1.82 m后，剩余面积比例的平均绝对误差由2.12变为2.75个百分点，最大开口的平均绝对误差由0.154变为0.057 mm，峰值压力的平均绝对误差由0.39变为0.45 MPa。图中虚线表示试件与整塔预测相等。上述八组截面状态共享一条风时程；压力积分提供了试件输入，因此本比较评价由截面合力恢复局部响应的误差。"
+          "text": "图6-2取3.64、58.24、61.88及109.20 m四道接缝，分别比较纯风步4.5与5.0 s的截面状态。每个试件施加从同期整塔法向压力分布积分所得的轴力和双向弯矩，四个高度、两个时刻等权。半段长度从0.91 m增至1.82 m后，剩余面积比例的平均绝对误差由2.12变为2.75个百分点，最大开口的平均绝对误差由0.154变为0.057 mm，峰值压力的平均绝对误差由0.39变为0.45 MPa。图中虚线表示试件与整塔预测相等。上述八组截面状态共享一条风时程；压力积分提供了试件输入，因此本比较评价由截面合力恢复局部响应的误差。"
         },
         {
-          "id": "deg26-29",
-          "kind": "h3",
-          "text": "4.3.3 局部模型的内力传递条件",
-          "style": "论文二级标题",
+          "id": "v29-ch6-63",
+          "kind": "h2",
+          "style": "论文一级标题",
+          "text": "6.3 接缝张开预测误差的形成条件",
           "has_media": false,
           "has_math": false
         },
@@ -6223,11 +6650,11 @@
         {
           "id": "ed10-eq-6-2",
           "kind": "text",
-          "text": "（4-5）",
+          "text": "（6-1）",
           "style": "Normal",
           "has_media": false,
           "has_math": true,
-          "equation_label": "4-5",
+          "equation_label": "6-1",
           "equation_latex": "\\frac{e}{R_o}=\\frac{\\sqrt{M_x^2+M_z^2}}{N R_o},\\qquad N>0"
         },
         {
@@ -6239,281 +6666,156 @@
           "has_math": false
         },
         {
-          "id": "deg26-23",
-          "kind": "text",
-          "text": "详细整塔的响应对照目前限于低预压短时纯风。设计预压详细整塔只完成部分预压平衡试算及输入核对，未得到重力平衡后的有效张力和完整风震接触时程。因此，不把前述30阶模型的动力响应或局部附加中心压力结果等同于设计预压整塔的非线性接缝结果。",
-          "style": "Normal",
-          "has_media": false,
-          "has_math": false
-        },
-        {
-          "id": "v13-equilibrium",
-          "kind": "paragraph",
-          "text": "设计预压详细整塔采用36束钢绞线，每束截面积1120 mm²，有效预压力设计值为39.7536 MN。该详细模型在预压平衡步的最后收敛步时间为0.394（目标步时间1.0）；末个已保存场帧位于0.388281。由该帧36束钢绞线的轴向应力和当前方向计算，竖向力合计39.1927 MN，较目标值低1.41%。该差值属于预压施加过程。重力步尚无场帧，故重力平衡后的有效张力及其对风震响应的影响均未取得。"
-        },
-        {
-          "id": "v25-ch4-summary-title",
-          "kind": "h2",
-          "text": "4.4 本章小结"
-        },
-        {
-          "id": "v25-ch4-summary",
-          "kind": "text",
-          "text": "（1）在所计算的风震联合工况中，塔顶位移、塔顶绝对加速度和筋束拉应力增量的最大值并非都对应同一组地震动。不同工况的峰值取自不同统计时段，不据此定量判断叠加地震动所引起的变化。\n（2）在所比较的模态阶数内，塔顶绝对加速度比塔顶位移对高阶模态更敏感。等有效预压力下，不同筋束配置的加速度排序受地震动输入时刻影响，现有对照不能据以推荐工程配筋。\n（3）在低预压短时纯风算例中，局部模型与整塔的剩余接触面积可较为接近，但最大开口仍有明显差异。上述对照既不足以确定通用的局部模型截取长度，也未验证设计预压下风震联合作用时的接缝响应。"
-        }
-      ]
-    },
-    {
-      "id": "05",
-      "title": "第五章 风荷载循环统计与构件疲劳评价方法",
-      "blocks": [
-        {
-          "id": "v25-layout-fatigue-heading",
-          "kind": "h1",
-          "style": "论文章标题",
-          "text": "第五章 风荷载循环统计与构件疲劳评价方法",
-          "has_media": false,
-          "has_math": false,
-          "online_revision": true
-        },
-        {
-          "id": "ch4-fat-28",
-          "kind": "h2",
-          "text": "5.1 塔底弯矩的循环计数与等效弯矩",
-          "has_media": false,
-          "has_math": false,
-          "style": "论文一级标题"
-        },
-        {
-          "id": "v26-ch5-511",
-          "kind": "h3",
-          "text": "5.1.1 塔底弯矩时程与雨流计数",
-          "style": "论文二级标题",
-          "has_media": false,
-          "has_math": false
-        },
-        {
-          "id": "ch4-fat-29",
-          "kind": "text",
-          "text": "采用36组归档的OpenFAST整机随机风计算结果，对100～700 s时段内的塔底双向弯矩分别进行雨流计数。各样本有效时长均为600 s。TwrBsMxt和TwrBsMyt分别为OpenFAST输出坐标系下的两项塔底弯矩，单位为kN·m。该统计用于比较各归档工况的整体载荷循环特征，不用于求取构件应力或筛减疲劳评价工况。",
-          "has_media": false,
-          "has_math": false,
-          "style": "Normal"
-        },
-        {
-          "id": "ch4-fat-30",
-          "kind": "text",
-          "text": "对载荷转折点采用雨流计数，分别记录循环范围ΔMᵢ和计数nᵢ，完整循环取1，残余半循环取0.5。以Σnᵢ(ΔMᵢ)ᵐ＝Nₑq(MDEL)ᵐ定义等效弯矩。取比较指数m＝4、参考循环数Nₑq＝100 000，共得到48 070行循环记录和72个分量等效值。该指数用于比较载荷谱；材料寿命计算另按构造细节选取疲劳曲线。",
-          "has_media": false,
-          "has_math": false,
-          "style": "Normal"
-        },
-        {
-          "id": "v26-ch5-512",
-          "kind": "h3",
-          "text": "5.1.2 等效弯矩及循环幅值贡献",
-          "style": "论文二级标题",
-          "has_media": false,
-          "has_math": false
-        },
-        {
-          "id": "ch4-fat-31",
-          "kind": "figure",
-          "text": "图5-1　36组随机风记录的塔底双向等效弯矩（各分量独立排序）",
-          "has_media": false,
-          "has_math": false,
-          "style": "图题",
-          "figure_asset": "./thesis-figures/图4-7 随机风塔底双向等效弯矩.png",
-          "figure_caption_match": "图4-7　36组随机风记录的塔底双向等效弯矩（各分量独立排序）"
-        },
-        {
-          "id": "ch4-fat-32",
-          "kind": "text",
-          "text": "图5-1中，最大等效弯矩出现在11.4 m/s极端湍流第4号种子的TwrBsMyt分量，为26.802 MN·m。横轴为各分量的降序名次，同一横坐标可对应不同工况。该值反映塔底整体弯矩循环水平；焊趾、钢绞线和受压混凝土各有不同的局部应力历程。",
-          "has_media": false,
-          "has_math": false,
-          "style": "Normal"
-        },
-        {
-          "id": "fat24-range",
-          "kind": "text",
-          "text": "以50 MN·m为组距，逐循环统计次数及其对Σnᵢ(ΔMᵢ)⁴的贡献。图5-2中，350～400 MN·m组占总循环数的0.15%，贡献加权总量的30.31%。组内直接累加原始循环范围的四次方，保留剩余半循环的权重。该分布描述载荷谱，材料损伤还取决于局部应力与材料疲劳曲线。",
-          "style": "Normal"
-        },
-        {
-          "id": "fat24-fig",
-          "kind": "figure",
-          "text": "图5-2　控制记录塔底弯矩循环范围与等效载荷贡献（11.4 m/s，ETM，第4号种子，塔底y向弯矩）",
-          "figure_asset": "./thesis-figures/图4-8 塔底弯矩循环谱.png",
-          "figure_caption_match": "图4-8　控制记录塔底弯矩循环范围与等效载荷贡献（11.4 m/s，ETM，第4号种子，塔底y向弯矩）",
-          "style": "图题"
-        },
-        {
-          "id": "ch4-fat-33",
-          "kind": "h2",
-          "text": "5.2 基于局部应力历程的构件疲劳评价方法",
-          "has_media": false,
-          "has_math": false,
-          "style": "论文一级标题"
-        },
-        {
-          "id": "v26-ch5-521",
-          "kind": "h3",
-          "text": "5.2.1 有限元材料点应力历程提取方法",
-          "style": "论文二级标题",
-          "has_media": false,
-          "has_math": false
-        },
-        {
-          "id": "v25-fatigue-odb-fesafe-workflow",
-          "kind": "text",
-          "text": "构件疲劳评价以纳入评价的各运行工况所对应的Abaqus整塔输出数据库（ODB）为输入。首先应逐工况核对求解完成状态、有效时段、应力输出时间间隔及关键位置的应力分量。对适用fe-safe的构造细节，按分析步和时间顺序读取所需应力数据，定义载荷序列，并选取与应力定义相配套的疲劳模型和材料参数；其余材料采用与受力状态相符的独立疲劳模型。在代表性工况中核对材料点编号、应力时序、循环统计和损伤输出后，再对其余评价工况逐一计算，按第5.3节汇总。焊接细节、预应力钢绞线与混凝土不共用同一应力定义或疲劳曲线。"
-        },
-        {
-          "id": "v26-ch5-522",
-          "kind": "h3",
-          "text": "5.2.2 焊接细节、钢绞线与混凝土疲劳评价参数",
-          "style": "论文二级标题",
-          "has_media": false,
-          "has_math": false
-        },
-        {
-          "id": "ch4-fat-34",
-          "kind": "text",
-          "text": "钢塔环焊缝与法兰邻近焊趾按截面方位固定测线。名义应力法以截面膜应力和弯曲应力确定应力范围；选用热点应力曲线时，应根据相应外推规则定义表面取点并检验网格收敛。两种方法分别使用与其应力定义配套的焊接细节曲线。Zhao等[142]以实测应变重构焊接细节热点应力，再由小时损伤和风况分布评价长期损伤。",
-          "has_media": false,
-          "has_math": false,
-          "style": "Normal"
-        },
-        {
-          "id": "ch4-fat-35",
-          "kind": "text",
-          "text": "钢绞线沿单束路径提取轴向应力，保留张拉和重力平衡后的初始应力；分别统计应力范围和上、下限。混凝土以固定截面、方位及积分点提取压应力历程，按所选混凝土疲劳模型使用循环上下限与疲劳参考强度。接缝接触压力和开口用于定位压区迁移，疲劳计算使用同一材料点的完整历程；逐帧选取全截面最大值会把不同材料点拼成一条虚构历程。",
-          "has_media": false,
-          "has_math": false,
-          "style": "Normal"
-        },
-        {
-          "id": "ch4-fat-36",
-          "kind": "h2",
-          "text": "5.3 年疲劳损伤累积方法与风况覆盖",
-          "has_media": false,
-          "has_math": false,
-          "style": "论文一级标题"
-        },
-        {
-          "id": "v26-ch5-531",
-          "kind": "h3",
-          "text": "5.3.1 分工况疲劳损伤累积与年化方法",
-          "style": "论文二级标题",
-          "has_media": false,
-          "has_math": false
-        },
-        {
-          "id": "ch4-fat-37",
-          "kind": "text",
-          "text": "设风况分箱b包含相同风速区间、风向扇区和运行状态，pᵦ为其全年时间占比。对箱内随机种子s，按各循环的应力状态由相应材料曲线求得允许循环数Nᵢ，单段损伤为Dᵦₛ＝Σᵢnᵢ/Nᵢ。以有效记录长度Tᵦₛ（h）归一化，年损伤为Dₐ＝8760Σᵦpᵦ·meanₛ(Dᵦₛ/Tᵦₛ)。在荷载统计平稳、线性累积及临界损伤取1的条件下，寿命为1/Dₐ年。按风况分箱列出占比、种子数、损伤率与年损伤贡献，即可追溯控制寿命的风况和位置。",
-          "has_media": false,
-          "has_math": false,
-          "style": "Normal"
-        },
-        {
-          "id": "ch4-fat-38",
-          "kind": "text",
-          "text": "正常运行、停机和启停分别按年运行时间或年事件次数加权。极端湍流样本用于辨识大幅循环，直接赋予其正常运行风频会改变年损伤。地震工况用于评价瞬态动力需求；若计入寿命期地震损伤，须另给地震事件率、条件损伤及震后状态。Qu等[143]按风速分别列出单根预应力筋及混凝土观察区的年损伤，说明两类材料应分别汇总。",
-          "has_media": false,
-          "has_math": false,
-          "style": "Normal"
-        },
-        {
-          "id": "v26-ch5-532",
-          "kind": "h3",
-          "text": "5.3.2 风速区间样本覆盖与载荷加权",
-          "style": "论文二级标题",
-          "has_media": false,
-          "has_math": false
-        },
-        {
-          "id": "fat25-bin-0",
+          "id": "v29-ch6-p2",
           "kind": "text",
           "style": "Normal",
-          "text": "2005—2025年ERA5衍生轮毂高度风速频数表共含184,080个小时。已有正常湍流记录覆盖9～10、11～12和19～20 m/s三个风速箱，每箱含6个随机种子，单条有效时长600 s。三个箱合计折合340.92 h/年，占全年3.89%。表5-1按各箱年小时数等权分配给箱内种子，逐循环累加塔底y向弯矩范围的四次方。",
-          "has_math": false,
-          "has_media": false
+          "text": "接触面积主要描述法向压区的空间范围，最大张开量还取决于相邻筒节变形与端部约束。在现有局部试件中，端部平截面约束及轴向截断长度改变了开口预测，而面积比的变化相对较小。该结果与两类观测量的物理含义相符，但尚不能单独分离端部约束、弹性变形及预应力传力的贡献；需通过独立控制变量的对照进一步解释。",
+          "has_media": false,
+          "has_math": false
         },
         {
-          "id": "fat25-bin-1",
+          "id": "v29-ch6-64",
+          "kind": "h2",
+          "style": "论文一级标题",
+          "text": "6.4 局部模型张开量误差控制框架",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "v29-ch6-641",
+          "kind": "h3",
+          "style": "论文二级标题",
+          "text": "6.4.1 双指标误差定义与现有算例评价",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "v29-ch6-p3",
+          "kind": "text",
+          "style": "Normal",
+          "text": "设整塔剩余接触面积比和最大张开量分别为ηA,G及wG，局部模型结果为ηA,L及wL。接触面积采用百分点差，开口采用绝对误差及在参照值非零时的相对误差。",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "v29-ch6-eq2",
+          "kind": "text",
+          "style": "Normal",
+          "text": "（6-2）",
+          "has_media": false,
+          "has_math": true,
+          "equation_label": "6-2",
+          "equation_latex": "\\Delta_A=\\eta_{A,L}-\\eta_{A,G},\\qquad \\Delta_w=w_L-w_G,\\qquad \\delta_w=100\\frac{w_L-w_G}{w_G}\\quad(w_G>0)"
+        },
+        {
+          "id": "v29-ch6-p4",
+          "kind": "text",
+          "style": "Normal",
+          "text": "近零张开时相对误差易被放大，应优先采用绝对误差，并根据接触数值容差、测量分辨率和工程评价目标确定容许值。表6-4由表6-3的已有61.88 m接缝5 s数值结果直接计算，未新增有限元求解。",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "v29-ch6-tabcap",
           "kind": "caption",
-          "style": "Normal",
-          "text": "表5-1　三个风速区间的年等效时数及弯矩循环贡献",
-          "has_math": false,
-          "has_media": false
+          "style": "图题",
+          "text": "表6-4　61.88 m接缝局部模型相对整塔的预测误差",
+          "has_media": false,
+          "has_math": false
         },
         {
-          "id": "fat25-bin-2",
+          "id": "v29-ch6-table",
           "kind": "table",
           "style": "Normal",
           "text": "",
-          "has_math": false,
           "has_media": false,
+          "has_math": false,
           "rows": [
             [
-              "风速区间 / (m·s⁻¹)",
-              "年等效小时 / h",
-              "塔底y向弯矩四次方和占比 / %"
+              "半段长度/m",
+              "面积比差/百分点",
+              "张开量差/mm",
+              "张开量相对误差/%"
             ],
             [
-              "9～10",
-              "272.965",
-              "59.138"
+              "0.91",
+              "-0.55",
+              "-0.377",
+              "-44.25"
             ],
             [
-              "11～12",
-              "67.860",
-              "40.787"
+              "1.82",
+              "-1.56",
+              "0.090",
+              "10.56"
             ],
             [
-              "19～20",
-              "0.095",
-              "0.075"
+              "2.73",
+              "-3.11",
+              "0.523",
+              "61.38"
             ]
           ]
         },
         {
-          "id": "fat25-bin-3",
+          "id": "v29-ch6-p5",
           "kind": "text",
           "style": "Normal",
-          "text": "在已覆盖的三个风速箱内，9～10 m/s箱占三箱总年时数的80.07%，占弯矩范围加权四次方和的59.14%。两项比例的分母分别为三个风速箱的总年时数和加权四次方和，均不代表全年。该算例仅用于说明有限风速分箱的载荷统计与加权方式，未计入机组实际可利用率及风向条件，也未计算构件疲劳损伤。",
-          "has_math": false,
-          "has_media": false
-        },
-        {
-          "id": "ch4-fat-39",
-          "kind": "h2",
-          "text": "5.4 本章小结",
+          "text": "三种长度中，0.91 m模型的面积误差最小，而1.82 m模型的开口绝对误差最小。四道接缝两个时刻的对照也表明，面积与开口的平均误差随截断长度改变呈不同趋势。两种指标对模型选择的约束不能相互替代。",
           "has_media": false,
-          "has_math": false,
-          "style": "论文一级标题"
+          "has_math": false
         },
         {
-          "id": "ch4-fat-40",
+          "id": "v29-ch6-642",
+          "kind": "h3",
+          "style": "论文二级标题",
+          "text": "6.4.2 模型选取及独立工况验证",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "v29-ch6-p6",
           "kind": "text",
-          "text": "本章完成了36组归档随机风记录的塔底弯矩雨流计数和等效弯矩统计，并以三个风速箱说明载荷谱的年时数加权方法。归档样本的最大等效弯矩为26.802 MN·m，仅表征整体弯矩的循环载荷水平。构件年损伤应由各评价工况下固定材料点的局部应力历程及适用的疲劳模型确定，再按相应风况权重汇总。本章尚未报告经核验的构件年损伤或疲劳寿命结果；表5-1的结果不用于推算全年构件寿命。",
+          "style": "Normal",
+          "text": "局部模型选取应依次检验截面合力的可传递性、网格敏感性、截断长度及端部边界，并比较接触面积和张开量两类误差。可将同时满足预先确定的面积误差和开口绝对误差限值作为候选模型的必要条件，在其中比较计算成本；若无候选满足要求，则需调整传力边界或扩大局部区域。容许误差不能依据同一校准样本的最优结果事后确定。",
           "has_media": false,
-          "has_math": false,
-          "style": "Normal"
+          "has_math": false
+        },
+        {
+          "id": "v29-ch6-p7",
+          "kind": "text",
+          "style": "Normal",
+          "text": "验证工况应区别于用于模型参数选择的工况，覆盖不同接缝高度、预压水平、接触状态、风种子和地震记录。对于整塔与局部模型的边界传递，应核对法向压力、预应力筋及其他传力路径的合力一致性，并比较力边界与相容位移边界的影响。当前数据仅支持低预压短时纯风下的双指标误差对照，尚不能确定通用容许误差、最优截断长度或跨工况误差控制效果。",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "v29-ch6-65",
+          "kind": "h2",
+          "style": "论文一级标题",
+          "text": "6.5 本章小结",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "v29-ch6-summary",
+          "kind": "text",
+          "style": "Normal",
+          "text": "低预压短时纯风算例显示，局部模型接触面积与整塔接近时，最大张开量仍可能出现明显偏差；改变截断长度对两个指标的影响并不一致。本文建立双指标误差定义和局部模型选取的验证框架，并以现有算例量化误差差异。形成具有明确适用范围的误差控制方法仍需独立工况验证。",
+          "has_media": false,
+          "has_math": false
         }
       ]
     },
     {
-      "id": "06",
-      "title": "第六章 结论与展望",
+      "id": "07",
+      "title": "第七章 结论与展望",
       "blocks": [
         {
           "id": "b0792",
           "kind": "h1",
           "style": "论文章标题",
-          "text": "第六章 结论与展望",
+          "text": "第七章 结论与展望",
           "has_media": false,
           "has_math": false,
           "word_body_index": 937
@@ -6522,7 +6824,7 @@
           "id": "b0793",
           "kind": "text",
           "style": "Normal",
-          "text": "本章分别讨论固定模态基下的风震响应、低预压整塔的接缝接触历程，以及给定截面内力时局部试件的计算误差。",
+          "text": "本章总结混合塔筒风震整体响应、水平接缝面积越限时序及整塔—局部模型张开预测误差的现有研究结果。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 938
@@ -6531,7 +6833,7 @@
           "id": "b0794",
           "kind": "h2",
           "style": "论文一级标题",
-          "text": "6.1 主要结论",
+          "text": "7.1 主要结论",
           "has_media": false,
           "has_math": false,
           "word_body_index": 939
@@ -6557,7 +6859,7 @@
           "id": "b0796",
           "kind": "h2",
           "style": "论文一级标题",
-          "text": "6.2 主要研究贡献",
+          "text": "7.2 主要研究贡献",
           "has_media": false,
           "has_math": false,
           "word_body_index": 941
@@ -6566,7 +6868,7 @@
           "id": "b0797",
           "kind": "text",
           "style": "Normal",
-          "text": "（1）在保持总有效预压力的参数对照中，量化了评价目标和输入记录对筋束候选排序的影响。候选不属于原型复现，也未经完整非线性平衡及构造验证，不能作为设计推荐。八、九、十股配置中，八股用钢量最少。七条基准记录在0.5%、1%和2%阻尼下均以十股的塔顶加速度包络最低，以九股相对于同期最优方案的最大损失最低。更换四条台站记录后，在2%阻尼下，绝对峰值最优配置转为八股；四站包络的最大相对损失仍以九股最低，但其中三个台站单独验算时以十股最低。该差异说明本文样本的包络排序不能直接代替单条记录的排序（图4-9、表4-7和表4-8）。四条地震记录的水平合成峰值统一至0.2459 m/s²后，控制绝对峰值的最优配置由八股转为十股，最大相对损失仍以九股最低（图4-10）。",
+          "text": "（1）在低预压短时纯风整塔算例中，依据统一接触面积损失阈值比较30道接缝的越限时序。61.88 m接缝较最低接缝提前达到1%阈值，说明仅以最低接缝监测该工况可能遗漏中部较早的接触变化。此结果为进一步检验动力条件下关键接缝筛选方法提供数值依据，尚不构成经过多工况验证的识别方法。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 942
@@ -6574,7 +6876,7 @@
         {
           "id": "ed10-claim3",
           "kind": "text",
-          "text": "（2）量化了截面合力传递至干接缝试件时，端部截断对局部预测的影响。固定61.88 m缝在5.0 s的轴力和双向弯矩，半段长度由0.91 m增至2.73 m，剩余接触面积由50.00%变为47.44%，最大开口由0.475 mm增至1.375 mm，分别低于和高于整塔值0.852 mm。四道缝、两个时刻的同期对照见图4-15。该结果说明仅以接触面积的吻合度选择局部模型长度，可能掩盖最大开口的预测误差。截面压力合力的位置条件用于筛除不容许的内力分配。该结论限于本文低预压短时纯风算例及所设局部边界，不构成通用截断长度或验算方法。",
+          "text": "（2）在同期截面轴力和双向弯矩条件下，量化了局部模型接触面积与最大张开量预测误差的差异。61.88 m接缝处，0.91 m半长局部模型面积比仅低0.55个百分点，但最大开口低估44.25%；四道接缝两个时刻的比较亦表明，扩大截断长度并不同时降低两类误差。该发现限于现有低预压短时纯风算例及局部边界条件，为建立双指标误差控制方法提供依据。",
           "style": "Normal",
           "has_media": false,
           "has_math": false
@@ -6583,7 +6885,7 @@
           "id": "b0798",
           "kind": "h2",
           "style": "论文一级标题",
-          "text": "6.3 研究不足与展望",
+          "text": "7.3 研究不足与展望",
           "has_media": false,
           "has_math": false,
           "word_body_index": 943
@@ -6592,7 +6894,7 @@
           "id": "b0799",
           "kind": "text",
           "style": "Normal",
-          "text": "设计预压模型在联合输入下的完整非线性响应尚待验证。钢绞线更新采用原有模态子空间，未同步更新混凝土构形与接触刚度；两条风时程、七组地震和阻尼假设限定了结果的外推范围。独立风种子及地震、设计预压平衡后的模态和接缝时程，是验证控制输入和中部脱开规律的必要对照。局部试件在同一条纯风时程上的截面对照用于识别传递误差。设计预压改变后的接缝开口及控制记录须由更新后整塔的同期结果确定。第五章已完成归档载荷雨流复算及三个风速箱的有限加权（占全年3.89%）；材料疲劳尚需输出固定材料点的应力时程，匹配疲劳曲线，覆盖有效运行状态后计算年损伤。",
+          "text": "设计预压整塔在风、震及联合输入下的完整非线性接缝响应尚待取得。后续需以独立风种子及地震记录检验弹性脱压筛选对沿高关键接缝的识别能力，并明确误差容许值、截断长度、边界与传力条件对张开预测的影响。当前双指标误差框架及关键接缝筛选框架尚未完成独立验证，不能作为通用计算方法。历史36组OpenFAST结果保留用于整机响应统计，其对应的完整Abaqus外气动力输入尚未完成；不得据历史整机工况数量推断接缝研究的统计覆盖范围。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 944
@@ -7955,22 +8257,54 @@
           "kind": "text",
           "style": "参考文献",
           "text": "[156] KENNA A. The Response and Optimisation of Hybrid Wind Turbine Towers[D]. Dublin: Trinity College Dublin, 2019."
+        },
+        {
+          "id": "v29-ref157",
+          "kind": "text",
+          "style": "Normal",
+          "text": "[157] HUANG X G, LI B K, ZHOU X H, et al. Computational Study of Steel–Concrete Hybrid Wind Turbine Tower Seismic Performance[J]. Journal of Earthquake Engineering, 2023, 27(10):2796–2817. DOI:10.1080/13632469.2022.2121789.",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "v29-ref158",
+          "kind": "text",
+          "style": "Normal",
+          "text": "[158] 丁力, 刘哲锋, 雷华山, 王玉奎. 基于Pushover方法的风电混合塔筒失效过程分析[J]. 水力发电, 2026, 52(9):91–98.",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "v29-ref159",
+          "kind": "text",
+          "style": "Normal",
+          "text": "[159] 孟亮, 彭文兵, 王子为, 马洪伟, 楚晨晖. 风电混塔筒节脱开面积和接触应力算法探讨[J]. 太阳能学报, 2026, 47(11):387–395. DOI:10.19912/j.0254-0096.tynxb.2025-1007.",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "v29-ref160",
+          "kind": "text",
+          "style": "Normal",
+          "text": "[160] PENG W, WANG Z, LI Z. Calculation Method for the Detachment Range and Contact Stress of Horizontal Joints of Precast Concrete Wind Turbine Tower[J]. The Structural Design of Tall and Special Buildings, 2026, 35(8):e70169. DOI:10.1002/tal.70169.",
+          "has_media": false,
+          "has_math": false
         }
       ]
     }
   ],
   "online_revision": {
-    "version": "V28",
+    "version": "V29",
     "title_revision": {
       "date": "2026-12-07",
-      "previous_title": "钢—混凝土混合式风力机塔架风震响应及水平接缝张开特性研究",
-      "title": "风震作用下钢—混凝土混合式风力机塔架水平接缝张开特性研究",
+      "previous_title": "风震作用下钢—混凝土混合式风力机塔架水平接缝张开特性研究",
+      "title": "风震作用下钢—混凝土混合式风力机塔筒水平接缝张开特性研究",
       "english_title": "Horizontal Joint Opening Characteristics of Steel–Concrete Hybrid Wind Turbine Towers under Wind and Seismic Loads",
-      "scope": "按用户确认，仅修订在线论文封面题名及版本标记；以风和地震为作用条件、水平接缝张开为研究目标，不单列动力响应或混凝土材料开裂；保留原摘要、章节、数据、图表及历史下载。设计预应力下完整接缝动力分析仍待验证。",
+      "scope": "统一封面题名为塔筒；重写摘要、绪论及结论，接缝研究独立两章",
       "literature_record": "research/wind-tower/manuscript-history/2026-12-07-title-and-horizontal-joint-literature/README.md",
       "previous_commit": "eb7a3df1a7bcd66aca6b3c2aeaac55d1954e8c8a"
     },
-    "date": "2026-12-03",
+    "date": "2026-12-07",
     "scope": "23 deterministic reduced-order cases; detailed design-prestress full time histories pending",
     "source_gate": "74fb3aee9dfef058b972a3f0e03aa571319c2fe2",
     "source_inp": "cdb719b95b8ce4301011489b4ab8ffc9e73c18bf",
@@ -8008,8 +8342,8 @@
     "r55_receipt": "./inp-archive/R55_FULL_WIND_EQ_DIAGNOSTIC/receipt.json",
     "r55_gallery": "./inp-archive/R55_FULL_WIND_EQ_DIAGNOSTIC/index.html",
     "r56_eq_source": "./inp-archive/R56_SEVEN_EQ_DELIVERY/source_audit.json",
-    "layout_revision": "six-chapter-2026-12-05",
-    "content_revision": "V25-six-chapter-evidence-2026-12-05",
+    "layout_revision": "seven-chapter-joint-opening-2026-12-07",
+    "content_revision": "V29-joint-opening-evidence-reorganization",
     "evidence_revision_note": "统一第3、5章36组归档载荷复算口径；限定降阶筋束敏感性、短时接缝算例与疲劳成果的适用范围。原图、工况数据及六章顺序保留。",
     "chapter_flow_revision": {
       "date": "2026-12-05",
@@ -8118,6 +8452,23 @@
         "r50-eq-002",
         "deg26-4",
         "v8r5-summary-1"
+      ]
+    },
+    "joint_restructure": {
+      "base_commit": "ce47ee60a5d2525c54330a75bdf17ed99735601a",
+      "prior_version": "V28",
+      "fatigue_archive": "research/wind-tower/manuscript-history/2026-12-07-v29-joint-restructure/V28-fatigue-chapter.json",
+      "research_targets": [
+        "双响应预测误差差异",
+        "动力关键接缝识别",
+        "局部张开预测误差控制"
+      ],
+      "status": "第一项已有初步结果；第二、三项为待验证框架；无新增有限元计算结果",
+      "reference_additions": [
+        157,
+        158,
+        159,
+        160
       ]
     }
   }
