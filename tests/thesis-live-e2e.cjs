@@ -1,127 +1,107 @@
 const { chromium } = require('playwright');
 const fs = require('node:fs');
 const assert = require('node:assert/strict');
+const path = require('node:path');
 const SITE = 'https://g2066203208-beep.github.io/voxel-frontier/thesis-studio/manuscript-workbench.html';
-const delay = n => new Promise(resolve => setTimeout(resolve, n));
-(async () => {
-  const browser = await chromium.launch({headless:true});
-  const context = await browser.newContext({acceptDownloads:true});
-  const page = await context.newPage();
-  const errors = [];
-  page.on('pageerror', e => errors.push(e.message));
-  const checks = {};
-  let original = null, touched = false;
-  try {
-    let online = false;
-    for (let k=0; k<25; k++) {
-      try {
-        const r=await page.goto(SITE+'?verify='+Date.now(),{waitUntil:'domcontentloaded',timeout:20000});
-        if(r?.status() === 200) {
-          await page.locator('#chapter-list button').first().waitFor({timeout:6000});
-          online=true;break;
-        }
-        console.log('Deployment not yet available:',r?.status());
-      } catch(e) { if(!/Timeout|net::|page.goto|Navigation|Target closed|ERR_/i.test(e.message))throw e; console.log('Retry:',e.message.slice(0,150)); }
-      await delay(12000);
+const source = JSON.parse(fs.readFileSync(path.join(__dirname,'../public/thesis-studio/editor-data/manuscript-v8-bem.json'),'utf8'));
+const version = source.online_revision?.version || '当前文稿';
+const allBlocks = source.chapters.flatMap(c=>c.blocks);
+const titleBlock = allBlocks.find(b=>b.id==='b0002');
+const delay = n => new Promise(resolve=>setTimeout(resolve,n));
+const count = (s,re)=>(s.match(re)||[]).length;
+(async()=>{
+ const browser=await chromium.launch({headless:true});
+ const context=await browser.newContext({acceptDownloads:true,viewport:{width:1600,height:1000}});
+ const page=await context.newPage();
+ const errors=[]; page.on('pageerror',e=>errors.push(e.message));
+ const checks={}; let original=null,marker=null;
+ try {
+  let online=false;
+  for(let k=0;k<30;k++){
+   try{
+    const response=await page.goto(SITE+'?verify='+Date.now()+'#front',{waitUntil:'domcontentloaded',timeout:20000});
+    if(response?.status()===200){
+     await page.locator('#chapter-list button[data-chapter="front"]').waitFor({timeout:8000});
+     const meta=await page.locator('#source-status').innerText();
+     const frame=page.locator('#pdf-frame');
+     const loaded=(await frame.getAttribute('srcdoc')||'').includes('class="cover"');
+     if(meta.includes(version)&&meta.includes(source.source.sha256.slice(0,16))&&loaded&&await page.locator('#chapter-list button').count()===source.chapters.length){
+      online=true;break;
+     }
+     console.log('Waiting for expected version and current preview',meta.slice(0,160),loaded);
     }
-    assert.ok(online,'Production GitHub Pages editor did not load');
-    checks.public_site_load = true;
-    assert.equal(await page.locator('#chapter-list button').count(),8);
-    checks.front_and_seven_chapters = true;
-    let sourceMeta=await page.locator('#source-status').innerText();
-    for(let n=0;n<20 && !sourceMeta.includes('e6520c3d6ca09d38');n++){
-      await delay(10000);
-      await page.reload({waitUntil:'domcontentloaded'});
-      await page.locator('#source-status').waitFor({timeout:20000});
-      sourceMeta=await page.locator('#source-status').innerText();
-    }
-    assert.ok(sourceMeta.includes('e6520c3d6ca09d38'),'Editor did not load chapter-two four-image V6 source: '+sourceMeta);
-    checks.correct_chapter_two_v6_source = true;
-    await page.locator('#chapter-list button[data-chapter="02"]').click();
-    await page.getByText('表2-2  混凝土塔段几何及纵筋分布参数', {exact:false}).waitFor({timeout:10000});
-    const ch2Text=await page.locator('#document-body').innerText();
-    for(const term of ['表2-2','表2-3','C01','C31','S04','BF1模型采用36根']){
-      assert.ok(ch2Text.includes(term),'Missing source or revision evidence '+term);
-    }
-    checks.chapter2_geometry_and_real_source_tables = true;
-    for(const term of ['2.3.1 普通钢筋建模','2.3.2 预应力筋及塔段连接','2.6.4 与参考模型的静力分析比较','555.694','0.901126']){
-      assert.ok(ch2Text.includes(term),'V6 academic text absent: '+term);
-    }
-    checks.chapter_two_v6_scientific_results_retained = true;
-    const restoredFigures=page.locator('#document-body .thesis-inline-figure img');
-    assert.equal(await restoredFigures.count(),4,'Expected exactly 4 restored figures in editable chapter 2');
-    for(const fig of ['图2-1','图2-2','图2-3','图2-4']){
-      const im=page.locator('img[data-figure="'+fig+'"]');
-      assert.equal(await im.count(),1,'Missing correct caption image '+fig);
-      const imageUrl=await im.getAttribute('src');
-      assert.ok(imageUrl.includes('manuscript-figures-v6'),'Editor figure must be V6: '+imageUrl);
-      const response=await page.request.get(new URL(imageUrl,SITE).toString());
-      assert.equal(response.status(),200,'Illustration cannot be fetched: '+fig);
-    }
-    checks.all_four_original_figures_visible_and_fetchable = true;
-    await page.locator('#chapter-list button[data-chapter="front"]').click();
-    const pdfResponse=await page.request.get(new URL('./downloads/10MW-thesis-ch2-graphics-v6-20261122.pdf',SITE).toString());
-    assert.equal(pdfResponse.status(),200,'PDF preview URL is broken');
-    checks.pdf_source_downloadable = true;
-    const paragraph=page.locator('#document-body .editable').first();
-    original=await paragraph.innerText();
-    assert.ok(original.length>0,'Original manuscript text empty');
-    const marker='【E2E临时测试-不公开】'+Date.now();
-    await paragraph.fill(original+marker);
-    touched=true;
-    await page.getByText('已自动保存 · 本机').waitFor({timeout:10000});
-    checks.autosave_confirmed = true;
-    await page.reload({waitUntil:'domcontentloaded'});
-    await page.locator('#document-body .editable').first().waitFor();
-    assert.ok((await page.locator('#document-body .editable').first().innerText()).includes(marker),'Edit disappeared on reload');
-    checks.edits_persist_after_reload = true;
-    await page.locator('#snapshot-button').click();
-    await page.locator('#history-button').click();
-    assert.ok((await page.locator('#modal-body').innerText()).includes('1处修改'));
-    checks.history_snapshot = true;
-    await page.locator('#modal-close').click();
-    await page.locator('#export-menu').click();
-    const downloadPromise=page.waitForEvent('download');
-    await page.getByRole('button',{name:'导出修改备份 JSON（可恢复）'}).click();
-    const download=await downloadPromise;
-    await download.saveAs('/tmp/thesis-live-test-backup.json');
-    const backup=JSON.parse(fs.readFileSync('/tmp/thesis-live-test-backup.json','utf8'));
-    assert.ok(JSON.stringify(backup.patches).includes(marker),'Download does not contain edited content');
-    checks.download_includes_edit = true;
-    await page.locator('#modal-close').click();
-    await page.locator('#export-menu').click();
-    const docxPromise=page.waitForEvent('download',{timeout:180000});
-    await page.getByRole('button',{name:'一键导出修改后的 Word（自动读取母本）'}).click();
-    const wordDownload=await docxPromise;
-    assert.ok(wordDownload.suggestedFilename().toLowerCase().endsWith('.docx'),'Word export filename invalid');
-    const wordPath='/tmp/thesis-live-tested.docx';
-    await wordDownload.saveAs(wordPath);
-    assert.ok(fs.statSync(wordPath).size>1000000,'Downloaded Word appears incomplete');
-    const xml=require('node:child_process').execFileSync('unzip',['-p',wordPath,'word/document.xml'],{maxBuffer:25000000}).toString('utf8');
-    assert.ok(xml.includes(marker),'Downloaded Word XML does not contain the actual edit');
-    checks.word_download_includes_edit = true;
-    assert.ok((xml.match(/<w:drawing/g)||[]).length>=4,'Exported V3 DOCX lost the four restored source figures');
-    checks.word_download_preserves_four_figures = true;
-    await page.locator('#document-body .editable').first().fill(original);
-    touched=false;
-    await delay(1100);
-    await page.reload({waitUntil:'domcontentloaded'});
-    await page.locator('#document-body .editable').first().waitFor();
-    assert.equal(await page.locator('#document-body .editable').first().innerText(),original);
-    assert.equal(await page.locator('#edit-counter').innerText(),'0处修改');
-    checks.test_edit_reverted = true;
-    assert.equal(errors.length,0,'Browser errors: '+errors.join('; '));
-    checks.no_browser_errors = true;
-    console.log('LIVE_THESIS_EDITOR_E2E_PASS',JSON.stringify({url:SITE,checks,tested_at:new Date().toISOString()}));
-  } catch(e) {
-    console.error('LIVE_THESIS_EDITOR_E2E_FAIL',e.stack || String(e));
-    console.error('CHECKS',JSON.stringify(checks));
-    process.exitCode=1;
-  } finally {
-    if(touched && original!==null) {
-      try {await page.locator('#modal-close').click({timeout:500});} catch {}
-      try {await page.locator('#document-body .editable').first().fill(original);await delay(1000);} catch {}
-    }
-    await browser.close();
+   }catch(e){console.log('Deployment retry:',e.message.slice(0,200));}
+   await delay(10000);
   }
+  assert.ok(online,'Expected manuscript version/live-preview deployment not loaded');
+  checks.current_version_and_chapter_count=true;
+  assert.ok(!(await page.locator('#pdf-frame').getAttribute('src')||'').includes('.pdf'));
+  assert.ok((await page.locator('#preview-version').innerText()).includes(version));
+  const edit=page.locator('.editable[data-block="b0002"]');
+  original=await edit.innerText();
+  const preview=page.frameLocator('#pdf-frame');
+  assert.equal(await preview.locator('[data-block="b0002"]').innerText(),original);
+  assert.equal(await preview.locator('section.cover').count(),1);
+  checks.title_and_cover_synced=true;
+  assert.equal(await page.locator('.live-toc .toc-line').count(),source.chapters.filter(c=>c.id!=='front').flatMap(c=>c.blocks.filter(b=>['h1','h2','h3'].includes(b.kind))).length);
+  checks.live_toc_from_chapter_headings=true;
+  marker='【E2E本机临时编辑-不公开】'+Date.now();
+  await edit.fill(original+marker);
+  await page.waitForFunction(m=>document.getElementById('pdf-frame')?.contentDocument?.querySelector('[data-block="b0002"]')?.textContent?.includes(m),marker,{timeout:15000});
+  await page.getByText('已自动保存 · 本机',{exact:true}).waitFor({timeout:15000});
+  checks.live_edit_and_autosave=true;
+  await page.reload({waitUntil:'domcontentloaded'});
+  await page.locator('.editable[data-block="b0002"]').waitFor({timeout:15000});
+  assert.ok((await page.locator('.editable[data-block="b0002"]').innerText()).includes(marker));
+  await page.waitForFunction(m=>document.getElementById('pdf-frame')?.contentDocument?.querySelector('[data-block="b0002"]')?.textContent?.includes(m),marker,{timeout:15000});
+  checks.reload_retains_edit_and_preview=true;
+  await page.locator('#snapshot-button').click();
+  await page.locator('#history-button').click();
+  await page.locator('#modal-body .version-item').first().waitFor({timeout:15000});
+  checks.snapshot_created=true;
+  await page.locator('#modal-close').click();
+  const sample=source.chapters.find(c=>c.blocks.some(b=>b.figure_asset)&&c.blocks.some(b=>b.equation_latex)&&c.blocks.some(b=>b.kind==='table'));
+  if(sample){
+   await page.locator('#chapter-list button[data-chapter="'+sample.id+'"]').click();
+   const sampleHead=sample.blocks.find(b=>b.kind==='h1');
+   await preview.locator('[data-block="'+sampleHead.id+'"]').waitFor({timeout:15000});
+   assert.equal(await preview.locator('figure img').count(),sample.blocks.filter(b=>b.figure_asset).length);
+   assert.equal(await preview.locator('table').count(),sample.blocks.filter(b=>b.kind==='table').length);
+   assert.equal(await preview.locator('.equation').count(),sample.blocks.filter(b=>b.equation_latex).length);
+   assert.equal(await preview.locator('.equation-math .katex').count(),sample.blocks.filter(b=>b.equation_latex).length,'Formula rendering unavailable');
+   checks.chapter_navigation_figures_tables_math=true;
+   const firstLocal=sample.blocks.find(b=>b.figure_asset?.startsWith('./'));
+   if(firstLocal){const img=preview.locator('[data-block="'+firstLocal.id+'"] img');await img.evaluate(el=>{if(el.complete&&el.naturalWidth>0)return;return new Promise((resolve,reject)=>{const timeout=setTimeout(()=>reject(Error('Image load timeout')),15000);el.addEventListener('load',()=>{clearTimeout(timeout);resolve()},{once:true});el.addEventListener('error',()=>{clearTimeout(timeout);reject(Error('Image load failed'))},{once:true});});});checks.sample_local_image_loaded=true;}
+  }
+  await page.locator('#export-menu').click();
+  const dp=page.waitForEvent('download');
+  await page.getByRole('button',{name:'导出修改备份 JSON（可恢复）',exact:true}).click();
+  const d=await dp; const p1='/tmp/thesis-live-test-backup.json';await d.saveAs(p1);
+  assert.ok(JSON.stringify(JSON.parse(fs.readFileSync(p1,'utf8')).patches).includes(marker));
+  checks.json_contains_edit=true;
+  const hp=page.waitForEvent('download');
+  await page.getByRole('button',{name:'导出当前全文 HTML',exact:true}).click();
+  const h=await hp,p2='/tmp/thesis-live-current.html';await h.saveAs(p2);const html=fs.readFileSync(p2,'utf8');
+  assert.ok(html.includes(marker));
+  assert.equal(count(html,/<figure id=/g),allBlocks.filter(b=>b.figure_asset).length);
+  assert.equal(count(html,/<table(?: |>)/g),allBlocks.filter(b=>b.kind==='table').length);
+  assert.equal(count(html,/<div class="equation" id=/g),allBlocks.filter(b=>b.equation_latex).length);
+  for(const ch of source.chapters.filter(c=>c.id!=='front')){
+   const head=ch.blocks.find(b=>b.kind==='h1');if(head)assert.equal(html.split('id="'+head.id+'"').length-1,1,'Duplicate chapter heading '+head.id);
+  }
+  checks.html_contains_edit_and_all_figure_table_equation_blocks=true;
+  await page.locator('#modal-close').click();
+  await page.locator('#chapter-list button[data-chapter="front"]').click();
+  await page.locator('.editable[data-block="b0002"]').fill(original);
+  await page.waitForFunction(m=>!document.getElementById('pdf-frame')?.contentDocument?.querySelector('[data-block="b0002"]')?.textContent?.includes(m),marker,{timeout:15000});
+  await page.getByText('已自动保存 · 本机',{exact:true}).waitFor({timeout:15000});
+  await page.reload({waitUntil:'domcontentloaded'});
+  await page.locator('.editable[data-block="b0002"]').waitFor({timeout:15000});
+  assert.equal(await page.locator('.editable[data-block="b0002"]').innerText(),original);
+  checks.local_test_reverted=true;
+  assert.equal(errors.length,0,'Browser errors: '+errors.join('; '));
+  checks.no_browser_errors=true;
+  console.log('LIVE_THESIS_EDITOR_E2E_PASS',JSON.stringify({version,checks,source_title:titleBlock?.text,url:SITE}));
+ }catch(e){console.error('LIVE_THESIS_EDITOR_E2E_FAIL',e.stack||String(e));console.error('CHECKS',JSON.stringify(checks));process.exitCode=1;}
+ finally{await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1});
