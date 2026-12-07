@@ -99,6 +99,20 @@ jobs:
           test -s "$target/LICENSE-pdfjs.txt"
           du -ch "$target"/* | tail -1
 
+      - name: Bundle PowerPoint editor locally
+        shell: bash
+        run: |
+          set -euo pipefail
+          root="$PWD"
+          cd tools/thesis-ppt-editor
+          npm ci --ignore-scripts --no-audit --no-fund
+          out="$root/dist/thesis-studio/ppt-editor/professional"
+          mkdir -p "$out"
+          cp index.html "$out/"
+          cp node_modules/@pptx-editor.dev/core/dist/harfbuzz.wasm "$out/"
+          node node_modules/esbuild/bin/esbuild app.jsx --bundle --minify --platform=browser --format=esm --target=es2022 --outfile="$out/app.js" --legal-comments=external
+          cp node_modules/@pptx-editor.dev/core/THIRD_PARTY_NOTICES.md "$out/THIRD_PARTY_NOTICES.md"
+
       - name: Configure Pages
         uses: actions/configure-pages@v6.0.0
 
