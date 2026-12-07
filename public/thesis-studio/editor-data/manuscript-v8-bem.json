@@ -39,7 +39,7 @@
           "id": "b0002",
           "kind": "text",
           "style": "Normal",
-          "text": "钢—混凝土混合式风力机塔架风震响应及水平接缝张开特性研究",
+          "text": "风震作用下钢—混凝土混合式风力机塔架水平接缝张开特性研究",
           "has_media": false,
           "has_math": false,
           "word_body_index": 2
@@ -7960,14 +7960,15 @@
     }
   ],
   "online_revision": {
-    "version": "V26",
+    "version": "V27",
     "title_revision": {
       "date": "2026-12-07",
-      "previous_title": "10 MW级预应力分节混合塔架风震响应及干接缝验算边界研究",
-      "title": "钢—混凝土混合式风力机塔架风震响应及水平接缝张开特性研究",
-      "english_title": "Wind–Seismic Response and Horizontal Joint Opening Characteristics of Steel–Concrete Hybrid Wind Turbine Towers",
-      "scope": "仅修订在线论文封面题目及版本标记；依据用户确认，聚焦水平接缝张开。既有摘要、章节、数据、图表、计算成果及历史下载文件不改；设计预应力下完整接缝动力分析仍待验证。",
-      "literature_record": "research/wind-tower/manuscript-history/2026-12-07-title-and-horizontal-joint-literature/README.md"
+      "previous_title": "钢—混凝土混合式风力机塔架风震响应及水平接缝张开特性研究",
+      "title": "风震作用下钢—混凝土混合式风力机塔架水平接缝张开特性研究",
+      "english_title": "Horizontal Joint Opening Characteristics of Steel–Concrete Hybrid Wind Turbine Towers under Wind and Seismic Loads",
+      "scope": "按用户确认，仅修订在线论文封面题名及版本标记；以风和地震为作用条件、水平接缝张开为研究目标，不单列动力响应或混凝土材料开裂；保留原摘要、章节、数据、图表及历史下载。设计预应力下完整接缝动力分析仍待验证。",
+      "literature_record": "research/wind-tower/manuscript-history/2026-12-07-title-and-horizontal-joint-literature/README.md",
+      "previous_commit": "eb7a3df1a7bcd66aca6b3c2aeaac55d1954e8c8a"
     },
     "date": "2026-12-03",
     "scope": "23 deterministic reduced-order cases; detailed design-prestress full time histories pending",
