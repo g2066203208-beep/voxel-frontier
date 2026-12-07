@@ -34,7 +34,13 @@ jobs:
           cd /d "%~dp0"
           echo R57 WIND - Windows acceptance revision
           echo Package directory: "%CD%"
-          powershell.exe -NoLogo -NoProfile -ExecutionPolicy Bypass -File "%~dp0bootstrap.ps1" %*
+          where pwsh.exe >nul 2>&1
+          if errorlevel 1 (
+            echo PowerShell 7 is required. Install it from https://aka.ms/powershell-release
+            if not defined R57_CI pause
+            exit /b 1
+          )
+          pwsh.exe -NoLogo -NoProfile -ExecutionPolicy Bypass -File "%~dp0bootstrap.ps1" %*
           set "rc=%errorlevel%"
           echo Exit code: %rc%
           if not "%rc%"=="0" echo FAILED - see startup log and results.
@@ -43,13 +49,8 @@ jobs:
           '@ | Set-Content -Encoding ascii "$p/START.cmd"
           $ps = Get-Content "$p/bootstrap.ps1" -Raw
           $ps = $ps.Replace('$ProgressPreference=''Continue''', '$ProgressPreference=''Continue''' + [Environment]::NewLine + 'Start-Transcript -Path (Join-Path $PSScriptRoot ''startup.log'') -Append')
-          # The archived V2 blob already has Expand-Archive. Support either spelling.
-          $pattern = '(?im)^([ \t]*)\[(?:System\.)?IO\.Compression\.ZipFile\]::ExtractToDirectory\(([^,\r\n]+),\s*([^,\r\n]+),\s*\$true\s*\)'
-          $ps = [regex]::Replace($ps, $pattern, '$1Expand-Archive -LiteralPath ($2) -DestinationPath ($3) -Force')
-          if ($ps -match 'ExtractToDirectory') { throw 'Unresolved incompatible ZIP extraction call' }
-          if ($ps -notmatch 'Expand-Archive') { throw 'No compatible ZIP extraction found' }
-          # Avoid Windows PowerShell 5.1 native argument quoting of nested double quotes.
-          $ps = $ps.Replace('assert numpy.__version__ == "1.26.4"; print(numpy.__version__)', 'assert numpy.__version__ == chr(49)+chr(46)+chr(50)+chr(54)+chr(46)+chr(52); print(numpy.__version__)')
+          # Use the same PowerShell 7 runtime as the Windows runner for .NET ZIP overwrite support.
+          # Local launcher installs no system components automatically; report missing prerequisite.
           $tokens=$null; $errors=$null
           [void][System.Management.Automation.Language.Parser]::ParseInput($ps,[ref]$tokens,[ref]$errors)
           if ($errors.Count) { throw ($errors | Out-String) }
