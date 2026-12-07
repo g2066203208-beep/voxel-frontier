@@ -1,0 +1,109 @@
+name: Jiayu 158m NTM wind-only batch
+on:
+  push:
+    branches: [research/jiayu-wind-ntm-batch]
+    paths:
+      - '.github/workflows/jiayu-wind-ntm-batch.yml'
+      - 'research/wind-tower/experiments/jiayu-wind-ntm-batch/**'
+permissions:
+  contents: read
+concurrency:
+  group: jiayu-wind-ntm-batch
+  cancel-in-progress: false
+jobs:
+  wind:
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        speed: [4.5, 5.5, 6.5, 7.5, 8.5]
+    runs-on: windows-latest
+    timeout-minutes: 350
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            research/wind-tower/experiments/jiayu-wind-ntm-batch
+            public/thesis-studio/wind-figures/native/native-full-11.4-NTM/case.inp
+            public/thesis-studio/wind-figures/blade-aero/original-inputs.zip
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Restore version-pinned Windows solvers and controller
+        run: |
+          $ErrorActionPreference = 'Stop'
+          python -m pip install numpy==1.26.4
+          if ($LASTEXITCODE -ne 0) { throw 'numpy installation failed' }
+          New-Item -ItemType Directory -Force bin | Out-Null
+          foreach ($f in @('openfast_x64.exe','TurbSim_x64.exe')) {
+            curl.exe -fLsS --retry 3 "https://github.com/OpenFAST/openfast/releases/download/v3.5.3/$f" -o "bin/$f"
+            if ($LASTEXITCODE -ne 0) { throw "OpenFAST 3.5.3 asset unavailable: $f" }
+          }
+          $release = Invoke-RestMethod -Uri 'https://api.github.com/repos/NatLabRockies/ROSCO/releases/tags/v2.6.0' -ErrorAction SilentlyContinue
+          $asset = $release.assets | Where-Object { $_.name -match '^(lib)?discon.*\.dll$' -and $_.name -notmatch '32' } | Select-Object -First 1
+          if ($asset) {
+            curl.exe -fLsS --retry 3 $asset.browser_download_url -o bin/libdiscon.dll
+            if ($LASTEXITCODE -ne 0) { throw 'ROSCO binary download failed' }
+          } else {
+            & "$env:CONDA\Scripts\conda.exe" create --yes --prefix "$pwd\rosco-env" --channel conda-forge --override-channels rosco=2.6.0
+            if ($LASTEXITCODE -ne 0) { throw 'ROSCO 2.6.0 unavailable; do not substitute another version' }
+            $dll = Get-ChildItem rosco-env -Recurse -Filter libdiscon.dll | Select-Object -First 1
+            if (-not $dll) { throw 'ROSCO DLL missing' }
+            Copy-Item $dll.FullName bin/libdiscon.dll
+            Copy-Item rosco-env\Library\bin\*.dll bin -Force
+          }
+          "$pwd\bin" | Out-File -FilePath $env:GITHUB_PATH -Append
+      - name: Run and verify one full seed, then the remaining five
+        env:
+          SPEED: ${{ matrix.speed }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          New-Item -ItemType Directory -Force results | Out-Null
+          $script='research/wind-tower/experiments/jiayu-wind-ntm-batch/run_case.py'
+          foreach ($seed in 1..6) {
+            python $script --speed $env:SPEED --seed-index $seed
+            $code=$LASTEXITCODE
+            Get-ChildItem wind-result -Filter case -Directory | Remove-Item -Recurse -Force
+            if (Test-Path wind-result) { Move-Item wind-result "results/S$seed" }
+            if ($code -ne 0) { throw "Full run or output check failed: U=$env:SPEED seed=$seed" }
+          }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: jiayu-ntm-${{ matrix.speed }}
+          path: results/
+          if-no-files-found: warn
+          retention-days: 30
+  summary:
+    needs: wind
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: jiayu-ntm-*
+          path: results
+      - name: Verify coverage and assemble metrics
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import csv
+          files=sorted(Path('results').rglob('metrics.csv'))
+          if len(files)!=30: raise ValueError(f'Expected 30 verified metric files, got {len(files)}')
+          rows=[]
+          for f in files:
+              with f.open() as s:
+                  reader=csv.DictReader(s); fields=reader.fieldnames; rows.extend(reader)
+          if len({(r['reference_hub_speed_mps'],r['seed_index']) for r in rows})!=30: raise ValueError('Duplicate or missing cases')
+          with open('jiayu-ntm-summary.csv','w',newline='') as f:
+              w=csv.DictWriter(f,fieldnames=fields); w.writeheader(); w.writerows(rows)
+          print('Verified all 30 wind-only cases')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: jiayu-ntm-verified-summary
+          path: jiayu-ntm-summary.csv
+          retention-days: 30
