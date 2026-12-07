@@ -1,0 +1,34 @@
+name: Restore original October 9 presentation
+on:
+  push:
+    branches: [research/jiayu-wind-ntm-batch]
+    paths:
+      - 'research/wind-tower/presentations/20261009-original/parts/**'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            research/wind-tower/presentations/20261009-original
+          sparse-checkout-cone-mode: false
+      - name: Reconstruct and verify exact original
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd 'research/wind-tower/presentations/20261009-original'
+          cat parts/part-*.bin > '10MW_158m混塔_阶段汇报_20261009_FINAL.pptx'
+          echo '5dc663af681df665cd2e261c4d17865f614b82590b1164e664dfadcbd1f2ce27  10MW_158m混塔_阶段汇报_20261009_FINAL.pptx' | sha256sum -c -
+          test "$(stat -c %s '10MW_158m混塔_阶段汇报_20261009_FINAL.pptx')" = 33752720
+          test "$(git hash-object '10MW_158m混塔_阶段汇报_20261009_FINAL.pptx')" = de50aea17814583056e006a89280cb3b826a2681
+          python -m zipfile -t '10MW_158m混塔_阶段汇报_20261009_FINAL.pptx'
+          git add -- '10MW_158m混塔_阶段汇报_20261009_FINAL.pptx'
+          git rm -r -- parts
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Archive exact 34-slide October 9 original PPTX'
+          git push origin HEAD:refs/heads/research/jiayu-wind-ntm-batch
