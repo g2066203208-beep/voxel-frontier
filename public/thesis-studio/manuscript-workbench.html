@@ -2,10 +2,11 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#102d34"><meta name="description" content="湖北嘉鱼风机论文工作室 · 六章论文在线编辑、自动保存、版本历史、修订版PDF对照和Word导出">
+<meta name="theme-color" content="#102d34"><meta name="description" content="湖北嘉鱼风机论文工作室 · 论文在线编辑、自动保存、版本历史、实时排版预览和全文打印导出">
 <title>论文在线编辑工作台｜湖北嘉鱼风机论文工作室</title>
 <link rel="stylesheet" href="./manuscript-workbench.css">
-<link rel="stylesheet" href="./vendor/katex/katex.min.css"><script defer src="./vendor/katex/katex.min.js"></script><script defer src="./manuscript-workbench.js?v=V25L6"></script><style>.v7-equation{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px;overflow:auto}.v7-formula{min-width:0}.v7-equation-number{white-space:nowrap;font-family:serif}</style>
+<link rel="stylesheet" href="./vendor/katex/katex.min.css"><script defer src="./vendor/katex/katex.min.js"></script><script defer src="./manuscript-workbench.js?v=20261207-live-preview-1"></script><style>.v7-equation{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px;overflow:auto}.v7-formula{min-width:0}.v7-equation-number{white-space:nowrap;font-family:serif}</style>
+<style>.live-toc{padding:0 0 18px}.live-toc .toc-line{display:block;width:100%;background:transparent;border:0;text-align:left;color:#20353e;font-family:"Songti SC","Noto Serif SC","SimSun",serif;font-size:14px;line-height:1.7;padding:3px 6px;white-space:normal}.live-toc .toc-h1{font-weight:700;margin-top:6px}.live-toc .toc-h2{padding-left:1.3em}.live-toc .toc-h3{padding-left:2.6em}.live-toc .toc-line:hover{background:#edf3f2}.preview iframe{min-height:0;flex:1 1 0}.preview-bar a{font-weight:650;padding:6px 8px;border:1px solid #dfe6e7;border-radius:4px}.preview-bar a:hover{background:#edf3f2}</style>
 </head>
 <body>
 <header class="topbar">
@@ -19,12 +20,12 @@
 </header>
 <div class="app">
 <aside class="left" aria-label="论文章节与检索">
- <div class="left-top"><span class="eyebrow">MANUSCRIPT · 2026 / V8-R28</span><h1>论文目录</h1><p>已更新随机风场、整机运行、塔身分布风阻及原生叶片气动力。<br><a href='./wind-figures/core/'>查看正文风场图及数据</a>。正文可编辑，GitHub同步可跨设备保存。<br><a href='./chapter3-bem-v8.html'>查看3.3节完整精修正文</a><br><a href='./wind-figures/blade-aero/r28-pages/'>第三章文献整页对照</a></p></div>
+ <div class="left-top"><span class="eyebrow" id="manuscript-version">MANUSCRIPT · 正在读取</span><h1>论文目录</h1><p>已更新随机风场、整机运行、塔身分布风阻及原生叶片气动力。<br><a href='./wind-figures/core/'>查看正文风场图及数据</a>。正文可编辑，GitHub同步可跨设备保存。<br><a href='./chapter3-bem-v8.html'>查看3.3节完整精修正文</a><br><a href='./wind-figures/blade-aero/r28-pages/'>第三章文献整页对照</a></p></div>
  <div class="search-wrap"><label class="sr-only" for="search">检索论文全文</label><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="检索章节、正文、表格…" autocomplete="off"><span class="shortcut">/</span></div>
  <div class="nav-caption">章节导航 <span id="nav-count"></span></div>
  <nav id="chapter-list" class="chapter-list" aria-label="章节列表"></nav>
  <section id="results-wrap" class="results-wrap" hidden><div class="nav-caption">全文检索 <span id="search-count"></span></div><div id="search-results"></div></section>
- <div class="left-foot"><span class="foot-title">文稿来源</span><p>左侧为 V25 六章重排稿，右侧保留重排前的七章排印版作对照。</p><p><a href="./downloads/10 MW级预应力分节混合塔架风震响应及干接缝验算边界研究.pdf" target="_blank" rel="noopener">重排前 V25（PDF）</a> · <a href="./downloads/论文全文.html" target="_blank" rel="noopener">重排前打印版</a> · <a href="./thesis-figure-comparison.html">插图文献对照</a> · <a href="./thesis-evidence-audit/">V11 逐项审查</a> · <a href="https://github.com/g2066203208-beep/voxel-frontier/tree/main/research/wind-tower/manuscript-history/2026-12-03-v16">正式计算输入与验证记录</a> · <a href="https://github.com/g2066203208-beep/voxel-frontier/tree/main/research/wind-tower/manuscript-history/2026-12-03-v17">筋束设计与正式模型后处理</a> · <a href="https://github.com/g2066203208-beep/voxel-frontier/tree/main/research/wind-tower/manuscript-history/2026-12-03-v18">起震时刻与筋束选型复核</a> · <a href="https://github.com/g2066203208-beep/voxel-frontier/tree/main/research/wind-tower/manuscript-history/2026-12-03-v19">阻尼与台站分组选型对照</a> · <a href="https://github.com/g2066203208-beep/voxel-frontier/tree/main/research/wind-tower/manuscript-history/2026-12-03-v20">筋束配对模型与幅值对照</a></p><p><a href="https://github.com/g2066203208-beep/voxel-frontier/tree/main/research/wind-tower/he-response-reproduction/r57-native">何文动力响应对照：振型、推覆与两台站位移</a></p><p><a href="https://github.com/g2066203208-beep/voxel-frontier/tree/main/research/wind-tower/he-response-reproduction/earthquake-decay">何文人工地震响应与震后位移复算</a></p><p><a href="https://github.com/g2066203208-beep/voxel-frontier/tree/main/research/wind-tower/he-response-reproduction/mass-and-stiffness">何文塔顶质量、接缝柔度与动力响应复核</a></p><p><a href="https://github.com/g2066203208-beep/voxel-frontier/blob/main/research/wind-tower/he-response-reproduction/文献对照基准定稿.md">何文对照基准定稿 V1.0</a></p><button id="source-button" type="button">查看原稿信息</button></div>
+ <div class="left-foot"><span class="foot-title">文稿来源</span><p>正文与右侧预览同步。历史排印文件仅供核对，不代表当前版本。</p><p><a href="./downloads/10 MW级预应力分节混合塔架风震响应及干接缝验算边界研究.pdf" target="_blank" rel="noopener">历史 V25（PDF）</a> · <a href="./downloads/论文全文.html" target="_blank" rel="noopener">历史打印版</a> · <a href="./thesis-figure-comparison.html">插图文献对照</a> · <a href="./thesis-evidence-audit/">V11 逐项审查</a> · <a href="https://github.com/g2066203208-beep/voxel-frontier/tree/main/research/wind-tower/manuscript-history/2026-12-03-v16">正式计算输入与验证记录</a> · <a href="https://github.com/g2066203208-beep/voxel-frontier/tree/main/research/wind-tower/manuscript-history/2026-12-03-v17">筋束设计与正式模型后处理</a> · <a href="https://github.com/g2066203208-beep/voxel-frontier/tree/main/research/wind-tower/manuscript-history/2026-12-03-v18">起震时刻与筋束选型复核</a> · <a href="https://github.com/g2066203208-beep/voxel-frontier/tree/main/research/wind-tower/manuscript-history/2026-12-03-v19">阻尼与台站分组选型对照</a> · <a href="https://github.com/g2066203208-beep/voxel-frontier/tree/main/research/wind-tower/manuscript-history/2026-12-03-v20">筋束配对模型与幅值对照</a></p><p><a href="https://github.com/g2066203208-beep/voxel-frontier/tree/main/research/wind-tower/he-response-reproduction/r57-native">何文动力响应对照：振型、推覆与两台站位移</a></p><p><a href="https://github.com/g2066203208-beep/voxel-frontier/tree/main/research/wind-tower/he-response-reproduction/earthquake-decay">何文人工地震响应与震后位移复算</a></p><p><a href="https://github.com/g2066203208-beep/voxel-frontier/tree/main/research/wind-tower/he-response-reproduction/mass-and-stiffness">何文塔顶质量、接缝柔度与动力响应复核</a></p><p><a href="https://github.com/g2066203208-beep/voxel-frontier/blob/main/research/wind-tower/he-response-reproduction/文献对照基准定稿.md">何文对照基准定稿 V1.0</a></p><button id="source-button" type="button">查看原稿信息</button></div>
 </aside>
 <main class="main" id="main-content">
  <div class="editor-toolbar">
@@ -33,7 +34,7 @@
   <span class="edit-counter" id="edit-counter">0处修改</span>
   <button class="tool-button" id="snapshot-button" type="button" title="保存可恢复的本地版本">保存快照</button>
   <button class="tool-button" id="focus-button" type="button">专注模式</button>
-  <button class="tool-button" id="pdf-toggle" type="button" aria-pressed="true">全文PDF</button>
+  <button class="tool-button" id="pdf-toggle" type="button" aria-pressed="true">排版预览</button>
  </div>
  <div class="editing-scroll" id="editing-scroll">
   <section class="document-header"><div class="paper-eyebrow">MASTER OF ENGINEERING · THESIS MANUSCRIPT</div><h2 id="chapter-heading">正在导入论文…</h2><p id="chapter-subtitle">正文可直接点击修改；修改会自动保存在当前浏览器。</p></section>
@@ -42,10 +43,10 @@
  </div>
  <div class="edit-status-line"><span id="source-status">文稿导入中</span><span id="autosave-time">本地草稿</span></div>
 </main>
-<aside class="preview" id="preview" aria-label="修订论文PDF对照">
- <div class="preview-bar"><span><strong>修订版排版对照</strong><small>重排前七章 V25</small></span><a id="preview-open" target="_blank" rel="noopener" href="./downloads/10 MW级预应力分节混合塔架风震响应及干接缝验算边界研究.pdf">新标签页打开</a></div>
- <iframe id="pdf-frame" title="论文修订版PDF排版参照" loading="lazy" src="./downloads/10 MW级预应力分节混合塔架风震响应及干接缝验算边界研究.pdf#view=FitH"></iframe>
- <div class="preview-note">右侧不是左侧六章的导出。新顺序请在「导出与下载」中导出全文 HTML 或 Markdown。</div>
+<aside class="preview" id="preview" aria-label="当前论文章节排版预览">
+ <div class="preview-bar"><span><strong>当前章节 · 实时排版</strong><small id="preview-version">读取当前文稿…</small></span><a id="preview-open" href="#current-preview" role="button">全文预览 / 打印</a></div>
+ <iframe id="pdf-frame" title="当前章节实时排版预览" sandbox="allow-same-origin" srcdoc="正在读取当前文稿…"></iframe>
+ <div class="preview-note">随当前章节与本机编辑实时更新。全文预览可通过浏览器打印为 PDF；正式送审版页码、页眉页脚及学校封面格式仍需终稿核对。</div>
 </aside>
 </div>
 <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
