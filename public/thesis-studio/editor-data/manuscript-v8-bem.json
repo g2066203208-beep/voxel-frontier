@@ -2316,6 +2316,14 @@
           "has_math": false
         },
         {
+          "kind": "text",
+          "style": "Normal",
+          "has_media": false,
+          "has_math": false,
+          "id": "v32b-cdp-native",
+          "text": "R57原生导出修复时发现C65及C70的拉伸损伤表未完整保留。恢复两类材料的拉伸损伤表后，材料输入预检通过。历史C65单轴受拉数值对照将最大增量由0.002 s减至0.0005 s，归一化曲线最大误差由0.13772%变为0.13746%，但末端节点相对应力偏差仍约10.04%。该对照说明单轴曲线整体误差与软化末端误差需分别检查，不能作为整塔网格收敛或材料疲劳验证。"
+        },
+        {
           "id": "v4_ch2_subheading_02",
           "kind": "h3",
           "style": "论文二级标题",
@@ -2334,6 +2342,14 @@
           "word_body_index": 208
         },
         {
+          "kind": "text",
+          "style": "Normal",
+          "has_media": false,
+          "has_math": false,
+          "id": "v32b-metal-params",
+          "text": "文献[100]针对同一10 MW、158 m混合塔筒给出的普通钢筋HRB335弹性模量为200 GPa，屈服强度和抗拉强度分别为335 MPa和455 MPa；钢塔Q345对应参数分别为206 GPa、345 MPa和470 MPa。T057对照模型采用上述材料参数，另取强化段切线模量为初始弹性模量的0.01倍作为独立本构假设，并将工程应力、应变转换为真应力及塑性应变。该历史对照的强化参数非文献[100]直接给定，亦不能替代R57实际钢筋牌号及塑性输入表。"
+        },
+        {
           "id": "v32-head-2-2-3",
           "kind": "h3",
           "style": "论文二级标题",
@@ -2349,6 +2365,14 @@
           "has_media": false,
           "has_math": false,
           "word_body_index": 210
+        },
+        {
+          "kind": "text",
+          "style": "Normal",
+          "has_media": false,
+          "has_math": false,
+          "id": "v32b-pt-strength",
+          "text": "文献[100]所用预应力筋弹性模量、屈服强度和抗拉强度分别为195 GPa、1320 MPa及1860 MPa；T057沿用该组材料参数。名义施加应力1280 MPa与实际重力平衡后的有效应力分别定义，后者用于计算预应力筋的疲劳平均应力。"
         },
         {
           "id": "v32-head-2-3",
@@ -2470,6 +2494,14 @@
           "figure_caption_match": "图2-2　低预压整塔承重塔身及第17节混凝土塔段有限元网格"
         },
         {
+          "kind": "text",
+          "style": "Normal",
+          "has_media": false,
+          "has_math": false,
+          "id": "v32b-native-mesh",
+          "text": "R57钢—混转换法兰采用6912个C3D8I单元。初始构形下55 296个积分点的Jacobian均为正，最小缩放Jacobian为0.997975，原生单元质量检查无失败或警告。该结果仅反映法兰初始网格几何质量，不能代替塔身应力及局部疲劳响应的网格收敛性分析。"
+        },
+        {
           "id": "v32-head-2-4",
           "kind": "h2",
           "style": "论文一级标题",
@@ -2510,6 +2542,14 @@
           "style": "Normal",
           "has_media": false,
           "has_math": false
+        },
+        {
+          "kind": "text",
+          "style": "Normal",
+          "has_media": false,
+          "has_math": false,
+          "id": "v32b-r57-gravity",
+          "text": "R57低预压原生模型的预应力平衡、重力及重力复核步骤均达到各自目标时间。求解器报告总质量2 798 843 kg；重力及重力复核末帧竖向反力合计均为27 456 641 N，与按打印质量和9.81 m/s²计算的自重相差8.83 N。该差异包含质量输出舍入误差。R57低预压平衡状态与设计预压力39.7536 MN的详细模型分别评价。"
         },
         {
           "id": "v32-head-2-4-2",
@@ -2810,6 +2850,14 @@
           "word_body_index": 241
         },
         {
+          "kind": "text",
+          "style": "Normal",
+          "has_media": false,
+          "has_math": false,
+          "id": "v32b-native-static",
+          "text": "以R57低预压原生平衡态为初始状态，在158 m塔顶环的48个节点均分施加1 kN水平荷载，塔顶环平均位移为1.144802 mm，对应水平刚度约873.5 kN/m；采用30阶模态叠加得到873.57 kN/m。将同一荷载移至RNA参考点后，参考点位移为1.202774 mm，相应刚度为831.4 kN/m。单调推覆在0.20、0.30及0.40 m位移处的反力分别为174.1、260.6及334.0 kN，文献[1]图4-8数字化读数约为129.1、192.1及252.3 kN。R57在共同位移区间表现出较高刚度，未据此调整正式模型。该次原生推覆最后收敛点为0.43147 m、353.125 kN，未达到500 kN目标力。"
+        },
+        {
           "id": "b0232",
           "kind": "h3",
           "style": "论文二级标题",
@@ -2938,6 +2986,14 @@
           "word_body_index": 303
         },
         {
+          "kind": "text",
+          "style": "Normal",
+          "has_media": false,
+          "has_math": false,
+          "id": "v32b-native-modal",
+          "text": "R57低预压原生模型前两阶频率分别为0.15404及0.15457 Hz。根据35个塔段顶环的第一阶水平振型进行归一化对比，R57与文献[1]拟合振型的MAC为0.99969，最大点差约为0.0097；但一阶频率较文献值0.1361 Hz高13.18%。该结果表明振型形状吻合与频率吻合不能互相替代，并与前述较高静力刚度一致。"
+        },
+        {
           "id": "v32-head-2-5-4",
           "kind": "h3",
           "style": "论文二级标题",
@@ -2953,6 +3009,14 @@
           "has_media": false,
           "has_math": false,
           "word_body_index": 310
+        },
+        {
+          "kind": "text",
+          "style": "Normal",
+          "has_media": false,
+          "has_math": false,
+          "id": "v32b-native-convergence",
+          "text": "R57短时纯风算法对照在共同4.96031 s内，塔顶两水平位移峰值相对差为+0.0028%和−0.0031%，基底两弯矩峰值差为−0.163%和+3.539%，基底一向剪力峰值差达+13.628%。该差异超出项目预先规定的整体峰值5%研究门槛，故不能据此确认两种动力求解设置等效。该对照改变的是冲击事件算法，不是独立时间步细化试验。"
         },
         {
           "id": "b0309",
@@ -6248,6 +6312,14 @@
           "online_only": true
         },
         {
+          "kind": "text",
+          "style": "Normal",
+          "has_media": false,
+          "has_math": false,
+          "id": "v32b-formal-input",
+          "text": "R57设计预压正式输入包中，NTM短时纯风、EQ04纯震及1ETM_EQ04联合输入三项已完成原生Data Check；其余输入完成时程覆盖与幅值引用的静态核对。纯风最大动力增量0.025 s，含震工况最大动力增量0.005 s。上述预检为输入有效性检查，不代表正式动力步计算完成。"
+        },
+        {
           "id": "deg26-4",
           "kind": "text",
           "text": "降阶模型将150个风载通道投影至塔筒模态，NTM与1ETM各取一条风时程，不使用历史36组整机截面响应作为外荷载。七组地震动均保留原记录的两个水平分量及持续时间。模型以X向东、Y向上、Z向南；地震输入前保留已形成的风振状态。采用分段线性荷载的状态转移积分，积分步长为0.005 s，基准模态阻尼比为1%。联合工况按各组地震的持续时间分别取震后峰值，纯风与纯震则取各自全记录峰值。",
@@ -6623,6 +6695,14 @@
           "has_math": false,
           "id": "v32-wind-stress",
           "text": "表4-1所列筋束拉应力增量仅为降阶模型的峰值结果。完整设计预压整塔的截面内力及固定材料点应力历程尚待计算，不能由峰值代替应力谱。"
+        },
+        {
+          "kind": "text",
+          "style": "Normal",
+          "has_media": false,
+          "has_math": false,
+          "id": "v32b-native-wind",
+          "text": "在R57低预压详细模型的短时风载起始段，原生模型已取得动力场输出，并与降阶模型进行相同时间窗对照（图3-27）。共同4.96 s内Z向位移绝对峰值分别为0.6342 m和0.7111 m。该起始段对照含启动过渡，不纳入600 s疲劳循环统计。"
         },
         {
           "id": "v32-head-4-2-3",
@@ -7424,6 +7504,32 @@
           "text": "雨流计数将不规则应力或载荷历程转化为具有循环范围、平均值及计数的循环集合。完整循环计为1，残余半循环计为0.5。"
         },
         {
+          "kind": "text",
+          "style": "Normal",
+          "has_media": false,
+          "has_math": false,
+          "id": "v32b-cycle-def",
+          "text": "对第i个固定材料点应力循环，最大、最小应力分别记为σmax,i和σmin,i，循环范围、平均应力由下式确定。"
+        },
+        {
+          "kind": "text",
+          "style": "Normal",
+          "has_media": false,
+          "has_math": true,
+          "id": "v32b-eq-cycle",
+          "text": "（5-1）",
+          "equation_label": "5-1",
+          "equation_latex": "\\Delta\\sigma_i=\\sigma_{\\max,i}-\\sigma_{\\min,i},\\qquad \\sigma_{m,i}=\\frac{\\sigma_{\\max,i}+\\sigma_{\\min,i}}{2}"
+        },
+        {
+          "kind": "text",
+          "style": "Normal",
+          "has_media": false,
+          "has_math": false,
+          "id": "v32b-cycle-ledger",
+          "text": "每个循环同时保存范围、平均值、计数、风速箱、随机种子、材料和固定位置。对于受压混凝土，按疲劳模型采用的压应力正值定义确定上下限与应力比，不将静力CDP损伤变量等同于循环累积损伤。"
+        },
+        {
           "id": "v26-ch5-512",
           "kind": "h3",
           "text": "5.1.2 等效疲劳载荷",
@@ -7438,6 +7544,16 @@
           "has_media": false,
           "has_math": false,
           "style": "Normal"
+        },
+        {
+          "kind": "text",
+          "style": "Normal",
+          "has_media": false,
+          "has_math": true,
+          "id": "v32b-eq-del",
+          "text": "（5-2）",
+          "equation_label": "5-2",
+          "equation_latex": "M_{\\mathrm{DEL}}=\\left(\\frac{\\sum_i n_i(\\Delta M_i)^m}{N_{\\mathrm{eq}}}\\right)^{1/m}"
         },
         {
           "id": "v32-head-5-1-3",
@@ -7456,6 +7572,14 @@
           "text": "钢塔焊接细节、普通钢筋、预应力钢绞线与混凝土分别采用与构造和应力状态相适配的疲劳关系。平均应力的处理不得脱离所用材料疲劳曲线的定义；材料曲线及参数应按适用规范核验。"
         },
         {
+          "kind": "text",
+          "style": "Normal",
+          "has_media": false,
+          "has_math": false,
+          "id": "v32b-fatigue-literature",
+          "text": "Huang等[95]分别采用混凝土和钢塔疲劳关系，并考察预应力、平均应力及周向位置的影响；Kenna[156]将钢段和混凝土段分别设置疲劳评价条件；Qu等[143]按钢绞线与混凝土观察区分别统计短期和年损伤。李泽宇[155]在陆上混合塔筒疲劳分析中分别识别钢塔、混凝土、普通钢筋及预应力筋的关键区域。本文据此对四类材料分别定义循环应力与容许循环次数。"
+        },
+        {
           "id": "v26-ch5-531",
           "kind": "h3",
           "text": "5.1.4 线性累积损伤与长期寿命计算",
@@ -7470,6 +7594,34 @@
           "has_media": false,
           "has_math": false,
           "style": "Normal"
+        },
+        {
+          "kind": "text",
+          "style": "Normal",
+          "has_media": false,
+          "has_math": true,
+          "id": "v32b-eq-miner",
+          "text": "（5-3）",
+          "equation_label": "5-3",
+          "equation_latex": "D_{b,s}=\\sum_i\\frac{n_i}{N_i},\\qquad D_a=8760\\sum_b p_b\\,\\frac{1}{n_b}\\sum_{s=1}^{n_b}\\frac{D_{b,s}}{T_{b,s}}"
+        },
+        {
+          "kind": "text",
+          "style": "Normal",
+          "has_media": false,
+          "has_math": true,
+          "id": "v32b-eq-life",
+          "text": "（5-4）",
+          "equation_label": "5-4",
+          "equation_latex": "D_L=L D_a,\\qquad L_f=\\frac{1}{D_a}\\quad(D_a>0)"
+        },
+        {
+          "kind": "text",
+          "style": "Normal",
+          "has_media": false,
+          "has_math": false,
+          "id": "v32b-life-notation",
+          "text": "式中，n_b为风况箱内随机实现数，T_{b,s}以小时计，L为评价年限，L_f为线性损伤假设下达到临界损伤1的寿命。停机与启停等不同运行状态须另按实际时间或事件频率加权；未覆盖风况不得通过对已覆盖箱重新归一化而计入全年。"
         },
         {
           "id": "ch4-fat-38",
@@ -7557,7 +7709,25 @@
           "has_media": false,
           "has_math": false,
           "id": "v32-fatigue-convergence",
-          "text": "现有历史风速与湍流分组各含六个随机实现。材料损伤随随机样本数的收敛性尚需基于材料应力谱确定，不能由六个种子的数量直接认定收敛。"
+          "text": "现有历史风速与湍流分组各含六个随机实现。为评价随机实现对载荷统计的影响，分别计算12组风速—湍流—弯矩分量组合的DEL样本变异系数，并按循环范围四次方和的等权平均计算组等效弯矩。逐次剔除一个种子，比较五种子与六种子组等效弯矩的最大相对差，作为有限样本敏感性指标。"
+        },
+        {
+          "kind": "text",
+          "style": "Normal",
+          "has_media": false,
+          "has_math": true,
+          "id": "v32b-eq-seed",
+          "text": "（5-5）",
+          "equation_label": "5-5",
+          "equation_latex": "C_v=\\frac{s_M}{\\overline M}\\times100\\%,\\qquad M_G=\\left(\\frac1{n_s}\\sum_{s=1}^{n_s}M_{\\mathrm{DEL},s}^4\\right)^{1/4}"
+        },
+        {
+          "kind": "text",
+          "style": "Normal",
+          "has_media": false,
+          "has_math": false,
+          "id": "v32b-seed-result",
+          "text": "由36组原始输出独立复算的72个DEL可得，各组变异系数为5.37%～18.72%，逐次剔除一个种子后组等效弯矩的最大相对差为1.63%～7.75%。组内波动说明单一随机实现不能代表全部随机荷载。该检验采用已有六种子样本，反映载荷统计对样本的敏感性，不构成样本量收敛证明，也不能代替材料损伤的收敛性分析。"
         },
         {
           "id": "ch4-fat-33",
@@ -7595,6 +7765,14 @@
           "has_math": false,
           "id": "v32-concrete-stress",
           "text": "混凝土应在固定截面、方位及积分点提取应力历程；普通钢筋按固定杆件及其轴向应力提取。二者均保留初始平衡状态，实际完整时程尚待计算。"
+        },
+        {
+          "kind": "text",
+          "style": "Normal",
+          "has_media": false,
+          "has_math": false,
+          "id": "v32b-output-method",
+          "text": "依据李泽宇[155]的分材料评价思路，初始候选区域包括混凝土塔底、中部代表截面及钢—混转换区下方，钢塔各代表截面，以及36个预应力筋周向位置。应力输出采用固定材料点与统一时间轴，混凝土同时保存方向应力和主应力；普通钢筋以轴向S11筛查。疲劳正式统计时段的目标输出间隔为0.05 s，须进一步检查采样对循环范围及损伤的影响。全塔低频场输出用于空间定位，关键点采用高密度时程。"
         },
         {
           "id": "v32-head-5-3-3",
@@ -7653,6 +7831,14 @@
           "style": "Normal"
         },
         {
+          "kind": "text",
+          "style": "Normal",
+          "has_media": false,
+          "has_math": false,
+          "id": "v32b-concrete-fatigue",
+          "text": "混凝土疲劳关系须区分压—压、压—拉及拉—拉循环。对于压—压循环，采用压应力幅值与疲劳参考强度归一化后的最大、最小应力水平确定容许循环次数；保留预应力与自重平衡形成的初始应力。文献[95,156]采用混凝土专用疲劳关系，不采用钢塔统一的等效弯矩指数。"
+        },
+        {
           "id": "v32-head-5-4-2",
           "kind": "h3",
           "style": "论文二级标题",
@@ -7669,6 +7855,14 @@
           "text": "普通钢筋疲劳验算需依据实际钢筋材料、构造及轴向应力范围选择适用疲劳关系，当前未取得经核验的损伤值。"
         },
         {
+          "kind": "text",
+          "style": "Normal",
+          "has_media": false,
+          "has_math": false,
+          "id": "v32b-rebar-fatigue",
+          "text": "普通钢筋先按纵筋、环筋和拉筋的固定杆件轴向应力范围进行筛查。若应力范围满足适用疲劳验算条件，可不再进行不必要的寿命外推；若不满足，则根据实际钢筋牌号、接头形式及所用规范确定循环容许次数。"
+        },
+        {
           "id": "v32-head-5-4-3",
           "kind": "h3",
           "style": "论文二级标题",
@@ -7683,6 +7877,14 @@
           "has_math": false,
           "id": "v32-tendon-check",
           "text": "钢绞线沿单束路径提取轴向应力，保留张拉和重力平衡后的初始应力；分别统计应力范围和上、下限。"
+        },
+        {
+          "kind": "text",
+          "style": "Normal",
+          "has_media": false,
+          "has_math": false,
+          "id": "v32b-pt-fatigue",
+          "text": "钢绞线疲劳应根据实际材料、锚固条件及应力上下限选择对应疲劳曲线。文献[143]分别计算各钢绞线的风速箱损伤，体现预应力损失对平均应力和循环范围的共同影响。本文保留各束编号及方位，不将名义预应力直接作为每根钢绞线的运行平均应力。"
         },
         {
           "id": "v32-head-5-4-4",
@@ -9379,7 +9581,7 @@
     }
   ],
   "online_revision": {
-    "version": "V32.1",
+    "version": "V32.2",
     "title_revision": {
       "date": "2026-12-07",
       "previous_title": "风震作用下钢—混凝土混合式风力机塔筒水平接缝张开特性研究",
@@ -9428,7 +9630,7 @@
     "r55_gallery": "./inp-archive/R55_FULL_WIND_EQ_DIAGNOSTIC/index.html",
     "r56_eq_source": "./inp-archive/R56_SEVEN_EQ_DELIVERY/source_audit.json",
     "layout_revision": "six-chapter-wind-seismic-fatigue",
-    "content_revision": "V32.1-proofread-restored-original-theory",
+    "content_revision": "V32.2-archived-evidence-supplement",
     "evidence_revision_note": "统一第3、5章36组归档载荷复算口径；限定降阶筋束敏感性、短时接缝算例与疲劳成果的适用范围。原图、工况数据及六章顺序保留。",
     "chapter_flow_revision": {
       "date": "2026-12-05",
@@ -9773,6 +9975,24 @@
         "3-17": "3-29"
       },
       "scope": "逐段原文核对及可确定错误修正；恢复V25归档公式，标题、表格、图片文件、参考文献、原有公式表达式不变。在线实际分页视觉验收尚未完成。"
+    },
+    "evidence_supplement": {
+      "date": "2026-12-07",
+      "base_blob": "4a0b54e5d4e8023270a1a2e3f14ab07dfcf7635e",
+      "source_paths": [
+        "public/thesis-studio/inp-archive/R57_NATIVE_REPAIR/R57_record.md",
+        "public/thesis-studio/inp-archive/R57_NATIVE_REPAIR/R58_ANALYSIS_PROTOCOL.md",
+        "research/wind-tower/he-response-reproduction/r57-native/README.md",
+        "research/wind-tower/experiments/T057/MATERIAL_CONSTITUTIVE_EVIDENCE_20261006.md",
+        "research/wind-tower/experiments/T026/results/material/C65-fine-convergence-review.json",
+        "research/wind-tower/experiments/T061/FATIGUE_LITERATURE_DEEP_AUDIT_20261006.md",
+        "research/wind-tower/experiments/T064/FATIGUE_PRODUCTION_OUTPUT_CONTRACT_20261006.md",
+        "research/wind-tower/manuscript/final-thesis/04_FATIGUE_SOURCE_EVIDENCE_ATLAS_20261006.md",
+        "public/thesis-studio/inp-archive/R57_NATIVE_REPAIR/stages/wind_eq_benchmark.json"
+      ],
+      "changes": 25,
+      "seed_analysis_groups": 12,
+      "scope": "仅补入历史已归档的数值与方法、复算DEL样本敏感性，原有正文标题、图表、公式及参考文献不变；不新增接缝专项或虚构材料疲劳寿命。"
     }
   }
 }
