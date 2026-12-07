@@ -31,7 +31,7 @@ async function readCanonical(key){
  return {bytes:decode(blob.content),sha:m.sha};
 }
 function App(){
- const [state,set]=useState(null),[status,say]=useState('正在读取 GitHub 最新版…'),[busy,wait]=useState(false),[ready,showReady]=useState(false),[token,setToken]=useState(''),[auth,showAuth]=useState(false),[generation,bump]=useState(0);
+ const [state,set]=useState(null),[status,say]=useState('正在读取 GitHub 最新版…'),[busy,wait]=useState(false),[ready,showReady]=useState(false),[token,setToken]=useState(''),[auth,showAuth]=useState(false),[generation,bump]=useState(0),[authResult,setAuthResult]=useState('');
  const editor=useRef(null),importer=useRef(null),dirty=useRef(false),last=useRef(null),first=useRef(true),saving=useRef(false);
  const dirtyCheck=()=>!dirty.current||window.confirm('还有未保存的编辑，放弃本地改动？');
  function open(bytes,sha,label){dirty.current=false;last.current=null;first.current=true;showReady(false);set({bytes,sha});bump(x=>x+1);say(label)}
@@ -51,6 +51,18 @@ function App(){
    }
    set(null);showReady(false);say('尚未建立正式 GitHub PPTX，请导入原稿');
   }catch(e){say('读取失败：'+e.message+'；可授权后重试或导入 PPTX')}
+  finally{wait(false)}
+ }
+ async function verifyToken(){
+  const key=token.trim();
+  if(!key){setAuthResult('请先粘贴 GitHub 细粒度访问令牌。');return}
+  wait(true);setAuthResult('正在验证令牌…');
+  try{
+   await request('https://api.github.com/user',key);
+   await request(base+'/contents/public/thesis-studio/ppt-editor/professional?ref=main',key);
+   setAuthResult('令牌有效，仓库可读取。请关闭本面板，导入 PPTX，再点击“保存到 GitHub”；写入权限以实际保存结果为准。');
+   say('令牌验证通过；请导入 PPTX 或编辑后保存');
+  }catch(e){setAuthResult('验证失败：'+e.message+'。请检查令牌是否有效及是否选择了 voxel-frontier 仓库。');say('GitHub 凭证验证失败')}
   finally{wait(false)}
  }
  async function importFile(e){
@@ -92,8 +104,8 @@ function App(){
   finally{saving.current=false;wait(false)}
  }
  function download(){const raw=editor.current?.save();if(!raw)return;const a=document.createElement('a');a.download=filename;a.href=URL.createObjectURL(new Blob([raw],{type:mime}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
- return <main className="app-shell"><header className="cloud-bar"><strong>武理工汇报 · GitHub PPT 编辑器</strong><span className="status" role="status">{status}</span><button onClick={load} disabled={busy}>读取最新版</button><button onClick={()=>importer.current?.click()} disabled={busy}>导入 PPTX</button><input ref={importer} type="file" accept=".pptx" hidden onChange={importFile}/><button onClick={()=>showAuth(v=>!v)} disabled={busy}>{token?'GitHub 已填凭证':'GitHub 授权'}</button><button onClick={download} disabled={!ready||busy}>下载 PPTX</button><button className="primary" onClick={save} disabled={!ready||busy}>保存到 GitHub</button></header>
- {auth&&<section className="auth-panel"><label>GitHub 细粒度访问令牌（仅本次页面会话使用） <input type="password" autoComplete="off" value={token} onChange={e=>setToken(e.target.value)} placeholder="仓库 Contents: Read and write"/></label><a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noreferrer">在 GitHub 创建仓库专用授权</a><button onClick={()=>{setToken('');showAuth(false)}}>清除凭证</button><button onClick={()=>showAuth(false)}>关闭</button></section>}
+ return <main className="app-shell"><header className="cloud-bar"><strong>武理工汇报 · GitHub PPT 编辑器</strong><span className="status" role="status">{status}</span><button onClick={load} disabled={busy}>读取最新版</button><button onClick={()=>importer.current?.click()} disabled={busy}>导入 PPTX</button><input ref={importer} type="file" accept=".pptx" hidden onChange={importFile}/><button onClick={()=>showAuth(v=>!v)} disabled={busy}>{token?'GitHub 凭证设置':'GitHub 授权'}</button><button onClick={download} disabled={!ready||busy}>下载 PPTX</button><button className="primary" onClick={save} disabled={!ready||busy}>保存到 GitHub</button></header>
+ {auth&&<section className="auth-panel"><label>GitHub 细粒度访问令牌（仅本次页面会话使用） <input type="password" autoComplete="off" value={token} disabled={busy} onChange={e=>{setToken(e.target.value);setAuthResult('')}} placeholder="仓库 Contents: Read and write"/></label><button className="primary" onClick={verifyToken} disabled={busy||!token.trim()}>验证令牌</button><a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noreferrer">在 GitHub 创建仓库专用授权</a><button disabled={busy} onClick={()=>{setToken('');setAuthResult('');showAuth(false)}}>清除凭证</button><button onClick={()=>showAuth(false)}>关闭</button><p role="status" aria-live="polite">{authResult||'粘贴令牌后点击“验证令牌”。首次发布请导入 PPTX，再点击顶部“保存到 GitHub”。'}</p></section>}
  {state?<div className="editor-stage"><PptxEditor key={generation} document={state.bytes} mode="edit" ref={editor} menu={true} toolbar={true} locale={zhCN} onChange={changed} author="协作者"/></div>:<div className="landing">正式文件：report.pptx。可从 GitHub 直接读取，也可导入现有 PPTX 后授权保存。公开仓库的未加密文件可被其他人读取。</div>}</main>
 }
 createRoot(document.getElementById('root')).render(<App/>);
