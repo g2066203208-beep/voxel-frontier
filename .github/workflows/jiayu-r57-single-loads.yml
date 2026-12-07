@@ -1,0 +1,97 @@
+name: Jiayu 9.343881 mps S01 to R57 Abaqus wind input
+on:
+  push:
+    branches: [research/jiayu-wind-ntm-batch]
+    paths:
+      - '.github/workflows/jiayu-r57-single-loads.yml'
+      - 'research/wind-tower/experiments/jiayu-r57-single-loads/**'
+permissions:
+  contents: read
+concurrency:
+  group: jiayu-wind-ntm-batch
+  cancel-in-progress: false
+jobs:
+  wind:
+    runs-on: windows-latest
+    timeout-minutes: 350
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            research/wind-tower/experiments/jiayu-r57-single-loads
+            public/thesis-studio/wind-figures/native/native-full-9.343881-NTM/case.inp
+            public/thesis-studio/wind-figures/blade-aero/original-inputs.zip
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Restore version-pinned Windows solvers and controller
+        run: |
+          $ErrorActionPreference = 'Stop'
+          python -m pip install numpy==1.26.4
+          if ($LASTEXITCODE -ne 0) { throw 'numpy installation failed' }
+          New-Item -ItemType Directory -Force bin | Out-Null
+          foreach ($f in @('openfast_x64.exe','TurbSim_x64.exe')) {
+            curl.exe -fLsS --retry 3 "https://github.com/OpenFAST/openfast/releases/download/v3.5.3/$f" -o "bin/$f"
+            if ($LASTEXITCODE -ne 0) { throw "OpenFAST 3.5.3 asset unavailable: $f" }
+          }
+          $release = Invoke-RestMethod -Uri 'https://api.github.com/repos/NatLabRockies/ROSCO/releases/tags/v2.6.0' -ErrorAction SilentlyContinue
+          $asset = $release.assets | Where-Object { $_.name -match '^(lib)?discon.*\.dll$' -and $_.name -notmatch '32' } | Select-Object -First 1
+          if ($asset) {
+            curl.exe -fLsS --retry 3 $asset.browser_download_url -o bin/libdiscon.dll
+            if ($LASTEXITCODE -ne 0) { throw 'ROSCO binary download failed' }
+          } else {
+            & "$env:CONDA\Scripts\conda.exe" create --yes --prefix "$pwd\rosco-env" --channel conda-forge --override-channels rosco=2.6.0
+            if ($LASTEXITCODE -ne 0) { throw 'ROSCO 2.6.0 unavailable; do not substitute another version' }
+            $dll = Get-ChildItem rosco-env -Recurse -Filter libdiscon.dll | Select-Object -First 1
+            if (-not $dll) { throw 'ROSCO DLL missing' }
+            Copy-Item $dll.FullName bin/libdiscon.dll
+            Copy-Item rosco-env\Library\bin\*.dll bin -Force
+          }
+          "$pwd\bin" | Out-File -FilePath $env:GITHUB_PATH -Append
+      - name: Fetch immutable R57 template and tower integration code
+        env:
+          REFS: ${{ github.repository }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          New-Item -ItemType Directory -Force fe_sources | Out-Null
+          $url="https://raw.githubusercontent.com/$env:REFS/dab792e2a03962bf0a9299a59186f67cf049c111/"
+          $items=@{
+            'R57.zip'='research/wind-tower/formal-run/R57-v1/R57_Formal_Wind_Seismic_V1.zip'
+            'tower_drag.py'='public/thesis-studio/wind-figures/tower-drag/calculate_tower_drag.py'
+          }
+          foreach($k in $items.Keys) {
+            curl.exe -fLsS --retry 3 ($url+$items[$k]) -o "fe_sources/$k"
+            if ($LASTEXITCODE -ne 0) { throw "Cannot fetch $k" }
+          }
+          python -m pip install matplotlib==3.8.4
+          if ($LASTEXITCODE -ne 0) { throw 'matplotlib installation failed' }
+      - name: TurbSim, OpenFAST and Abaqus load conversion, one seed only
+        run: |
+          python research/wind-tower/experiments/jiayu-r57-single-loads/run_case.py --speed 9.343881 --seed-index 1
+          if ($LASTEXITCODE -ne 0) { throw 'Single case did not pass' }
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: R57-9p343881-NTM-S01-complete-wind
+          path: |
+            wind-result/*.inp
+            wind-result/*.dat
+            wind-result/*.json
+            wind-result/*.log
+            wind-result/*.csv
+            wind-result/*.outb
+            wind-result/new_wind.bts
+          if-no-files-found: error
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: R57-9p343881-NTM-S01-diagnostic
+          path: |
+            wind-result/receipt.json
+            wind-result/*.log
+          if-no-files-found: warn
