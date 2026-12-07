@@ -39,7 +39,7 @@
           "id": "b0002",
           "kind": "text",
           "style": "Normal",
-          "text": "钢—混凝土混合式风力机塔筒风震动力响应及风致疲劳研究",
+          "text": "钢—混凝土混合式风电塔筒风震动力响应及疲劳性能研究",
           "has_media": false,
           "has_math": false,
           "word_body_index": 2
@@ -66,7 +66,7 @@
           "id": "b0139",
           "kind": "text",
           "style": "Normal",
-          "text": "以10 MW、158 m钢—混凝土混合式风力机塔筒为对象，开展风荷载、地震作用下的动力响应分析及运行风荷载下的疲劳评价研究。建立整塔有限元模型，通过静力平衡、推覆和模态分析开展模型校核。结合长期风环境资料、TurbSim随机风场和OpenFAST整机计算，构建风荷载及双水平地震动输入。采用单向风荷载传递的30阶降阶模态模型分别计算两项纯风、七项纯震及十四项风震联合工况，比较塔顶水平位移、绝对加速度和预应力筋拉应力增量。基准计算中，极端湍流风单独作用时塔顶位移峰值为1.9712 m；七项纯震中最大位移为0.3946 m。在相同评价时窗内，叠加CACS地震动使极端湍流风作用下的位移峰值由1.8267 m增至1.9180 m，叠加PFAS地震动使绝对加速度峰值由0.9325 m/s²增至1.0448 m/s²。疲劳研究采用36组OpenFAST整机计算的100～700 s塔底双向弯矩，开展雨流计数与等效弯矩统计，获得48 070条循环记录及72个分量等效弯矩；在比较指数为4、参考循环数为100 000的条件下，最大等效弯矩为26.802 MN·m。各风速—湍流—弯矩分量组合的等效弯矩样本变异系数为5.37%～18.72%。建立钢塔构造细节、普通钢筋、预应力钢绞线和混凝土的局部应力提取及分工况疲劳损伤评价流程。",
+          "text": "以10 MW、158 m钢—混凝土混合式风电塔筒为对象，开展风荷载、地震作用下的动力响应分析及运行风荷载下的疲劳评价研究。建立整塔有限元模型，通过静力平衡、推覆和模态分析开展模型校核。结合长期风环境资料、TurbSim随机风场和OpenFAST整机计算，构建风荷载及双水平地震动输入。采用单向风荷载传递的30阶降阶模态模型分别计算两项纯风、七项纯震及十四项风震联合工况，比较塔顶水平位移、绝对加速度和预应力筋拉应力增量。基准计算中，极端湍流风单独作用时塔顶位移峰值为1.9712 m；七项纯震中最大位移为0.3946 m。在相同评价时窗内，叠加CACS地震动使极端湍流风作用下的位移峰值由1.8267 m增至1.9180 m，叠加PFAS地震动使绝对加速度峰值由0.9325 m/s²增至1.0448 m/s²。疲劳研究采用36组OpenFAST整机计算的100～700 s塔底双向弯矩，开展雨流计数与等效弯矩统计，获得48 070条循环记录及72个分量等效弯矩；在比较指数为4、参考循环数为100 000的条件下，最大等效弯矩为26.802 MN·m。各风速—湍流—弯矩分量组合的等效弯矩样本变异系数为5.37%～18.72%。建立钢塔构造细节、普通钢筋、预应力钢绞线和混凝土的局部应力提取及分工况疲劳损伤评价流程。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 139
@@ -9605,12 +9605,12 @@
     }
   ],
   "online_revision": {
-    "version": "V32.4.1",
+    "version": "V32.5",
     "title_revision": {
       "date": "2026-12-07",
       "previous_title": "风震作用下钢—混凝土混合式风力机塔筒水平接缝张开特性研究",
-      "title": "钢—混凝土混合式风力机塔筒风震动力响应及风致疲劳研究",
-      "english_title": "Dynamic Response under Wind and Seismic Actions and Wind-Induced Fatigue of Steel–Concrete Hybrid Wind Turbine Towers",
+      "title": "钢—混凝土混合式风电塔筒风震动力响应及疲劳性能研究",
+      "english_title": "Dynamic Response and Fatigue Performance of Steel–Concrete Hybrid Wind Turbine Towers under Wind and Seismic Actions",
       "scope": "依据用户要求恢复疲劳主线；题名为与当前研究范围一致的工作稿，非经用户逐字确认的定稿",
       "literature_record": "research/wind-tower/manuscript-history/2026-12-07-title-and-horizontal-joint-literature/README.md",
       "previous_commit": "eb7a3df1a7bcd66aca6b3c2aeaac55d1954e8c8a"
@@ -9654,7 +9654,7 @@
     "r55_gallery": "./inp-archive/R55_FULL_WIND_EQ_DIAGNOSTIC/index.html",
     "r56_eq_source": "./inp-archive/R56_SEVEN_EQ_DELIVERY/source_audit.json",
     "layout_revision": "six-chapter-wind-seismic-fatigue",
-    "content_revision": "V32.4-academic-language-full-manuscript",
+    "content_revision": "V32.5-user-confirmed-thesis-title",
     "evidence_revision_note": "统一第3、5章36组归档载荷复算口径；限定降阶筋束敏感性、短时接缝算例与疲劳成果的适用范围。原图、工况数据及六章顺序保留。",
     "chapter_flow_revision": {
       "date": "2026-12-05",
@@ -10032,6 +10032,35 @@
         "changes": 27,
         "scope": "补查图题、表题、表内说明、非text段落；所有原有数值与版式不变，技术限制集中表达。"
       }
+    },
+    "title_confirmation": {
+      "date": "2026-12-07",
+      "title": "钢—混凝土混合式风电塔筒风震动力响应及疲劳性能研究",
+      "english_title": "Dynamic Response and Fatigue Performance of Steel–Concrete Hybrid Wind Turbine Towers under Wind and Seismic Actions",
+      "scope": "用户确认题目；正文研究范围及六章标题保持不变，疲劳分析以运行风荷载为主，地震及风震联合动力响应保留。",
+      "base_blob": "a21ee7fcdb8c9fe522616dcbbba617a2aab2302c",
+      "changes": [
+        {
+          "path": "chapters.0.blocks.2.text",
+          "before": "钢—混凝土混合式风力机塔筒风震动力响应及风致疲劳研究",
+          "after": "钢—混凝土混合式风电塔筒风震动力响应及疲劳性能研究"
+        },
+        {
+          "path": "online_revision.title_revision.title",
+          "before": "钢—混凝土混合式风力机塔筒风震动力响应及风致疲劳研究",
+          "after": "钢—混凝土混合式风电塔筒风震动力响应及疲劳性能研究"
+        },
+        {
+          "path": "online_revision.title_revision.english_title",
+          "before": "Dynamic Response under Wind and Seismic Actions and Wind-Induced Fatigue of Steel–Concrete Hybrid Wind Turbine Towers",
+          "after": "Dynamic Response and Fatigue Performance of Steel–Concrete Hybrid Wind Turbine Towers under Wind and Seismic Actions"
+        },
+        {
+          "id": "b0139",
+          "before": "以10 MW、158 m钢—混凝土混合式风力机塔筒为对象，开展风荷载、地震作用下的动力响应分析及运行风荷载下的疲劳评价研究。建立整塔有限元模型，通过静力平衡、推覆和模态分析开展模型校核。结合长期风环境资料、TurbSim随机风场和OpenFAST整机计算，构建风荷载及双水平地震动输入。采用单向风荷载传递的30阶降阶模态模型分别计算两项纯风、七项纯震及十四项风震联合工况，比较塔顶水平位移、绝对加速度和预应力筋拉应力增量。基准计算中，极端湍流风单独作用时塔顶位移峰值为1.9712 m；七项纯震中最大位移为0.3946 m。在相同评价时窗内，叠加CACS地震动使极端湍流风作用下的位移峰值由1.8267 m增至1.9180 m，叠加PFAS地震动使绝对加速度峰值由0.9325 m/s²增至1.0448 m/s²。疲劳研究采用36组OpenFAST整机计算的100～700 s塔底双向弯矩，开展雨流计数与等效弯矩统计，获得48 070条循环记录及72个分量等效弯矩；在比较指数为4、参考循环数为100 000的条件下，最大等效弯矩为26.802 MN·m。各风速—湍流—弯矩分量组合的等效弯矩样本变异系数为5.37%～18.72%。建立钢塔构造细节、普通钢筋、预应力钢绞线和混凝土的局部应力提取及分工况疲劳损伤评价流程。",
+          "after": "以10 MW、158 m钢—混凝土混合式风电塔筒为对象，开展风荷载、地震作用下的动力响应分析及运行风荷载下的疲劳评价研究。建立整塔有限元模型，通过静力平衡、推覆和模态分析开展模型校核。结合长期风环境资料、TurbSim随机风场和OpenFAST整机计算，构建风荷载及双水平地震动输入。采用单向风荷载传递的30阶降阶模态模型分别计算两项纯风、七项纯震及十四项风震联合工况，比较塔顶水平位移、绝对加速度和预应力筋拉应力增量。基准计算中，极端湍流风单独作用时塔顶位移峰值为1.9712 m；七项纯震中最大位移为0.3946 m。在相同评价时窗内，叠加CACS地震动使极端湍流风作用下的位移峰值由1.8267 m增至1.9180 m，叠加PFAS地震动使绝对加速度峰值由0.9325 m/s²增至1.0448 m/s²。疲劳研究采用36组OpenFAST整机计算的100～700 s塔底双向弯矩，开展雨流计数与等效弯矩统计，获得48 070条循环记录及72个分量等效弯矩；在比较指数为4、参考循环数为100 000的条件下，最大等效弯矩为26.802 MN·m。各风速—湍流—弯矩分量组合的等效弯矩样本变异系数为5.37%～18.72%。建立钢塔构造细节、普通钢筋、预应力钢绞线和混凝土的局部应力提取及分工况疲劳损伤评价流程。"
+        }
+      ]
     }
   }
 }
