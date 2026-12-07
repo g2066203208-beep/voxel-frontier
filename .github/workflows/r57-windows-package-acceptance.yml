@@ -55,6 +55,16 @@ jobs:
           [void][System.Management.Automation.Language.Parser]::ParseInput($ps,[ref]$tokens,[ref]$errors)
           if ($errors.Count) { throw ($errors | Out-String) }
           Set-Content -Encoding ascii "$p/bootstrap.ps1" $ps
+          # Place nodal output block immediately after regular END, as required by AeroDyn v3.5.3 parser.
+          $py = Get-Content "$p/run.py" -Raw
+          $old = "  s=s.rstrip()+'\n---------------------- NODE OUTPUTS"
+          if (!$py.Contains($old)) { throw 'Expected nodal block construction missing' }
+          $py = $py.Replace($old, "  end=re.search(r'(?im)^[ \t]*END(?=[ \t]+of input file|[ \t]*$)[^\r\n]*',s);require(end is not None,'Regular END missing');s=s[:end.end()].rstrip()+'\n---------------------- NODE OUTPUTS")
+          $py = $py.Replace('99 BldNd_BlOutNd', '"99" BldNd_BlOutNd')
+          $old = ' ids=sorted({k[1] for k in nd});require('
+          if (!$py.Contains($old)) { throw 'Expected channel gate missing' }
+          $py = $py.Replace($old, " save(out/'channel_inventory.json',{'names':names,'units':units,'matched':len(nd)})" + [Environment]::NewLine + $old)
+          Set-Content -Encoding utf8NoBOM "$p/run.py" $py
           Compress-Archive -Path $p -DestinationPath "$env:RUNNER_TEMP/R57_WIND_LOCAL_TESTED.zip"
           "R57_ROOT=$p" | Out-File -FilePath $env:GITHUB_ENV -Append
       - name: Execute Windows launcher and both real source solvers
