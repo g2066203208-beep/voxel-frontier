@@ -274,7 +274,7 @@
         {
           "id": "v25-ch3-toc-b0452",
           "kind": "text",
-          "text": "　　3.2.4 随机风工况下的整机载荷统计"
+          "text": "　　3.2.4 历史OpenFAST整机算例的载荷统计"
         },
         {
           "id": "v25-ch3-toc-eq-r10-001",
@@ -2031,7 +2031,7 @@
           "id": "b0312",
           "kind": "text",
           "style": "Normal",
-          "text": "本章按场址风况与随机风场、风荷载计算及传递、地震输入、风震工况矩阵的顺序说明分析输入。历史36组整机计算用于运行与载荷统计；另行计算的两组额定风速风载用于本阶段结构输入诊断。两类数据及结论分别报告，整塔动力响应、干接缝结果和材料疲劳评价见后续章节。",
+          "text": "本章说明场址风况、随机风场、风荷载传递和地震动输入。整塔动力分析采用额定风速下独立生成的NTM与1ETM各一条风记录，以及七组双水平地震动。历史36组OpenFAST整机算例仅用于历史运行及截面响应统计，与本阶段整塔荷载输入不属于同一批次，不计入Abaqus风荷载工况数量。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 322
@@ -3586,7 +3586,7 @@
           "id": "wind-r14-010",
           "kind": "text",
           "style": "Normal",
-          "text": "上述六组结果为新生成风场驱动的静止塔架独立准定常风阻，不包含叶片气动力、RNA接口作用和结构运动反馈，亦非历史36组整机响应。在额定风速NTM与1ETM工况中，塔身风阻与独立叶片气动力计算采用相同BTS入流；塔身风荷载已按当前有限元节点映射。轮毂气动力的全局分量及基于名义几何的参考点转换见下文。未将历史塔底反力作为外部气动力叠加。",
+          "text": "上述六组为新生成风场驱动的静止塔筒独立准定常风阻，不包含叶片气动力、RNA接口作用及结构运动反馈。额定风速NTM与1ETM采用相同BTS入流分别计算塔身风阻和独立叶片气动力。R46仅对上述两条风记录完成塔身节点荷载的静态映射核查，未完成原生Abaqus求解；R57在继承的风载基础上组装相应输入。历史OpenFAST塔底反力不作为外部气动力叠加。",
           "has_media": false,
           "has_math": false,
           "online_only": true
@@ -4085,7 +4085,7 @@
           "id": "b0452",
           "kind": "h3",
           "style": "论文一级标题",
-          "text": "3.2.4 随机风工况下的整机载荷统计",
+          "text": "3.2.4 历史OpenFAST整机算例的载荷统计",
           "has_media": false,
           "has_math": false,
           "word_body_index": 597
@@ -4094,7 +4094,7 @@
           "id": "b0496",
           "kind": "text",
           "style": "Normal",
-          "text": "在U_SITE、U_RATED及U_HIST三个平均风速下分别设置NTM、ETM和6个随机种子，生成36组TurbSim风场。每组时长700 s，取100～700 s作为有效统计区间；相同风场已用于36组OpenFAST阻尼敏感性支路的整机筛选。已完成的内容为该筛选支路的响应统计与代表工况选择，不包含精细塔筒独立外气动力时程的生成和映射。",
+          "text": "历史整机计算按三个参考风速、两类湍流及六个随机种子构建36组工况。该批次仅用于OpenFAST整机运行和截面响应统计，不属于当前Abaqus整塔外荷载输入。36组对应的独立塔身气动力、RNA气动力及节点载荷时程尚未完成统一映射，故不纳入本阶段水平接缝动力分析的工况集合。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 639
@@ -4112,7 +4112,7 @@
           "id": "b0507",
           "kind": "text",
           "style": "Normal",
-          "text": "历史36组OpenFAST整机算例均计算至700 s。",
+          "text": "历史OpenFAST运行收据记录36组整机算例均计算至700 s；该记录不表示Abaqus整塔求解完成。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 650
@@ -4157,7 +4157,7 @@
           "id": "b0520",
           "kind": "caption",
           "style": "表题",
-          "text": "表3-14　正常湍流和极端湍流工况的响应统计",
+          "text": "表3-14　历史OpenFAST正常湍流和极端湍流工况响应统计",
           "has_media": false,
           "has_math": false,
           "word_body_index": 663
@@ -4271,11 +4271,11 @@
           "id": "wind36-v9-stat",
           "kind": "figure",
           "style": "图题",
-          "text": "图3-20b　36组历史工况的响应分量绝对峰值与种子离散性",
+          "text": "图3-20b　36组历史OpenFAST工况的响应分量绝对峰值与种子离散性",
           "has_media": false,
           "has_math": false,
           "figure_asset": "./wind-figures/wind36-review/a/06-stat.webp",
-          "figure_caption_match": "图3-20b　36组历史工况的响应分量绝对峰值与种子离散性",
+          "figure_caption_match": "图3-20b　36组历史OpenFAST工况的响应分量绝对峰值与种子离散性",
           "online_only": true
         },
         {
@@ -4291,7 +4291,7 @@
           "id": "b0526",
           "kind": "caption",
           "style": "表题",
-          "text": "表3-15　随机风工况的响应峰值、均方根与等效疲劳载荷",
+          "text": "表3-15　历史OpenFAST工况的响应峰值、均方根与等效载荷",
           "has_media": false,
           "has_math": false,
           "word_body_index": 669
@@ -4884,7 +4884,7 @@
           "id": "r50-eq-001",
           "kind": "text",
           "style": "正文",
-          "text": "为分离外荷载输入与结构响应验证，额定风速下NTM与1ETM分别设置短时风荷载、完整风荷载及与七组地震动组合的独立诊断工况。风载包括塔身风阻与轮毂气动力在名义RNA参考点的等效作用。单独地震工况沿用同一预应力、自重平衡及模态预检模型，各工况相互独立。",
+          "text": "R57整塔输入包采用额定风速NTM及1ETM各一条风荷载记录，分别构建20 s试算与599.95 s全时段纯风输入，并与七组地震动组合。共设置25项输入工况，包括7项纯震、4项纯风（其中2项为同一记录的短段试算）和14项风震联合输入。风载包括塔身风阻与轮毂气动力在名义RNA参考点的等效作用。输入文件的生成及静态核查不等同于原生非线性求解完成；上述两条记录未建立与历史36组随机种子的逐一对应关系。",
           "has_media": false,
           "has_math": false,
           "online_only": true
@@ -4893,7 +4893,7 @@
           "id": "r50-eq-002",
           "kind": "caption",
           "style": "表题",
-          "text": "表3-19　纯风、纯震与风震联合作用的分析参数",
+          "text": "表3-19　R57整塔输入包工况与动力分析参数",
           "has_media": false,
           "has_math": false,
           "online_only": true
@@ -4955,7 +4955,7 @@
         {
           "id": "deg26-4",
           "kind": "text",
-          "text": "150个风载通道投影至塔架模态。NTM和1ETM各取一条风时程，七组地震动均保留原记录的两个水平分量及持续时间。模型以X向东、Y向上、Z向南；地震输入前保留已形成的风振状态。采用分段线性荷载的状态转移积分，积分步长为0.005 s，基准模态阻尼比为1%。联合工况按各组地震的持续时间分别取震后峰值，纯风与纯震则取各自全记录峰值。",
+          "text": "降阶模型将150个风载通道投影至塔筒模态，NTM与1ETM各取一条风时程，不使用历史36组整机截面响应作为外荷载。七组地震动均保留原记录的两个水平分量及持续时间。模型以X向东、Y向上、Z向南；地震输入前保留已形成的风振状态。采用分段线性荷载的状态转移积分，积分步长为0.005 s，基准模态阻尼比为1%。联合工况按各组地震的持续时间分别取震后峰值，纯风与纯震则取各自全记录峰值。",
           "style": "Normal",
           "has_media": false,
           "has_math": false
@@ -5001,7 +5001,7 @@
           "id": "v8r5-summary-1",
           "kind": "text",
           "style": "Normal",
-          "text": "本章给出风场和地震输入的来源、载荷向塔架的传递及研究工况矩阵。历史整机筛选与额定风速下的结构传载诊断使用不同批次数据。风、震输入的数值检查不等于正式场址设计验收或非线性整塔验证。",
+          "text": "本章给出风场、地震动及整塔荷载输入的构建方法。历史36组OpenFAST计算仅提供整机运行和截面响应统计；当前结构分析采用两条额定风速风记录及七组双水平地震动。尚未完成36组随机风的Abaqus节点载荷映射与非线性整塔计算，故不据历史工况数量评价水平接缝张开规律的统计覆盖程度。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 786
@@ -7960,7 +7960,7 @@
     }
   ],
   "online_revision": {
-    "version": "V27",
+    "version": "V28",
     "title_revision": {
       "date": "2026-12-07",
       "previous_title": "钢—混凝土混合式风力机塔架风震响应及水平接缝张开特性研究",
@@ -8087,6 +8087,38 @@
       "table_count": 1,
       "new_references": 8,
       "scope": "继承独立绪论的七类综述及统计图；重新组织段落以适配现行六章；保留第二章新增锚固图和其余章节；两张文献原图引用出版社原始地址。"
+    },
+    "wind_input_evidence_audit": {
+      "date": "2026-12-07",
+      "previous_version": "V27",
+      "historical_openfast_cases": 36,
+      "distinct_r57_wind_records": 2,
+      "r57_input_cases": 25,
+      "formal_36_case_abaqus_input": "NOT_COMPLETED",
+      "formal_36_case_abaqus_results": "NOT_COMPLETED",
+      "source_files": [
+        "research/wind-tower/archive/local-work-evidence-20261004/007_A1_TURBSIM_FINAL_CASE_MATRIX.csv",
+        "research/wind-tower/archive/local-work-evidence-20261004/006_R2_FORMAL_36CASE_STATUS.csv",
+        "public/thesis-studio/inp-archive/R46_WIND_MAPPING/receipt.json",
+        "research/wind-tower/formal-run/R57-v1/cases.csv",
+        "research/wind-tower/formal-run/R57-v1/README.md",
+        "research/wind-tower/experiments/T062/HISTORICAL_DEL_SOURCE_DIVERGENCE_20261006.md"
+      ],
+      "scope": "纠正第三章历史整机统计与当前整塔输入的表述边界；不新增求解结果，不删除已有历史图表，不变更论文题目与章节结构。",
+      "changed_block_ids": [
+        "b0312",
+        "wind-r14-010",
+        "b0452",
+        "b0496",
+        "b0507",
+        "b0520",
+        "wind36-v9-stat",
+        "b0526",
+        "r50-eq-001",
+        "r50-eq-002",
+        "deg26-4",
+        "v8r5-summary-1"
+      ]
     }
   }
 }
