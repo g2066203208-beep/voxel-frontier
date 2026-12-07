@@ -8,6 +8,8 @@ on:
       - 'public/thesis-studio/manuscript-workbench.js'
       - 'public/thesis-studio/manuscript-workbench.css'
       - 'public/thesis-studio/editor-data/latest-manuscript.json'
+      - 'public/thesis-studio/editor-data/manuscript-v8-bem.json'
+      - 'public/thesis-studio/editor-data/owner-published-draft.json'
       - 'tests/thesis-live-e2e.cjs'
       - '.github/workflows/thesis-live-e2e.yml'
   workflow_dispatch:
