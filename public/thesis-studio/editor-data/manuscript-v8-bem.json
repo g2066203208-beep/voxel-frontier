@@ -1163,6 +1163,14 @@
           "text": "参考文献",
           "has_media": false,
           "has_math": false
+        },
+        {
+          "id": "toc-v32-acknowledgments",
+          "kind": "text",
+          "style": "Normal",
+          "text": "致谢",
+          "has_media": false,
+          "has_math": false
         }
       ]
     },
@@ -9134,6 +9142,14 @@
           "text": "[160] PENG W, WANG Z, LI Z. Calculation Method for the Detachment Range and Contact Stress of Horizontal Joints of Precast Concrete Wind Turbine Tower[J]. The Structural Design of Tall and Special Buildings, 2026, 35(8):e70169. DOI:10.1002/tal.70169.",
           "has_media": false,
           "has_math": false
+        },
+        {
+          "id": "v32-acknowledgments",
+          "kind": "h1",
+          "style": "论文章标题",
+          "text": "致谢",
+          "has_math": false,
+          "has_media": false
         }
       ]
     }
@@ -9457,6 +9473,22 @@
         "图5-1": "图5-1",
         "图5-2": "图5-2",
         "表5-1": "表5-1"
+      },
+      "acknowledgments": "仅保留致谢标题，待作者本人填写。",
+      "validation": {
+        "preserved_tables": 37,
+        "unchanged_table_data": true,
+        "preserved_figure_assets": 55,
+        "unchanged_figure_paths": true,
+        "preserved_equations": 23,
+        "unchanged_equation_latex": true,
+        "references": 160,
+        "unchanged_references": true,
+        "existing_body_style_changes": 0,
+        "archived_joint_figures": 5,
+        "archived_joint_tables": 5,
+        "archived_joint_equations": 5,
+        "visual_page_review": "PENDING"
       }
     }
   }
