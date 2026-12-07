@@ -50,3 +50,20 @@ export async function migrateLegacy(source,draft,layout){
 
  return new Uint8Array(await zip(files).arrayBuffer());
 }
+
+/* Only the exact historical cover text is eligible for this one-time migration. */
+export async function migrateCoverTitle(source){
+ const fs=await unzip(source.buffer.slice(source.byteOffset,source.byteOffset+source.byteLength));
+ const f=fs.find(x=>x[0]==='ppt/slides/slide1.xml');
+ if(!f)throw Error('PPTX 缺少封面');
+ const d=new DOMParser().parseFromString(txt.decode(f[1]),'application/xml');
+ const a='http://schemas.openxmlformats.org/drawingml/2006/main';
+ const p='http://schemas.openxmlformats.org/presentationml/2006/main';
+ const old=['10 MW级预应力分节混合塔架','风震响应及干接缝验算边界研究'];
+ const next=['风与地震作用下10 MW级陆上风力机','预应力混凝土—钢混合塔架动力响应研究'];
+ const shape=[...d.getElementsByTagNameNS(p,'sp')].map(s=>[...s.getElementsByTagNameNS(a,'t')]).filter(ts=>ts.map(t=>t.textContent).join('')===old.join(''));
+ if(shape.length!==1||shape[0].length!==2||shape[0].some((t,i)=>t.textContent!==old[i]))return {bytes:source,changed:false};
+ shape[0].forEach((t,i)=>t.textContent=next[i]);
+ f[1]=enc.encode(new XMLSerializer().serializeToString(d));
+ return {bytes:new Uint8Array(await zip(fs).arrayBuffer()),changed:true};
+}
