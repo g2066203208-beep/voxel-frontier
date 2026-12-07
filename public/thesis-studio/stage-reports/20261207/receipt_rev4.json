@@ -1,0 +1,24 @@
+{
+  "version": "rev4",
+  "date": "2026-12-07",
+  "file": "Thesis_Stage_Report_20261207_rev4.docx",
+  "bytes": 1903657,
+  "sha256": "5b5745962b0de2ef412228372a45673732e61a3171a6550c931c7c8fff040122",
+  "git_blob": "ce9828bcbba004de52792eb52c8b8409830935d9",
+  "pages": 11,
+  "figures": 7,
+  "tables": 1,
+  "previous_report_preserved": true,
+  "scope": "阶段汇报修订，未新增物理求解。保留六章目录和原图；补充历史气动力、静力/模态验证、23组降阶基准、同期峰值比较、预应力及参数研究、5秒详细纯风对照和25项输入准备；详细设计预压平衡、叶片节点分布载荷、完整非线性动力及材料疲劳寿命仍待完成。",
+  "evidence": [
+    "5cd54437621769948ef6577f435575380bfdc77e",
+    "a36169b0875fd975bcbb417a833c6313f61ba5f4",
+    "11aea12aa65b7cd379f1bdcd49d8da237db9813f",
+    "8a615dd93306fdce153b056e36c2f54c18198bed",
+    "9358b5ea12aa7a61a5b7795a9d1805f17cd8e9d0",
+    "20f5639a741c40aec895caad9b0867f880f92eee",
+    "f3909be2adf1d69cc6cd34fc69aeecec6b9aaf14",
+    "898c7062a23c1c5b66b6da6da030c19bf89ebd33"
+  ],
+  "verification": "DOCX rendered 11 pages; local Git blob hash matches uploaded binary. Prior stage-report files unchanged."
+}
