@@ -1,0 +1,878 @@
+{
+  "base_blob": "7e9391122d7bcc4ac39a8109910ae51c5d8154e3",
+  "manuscript_commit": "bbaf730fa1251e06b3dd17800e5bf44380ea1231",
+  "changes": [
+    {
+      "id": "b0139",
+      "before": "以10 MW、158 m钢—混凝土混合式风力机塔筒为对象，开展风荷载、地震作用下的动力响应分析及运行风荷载下的疲劳评价研究。建立整塔有限元模型，依据已有静力平衡、推覆和模态结果开展模型校核。结合长期风环境资料、TurbSim随机风场和OpenFAST整机计算，构建风荷载及双水平地震动输入。采用单向风荷载传递的30阶降阶模态模型分别计算两项纯风、七项纯震及十四项风震联合工况，比较塔顶水平位移、绝对加速度和预应力筋拉应力增量。基准计算中，极端湍流风单独作用时塔顶位移峰值为1.9712 m；七项纯震中最大位移为0.3946 m。在相同评价时窗内，叠加CACS地震动使极端湍流风作用下的位移峰值由1.8267 m增至1.9180 m，叠加PFAS地震动使绝对加速度峰值由0.9325 m/s²增至1.0448 m/s²。疲劳研究采用36组归档OpenFAST整机计算的100～700 s塔底双向弯矩，开展雨流计数与等效弯矩统计，获得48 070条循环记录及72个分量等效弯矩；在比较指数为4、参考循环数为100 000的条件下，最大等效弯矩为26.802 MN·m。各风速—湍流—弯矩分量组合的等效弯矩样本变异系数为5.37%～18.72%。建立钢塔构造细节、普通钢筋、预应力钢绞线和混凝土的局部应力提取及分工况疲劳损伤评价流程。当前结果属于整体动力响应和历史载荷谱统计，RNA分布气动力传递及运行态动力参与、完整设计预压非线性风震响应、外气动力映射及构件年损伤和寿命尚需进一步验证。",
+      "after": "以10 MW、158 m钢—混凝土混合式风力机塔筒为对象，开展风荷载、地震作用下的动力响应分析及运行风荷载下的疲劳评价研究。建立整塔有限元模型，通过静力平衡、推覆和模态分析开展模型校核。结合长期风环境资料、TurbSim随机风场和OpenFAST整机计算，构建风荷载及双水平地震动输入。采用单向风荷载传递的30阶降阶模态模型分别计算两项纯风、七项纯震及十四项风震联合工况，比较塔顶水平位移、绝对加速度和预应力筋拉应力增量。基准计算中，极端湍流风单独作用时塔顶位移峰值为1.9712 m；七项纯震中最大位移为0.3946 m。在相同评价时窗内，叠加CACS地震动使极端湍流风作用下的位移峰值由1.8267 m增至1.9180 m，叠加PFAS地震动使绝对加速度峰值由0.9325 m/s²增至1.0448 m/s²。疲劳研究采用36组归档OpenFAST整机计算的100～700 s塔底双向弯矩，开展雨流计数与等效弯矩统计，获得48 070条循环记录及72个分量等效弯矩；在比较指数为4、参考循环数为100 000的条件下，最大等效弯矩为26.802 MN·m。各风速—湍流—弯矩分量组合的等效弯矩样本变异系数为5.37%～18.72%。建立钢塔构造细节、普通钢筋、预应力钢绞线和混凝土的局部应力提取及分工况疲劳损伤评价流程。当前结果属于整体动力响应和历史载荷谱统计，RNA分布气动力传递及运行态动力参与、完整设计预压非线性风震响应、外气动力映射及构件年损伤和寿命尚需进一步验证。"
+    },
+    {
+      "id": "b0139",
+      "before": "以10 MW、158 m钢—混凝土混合式风力机塔筒为对象，开展风荷载、地震作用下的动力响应分析及运行风荷载下的疲劳评价研究。建立整塔有限元模型，通过静力平衡、推覆和模态分析开展模型校核。结合长期风环境资料、TurbSim随机风场和OpenFAST整机计算，构建风荷载及双水平地震动输入。采用单向风荷载传递的30阶降阶模态模型分别计算两项纯风、七项纯震及十四项风震联合工况，比较塔顶水平位移、绝对加速度和预应力筋拉应力增量。基准计算中，极端湍流风单独作用时塔顶位移峰值为1.9712 m；七项纯震中最大位移为0.3946 m。在相同评价时窗内，叠加CACS地震动使极端湍流风作用下的位移峰值由1.8267 m增至1.9180 m，叠加PFAS地震动使绝对加速度峰值由0.9325 m/s²增至1.0448 m/s²。疲劳研究采用36组归档OpenFAST整机计算的100～700 s塔底双向弯矩，开展雨流计数与等效弯矩统计，获得48 070条循环记录及72个分量等效弯矩；在比较指数为4、参考循环数为100 000的条件下，最大等效弯矩为26.802 MN·m。各风速—湍流—弯矩分量组合的等效弯矩样本变异系数为5.37%～18.72%。建立钢塔构造细节、普通钢筋、预应力钢绞线和混凝土的局部应力提取及分工况疲劳损伤评价流程。当前结果属于整体动力响应和历史载荷谱统计，RNA分布气动力传递及运行态动力参与、完整设计预压非线性风震响应、外气动力映射及构件年损伤和寿命尚需进一步验证。",
+      "after": "以10 MW、158 m钢—混凝土混合式风力机塔筒为对象，开展风荷载、地震作用下的动力响应分析及运行风荷载下的疲劳评价研究。建立整塔有限元模型，通过静力平衡、推覆和模态分析开展模型校核。结合长期风环境资料、TurbSim随机风场和OpenFAST整机计算，构建风荷载及双水平地震动输入。采用单向风荷载传递的30阶降阶模态模型分别计算两项纯风、七项纯震及十四项风震联合工况，比较塔顶水平位移、绝对加速度和预应力筋拉应力增量。基准计算中，极端湍流风单独作用时塔顶位移峰值为1.9712 m；七项纯震中最大位移为0.3946 m。在相同评价时窗内，叠加CACS地震动使极端湍流风作用下的位移峰值由1.8267 m增至1.9180 m，叠加PFAS地震动使绝对加速度峰值由0.9325 m/s²增至1.0448 m/s²。疲劳研究采用36组OpenFAST整机计算的100～700 s塔底双向弯矩，开展雨流计数与等效弯矩统计，获得48 070条循环记录及72个分量等效弯矩；在比较指数为4、参考循环数为100 000的条件下，最大等效弯矩为26.802 MN·m。各风速—湍流—弯矩分量组合的等效弯矩样本变异系数为5.37%～18.72%。建立钢塔构造细节、普通钢筋、预应力钢绞线和混凝土的局部应力提取及分工况疲劳损伤评价流程。当前结果属于整体动力响应和历史载荷谱统计，RNA分布气动力传递及运行态动力参与、完整设计预压非线性风震响应、外气动力映射及构件年损伤和寿命尚需进一步验证。"
+    },
+    {
+      "id": "b0139",
+      "before": "以10 MW、158 m钢—混凝土混合式风力机塔筒为对象，开展风荷载、地震作用下的动力响应分析及运行风荷载下的疲劳评价研究。建立整塔有限元模型，通过静力平衡、推覆和模态分析开展模型校核。结合长期风环境资料、TurbSim随机风场和OpenFAST整机计算，构建风荷载及双水平地震动输入。采用单向风荷载传递的30阶降阶模态模型分别计算两项纯风、七项纯震及十四项风震联合工况，比较塔顶水平位移、绝对加速度和预应力筋拉应力增量。基准计算中，极端湍流风单独作用时塔顶位移峰值为1.9712 m；七项纯震中最大位移为0.3946 m。在相同评价时窗内，叠加CACS地震动使极端湍流风作用下的位移峰值由1.8267 m增至1.9180 m，叠加PFAS地震动使绝对加速度峰值由0.9325 m/s²增至1.0448 m/s²。疲劳研究采用36组OpenFAST整机计算的100～700 s塔底双向弯矩，开展雨流计数与等效弯矩统计，获得48 070条循环记录及72个分量等效弯矩；在比较指数为4、参考循环数为100 000的条件下，最大等效弯矩为26.802 MN·m。各风速—湍流—弯矩分量组合的等效弯矩样本变异系数为5.37%～18.72%。建立钢塔构造细节、普通钢筋、预应力钢绞线和混凝土的局部应力提取及分工况疲劳损伤评价流程。当前结果属于整体动力响应和历史载荷谱统计，RNA分布气动力传递及运行态动力参与、完整设计预压非线性风震响应、外气动力映射及构件年损伤和寿命尚需进一步验证。",
+      "after": "以10 MW、158 m钢—混凝土混合式风力机塔筒为对象，开展风荷载、地震作用下的动力响应分析及运行风荷载下的疲劳评价研究。建立整塔有限元模型，通过静力平衡、推覆和模态分析开展模型校核。结合长期风环境资料、TurbSim随机风场和OpenFAST整机计算，构建风荷载及双水平地震动输入。采用单向风荷载传递的30阶降阶模态模型分别计算两项纯风、七项纯震及十四项风震联合工况，比较塔顶水平位移、绝对加速度和预应力筋拉应力增量。基准计算中，极端湍流风单独作用时塔顶位移峰值为1.9712 m；七项纯震中最大位移为0.3946 m。在相同评价时窗内，叠加CACS地震动使极端湍流风作用下的位移峰值由1.8267 m增至1.9180 m，叠加PFAS地震动使绝对加速度峰值由0.9325 m/s²增至1.0448 m/s²。疲劳研究采用36组OpenFAST整机计算的100～700 s塔底双向弯矩，开展雨流计数与等效弯矩统计，获得48 070条循环记录及72个分量等效弯矩；在比较指数为4、参考循环数为100 000的条件下，最大等效弯矩为26.802 MN·m。各风速—湍流—弯矩分量组合的等效弯矩样本变异系数为5.37%～18.72%。建立钢塔构造细节、普通钢筋、预应力钢绞线和混凝土的局部应力提取及分工况疲劳损伤评价流程。"
+    },
+    {
+      "id": "b0142",
+      "before": "A 158 m steel–concrete hybrid tower supporting a 10 MW wind turbine is investigated for dynamic response under wind and earthquake actions and fatigue assessment under operational wind loads. A whole-tower finite element model is assessed against available static equilibrium, pushover and modal results. Long-term wind statistics, TurbSim turbulent inflow and OpenFAST wind turbine simulations provide the basis for wind loading and paired horizontal ground motions. A reduced-order model retaining 30 modes and one-way wind-load transfer is used for two wind-only, seven earthquake-only and fourteen combined input cases. Tower-top horizontal displacement, absolute acceleration and incremental tendon tensile stress are compared. The peak displacement under extreme turbulence alone is 1.9712 m; the largest earthquake-only displacement is 0.3946 m. Within matched evaluation windows, adding the CACS ground motion increases the extreme-turbulence displacement peak from 1.8267 to 1.9180 m, while adding the PFAS ground motion increases the absolute acceleration peak from 0.9325 to 1.0448 m/s². Rainflow counting of biaxial tower-base bending moments from 100 to 700 s in 36 archived OpenFAST simulations yields 48,070 cycle records and 72 component damage-equivalent moments. With a comparison exponent of 4 and 100,000 reference cycles, the largest equivalent moment is 26.802 MN·m. The sample coefficients of variation of the equivalent moments across wind-speed, turbulence and moment-component groups range from 5.37% to 18.72%. Procedures for local stress extraction and case-weighted fatigue assessment of steel tower details, reinforcing bars, prestressing strands and concrete are presented. The available results concern global dynamic response and historical load spectra; distributed aerodynamic load transfer and operational rotor–nacelle assembly dynamics, complete nonlinear wind–earthquake response under design prestress, external-load mapping, and annual component damage and fatigue life remain to be verified.",
+      "after": "A 158 m steel–concrete hybrid tower supporting a 10 MW wind turbine is investigated for dynamic response under wind and earthquake actions and fatigue assessment under operational wind loads. A whole-tower finite element model is assessed through static equilibrium, pushover and modal analyses. Long-term wind statistics, TurbSim turbulent inflow and OpenFAST wind turbine simulations provide the basis for wind loading and paired horizontal ground motions. A reduced-order model retaining 30 modes and one-way wind-load transfer is used for two wind-only, seven earthquake-only and fourteen combined input cases. Tower-top horizontal displacement, absolute acceleration and incremental tendon tensile stress are compared. The peak displacement under extreme turbulence alone is 1.9712 m; the largest earthquake-only displacement is 0.3946 m. Within matched evaluation windows, adding the CACS ground motion increases the extreme-turbulence displacement peak from 1.8267 to 1.9180 m, while adding the PFAS ground motion increases the absolute acceleration peak from 0.9325 to 1.0448 m/s². Rainflow counting of biaxial tower-base bending moments from 100 to 700 s in 36 archived OpenFAST simulations yields 48,070 cycle records and 72 component damage-equivalent moments. With a comparison exponent of 4 and 100,000 reference cycles, the largest equivalent moment is 26.802 MN·m. The sample coefficients of variation of the equivalent moments across wind-speed, turbulence and moment-component groups range from 5.37% to 18.72%. Procedures for local stress extraction and case-weighted fatigue assessment of steel tower details, reinforcing bars, prestressing strands and concrete are presented. The available results concern global dynamic response and historical load spectra; distributed aerodynamic load transfer and operational rotor–nacelle assembly dynamics, complete nonlinear wind–earthquake response under design prestress, external-load mapping, and annual component damage and fatigue life remain to be verified."
+    },
+    {
+      "id": "b0142",
+      "before": "A 158 m steel–concrete hybrid tower supporting a 10 MW wind turbine is investigated for dynamic response under wind and earthquake actions and fatigue assessment under operational wind loads. A whole-tower finite element model is assessed through static equilibrium, pushover and modal analyses. Long-term wind statistics, TurbSim turbulent inflow and OpenFAST wind turbine simulations provide the basis for wind loading and paired horizontal ground motions. A reduced-order model retaining 30 modes and one-way wind-load transfer is used for two wind-only, seven earthquake-only and fourteen combined input cases. Tower-top horizontal displacement, absolute acceleration and incremental tendon tensile stress are compared. The peak displacement under extreme turbulence alone is 1.9712 m; the largest earthquake-only displacement is 0.3946 m. Within matched evaluation windows, adding the CACS ground motion increases the extreme-turbulence displacement peak from 1.8267 to 1.9180 m, while adding the PFAS ground motion increases the absolute acceleration peak from 0.9325 to 1.0448 m/s². Rainflow counting of biaxial tower-base bending moments from 100 to 700 s in 36 archived OpenFAST simulations yields 48,070 cycle records and 72 component damage-equivalent moments. With a comparison exponent of 4 and 100,000 reference cycles, the largest equivalent moment is 26.802 MN·m. The sample coefficients of variation of the equivalent moments across wind-speed, turbulence and moment-component groups range from 5.37% to 18.72%. Procedures for local stress extraction and case-weighted fatigue assessment of steel tower details, reinforcing bars, prestressing strands and concrete are presented. The available results concern global dynamic response and historical load spectra; distributed aerodynamic load transfer and operational rotor–nacelle assembly dynamics, complete nonlinear wind–earthquake response under design prestress, external-load mapping, and annual component damage and fatigue life remain to be verified.",
+      "after": "A 158 m steel–concrete hybrid tower supporting a 10 MW wind turbine is investigated for dynamic response under wind and earthquake actions and fatigue assessment under operational wind loads. A whole-tower finite element model is assessed through static equilibrium, pushover and modal analyses. Long-term wind statistics, TurbSim turbulent inflow and OpenFAST wind turbine simulations provide the basis for wind loading and paired horizontal ground motions. A reduced-order model retaining 30 modes and one-way wind-load transfer is used for two wind-only, seven earthquake-only and fourteen combined input cases. Tower-top horizontal displacement, absolute acceleration and incremental tendon tensile stress are compared. The peak displacement under extreme turbulence alone is 1.9712 m; the largest earthquake-only displacement is 0.3946 m. Within matched evaluation windows, adding the CACS ground motion increases the extreme-turbulence displacement peak from 1.8267 to 1.9180 m, while adding the PFAS ground motion increases the absolute acceleration peak from 0.9325 to 1.0448 m/s². Rainflow counting of biaxial tower-base bending moments from 100 to 700 s in 36 OpenFAST simulations yields 48,070 cycle records and 72 component damage-equivalent moments. With a comparison exponent of 4 and 100,000 reference cycles, the largest equivalent moment is 26.802 MN·m. The sample coefficients of variation of the equivalent moments across wind-speed, turbulence and moment-component groups range from 5.37% to 18.72%. Procedures for local stress extraction and case-weighted fatigue assessment of steel tower details, reinforcing bars, prestressing strands and concrete are presented. The available results concern global dynamic response and historical load spectra; distributed aerodynamic load transfer and operational rotor–nacelle assembly dynamics, complete nonlinear wind–earthquake response under design prestress, external-load mapping, and annual component damage and fatigue life remain to be verified."
+    },
+    {
+      "id": "b0142",
+      "before": "A 158 m steel–concrete hybrid tower supporting a 10 MW wind turbine is investigated for dynamic response under wind and earthquake actions and fatigue assessment under operational wind loads. A whole-tower finite element model is assessed through static equilibrium, pushover and modal analyses. Long-term wind statistics, TurbSim turbulent inflow and OpenFAST wind turbine simulations provide the basis for wind loading and paired horizontal ground motions. A reduced-order model retaining 30 modes and one-way wind-load transfer is used for two wind-only, seven earthquake-only and fourteen combined input cases. Tower-top horizontal displacement, absolute acceleration and incremental tendon tensile stress are compared. The peak displacement under extreme turbulence alone is 1.9712 m; the largest earthquake-only displacement is 0.3946 m. Within matched evaluation windows, adding the CACS ground motion increases the extreme-turbulence displacement peak from 1.8267 to 1.9180 m, while adding the PFAS ground motion increases the absolute acceleration peak from 0.9325 to 1.0448 m/s². Rainflow counting of biaxial tower-base bending moments from 100 to 700 s in 36 OpenFAST simulations yields 48,070 cycle records and 72 component damage-equivalent moments. With a comparison exponent of 4 and 100,000 reference cycles, the largest equivalent moment is 26.802 MN·m. The sample coefficients of variation of the equivalent moments across wind-speed, turbulence and moment-component groups range from 5.37% to 18.72%. Procedures for local stress extraction and case-weighted fatigue assessment of steel tower details, reinforcing bars, prestressing strands and concrete are presented. The available results concern global dynamic response and historical load spectra; distributed aerodynamic load transfer and operational rotor–nacelle assembly dynamics, complete nonlinear wind–earthquake response under design prestress, external-load mapping, and annual component damage and fatigue life remain to be verified.",
+      "after": "A 158 m steel–concrete hybrid tower supporting a 10 MW wind turbine is investigated for dynamic response under wind and earthquake actions and fatigue assessment under operational wind loads. A whole-tower finite element model is assessed through static equilibrium, pushover and modal analyses. Long-term wind statistics, TurbSim turbulent inflow and OpenFAST wind turbine simulations provide the basis for wind loading and paired horizontal ground motions. A reduced-order model retaining 30 modes and one-way wind-load transfer is used for two wind-only, seven earthquake-only and fourteen combined input cases. Tower-top horizontal displacement, absolute acceleration and incremental tendon tensile stress are compared. The peak displacement under extreme turbulence alone is 1.9712 m; the largest earthquake-only displacement is 0.3946 m. Within matched evaluation windows, adding the CACS ground motion increases the extreme-turbulence displacement peak from 1.8267 to 1.9180 m, while adding the PFAS ground motion increases the absolute acceleration peak from 0.9325 to 1.0448 m/s². Rainflow counting of biaxial tower-base bending moments from 100 to 700 s in 36 OpenFAST simulations yields 48,070 cycle records and 72 component damage-equivalent moments. With a comparison exponent of 4 and 100,000 reference cycles, the largest equivalent moment is 26.802 MN·m. The sample coefficients of variation of the equivalent moments across wind-speed, turbulence and moment-component groups range from 5.37% to 18.72%. Procedures for local stress extraction and case-weighted fatigue assessment of steel tower details, reinforcing bars, prestressing strands and concrete are presented."
+    },
+    {
+      "id": "ch1-integrated-20261206-007",
+      "before": "长期随机风荷载造成大量应力循环，混凝土、普通钢筋、预应力钢绞线和钢塔构造细节的疲劳评价需要分别考虑局部应力历程、疲劳模型及运行风况权重[95,142,143]。因此，有必要将整体动力响应与长期循环荷载特征相联系，在明确模型适用条件的基础上分析不同荷载与预应力配置对结构的影响。",
+      "after": "长期随机风荷载使混凝土、普通钢筋、预应力钢绞线和钢塔构造细节产生反复应力循环。各材料的疲劳损伤取决于局部应力历程、材料疲劳特性及运行风况的概率分布[95,142,143]。"
+    },
+    {
+      "id": "ch1-integrated-20261206-008",
+      "before": "本文以何泽瑜研究的158 m混合塔架原型[1]和DTU 10 MW参考机组[2]组成研究对象。塔架由112 m混凝土段与46 m钢塔段组成，下部混凝土塔段划分为31节。湖北嘉鱼用于环境荷载参考区域，不代表当地实际建成的同型号机组。本文以数值研究为主，区分低预压原生整塔算例、设计预压降阶计算的适用范围。",
+      "after": "本文以何泽瑜[1]研究的158 m混合塔筒和DTU 10 MW参考机组[2]为结构原型，以下部112 m混凝土塔段与上部46 m钢塔段组成研究模型，其中混凝土塔段分为31节。风环境及地震动参数以湖北嘉鱼地区为研究区域，采用数值模拟研究结构动力响应。"
+    },
+    {
+      "id": "ch1-integrated-20261206-011",
+      "before": "预制节段式混塔通过纵向预应力使混凝土节段保持压紧，并由钢—混凝土转换区实现钢塔与混凝土塔段之间的传力。Dong等[148]以由31节混凝土塔段构成的工程混塔为对象，讨论不同结构分析方法及转换区受力的影响因素，其结构及转换区布置见图1-2。该工程的混凝土段高度与本文对象接近，但其预应力构造和设计参数不能直接移用。",
+      "after": "预制节段式混塔通过纵向预应力使混凝土节段保持压紧，并由钢—混凝土转换区实现钢塔与混凝土塔段之间的传力。Dong等[148]以由31节混凝土塔段构成的工程混塔为对象，研究结构分析方法及转换区受力的影响因素，其结构与转换区布置见图1-2。"
+    },
+    {
+      "id": "ch1-integrated-20261206-013",
+      "before": "水平接缝是节段塔筒的重要传力部位。Fürll等[145]通过试验及分析考察干接缝在组合荷载下的承载行为；Tan等[86,98]研究水平接缝的扭转与压弯性能；Ren等[88,99]讨论水平接缝压弯及开口后的受力机制。已有研究为接缝法向接触、开口和切向传力分析提供了依据。接触面积、最大开口和抗滑移性能对应不同响应量，应分别评价。",
+      "after": "水平接缝是节段塔筒的重要传力部位。Fürll等[145]通过试验及分析考察干接缝在组合荷载下的承载行为；Tan等[86,98]研究水平接缝的扭转与压弯性能；Ren等[88,99]讨论水平接缝压弯及开口后的受力机制。"
+    },
+    {
+      "id": "ch1-integrated-20261206-017",
+      "before": "风轮—机舱组件（rotor–nacelle assembly，RNA）的质量、质心偏置和转动惯量影响塔架动力特性。Xing等[101]将上部组件等效为偏心质量与转动惯量，并结合运行模态识别研究混塔的动力特性；其精细有限元构件表达见图1-3。模型简化应针对所关注的频带与响应量进行评价，尤其需要区分塔架低阶整体振动和叶片柔性振动。",
+      "after": "风轮—机舱组件（rotor–nacelle assembly，RNA）的质量、质心偏置和转动惯量影响塔筒动力特性。Xing等[101]将上部组件等效为偏心质量与转动惯量，并结合运行模态识别研究混塔动力特性；精细有限元模型见图1-3。RNA等效模型的精度与目标频带及振型特征有关。"
+    },
+    {
+      "id": "v323-ch1-rna-review",
+      "before": "Cheng等[64]在混塔动力特性分析中考虑RNA质量偏心、转动惯量及预应力的影响，并以有限元模型进行对照。上述等效方式主要面向塔筒整体振动；若研究叶片柔性、转子旋转及其与塔筒振动之间的相互影响，还需对叶片动力特性和运动自由度进行独立校核。",
+      "after": "Cheng等[64]在混塔动力特性分析中考虑RNA质量偏心、转动惯量及预应力的影响，并与有限元结果进行比较。偏心质量与转动惯量等效模型主要描述塔筒整体振动，柔性叶片与旋转运动的动力效应则取决于叶片结构及转子自由度的建模方式。"
+    },
+    {
+      "id": "ch1-integrated-20261206-016",
+      "before": "何泽瑜[1]建立大型混塔风力机动力学模型，并结合有限元分析开展静力、模态及荷载响应比较，为本文确定塔架原型和整机—塔架模型的对照方法提供直接参考。Xu等[100]采用联合仿真研究混塔风力机的非线性响应，李守振等[114]讨论几何二阶效应对混塔动力响应的影响。整体刚度与频率的吻合并不能代替材料应力响应的验证。",
+      "after": "何泽瑜[1]建立大型混塔风力机动力学模型，并结合有限元分析开展静力、模态及荷载响应比较。Xu等[100]采用联合仿真研究混塔风力机的非线性响应，李守振等[114]讨论几何二阶效应对混塔动力响应的影响。"
+    },
+    {
+      "id": "ch1-integrated-20261206-019",
+      "before": "Hao等[91]结合振动台试验与数值分析研究预制混塔的静动力影响因素，表明整体频率对局部连接参数的敏感程度与局部受力状态不必一致。整体模型校核之外，材料应力的提取还需核查局部离散精度。",
+      "after": "Hao等[91]结合振动台试验与数值分析研究预制混塔静动力响应的影响因素，指出整体频率与局部受力对连接参数的敏感性存在差异。"
+    },
+    {
+      "id": "ch1-integrated-20261206-021",
+      "before": "长期风环境统计是选取代表风况及确定疲劳权重的基础。Hersbach等[152]介绍了ERA5全球再分析系统；Ma等[112]和Jourdier[113]的风数据研究为再分析资料的应用及高度外推提供参考。再分析风速可用于区域长期统计，但受时空分辨率和局部地形影响，不能替代场址测风或直接作为高频湍流时程。",
+      "after": "长期风环境统计是选取代表风况及确定疲劳权重的基础。Hersbach等[152]介绍ERA5全球再分析系统；Ma等[112]和Jourdier[113]研究再分析风数据的应用及高度外推。再分析风速的统计精度受时空分辨率与局部地形影响。"
+    },
+    {
+      "id": "ch1-integrated-20261206-023",
+      "before": "针对混塔结构的风致响应，Xu等[100]的联合仿真研究表明整机载荷与结构非线性分析需要适当衔接。风轮气动力、塔身分布风阻和RNA惯性应具有清晰的荷载归属；模型之间的外载荷传递应保持坐标、参考点、时间轴、合力及合力矩的一致性。塔底反力属于结构响应，不能直接作为外部风荷载重复施加。",
+      "after": "Xu等[100]通过联合仿真研究混塔风力机的风致非线性响应。风轮气动力、塔身分布风阻及RNA惯性作用构成不同的动力项，模型间荷载传递涉及坐标变换、参考点移置、时间同步及力系平衡。"
+    },
+    {
+      "id": "v323-ch1-co-sim-review",
+      "before": "Wang等[20]建立面向陆上钢—混凝土混合塔风力机的高保真联合仿真模型，Xu等[100]进一步研究混塔非线性动力响应。与给定外载荷的单向回放相比，联合求解还需明确塔顶接口运动及载荷的交换关系。RNA的结构等效精度、气动力作用位置及气动反馈是不同层次的问题，须采用相应响应指标验证。",
+      "after": "Wang等[20]建立陆上钢—混凝土混合塔风力机高保真联合仿真模型。联合仿真通过塔顶接口交换子系统的运动和载荷，区别于预计算气动力的单向传递；其计算精度与RNA结构离散、气动力分布及气动反馈有关。"
+    },
+    {
+      "id": "ch1-integrated-20261206-026",
+      "before": "对于大型高柔塔架，单一峰值加速度不足以反映地震输入的动力需求，记录的频谱、持续时间及水平分量方向均需结合结构有效模态范围考察。地震动输入的选取和幅值处理应与适用的区域参数和目标谱相协调，本文的研究性目标谱与正式场址设计谱验收应加以区分。",
+      "after": "大型高柔塔筒的地震响应与地震动幅值、频谱、持续时间、输入方向及结构模态特性有关。地震动选取与调幅以区域地震参数和目标反应谱为依据。"
+    },
+    {
+      "id": "ch1-integrated-20261206-029",
+      "before": "Wang等[154]以160 m级混塔为对象研究风震共同作用下的动力响应，公开摘要表明其采用同时施加风和地震荷载的数值分析方法。Wang等[144]另以163.24 m混塔为对象，分别讨论强风、地震及预应力增强方案。上述研究说明混塔风震分析及预应力影响已有研究基础，本文应重点考察相同结构及输入条件下不同响应量的控制工况与材料应力需求，而非将荷载叠加本身作为创新。",
+      "after": "Wang等[154]研究160 m级混塔在风震共同作用下的动力响应；Wang等[144]以163.24 m混塔为对象，分析强风、不同地震水平及预应力增强条件下的结构响应。"
+    },
+    {
+      "id": "ch1-integrated-20261206-034",
+      "before": "Kenna[156]分别采用与钢塔和混凝土塔段相适配的疲劳评价方法，并考虑混凝土的长期受压状态。李泽宇[155]结合多尺度有限元分析，分别确定钢塔、混凝土、普通钢筋及预应力筋的疲劳评价区域。Li等[63]的混塔试验与双尺度数值研究、Ren等[88,99]的局部传力研究为材料应力提取提供结构分析依据。接缝接触状态属于局部传力条件，不直接作为材料疲劳损伤指标。",
+      "after": "Kenna[156]分别采用与钢塔和混凝土塔段相适配的疲劳评价方法，并考虑混凝土的长期受压状态。李泽宇[155]结合多尺度有限元分析，分别确定钢塔、混凝土、普通钢筋及预应力筋的疲劳评价区域。Li等[63]通过混塔试验及双尺度数值模型研究结构受力，Ren等[88,99]分析水平接缝的压弯传力机制。"
+    },
+    {
+      "id": "v32-intro-life",
+      "before": "长期疲劳评价需要将各运行状态和风速区间的短期损伤按场址概率或事件频率加权，区别整体等效载荷与材料累积损伤。Huang等[95]和Qu等[143]的研究为预应力状态、材料应力及长期风况的综合评价提供参考。",
+      "after": "长期疲劳损伤由不同运行状态及风况区间的短期损伤按持续时间或事件频率累积。Huang等[95]和Qu等[143]分别研究预应力状态、局部应力及长期风速概率对疲劳损伤的影响。"
+    },
+    {
+      "id": "ch1-integrated-20261206-039",
+      "before": "已有研究为混合塔筒结构建模、风震动力分析及材料疲劳评价提供了基础。针对本文的研究对象及荷载条件，需要明确以下问题。",
+      "after": "针对10 MW级混合塔筒的风震响应及风致疲劳分析，本文研究以下三个问题。"
+    },
+    {
+      "id": "ch1-integrated-20261206-040",
+      "before": "（1）不同荷载条件下的动力需求。纯风、纯震和风震联合输入下的控制响应可能不同，应依据相同评价时窗、同步响应及一致的模型参数比较位移、加速度和筋束应力，考察预应力及阻尼等参数对控制工况的影响。",
+      "after": "（1）风震动力响应的控制工况。比较纯风、纯震和风震联合输入下的位移、加速度与筋束应力增量，分析预应力配置、阻尼及地震动输入时刻对响应峰值和控制工况的影响。"
+    },
+    {
+      "id": "ch1-integrated-20261206-041",
+      "before": "（2）整体响应与材料应力的联系。预应力、结构刚度及局部边界条件影响各材料的初始应力和循环应力，还需明确RNA惯性、外部气动力和结构运动的传递关系，区分塔顶等效加载与叶片分布加载的适用范围，并核查结构离散精度及固定材料点应力提取方法。",
+      "after": "（2）整体动力响应与材料应力。研究RNA惯性特性及外部气动力的传递关系，分析预应力、结构刚度和边界条件对材料初始应力及循环应力的影响。"
+    },
+    {
+      "id": "ch1-integrated-20261206-042",
+      "before": "（3）随机风载荷谱与构件疲劳评价的衔接。整机输出的塔底弯矩反映整体响应，不能直接代替材料点应力；应建立外气动力时程、有限元局部应力、循环计数、材料疲劳曲线及运行时间权重之间的对应关系，明确风况覆盖对年损伤评价的影响。",
+      "after": "（3）随机风载荷谱与构件疲劳。建立外部气动力、局部材料应力、循环统计及材料疲劳损伤之间的计算关系，考察风况概率分布对长期损伤的影响。"
+    },
+    {
+      "id": "ch1-integrated-20261206-044",
+      "before": "（1）建立158 m混合塔架有限元模型，说明几何与材料、普通钢筋、预应力筋、节段接触、上部组件等效、质量与惯性参数及边界条件，依据已有静力平衡、历史推覆和模态结果开展模型校核。",
+      "after": "（1）建立158 m混合塔筒有限元模型，确定结构几何、材料本构、配筋、预应力、节段连接、RNA惯性参数及边界条件，开展静力平衡、推覆及模态分析。"
+    },
+    {
+      "id": "ch1-integrated-20261206-045",
+      "before": "（2）利用2005—2025年ERA5资料开展嘉鱼参考区域风况统计，结合TurbSim与OpenFAST计算随机风场及整机荷载，确定风轮气动力和塔身风阻向塔筒模型的传递方法，核查塔顶等效加载的适用条件，并以叶片分布加载及运动反馈为进一步验证方向；选择并处理双水平地震动，建立纯风、纯震及风震联合输入工况。",
+      "after": "（2）基于2005—2025年ERA5资料统计嘉鱼地区风况，采用TurbSim生成随机风场，以OpenFAST计算整机气动荷载，建立风轮合力系与塔身分布风阻的等效加载方法；选取并处理双水平地震动，构建纯风、纯震及风震联合输入工况。"
+    },
+    {
+      "id": "ch1-integrated-20261206-047",
+      "before": "（4）对36组历史OpenFAST整机计算结果开展塔底双向弯矩雨流计数和等效弯矩统计，建立钢塔构造细节、普通钢筋、预应力钢绞线及混凝土的局部应力提取和疲劳损伤累积流程，分析运行风况的时间加权及样本覆盖。完整外气动力映射、固定材料点应力时程及相应年损伤和疲劳寿命仍需进一步计算。",
+      "after": "（4）对36组OpenFAST整机计算的塔底双向弯矩进行雨流计数及等效弯矩统计，建立钢塔构造细节、普通钢筋、预应力钢绞线和混凝土的局部应力提取及疲劳损伤累积方法，分析运行风况的时间权重。"
+    },
+    {
+      "id": "ch1-integrated-20261206-049",
+      "before": "本文依次开展混合塔筒有限元建模与校核、风荷载及地震动输入、RNA载荷传递核查、整体动力响应与材料应力分析，以及运行风荷载下的载荷谱统计与构件疲劳评价。动力响应分析用于确定不同荷载条件下的结构需求，疲劳研究以随机风工况及材料应力时程为基础。研究技术路线见图1-4。",
+      "after": "本文依次开展混合塔筒有限元建模与校核、随机风场及地震动输入、风震动力响应分析、运行风荷载谱统计与材料疲劳评价。技术路线见图1-4。"
+    },
+    {
+      "id": "b0184",
+      "before": "本章说明研究对象、有限元模型建立及基线验证。首先给出塔架几何和参数来源，再说明材料、钢筋、预应力、接缝、上部质量及边界条件。模型校核包括质量与惯性属性、静力响应、自振特性及离散精度，分别说明已核对的量和适用范围；配筋构造候选、阻尼推导和求解控制记录另见第二章技术附录。",
+      "after": "本章介绍研究对象、结构几何、材料本构、配筋及预应力构造，建立混合塔筒有限元模型，并从质量与惯性属性、静力响应、自振特性及离散精度等方面开展模型校核。配筋计算与阻尼推导见第二章技术附录。"
+    },
+    {
+      "id": "v32-structure-rebar",
+      "before": "混凝土塔段纵筋数量见表2-2，环向钢筋与预应力构造的具体取值及模型实现见第2.3.2节。历史低预压与设计预压配置分别列示，不混用其构造参数及计算结果。",
+      "after": "混凝土塔段纵筋数量见表2-2，环向钢筋及预应力构造见第2.3.2节。"
+    },
+    {
+      "id": "r16-cdp-limits",
+      "before": "图2-2为材料本构输入关系，非试验或有限元求解输出。现有受拉输入从低于峰值的应力开始，峰前开裂应变处理及基于断裂能的软化正则化尚需通过材料试件验证。",
+      "after": "图2-2为单轴应力—应变及损伤因子的本构输入曲线。受拉软化段的首个输入应力低于峰值。"
+    },
+    {
+      "id": "v32b-cdp-native",
+      "before": "R57原生导出修复时发现C65及C70的拉伸损伤表未完整保留。恢复两类材料的拉伸损伤表后，材料输入预检通过。历史C65单轴受拉数值对照将最大增量由0.002 s减至0.0005 s，归一化曲线最大误差由0.13772%变为0.13746%，但末端节点相对应力偏差仍约10.04%。该对照说明单轴曲线整体误差与软化末端误差需分别检查，不能作为整塔网格收敛或材料疲劳验证。",
+      "after": "R57模型的C65及C70均设置拉伸损伤表。C65单轴受拉数值分析中，最大时间增量由0.002 s减至0.0005 s时，归一化曲线最大误差由0.13772%降至0.13746%，软化末端节点相对应力偏差约为10.04%。"
+    },
+    {
+      "id": "b0200",
+      "before": "普通钢筋采用T3D2桁架单元，以Embedded约束与混凝土实体连接。原型复现模型、历史低预压模型与构造候选的钢筋取值不可混用：何泽瑜原型复现沿用原文S345数值材料名称（不将其作为规范钢筋牌号），T057独立模型使用HRB335，归档REV25模型使用HRB400纵筋与环筋及HPB300拉筋。候选配筋及其截面筛查在技术附录单独列示，不作为现有整塔模型的构造验收。",
+      "after": "普通钢筋采用T3D2桁架单元，通过Embedded约束与混凝土实体连接。何泽瑜原型复现模型沿用其数值材料标识S345；T057模型采用HRB335；REV25模型的纵筋、环筋及拉筋分别采用HRB400、HRB400及HPB300。配筋构造及截面承载力计算见第二章技术附录。"
+    },
+    {
+      "id": "v32b-metal-params",
+      "before": "文献[100]针对同一10 MW、158 m混合塔筒给出的普通钢筋HRB335弹性模量为200 GPa，屈服强度和抗拉强度分别为335 MPa和455 MPa；钢塔Q345对应参数分别为206 GPa、345 MPa和470 MPa。T057对照模型采用上述材料参数，另取强化段切线模量为初始弹性模量的0.01倍作为独立本构假设，并将工程应力、应变转换为真应力及塑性应变。该历史对照的强化参数非文献[100]直接给定，亦不能替代R57实际钢筋牌号及塑性输入表。",
+      "after": "文献[100]中，HRB335普通钢筋的弹性模量、屈服强度及抗拉强度分别为200 GPa、335 MPa及455 MPa，Q345结构钢的对应参数分别为206 GPa、345 MPa及470 MPa。T057模型采用上述参数，强化段切线模量取初始弹性模量的0.01倍，并将工程应力、应变转换为真应力及塑性应变。"
+    },
+    {
+      "id": "rev25-rebar-intro",
+      "before": "何泽瑜[1]给出了混凝土塔段纵向钢筋根数及钢筋网建模方式，但未给出环向钢筋直径、间距和拉结筋的具体构造参数。本文将普通钢筋构造补全与截面承载力验算分开。依据NB/T 10907—2021《风电机组混凝土—钢混合塔筒设计规范》[138]第6.3.1、6.3.2条进行抗剪和剪扭验算，并以GB 50135—2019《高耸结构设计标准》[139]第6.5.3、6.5.5～6.5.8条作为构造核查的补充依据。双层钢筋网、拉筋直径和间距、保护层及连接构造应分别核查；高耸结构标准的适用性不能替代风机混塔专项规范验算。",
+      "after": "何泽瑜[1]给出混凝土塔段纵向钢筋根数及钢筋网建模方式。本文依据NB/T 10907—2021《风电机组混凝土—钢混合塔筒设计规范》[138]第6.3.1、6.3.2条开展抗剪及剪扭计算，并结合GB 50135—2019《高耸结构设计标准》[139]第6.5.3、6.5.5～6.5.8条分析双层钢筋网、拉筋直径与间距及保护层构造。"
+    },
+    {
+      "id": "rev25-rebar-physical",
+      "before": "REV25继承原始构造候选：内外双层HRB400环向钢筋直径16 mm，名义轴向间距不大于120 mm，原始离散最大实测间距118.000003 mm；径向拉筋采用HPB300、直径6 mm，原始周向最大间距499.740519 mm，竖向最大间距约472 mm。原始环筋中心线及半径扣除后的几何净保护层最小值为32 mm。上述参数源于既有构造研究候选，不是原型施工图参数，也不表示所有钢筋搭接、锚固、环境耐久性和抗震构造均已验收。",
+      "after": "REV25计算模型采用内外双层HRB400环向钢筋，直径16 mm，名义轴向间距不大于120 mm，离散模型最大间距118.000003 mm；径向拉筋采用HPB300，直径6 mm，周向最大间距499.740519 mm，竖向最大间距约472 mm。按环筋中心线与钢筋半径计算的最小净保护层厚度为32 mm。"
+    },
+    {
+      "id": "rev25-rebar-equivalence",
+      "before": "为降低整体动力分析的离散成本，原始1908圈环筋（每圈96个T3D2单元，共183168个）先沿高度进行体积及竖向一阶矩守恒的等效，保留678圈；REV25在保留各圈高度、材料、全部拉筋及其连接节点的前提下进行周向合并。设单圈原、新折线长度分别为L₀、L₁，则数值等效截面A₁=A₀L₀/L₁，使A₁L₁=A₀L₀。该面积修正不是施工钢筋直径变更。REV25保留37848个环筋单元及15168个拉筋单元；相对REV24整机单元由105392降至78152。实际静态检查中，各环体积相对误差最大1.33×10⁻¹⁵，截面积相对调整最大0.1967%，对角惯量相对差最大0.4437%。该离散尚未经原生求解、网格收敛和局部裂缝、钢筋应变等效性验证。",
+      "after": "为降低整体动力分析的离散成本，将原始1908圈环筋（每圈96个T3D2单元，共183168个）沿高度按体积及竖向一阶矩守恒等效为678圈；REV25在保留各圈高度、材料、全部拉筋及连接节点的条件下进行周向合并。设单圈原、新折线长度分别为L₀、L₁，等效截面A₁=A₀L₀/L₁，满足A₁L₁=A₀L₀。REV25保留37848个环筋单元及15168个拉筋单元；相对REV24，整机单元数由105392减至78152。各环体积相对误差最大为1.33×10⁻¹⁵，截面积相对调整最大为0.1967%，对角惯量相对差最大为0.4437%。"
+    },
+    {
+      "id": "b0203",
+      "before": "风轮—机舱组件（RNA）采用与塔顶参考点耦合的B31空间梁骨架等效，保留总质量、质心偏置和转动惯量。两套模型的参数按同一参考点比较，具体质量矩阵提取与接口对照见第3.4.3节；总质量接近不等于完整惯性参数相同。",
+      "after": "风轮—机舱组件（RNA）采用与塔顶参考点耦合的B31空间梁骨架等效，保留总质量、质心偏置和转动惯量。质量矩阵及两种模型的惯性参数对比见第3.4.3节。"
+    },
+    {
+      "id": "v32-connections",
+      "before": "BF1等效连接模型以SPRING2单元模拟水平接缝；接触模型在30道水平干接缝处采用面—面接触，法向采用硬接触并允许分离，切向采用罚函数摩擦，摩擦系数取0.5。钢—混过渡段及钢塔节间采用Tie约束。水平干接缝的接触属性参考Tan等[86]第4.2节。该研究通过预应力混凝土塔水平接缝扭转试验验证有限元模型，四组试件极限扭矩的计算误差均小于5%。该文所述工程环缝含环氧树脂找平层。本文取0.5作为干接缝摩擦计算的基准值，其适用性尚需通过接缝试验或参数敏感性分析检验。Tie为整体响应分析的连接理想化，不用于评价螺栓预紧、局部法兰开合或滑移；此类局部响应需结合实际连接构造另行建模验证。",
+      "after": "BF1等效连接模型采用SPRING2单元模拟水平接缝。接触模型在30道水平干接缝处采用面—面接触，法向为允许分离的硬接触，切向采用罚函数摩擦，摩擦系数取0.5。钢—混转换段及钢塔节间采用Tie约束。Tan等[86]第4.2节采用水平接缝扭转试验校核有限元模型，四组试件极限扭矩的计算误差均小于5%，试验对应工程环缝含环氧树脂找平层。本文以摩擦系数0.5描述干接缝，以Tie约束描述连接界面的位移连续条件，不考虑螺栓预紧及法兰界面相对滑移。"
+    },
+    {
+      "id": "v32b-native-mesh",
+      "before": "R57钢—混转换法兰采用6912个C3D8I单元。初始构形下55 296个积分点的Jacobian均为正，最小缩放Jacobian为0.997975，原生单元质量检查无失败或警告。该结果仅反映法兰初始网格几何质量，不能代替塔身应力及局部疲劳响应的网格收敛性分析。",
+      "after": "R57钢—混转换法兰采用6912个C3D8I单元。初始构形下55 296个积分点的Jacobian均为正，最小缩放Jacobian为0.997975。"
+    },
+    {
+      "id": "v32b-r57-gravity",
+      "before": "R57低预压原生模型的预应力平衡、重力及重力复核步骤均达到各自目标时间。求解器报告总质量2 798 843 kg；重力及重力复核末帧竖向反力合计均为27 456 641 N，与按打印质量和9.81 m/s²计算的自重相差8.83 N。该差异包含质量输出舍入误差。R57低预压平衡状态与设计预压力39.7536 MN的详细模型分别评价。",
+      "after": "R57低预压模型经预应力平衡与重力加载后，总质量为2 798 843 kg，重力及重力复核末帧竖向反力合计均为27 456 641 N，与按输出质量及重力加速度9.81 m/s²计算的自重相差8.83 N。该差值包含质量输出舍入误差。"
+    },
+    {
+      "id": "v32-dynamic-equation",
+      "before": "动力分析以重力与预应力平衡构形为初始状态，结构质量、阻尼及内力共同决定外荷载作用下的位移和加速度响应。地震基底输入的运动方程见第3.5.4节，降阶模型及其适用范围见第四章。",
+      "after": "动力分析以重力与预应力平衡构形为初态，地震基底输入的运动方程见第3.5.4节。"
+    },
+    {
+      "id": "b0289",
+      "before": "Rayleigh阻尼随频率变化。采用上述1%两点拟合时，第30阶模态的阻尼比约为11.88%，明显高于控制模态。因此，宽频激励下需结合主要响应频带检查该阻尼模型。",
+      "after": "按上述控制模态阻尼比1%进行瑞利阻尼拟合时，第30阶模态的阻尼比约为11.88%，体现比例阻尼对高频模态的耗能特征。"
+    },
+    {
+      "id": "deg26-2",
+      "before": "设计配置的降阶计算在原模态子空间内更新筋束质量、材料刚度及张力几何刚度，保留原塔身平衡构形和接触切线刚度，仅用于第四章的参数对照；不能据此称设计预压整塔已通过非线性接触验证。详细投影方程见第二章技术附录。",
+      "after": "设计预压降阶模型在原模态子空间内更新筋束质量、材料刚度及张力几何刚度，保持原塔身平衡构形及接触切线刚度。投影方程见第二章技术附录。"
+    },
+    {
+      "id": "v32-rna-validation",
+      "before": "风轮—机舱组件的质量、质心及转动惯量按统一参考点和坐标系进行比较，具体参数及误差见第3.4.3节。总质量接近不能代替完整空间惯性属性的校核。已有对照中，两模型RNA质量分别为676 723.996 kg和676 753.238 kg，质量相对差约0.00432%；统一坐标系和参考点后，质心间距为0.535907 m，质心惯量相对差约3.488%。",
+      "after": "两模型RNA的质量、质心及转动惯量按统一参考点和坐标系比较（见第3.4.3节）。RNA质量分别为676 723.996 kg和676 753.238 kg，相对差约0.00432%；质心间距为0.535907 m，质心惯量相对差约3.488%。"
+    },
+    {
+      "id": "b0210",
+      "before": "混凝土单轴输入点已按所用本构公式复算，属于模型输入检查，不代替材料试验。基线静力检验包括初始反力与自重平衡，以及共同有效位移区间的推覆反力对照。",
+      "after": "模型静力校核包括单轴本构关系复算、初始反力与自重平衡以及共同位移区间内的推覆反力对比。"
+    },
+    {
+      "id": "b0216",
+      "before": "为考察求解控制对非线性响应的影响，在相同几何、材料、网格与荷载条件下调整推覆分析步的收敛控制，并与基准算例比较。图2-5为历史归档图的数字化重绘，原始ODB尚未取得；曲线用于描述已记录的响应趋势，不是重新求解结果，表2-6所列末端结果沿用历史求解记录。",
+      "after": "为考察收敛控制参数对非线性推覆响应的影响，在相同几何、材料、网格及荷载条件下调整分析步收敛控制。图2-5由原求解曲线数字化获得，末端计算结果见表2-6。"
+    },
+    {
+      "id": "b0220",
+      "before": "图2-5显示，模型在初始阶段的反力随位移近似线性增加，随后曲线斜率逐渐降低，表明结构切线刚度发生退化。两组计算均在约0.9 m附近出现收敛终止，现有曲线尚未覆盖设定的4 m位移，因而未获得完整的后峰承载过程。",
+      "after": "图2-5中，初始反力随位移近似线性增加，随后曲线斜率逐渐降低，表明结构切线刚度退化。两组推覆计算均在约0.9 m处收敛终止，未达到4 m目标位移。"
+    },
+    {
+      "id": "b0230",
+      "before": "文献[1]采用OpenSees纤维截面模型与Abaqus实体模型开展目标位移4 m的水平推覆计算，并比较混凝土塔身的应力分布。其图4-9所示计算结果中，两模型的最大压应力分别为29.7 MPa和33.8 MPa，最大拉应力分别为4.88 MPa和1.899 MPa。鉴于模型离散、本构和应力提取方式的差异，上述数据仅用于表征文献算例的应力响应。\n\n本文BF1接触模型的基准算例及收敛控制复核算例，其最后收敛位移分别为0.901126 m和0.928000 m，对应塔顶水平反力分别为555.694 kN和558.319 kN。两组反力—位移曲线在共同收敛区间内基本一致。由于计算尚未达到4 m目标位移，且缺少相同位移水平下的塔身应力场及局部接缝响应数据，本节仅对已收敛区间内的整体静力响应进行比较，不对极限承载力、局部应力峰值及破坏模式开展定量评价。",
+      "after": "文献[1]采用OpenSees纤维截面模型与Abaqus实体模型开展目标位移4 m的水平推覆计算，其图4-9中两模型的最大压应力分别为29.7 MPa和33.8 MPa，最大拉应力分别为4.88 MPa和1.899 MPa。本文BF1接触模型两组推覆计算的最后收敛位移分别为0.901126 m和0.928000 m，塔顶水平反力分别为555.694 kN和558.319 kN。静力响应对比采用共同收敛位移区间内的反力—位移关系。"
+    },
+    {
+      "id": "b0238",
+      "before": "一阶水平弯曲频率的接近只支持整体低阶动力特性的基线对照，不能证明局部应力或接缝开口计算准确。Xing等[101]以现场运行模态对照精细模型，Hao等[91]利用振动台试验核验简化模型；本文的文献模型对照不等同于同塔实测或试验验证。",
+      "after": "Xing等[101]采用现场运行模态对照精细有限元模型，Hao等[91]采用振动台试验校核简化模型。本文采用文献数值模型进行整体低阶动力特性对比。"
+    },
+    {
+      "id": "b0243",
+      "before": "BF1接触模型释放临时约束后的前四阶水平弯曲频率分别为0.13883、0.13941、0.71254和0.74849 Hz。接触模型与等效连接模型对应振型的MAC为0.99994～0.999998，两者整体振型较为接近，差异主要需从节段局部相互作用及应力状态分析。",
+      "after": "BF1接触模型释放临时约束后的前四阶水平弯曲频率分别为0.13883、0.13941、0.71254和0.74849 Hz。接触模型与等效连接模型对应振型的MAC为0.99994～0.999998，整体振型较为接近。"
+    },
+    {
+      "id": "v32b-native-modal",
+      "before": "R57低预压原生模型前两阶频率分别为0.15404及0.15457 Hz。根据35个塔段顶环的第一阶水平振型进行归一化对比，R57与文献[1]拟合振型的MAC为0.99969，最大点差约为0.0097；但一阶频率较文献值0.1361 Hz高13.18%。该结果表明振型形状吻合与频率吻合不能互相替代，并与前述较高静力刚度一致。",
+      "after": "R57低预压模型前两阶频率分别为0.15404及0.15457 Hz。以35个塔段顶环的第一阶水平振型进行归一化对比，R57与文献[1]拟合振型的MAC为0.99969，最大点差约0.0097；一阶频率较文献值0.1361 Hz高13.18%。振型形状接近而频率偏高，与静力分析所得整体刚度差异相一致。"
+    },
+    {
+      "id": "b0299",
+      "before": "历史等效连接模型的自由衰减识别仅作为阻尼方法对照；现有接触模型尚缺同条件、不同时间步的完整时程，未量化时间离散误差。分区耗能及自由衰减的推导和记录见第二章技术附录。整塔网格及材料点应力的收敛性亦尚未完成核验。",
+      "after": "等效连接模型的自由衰减识别及分区耗能分析见第二章技术附录。接触模型的时间离散误差与局部应力网格收敛性尚未量化。"
+    },
+    {
+      "id": "v32b-native-convergence",
+      "before": "R57短时纯风算法对照在共同4.96031 s内，塔顶两水平位移峰值相对差为+0.0028%和−0.0031%，基底两弯矩峰值差为−0.163%和+3.539%，基底一向剪力峰值差达+13.628%。该差异超出项目预先规定的整体峰值5%研究门槛，故不能据此确认两种动力求解设置等效。该对照改变的是冲击事件算法，不是独立时间步细化试验。",
+      "after": "R57短时纯风动力分析中，两种冲击事件算法在共同4.96031 s内的塔顶两水平位移峰值相对差为+0.0028%和−0.0031%，基底两弯矩峰值差为−0.163%和+3.539%，基底一向剪力峰值差为+13.628%。以整体峰值相对差5%为比较准则，两种算法的基底剪力结果存在显著差异。"
+    },
+    {
+      "id": "b0310",
+      "before": "本章明确了158 m混合塔架的有限元建模口径。低预压接触模型的竖向反力与自重平衡，30道干接缝在初始静力状态下保持压紧；两组推覆结果仅在共同收敛区间比较，均未达到4 m目标位移。原型复现算例一阶水平频率为0.13718 Hz，相对文献模型0.1361 Hz偏差0.79%，不代表材料点应力已得到验证。设计预压完整非线性响应及网格、时间离散误差仍需独立核查。",
+      "after": "本章建立了158 m混合塔筒有限元模型。低预压接触模型的竖向反力与自重平衡，30道干接缝在初始静力状态下保持压紧；两组推覆结果在共同收敛区间内基本一致。原型复现模型一阶水平频率为0.13718 Hz，较文献模型0.1361 Hz偏差0.79%。R57模型第一阶振型MAC为0.99969，其频率较文献值高13.18%。"
+    },
+    {
+      "id": "b0312",
+      "before": "本章说明场址风况、随机风场、风荷载传递和地震动输入。整塔动力分析采用额定风速下独立生成的NTM与1ETM各一条风记录，以及七组双水平地震动。历史36组OpenFAST整机算例仅用于历史运行及截面响应统计，与本阶段整塔荷载输入不属于同一批次，不计入Abaqus风荷载工况数量。",
+      "after": "本章开展场址风况统计、随机风场模拟、气动荷载计算、等效加载及地震动输入。整机响应统计采用36组OpenFAST工况，结构动力分析采用额定风速NTM与1ETM各一条风记录及七组双水平地震动。"
+    },
+    {
+      "id": "b0314",
+      "before": "嘉鱼簰洲湾风电项目公开资料仅用于说明研究场址背景。项目采用既有5 MW级机组，本文采用DTU 10 MW参考风轮及158 m混塔的组合模型；场址公开风况不作为该参考机组的结构及控制参数来源。两者主要参数见表3-1。",
+      "after": "嘉鱼簰洲湾风电项目采用5 MW级机组。本文以该区域的风环境为研究条件，采用DTU 10 MW参考风轮与158 m混塔组成计算模型，两者主要参数见表3-1。"
+    },
+    {
+      "id": "b0315",
+      "before": "采用2005—2025年ERA5 single-levels逐小时数据描述场址风况，原始归档包括84个季度文件，共184080个小时样本，未发现缺失或重复时次。研究位置为113.925°E、30.200°N，提取10 m与100 m水平风分量、2 m温度、地面气压及10 m阵风。对于规则经纬网格，使用线性插值获得研究点气象序列[60]；风速由两个水平分量合成，气象风向遵循ECMWF/Copernicus定义[48]。原始数据文件及计算脚本另行保留校验值以支持结果复核。",
+      "after": "采用2005—2025年ERA5 single-levels逐小时数据描述场址风况，共84个季度文件、184080个小时样本，时序完整。研究位置为113.925°E、30.200°N，提取10 m与100 m水平风分量、2 m温度、地面气压及10 m阵风。采用规则经纬网格线性插值获得研究点气象序列[60]；风速由两个水平分量合成，气象风向遵循ECMWF/Copernicus定义[48]。"
+    },
+    {
+      "id": "b0325",
+      "before": "由逐时温度和地面气压按理想气体关系估算的背景干空气密度均值为1.212 kg/m³。逐时幂律外推得到160 m长期平均风速4.787 m/s，与环评值4.79 m/s基本一致；实际轮毂高度161.368806 m的对应均值为4.796 m/s。基于逐时密度和风速估计的风功率密度为127.81 W/m²，可用于再分析数据的量级比较。对21个年度100 m风速最大值开展的GEV拟合得到20、50和100年重现期估计约16.91、17.49和17.86 m/s[33]。上述结果均为ERA5再分析资料的统计或模型估计，不代表现场实测或IEC设计参考风速。",
+      "after": "由逐时温度和地面气压按理想气体关系估算的背景干空气密度均值为1.212 kg/m³。逐时幂律外推得到160 m长期平均风速4.787 m/s，与环评值4.79 m/s基本一致；轮毂高度161.368806 m处的均值为4.796 m/s。基于逐时密度和风速估计的风功率密度为127.81 W/m²。对21个年度100 m风速最大值开展GEV拟合，得到20、50和100年重现期逐小时风速估计值约为16.91、17.49和17.86 m/s[33]。"
+    },
+    {
+      "id": "b0347",
+      "before": "图3-4、图3-5和表3-3分别给出全年及高风速样本的风向分布。全年以NNE为主（15.45%），N、NE分别占11.73%和9.72%；外推及分组结果用于研究风况表征，不替代场址实测。",
+      "after": "图3-4、图3-5及表3-3分别给出全年及高风速样本的风向分布。全年以NNE为主（15.45%），N、NE分别占11.73%和9.72%。"
+    },
+    {
+      "id": "b0352",
+      "before": "图3-6、图3-7与表3-4显示，在U10、U100均不低于0.5 m/s的180768个有效诊断时次中，逐时风切变指数α的P25、P50和P75分别为0.118、0.199和0.297。对全部184080 h逐时外推，160 m长期平均风速为4.787 m/s，轮毂高度161.368806 m的长期平均风速为4.796 m/s、P95为9.344 m/s、P99为11.448 m/s。这些统计量用于本文工况选取，仍具有ERA5再分析数据及高度外推方法的不确定性。",
+      "after": "图3-6、图3-7及表3-4显示，在U10、U100均不低于0.5 m/s的180768个时次中，逐时风切变指数α的P25、P50和P75分别为0.118、0.199和0.297。对全部184080 h逐时外推，160 m长期平均风速为4.787 m/s，轮毂高度161.368806 m处的长期平均风速为4.796 m/s、P95为9.344 m/s、P99为11.448 m/s。"
+    },
+    {
+      "id": "b0355",
+      "before": "图3-8给出的GEV拟合重现期风速基于21个年度最大值样本；20、50和100年的对应估计分别约为16.91、17.49和17.86 m/s。由于样本期较短且为ERA5逐小时风速，该结果仅用于比较重现期假设的影响，不直接用于IEC风机设计等级判定。",
+      "after": "图3-8给出基于21个年度ERA5逐小时风速最大值的GEV拟合结果，20、50和100年重现期估计值分别约为16.91、17.49和17.86 m/s。"
+    },
+    {
+      "id": "wind36-v9-coverage",
+      "before": "基于161.368806 m轮毂高度的ERA5外推序列，4～9 m/s风速区间占全部小时的51.83%，占4～25 m/s区间内小时数的89.24%。图3-9将这一区间与已有三档代表风速并列。为增加常见运行风速的覆盖，另布置4.5、5.5、6.5、7.5和8.5 m/s五档正常湍流工况，每档6个随机种子。下文整机统计仍以已归档的36组为样本，未计入增补工况。",
+      "after": "基于161.368806 m轮毂高度的ERA5外推序列，4～9 m/s风速区间占全部小时的51.83%，占4～25 m/s区间内小时数的89.24%。图3-9给出该区间及三个代表风速的位置。增补的正常湍流工况设置4.5、5.5、6.5、7.5和8.5 m/s五档风速，每档6个随机种子；本节统计采用原36组整机算例。"
+    },
+    {
+      "id": "v7-0482-00",
+      "before": "采用第3.1.2节的逐时两高度幂律外推结果，确定三组轮毂高度工况平均风速：U_SITE=9.343881 m/s（P95）、U_RATED=11.4 m/s（DTU额定点）和U_HIST=19.202140 m/s（样本最大值）。各值的统计来源及适用范围列于表3-5；固定风切变指数仅用于敏感性对照，不参与这些工况风速的确定。",
+      "after": "根据第3.1.2节逐时两高度幂律外推结果及参考机组参数，确定三个轮毂高度工况平均风速：U_SITE=9.343881 m/s（P95）、U_RATED=11.4 m/s（DTU额定点）及U_HIST=19.202140 m/s（样本最大值）。各值来源见表3-5。"
+    },
+    {
+      "id": "b0501",
+      "before": "表3-5列出三组URef的取值及来源。U_SITE为轮毂高度逐小时风速P95，U_RATED为DTU 10 MW额定风速，U_HIST为2005—2025年ERA5样本最大值。P95阈值及历史最大值用于本文研究工况筛选，均不代表IEC规定的设计参考风速。",
+      "after": "表3-5中，U_SITE为轮毂高度逐小时风速P95，U_RATED为DTU 10 MW额定风速，U_HIST为2005—2025年ERA5外推风速的样本最大值。"
+    },
+    {
+      "id": "v7-0352-11",
+      "before": "式中，Iref为参考湍流强度，A类取0.16；c=2 m/s；Vave为IEC模型定义的年平均风速参数。ETM描述给定平均风速下的高湍流条件，不等同于历史最大风速。IEC版本、风机等级和风速参数以实际输入文件为准。",
+      "after": "式中，Iref为参考湍流强度，A类取0.16；c=2 m/s；Vave为IEC模型定义的年平均风速参数。ETM描述给定平均风速下的高湍流条件。"
+    },
+    {
+      "id": "v7-0352-20",
+      "before": "对于本文轮毂高度，按上述模型计算得Λu=42 m，Lu=340.2 m，Lv=113.4 m，Lw=27.72 m。上述数值为该模型的理论参数，实际启用值须根据原始风场输入核对。",
+      "after": "在本文轮毂高度下，上述模型的理论尺度参数为Λu=42 m、Lu=340.2 m、Lv=113.4 m、Lw=27.72 m。"
+    },
+    {
+      "id": "v7-0352-32",
+      "before": "计算得横向、竖向网格间距均为4 m。历史整机研究针对9.344、11.4和19.202 m/s三个参考风速，设置NTM与ETM各六个随机种子，形成36组工况。另采用统一随机种子生成六组51×51完整网格研究风场。两批数据分别归档，统计时段均为100～700 s，不将新风场视为历史整机计算的原始入流。",
+      "after": "横向、竖向网格间距均为4 m。整机研究设置9.344、11.4和19.202 m/s三个参考风速，各设NTM与ETM六个随机种子，共36组工况。另以统一随机种子生成六组51×51完整网格风场，两批风场的有效统计时段均为100～700 s。"
+    },
+    {
+      "id": "wind-r11-005",
+      "before": "根据轮毂高度161.368806 m、叶轮直径178.3 m及200 m×200 m风场尺寸，构建51×51的转子扫掠面网格。为补充转子网格下方的入流，新生成风场启用TurbSim塔身补充风速节点，输出16个塔身节点，最低节点高程为1.369 m。风场离散及其空间覆盖如图3-10所示。塔架和叶片轮廓为几何示意，塔身风速节点的设置不等同于已完成塔身气动力计算。",
+      "after": "根据轮毂高度161.368806 m、叶轮直径178.3 m及200 m×200 m风场尺寸，构建51×51转子扫掠面网格。在转子网格下方设置16个塔身补充风速节点，最低节点高程为1.369 m。风场离散及空间覆盖见图3-10。"
+    },
+    {
+      "id": "wind-r12-001",
+      "before": "为检验随机风场输入，采用OpenFAST v3.5.3 TurbSim生成额定风速11.4 m/s下的NTM和1ETM独立研究工况。两工况采用同一随机种子20261124、0.05 s时间步长及700 s计算时长，截取100～700 s的12000个采样点，按有效时段起点重新计时。图3-11给出轮毂中心纵向风速分量时程，虚线为参考平均风速。NTM与ETM的样本均值分别为11.495和11.547 m/s，样本标准差分别为2.176和3.377 m/s；ETM的波动幅度高于NTM。新生成的风场与历史36组整机计算的原始入流分别归档。",
+      "after": "采用OpenFAST v3.5.3 TurbSim生成额定风速11.4 m/s下的NTM和1ETM风场。两工况采用相同随机种子20261124、0.05 s时间步长及700 s计算时长，截取100～700 s的12000个采样点。图3-11给出轮毂中心纵向风速分量时程，虚线表示参考平均风速。NTM与ETM的样本均值分别为11.495和11.547 m/s，样本标准差分别为2.176和3.377 m/s。"
+    },
+    {
+      "id": "wind-r12-002",
+      "before": "采用Welch法估计轮毂中心纵向脉动风速自谱，选用2048点Hann窗、50%重叠和分段去均值，频率分辨率为0.009765625 Hz。由图3-12可见，两组模拟自谱总体呈现与Kaimal目标谱相近的衰减趋势。NTM和ETM纵向标准差的目标值分别为2.264和3.513 m/s，样本标准差相对偏差分别为−3.88%和−3.87%。上述结果为同一随机种子两类风况的数值检查，尚不能代替多种子统计、实测风场验证或正式设计载荷工况验收。",
+      "after": "采用Welch法估计轮毂中心纵向脉动风速自谱，选用2048点Hann窗、50%重叠及分段去均值，频率分辨率为0.009765625 Hz。图3-12中，两组模拟自谱与Kaimal目标谱的衰减趋势接近。NTM和ETM纵向标准差的目标值分别为2.264和3.513 m/s，样本标准差相对偏差分别为−3.88%和−3.87%。"
+    },
+    {
+      "id": "wind36-v9-input",
+      "before": "除上述独立输入校核外，另对历史36组TurbSim归档轮毂时程按0.025 s原步长提取100～700 s内可用样本。以11.4 m/s为例，NTM和ETM分别对6个种子等权平均，所得纵向风速均值分别为11.424和11.437 m/s，样本标准差分别为2.270和3.523 m/s。图3-14采用同一种子编号S01展示两种湍流条件下三分量时程；图3-15给出六种子纵向功率谱的均值和范围，并以按样本方差归一的Kaimal谱比较谱形。该比较不代替对湍流强度和空间相干性的核查。",
+      "after": "对36组TurbSim轮毂时程按0.025 s步长提取100～700 s样本。11.4 m/s下NTM和ETM六种子等权平均的纵向风速均值分别为11.424和11.437 m/s，样本标准差分别为2.270和3.523 m/s。图3-14给出S01的三分量时程，图3-15给出六种子纵向功率谱的均值与范围，并与按样本方差归一的Kaimal谱比较。"
+    },
+    {
+      "id": "v8-000",
+      "before": "风轮气动力采用AeroDyn的叶素动量模型计算。图3-16说明环形流管及叶片展向离散，图3-17标示局部相对速度、攻角与升阻力的分解。下文仅给出正文理解所需的关系；诱导因子迭代、根尖修正及广义力推导见第三章技术附录。",
+      "after": "风轮气动力采用AeroDyn叶素动量模型计算。图3-16给出环形流管及叶片展向离散，图3-17给出局部相对速度、攻角与升阻力分解。诱导因子迭代、根尖修正及广义力推导见第三章技术附录。"
+    },
+    {
+      "id": "v8-064",
+      "before": "归档的36组随机风工况采用上述AeroDyn参数计算整机运行响应。该模型选用准稳态BEM和稳态翼型气动，未启用动态入流与非定常翼型气动；TwrAero=False对应塔身阻力项未在AeroDyn中单独求解。因此，相关时程主要用于整机运行状态与塔架截面响应的统计分析。",
+      "after": "36组随机风整机工况采用上述AeroDyn参数，选用准稳态BEM及稳态翼型气动模型，未计入动态入流及非定常翼型气动效应，塔身气动阻力选项TwrAero=False。"
+    },
+    {
+      "id": "b0443",
+      "before": "注：表中运行值取公开DTU 10 MW OpenFAST转换模型中ServoDyn实际加载的最终DISCON.IN；gen_discon.py只用于追溯控制器生成逻辑和调参输入。若本文实际生产输入与公开基线不同，则以本机实际运行文件为最终论文值。",
+      "after": "注：控制器参数取自公开DTU 10 MW OpenFAST转换模型中ServoDyn加载的DISCON.IN。"
+    },
+    {
+      "id": "v8-079",
+      "before": "历史AeroDyn工况的TwrAero=False，故塔身阻力未包含在相应气动计算中。风轮外部气动力、RNA接口反力与塔身分布力须区分物理含义；实际输入采用风轮外部气动力与塔身分布力，其参考点转换、作用方向和动力项归属通过相同时间基准进行校核。两类风荷载的传递路径与惯性归属见图3-28。",
+      "after": "塔筒外部风荷载由风轮外部气动力与塔身分布风阻组成，两类荷载采用统一坐标、参考点与时间基准。载荷传递路径与惯性作用见图3-28。"
+    },
+    {
+      "id": "r55-rna-001",
+      "before": "采用OpenFAST v3.5.3补充输出惯性坐标下的叶轮气动合力与力矩，两组700 s计算保留100～700 s共12001个采样点，采样间隔0.05 s。补充输出与原轮毂坐标六分量时程逐点一致，坐标旋转前后力及力矩模长差均处于二进制输出量化误差范围内。与塔身外风阻时程的共同采样区间为100～699.95 s。现有六分量对应叶轮外部气动力，不含单独计算的机舱表面气动阻力，不能视为完整的风轮及机舱外部气动力数据。",
+      "after": "采用OpenFAST v3.5.3计算惯性坐标系下的叶轮气动合力与力矩。两组700 s计算保留100～700 s共12001个采样点，间隔0.05 s。惯性坐标与轮毂坐标下力及力矩的模长差处于二进制输出量化误差范围内，与塔身风阻时程的共同区间为100～699.95 s。气动力六分量为叶轮外部气动力，不含机舱表面气动阻力。"
+    },
+    {
+      "id": "wind-r22-load-reference",
+      "before": "Zheng等[135]采用TurbSim生成入流，通过OpenFAST计算叶片及塔身荷载，并等效施加至有限元模型。本文历史整机气动计算与新风场塔身风阻计算分别进行，以下给出塔身分布风阻的计算与离散方法。",
+      "after": "Zheng等[135]采用TurbSim生成入流，通过OpenFAST计算叶片及塔身荷载，并等效施加至有限元模型。本文分别计算风轮气动力与塔身准定常风阻。"
+    },
+    {
+      "id": "v8-081",
+      "before": "除风轮叶片气动力外，混合塔架表面还受到沿高程分布的风作用。采用阻力型近似表示塔身横向气动力时，风速应取相对于结构运动的局部来流。AeroDyn输入参数TwrAero控制是否计算塔身气动阻力[127,129]；在本文归档的历史工况中，该参数为False。",
+      "after": "混合塔筒表面承受沿高度分布的风荷载。采用阻力型近似描述塔身横向气动力，风速取相对于结构运动的局部来流。"
+    },
+    {
+      "id": "wind-r14-004",
+      "before": "图3-18给出额定风速下各结构分区纵向风阻线荷载的时间均值、标准差及绝对峰值分布。各分区的线荷载统计量由其积分合力除以区段长度得到；点线表示112 m钢—混转换位置。塔身直径随高程变化与风速剖面共同决定风阻分布，不能采用沿高度均匀的外力代替。",
+      "after": "图3-18给出额定风速下各结构分区纵向风阻线荷载的时间均值、标准差及绝对峰值，统计量由区段积分合力除以区段长度得到；点线表示112 m钢—混转换位置。塔身直径与风速剖面的沿高变化共同决定风阻分布。"
+    },
+    {
+      "id": "wind-r14-006",
+      "before": "图3-19给出11.4 m/s下NTM与ETM的塔身纵向风阻合力及关于塔底的一阶矩时程。两工况的平均纵向风力分别为26.430和28.628 kN，绝对峰值分别为45.031和59.838 kN；纵向风阻对应的基底弯矩绝对峰值分别为3.697和4.806 MN·m。额定风速两组结果由REV22与原始BTS独立复算，与冻结REV21母本所得数值一致。",
+      "after": "图3-19给出11.4 m/s下NTM与ETM的塔身纵向风阻合力及关于塔底的一阶矩时程。两工况平均纵向风力分别为26.430和28.628 kN，绝对峰值分别为45.031和59.838 kN；对应基底弯矩绝对峰值分别为3.697和4.806 MN·m。REV22与REV21模型的独立风阻计算结果一致。"
+    },
+    {
+      "id": "wind-r14-008",
+      "before": "由图3-20可见，三组参考风速中19.202 m/s的塔身纵向风阻峰值最大，NTM和ETM分别为125.667和148.033 kN，相应基底弯矩峰值分别为10.353和12.068 MN·m。固定入流与几何时，阻力系数由0.5提高至0.7使力及一阶矩按比例增加40%。该结果仅说明所采用准定常模型对阻力系数的直接比例关系，不代表结构动力响应同比例变化。",
+      "after": "由图3-20可见，三组参考风速中19.202 m/s的塔身纵向风阻峰值最大，NTM和ETM分别为125.667和148.033 kN，相应基底弯矩峰值分别为10.353和12.068 MN·m。在固定入流及几何条件下，阻力系数由0.5增至0.7，准定常风阻及其一阶矩均增加40%。"
+    },
+    {
+      "id": "wind-r14-010",
+      "before": "上述六组为新生成风场驱动的静止塔筒独立准定常风阻，不包含叶片气动力、RNA接口作用及结构运动反馈。额定风速NTM与1ETM采用相同BTS入流分别计算塔身风阻和独立叶片气动力。R46仅对上述两条风记录完成塔身节点荷载的静态映射核查，未完成原生Abaqus求解；R57在继承的风载基础上组装相应输入。历史OpenFAST塔底反力不作为外部气动力叠加。",
+      "after": "六组风场的塔身风阻采用静止塔筒准定常模型计算。额定风速NTM与1ETM采用相同BTS入流分别计算塔身风阻与叶片气动力，并通过R46节点映射方法建立R57风荷载输入。"
+    },
+    {
+      "id": "b0496",
+      "before": "历史整机计算按三个参考风速、两类湍流及六个随机种子构建36组工况。该批次仅用于OpenFAST整机运行和截面响应统计，不属于当前Abaqus整塔外荷载输入。36组对应的独立塔身气动力、RNA气动力及节点载荷时程尚未完成统一映射，故不能纳入本阶段完整整塔风致动力响应及材料疲劳应力谱的工况集合。",
+      "after": "整机响应分析设置三个参考风速、两类湍流及六个随机种子，共36组工况；R57结构动力分析的外部风荷载采用额定风速NTM及1ETM两条独立记录。"
+    },
+    {
+      "id": "v30-wind36-original-channel-audit",
+      "before": "对36个归档OpenFAST二进制输出逐个核对原文件SHA-256、完整通道表及采样时序，各算例均包含100～700 s、0.05 s间隔的12001个输出时刻。36个算例均未输出完整轮毂坐标系或惯性坐标系风轮气动力六分量。对应的36份原始TurbSim输入均采用51×51网格、200 m网格高度、0.025 s风场步长，且WrADTWR=False；按161.368806 m轮毂高度和网格高度计算，网格下缘约61.37 m，不能据此取得完整塔筒近地风速。原始BTS的LFS指针与归档哈希记录一致，但本次未下载原始BTS有效载荷核验其实际覆盖范围。因而，历史整机结果用于响应及载荷统计；扩展整塔风荷载样本需补足同一随机风场下的气动六分量和全高度风速，并重新完成外荷载映射。核查收据见研究档案WIND36_FE_20261207。",
+      "after": "36组OpenFAST输出均包含100～700 s、0.05 s间隔的12001个时刻，其通道不含完整轮毂或惯性坐标系风轮气动力六分量。对应TurbSim输入采用51×51网格、200 m网格高度、0.025 s风场步长，WrADTWR=False。轮毂高度为161.368806 m，网格下缘高程约61.37 m。故本节采用该批数据统计整机及截面响应。"
+    },
+    {
+      "id": "b0504",
+      "before": "历史36组整机计算采用相同的统计时段，用于比较运行响应、截面载荷和选定候选工况；其中塔底输出是结构响应，不是可直接施加给有限元塔架的外荷载。详细统计分析见第三章技术附录。",
+      "after": "整机运行响应、截面载荷及控制工况采用相同统计时段，详细统计见第三章技术附录。"
+    },
+    {
+      "id": "b0507",
+      "before": "历史OpenFAST运行收据记录36组整机算例均计算至700 s；该记录不表示Abaqus整塔求解完成。",
+      "after": "36组OpenFAST整机算例计算时长均为700 s。"
+    },
+    {
+      "id": "b0517",
+      "before": "多随机实现和600 s有效统计窗参照Hannesdóttir等[9]、Jeong等[108]；TurbSim与OpenFAST输入语义依据官方文档[10,17,119]。36组工况运行状态、阻尼参数及通道映射结果均由本研究的原始输出与质量核查记录支持，其中通道索引偏移已经修正，相关统计以修正后的数据为准。",
+      "after": "多随机实现与600 s有效统计窗的设置参照Hannesdóttir等[9]、Jeong等[108]；TurbSim及OpenFAST的输入和输出定义见文献[10,17,119]。"
+    },
+    {
+      "id": "wind36-v9-sync-text",
+      "before": "为区分代表时程与极值控制工况，图3-22在11.4 m/s下选取NTM和ETM各自的S01，统一给出100～700 s的轮毂纵向风速、轴向风轮推力、塔顶前后向位移和塔底前后向弯矩。该对照用于显示扰动与响应在同一时间轴上的变化，不以响应极值选取种子。",
+      "after": "图3-22给出11.4 m/s下NTM与ETM的S01在100～700 s内轮毂纵向风速、轴向风轮推力、塔顶前后向位移与塔底前后向弯矩的同步时程。"
+    },
+    {
+      "id": "wind36-v9-stat-text",
+      "before": "图3-23以每个种子的分量绝对峰值作为散点，同时标出组内均值和极值范围。36个原始输出中，塔顶前后向位移（YawBrTDxp）和塔底前后向弯矩（TwrBsMyt）的最大绝对值分别为2.184 m和343.70 MN·m，均对应U09p343881_ETM_S06，峰值时刻分别为652.70 s和652.50 s。这里的单向分量与表3-9和表3-10的双向合量口径不同，不能将其数值混用。",
+      "after": "图3-23以各随机种子的分量绝对峰值为散点，并标示组内均值与极值范围。36组算例中，塔顶前后向位移（YawBrTDxp）和塔底前后向弯矩（TwrBsMyt）的最大绝对值分别为2.184 m和343.70 MN·m，均对应U09p343881_ETM_S06，峰值时刻分别为652.70 s和652.50 s。表3-9及表3-10采用双向合量统计。"
+    },
+    {
+      "id": "b0525",
+      "before": "按塔顶最大合位移、塔底最大合弯矩、塔底合弯矩均方根及塔底双向等效弯矩分别比较历史OpenFAST工况。不同统计指标可由不同工况控制；该排序仅供历史整机响应比较，不能代替构件疲劳应力历程及工况覆盖核查。",
+      "after": "分别按塔顶最大合位移、塔底最大合弯矩、塔底合弯矩均方根及塔底双向等效弯矩比较36组工况的控制响应。"
+    },
+    {
+      "id": "b0528",
+      "before": "历史分区阻尼支路的峰值、均方根沿用原统计；塔底双向载荷DEL统一采用公开归档36个OpenFAST原始输出的独立复算结果。TwrBsMyt的样本最大DEL为26.802 MN·m（U11p4_ETM_S04），TwrBsMxt为9.469 MN·m（U19p202140_ETM_S02）。这些结果用于表征归档工况的截面荷载特征，不是精细接触模型的外部荷载输入，也不用于替代材料点疲劳损伤；进入精细分析前仍须核对风侧荷载与结构接口的状态一致性。",
+      "after": "分区阻尼模型的峰值和均方根按原计算结果统计；塔底双向DEL由36组OpenFAST输出复算。TwrBsMyt的最大DEL为26.802 MN·m（U11p4_ETM_S04），TwrBsMxt为9.469 MN·m（U19p202140_ETM_S02）。"
+    },
+    {
+      "id": "wind36-v9-psd-text",
+      "before": "图3-24按参考风速及湍流类型比较塔底前后向弯矩功率谱。以0.05 s步长的600 s有效时程为输入，采用4096点Hann窗、50%重叠和分段去均值的Welch法，绘制同组6个种子的谱均值与范围。图中结构模型的一阶频率仅用于对照，不能将谱峰直接归为该OpenFAST模型的模态频率。",
+      "after": "图3-24按参考风速及湍流类型比较塔底前后向弯矩功率谱。以0.05 s步长的600 s时程为输入，采用4096点Hann窗、50%重叠及分段去均值的Welch法，绘制同组6个种子的谱均值及范围，并标示结构模型一阶频率。"
+    },
+    {
+      "id": "b0529",
+      "before": "采用OpenFAST Toolbox按通道名读取36个归档.outb文件的100～700 s有效段，对两个塔底弯矩通道进行雨流计数，共得到48,070条循环记录、72个DEL及12个六种子分组。第五章采用同一数据源和计数口径，作为疲劳载荷谱分析的基础，不直接推定构件寿命。",
+      "after": "采用OpenFAST Toolbox读取36组.outb文件的100～700 s有效段，对两个塔底弯矩通道开展雨流计数，共得到48,070条循环记录、72个DEL及12个六种子分组。第五章沿用该数据及循环统计方法。"
+    },
+    {
+      "id": "b0534",
+      "before": "按ASTM雨流计数得到48,070条循环记录（含整循环和半循环）。本文只比较结构载荷，不作材料疲劳损伤计算，统一取m=4、N_eq=10^5：",
+      "after": "按ASTM雨流计数得到48,070条循环记录（含整循环及半循环）。载荷等效弯矩计算统一取m=4、N_eq=10^5："
+    },
+    {
+      "id": "b0536",
+      "before": "其中m=4对应Huang等[65]钢塔疲劳S–N关系logN_s=13.9−4logΔS_s的斜率；N_eq=10^5采用Guma等[123]DEL比较中的统一等效循环数。Guma同时指出N_eq属于用户选择的比较常数，只要各信号采用相同常数，DEL即可进行一致的相对比较；因此本文的绝对DEL值仅用于36工况排序，不等同于材料疲劳寿命。",
+      "after": "m=4对应Huang等[65]钢塔疲劳S–N关系logN_s=13.9−4logΔS_s的斜率；N_eq=10^5采用Guma等[123]等效疲劳载荷比较中的统一等效循环数。各工况采用相同的m与N_eq计算DEL。"
+    },
+    {
+      "id": "b0538",
+      "before": "按ASTM E1049[125]进行雨流计数，按统一等效循环数比较DEL[123]。两种ASTM实现均得到额定风速ETM第4号种子控制TwrBsMyt；经离散化的Windap方法得到相同排序（26.835 MN·m）。历史后处理中所得28.177 MN·m（第3号种子）在当前归档原始数据上不可复现，故不作为本论文的载荷筛选依据。复算明细见研究档案T062《36工况载荷疲劳独立复算与历史结果冲突审计》、05_LOAD_DEL_M4_ALL36_RECOMPUTED.csv。",
+      "after": "按ASTM E1049[125]开展雨流计数，并按统一等效循环数比较DEL[123]。两种ASTM算法均得到额定风速ETM第4号种子控制TwrBsMyt；Windap算法离散化后得到相同排序（26.835 MN·m）。原统计值28.177 MN·m（第3号种子）与原始时程复算结果不一致，本文采用复算值。"
+    },
+    {
+      "id": "r55-rna-002",
+      "before": "有限元输入中SET_RNA_RP的初始坐标为Q₀=(0,160,0) m，名义轮毂节点900001为P₀=(0,161.368806,−7.072982) m。对采用固定RNA名义几何的整体响应诊断，令轮毂合力为F，关于轮毂的合力矩为M_P，关于参考点的等效力矩取",
+      "after": "有限元模型SET_RNA_RP的初始坐标为Q₀=(0,160,0) m，轮毂节点900001的初始坐标为P₀=(0,161.368806,−7.072982) m。采用固定名义RNA几何，设轮毂合力为F，关于轮毂的合力矩为M_P，则参考点等效力矩为"
+    },
+    {
+      "id": "r55-rna-004",
+      "before": "式（3-28）以有限元名义几何为参考，不将实际旋转风轮的瞬时位置视为已知。两组时程关于统一坐标原点的力矩最大平衡残差均为5.96×10⁻⁸ N·m。表3-11给出移置后各分量独立绝对峰值，各峰值不一定在同一时刻出现。",
+      "after": "式（3-28）采用RNA初始几何进行力矩移置，两组时程关于统一坐标原点的力矩最大平衡残差均为5.96×10⁻⁸ N·m。表3-11列出移置后各分量独立绝对峰值。"
+    },
+    {
+      "id": "r55-rna-008",
+      "before": "图3-25给出两工况关于参考点的六分量等效气动荷载时程。上述时程与塔身节点风载采用相同采样轴，动力诊断输入采用10 s三次平滑启动，之后保留原始幅值。两种工况的风荷载均包含150个独立幅值，其中144个对应塔身、6个对应RNA参考点。联合诊断中七组地震分别于风载时间30 s开始，保留各组原始双分量地震动。该时序属于研究性假设，不代表规范规定的联合发生概率。",
+      "after": "图3-25给出两工况参考点六分量气动荷载时程，与塔身节点风载采用相同采样轴。风荷载在前10 s按三次函数平滑增长，随后保留原始幅值。每组风荷载包含150个独立幅值，其中塔身144个、RNA参考点6个。联合工况中七组地震动分别于风载时间30 s输入，保留原双水平分量。"
+    },
+    {
+      "id": "r55-rna-007",
+      "before": "上述载荷为叶轮外部气动力的整体等效，不包含塔顶截面反力、RNA重力及结构惯性反力。当前有限元模型已有RNA质量和惯量，故不另行叠加相应惯性荷载。固定名义几何下的力系平衡不能代替旋转叶片分布荷载、瞬时姿态及气弹耦合验证，也不能直接用于评价叶片局部应力。",
+      "after": "有限元模型保留RNA质量和转动惯量，外部风荷载采用叶轮纯气动力的六分量等效，不含塔顶接口反力、RNA自重及惯性反力。计算采用固定名义几何及单向传递，不含旋转叶片展向气动力及结构运动的气动反馈。"
+    },
+    {
+      "id": "r50-map-002",
+      "before": "OpenFAST惯性坐标的x、y、z分别为顺风、横风及竖向；当前有限元模型的Y轴竖直向上，轮毂位于负Z侧。为使主风方向与名义转轴水平投影一致，取有限元坐标(X,Y,Z)=(y,z,x)。按原型塔高158 m、塔顶至转轴高度2.75 m、悬伸−7.1 m及转轴倾角−5°反算轮毂坐标为(0,161.368806,−7.072982) m，与实际轮毂节点坐标一致。该风向为固定轴向研究假定，不代表场址实测安装方位。",
+      "after": "OpenFAST惯性坐标的x、y、z分别为顺风、横风及竖向；有限元模型Y轴竖直向上，轮毂位于负Z侧。主风方向与名义转轴水平投影一致，坐标转换为(X,Y,Z)=(y,z,x)。按塔高158 m、塔顶至转轴高度2.75 m、悬伸−7.1 m及转轴倾角−5°得到轮毂坐标(0,161.368806,−7.072982) m，与有限元轮毂节点一致。"
+    },
+    {
+      "id": "r50-map-005",
+      "before": "表3-12表明，在既定端部等效及节点分配条件下，两工况均满足合力与力矩的数值守恒。均匀节点力分配用于塔架整体荷载传递，不等同于实际表面风压分布，不能据此直接评价局部混凝土裂缝或接缝应力。",
+      "after": "表3-12给出两工况端部等效及节点分配的合力、合力矩守恒误差。该方法采用环向均布节点力等效塔身风阻。"
+    },
+    {
+      "id": "b0365",
+      "before": "塔架结构参数见第2.1节；上部质量等效见第2.3.3节。本节按统一参考点、坐标及数值状态核对两套模型的质量、质心、惯量和低阶模态，该比较属于数值模型间的对照，而非实测验证。",
+      "after": "塔筒结构参数及RNA建模见第2.1节和第2.3.3节。本节在统一参考点、坐标系和模型状态下比较质量、质心、惯量及低阶模态。"
+    },
+    {
+      "id": "b0367",
+      "before": "塔架结构参数见第2.1节。本节采用同一158 m混合塔架与DTU 10 MW参考风机组成的组合数值模型，比较两套模型在统一参考点和坐标系下的量，不反演场址地基参数。",
+      "after": "两模型均以158 m混合塔筒及DTU 10 MW参考机组为几何和惯性参数基础，塔底采用固定边界。"
+    },
+    {
+      "id": "b0425",
+      "before": "由表3-13可见，质量差只有0.004321%，而空间质心和惯量仍保留约0.5 m与约3%量级的差异；因此本文把“总质量一致”和“完整空间惯性一致”作为两个不同层次的问题分别评价。",
+      "after": "由表3-13可见，两模型质量相对差为0.004321%，质心位置及惯量分别存在约0.5 m和3%量级的差异。"
+    },
+    {
+      "id": "b0456",
+      "before": "零重力诊断按相同158 m柔性塔架跨度、相同塔底边界及对应的裸塔或含RNA状态对照。对OpenFAST塔架分析节点加密后，复核输入站点积分质量与求解器实际采用的质量；离散收敛不能消除模型表示差异。数值复算、节点敏感性和次级对照见第三章技术附录。",
+      "after": "零重力条件下，两模型采用相同158 m柔性塔筒跨度及塔底边界，分别比较裸塔与含RNA状态。OpenFAST塔身节点加密后的积分质量、求解质量及节点离散敏感性见第三章技术附录。"
+    },
+    {
+      "id": "b0457",
+      "before": "在匹配的零重力、含RNA诊断状态下，两模型前后向与侧向的第一、第二阶弯曲频率仍相差约9%～15%，但由上部质量引起的频率变化趋势接近。该结论不能与第二章的一阶频率对原型复现偏差混用，也不代表材料应力及动态传载已通过验证。",
+      "after": "零重力、含RNA条件下，两模型前后向与侧向第一、第二阶弯曲频率相差约9%～15%，上部质量引起的频率变化趋势接近。"
+    },
+    {
+      "id": "eq-r10-003",
+      "before": "研究对象为嘉鱼地区158 m预应力混凝土—钢混合塔架及DTU 10 MW参考风轮—机舱总成。根据《中国地震动参数区划图》（GB 18306—2015）附录C中湖北省嘉鱼县的区域参数，以及《建筑抗震设计标准》（GB/T 50011—2010，2024年版）附录A的设防分组资料，区域参考地震动峰值加速度为0.05g，抗震设防烈度为6度，设计地震分组为第一组。以Ⅱ类场地作为参数化分析的参考条件，基本地震动加速度反应谱特征周期取0.35 s。由于尚未获得具体机位地勘资料及长周期场址危险性分析结果，上述参数用于研究工况的构建，不作为具体风电项目的抗震设计参数认定。风电场抗震设计标准NB/T 11600—2024的适用范围已核对，具体条款尚待授权全文核实。",
+      "after": "根据GB 18306—2015《中国地震动参数区划图》附录C及GB/T 50011—2010（2024年版）《建筑抗震设计标准》附录A，湖北嘉鱼县区域参考地震动峰值加速度为0.05g，抗震设防烈度为6度，设计地震分组为第一组。本文采用Ⅱ类场地假定，基本地震动加速度反应谱特征周期取0.35 s。"
+    },
+    {
+      "id": "eq-r10-004",
+      "before": "何泽瑜[1]采用四条天然记录及三条人工地震动，对停机且存在背景风荷载的风力机进行动力分析。本文首先考虑固定基底、无外部气动力的双水平地震作用，以分离地震惯性效应与风致响应；该工况不等同于停机状态下风—地震联合设计工况。地震动采用实测双分量记录，不将人工合成波作为本阶段计算输入。",
+      "after": "何泽瑜[1]采用四条天然记录及三条人工地震动，对停机且存在背景风荷载的风力机开展动力分析。本文纯震工况采用固定基底、无外部气动力的双水平实测地震动，分析地震惯性效应。"
+    },
+    {
+      "id": "eq-r10-006",
+      "before": "从欧洲强震数据库（Engineering Strong-Motion Database，ESM）和新西兰GeoNet强震数据库选取七个不同事件的双水平加速度记录，构成参数化地震响应研究的基准波组。各记录的采样间隔、采样点数、记录时长及统一分量调幅系数列于表3-16。两水平分量采用同一倍率，峰值加速度取两分量绝对峰值中的较大值；不对已调幅的输入记录重复调幅。各记录的完整数据及来源元数据随研究数据归档。",
+      "after": "从欧洲强震数据库（Engineering Strong-Motion Database，ESM）及新西兰GeoNet强震数据库选取七个不同事件的双水平加速度记录。采样间隔、点数、时长及统一分量调幅系数见表3-16。两水平分量采用同一倍率，峰值加速度取两分量绝对峰值中的较大值。"
+    },
+    {
+      "id": "eq-r10-011",
+      "before": "采用Welch方法计算地震动的单边功率谱密度，Hann窗长度40 s，重叠率50%，频率分辨率0.025 Hz。图3-30中的竖线对应历史整塔一阶频率约0.1353 Hz，仅作为低频频带的参照；正式分析应采用当前接触与RNA模型的实际固有频率及有效模态质量。",
+      "after": "采用Welch法计算地震动单边功率谱密度，Hann窗长度40 s，重叠率50%，频率分辨率0.025 Hz。图3-30竖线标示对照模型一阶频率约0.1353 Hz。"
+    },
+    {
+      "id": "eq-r10-014",
+      "before": "对双水平记录采用5%阻尼RotD50伪加速度反应谱评价频带特征，即对水平旋转方向的谱值取中位数。考虑高柔性混塔的长周期响应，采用0.1～10 s参数化研究目标谱评价基准波组。根据聂利英等（2022，DOI：10.13197/j.eeed.2022.0215）表6所列Ⅱ类参考场地及不同剪切波速条件，取长周期分段参数TD为6.14、6.56和7.12 s开展敏感性分析；该参数化谱不是嘉鱼机位的正式危险性谱。",
+      "after": "采用5%阻尼RotD50伪加速度反应谱评价双水平记录的频带特征，即对水平旋转方向的谱值取中位数。考虑高柔混塔长周期响应，目标谱周期范围取0.1～10 s。根据聂利英等（2022，DOI：10.13197/j.eeed.2022.0215）表6中Ⅱ类场地及不同剪切波速条件，取长周期分段参数TD为6.14、6.56和7.12 s开展参数分析。"
+    },
+    {
+      "id": "eq-r10-019",
+      "before": "¹ 表中频带偏差取绝对值。设计配置在TD=6.56 s条件下的一阶周期处，七波平均谱为0.068048 m/s²，相对偏差为-1.32%。三种长周期分段参数对应的频带最大偏差依次为10.81%、6.51%、12.99%。这些偏差描述七条输入对参数化研究目标谱的匹配程度；场址危险性需采用场址专用谱评价。",
+      "after": "¹ 表中频带偏差取绝对值。设计配置在TD=6.56 s条件下的一阶周期处，七波平均谱为0.068048 m/s²，相对偏差为−1.32%；三种长周期分段参数对应的频带最大偏差依次为10.81%、6.51%、12.99%。"
+    },
+    {
+      "id": "eq-r10-021",
+      "before": "为考察长周期速度脉冲对塔架动力响应的影响，另保留2010年Darfield地震DSLC台站与1999年Kocaeli地震Yarimca台站的记录作为特殊地震动候选。Shahi和Baker（2014，DOI：10.1785/0120130191）的脉冲识别数据库给出两条记录的脉冲周期分别为7.83 s和4.95 s。DSLC采用GeoNet校正记录，Yarimca采用可追溯的PEER格式研究副本；后者与PEER正式发行原件的逐点一致性尚待核验。两条记录单列，不参与七组基准波组的平均谱。",
+      "after": "另选2010年Darfield地震DSLC台站及1999年Kocaeli地震Yarimca台站记录考察长周期速度脉冲。Shahi和Baker（2014，DOI：10.1785/0120130191）的脉冲识别数据库给出其脉冲周期分别为7.83 s和4.95 s。DSLC采用GeoNet校正记录，Yarimca采用PEER格式研究副本；两条记录独立于七组基准波组。"
+    },
+    {
+      "id": "eq-r10-025",
+      "before": "图3-32用于说明候选记录的速度时程特征，而非重新识别并确认脉冲参数。脉冲地震响应比较须在原始数据版本、有效周期频带、强度和方向统一后进行。第二套候选地震动的数据版本及反应谱匹配结果尚未完成核对，不列入本阶段基准计算集合。",
+      "after": "图3-32给出两条长周期脉冲记录的速度时程；七组基准波组的平均反应谱不含该两条记录。"
+    },
+    {
+      "id": "eq-r10-030",
+      "before": "以MODE记录为首个独立地震诊断输入，其余六组记录均已生成对应幅值文件。七组共217264个双水平采样点，采样间隔0.005 s；按台站原始方位旋转至有限元地理坐标，保留已调幅加速度，不重复缩放。MODE输入为40000点，末时199.995 s，东西及南北分量峰值分别为0.306242和0.475430 m/s²。七组幅值均经原数据回读核查。首个诊断模型保留历史候选Rayleigh系数α=0.014523034 s⁻¹、β=0.003424418 s；最终参数依据当前模型模态与阻尼假设复核。原生求解及全质量惯性加载覆盖尚未验证，不据此给出抗震响应。",
+      "after": "七组地震动共217264个双水平采样点，采样间隔0.005 s，按台站原始方位旋转至有限元坐标系。MODE记录包含40000点，末时199.995 s，东西及南北分量峰值分别为0.306242和0.475430 m/s²。独立地震试算输入的Rayleigh系数为α=0.014523034 s⁻¹、β=0.003424418 s。"
+    },
+    {
+      "id": "r50-eq-001",
+      "before": "R57整塔输入包采用额定风速NTM及1ETM各一条风荷载记录，分别构建20 s试算与599.95 s全时段纯风输入，并与七组地震动组合。共设置25项输入工况，包括7项纯震、4项纯风（其中2项为同一记录的短段试算）和14项风震联合输入。风载包括塔身风阻与轮毂气动力在名义RNA参考点的等效作用。输入文件的生成及静态核查不等同于原生非线性求解完成；上述两条记录未建立与历史36组随机种子的逐一对应关系。",
+      "after": "R57结构模型设置25项输入工况：7项纯震、4项纯风（NTM及1ETM各设20 s试算与599.95 s全时段输入）和14项风震联合输入。风荷载采用塔身分布风阻与RNA名义参考点的等效风轮气动力。"
+    },
+    {
+      "id": "r50-eq-004",
+      "before": "风荷载有效时段从原始100 s起重新计时，以r=3(t/10)²−2(t/10)³在0～10 s内渐增，随后保持原始幅值。七组双水平地震幅值共217264个时刻，逐条核对时间轴与峰值，最大时间误差为2.84×10⁻¹⁴ s。联合诊断中原地震动时程平移30 s，事件前加速度为零，不重复调幅。上述启动过渡、地震发生时刻及分析增量属于研究性参数，并非规范规定的组合时序。采用名义RNA几何的风轮合力系，不等同于转动叶片分布气动力耦合；继承阻尼未校准。第四章报告降阶结果；低预压短时整塔对照见图3-27，原有接缝专项结果另行归档。其余工况不能仅凭输入文件存在就认定求解完成。",
+      "after": "风荷载自原始100 s起重新计时，以r=3(t/10)²−2(t/10)³在0～10 s内渐增，随后保持原始幅值。七组双水平地震幅值共217264个时刻，映射前后最大时间误差为2.84×10⁻¹⁴ s。联合工况将地震动平移至30 s输入，事件前加速度为零。第四章采用降阶模型计算，低预压详细整塔的短时纯风对照见图3-27。"
+    },
+    {
+      "id": "v32b-formal-input",
+      "before": "R57设计预压正式输入包中，NTM短时纯风、EQ04纯震及1ETM_EQ04联合输入三项已完成原生Data Check；其余输入完成时程覆盖与幅值引用的静态核对。纯风最大动力增量0.025 s，含震工况最大动力增量0.005 s。上述预检为输入有效性检查，不代表正式动力步计算完成。",
+      "after": "R57设计预压输入中，NTM短时纯风、EQ04纯震及1ETM_EQ04联合输入通过Abaqus Data Check。纯风最大动力增量取0.025 s，含震工况取0.005 s。"
+    },
+    {
+      "id": "deg26-5",
+      "before": "以极端湍流风与克赖斯特彻奇南部地震动（CACS台站）联合作用工况为例，对同一线性降阶方程比较合并两类荷载直接积分与分别求解后叠加的结果。40个通道按自身幅值归一化后的最大差为2.84×10⁻¹²，只核验积分与叠加的一致性。与详细整塔的短时纯风对照另列，不能作为设计预压完整风震响应的验证。",
+      "after": "以极端湍流风与克赖斯特彻奇南部地震动（CACS台站）联合工况为例，对同一线性降阶方程比较合并荷载直接积分与分别积分后叠加的结果，40个通道按各自幅值归一化后的最大差为2.84×10⁻¹²。"
+    },
+    {
+      "id": "v8r5-summary-1",
+      "before": "本章给出风场、地震动及整塔荷载输入的构建方法。历史36组OpenFAST计算仅提供整机运行和截面响应统计；当前结构分析采用两条额定风速风记录及七组双水平地震动。尚未完成36组随机风的Abaqus节点载荷映射与非线性整塔计算，故不能以历史工况数量认定材料疲劳应力谱已完整覆盖。",
+      "after": "本章基于长期风环境统计构建随机风场，计算风轮气动力与塔身分布风阻，建立等效荷载映射方法，并选取及处理七组双水平地震动。36组OpenFAST算例用于整机运行及截面响应统计；结构动力分析的风荷载采用额定风速NTM及1ETM两条记录。"
+    },
+    {
+      "id": "v32-wind-cases",
+      "before": "风荷载采用第三章构建的两条额定风速风荷载记录，分别对应NTM及1ETM。历史36组OpenFAST截面响应不作为本章整塔外荷载。",
+      "after": "风荷载采用第三章的额定风速NTM及1ETM两条记录。"
+    },
+    {
+      "id": "v32-earthquake-cases",
+      "before": "采用第三章七组双水平地震动，并保留已有联合输入对照。地震单独输入和联合输入分别统计，不用于长期正常运行疲劳权重。",
+      "after": "地震输入采用第三章七组双水平记录，与两条风时程组成14项联合工况。"
+    },
+    {
+      "id": "deg26-6",
+      "before": "表4-1列出30阶模型在23种工况中的响应峰值，包括2种纯风、7种纯震及14种风震联合输入。另有两项20 s纯风试算未纳入本表。各工况采用相应评价时窗；整体响应由原模态子空间内的设计预压参数更新得到，不代表详细整塔已完成设计预压非线性平衡。",
+      "after": "表4-1列出30阶降阶模型在23种工况中的响应峰值，包括2种纯风、7种纯震及14种风震联合输入。设计预压配置通过原模态子空间内的筋束参数更新获得；2项20 s纯风试算不计入表4-1。"
+    },
+    {
+      "id": "ed10-tab-4-1-window-note",
+      "before": "注：纯风和纯震工况的响应峰值分别在各自完整时程内提取；风震联合工况的峰值统计区间为地震动输入起始时刻至该地震动记录结束时刻。各类工况的统计时段不同，表中峰值之差不用于定量表征地震动叠加引起的响应变化。 地震动编号与原始记录的对应关系见表3-16。",
+      "after": "注：纯风及纯震峰值取各自完整时程，联合工况峰值取地震动输入时段。地震动编号见表3-16。"
+    },
+    {
+      "id": "v31-ch4-wind",
+      "before": "表4-1中，正常湍流与极端湍流作用下的塔顶水平位移峰值分别为1.8184 m和1.9712 m，绝对加速度峰值分别为0.6126 m/s²和1.0070 m/s²，筋束拉应力增量峰值分别为47.5433 MPa和51.7261 MPa。两条额定风速记录的比较表明，在本次模型及输入条件下极端湍流工况的三项峰值均较大。两条记录不代表36组历史OpenFAST工况的统计包络。",
+      "after": "表4-1中，正常湍流与极端湍流作用下塔顶水平位移峰值分别为1.8184 m和1.9712 m，绝对加速度峰值分别为0.6126 m/s²和1.0070 m/s²，筋束拉应力增量峰值分别为47.5433 MPa和51.7261 MPa。两条额定风速记录中，极端湍流工况的三项峰值均较大。"
+    },
+    {
+      "id": "v32-wind-stress",
+      "before": "表4-1所列筋束拉应力增量仅为降阶模型的峰值结果。完整设计预压整塔的截面内力及固定材料点应力历程尚待计算，不能由峰值代替应力谱。",
+      "after": "表4-1的筋束应力为30阶降阶模型中36个束位的最大轴向拉应力增量。"
+    },
+    {
+      "id": "v32b-native-wind",
+      "before": "在R57低预压详细模型的短时风载起始段，原生模型已取得动力场输出，并与降阶模型进行相同时间窗对照（图3-27）。共同4.96 s内Z向位移绝对峰值分别为0.6342 m和0.7111 m。该起始段对照含启动过渡，不纳入600 s疲劳循环统计。",
+      "after": "R57低预压详细模型与降阶模型在共同4.96 s风载启动时段内的Z向位移绝对峰值分别为0.6342 m和0.7111 m（图3-27）。"
+    },
+    {
+      "id": "v32-wind-frequency",
+      "before": "第三章给出历史整机塔底弯矩频谱，第二章给出塔筒模态特性；详细整塔风致响应频谱须基于完整动力时程核验。",
+      "after": "塔底弯矩功率谱见第3.3.5节，塔筒自振频率及振型见第2.5.3节。"
+    },
+    {
+      "id": "v32-speed-effect",
+      "before": "不同平均风速的历史整机结果见第3.3.5节；当前整塔输入仅有额定风速两条记录，尚不具备整塔响应随平均风速变化的统计基础。",
+      "after": "三个平均风速下的整机响应特征见第3.3.5节。本章结构动力响应分析采用额定风速11.4 m/s。"
+    },
+    {
+      "id": "v32-turbulence-effect",
+      "before": "本章额定风速NTM及1ETM的三项峰值对照见表4-1。该对照属于两条给定记录的比较，不代表湍流类型的统计包络。",
+      "after": "额定风速NTM及1ETM的位移、加速度和筋束应力增量峰值见表4-1。"
+    },
+    {
+      "id": "v32-seed-effect",
+      "before": "历史整机的六种子离散性见第三章；详细整塔多种子计算及响应离散性尚待获得。",
+      "after": "六随机种子整机响应的离散性见第3.3.5节；等效弯矩样本统计见第5.2.3节。"
+    },
+    {
+      "id": "v31-ch4-quake",
+      "before": "七组双水平地震动输入中，最大塔顶位移和最大筋束拉应力增量均由EQ07控制，分别为0.3946 m和10.3202 MPa；最大塔顶绝对加速度由EQ05控制，为0.6325 m/s²。各项峰值依据相应地震记录的全时程提取。地震记录的控制排序随响应指标变化，不能以单一位移峰值替代全部动力需求。",
+      "after": "七组双水平地震动中，最大塔顶位移及最大筋束拉应力增量均由EQ07控制，分别为0.3946 m和10.3202 MPa；最大塔顶绝对加速度由EQ05控制，为0.6325 m/s²。不同响应指标的控制地震动存在差异。"
+    },
+    {
+      "id": "v32-earthquake-stress",
+      "before": "表4-1给出七组地震动作用下筋束轴向应力增量的峰值。塔身各截面内力及材料应力空间分布仍须以详细整塔求解结果为依据。",
+      "after": "七组地震动作用下36个筋束位置的最大轴向应力增量见表4-1。"
+    },
+    {
+      "id": "v32-earthquake-frequency",
+      "before": "地震动的频谱和目标谱匹配见第三章，控制地震记录随响应指标变化；其频谱与各阶模态响应之间的定量关系尚需同条件动力时程分析。",
+      "after": "地震动功率谱及目标反应谱匹配结果见第3.5.3节。"
+    },
+    {
+      "id": "v31-ch4-combined",
+      "before": "十四项联合工况中，极端湍流风与CACS台站记录联合作用的位移及筋束应力增量达到最大值，分别为1.9180 m和50.315 MPa；极端湍流风与PFAS台站记录联合作用的绝对加速度最大，为1.0448 m/s²。由于纯风、纯震及联合工况的评价时窗不同，不能直接以全记录峰值之差表征风震联合效应。",
+      "after": "十四项联合工况中，极端湍流风与CACS台站记录联合作用下的位移及筋束应力增量达到最大值，分别为1.9180 m和50.315 MPa；极端湍流风与PFAS台站记录联合作用下的绝对加速度最大，为1.0448 m/s²。"
+    },
+    {
+      "id": "v26-ch4-matched-window-proof",
+      "before": "为比较叠加地震动前后的响应，对14组联合工况分别截取同一风时程中与地震动输入起止时刻一致的纯风结果，并用相同时间步长和指标重新取峰。在极端湍流风工况下，叠加克赖斯特彻奇南部地震动后，30.000～114.995 s内塔顶水平相对位移峰值由1.8267 m增至1.9180 m，筋束拉应力增量峰值由48.368 MPa增至50.315 MPa；叠加库克海峡地震动后，30.000～109.995 s内塔顶水平绝对加速度峰值由0.9325 m/s²增至1.0448 m/s²。这些变化只反映相应输入下30阶降阶模型的配对结果，不代表其他记录或设计预压详细整塔的非线性动力响应。",
+      "after": "对14组联合工况分别截取与地震动输入起止时刻一致的纯风响应，并按相同时间步长及指标提取峰值。在30阶降阶模型中，极端湍流风叠加克赖斯特彻奇南部地震动后，30.000～114.995 s内塔顶水平相对位移峰值由1.8267 m增至1.9180 m，筋束拉应力增量峰值由48.368 MPa增至50.315 MPa；叠加库克海峡地震动后，30.000～109.995 s内塔顶水平绝对加速度峰值由0.9325 m/s²增至1.0448 m/s²。"
+    },
+    {
+      "id": "results-ranks",
+      "before": "表4-3比较同一输入集下按位移筛选的影响。仅保留位移峰值最大的工况，绝对加速度包络低估9.19%；保留位移前两位时可覆盖本组位移和加速度的控制记录。该结果限于本组14个联合输入。改变模态阶数、阻尼和起震时刻的留出比较见技术附录，不能视为独立风震记录的外部验证。",
+      "after": "表4-3给出14项联合输入中按位移峰值筛选工况的结果。采用位移峰值最大的工况时，绝对加速度包络低估9.19%；采用位移前两位工况时，覆盖本组位移及加速度的控制记录。模态阶数、阻尼及起震时刻的参数对比见技术附录。"
+    },
+    {
+      "id": "deg26-14",
+      "before": "为区分筋束配置变化与张力几何刚度变化对响应的影响，在模态阻尼比1%、地震动输入时刻30 s的条件下设置两组对照：一组同时更新钢绞线截面积和质量，另一组仅更新张力几何刚度。各组采用相同的风震输入，按表4-4比较响应包络。该对照不单独识别面积与质量各自的影响。",
+      "after": "在模态阻尼比1%、地震动输入时刻30 s的条件下，分别设置同时更新钢绞线截面积与质量、单独更新张力几何刚度两组对照。各组采用相同风震输入，响应包络见表4-4。"
+    },
+    {
+      "id": "v17-choice",
+      "before": "在张拉控制应力上限及既定损失假设下，每束六股和七股的两种方案均未达到目标有效预压力。在满足该条件的三种计算配置中，八股配置的钢绞线质量最小。表4-6采用1%模态阻尼、30 s起震及14个联合工况的地震动输入时段。由八股增至十股时，筋材质量增加25%，位移包络由1.9180 m降至1.9157 m，绝对加速度包络由1.0448 m/s²降至1.0301 m/s²。图4-8以相同计算设定下的八股配置为参照。在1%阻尼条件下，十股配置的绝对加速度包络在30 s起震时比八股低1.41%，在60 s起震时则高1.74%。因此，改变筋束配置对加速度的影响随地震动输入时刻而变；这一计算对照不用于推荐工程配筋，也不改变原型模型。",
+      "after": "在张拉控制应力上限及既定损失假设下，每束六股和七股的配置均未达到目标有效预压力；满足该条件的三种配置中，八股配置的钢绞线质量最小。表4-6采用1%模态阻尼、30 s起震及14个联合工况的地震动输入时段。由八股增至十股时，筋材质量增加25%，位移包络由1.9180 m降至1.9157 m，绝对加速度包络由1.0448 m/s²降至1.0301 m/s²。图4-8以八股配置为基准。1%阻尼下，十股配置的绝对加速度包络在30 s起震时比八股低1.41%，在60 s起震时则高1.74%，表明筋束配置对加速度的影响随地震动输入时刻而变化。"
+    },
+    {
+      "id": "deg26-23",
+      "before": "详细整塔的响应对照目前限于低预压短时纯风。设计预压详细整塔只完成部分预压平衡试算及输入核对，未得到重力平衡后的有效张力和完整风震应力时程。因此，前述30阶模型的动力响应不能直接用于设计预压整塔的材料应力谱及疲劳损伤评价。",
+      "after": "详细整塔与降阶模型的动力响应对照采用低预压短时纯风工况；设计预压配置的风震响应采用原模态子空间内的参数更新模型。"
+    },
+    {
+      "id": "v32-fatigue-location",
+      "before": "疲劳候选控制截面应根据风致应力范围、平均应力及材料受力状态识别。现有降阶峰值仅用于筛选候选工况，最终控制位置需由固定材料点的循环损伤确定。",
+      "after": "疲劳控制截面由风致应力范围、平均应力及材料循环损伤确定。固定材料点应力及疲劳评价方法见第五章。"
+    },
+    {
+      "id": "v25-ch4-summary",
+      "before": "（1）纯风、纯震与风震联合输入下各响应指标的控制工况不同，联合输入与纯风的影响比较应采用相同评价时窗。基准模型中，叠加CACS地震动增加了同窗位移及筋束应力峰值，叠加PFAS地震动增加了同窗绝对加速度峰值。\n（2）在所比较的模态阶数内，加速度对高阶模态比位移更敏感；筋束配置的响应排序受地震记录、阻尼和起震时刻影响，不能据此直接作工程选型。\n（3）构件疲劳控制截面需由详细整塔固定材料点的应力历程及第五章的分材料疲劳评价确定。",
+      "after": "（1）纯风、纯震及风震联合输入的控制工况随响应指标变化。基准模型中，叠加CACS地震动增加同窗位移及筋束应力峰值，叠加PFAS地震动增加同窗绝对加速度峰值。\n（2）加速度对高阶模态较位移更敏感；筋束配置的响应排序受地震记录、阻尼和起震时刻影响。\n（3）风致材料疲劳评价采用固定材料点的应力历程及循环损伤指标。"
+    },
+    {
+      "id": "v31-fat-intro",
+      "before": "本章以运行风荷载作用下的构件疲劳为研究对象，首先利用历史36组OpenFAST整机结果开展塔底弯矩载荷谱统计，再建立与有限元材料点应力相衔接的疲劳评价流程。长期运行风荷载的循环损伤与地震瞬态动力需求分别评价，不将七组地震记录直接赋予正常运行风频。本章现有数值结果限于整体弯矩循环及有限风况加权，尚未取得完整局部应力历程与构件年损伤结果。",
+      "after": "本章对36组OpenFAST整机计算的塔底弯矩开展雨流计数及等效弯矩统计，建立局部材料应力提取、疲劳损伤累积及风况概率加权方法。"
+    },
+    {
+      "id": "v32b-cycle-ledger",
+      "before": "每个循环同时保存范围、平均值、计数、风速箱、随机种子、材料和固定位置。对于受压混凝土，按疲劳模型采用的压应力正值定义确定上下限与应力比，不将静力CDP损伤变量等同于循环累积损伤。",
+      "after": "循环统计变量包括应力范围、平均应力、循环计数、风速箱、随机种子、材料及位置。受压混凝土按相应疲劳模型的压应力正值约定确定循环上下限与应力比。"
+    },
+    {
+      "id": "v32-fatigue-curves",
+      "before": "钢塔焊接细节、普通钢筋、预应力钢绞线与混凝土分别采用与构造和应力状态相适配的疲劳关系。平均应力的处理不得脱离所用材料疲劳曲线的定义；材料曲线及参数应按适用规范核验。",
+      "after": "钢塔焊接细节、普通钢筋、预应力钢绞线及混凝土分别采用与构造及应力状态相适配的疲劳关系，平均应力的影响按相应材料疲劳模型处理。"
+    },
+    {
+      "id": "v32b-life-notation",
+      "before": "式中，n_b为风况箱内随机实现数，T_{b,s}以小时计，L为评价年限，L_f为线性损伤假设下达到临界损伤1的寿命。停机与启停等不同运行状态须另按实际时间或事件频率加权；未覆盖风况不得通过对已覆盖箱重新归一化而计入全年。",
+      "after": "式中，n_b为风况箱内随机实现数，T_{b,s}以小时计，L为评价年限，L_f为线性损伤假设下达到临界损伤1的寿命。停机及启停工况分别按实际持续时间及事件频率加权，p_b为各风况占全年时间的比例。"
+    },
+    {
+      "id": "ch4-fat-38",
+      "before": "正常运行、停机和启停分别按年运行时间或年事件次数加权。极端湍流样本用于辨识大幅循环，直接赋予其正常运行风频会改变年损伤。地震工况用于评价瞬态动力需求；若计入寿命期地震损伤，须另给地震事件率、条件损伤及震后状态。Qu等[143]按风速分别列出单根预应力筋及混凝土观察区的年损伤，说明两类材料应分别汇总。",
+      "after": "正常运行、停机及启停分别按年运行时间或年事件次数加权。极端湍流样本用于分析大幅循环；地震损伤的长期统计涉及事件率、条件损伤及震后状态。Qu等[143]分别按风速统计钢绞线与混凝土观察区的年损伤。"
+    },
+    {
+      "id": "ch4-fat-29",
+      "before": "采用36组归档的OpenFAST整机随机风计算结果，对100～700 s时段内的塔底双向弯矩分别进行雨流计数。各样本有效时长均为600 s。TwrBsMxt和TwrBsMyt分别为OpenFAST输出坐标系下的两项塔底弯矩，单位为kN·m。该统计用于比较各归档工况的整体载荷循环特征，不用于求取构件应力或筛减疲劳评价工况。",
+      "after": "采用36组OpenFAST整机随机风计算结果，对100～700 s内塔底双向弯矩分别开展雨流计数，各样本有效时长600 s。TwrBsMxt及TwrBsMyt为OpenFAST坐标系下的塔底双向弯矩，单位为kN·m。"
+    },
+    {
+      "id": "fat24-range",
+      "before": "以50 MN·m为组距，逐循环统计次数及其对Σnᵢ(ΔMᵢ)⁴的贡献。图5-2中，350～400 MN·m组占总循环数的0.15%，贡献加权总量的30.31%。组内直接累加原始循环范围的四次方，保留剩余半循环的权重。该分布描述载荷谱，材料损伤还取决于局部应力与材料疲劳曲线。",
+      "after": "以50 MN·m为组距，逐循环统计次数及其对Σnᵢ(ΔMᵢ)⁴的贡献。图5-2中，350～400 MN·m组占总循环数的0.15%，贡献加权总量的30.31%。组内累加原始循环范围的四次方，保留残余半循环的计数权重。"
+    },
+    {
+      "id": "v32-fatigue-convergence",
+      "before": "现有历史风速与湍流分组各含六个随机实现。为评价随机实现对载荷统计的影响，分别计算12组风速—湍流—弯矩分量组合的DEL样本变异系数，并按循环范围四次方和的等权平均计算组等效弯矩。逐次剔除一个种子，比较五种子与六种子组等效弯矩的最大相对差，作为有限样本敏感性指标。",
+      "after": "各风速与湍流组合含六个随机种子。对12组风速—湍流—弯矩分量组合计算DEL样本变异系数，并按等权四次方平均计算组等效弯矩。逐次剔除一个种子，求五种子组与六种子组等效弯矩的最大相对差。"
+    },
+    {
+      "id": "v32b-seed-result",
+      "before": "由36组原始输出独立复算的72个DEL可得，各组变异系数为5.37%～18.72%，逐次剔除一个种子后组等效弯矩的最大相对差为1.63%～7.75%。组内波动说明单一随机实现不能代表全部随机荷载。该检验采用已有六种子样本，反映载荷统计对样本的敏感性，不构成样本量收敛证明，也不能代替材料损伤的收敛性分析。",
+      "after": "36组整机输出的72个DEL中，各组变异系数为5.37%～18.72%，逐次剔除一个种子后组等效弯矩的最大相对差为1.63%～7.75%，表明等效弯矩对随机样本具有一定敏感性。"
+    },
+    {
+      "id": "v25-fatigue-odb-fesafe-workflow",
+      "before": "构件疲劳评价以纳入评价的各运行工况所对应的Abaqus整塔输出数据库（ODB）为输入。首先应逐工况核对求解完成状态、有效时段、应力输出时间间隔及关键位置的应力分量。对适用fe-safe的构造细节，按分析步和时间顺序读取所需应力数据，定义载荷序列，并选取与应力定义相配套的疲劳模型和材料参数；其余材料采用与受力状态相符的独立疲劳模型。在代表性工况中核对材料点编号、应力时序、循环统计和损伤输出后，再对其余评价工况逐一计算，按第5.4节及第5.5节分别进行材料损伤评价和长期加权汇总。焊接细节、预应力钢绞线与混凝土不共用同一应力定义或疲劳曲线。",
+      "after": "材料疲劳评价以Abaqus输出数据库（ODB）中的固定材料点应力时程为输入，按分析步及时间顺序提取有效时段内的应力分量。适用fe-safe的构造细节采用相应应力定义及疲劳曲线；其他材料根据受力状态选取独立疲劳模型。各工况依次进行循环统计、材料损伤计算及长期加权，具体方法见第5.4节和第5.5节。"
+    },
+    {
+      "id": "v32-concrete-stress",
+      "before": "混凝土应在固定截面、方位及积分点提取应力历程；普通钢筋按固定杆件及其轴向应力提取。二者均保留初始平衡状态，实际完整时程尚待计算。",
+      "after": "混凝土采用固定截面、方位及积分点的应力时程，普通钢筋采用固定杆件的轴向应力时程，均包含初始平衡应力。"
+    },
+    {
+      "id": "v32b-output-method",
+      "before": "依据李泽宇[155]的分材料评价思路，初始候选区域包括混凝土塔底、中部代表截面及钢—混转换区下方，钢塔各代表截面，以及36个预应力筋周向位置。应力输出采用固定材料点与统一时间轴，混凝土同时保存方向应力和主应力；普通钢筋以轴向S11筛查。疲劳正式统计时段的目标输出间隔为0.05 s，须进一步检查采样对循环范围及损伤的影响。全塔低频场输出用于空间定位，关键点采用高密度时程。",
+      "after": "依据李泽宇[155]的分材料评价方法，设置混凝土塔底、中部代表截面及钢—混转换区下方、钢塔代表截面及36个预应力筋周向位置为初始评价区域。混凝土采用方向应力及主应力，普通钢筋采用轴向S11。关键点目标应力输出间隔为0.05 s，全塔场输出用于应力空间分布分析。"
+    },
+    {
+      "id": "v32-steel-stress",
+      "before": "钢塔段按固定截面及周向位置提取应力。焊接细节仅在具备真实构造及相应应力定义时进行局部疲劳评价。",
+      "after": "钢塔采用固定截面及周向位置的应力时程，焊接细节按名义应力法或热点应力法确定应力范围。"
+    },
+    {
+      "id": "v32-rebar-check",
+      "before": "普通钢筋疲劳验算需依据实际钢筋材料、构造及轴向应力范围选择适用疲劳关系，当前未取得经核验的损伤值。",
+      "after": "普通钢筋疲劳验算以钢筋牌号、构造细节及轴向应力范围为依据，采用相应材料疲劳关系。"
+    },
+    {
+      "id": "v32b-rebar-fatigue",
+      "before": "普通钢筋先按纵筋、环筋和拉筋的固定杆件轴向应力范围进行筛查。若应力范围满足适用疲劳验算条件，可不再进行不必要的寿命外推；若不满足，则根据实际钢筋牌号、接头形式及所用规范确定循环容许次数。",
+      "after": "分别计算纵筋、环筋及拉筋固定杆件的轴向应力范围，按实际钢筋牌号及接头形式确定疲劳验算条件与容许循环次数。"
+    },
+    {
+      "id": "v32b-pt-fatigue",
+      "before": "钢绞线疲劳应根据实际材料、锚固条件及应力上下限选择对应疲劳曲线。文献[143]分别计算各钢绞线的风速箱损伤，体现预应力损失对平均应力和循环范围的共同影响。本文保留各束编号及方位，不将名义预应力直接作为每根钢绞线的运行平均应力。",
+      "after": "钢绞线疲劳关系与材料、锚固条件及循环应力上下限有关。Qu等[143]分别计算各钢绞线的风速箱损伤，分析预应力损失对平均应力及循环范围的影响。平均应力由各束平衡后的轴向应力时程确定。"
+    },
+    {
+      "id": "fat25-bin-3",
+      "before": "在已覆盖的三个风速箱内，9～10 m/s箱占三箱总年时数的80.07%，占弯矩范围加权四次方和的59.14%。两项比例的分母分别为三个风速箱的总年时数和加权四次方和，均不代表全年。该算例仅用于说明有限风速分箱的载荷统计与加权方式，未计入机组实际可利用率及风向条件，也未计算构件疲劳损伤。",
+      "after": "三个风速箱中，9～10 m/s箱占三箱总年时数的80.07%，占弯矩范围加权四次方和的59.14%。两项比例的分母分别为三箱总年时数及加权四次方和。统计采用风速概率权重，不含风向及机组可利用率修正。"
+    },
+    {
+      "id": "v32-damage-location",
+      "before": "不同材料和空间位置的损伤应以固定材料点的完整应力循环为基础比较；目前仅有载荷谱统计，尚不能确定材料疲劳控制部位。",
+      "after": "以各固定材料点的累计损伤最大值确定疲劳控制部位。"
+    },
+    {
+      "id": "v32-design-life",
+      "before": "在风况覆盖、材料疲劳参数与应力历程均通过核验后，方可按设计寿命期计算累积损伤；当前不报告构件寿命数值。",
+      "after": "设计寿命期累积损伤按式（5-4）计算，采用临界损伤值1进行线性累积损伤验算。"
+    },
+    {
+      "id": "v32-prestress-fatigue",
+      "before": "有效预应力改变混凝土初始压应力与钢绞线平均应力。其疲劳影响需在一致风荷载与材料疲劳关系下比较不同预应力状态。",
+      "after": "有效预应力改变混凝土初始压应力与钢绞线平均应力。不同预应力状态的疲劳损伤按相同风况及材料疲劳关系进行比较。"
+    },
+    {
+      "id": "v32-mean-position",
+      "before": "周向位置、应力范围与平均应力应共同纳入固定材料点的疲劳评价。相关定量结果需由完整应力时程计算。",
+      "after": "圆形截面的弯曲应力随周向位置变化，疲劳评价综合考虑各固定材料点的循环应力范围及平均应力。"
+    },
+    {
+      "id": "v32-load-material",
+      "before": "整体等效弯矩排序与局部材料损伤排序对应不同评价量，二者是否一致需在各工况材料应力谱及疲劳损伤计算后比较。",
+      "after": "整体等效弯矩与局部材料累积损伤分别表征截面循环载荷及构件疲劳效应。"
+    },
+    {
+      "id": "ch4-fat-40",
+      "before": "本章完成了36组归档随机风记录的塔底弯矩雨流计数和等效弯矩统计，并以三个风速箱说明载荷谱的年时数加权方法。归档样本的最大等效弯矩为26.802 MN·m，仅表征整体弯矩的循环载荷水平。构件年损伤应由各评价工况下固定材料点的局部应力历程及适用的疲劳模型确定，再按相应风况权重汇总。本章尚未报告经核验的构件年损伤或疲劳寿命结果；表5-1的结果不用于推算全年构件寿命。",
+      "after": "本章对36组随机风记录的塔底弯矩开展雨流计数及等效弯矩统计，最大等效弯矩为26.802 MN·m。各组DEL样本变异系数为5.37%～18.72%；逐次剔除一个随机种子后的组等效弯矩最大相对差为1.63%～7.75%。三个风速箱的累计年时数为340.92 h，占全年3.89%。本章建立了分材料应力循环统计、疲劳损伤累积及风况概率加权方法。"
+    },
+    {
+      "id": "b0793",
+      "before": "本章总结混合塔筒风震动力响应及运行风荷载循环统计的现有研究结果，并说明构件疲劳评价尚需完成的计算。",
+      "after": "本章总结混合塔筒风震动力响应及风致疲劳载荷谱的研究结果。"
+    },
+    {
+      "id": "b0795",
+      "before": "在1%模态阻尼、30 s起震条件下，设计配置30阶模型的14个联合工况中，在极端湍流风与克赖斯特彻奇南部地震动（CACS台站记录）联合作用时，最大塔顶水平位移和最大筋束拉应力增量分别为1.9180 m和50.315 MPa；在极端湍流风与库克海峡地震动（PFAS台站记录）联合作用时，最大塔顶水平绝对加速度为1.0448 m/s²。在36个束位、目标有效预压力39.7536 MN和本文损失假设下，每束六至十股的五种候选配置中，满足张拉应力上限且用钢量最少的是八股方案。八股仅为假设条件下达到计算约束的最少用钢候选，不是已验证的工程选型。",
+      "after": "在1%模态阻尼、30 s起震条件下，设计配置30阶模型的14个联合工况中，极端湍流风与克赖斯特彻奇南部地震动（CACS台站）联合输入的最大塔顶水平位移和最大筋束拉应力增量分别为1.9180 m和50.315 MPa；极端湍流风与库克海峡地震动（PFAS台站）联合输入的最大塔顶水平绝对加速度为1.0448 m/s²。采用36个束位、39.7536 MN目标有效预压力及本文损失假设时，每束六至十股的五种计算配置中，满足张拉应力上限且用钢量最少的为八股配置。"
+    },
+    {
+      "id": "v31-con-fat-result",
+      "before": "36组历史OpenFAST算例各取100～700 s有效段，塔底两个弯矩通道共获得48 070条循环记录及72个等效弯矩；最大等效弯矩26.802 MN·m。三个风速箱合计折合340.92 h/年。上述结果表征整体循环载荷，不等同于构件疲劳损伤。",
+      "after": "36组OpenFAST算例各取100～700 s有效段，塔底双向弯矩共获得48 070条循环记录及72个等效弯矩，最大等效弯矩为26.802 MN·m。三个风速箱合计折合340.92 h/年。"
+    },
+    {
+      "id": "b0797",
+      "before": "（1）在相同风震输入及评价时窗下，量化了整体动力响应对预应力配置、阻尼及地震动输入时刻的敏感性，区分位移、加速度与筋束应力增量的控制工况，为进一步确定局部应力分析工况提供依据。该结果限于本文降阶模型及输入样本。",
+      "after": "（1）基于30阶降阶模型，量化了相同风震输入及评价时窗内整体动力响应对预应力配置、阻尼及地震动输入时刻的敏感性，揭示位移、加速度及筋束应力增量的控制工况差异。"
+    },
+    {
+      "id": "v31-con-fat",
+      "before": "（2）以36组归档整机结果为数据源，完成塔底双向弯矩雨流计数、等效弯矩统计及三个风速区间的有限加权分析，建立由局部材料点应力至疲劳损伤累积的评价流程。循环统计与损伤累积属于已有方法；当前研究贡献是对本研究对象的可追溯载荷统计及评价流程，构件寿命预测仍需完整材料应力历程及长期损伤计算。",
+      "after": "（2）基于36组整机结果，完成塔底双向弯矩雨流计数、等效弯矩统计及三个风速区间的载荷加权分析，建立由固定材料点应力至疲劳损伤累积的分材料评价方法。"
+    },
+    {
+      "id": "b0799",
+      "before": "设计预压详细整塔的重力平衡及完整非线性风震响应尚待取得。历史36组OpenFAST计算已完成，原始输出缺少完整风轮气动力六分量，原始风场配置未输出塔身补充风速，仍需完成匹配的外气动力及节点载荷映射。疲劳评价需根据各运行风况提取固定材料点的应力历程，按材料和构造细节选取适用疲劳关系，覆盖有效运行状态及风速区间后计算年损伤和寿命。现有三个正常湍流风速箱折合全年3.89%，不能外推为全年疲劳寿命。",
+      "after": "后续研究可建立考虑RNA旋转、叶片展向气动力与结构运动反馈的整机联合仿真模型，开展设计预压详细整塔的非线性风震响应分析；扩展全塔风荷载工况与运行风况概率覆盖，结合混凝土、钢筋、预应力钢绞线及钢塔固定材料点应力时程开展年损伤与疲劳寿命计算。本文的三个正常湍流风速箱占全年3.89%，疲劳结果限于载荷谱统计及有限风况加权。"
+    }
+  ],
+  "scope": "被删减的过程性信息全部保存在本对照记录，未删除原始研究资料。",
+  "limitations": "本轮为语言修订，未进行新求解、材料疲劳验证及A4逐页视觉验收。"
+}
