@@ -1,0 +1,66 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex, nofollow"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob:; style-src 'self' 'unsafe-inline'; script-src 'sha256-teHFcx/zDU5GNvz20BkByP3Y2hi0L9xIi3mchAJU7Xk='; connect-src https://wut-thesis-deck-editor.yyh1741222744.chatgpt.site; object-src 'none'; base-uri 'none'"><meta name="viewport" content="width=device-width,initial-scale=1"><title>武理工论文汇报协作台</title><style>
+:root{color:#132e51;background:#edf3f9;font-family:"Microsoft YaHei",system-ui,sans-serif}*{box-sizing:border-box}body{margin:0}header{background:#073c7c;color:white;padding:22px max(22px,5vw);border-bottom:4px solid #ffcc38}h1{margin:0;font-size:clamp(1.45rem,3vw,2rem)}p{margin:10px 0;line-height:1.6}main{max-width:1360px;margin:auto;padding:22px;display:grid;grid-template-columns:210px 1fr;gap:20px}article,nav{background:white;border:1px solid #d2dfef;border-radius:12px;padding:16px;min-width:0}nav{align-self:start}button,textarea{font:inherit}button{cursor:pointer;border:1px solid #b6c9e2;border-radius:6px;background:white;color:#083e7d;padding:9px 13px}button:focus-visible,textarea:focus-visible{outline:3px solid #448bdb;outline-offset:1px}nav button{width:100%;text-align:left;margin-bottom:7px}button[aria-current=true],#save{background:#073c7c;color:white}button:disabled{opacity:.55;cursor:default}.bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:12px}#state{color:#315072}#editor{display:grid;grid-template-columns:1.05fr 1fr;gap:20px}figure{margin:0}img{width:100%;border:1px solid #d8e2eb;border-radius:7px}figcaption,small{color:#476481}label{display:block;margin:0 0 13px}textarea{width:100%;min-height:48px;resize:vertical;border:1px solid #b6c9e2;border-radius:6px;padding:8px;margin-top:4px;line-height:1.4}#message{padding:14px;max-width:870px;margin:18px auto}h2{font-size:1.22rem;margin:0 0 12px}[hidden]{display:none!important}@media(max-width:850px){main{grid-template-columns:1fr;padding:12px;gap:10px}nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:5px}nav button{margin:0}#editor{grid-template-columns:1fr}figure{max-width:560px}}
+</style><header><h1>武理工论文汇报协作台</h1><p>周二汇报 · 无需账号 · 同一份云端文稿</p></header><p id="message" role="status">正在读取编辑链接…</p><main hidden><nav aria-label="幻灯片"></nav><article><div class="bar"><button id="save">保存修改</button><button id="exp">导出 PPTX</button><button id="reload">读取云端最新版</button><span id="state" aria-live="polite"></span></div><div id="editor"><figure><img alt="学校模板原页预览"><figcaption>原模板版式参考。右侧修改以保存后导出的 PPTX 为准。</figcaption></figure><section><h2></h2><div id="fields"></div></section></div></article></main><script>const $=s=>document.querySelector(s);const token=new URLSearchParams(location.hash.slice(1)).get('edit');
+const h={'Authorization':'Bearer '+token};let state, seed, draft={}, active=0;
+async function call(path, opts={}){
+ const r=await fetch('https://wut-thesis-deck-editor.yyh1741222744.chatgpt.site'+path,{cache:'no-store',...opts,headers:{...h,...opts.headers}});
+ if(!r.ok){const problem=await r.text();throw new Error(problem || ('HTTP '+r.status));}return r;
+}
+const dirty=()=>Object.keys(draft).some(k=>draft[k]!==state.edits[k]);
+function label(s){$('#state').textContent=s}
+async function sync(ask){
+ if(ask&&dirty()&&!confirm('重新读取会放弃尚未保存的输入。继续吗？'))return;
+ const r=await call('/api/deck');state=await r.json();seed=state.slides;draft={...state.edits};
+ $('main').hidden=false;$('#message').hidden=true; render(); label('已加载云端版本 '+state.revision);
+}
+let pic;function render(){
+ $('nav').replaceChildren(...seed.map((s,i)=>{let b=document.createElement('button'); b.type='button';b.textContent=(i+1)+' '+s.title;b.setAttribute('aria-current',String(i===active));b.onclick=()=>{active=i;render()};return b}));
+ const view=seed[active];$('h2').textContent='第 '+(active+1)+' 页 · '+view.title;
+ const turn=active; $('img').removeAttribute('src');
+ call('/api/preview/'+(turn+1)).then(x=>x.blob()).then(b=>{if(active!==turn)return;if(pic)URL.revokeObjectURL(pic);pic=URL.createObjectURL(b);$('img').src=pic}).catch(()=>{});
+ $('#fields').replaceChildren(...view.fields.map(([j,text],i)=>{const k=(active+1)+':'+j, l=document.createElement('label'),name=document.createElement('small'),a=document.createElement('textarea');name.textContent='文本 '+(i+1); a.value=draft[k]??text; a.rows=a.value.length>85?4:a.value.includes('\n')?3:2;a.maxLength=700;a.addEventListener('input',()=>{draft[k]=a.value;label('有未保存修改')});l.append(name,a);return l}));
+}
+$('#save').onclick=async()=>{const b=$('#save');b.disabled=true;try{
+ const r=await call('/api/deck',{method:'PUT',headers:{'Content-Type':'application/json'},body:JSON.stringify({revision:state.revision,edits:draft})});const ans=await r.json();state.revision=ans.revision;state.edits={...draft};label('已保存到云端，版本 '+ans.revision);
+ }catch(e){label(e.message)}finally{b.disabled=false}};
+$('#reload').onclick=()=>sync(true).catch(e=>label(e.message));
+addEventListener('beforeunload',e=>{if(state&&dirty()){e.preventDefault();e.returnValue=''}});
+const isA=(x,n)=>x.namespaceURI==='http://schemas.openxmlformats.org/drawingml/2006/main'&&x.localName===n;
+const setBody=(body,val,d)=>{const ans=val.split('\n');const ps=[...body.children].filter(e=>isA(e,'p'));const A='http://schemas.openxmlformats.org/drawingml/2006/main';
+ ps.forEach((p,i)=>{const nodes=[...p.children].filter(t=>isA(t,'r')||isA(t,'br')||isA(t,'fld'));const ref=nodes.find(n=>isA(n,'r'));const style=ref&&[...ref.children].find(x=>isA(x,'rPr'));
+ const before=[...p.children].find(x=>isA(x,'endParaRPr'))||null;nodes.forEach(e=>e.remove());
+ const lines=i===ps.length-1?ans.slice(i):[ans[i]??''];if(!lines.length)lines.push('');
+ for(let j=0;j<lines.length;j++){if(j)p.insertBefore(d.createElementNS(A,'a:br'),before);
+ const r=d.createElementNS(A,'a:r'), t=d.createElementNS(A,'a:t');if(style)r.append(style.cloneNode(true));t.textContent=lines[j];r.append(t);p.insertBefore(r,before)}
+ });};
+const crcTable=Array.from({length:256},(_,c)=>{for(let j=0;j<8;j++)c=(c&1)?0xedb88320^(c>>>1):c>>>1;return c>>>0});
+function crc(b){let c=0xffffffff;for(const x of b)c=crcTable[(c^x)&255]^(c>>>8);return (c^0xffffffff)>>>0}
+const txt=new TextDecoder(), enc=new TextEncoder();
+async function unzip(buf){
+ const b=new Uint8Array(buf),d=new DataView(buf);let end=b.length-22;
+ while(end>=Math.max(0,b.length-65557)&&d.getUint32(end,true)!==0x06054b50)end--;
+ if(end<0||d.getUint32(end,true)!==0x06054b50)throw Error('原稿不是有效的 PPTX');
+ let p=d.getUint32(end+16,true), n=d.getUint16(end+10,true),out=[];
+ for(let i=0;i<n;i++){
+ const m=d.getUint16(p+10,true), len=d.getUint32(p+20,true), nl=d.getUint16(p+28,true),ex=d.getUint16(p+30,true),co=d.getUint16(p+32,true),o=d.getUint32(p+42,true),nm=txt.decode(b.subarray(p+46,p+46+nl));
+ const loc=o+30+d.getUint16(o+26,true)+d.getUint16(o+28,true); const sec=b.slice(loc,loc+len);
+ let data=sec;if(m===8)data=new Uint8Array(await new Response(new Blob([sec]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).arrayBuffer());else if(m!==0)throw Error('不支持原稿压缩格式');
+ out.push([nm,data]);p+=46+nl+ex+co;
+ }return out;
+}
+function zip(fs){
+ const loc=[],cen=[];let offset=0,cs=0;
+ for(const [n,b] of fs){const name=enc.encode(n),l=new Uint8Array(30+name.length),c=new Uint8Array(46+name.length),L=new DataView(l.buffer),C=new DataView(c.buffer),crc32=crc(b);
+ L.setUint32(0,0x04034b50,true);L.setUint16(4,20,true);L.setUint16(6,2048,true);L.setUint32(14,crc32,true);L.setUint32(18,b.length,true);L.setUint32(22,b.length,true);L.setUint16(26,name.length,true);l.set(name,30);
+ C.setUint32(0,0x02014b50,true);C.setUint16(4,20,true);C.setUint16(6,20,true);C.setUint16(8,2048,true);C.setUint32(16,crc32,true);C.setUint32(20,b.length,true);C.setUint32(24,b.length,true);C.setUint16(28,name.length,true);C.setUint32(42,offset,true);c.set(name,46);loc.push(l,b);cen.push(c);offset+=l.length+b.length;cs+=c.length;
+ }const e=new Uint8Array(22),E=new DataView(e.buffer);E.setUint32(0,0x06054b50,true);E.setUint16(8,fs.length,true);E.setUint16(10,fs.length,true);E.setUint32(12,cs,true);E.setUint32(16,offset,true);
+ return new Blob([...loc,...cen,e],{type:'application/vnd.openxmlformats-officedocument.presentationml.presentation'});
+}
+$('#exp').onclick=async()=>{const b=$('#exp');b.disabled=true;label('正在导出…');try{
+ const bytes=await (await call('/api/source')).arrayBuffer(),files=await unzip(bytes);
+ for(const f of files){const m=f[0].match(/^ppt\/slides\/slide(\d+)\.xml$/);if(!m)continue;const changes=Object.entries(draft).filter(([k])=>k.startsWith(m[1]+':'));if(!changes.length)continue;
+ const d=new DOMParser().parseFromString(txt.decode(f[1]),'application/xml'), bodies=[...d.getElementsByTagNameNS('*','txBody')]; for(const [k,v] of changes){const n=+k.split(':')[1];if(bodies[n])setBody(bodies[n],v,d)}f[1]=enc.encode(new XMLSerializer().serializeToString(d));}
+ const uri=URL.createObjectURL(zip(files)),a=document.createElement('a');a.href=uri;a.download='武汉理工大学_硕士论文阶段汇报.pptx';a.click();setTimeout(()=>URL.revokeObjectURL(uri),5000);label(dirty()?'PPTX已导出；当前输入尚未保存到云端':'PPTX已导出');
+ }catch(e){label('导出未完成：'+e.message)}finally{b.disabled=false}};
+if(token)sync(false).catch(e=>$('#message').textContent=e.message==='Failed to fetch'?'编辑页已打开，但云端保存服务暂时连不上。请检查网络后重试。':e.message);else $('#message').textContent='请用收到的专用编辑链接完整打开。不需要注册或登录。';
+</script></html>
