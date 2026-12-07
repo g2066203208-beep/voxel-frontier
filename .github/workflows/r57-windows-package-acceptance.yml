@@ -1,0 +1,77 @@
+name: R57 local Windows package acceptance
+on:
+  push:
+    branches: [research/r57-windows-package-test-20261207]
+    paths: ['research/wind-tower/presentations/../experiments/r57-windows-package/**', 'research/wind-tower/experiments/r57-windows-package/**', '.github/workflows/r57-windows-package-acceptance.yml']
+permissions:
+  contents: read
+jobs:
+  acceptance:
+    runs-on: windows-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        kind: [NTM, 1ETM]
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: research/wind-tower/experiments/r57-windows-package
+          sparse-checkout-cone-mode: false
+      - name: Prepare exact distributable package
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $root = Join-Path $env:RUNNER_TEMP 'OpenFast'
+          New-Item -ItemType Directory -Force "$root/HybridTower_Project" | Out-Null
+          Expand-Archive research/wind-tower/experiments/r57-windows-package/R57_WIND_LOCAL_V2.zip $root
+          $p = Join-Path $root 'R57_WIND_LOCAL_V2'
+          @'
+          @echo off
+          setlocal
+          cd /d "%~dp0"
+          echo R57 WIND - Windows acceptance revision
+          echo Package directory: "%CD%"
+          powershell.exe -NoLogo -NoProfile -ExecutionPolicy Bypass -File "%~dp0bootstrap.ps1" %*
+          set "rc=%errorlevel%"
+          echo Exit code: %rc%
+          if not "%rc%"=="0" echo FAILED - see startup log and results.
+          if not defined R57_CI pause
+          exit /b %rc%
+          '@ | Set-Content -Encoding ascii "$p/START.cmd"
+          $ps = Get-Content "$p/bootstrap.ps1" -Raw
+          $ps = $ps.Replace('$ProgressPreference=''Continue''', '$ProgressPreference=''Continue''' + [Environment]::NewLine + 'Start-Transcript -Path (Join-Path $PSScriptRoot ''startup.log'') -Append')
+          Set-Content -Encoding ascii "$p/bootstrap.ps1" $ps
+          Compress-Archive -Path $p -DestinationPath "$env:RUNNER_TEMP/R57_WIND_LOCAL_TESTED.zip"
+          "R57_ROOT=$p" | Out-File -FilePath $env:GITHUB_ENV -Append
+      - name: Execute Windows launcher and both real source solvers
+        env:
+          R57_CI: '1'
+          R57_KIND: ${{ matrix.kind }}
+        run: |
+          & "$env:R57_ROOT/START.cmd" $env:R57_KIND
+          if ($LASTEXITCODE -ne 0) { throw "Launcher failed: $LASTEXITCODE" }
+          $r = Get-ChildItem "$env:R57_ROOT/results" -Directory | Select-Object -Last 1
+          $status = Get-Content "$($r.FullName)/$env:R57_KIND/STATUS.json" -Raw | ConvertFrom-Json
+          if ($status.samples -ne 12001 -or $status.aero_nodes_per_blade -le 9 -or $status.state -ne 'SOURCE_EXPORTED_FE_BLADE_MAPPING_HOLD') { throw 'Real result gate failed' }
+          foreach ($name in @('tower_endpoint_loads_FAST_uv.csv','blade1_distributed_FAST_global.csv','blade2_distributed_FAST_global.csv','blade3_distributed_FAST_global.csv')) {
+            if (!(Test-Path "$($r.FullName)/$env:R57_KIND/$name")) { throw "Missing $name" }
+          }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: diagnosis-${{ matrix.kind }}
+          path: |
+            ${{ env.R57_ROOT }}/startup.log
+            ${{ env.R57_ROOT }}/results/**/*.log
+            ${{ env.R57_ROOT }}/results/**/*.json
+            ${{ env.R57_ROOT }}/results/**/FAILURE.txt
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: package-passed-${{ matrix.kind }}
+          path: ${{ runner.temp }}/R57_WIND_LOCAL_TESTED.zip
+          if-no-files-found: error
