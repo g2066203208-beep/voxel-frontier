@@ -1,0 +1,258 @@
+{
+  "base_blob": "67728d767bf7b08b3cb07729e3a6cf38805353b4",
+  "commit": "7842ea279f11ae3e3139a811c4b58744942cb475",
+  "changes": [
+    {
+      "id": "b0139",
+      "why": "摘要区分降阶计算和详细整塔联合求解",
+      "before": "以10 MW、158 m钢—混凝土混合式风力机塔筒为对象，开展风荷载、地震作用下的动力响应分析及运行风荷载下的疲劳评价研究。建立整塔有限元模型，依据已有静力平衡、推覆和模态结果开展模型校核。结合长期风环境资料、TurbSim随机风场和OpenFAST整机计算，构建风荷载及双水平地震动输入。采用30阶模态模型分别计算两项纯风、七项纯震及十四项风震联合工况，比较塔顶水平位移、绝对加速度和预应力筋拉应力增量。基准计算中，极端湍流风单独作用时塔顶位移峰值为1.9712 m；七项纯震中最大位移为0.3946 m。在相同评价时窗内，叠加CACS地震动使极端湍流风作用下的位移峰值由1.8267 m增至1.9180 m，叠加PFAS地震动使绝对加速度峰值由0.9325 m/s²增至1.0448 m/s²。疲劳研究采用36组归档OpenFAST整机计算的100～700 s塔底双向弯矩，开展雨流计数与等效弯矩统计，获得48 070条循环记录及72个分量等效弯矩；在比较指数为4、参考循环数为100 000的条件下，最大等效弯矩为26.802 MN·m。建立钢塔焊接细节、预应力钢绞线和混凝土的局部应力提取及分工况疲劳损伤评价流程。当前结果属于整体动力响应和历史载荷谱统计，完整设计预压非线性风震响应、36组外气动力映射及构件年损伤和寿命仍需后续计算验证。",
+      "after": "以10 MW、158 m钢—混凝土混合式风力机塔筒为对象，开展风荷载、地震作用下的动力响应分析及运行风荷载下的疲劳评价研究。建立整塔有限元模型，依据已有静力平衡、推覆和模态结果开展模型校核。结合长期风环境资料、TurbSim随机风场和OpenFAST整机计算，构建风荷载及双水平地震动输入。采用单向风荷载传递的30阶降阶模态模型分别计算两项纯风、七项纯震及十四项风震联合工况，比较塔顶水平位移、绝对加速度和预应力筋拉应力增量。基准计算中，极端湍流风单独作用时塔顶位移峰值为1.9712 m；七项纯震中最大位移为0.3946 m。在相同评价时窗内，叠加CACS地震动使极端湍流风作用下的位移峰值由1.8267 m增至1.9180 m，叠加PFAS地震动使绝对加速度峰值由0.9325 m/s²增至1.0448 m/s²。疲劳研究采用36组归档OpenFAST整机计算的100～700 s塔底双向弯矩，开展雨流计数与等效弯矩统计，获得48 070条循环记录及72个分量等效弯矩；在比较指数为4、参考循环数为100 000的条件下，最大等效弯矩为26.802 MN·m。建立钢塔焊接细节、预应力钢绞线和混凝土的局部应力提取及分工况疲劳损伤评价流程。当前结果属于整体动力响应和历史载荷谱统计，完整设计预压非线性风震响应、36组外气动力映射及构件年损伤和寿命仍需后续计算验证。"
+    },
+    {
+      "id": "b0139",
+      "why": "补回V32.2真实统计，四类材料与第五章一致",
+      "before": "以10 MW、158 m钢—混凝土混合式风力机塔筒为对象，开展风荷载、地震作用下的动力响应分析及运行风荷载下的疲劳评价研究。建立整塔有限元模型，依据已有静力平衡、推覆和模态结果开展模型校核。结合长期风环境资料、TurbSim随机风场和OpenFAST整机计算，构建风荷载及双水平地震动输入。采用单向风荷载传递的30阶降阶模态模型分别计算两项纯风、七项纯震及十四项风震联合工况，比较塔顶水平位移、绝对加速度和预应力筋拉应力增量。基准计算中，极端湍流风单独作用时塔顶位移峰值为1.9712 m；七项纯震中最大位移为0.3946 m。在相同评价时窗内，叠加CACS地震动使极端湍流风作用下的位移峰值由1.8267 m增至1.9180 m，叠加PFAS地震动使绝对加速度峰值由0.9325 m/s²增至1.0448 m/s²。疲劳研究采用36组归档OpenFAST整机计算的100～700 s塔底双向弯矩，开展雨流计数与等效弯矩统计，获得48 070条循环记录及72个分量等效弯矩；在比较指数为4、参考循环数为100 000的条件下，最大等效弯矩为26.802 MN·m。建立钢塔焊接细节、预应力钢绞线和混凝土的局部应力提取及分工况疲劳损伤评价流程。当前结果属于整体动力响应和历史载荷谱统计，完整设计预压非线性风震响应、36组外气动力映射及构件年损伤和寿命仍需后续计算验证。",
+      "after": "以10 MW、158 m钢—混凝土混合式风力机塔筒为对象，开展风荷载、地震作用下的动力响应分析及运行风荷载下的疲劳评价研究。建立整塔有限元模型，依据已有静力平衡、推覆和模态结果开展模型校核。结合长期风环境资料、TurbSim随机风场和OpenFAST整机计算，构建风荷载及双水平地震动输入。采用单向风荷载传递的30阶降阶模态模型分别计算两项纯风、七项纯震及十四项风震联合工况，比较塔顶水平位移、绝对加速度和预应力筋拉应力增量。基准计算中，极端湍流风单独作用时塔顶位移峰值为1.9712 m；七项纯震中最大位移为0.3946 m。在相同评价时窗内，叠加CACS地震动使极端湍流风作用下的位移峰值由1.8267 m增至1.9180 m，叠加PFAS地震动使绝对加速度峰值由0.9325 m/s²增至1.0448 m/s²。疲劳研究采用36组归档OpenFAST整机计算的100～700 s塔底双向弯矩，开展雨流计数与等效弯矩统计，获得48 070条循环记录及72个分量等效弯矩；在比较指数为4、参考循环数为100 000的条件下，最大等效弯矩为26.802 MN·m。各风速—湍流—弯矩分量组合的等效弯矩样本变异系数为5.37%～18.72%。建立钢塔构造细节、普通钢筋、预应力钢绞线和混凝土的局部应力提取及分工况疲劳损伤评价流程。当前结果属于整体动力响应和历史载荷谱统计，完整设计预压非线性风震响应、36组外气动力映射及构件年损伤和寿命仍需后续计算验证。"
+    },
+    {
+      "id": "b0139",
+      "why": "如实界定尚未完成的RNA双向反馈",
+      "before": "以10 MW、158 m钢—混凝土混合式风力机塔筒为对象，开展风荷载、地震作用下的动力响应分析及运行风荷载下的疲劳评价研究。建立整塔有限元模型，依据已有静力平衡、推覆和模态结果开展模型校核。结合长期风环境资料、TurbSim随机风场和OpenFAST整机计算，构建风荷载及双水平地震动输入。采用单向风荷载传递的30阶降阶模态模型分别计算两项纯风、七项纯震及十四项风震联合工况，比较塔顶水平位移、绝对加速度和预应力筋拉应力增量。基准计算中，极端湍流风单独作用时塔顶位移峰值为1.9712 m；七项纯震中最大位移为0.3946 m。在相同评价时窗内，叠加CACS地震动使极端湍流风作用下的位移峰值由1.8267 m增至1.9180 m，叠加PFAS地震动使绝对加速度峰值由0.9325 m/s²增至1.0448 m/s²。疲劳研究采用36组归档OpenFAST整机计算的100～700 s塔底双向弯矩，开展雨流计数与等效弯矩统计，获得48 070条循环记录及72个分量等效弯矩；在比较指数为4、参考循环数为100 000的条件下，最大等效弯矩为26.802 MN·m。各风速—湍流—弯矩分量组合的等效弯矩样本变异系数为5.37%～18.72%。建立钢塔构造细节、普通钢筋、预应力钢绞线和混凝土的局部应力提取及分工况疲劳损伤评价流程。当前结果属于整体动力响应和历史载荷谱统计，完整设计预压非线性风震响应、36组外气动力映射及构件年损伤和寿命仍需后续计算验证。",
+      "after": "以10 MW、158 m钢—混凝土混合式风力机塔筒为对象，开展风荷载、地震作用下的动力响应分析及运行风荷载下的疲劳评价研究。建立整塔有限元模型，依据已有静力平衡、推覆和模态结果开展模型校核。结合长期风环境资料、TurbSim随机风场和OpenFAST整机计算，构建风荷载及双水平地震动输入。采用单向风荷载传递的30阶降阶模态模型分别计算两项纯风、七项纯震及十四项风震联合工况，比较塔顶水平位移、绝对加速度和预应力筋拉应力增量。基准计算中，极端湍流风单独作用时塔顶位移峰值为1.9712 m；七项纯震中最大位移为0.3946 m。在相同评价时窗内，叠加CACS地震动使极端湍流风作用下的位移峰值由1.8267 m增至1.9180 m，叠加PFAS地震动使绝对加速度峰值由0.9325 m/s²增至1.0448 m/s²。疲劳研究采用36组归档OpenFAST整机计算的100～700 s塔底双向弯矩，开展雨流计数与等效弯矩统计，获得48 070条循环记录及72个分量等效弯矩；在比较指数为4、参考循环数为100 000的条件下，最大等效弯矩为26.802 MN·m。各风速—湍流—弯矩分量组合的等效弯矩样本变异系数为5.37%～18.72%。建立钢塔构造细节、普通钢筋、预应力钢绞线和混凝土的局部应力提取及分工况疲劳损伤评价流程。当前结果属于整体动力响应和历史载荷谱统计，RNA分布气动力传递及运行态动力参与、完整设计预压非线性风震响应、外气动力映射及构件年损伤和寿命尚需进一步验证。"
+    },
+    {
+      "id": "b0142",
+      "why": "英文摘要对应中文",
+      "before": "A 158 m steel–concrete hybrid tower supporting a 10 MW wind turbine is investigated for dynamic response under wind and earthquake actions and fatigue assessment under operational wind loads. A whole-tower finite element model is assessed against available static equilibrium, pushover and modal results. Long-term wind statistics, TurbSim turbulent inflow and OpenFAST wind turbine simulations provide the basis for wind loading and paired horizontal ground motions. A 30-mode model is used for two wind-only, seven earthquake-only and fourteen combined input cases. Tower-top horizontal displacement, absolute acceleration and incremental tendon tensile stress are compared. The peak displacement under extreme turbulence alone is 1.9712 m; the largest earthquake-only displacement is 0.3946 m. Within matched evaluation windows, adding the CACS ground motion increases the extreme-turbulence displacement peak from 1.8267 to 1.9180 m, while adding the PFAS ground motion increases the absolute acceleration peak from 0.9325 to 1.0448 m/s². Rainflow counting of biaxial tower-base bending moments from 100 to 700 s in 36 archived OpenFAST simulations yields 48,070 cycle records and 72 component damage-equivalent moments. With a comparison exponent of 4 and 100,000 reference cycles, the largest equivalent moment is 26.802 MN·m. Procedures for local stress extraction and case-weighted fatigue assessment of welded steel details, prestressing strands and concrete are presented. The available results concern global dynamic response and historical load spectra; complete nonlinear response under design prestress, external-load mapping for all 36 cases, and annual component damage and fatigue life remain to be verified.",
+      "after": "A 158 m steel–concrete hybrid tower supporting a 10 MW wind turbine is investigated for dynamic response under wind and earthquake actions and fatigue assessment under operational wind loads. A whole-tower finite element model is assessed against available static equilibrium, pushover and modal results. Long-term wind statistics, TurbSim turbulent inflow and OpenFAST wind turbine simulations provide the basis for wind loading and paired horizontal ground motions. A reduced-order model retaining 30 modes and one-way wind-load transfer is used for two wind-only, seven earthquake-only and fourteen combined input cases. Tower-top horizontal displacement, absolute acceleration and incremental tendon tensile stress are compared. The peak displacement under extreme turbulence alone is 1.9712 m; the largest earthquake-only displacement is 0.3946 m. Within matched evaluation windows, adding the CACS ground motion increases the extreme-turbulence displacement peak from 1.8267 to 1.9180 m, while adding the PFAS ground motion increases the absolute acceleration peak from 0.9325 to 1.0448 m/s². Rainflow counting of biaxial tower-base bending moments from 100 to 700 s in 36 archived OpenFAST simulations yields 48,070 cycle records and 72 component damage-equivalent moments. With a comparison exponent of 4 and 100,000 reference cycles, the largest equivalent moment is 26.802 MN·m. Procedures for local stress extraction and case-weighted fatigue assessment of welded steel details, prestressing strands and concrete are presented. The available results concern global dynamic response and historical load spectra; complete nonlinear response under design prestress, external-load mapping for all 36 cases, and annual component damage and fatigue life remain to be verified."
+    },
+    {
+      "id": "b0142",
+      "why": "英文摘要对应新增结果与四类材料",
+      "before": "A 158 m steel–concrete hybrid tower supporting a 10 MW wind turbine is investigated for dynamic response under wind and earthquake actions and fatigue assessment under operational wind loads. A whole-tower finite element model is assessed against available static equilibrium, pushover and modal results. Long-term wind statistics, TurbSim turbulent inflow and OpenFAST wind turbine simulations provide the basis for wind loading and paired horizontal ground motions. A reduced-order model retaining 30 modes and one-way wind-load transfer is used for two wind-only, seven earthquake-only and fourteen combined input cases. Tower-top horizontal displacement, absolute acceleration and incremental tendon tensile stress are compared. The peak displacement under extreme turbulence alone is 1.9712 m; the largest earthquake-only displacement is 0.3946 m. Within matched evaluation windows, adding the CACS ground motion increases the extreme-turbulence displacement peak from 1.8267 to 1.9180 m, while adding the PFAS ground motion increases the absolute acceleration peak from 0.9325 to 1.0448 m/s². Rainflow counting of biaxial tower-base bending moments from 100 to 700 s in 36 archived OpenFAST simulations yields 48,070 cycle records and 72 component damage-equivalent moments. With a comparison exponent of 4 and 100,000 reference cycles, the largest equivalent moment is 26.802 MN·m. Procedures for local stress extraction and case-weighted fatigue assessment of welded steel details, prestressing strands and concrete are presented. The available results concern global dynamic response and historical load spectra; complete nonlinear response under design prestress, external-load mapping for all 36 cases, and annual component damage and fatigue life remain to be verified.",
+      "after": "A 158 m steel–concrete hybrid tower supporting a 10 MW wind turbine is investigated for dynamic response under wind and earthquake actions and fatigue assessment under operational wind loads. A whole-tower finite element model is assessed against available static equilibrium, pushover and modal results. Long-term wind statistics, TurbSim turbulent inflow and OpenFAST wind turbine simulations provide the basis for wind loading and paired horizontal ground motions. A reduced-order model retaining 30 modes and one-way wind-load transfer is used for two wind-only, seven earthquake-only and fourteen combined input cases. Tower-top horizontal displacement, absolute acceleration and incremental tendon tensile stress are compared. The peak displacement under extreme turbulence alone is 1.9712 m; the largest earthquake-only displacement is 0.3946 m. Within matched evaluation windows, adding the CACS ground motion increases the extreme-turbulence displacement peak from 1.8267 to 1.9180 m, while adding the PFAS ground motion increases the absolute acceleration peak from 0.9325 to 1.0448 m/s². Rainflow counting of biaxial tower-base bending moments from 100 to 700 s in 36 archived OpenFAST simulations yields 48,070 cycle records and 72 component damage-equivalent moments. With a comparison exponent of 4 and 100,000 reference cycles, the largest equivalent moment is 26.802 MN·m. The sample coefficients of variation of the equivalent moments across wind-speed, turbulence and moment-component groups range from 5.37% to 18.72%. Procedures for local stress extraction and case-weighted fatigue assessment of steel tower details, reinforcing bars, prestressing strands and concrete are presented. The available results concern global dynamic response and historical load spectra; complete nonlinear response under design prestress, external-load mapping for all 36 cases, and annual component damage and fatigue life remain to be verified."
+    },
+    {
+      "id": "b0142",
+      "why": "英文摘要如实交代RNA边界",
+      "before": "A 158 m steel–concrete hybrid tower supporting a 10 MW wind turbine is investigated for dynamic response under wind and earthquake actions and fatigue assessment under operational wind loads. A whole-tower finite element model is assessed against available static equilibrium, pushover and modal results. Long-term wind statistics, TurbSim turbulent inflow and OpenFAST wind turbine simulations provide the basis for wind loading and paired horizontal ground motions. A reduced-order model retaining 30 modes and one-way wind-load transfer is used for two wind-only, seven earthquake-only and fourteen combined input cases. Tower-top horizontal displacement, absolute acceleration and incremental tendon tensile stress are compared. The peak displacement under extreme turbulence alone is 1.9712 m; the largest earthquake-only displacement is 0.3946 m. Within matched evaluation windows, adding the CACS ground motion increases the extreme-turbulence displacement peak from 1.8267 to 1.9180 m, while adding the PFAS ground motion increases the absolute acceleration peak from 0.9325 to 1.0448 m/s². Rainflow counting of biaxial tower-base bending moments from 100 to 700 s in 36 archived OpenFAST simulations yields 48,070 cycle records and 72 component damage-equivalent moments. With a comparison exponent of 4 and 100,000 reference cycles, the largest equivalent moment is 26.802 MN·m. The sample coefficients of variation of the equivalent moments across wind-speed, turbulence and moment-component groups range from 5.37% to 18.72%. Procedures for local stress extraction and case-weighted fatigue assessment of steel tower details, reinforcing bars, prestressing strands and concrete are presented. The available results concern global dynamic response and historical load spectra; complete nonlinear response under design prestress, external-load mapping for all 36 cases, and annual component damage and fatigue life remain to be verified.",
+      "after": "A 158 m steel–concrete hybrid tower supporting a 10 MW wind turbine is investigated for dynamic response under wind and earthquake actions and fatigue assessment under operational wind loads. A whole-tower finite element model is assessed against available static equilibrium, pushover and modal results. Long-term wind statistics, TurbSim turbulent inflow and OpenFAST wind turbine simulations provide the basis for wind loading and paired horizontal ground motions. A reduced-order model retaining 30 modes and one-way wind-load transfer is used for two wind-only, seven earthquake-only and fourteen combined input cases. Tower-top horizontal displacement, absolute acceleration and incremental tendon tensile stress are compared. The peak displacement under extreme turbulence alone is 1.9712 m; the largest earthquake-only displacement is 0.3946 m. Within matched evaluation windows, adding the CACS ground motion increases the extreme-turbulence displacement peak from 1.8267 to 1.9180 m, while adding the PFAS ground motion increases the absolute acceleration peak from 0.9325 to 1.0448 m/s². Rainflow counting of biaxial tower-base bending moments from 100 to 700 s in 36 archived OpenFAST simulations yields 48,070 cycle records and 72 component damage-equivalent moments. With a comparison exponent of 4 and 100,000 reference cycles, the largest equivalent moment is 26.802 MN·m. The sample coefficients of variation of the equivalent moments across wind-speed, turbulence and moment-component groups range from 5.37% to 18.72%. Procedures for local stress extraction and case-weighted fatigue assessment of steel tower details, reinforcing bars, prestressing strands and concrete are presented. The available results concern global dynamic response and historical load spectra; distributed aerodynamic load transfer and operational rotor–nacelle assembly dynamics, complete nonlinear wind–earthquake response under design prestress, external-load mapping, and annual component damage and fatigue life remain to be verified."
+    },
+    {
+      "id": "ch1-integrated-20261206-005",
+      "why": "统一正文定义与题目，保留结构形式",
+      "before": "传统钢制塔架多由变截面薄壁圆锥筒段组成，具有制造技术成熟、运输和装配方便等特点。随着塔高和叶轮尺寸增加，结构承载、整体刚度、局部稳定性及运输尺寸之间的协调更为困难。预应力混凝土—钢混合塔架（以下简称混塔）采用下部混凝土塔段与上部钢塔段组合，通过预制节段运输和现场拼装实现较大的截面尺寸。已有试验与数值研究表明，混塔的整体与局部受力性能与塔筒几何、材料、预应力及连接构造密切相关[63,140,148]。",
+      "after": "传统钢制塔架多由变截面薄壁圆锥筒段组成，具有制造技术成熟、运输和装配方便等特点。随着塔高和叶轮尺寸增加，结构承载、整体刚度、局部稳定性及运输尺寸之间的协调更为困难。钢—预应力混凝土混合塔筒（以下简称混塔）采用下部混凝土塔段与上部钢塔段组合，通过预制节段运输和现场拼装实现较大的截面尺寸。已有试验与数值研究表明，混塔的整体与局部受力性能与塔筒几何、材料、预应力及连接构造密切相关[63,140,148]。"
+    },
+    {
+      "id": "ch1-integrated-20261206-007",
+      "why": "研究意义和第五章材料范围一致",
+      "before": "长期随机风荷载造成大量应力循环，混凝土、钢绞线和钢塔焊接细节的疲劳评价需要分别考虑局部应力历程、疲劳模型及运行风况权重[95,142,143]。因此，有必要将整体动力响应与长期循环荷载特征相联系，在明确模型适用条件的基础上分析不同荷载与预应力配置对结构的影响。",
+      "after": "长期随机风荷载造成大量应力循环，混凝土、普通钢筋、预应力钢绞线和钢塔构造细节的疲劳评价需要分别考虑局部应力历程、疲劳模型及运行风况权重[95,142,143]。因此，有必要将整体动力响应与长期循环荷载特征相联系，在明确模型适用条件的基础上分析不同荷载与预应力配置对结构的影响。"
+    },
+    {
+      "id": "v323-ch1-rna-review",
+      "after": "ch1-integrated-20261206-017",
+      "why": "补齐1.2.2的RNA等效模型研究现状",
+      "source": "research/wind-tower/audit/46-t046-rna-modeling-fidelity-and-load-ownership-review.md",
+      "text": "Cheng等[64]在混塔动力特性分析中考虑RNA质量偏心、转动惯量及预应力的影响，并以有限元模型进行对照。上述等效方式主要面向塔筒整体振动；若研究叶片柔性、转子旋转及其与塔筒振动之间的相互影响，还需对叶片动力特性和运动自由度进行独立校核。"
+    },
+    {
+      "id": "v323-ch1-co-sim-review",
+      "after": "ch1-integrated-20261206-023",
+      "why": "补充与当前RNA问题直接相关的已有参考文献，不宣称本文已联合求解",
+      "source": "research/wind-tower/governance/RNA_LOAD_PATH_PRIORITY_AUDIT_20261207.md",
+      "text": "Wang等[20]建立面向陆上钢—混凝土混合塔风力机的高保真联合仿真模型，Xu等[100]进一步研究混塔非线性动力响应。与给定外载荷的单向回放相比，联合求解还需明确塔顶接口运动及载荷的交换关系。RNA的结构等效精度、气动力作用位置及气动反馈是不同层次的问题，须采用相应响应指标验证。"
+    },
+    {
+      "id": "ch1-integrated-20261206-034",
+      "why": "以归档疲劳文献补足1.4.3，保留原有引用，接缝退回必要构造背景",
+      "before": "Li等[63]通过试验和双尺度数值模型研究混塔结构行为；Ren等[88,99]研究水平接缝压弯行为及张开后的受力机制。接缝开闭可能改变局部应力分布和筋束应力波动，因而对动力响应和疲劳分析中的应力提取具有意义。Kenna[156]及李泽宇[155]开展混塔结构响应及参数研究。本文将接缝非线性作为结构局部响应及传力条件的组成部分，不以接缝面积或开口直接代替材料疲劳损伤。",
+      "after": "Kenna[156]分别采用与钢塔和混凝土塔段相适配的疲劳评价方法，并考虑混凝土的长期受压状态。李泽宇[155]结合多尺度有限元分析，分别确定钢塔、混凝土、普通钢筋及预应力筋的疲劳评价区域。Li等[63]的混塔试验与双尺度数值研究、Ren等[88,99]的局部传力研究为材料应力提取提供结构分析依据。接缝接触状态属于局部传力条件，不直接作为材料疲劳损伤指标。"
+    },
+    {
+      "id": "ch1-integrated-20261206-041",
+      "why": "现有模型最关键待验证问题，非泛称领域研究空白",
+      "before": "（2）整体响应与材料应力的联系。预应力、结构刚度及局部边界条件影响各材料的初始应力和循环应力，应明确模型简化、离散精度及应力提取的适用范围。",
+      "after": "（2）整体响应与材料应力的联系。预应力、结构刚度及局部边界条件影响各材料的初始应力和循环应力，还需明确RNA惯性、外部气动力和结构运动的传递关系，区分塔顶等效加载与叶片分布加载的适用范围，并核查结构离散精度及固定材料点应力提取方法。"
+    },
+    {
+      "id": "ch1-integrated-20261206-044",
+      "why": "明确RNA是建模内容",
+      "before": "（1）建立158 m混合塔架有限元模型，说明几何与材料、普通钢筋、预应力筋、节段接触、上部组件等效及边界条件，依据已有静力平衡、历史推覆和模态结果开展模型校核。",
+      "after": "（1）建立158 m混合塔架有限元模型，说明几何与材料、普通钢筋、预应力筋、节段接触、上部组件等效、质量与惯性参数及边界条件，依据已有静力平衡、历史推覆和模态结果开展模型校核。"
+    },
+    {
+      "id": "ch1-integrated-20261206-045",
+      "why": "保持现有方案和已完成成果，未完成路线不作为结论",
+      "before": "（2）利用2005—2025年ERA5资料开展嘉鱼参考区域风况统计，结合TurbSim与OpenFAST计算随机风场及整机荷载，确定风轮气动力和塔身风阻向塔架模型的传递方法；选择并处理双水平地震动，建立纯风、纯震及风震联合输入工况。",
+      "after": "（2）利用2005—2025年ERA5资料开展嘉鱼参考区域风况统计，结合TurbSim与OpenFAST计算随机风场及整机荷载，确定风轮气动力和塔身风阻向塔筒模型的传递方法，核查塔顶等效加载的适用条件，并以叶片分布加载及运动反馈为进一步验证方向；选择并处理双水平地震动，建立纯风、纯震及风震联合输入工况。"
+    },
+    {
+      "id": "ch1-integrated-20261206-049",
+      "why": "技术路线纳入实际待核查项",
+      "before": "本文依次开展混合塔筒有限元建模与校核、风荷载及地震动输入、整体动力响应与材料应力分析，以及运行风荷载下的载荷谱统计与构件疲劳评价。动力响应分析用于确定不同荷载条件下的结构需求，疲劳研究以随机风工况及材料应力时程为基础。研究技术路线见图1-4。",
+      "after": "本文依次开展混合塔筒有限元建模与校核、风荷载及地震动输入、RNA载荷传递核查、整体动力响应与材料应力分析，以及运行风荷载下的载荷谱统计与构件疲劳评价。动力响应分析用于确定不同荷载条件下的结构需求，疲劳研究以随机风工况及材料应力时程为基础。研究技术路线见图1-4。"
+    },
+    {
+      "id": "ch1-integrated-20261206-037",
+      "why": "只补两行已存在的文献；原行全部保留",
+      "before": [
+        [
+          "文献",
+          "研究对象与方法",
+          "主要研究内容"
+        ],
+        [
+          "何泽瑜[1]",
+          "大型混塔风力机；动力学及有限元模型",
+          "静力、模态与荷载响应对照"
+        ],
+        [
+          "Li等[63]",
+          "混塔模型试验与两尺度数值分析",
+          "整体与局部响应"
+        ],
+        [
+          "Dong等[148]",
+          "预制节段式混塔；结构分析",
+          "连接构造与转换区影响因素"
+        ],
+        [
+          "Xing等[101]",
+          "在役混塔；运行模态识别与精细有限元",
+          "动力特性及等效上部组件"
+        ],
+        [
+          "Meng等[147]、Ishihara等[153]",
+          "风力机地震与气动荷载分析",
+          "气动阻尼及耦合/非耦合分析"
+        ],
+        [
+          "Wang等[144,154]",
+          "混塔风震数值分析",
+          "预应力影响与联合荷载响应"
+        ],
+        [
+          "Ren等[88,99]",
+          "预应力混凝土水平接缝研究",
+          "压弯、接缝开口及承载机制"
+        ],
+        [
+          "Huang等[157]",
+          "考虑接缝开闭的梁模型及有限元校准",
+          "远场、近断层地震动力响应"
+        ],
+        [
+          "Huang等[95]、Qu等[143]",
+          "预应力混凝土塔筒与钢混塔",
+          "运行风致疲劳、预应力影响"
+        ],
+        [
+          "Zhao等[142]",
+          "实测资料与疲劳评价",
+          "塔筒疲劳寿命计算"
+        ]
+      ],
+      "after": [
+        [
+          "文献",
+          "研究对象与方法",
+          "主要研究内容"
+        ],
+        [
+          "何泽瑜[1]",
+          "大型混塔风力机；动力学及有限元模型",
+          "静力、模态与荷载响应对照"
+        ],
+        [
+          "Li等[63]",
+          "混塔模型试验与两尺度数值分析",
+          "整体与局部响应"
+        ],
+        [
+          "Dong等[148]",
+          "预制节段式混塔；结构分析",
+          "连接构造与转换区影响因素"
+        ],
+        [
+          "Cheng等[64]",
+          "混塔动力学模型及有限元对照",
+          "RNA偏心、转动惯量及动力特性"
+        ],
+        [
+          "Wang等[20]、Xu等[100]",
+          "陆上混塔风力机联合仿真",
+          "整机载荷与混塔动力响应"
+        ],
+        [
+          "Xing等[101]",
+          "在役混塔；运行模态识别与精细有限元",
+          "动力特性及等效上部组件"
+        ],
+        [
+          "Meng等[147]、Ishihara等[153]",
+          "风力机地震与气动荷载分析",
+          "气动阻尼及耦合/非耦合分析"
+        ],
+        [
+          "Wang等[144,154]",
+          "混塔风震数值分析",
+          "预应力影响与联合荷载响应"
+        ],
+        [
+          "Ren等[88,99]",
+          "预应力混凝土水平接缝研究",
+          "压弯、接缝开口及承载机制"
+        ],
+        [
+          "Huang等[157]",
+          "考虑接缝开闭的梁模型及有限元校准",
+          "远场、近断层地震动力响应"
+        ],
+        [
+          "Huang等[95]、Qu等[143]",
+          "预应力混凝土塔筒与钢混塔",
+          "运行风致疲劳、预应力影响"
+        ],
+        [
+          "Zhao等[142]",
+          "实测资料与疲劳评价",
+          "塔筒疲劳寿命计算"
+        ]
+      ]
+    }
+  ],
+  "source_evidence": [
+    "research/wind-tower/audit/46-t046-rna-modeling-fidelity-and-load-ownership-review.md",
+    "research/wind-tower/manuscript/final-thesis/04_FATIGUE_SOURCE_EVIDENCE_ATLAS_20261006.md",
+    "research/wind-tower/governance/RNA_LOAD_PATH_PRIORITY_AUDIT_20261207.md",
+    "public/thesis-studio/inp-archive/R57_NATIVE_REPAIR/stages/wind.json"
+  ],
+  "unresolved": [
+    {
+      "location": "封面",
+      "issue": "在线封面只包含学校、学位论文、题目、日期，缺作者、导师、专业、培养单位等；需按正式学校模板核验，不擅填个人信息。"
+    },
+    {
+      "location": "目录",
+      "issue": "HTML目录有三级标题但不含正式页码，必须以最终排印版生成。"
+    },
+    {
+      "location": "1.3.3/4.5.1",
+      "issue": "联合工况内容现归入地震综述与对比节；保留用户批准的原目录，待用户明确是否增设单独联合响应标题。"
+    },
+    {
+      "location": "图1-4",
+      "issue": "现路线图表述含参数影响与局部受力，尚未写RNA传递核查；需同步原SVG。"
+    },
+    {
+      "location": "1.1.1",
+      "issue": "装机统计引用已存在，未重新核对官方数据原页。"
+    },
+    {
+      "location": "实际分页",
+      "issue": "当前正文为连续HTML。容器访问GitHub Pages DNS失败，未做A4逐页截图，不虚构页码。"
+    }
+  ]
+}
