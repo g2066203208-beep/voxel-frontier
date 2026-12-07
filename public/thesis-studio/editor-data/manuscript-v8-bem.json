@@ -1312,7 +1312,7 @@
         {
           "id": "ch1-integrated-20261206-016",
           "kind": "text",
-          "text": "何泽瑜[1]建立大型混塔风力机动力学模型，并结合有限元分析开展静力、模态及荷载响应比较，为本文确定塔架原型和整机—塔架模型的对照方法提供直接参考。Xu等[100]采用联合仿真研究混塔风力机的非线性响应，李守振等[114]讨论几何二阶效应对混塔动力响应的影响。针对局部接缝分析，整体刚度与频率的吻合并不能代替局部受力验证。"
+          "text": "何泽瑜[1]建立大型混塔风力机动力学模型，并结合有限元分析开展静力、模态及荷载响应比较，为本文确定塔架原型和整机—塔架模型的对照方法提供直接参考。Xu等[100]采用联合仿真研究混塔风力机的非线性响应，李守振等[114]讨论几何二阶效应对混塔动力响应的影响。整体刚度与频率的吻合并不能代替材料应力响应的验证。"
         },
         {
           "id": "ch1-integrated-20261206-019",
@@ -1428,7 +1428,7 @@
         {
           "id": "ch1-integrated-20261206-032",
           "kind": "text",
-          "text": "Huang等[95]针对分节后张预应力混凝土塔筒开展运行风荷载下的疲劳研究，讨论混凝土弹性模量、基础刚度和机组控制策略对疲劳损伤的影响。Qu等[143]以在役钢—预应力混凝土混塔为对象，研究预应力松弛条件下的长期疲劳性能。Zhao等[142]利用实测资料开展风力机塔架疲劳评价。已有研究说明，整体等效载荷可用于描述随机循环特征，但构件疲劳评价需要与材料和构造细节相匹配的局部应力时程及运行风况权重。"
+          "text": "Huang等[95]针对分节后张预应力混凝土塔筒开展运行风荷载下的疲劳研究，讨论混凝土弹性模量、基础刚度和机组控制策略对疲劳损伤的影响。Qu等[143]以在役钢—预应力混凝土混塔为对象，研究预应力松弛条件下的长期疲劳性能。已有研究说明，整体等效载荷可用于描述随机循环特征，但构件疲劳评价需要与材料和构造细节相匹配的局部应力时程及运行风况权重。"
         },
         {
           "id": "ch1-integrated-20261206-034",
@@ -1580,7 +1580,7 @@
         {
           "id": "ch1-integrated-20261206-047",
           "kind": "text",
-          "text": "（4）对36组历史OpenFAST整机计算结果开展塔底双向弯矩雨流计数和等效弯矩统计，建立钢塔焊接细节、预应力钢绞线及混凝土的局部应力提取和疲劳损伤累积流程，分析运行风况的时间加权及样本覆盖。完整外气动力映射、固定材料点应力时程及相应年损伤和疲劳寿命仍需进一步计算。"
+          "text": "（4）对36组历史OpenFAST整机计算结果开展塔底双向弯矩雨流计数和等效弯矩统计，建立钢塔构造细节、普通钢筋、预应力钢绞线及混凝土的局部应力提取和疲劳损伤累积流程，分析运行风况的时间加权及样本覆盖。完整外气动力映射、固定材料点应力时程及相应年损伤和疲劳寿命仍需进一步计算。"
         },
         {
           "id": "ch1-integrated-20261206-048",
@@ -1620,7 +1620,7 @@
           "id": "b0184",
           "kind": "text",
           "style": "Normal",
-          "text": "本章说明研究对象、有限元模型建立及基线验证。首先给出塔架几何和参数来源，再说明材料、钢筋、预应力、接缝、上部质量及边界条件。模型检查分为静力与模态两个层次，分别说明已核对的量和适用范围；配筋构造候选、阻尼推导和求解控制记录另见第二章技术附录。",
+          "text": "本章说明研究对象、有限元模型建立及基线验证。首先给出塔架几何和参数来源，再说明材料、钢筋、预应力、接缝、上部质量及边界条件。模型校核包括质量与惯性属性、静力响应、自振特性及离散精度，分别说明已核对的量和适用范围；配筋构造候选、阻尼推导和求解控制记录另见第二章技术附录。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 184
@@ -2328,7 +2328,7 @@
           "id": "b0200",
           "kind": "text",
           "style": "Normal",
-          "text": "普通钢筋采用T3D2桁架单元，以Embedded约束与混凝土实体连接。原型复现模型、历史低预压模型与构造候选的钢筋取值不可混用：何泽瑜原型复现使用S345，T057独立模型使用HRB335，归档REV25模型使用HRB400纵筋与环筋及HPB300拉筋。候选配筋及其截面筛查在技术附录单独列示，不作为现有整塔模型的构造验收。",
+          "text": "普通钢筋采用T3D2桁架单元，以Embedded约束与混凝土实体连接。原型复现模型、历史低预压模型与构造候选的钢筋取值不可混用：何泽瑜原型复现沿用原文S345数值材料名称（不将其作为规范钢筋牌号），T057独立模型使用HRB335，归档REV25模型使用HRB400纵筋与环筋及HPB300拉筋。候选配筋及其截面筛查在技术附录单独列示，不作为现有整塔模型的构造验收。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 208
@@ -2545,6 +2545,26 @@
           "word_body_index": 294
         },
         {
+          "id": "v32a-rayleigh-matrix",
+          "kind": "text",
+          "style": "Normal",
+          "has_media": false,
+          "has_math": true,
+          "equation_label": "2-4",
+          "equation_latex": "\\mathbf C=\\alpha_R\\mathbf M+\\beta_R\\mathbf K",
+          "text": "（2-4）"
+        },
+        {
+          "id": "v32a-rayleigh-modal",
+          "kind": "text",
+          "style": "Normal",
+          "has_media": false,
+          "has_math": true,
+          "equation_label": "2-5",
+          "equation_latex": "\\xi_j=\\frac{\\alpha_R}{2\\omega_j}+\\frac{\\beta_R\\omega_j}{2}",
+          "text": "（2-5）"
+        },
+        {
           "id": "b0286",
           "kind": "text",
           "style": "Normal",
@@ -2593,7 +2613,7 @@
           "has_media": false,
           "has_math": false,
           "id": "v32-rna-validation",
-          "text": "风轮—机舱组件的质量、质心及转动惯量按统一参考点和坐标系进行比较，具体参数及误差见第3.4.3节。总质量接近不能代替完整空间惯性属性的校核。"
+          "text": "风轮—机舱组件的质量、质心及转动惯量按统一参考点和坐标系进行比较，具体参数及误差见第3.4.3节。总质量接近不能代替完整空间惯性属性的校核。已有对照中，两模型RNA质量分别为676 723.996 kg和676 753.238 kg，质量相对差约0.00432%；统一坐标系和参考点后，质心间距为0.535907 m，质心惯量相对差约3.488%。"
         },
         {
           "id": "b0211",
@@ -2929,7 +2949,7 @@
           "id": "b0299",
           "kind": "text",
           "style": "Normal",
-          "text": "历史等效连接模型的自由衰减识别仅作为阻尼方法对照；现有接触模型尚缺同条件、不同时间步的完整时程，未量化时间离散误差。分区耗能及自由衰减的推导和记录见第二章技术附录。",
+          "text": "历史等效连接模型的自由衰减识别仅作为阻尼方法对照；现有接触模型尚缺同条件、不同时间步的完整时程，未量化时间离散误差。分区耗能及自由衰减的推导和记录见第二章技术附录。整塔网格及材料点应力的收敛性亦尚未完成核验。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 310
@@ -2947,7 +2967,7 @@
           "id": "b0310",
           "kind": "text",
           "style": "Normal",
-          "text": "本章明确了158 m混合塔架的有限元建模口径。低预压接触模型的竖向反力与自重平衡，30道干接缝在初始静力状态下保持压紧；两组推覆结果仅在共同收敛区间比较，均未达到4 m目标位移。原型复现算例一阶水平频率为0.13718 Hz，相对文献模型0.1361 Hz偏差0.79%，不代表局部开口已经验证。设计预压完整非线性响应及时间离散误差仍需独立核查。",
+          "text": "本章明确了158 m混合塔架的有限元建模口径。低预压接触模型的竖向反力与自重平衡，30道干接缝在初始静力状态下保持压紧；两组推覆结果仅在共同收敛区间比较，均未达到4 m目标位移。原型复现算例一阶水平频率为0.13718 Hz，相对文献模型0.1361 Hz偏差0.79%，不代表材料点应力已得到验证。设计预压完整非线性响应及网格、时间离散误差仍需独立核查。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 320
@@ -3694,6 +3714,37 @@
           "word_body_index": 370
         },
         {
+          "id": "v7-0352-03",
+          "kind": "text",
+          "style": "Normal",
+          "text": "（3-5）",
+          "has_media": false,
+          "has_math": true,
+          "equation_label": "3-5",
+          "equation_latex": "\\mathbf V(y,z,t)=[\\overline U(z)+u',\\,v',\\,w']^{\\mathsf T}",
+          "word_body_index": 371
+        },
+        {
+          "id": "v7-0352-04",
+          "kind": "text",
+          "style": "Normal",
+          "text": "式中，u′、v′、w′分别为纵向、横向及竖向零均值脉动风速（m/s）。采用幂律风剖面时，平均纵向风速为",
+          "has_media": false,
+          "has_math": false,
+          "word_body_index": 372
+        },
+        {
+          "id": "v7-0352-05",
+          "kind": "text",
+          "style": "Normal",
+          "text": "（3-6）",
+          "has_media": false,
+          "has_math": true,
+          "equation_label": "3-6",
+          "equation_latex": "\\overline U(z)=U_{\\mathrm{ref}}\\left(\\frac{z}{z_{\\mathrm{hub}}}\\right)^{\\alpha_p}",
+          "word_body_index": 373
+        },
+        {
           "id": "v7-0352-06",
           "kind": "text",
           "style": "Normal",
@@ -3723,10 +3774,10 @@
           "id": "v7-0352-09",
           "kind": "text",
           "style": "Normal",
-          "text": "（3-5）",
+          "text": "（3-7）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3-5",
+          "equation_label": "3-7",
           "equation_latex": "\\sigma_{u,\\mathrm{NTM}}=I_{\\mathrm{ref}}(0.75U_{\\mathrm{ref}}+5.6\\,\\mathrm{m/s})",
           "word_body_index": 377
         },
@@ -3734,10 +3785,10 @@
           "id": "v7-0352-10",
           "kind": "text",
           "style": "Normal",
-          "text": "（3-6）",
+          "text": "（3-8）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3-6",
+          "equation_label": "3-8",
           "equation_latex": "\\sigma_{u,\\mathrm{ETM}}=cI_{\\mathrm{ref}}\\left[0.072\\left(\\frac{V_{\\mathrm{ave}}}{c}+3\\right)\\left(\\frac{U_{\\mathrm{ref}}}{c}-4\\right)+10\\right]",
           "word_body_index": 378
         },
@@ -3760,13 +3811,86 @@
           "word_body_index": 381
         },
         {
+          "id": "v7-0352-14",
+          "kind": "text",
+          "style": "Normal",
+          "text": "（3-9）",
+          "has_media": false,
+          "has_math": true,
+          "equation_label": "3-9",
+          "equation_latex": "S_k(f)=\\frac{4\\sigma_k^2L_k/U_{\\mathrm{ref}}}{(1+6fL_k/U_{\\mathrm{ref}})^{5/3}},\\quad k=u,v,w",
+          "word_body_index": 382
+        },
+        {
+          "id": "v7-0352-15",
+          "kind": "text",
+          "style": "Normal",
+          "text": "（3-10）",
+          "has_media": false,
+          "has_math": true,
+          "equation_label": "3-10",
+          "equation_latex": "\\sigma_k^2=\\int_0^\\infty S_k(f)\\,\\mathrm df",
+          "word_body_index": 383
+        },
+        {
+          "id": "v7-0352-16",
+          "kind": "text",
+          "style": "Normal",
+          "text": "式中，f为频率（Hz），Sk为第k方向单边功率谱密度（m²/s²/Hz），σk为脉动风速标准差（m/s），Lk为积分尺度（m）。TurbSim指南[10]所列IEC 61400-1第3版的尺度及标准差关系为",
+          "has_media": false,
+          "has_math": false,
+          "word_body_index": 384
+        },
+        {
+          "id": "v7-0352-17",
+          "kind": "text",
+          "style": "Normal",
+          "text": "（3-11）",
+          "has_media": false,
+          "has_math": true,
+          "equation_label": "3-11",
+          "equation_latex": "\\Lambda_u=0.7\\min(z_{\\mathrm{hub}},60\\,\\mathrm m)",
+          "word_body_index": 385
+        },
+        {
+          "id": "v7-0352-18",
+          "kind": "text",
+          "style": "Normal",
+          "text": "（3-12）",
+          "has_media": false,
+          "has_math": true,
+          "equation_label": "3-12",
+          "equation_latex": "(L_u,L_v,L_w)=(8.1,2.7,0.66)\\Lambda_u",
+          "word_body_index": 386
+        },
+        {
+          "id": "v7-0352-19",
+          "kind": "text",
+          "style": "Normal",
+          "text": "（3-13）",
+          "has_media": false,
+          "has_math": true,
+          "equation_label": "3-13",
+          "equation_latex": "(\\sigma_v,\\sigma_w)=(0.8,0.5)\\sigma_u",
+          "word_body_index": 387
+        },
+        {
+          "id": "v7-0352-20",
+          "kind": "text",
+          "style": "Normal",
+          "text": "对于本文轮毂高度，按上述模型计算得Λu=42 m，Lu=340.2 m，Lv=113.4 m，Lw=27.72 m。上述数值为该模型的理论参数，实际启用值须根据原始风场输入核对。",
+          "has_media": false,
+          "has_math": false,
+          "word_body_index": 388
+        },
+        {
           "id": "v7-0352-31",
           "kind": "text",
           "style": "Normal",
-          "text": "（3-7）",
+          "text": "（3-14）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3-7",
+          "equation_label": "3-14",
           "equation_latex": "\\Delta y=\\frac{W}{N_y-1},\\quad\\Delta z=\\frac{H}{N_z-1}",
           "word_body_index": 399
         },
@@ -3777,6 +3901,95 @@
           "text": "3.2.3 空间相干函数与三维随机风场生成",
           "has_math": false,
           "has_media": false
+        },
+        {
+          "id": "v7-0352-21",
+          "kind": "text",
+          "style": "Normal",
+          "text": "设扫掠平面中第i、j个网格点之间的距离为",
+          "has_media": false,
+          "has_math": false,
+          "word_body_index": 389
+        },
+        {
+          "id": "v7-0352-22",
+          "kind": "text",
+          "style": "Normal",
+          "text": "（3-15）",
+          "has_media": false,
+          "has_math": true,
+          "equation_label": "3-15",
+          "equation_latex": "r_{ij}=\\sqrt{(y_i-y_j)^2+(z_i-z_j)^2}",
+          "word_body_index": 390
+        },
+        {
+          "id": "v7-0352-23",
+          "kind": "text",
+          "style": "Normal",
+          "text": "IEC纵向脉动风的指数相干函数及零相位差假设下的交叉谱分别为[6,10]：",
+          "has_media": false,
+          "has_math": false,
+          "word_body_index": 391
+        },
+        {
+          "id": "v7-0352-24",
+          "kind": "text",
+          "style": "Normal",
+          "text": "（3-16）",
+          "has_media": false,
+          "has_math": true,
+          "equation_label": "3-16",
+          "equation_latex": "\\gamma_{ij}(f)=\\exp\\left[-12\\sqrt{(fr_{ij}/U_{\\mathrm{ref}})^2+(0.12r_{ij}/L_u)^2}\\right]",
+          "word_body_index": 392
+        },
+        {
+          "id": "v7-0352-25",
+          "kind": "text",
+          "style": "Normal",
+          "text": "（3-17）",
+          "has_media": false,
+          "has_math": true,
+          "equation_label": "3-17",
+          "equation_latex": "S_{ij}(f)=\\gamma_{ij}(f)\\sqrt{S_{ii}(f)S_{jj}(f)}",
+          "word_body_index": 393
+        },
+        {
+          "id": "v7-0352-26",
+          "kind": "text",
+          "style": "Normal",
+          "text": "式中，γij为两点纵向风速相干函数，Sii、Sjj为纵向自谱密度，Sij为交叉谱密度。横向与竖向的相干模型按实际软件输入确定。",
+          "has_media": false,
+          "has_math": false,
+          "word_body_index": 394
+        },
+        {
+          "id": "v7-0352-28",
+          "kind": "text",
+          "style": "Normal",
+          "text": "在各离散频率处建立目标谱矩阵，并进行谱矩阵分解[10]：",
+          "has_media": false,
+          "has_math": false,
+          "word_body_index": 396
+        },
+        {
+          "id": "v7-0352-29",
+          "kind": "text",
+          "style": "Normal",
+          "text": "（3-18）",
+          "has_media": false,
+          "has_math": true,
+          "equation_label": "3-18",
+          "equation_latex": "\\mathbf S(f_n)=\\mathbf H(f_n)\\mathbf H^{\\mathsf H}(f_n)",
+          "word_body_index": 397
+        },
+        {
+          "id": "v7-0352-30",
+          "kind": "text",
+          "style": "Normal",
+          "text": "式中，H为谱矩阵分解因子，上标H表示共轭转置。TurbSim基于谱表示法，结合随机相位和逆快速傅里叶变换生成相关风速时程。本文风场宽度W和高度H均为200 m，横向与竖向网格点数Ny、Nz均为51，网格间距为",
+          "has_media": false,
+          "has_math": false,
+          "word_body_index": 398
         },
         {
           "id": "v7-0352-32",
@@ -4062,10 +4275,10 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "（3-8）",
+          "text": "（3-19）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3-8",
+          "equation_label": "3-19",
           "equation_latex": "U_d=U_\\infty(1-a),\\quad U_w=U_\\infty(1-2a)",
           "id": "v8-005",
           "word_body_index": 407
@@ -4093,10 +4306,21 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "（3-9）",
+          "text": "（3-20）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3-9",
+          "equation_label": "3-20",
+          "equation_latex": "V_{n,b}=\\mathbf e_n^{\\mathsf T}(\\mathbf v_w-\\mathbf v_s),\\quad V_{t,b}=\\mathbf e_t^{\\mathsf T}(\\mathbf v_w-\\mathbf v_s)",
+          "id": "v8-015",
+          "word_body_index": 418
+        },
+        {
+          "kind": "text",
+          "style": "Normal",
+          "text": "（3-21）",
+          "has_media": false,
+          "has_math": true,
+          "equation_label": "3-21",
           "equation_latex": "W_n=V_n(1-a),\\quad W_t=V_t(1+a')",
           "id": "v8-017",
           "word_body_index": 420
@@ -4104,10 +4328,10 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "（3-10）",
+          "text": "（3-22）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3-10",
+          "equation_label": "3-22",
           "equation_latex": "W=\\sqrt{W_n^2+W_t^2},\\quad \\phi=\\operatorname{atan2}(W_n,W_t)",
           "id": "v8-018",
           "word_body_index": 421
@@ -4144,10 +4368,10 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "（3-11）",
+          "text": "（3-23）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3-11",
+          "equation_label": "3-23",
           "equation_latex": "q_L=\\frac{1}{2}\\rho W^2cC_L,\\quad q_D=\\frac{1}{2}\\rho W^2cC_D",
           "id": "v8-024",
           "word_body_index": 428
@@ -4164,10 +4388,10 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "（3-12）",
+          "text": "（3-24）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3-12",
+          "equation_label": "3-24",
           "equation_latex": "C_n=C_L\\cos\\phi+C_D\\sin\\phi,\\quad C_\\tau=C_L\\sin\\phi-C_D\\cos\\phi",
           "id": "v8-026",
           "word_body_index": 430
@@ -4481,7 +4705,7 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "历史AeroDyn工况的TwrAero=False，故塔身阻力未包含在相应气动计算中。风轮气动力、RNA接口反力与塔身分布力在结构模型中分别处理，其参考点转换、作用方向和动力项归属通过相同时间基准进行校核。两类风荷载的传递路径与惯性归属见图3-28。",
+          "text": "历史AeroDyn工况的TwrAero=False，故塔身阻力未包含在相应气动计算中。风轮外部气动力、RNA接口反力与塔身分布力须区分物理含义；实际输入采用风轮外部气动力与塔身分布力，其参考点转换、作用方向和动力项归属通过相同时间基准进行校核。两类风荷载的传递路径与惯性归属见图3-28。",
           "has_media": false,
           "has_math": false,
           "id": "v8-079",
@@ -4491,7 +4715,7 @@
           "id": "r55-rna-001",
           "kind": "text",
           "style": "正文",
-          "text": "采用OpenFAST v3.5.3补充输出惯性坐标下的叶轮气动合力与力矩，两组700 s计算保留100～700 s共12001个采样点，采样间隔0.05 s。补充输出与原轮毂坐标六分量时程逐点一致，坐标旋转前后力及力矩模长差均处于二进制输出量化误差范围内。与塔身外风阻时程的共同采样区间为100～699.95 s。",
+          "text": "采用OpenFAST v3.5.3补充输出惯性坐标下的叶轮气动合力与力矩，两组700 s计算保留100～700 s共12001个采样点，采样间隔0.05 s。补充输出与原轮毂坐标六分量时程逐点一致，坐标旋转前后力及力矩模长差均处于二进制输出量化误差范围内。与塔身外风阻时程的共同采样区间为100～699.95 s。现有六分量对应叶轮外部气动力，不含单独计算的机舱表面气动阻力，不能视为完整的风轮及机舱外部气动力数据。",
           "has_media": false,
           "has_math": false,
           "online_only": true
@@ -4535,10 +4759,10 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "（3-13）",
+          "text": "（3-25）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3-13",
+          "equation_label": "3-25",
           "equation_latex": "\\mathbf p_{\\mathrm t}(z,t)=\\frac12\\rho C_{D,\\mathrm t}(z)D(z)\\left\\|\\mathbf v_{\\mathrm{rel},\\perp}(z,t)\\right\\|\\mathbf v_{\\mathrm{rel},\\perp}(z,t)",
           "id": "v8-083",
           "word_body_index": 488
@@ -4634,7 +4858,7 @@
           "id": "b0496",
           "kind": "text",
           "style": "Normal",
-          "text": "历史整机计算按三个参考风速、两类湍流及六个随机种子构建36组工况。该批次仅用于OpenFAST整机运行和截面响应统计，不属于当前Abaqus整塔外荷载输入。36组对应的独立塔身气动力、RNA气动力及节点载荷时程尚未完成统一映射，故不纳入本阶段水平接缝动力分析的工况集合。",
+          "text": "历史整机计算按三个参考风速、两类湍流及六个随机种子构建36组工况。该批次仅用于OpenFAST整机运行和截面响应统计，不属于当前Abaqus整塔外荷载输入。36组对应的独立塔身气动力、RNA气动力及节点载荷时程尚未完成统一映射，故不能纳入本阶段完整整塔风致动力响应及材料疲劳应力谱的工况集合。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 639
@@ -4946,11 +5170,11 @@
           "id": "b0535",
           "kind": "text",
           "style": "Normal",
-          "text": "（3-14）",
+          "text": "（3-26）",
           "has_media": false,
           "has_math": true,
           "word_body_index": 678,
-          "equation_label": "3-14",
+          "equation_label": "3-26",
           "equation_latex": "\\mathrm{DEL}_m=\\left(\\frac{\\sum_i n_i R_i^m}{N_{\\rm eq}}\\right)^{1/m},\\qquad m=4,\\quad N_{\\rm eq}=10^5"
         },
         {
@@ -5008,10 +5232,10 @@
         {
           "kind": "text",
           "style": "Normal",
-          "text": "（3-15）",
+          "text": "（3-27）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3-15",
+          "equation_label": "3-27",
           "equation_latex": "\\mathbf F_T^{\\mathrm a}=\\mathbf F_O,\\qquad\\mathbf M_T^{\\mathrm a}=\\mathbf M_O+(\\mathbf x_O-\\mathbf x_T)\\times\\mathbf F_O",
           "id": "v8-077",
           "word_body_index": 482
@@ -5038,10 +5262,10 @@
           "id": "r55-rna-003",
           "kind": "text",
           "style": "Normal",
-          "text": "（3-16）",
+          "text": "（3-28）",
           "has_media": false,
           "has_math": true,
-          "equation_label": "3-16",
+          "equation_label": "3-28",
           "equation_latex": "\\mathbf M_Q=\\mathbf M_P+(\\mathbf r_{P0}-\\mathbf r_{Q0})\\times\\mathbf F",
           "online_only": true
         },
@@ -5049,7 +5273,7 @@
           "id": "r55-rna-004",
           "kind": "text",
           "style": "正文",
-          "text": "式（3-16）以有限元名义几何为参考，不将实际旋转风轮的瞬时位置视为已知。两组时程关于统一坐标原点的力矩最大平衡残差均为5.96×10⁻⁸ N·m。表3-11给出移置后各分量独立绝对峰值，各峰值不一定在同一时刻出现。",
+          "text": "式（3-28）以有限元名义几何为参考，不将实际旋转风轮的瞬时位置视为已知。两组时程关于统一坐标原点的力矩最大平衡残差均为5.96×10⁻⁸ N·m。表3-11给出移置后各分量独立绝对峰值，各峰值不一定在同一时刻出现。",
           "has_media": false,
           "has_math": false,
           "online_only": true
@@ -5223,7 +5447,7 @@
           "id": "b0365",
           "kind": "text",
           "style": "Normal",
-          "text": "塔架结构参数见第2.1节；上部质量等效见第2.3.3节。本节按统一参考点、坐标及数值状态核对两套模型的质量、质心、惯量和低阶模态，不把等效模型的对比写成实测验证。",
+          "text": "塔架结构参数见第2.1节；上部质量等效见第2.3.3节。本节按统一参考点、坐标及数值状态核对两套模型的质量、质心、惯量和低阶模态，该比较属于数值模型间的对照，而非实测验证。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 504
@@ -5416,7 +5640,7 @@
           "id": "b0457",
           "kind": "text",
           "style": "Normal",
-          "text": "在匹配的零重力、含RNA诊断状态下，两模型前后向与侧向的第一、第二阶弯曲频率仍相差约9%～15%，但由上部质量引起的频率变化趋势接近。该结论不能与第二章的一阶频率对原型复现偏差混用，也不证明局部接缝或动态传载已验证。",
+          "text": "在匹配的零重力、含RNA诊断状态下，两模型前后向与侧向的第一、第二阶弯曲频率仍相差约9%～15%，但由上部质量引起的频率变化趋势接近。该结论不能与第二章的一阶频率对原型复现偏差混用，也不代表材料应力及动态传载已通过验证。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 602
@@ -5475,31 +5699,6 @@
           "has_media": false,
           "has_math": false,
           "word_body_index": 618
-        },
-        {
-          "id": "r50-eq-004",
-          "kind": "text",
-          "style": "正文",
-          "text": "风荷载有效时段从原始100 s起重新计时，以r=3(t/10)²−2(t/10)³在0～10 s内渐增，随后保持原始幅值。七组双水平地震幅值共217264个时刻，逐条核对时间轴与峰值，最大时间误差为2.84×10⁻¹⁴ s。联合诊断中原地震动时程平移30 s，事件前加速度为零，不重复调幅。上述启动过渡、地震发生时刻及分析增量属于研究性参数，并非规范规定的组合时序。采用名义RNA几何的风轮合力系，不等同于转动叶片分布气动力耦合；继承阻尼未校准。第四章报告降阶结果及有限的低预压整塔与局部对照；其余工况不能仅凭输入文件存在就认定求解完成。",
-          "has_media": false,
-          "has_math": false,
-          "online_only": true
-        },
-        {
-          "id": "deg26-4",
-          "kind": "text",
-          "text": "降阶模型将150个风载通道投影至塔筒模态，NTM与1ETM各取一条风时程，不使用历史36组整机截面响应作为外荷载。七组地震动均保留原记录的两个水平分量及持续时间。模型以X向东、Y向上、Z向南；地震输入前保留已形成的风振状态。采用分段线性荷载的状态转移积分，积分步长为0.005 s，基准模态阻尼比为1%。联合工况按各组地震的持续时间分别取震后峰值，纯风与纯震则取各自全记录峰值。",
-          "style": "Normal",
-          "has_media": false,
-          "has_math": false
-        },
-        {
-          "id": "deg26-5",
-          "kind": "text",
-          "text": "以极端湍流风与克赖斯特彻奇南部地震动（CACS台站）联合作用工况为例，对同一线性降阶方程比较合并两类荷载直接积分与分别求解后叠加的结果。40个通道按自身幅值归一化后的最大差为2.84×10⁻¹²，只核验积分与叠加的一致性。与详细整塔的短时纯风对照另列，不能作为设计预压完整风震响应的验证。",
-          "style": "Normal",
-          "has_media": false,
-          "has_math": false
         },
         {
           "id": "v11-validation",
@@ -5951,12 +6150,12 @@
           "id": "eq-r10-028",
           "kind": "text",
           "style": "Normal",
-          "text": "（3-17）",
+          "text": "（3-29）",
           "has_media": false,
           "has_math": false,
           "online_only": true,
           "equation_latex": "\\mathbf M\\ddot{\\mathbf u}+\\mathbf C\\dot{\\mathbf u}+\\mathbf f_{\\mathrm{int}}(\\mathbf u;\\mathbf z)-\\mathbf f_{\\mathrm{int}}(\\mathbf 0;\\mathbf z_0)=-\\mathbf M(\\mathbf r_X a_X+\\mathbf r_Z a_Z)",
-          "equation_label": "3-17"
+          "equation_label": "3-29"
         },
         {
           "id": "eq-r10-029",
@@ -6038,6 +6237,31 @@
           "has_media": false,
           "has_math": false,
           "online_only": true
+        },
+        {
+          "id": "r50-eq-004",
+          "kind": "text",
+          "style": "正文",
+          "text": "风荷载有效时段从原始100 s起重新计时，以r=3(t/10)²−2(t/10)³在0～10 s内渐增，随后保持原始幅值。七组双水平地震幅值共217264个时刻，逐条核对时间轴与峰值，最大时间误差为2.84×10⁻¹⁴ s。联合诊断中原地震动时程平移30 s，事件前加速度为零，不重复调幅。上述启动过渡、地震发生时刻及分析增量属于研究性参数，并非规范规定的组合时序。采用名义RNA几何的风轮合力系，不等同于转动叶片分布气动力耦合；继承阻尼未校准。第四章报告降阶结果；低预压短时整塔对照见图3-27，原有接缝专项结果另行归档。其余工况不能仅凭输入文件存在就认定求解完成。",
+          "has_media": false,
+          "has_math": false,
+          "online_only": true
+        },
+        {
+          "id": "deg26-4",
+          "kind": "text",
+          "text": "降阶模型将150个风载通道投影至塔筒模态，NTM与1ETM各取一条风时程，不使用历史36组整机截面响应作为外荷载。七组地震动均保留原记录的两个水平分量及持续时间。模型以X向东、Y向上、Z向南；地震输入前保留已形成的风振状态。采用分段线性荷载的状态转移积分，积分步长为0.005 s，基准模态阻尼比为1%。联合工况按各组地震的持续时间分别取震后峰值，纯风与纯震则取各自全记录峰值。",
+          "style": "Normal",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "deg26-5",
+          "kind": "text",
+          "text": "以极端湍流风与克赖斯特彻奇南部地震动（CACS台站）联合作用工况为例，对同一线性降阶方程比较合并两类荷载直接积分与分别求解后叠加的结果。40个通道按自身幅值归一化后的最大差为2.84×10⁻¹²，只核验积分与叠加的一致性。与详细整塔的短时纯风对照另列，不能作为设计预压完整风震响应的验证。",
+          "style": "Normal",
+          "has_media": false,
+          "has_math": false
         },
         {
           "id": "b0642",
@@ -6559,7 +6783,7 @@
           "style": "Normal",
           "has_media": false,
           "has_math": false,
-          "text": "为比较叠加地震动前后的响应，对14组联合工况分别截取同一风时程中与地震动输入起止时刻一致的纯风结果，并用相同时间步长和指标重新取峰。在极端湍流风工况下，叠加克赖斯特彻奇南部地震动后，30.000～114.995 s内塔顶水平相对位移峰值由1.8267 m增至1.9180 m，筋束拉应力增量峰值由48.368 MPa增至50.315 MPa；叠加库克海峡地震动后，30.000～109.995 s内塔顶水平绝对加速度峰值由0.9325 m/s²增至1.0448 m/s²。这些变化只反映相应输入下30阶降阶模型的配对结果，不代表其他记录或设计预压下接缝的非线性响应。"
+          "text": "为比较叠加地震动前后的响应，对14组联合工况分别截取同一风时程中与地震动输入起止时刻一致的纯风结果，并用相同时间步长和指标重新取峰。在极端湍流风工况下，叠加克赖斯特彻奇南部地震动后，30.000～114.995 s内塔顶水平相对位移峰值由1.8267 m增至1.9180 m，筋束拉应力增量峰值由48.368 MPa增至50.315 MPa；叠加库克海峡地震动后，30.000～109.995 s内塔顶水平绝对加速度峰值由0.9325 m/s²增至1.0448 m/s²。这些变化只反映相应输入下30阶降阶模型的配对结果，不代表其他记录或设计预压详细整塔的非线性动力响应。"
         },
         {
           "id": "deg26-8",
@@ -7123,7 +7347,7 @@
         {
           "id": "deg26-23",
           "kind": "text",
-          "text": "详细整塔的响应对照目前限于低预压短时纯风。设计预压详细整塔只完成部分预压平衡试算及输入核对，未得到重力平衡后的有效张力和完整风震接触时程。因此，不把前述30阶模型的动力响应或局部附加中心压力结果等同于设计预压整塔的非线性接缝结果。",
+          "text": "详细整塔的响应对照目前限于低预压短时纯风。设计预压详细整塔只完成部分预压平衡试算及输入核对，未得到重力平衡后的有效张力和完整风震应力时程。因此，前述30阶模型的动力响应不能直接用于设计预压整塔的材料应力谱及疲劳损伤评价。",
           "style": "Normal",
           "has_media": false,
           "has_math": false
@@ -7354,7 +7578,7 @@
         {
           "id": "v25-fatigue-odb-fesafe-workflow",
           "kind": "text",
-          "text": "构件疲劳评价以纳入评价的各运行工况所对应的Abaqus整塔输出数据库（ODB）为输入。首先应逐工况核对求解完成状态、有效时段、应力输出时间间隔及关键位置的应力分量。对适用fe-safe的构造细节，按分析步和时间顺序读取所需应力数据，定义载荷序列，并选取与应力定义相配套的疲劳模型和材料参数；其余材料采用与受力状态相符的独立疲劳模型。在代表性工况中核对材料点编号、应力时序、循环统计和损伤输出后，再对其余评价工况逐一计算，按第5.3节汇总。焊接细节、预应力钢绞线与混凝土不共用同一应力定义或疲劳曲线。"
+          "text": "构件疲劳评价以纳入评价的各运行工况所对应的Abaqus整塔输出数据库（ODB）为输入。首先应逐工况核对求解完成状态、有效时段、应力输出时间间隔及关键位置的应力分量。对适用fe-safe的构造细节，按分析步和时间顺序读取所需应力数据，定义载荷序列，并选取与应力定义相配套的疲劳模型和材料参数；其余材料采用与受力状态相符的独立疲劳模型。在代表性工况中核对材料点编号、应力时序、循环统计和损伤输出后，再对其余评价工况逐一计算，按第5.4节及第5.5节分别进行材料损伤评价和长期加权汇总。焊接细节、预应力钢绞线与混凝土不共用同一应力定义或疲劳曲线。"
         },
         {
           "id": "v32-head-5-3-2",
@@ -7423,7 +7647,7 @@
         {
           "id": "ch4-fat-35",
           "kind": "text",
-          "text": "混凝土以固定截面、方位及积分点提取压应力历程，按所选混凝土疲劳模型使用循环上下限与疲劳参考强度。疲劳计算使用同一材料点的完整历程；逐帧选取全截面最大值会把不同材料点拼成一条虚构历程。",
+          "text": "混凝土以固定截面、方位及积分点提取压应力历程，按所选混凝土疲劳模型使用循环上下限与疲劳参考强度。疲劳计算使用同一材料点的完整历程；逐帧选取全截面最大值所得包络历程可能来自不同材料点，不具有固定材料点应力时程的物理意义。",
           "has_media": false,
           "has_math": false,
           "style": "Normal"
@@ -7471,7 +7695,7 @@
         {
           "id": "ch4-fat-34",
           "kind": "text",
-          "text": "钢塔环焊缝与法兰邻近焊趾按截面方位固定测线。名义应力法以截面膜应力和弯曲应力确定应力范围；选用热点应力曲线时，应根据相应外推规则定义表面取点并检验网格收敛。两种方法分别使用与其应力定义配套的焊接细节曲线。Zhao等[142]以实测应变重构焊接细节热点应力，再由小时损伤和风况分布评价长期损伤。",
+          "text": "若实际连接构造及局部网格能够表达钢塔环焊缝与法兰邻近焊趾，则按截面方位设置固定测线。名义应力法以截面膜应力和弯曲应力确定应力范围；选用热点应力曲线时，应根据相应外推规则定义表面取点并检验网格收敛。两种方法分别使用与其应力定义配套的焊接细节曲线。Zhao等[142]以实测应变重构焊接细节热点应力，再由小时损伤和风况分布评价长期损伤。",
           "has_media": false,
           "has_math": false,
           "style": "Normal"
@@ -7496,7 +7720,7 @@
           "id": "fat25-bin-0",
           "kind": "text",
           "style": "Normal",
-          "text": "2005—2025年ERA5衍生轮毂高度风速频数表共含184,080个小时。已有正常湍流记录覆盖9～10、11～12和19～20 m/s三个风速箱，每箱含6个随机种子，单条有效时长600 s。三个箱合计折合340.92 h/年，占全年3.89%。表5-1按各箱年小时数等权分配给箱内种子，逐循环累加塔底y向弯矩范围的四次方。",
+          "text": "2005—2025年ERA5衍生轮毂高度风速频数表共含184,080个小时。36组历史算例中的正常湍流记录覆盖9～10、11～12和19～20 m/s三个风速箱，每箱含6个随机种子，单条有效时长600 s。三个箱合计折合340.92 h/年，占全年3.89%。表5-1按各箱年小时数等权分配给箱内种子，逐循环累加塔底y向弯矩范围的四次方。",
           "has_math": false,
           "has_media": false
         },
@@ -7730,7 +7954,7 @@
           "id": "v31-con-fat",
           "kind": "text",
           "style": "Normal",
-          "text": "（2）以36组归档整机结果为数据源，完成塔底双向弯矩雨流计数、等效弯矩统计及三个风速区间的有限加权分析，建立由局部材料点应力至疲劳损伤累积的评价流程。循环统计与损伤累积属于已有方法；当前研究贡献是对本研究对象的可追溯载荷统计及评价流程，不能认定为已完成构件寿命预测或新疲劳理论。",
+          "text": "（2）以36组归档整机结果为数据源，完成塔底双向弯矩雨流计数、等效弯矩统计及三个风速区间的有限加权分析，建立由局部材料点应力至疲劳损伤累积的评价流程。循环统计与损伤累积属于已有方法；当前研究贡献是对本研究对象的可追溯载荷统计及评价流程，构件寿命预测仍需完整材料应力历程及长期损伤计算。",
           "has_media": false,
           "has_math": false
         },
@@ -9155,7 +9379,7 @@
     }
   ],
   "online_revision": {
-    "version": "V32",
+    "version": "V32.1",
     "title_revision": {
       "date": "2026-12-07",
       "previous_title": "风震作用下钢—混凝土混合式风力机塔筒水平接缝张开特性研究",
@@ -9204,7 +9428,7 @@
     "r55_gallery": "./inp-archive/R55_FULL_WIND_EQ_DIAGNOSTIC/index.html",
     "r56_eq_source": "./inp-archive/R56_SEVEN_EQ_DELIVERY/source_audit.json",
     "layout_revision": "six-chapter-wind-seismic-fatigue",
-    "content_revision": "V32-user-approved-six-chapter-reflow",
+    "content_revision": "V32.1-proofread-restored-original-theory",
     "evidence_revision_note": "统一第3、5章36组归档载荷复算口径；限定降阶筋束敏感性、短时接缝算例与疲劳成果的适用范围。原图、工况数据及六章顺序保留。",
     "chapter_flow_revision": {
       "date": "2026-12-05",
@@ -9490,6 +9714,65 @@
         "archived_joint_equations": 5,
         "visual_page_review": "PENDING"
       }
+    },
+    "copyedit": {
+      "date": "2026-12-07",
+      "base_blob": "53355222dde0b22bdd308bccdc7af128c53aa0fa",
+      "changes": 23,
+      "restored_original_blocks": [
+        "v7-0352-03",
+        "v7-0352-04",
+        "v7-0352-05",
+        "v7-0352-14",
+        "v7-0352-15",
+        "v7-0352-16",
+        "v7-0352-17",
+        "v7-0352-18",
+        "v7-0352-19",
+        "v7-0352-20",
+        "v7-0352-21",
+        "v7-0352-22",
+        "v7-0352-23",
+        "v7-0352-24",
+        "v7-0352-25",
+        "v7-0352-26",
+        "v7-0352-28",
+        "v7-0352-29",
+        "v7-0352-30",
+        "v8-015"
+      ],
+      "restored_rayleigh_equations": [
+        "v32a-rayleigh-matrix",
+        "v32a-rayleigh-modal"
+      ],
+      "moved_case_paragraphs": [
+        "r50-eq-004",
+        "deg26-4",
+        "deg26-5"
+      ],
+      "equation_number_map": {
+        "2-1": "2-1",
+        "2-2": "2-2",
+        "2-3": "2-3",
+        "3-1": "3-1",
+        "3-2": "3-2",
+        "3-3": "3-3",
+        "3-4": "3-4",
+        "3-5": "3-7",
+        "3-6": "3-8",
+        "3-7": "3-14",
+        "3-8": "3-19",
+        "3-9": "3-21",
+        "3-10": "3-22",
+        "3-11": "3-23",
+        "3-12": "3-24",
+        "3-13": "3-25",
+        "3-14": "3-26",
+        "3-15": "3-27",
+        "3-16": "3-28",
+        "3-17": "3-29"
+      },
+      "scope": "逐段原文核对及可确定错误修正；恢复V25归档公式，标题、表格、图片文件、参考文献、原有公式表达式不变。在线实际分页视觉验收尚未完成。"
     }
   }
 }
