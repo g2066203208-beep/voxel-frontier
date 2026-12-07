@@ -5,7 +5,7 @@
 <meta name="theme-color" content="#102d34"><meta name="description" content="湖北嘉鱼风机论文工作室 · 论文在线编辑、自动保存、版本历史、实时排版预览和全文打印导出">
 <title>论文在线编辑工作台｜湖北嘉鱼风机论文工作室</title>
 <link rel="stylesheet" href="./manuscript-workbench.css">
-<link rel="stylesheet" href="./vendor/katex/katex.min.css"><script defer src="./vendor/katex/katex.min.js"></script><script defer src="./manuscript-workbench.js?v=20261207-live-preview-1"></script><style>.v7-equation{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px;overflow:auto}.v7-formula{min-width:0}.v7-equation-number{white-space:nowrap;font-family:serif}</style>
+<link rel="stylesheet" href="./vendor/katex/katex.min.css"><script defer src="./vendor/katex/katex.min.js"></script><script defer src="./manuscript-workbench.js?v=20261207-live-full-preview-2"></script><style>.v7-equation{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px;overflow:auto}.v7-formula{min-width:0}.v7-equation-number{white-space:nowrap;font-family:serif}</style>
 <style>.live-toc{padding:0 0 18px}.live-toc .toc-line{display:block;width:100%;background:transparent;border:0;text-align:left;color:#20353e;font-family:"Songti SC","Noto Serif SC","SimSun",serif;font-size:14px;line-height:1.7;padding:3px 6px;white-space:normal}.live-toc .toc-h1{font-weight:700;margin-top:6px}.live-toc .toc-h2{padding-left:1.3em}.live-toc .toc-h3{padding-left:2.6em}.live-toc .toc-line:hover{background:#edf3f2}.preview iframe{min-height:0;flex:1 1 0}.preview-bar a{font-weight:650;padding:6px 8px;border:1px solid #dfe6e7;border-radius:4px}.preview-bar a:hover{background:#edf3f2}</style>
 </head>
 <body>
@@ -43,10 +43,10 @@
  </div>
  <div class="edit-status-line"><span id="source-status">文稿导入中</span><span id="autosave-time">本地草稿</span></div>
 </main>
-<aside class="preview" id="preview" aria-label="当前论文章节排版预览">
- <div class="preview-bar"><span><strong>当前章节 · 实时排版</strong><small id="preview-version">读取当前文稿…</small></span><a id="preview-open" href="#current-preview" role="button">全文预览 / 打印</a></div>
- <iframe id="pdf-frame" title="当前章节实时排版预览" sandbox="allow-same-origin" srcdoc="正在读取当前文稿…"></iframe>
- <div class="preview-note">随当前章节与本机编辑实时更新。全文预览可通过浏览器打印为 PDF；正式送审版页码、页眉页脚及学校封面格式仍需终稿核对。</div>
+<aside class="preview" id="preview" aria-label="当前论文全文排版预览">
+ <div class="preview-bar"><span><strong>完整论文 · 实时排版</strong><small id="preview-version">读取当前文稿…</small></span><a id="preview-open" href="#current-preview" role="button">全文预览 / 打印</a></div>
+ <iframe id="pdf-frame" title="当前论文全文实时排版预览" sandbox="allow-same-origin" srcdoc="正在读取当前文稿…"></iframe>
+ <div class="preview-note">从封面、摘要、目录到全部正文及参考文献连续预览。左侧导航定位章节，编辑实时同步。可通过全文预览打印为 PDF；正式送审版页码、页眉页脚及学校封面格式仍需终稿核对。</div>
 </aside>
 </div>
 <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>

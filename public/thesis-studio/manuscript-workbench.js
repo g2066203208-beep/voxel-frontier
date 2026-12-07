@@ -61,7 +61,7 @@ function navigate(id,focus=null){const c=getChapter(id);if(!c)return;state.chapt
  const host=$('document-body'),frag=document.createDocumentFragment();for(const b of c.blocks){if(headBlock&&b.id===headBlock.id)continue;frag.append(blockNode(b));if(c.id==='front'&&b.id==='b0010'){appendLiveTOC(frag);break;}}host.replaceChildren(frag);renderNav();$('editing-scroll').scrollTop=0;
  history.replaceState(null,'',location.pathname+(id==='front'?'#front':'#chapter-'+id));
  if(focus){requestAnimationFrame(()=>{const target=Array.from(host.querySelectorAll('[data-block]')).find(el=>el.dataset.block===focus);if(target){target.scrollIntoView({behavior:'smooth',block:'center'});target.classList.add('selected-search');setTimeout(()=>target.classList.remove('selected-search'),2400);}});}
- scheduleChapterOnly();updatePreview();}
+ scheduleChapterOnly();updatePreview(focus||(id==='front'?'front':'chapter-'+id));}
 function scheduleChapterOnly(){const last=state.lastSaved;if(last&&!state.dirty){clearTimeout(saveTimer);saveTimer=setTimeout(persist,1000);}}
 function fullText(b){const v=valueFor(b);return b.kind==='table'?v.flat().join(' '):String(v);}
 function search(query){const q=query.trim().toLowerCase(),wrap=$('results-wrap'),out=$('search-results');out.replaceChildren();wrap.hidden=!q;if(!q)return;const matches=[];for(const ch of state.source.chapters){for(const b of ch.blocks){const text=fullText(b);if(text.toLowerCase().includes(q))matches.push({ch,b,text});}}$('search-count').textContent=matches.length+'处';matches.slice(0,80).forEach(({ch,b,text})=>{const btn=E('button','result');const where=E('b','',ch.id==='front'?'前置内容':ch.id+'章');const excerpt=E('small','',text.length>96?text.slice(0,96)+'…':text);btn.append(where,excerpt);btn.onclick=()=>navigate(ch.id,b.id);out.append(btn);});if(matches.length>80)out.append(E('p','foot-title','仅显示前80项结果'));}
@@ -135,22 +135,46 @@ function paperVersion(){return state.source?.online_revision?.version||'当前�
 function chapterTitle(c){if(c.id==='front')return c.title;const h=c.blocks.find(b=>b.kind==='h1');return h?String(valueFor(h)):c.title;}
 function assetURL(path){try{const u=new URL(path,location.href);return /^https?:$/.test(u.protocol)?u.href:'';}catch{return '';}}
 function paperHTML(chapterId=null){return renderPaper(state.source,state.patches,chapterId,assetURL,latex=>window.katex?window.katex.renderToString(latex,{throwOnError:false,displayMode:true,trust:false,strict:'ignore'}):'');}
-let previewTimer=null,previewChapter=null,fullPreviewUrl=null;
-function updatePreview(){
+let previewTimer=null,previewChapter=null,fullPreviewUrl=null,previewKey=null,previewSerial=0,previewPending=null;
+function positionPreview(){
+ const frame=$('pdf-frame'),p=previewPending;
+ if(!frame||!p)return;
+ try{
+  const d=frame.contentDocument,w=frame.contentWindow;
+  if(!d?.body||d.body.dataset.previewSerial!==String(p.serial))return;
+  if(p.target){const el=d.getElementById(p.target);if(!el)return;el.scrollIntoView({block:'start',behavior:'instant'});}
+  else w.scrollTo(0,p.pos);
+  previewPending=null;
+ }catch{}
+}
+function updatePreview(target=null){
  clearTimeout(previewTimer);previewTimer=null;if(!state.source)return;
  const frame=$('pdf-frame');if(!frame)return;
- const same=previewChapter===state.chapter;let pos=0;try{if(same)pos=frame.contentWindow.scrollY||0;}catch{}
+ const version=paperVersion(),count=dirtyCount(),chapterChanged=previewChapter!==state.chapter;
+ const key=JSON.stringify(state.patches);
+ if(!target&&chapterChanged)target=state.chapter==='front'?'front':'chapter-'+state.chapter;
+ let pos=0;try{pos=frame.contentWindow.scrollY||0;}catch{}
  previewChapter=state.chapter;
- const version=paperVersion(),count=dirtyCount();
  const small=$('preview-version')||document.querySelector('.preview-bar small');
- if(small)small.textContent=version+' · '+(count?count+'处草稿修改':'当前正文');
+ if(small)small.textContent=version+' · 全文 · '+(count?count+'处草稿修改':'当前正文');
  const label=$('manuscript-version')||document.querySelector('.left-top .eyebrow');
  if(label)label.textContent='MANUSCRIPT · '+version;
- frame.title='当前章节排版预览 · '+version;
- frame.onload=()=>{try{if(same)frame.contentWindow.scrollTo(0,pos);}catch{}};
- frame.srcdoc=paperHTML(state.chapter);
+ frame.title='当前论文全文排版预览 · '+version;
+ if(previewKey===key){
+  if(target){previewPending={serial:previewSerial,target,pos};positionPreview();}
+  return;
+ }
+ previewKey=key;
+ const serial=++previewSerial;
+ previewPending={serial,target:target||previewPending?.target||null,pos};
+ frame.onload=()=>positionPreview();
+ frame.srcdoc=paperHTML().replace('<body>','<body data-preview-serial="'+serial+'">');
+ // Resolve navigation without requiring every remote figure to finish loading.
+ let attempts=0;
+ const locate=()=>{if(serial!==previewSerial||!previewPending)return;positionPreview();if(previewPending&&++attempts<80)setTimeout(locate,100);};
+ locate();
 }
-function schedulePreview(){clearTimeout(previewTimer);previewTimer=setTimeout(updatePreview,350);}
+function schedulePreview(){clearTimeout(previewTimer);previewTimer=setTimeout(()=>updatePreview(),350);}
 function fullPreviewLink(){if(!state.source)return '';if(fullPreviewUrl)URL.revokeObjectURL(fullPreviewUrl);fullPreviewUrl=URL.createObjectURL(new Blob([paperHTML()],{type:'text/html;charset=utf-8'}));return fullPreviewUrl;}
 function openFullPreview(){const url=fullPreviewLink();if(!url)return;const a=E('a');a.href=url;a.target='_blank';a.rel='noopener';document.body.append(a);a.click();a.remove();}
 function appendLiveTOC(host){const wrap=E('div','live-toc');wrap.append(E('p','media-note','目录随正文标题自动更新；正式页码在终稿分页后核定。'));for(const c of state.source.chapters.filter(c=>c.id!=='front'))for(const b of c.blocks.filter(b=>['h1','h2','h3'].includes(b.kind))){const line=E('button','toc-line toc-'+b.kind,String(valueFor(b)));line.type='button';line.addEventListener('click',()=>navigate(c.id,b.id));wrap.append(line);}host.append(wrap);}
@@ -162,7 +186,7 @@ function exportHTML(){saveBlob('混合式风力机塔筒论文_'+paperVersion()+
 async function snapshot(){await persist();const versions=await readStore('versions:'+state.baseSha)||[];versions.unshift({id:Date.now(),saved_at:new Date().toISOString(),patches:JSON.parse(JSON.stringify(state.patches)),count:dirtyCount()});state.versions=versions.slice(0,15);await writeStore('versions:'+state.baseSha,state.versions);toast('版本快照已保存，可从历史记录恢复');}
 function viewHistory(){const body=modal('本地修订历史');paragraph(body,'修改自动保存；手动快照保存独立历史版本，最多保留15个。全部历史只在当前浏览器中。');if(!state.versions.length)paragraph(body,'暂无历史快照。');state.versions.forEach((v,i)=>{const d=E('div','version-item');d.append(E('b','',fmt(v.id)+' · '+v.count+'处修改'));button(d,'恢复此版本',async()=>{if(!confirm('恢复将替换当前编辑草稿。建议先导出JSON备份。确定继续？'))return;state.patches=JSON.parse(JSON.stringify(v.patches));closeModal();navigate(state.chapter);await persist();toast('已恢复历史版本');});body.append(d);});button(body,'立即保存当前快照',async()=>{await snapshot();viewHistory();},'primary');button(body,'保存快照并恢复当前发布正文',async()=>{closeModal();await resetToPublished();});readStore('legacy-draft').then(old=>{if(old&&old.base_sha256!==state.baseSha){paragraph(body,'检测到旧版论文母本的草稿，已与新版隔离保留，不会被自动覆盖。');button(body,'下载旧版草稿备份JSON',()=>{const data={...old,legacy_backup:true,exported_at:new Date().toISOString()};saveBlob('10MW混塔论文_旧版草稿_升级前备份.json',new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));});}});}
 function viewExport(){const body=modal('导出与下载 · '+paperVersion());paragraph(body,'当前正文与右侧预览采用同一排版。全文预览包含本机草稿修改；可用浏览器打印为PDF。历史文件不是当前版。');button(body,'打开当前全文预览 / 打印PDF',openFullPreview,'primary');button(body,'导出当前全文 HTML',exportHTML);button(body,'导出全部章节 Markdown',()=>exportMarkdown(true));button(body,'导出当前章节 Markdown',()=>exportMarkdown(false));button(body,'导出修改备份 JSON（可恢复）',exportJSON);paragraph(body,'历史档案','fineprint');link(body,'历史 V25（PDF）','./downloads/10 MW级预应力分节混合塔架风震响应及干接缝验算边界研究.pdf',true);link(body,'历史母本 PDF',PDF,true);link(body,'2026-11-21历史Word备份（Google Drive；需访问权限）',DRIVE_WORD);paragraph(body,'重排后的当前稿尚未生成新版原生Word，HTML不是正式DOCX。正式送审页码、页眉页脚、院校扉页与字体需按研究生院模板另行核验。','fineprint');}
-function viewSource(){const b=modal('当前论文与版本信息'),s=state.source.source;paragraph(b,'当前发布母本：'+paperVersion()+'；本机叠加修改 '+dirtyCount()+' 处。');paragraph(b,'历史Word来源：'+s.name);paragraph(b,'Word原件 SHA256：');b.append(E('code','',s.sha256));paragraph(b,'右侧显示当前章节的在线排版；全文预览、HTML导出均从当前正文与草稿生成。纸张分页、正式页眉页脚及封面字段仍需学校模板校核。');button(b,'保存快照并恢复当前发布正文',resetToPublished);link(b,'查看历史母本 PDF',PDF,true);}
+function viewSource(){const b=modal('当前论文与版本信息'),s=state.source.source;paragraph(b,'当前发布母本：'+paperVersion()+'；本机叠加修改 '+dirtyCount()+' 处。');paragraph(b,'历史Word来源：'+s.name);paragraph(b,'Word原件 SHA256：');b.append(E('code','',s.sha256));paragraph(b,'右侧始终显示当前完整论文，左侧章节导航自动定位；全文预览、HTML导出均从当前正文与草稿生成。纸张分页、正式页眉页脚及封面字段仍需学校模板校核。');button(b,'保存快照并恢复当前发布正文',resetToPublished);link(b,'查看历史母本 PDF',PDF,true);}
 async function publishDialog(){const body=modal('GitHub 授权发布与读取');paragraph(body,'普通编辑只保存在本机。此功能可将当前修改同步至网站公开GitHub仓库，跨设备读取，但内容对所有人可见。需要你自己的细粒度GitHub访问令牌（仅授予该仓库 Contents 写权限）。');paragraph(body,'令牌不写入浏览器本地存储，也不会上传到论文文件中。网页为静态页面，没有自动登录或后台协作服务。','fineprint');const label=E('label','','GitHub访问令牌（仅本次操作）');body.append(label);const field=E('input');field.type='password';field.placeholder='github_pat_…';field.autocomplete='off';body.append(field);const notice=E('p','fineprint','公开发布会把当前论文修改内容作为JSON提交到公共仓库的main分支；提交后任何人都可以阅读。');body.append(notice);const confirmWrap=E('label');confirmWrap.style.display='flex';confirmWrap.style.gap='8px';confirmWrap.style.alignItems='center';const check=E('input');check.type='checkbox';check.style.width='auto';check.style.margin='0';confirmWrap.append(check,E('span','','我同意将当前草稿修改公开发布至GitHub'));body.append(confirmWrap);button(body,'发布当前草稿到GitHub（公开）',async()=>{const token=field.value.trim();if(!token||!check.checked){toast('请提供GitHub令牌并明确确认公开发布');return;}await persist();const backup={schema:1,base_sha256:state.baseSha,manuscript_version:paperVersion(),patches:state.patches,exported_at:new Date().toISOString(),warning:'PUBLIC DRAFT: latest manuscript edits; not independently verified scientific results'};const btn=body.querySelector('.primary');btn.disabled=true;btn.textContent='正在核验远端版本并提交…';try{const headers={'Authorization':'Bearer '+token,'Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'};
  let sha=state.remoteSha;
  if(sha===null){const rr=await fetch(REMOTE+'?ref=main',{headers,cache:'no-store'});if(rr.status===200){const existing=await rr.json();sha=existing.sha;}else if(rr.status!==404)throw Error('读取远端失败 HTTP '+rr.status);}
