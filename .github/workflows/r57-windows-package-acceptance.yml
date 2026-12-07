@@ -43,11 +43,16 @@ jobs:
           '@ | Set-Content -Encoding ascii "$p/START.cmd"
           $ps = Get-Content "$p/bootstrap.ps1" -Raw
           $ps = $ps.Replace('$ProgressPreference=''Continue''', '$ProgressPreference=''Continue''' + [Environment]::NewLine + 'Start-Transcript -Path (Join-Path $PSScriptRoot ''startup.log'') -Append')
-          # Windows PowerShell 5.1 uses .NET Framework, which lacks the overwrite overload.
-          $pattern = '(?im)^([ \t]*)\[System\.IO\.Compression\.ZipFile\]::ExtractToDirectory\(([^,\r\n]+),\s*([^,\r\n]+),\s*\$true\s*\)'
-          $matches = [regex]::Matches($ps, $pattern)
-          if ($matches.Count -eq 0) { throw 'Expected incompatible ExtractToDirectory call not found; inspect bootstrap.ps1' }
+          # The archived V2 blob already has Expand-Archive. Support either spelling.
+          $pattern = '(?im)^([ \t]*)\[(?:System\.)?IO\.Compression\.ZipFile\]::ExtractToDirectory\(([^,\r\n]+),\s*([^,\r\n]+),\s*\$true\s*\)'
           $ps = [regex]::Replace($ps, $pattern, '$1Expand-Archive -LiteralPath ($2) -DestinationPath ($3) -Force')
+          if ($ps -match 'ExtractToDirectory') { throw 'Unresolved incompatible ZIP extraction call' }
+          if ($ps -notmatch 'Expand-Archive') { throw 'No compatible ZIP extraction found' }
+          # Avoid Windows PowerShell 5.1 native argument quoting of nested double quotes.
+          $ps = $ps.Replace('assert numpy.__version__ == "1.26.4"; print(numpy.__version__)', 'assert numpy.__version__ == chr(49)+chr(46)+chr(50)+chr(54)+chr(46)+chr(52); print(numpy.__version__)')
+          $tokens=$null; $errors=$null
+          [void][System.Management.Automation.Language.Parser]::ParseInput($ps,[ref]$tokens,[ref]$errors)
+          if ($errors.Count) { throw ($errors | Out-String) }
           Set-Content -Encoding ascii "$p/bootstrap.ps1" $ps
           Compress-Archive -Path $p -DestinationPath "$env:RUNNER_TEMP/R57_WIND_LOCAL_TESTED.zip"
           "R57_ROOT=$p" | Out-File -FilePath $env:GITHUB_ENV -Append
@@ -61,8 +66,21 @@ jobs:
           $r = Get-ChildItem "$env:R57_ROOT/results" -Directory | Select-Object -Last 1
           $status = Get-Content "$($r.FullName)/$env:R57_KIND/STATUS.json" -Raw | ConvertFrom-Json
           if ($status.samples -ne 12001 -or $status.aero_nodes_per_blade -le 9 -or $status.state -ne 'SOURCE_EXPORTED_FE_BLADE_MAPPING_HOLD') { throw 'Real result gate failed' }
+          foreach ($solver in @('turbsim','openfast')) {
+            $log = Get-Content "$($r.FullName)/$env:R57_KIND/$solver.log" -Raw
+            if ($log -notmatch "$solver terminated normally") { throw "$solver normal termination missing" }
+          }
           foreach ($name in @('tower_endpoint_loads_FAST_uv.csv','blade1_distributed_FAST_global.csv','blade2_distributed_FAST_global.csv','blade3_distributed_FAST_global.csv')) {
-            if (!(Test-Path "$($r.FullName)/$env:R57_KIND/$name")) { throw "Missing $name" }
+            $f = "$($r.FullName)/$env:R57_KIND/$name"
+            if (!(Test-Path $f)) { throw "Missing $name" }
+            $lines = [System.IO.File]::ReadLines($f)
+            $count=0; $first=$null; $last=$null
+            foreach($line in $lines) {
+              if($count -eq 1){$first=[double]($line.Split(',')[0])}
+              if($count -gt 0){$last=[double]($line.Split(',')[0])}
+              $count++
+            }
+            if($count -ne 12002 -or $first -ne 0 -or $last -ne 600){throw "CSV time coverage failed: $name"}
           }
       - uses: actions/upload-artifact@v4
         if: always()
