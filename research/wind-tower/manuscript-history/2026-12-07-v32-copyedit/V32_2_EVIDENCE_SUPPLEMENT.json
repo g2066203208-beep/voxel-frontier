@@ -1,0 +1,575 @@
+{
+  "date": "2026-12-07",
+  "source_blob": "4a0b54e5d4e8023270a1a2e3f14ab07dfcf7635e",
+  "source_DEL_csv_blob": "1b334e9afdbd792a2f4b1a41cdb150dc3698352d",
+  "manuscript_commit": "2d2160af64e7f1b0e0398153fc995225c1753832",
+  "changes": [
+    {
+      "id": "v32b-metal-params",
+      "after": "b0200",
+      "source": "research/wind-tower/experiments/T057/MATERIAL_CONSTITUTIVE_EVIDENCE_20261006.md",
+      "text": "文献[100]针对同一10 MW、158 m混合塔筒给出的普通钢筋HRB335弹性模量为200 GPa，屈服强度和抗拉强度分别为335 MPa和455 MPa；钢塔Q345对应参数分别为206 GPa、345 MPa和470 MPa。T057对照模型采用上述材料参数，另取强化段切线模量为初始弹性模量的0.01倍作为独立本构假设，并将工程应力、应变转换为真应力及塑性应变。该历史对照的强化参数非文献[100]直接给定，亦不能替代R57实际钢筋牌号及塑性输入表。"
+    },
+    {
+      "id": "v32b-pt-strength",
+      "after": "b0201",
+      "source": "research/wind-tower/experiments/T057/MATERIAL_CONSTITUTIVE_EVIDENCE_20261006.md",
+      "text": "文献[100]所用预应力筋弹性模量、屈服强度和抗拉强度分别为195 GPa、1320 MPa及1860 MPa；T057沿用该组材料参数。名义施加应力1280 MPa与实际重力平衡后的有效应力分别定义，后者用于计算预应力筋的疲劳平均应力。"
+    },
+    {
+      "id": "v32b-cdp-native",
+      "after": "r16-cdp-limits",
+      "source": "public/thesis-studio/inp-archive/R57_NATIVE_REPAIR/R57_record.md; research/wind-tower/experiments/T026/results/material/C65-fine-convergence-review.json",
+      "text": "R57原生导出修复时发现C65及C70的拉伸损伤表未完整保留。恢复两类材料的拉伸损伤表后，材料输入预检通过。历史C65单轴受拉数值对照将最大增量由0.002 s减至0.0005 s，归一化曲线最大误差由0.13772%变为0.13746%，但末端节点相对应力偏差仍约10.04%。该对照说明单轴曲线整体误差与软化末端误差需分别检查，不能作为整塔网格收敛或材料疲劳验证。"
+    },
+    {
+      "id": "v32b-native-mesh",
+      "after": "v11-mesh",
+      "source": "public/thesis-studio/inp-archive/R57_NATIVE_REPAIR/stages/mesh.json",
+      "text": "R57钢—混转换法兰采用6912个C3D8I单元。初始构形下55 296个积分点的Jacobian均为正，最小缩放Jacobian为0.997975，原生单元质量检查无失败或警告。该结果仅反映法兰初始网格几何质量，不能代替塔身应力及局部疲劳响应的网格收敛性分析。"
+    },
+    {
+      "id": "v32b-r57-gravity",
+      "after": "deg26-1",
+      "source": "public/thesis-studio/inp-archive/R57_NATIVE_REPAIR/R57_record.md",
+      "text": "R57低预压原生模型的预应力平衡、重力及重力复核步骤均达到各自目标时间。求解器报告总质量2 798 843 kg；重力及重力复核末帧竖向反力合计均为27 456 641 N，与按打印质量和9.81 m/s²计算的自重相差8.83 N。该差异包含质量输出舍入误差。R57低预压平衡状态与设计预压力39.7536 MN的详细模型分别评价。"
+    },
+    {
+      "id": "v32b-native-static",
+      "after": "b0227",
+      "source": "research/wind-tower/he-response-reproduction/r57-native/README.md",
+      "text": "以R57低预压原生平衡态为初始状态，在158 m塔顶环的48个节点均分施加1 kN水平荷载，塔顶环平均位移为1.144802 mm，对应水平刚度约873.5 kN/m；采用30阶模态叠加得到873.57 kN/m。将同一荷载移至RNA参考点后，参考点位移为1.202774 mm，相应刚度为831.4 kN/m。单调推覆在0.20、0.30及0.40 m位移处的反力分别为174.1、260.6及334.0 kN，文献[1]图4-8数字化读数约为129.1、192.1及252.3 kN。R57在共同位移区间表现出较高刚度，未据此调整正式模型。该次原生推覆最后收敛点为0.43147 m、353.125 kN，未达到500 kN目标力。"
+    },
+    {
+      "id": "v32b-native-modal",
+      "after": "b0292",
+      "source": "research/wind-tower/he-response-reproduction/r57-native/README.md",
+      "text": "R57低预压原生模型前两阶频率分别为0.15404及0.15457 Hz。根据35个塔段顶环的第一阶水平振型进行归一化对比，R57与文献[1]拟合振型的MAC为0.99969，最大点差约为0.0097；但一阶频率较文献值0.1361 Hz高13.18%。该结果表明振型形状吻合与频率吻合不能互相替代，并与前述较高静力刚度一致。"
+    },
+    {
+      "id": "v32b-native-convergence",
+      "after": "b0299",
+      "source": "public/thesis-studio/inp-archive/R57_NATIVE_REPAIR/stages/wind_eq_benchmark.json; public/thesis-studio/inp-archive/R57_NATIVE_REPAIR/R58_ANALYSIS_PROTOCOL.md",
+      "text": "R57短时纯风算法对照在共同4.96031 s内，塔顶两水平位移峰值相对差为+0.0028%和−0.0031%，基底两弯矩峰值差为−0.163%和+3.539%，基底一向剪力峰值差达+13.628%。该差异超出项目预先规定的整体峰值5%研究门槛，故不能据此确认两种动力求解设置等效。该对照改变的是冲击事件算法，不是独立时间步细化试验。"
+    },
+    {
+      "id": "v32b-formal-input",
+      "after": "r50-eq-004",
+      "source": "research/wind-tower/formal-run/R57-v1/verification.json; research/wind-tower/formal-run/R57-v1/README.md",
+      "text": "R57设计预压正式输入包中，NTM短时纯风、EQ04纯震及1ETM_EQ04联合输入三项已完成原生Data Check；其余输入完成时程覆盖与幅值引用的静态核对。纯风最大动力增量0.025 s，含震工况最大动力增量0.005 s。上述预检为输入有效性检查，不代表正式动力步计算完成。"
+    },
+    {
+      "id": "v32b-native-wind",
+      "after": "v32-wind-stress",
+      "source": "public/thesis-studio/inp-archive/R57_NATIVE_REPAIR/R57_record.md; public/thesis-studio/inp-archive/R57_NATIVE_REPAIR/stages/wind_eq_benchmark.json; V32.1 v11-validation-note",
+      "text": "在R57低预压详细模型的短时风载起始段，原生模型已取得动力场输出，并与降阶模型进行相同时间窗对照（图3-27）。共同4.96 s内Z向位移绝对峰值分别为0.6342 m和0.7111 m。该起始段对照含启动过渡，不纳入600 s疲劳循环统计。"
+    },
+    {
+      "id": "v32b-cycle-def",
+      "after": "v32-rainflow-method",
+      "source": "research/wind-tower/experiments/T061/FATIGUE_LITERATURE_DEEP_AUDIT_20261006.md; research/wind-tower/experiments/T064/FATIGUE_PRODUCTION_OUTPUT_CONTRACT_20261006.md",
+      "text": "对第i个固定材料点应力循环，最大、最小应力分别记为σmax,i和σmin,i，循环范围、平均应力由下式确定。"
+    },
+    {
+      "id": "v32b-eq-cycle",
+      "after": "v32b-cycle-def",
+      "source": "research/wind-tower/experiments/T064/FATIGUE_PRODUCTION_OUTPUT_CONTRACT_20261006.md",
+      "latex": "\\Delta\\sigma_i=\\sigma_{\\max,i}-\\sigma_{\\min,i},\\qquad \\sigma_{m,i}=\\frac{\\sigma_{\\max,i}+\\sigma_{\\min,i}}{2}"
+    },
+    {
+      "id": "v32b-cycle-ledger",
+      "after": "v32b-eq-cycle",
+      "source": "research/wind-tower/experiments/T064/FATIGUE_PRODUCTION_OUTPUT_CONTRACT_20261006.md",
+      "text": "每个循环同时保存范围、平均值、计数、风速箱、随机种子、材料和固定位置。对于受压混凝土，按疲劳模型采用的压应力正值定义确定上下限与应力比，不将静力CDP损伤变量等同于循环累积损伤。"
+    },
+    {
+      "id": "v32b-eq-del",
+      "after": "ch4-fat-30",
+      "source": "research/wind-tower/experiments/T062/recomputed-load-fatigue/05_LOAD_DEL_M4_ALL36_RECOMPUTED.csv",
+      "latex": "M_{\\mathrm{DEL}}=\\left(\\frac{\\sum_i n_i(\\Delta M_i)^m}{N_{\\mathrm{eq}}}\\right)^{1/m}"
+    },
+    {
+      "id": "v32b-fatigue-literature",
+      "after": "v32-fatigue-curves",
+      "source": "research/wind-tower/manuscript/final-thesis/04_FATIGUE_SOURCE_EVIDENCE_ATLAS_20261006.md",
+      "text": "Huang等[95]分别采用混凝土和钢塔疲劳关系，并考察预应力、平均应力及周向位置的影响；Kenna[156]将钢段和混凝土段分别设置疲劳评价条件；Qu等[143]按钢绞线与混凝土观察区分别统计短期和年损伤。李泽宇[155]在陆上混合塔筒疲劳分析中分别识别钢塔、混凝土、普通钢筋及预应力筋的关键区域。本文据此对四类材料分别定义循环应力与容许循环次数。"
+    },
+    {
+      "id": "v32b-eq-miner",
+      "after": "ch4-fat-37",
+      "source": "research/wind-tower/experiments/T064/FATIGUE_PRODUCTION_OUTPUT_CONTRACT_20261006.md",
+      "latex": "D_{b,s}=\\sum_i\\frac{n_i}{N_i},\\qquad D_a=8760\\sum_b p_b\\,\\frac{1}{n_b}\\sum_{s=1}^{n_b}\\frac{D_{b,s}}{T_{b,s}}"
+    },
+    {
+      "id": "v32b-eq-life",
+      "after": "v32b-eq-miner",
+      "source": "research/wind-tower/experiments/T064/FATIGUE_PRODUCTION_OUTPUT_CONTRACT_20261006.md",
+      "latex": "D_L=L D_a,\\qquad L_f=\\frac{1}{D_a}\\quad(D_a>0)"
+    },
+    {
+      "id": "v32b-life-notation",
+      "after": "v32b-eq-life",
+      "source": "research/wind-tower/experiments/T064/FATIGUE_PRODUCTION_OUTPUT_CONTRACT_20261006.md",
+      "text": "式中，n_b为风况箱内随机实现数，T_{b,s}以小时计，L为评价年限，L_f为线性损伤假设下达到临界损伤1的寿命。停机与启停等不同运行状态须另按实际时间或事件频率加权；未覆盖风况不得通过对已覆盖箱重新归一化而计入全年。"
+    },
+    {
+      "id": "v32-fatigue-convergence",
+      "before": "现有历史风速与湍流分组各含六个随机实现。材料损伤随随机样本数的收敛性尚需基于材料应力谱确定，不能由六个种子的数量直接认定收敛。",
+      "after": "现有历史风速与湍流分组各含六个随机实现。为评价随机实现对载荷统计的影响，分别计算12组风速—湍流—弯矩分量组合的DEL样本变异系数，并按循环范围四次方和的等权平均计算组等效弯矩。逐次剔除一个种子，比较五种子与六种子组等效弯矩的最大相对差，作为有限样本敏感性指标。",
+      "source": "1b334e9afdbd792a2f4b1a41cdb150dc3698352d"
+    },
+    {
+      "id": "v32b-eq-seed",
+      "after": "v32-fatigue-convergence",
+      "source": "1b334e9afdbd792a2f4b1a41cdb150dc3698352d",
+      "latex": "C_v=\\frac{s_M}{\\overline M}\\times100\\%,\\qquad M_G=\\left(\\frac1{n_s}\\sum_{s=1}^{n_s}M_{\\mathrm{DEL},s}^4\\right)^{1/4}"
+    },
+    {
+      "id": "v32b-seed-result",
+      "after": "v32b-eq-seed",
+      "source": "1b334e9afdbd792a2f4b1a41cdb150dc3698352d",
+      "text": "由36组原始输出独立复算的72个DEL可得，各组变异系数为5.37%～18.72%，逐次剔除一个种子后组等效弯矩的最大相对差为1.63%～7.75%。组内波动说明单一随机实现不能代表全部随机荷载。该检验采用已有六种子样本，反映载荷统计对样本的敏感性，不构成样本量收敛证明，也不能代替材料损伤的收敛性分析。"
+    },
+    {
+      "id": "v32b-output-method",
+      "after": "v32-concrete-stress",
+      "source": "research/wind-tower/experiments/T064/FATIGUE_PRODUCTION_OUTPUT_CONTRACT_20261006.md; research/wind-tower/manuscript/final-thesis/04_FATIGUE_SOURCE_EVIDENCE_ATLAS_20261006.md",
+      "text": "依据李泽宇[155]的分材料评价思路，初始候选区域包括混凝土塔底、中部代表截面及钢—混转换区下方，钢塔各代表截面，以及36个预应力筋周向位置。应力输出采用固定材料点与统一时间轴，混凝土同时保存方向应力和主应力；普通钢筋以轴向S11筛查。疲劳正式统计时段的目标输出间隔为0.05 s，须进一步检查采样对循环范围及损伤的影响。全塔低频场输出用于空间定位，关键点采用高密度时程。"
+    },
+    {
+      "id": "v32b-concrete-fatigue",
+      "after": "ch4-fat-35",
+      "source": "research/wind-tower/experiments/T061/FATIGUE_LITERATURE_DEEP_AUDIT_20261006.md; research/wind-tower/manuscript/final-thesis/04_FATIGUE_SOURCE_EVIDENCE_ATLAS_20261006.md",
+      "text": "混凝土疲劳关系须区分压—压、压—拉及拉—拉循环。对于压—压循环，采用压应力幅值与疲劳参考强度归一化后的最大、最小应力水平确定容许循环次数；保留预应力与自重平衡形成的初始应力。文献[95,156]采用混凝土专用疲劳关系，不采用钢塔统一的等效弯矩指数。"
+    },
+    {
+      "id": "v32b-pt-fatigue",
+      "after": "v32-tendon-check",
+      "source": "research/wind-tower/experiments/T061/FATIGUE_LITERATURE_DEEP_AUDIT_20261006.md; research/wind-tower/experiments/T064/FATIGUE_PRODUCTION_OUTPUT_CONTRACT_20261006.md",
+      "text": "钢绞线疲劳应根据实际材料、锚固条件及应力上下限选择对应疲劳曲线。文献[143]分别计算各钢绞线的风速箱损伤，体现预应力损失对平均应力和循环范围的共同影响。本文保留各束编号及方位，不将名义预应力直接作为每根钢绞线的运行平均应力。"
+    },
+    {
+      "id": "v32b-rebar-fatigue",
+      "after": "v32-rebar-check",
+      "source": "research/wind-tower/experiments/T064/FATIGUE_PRODUCTION_OUTPUT_CONTRACT_20261006.md",
+      "text": "普通钢筋先按纵筋、环筋和拉筋的固定杆件轴向应力范围进行筛查。若应力范围满足适用疲劳验算条件，可不再进行不必要的寿命外推；若不满足，则根据实际钢筋牌号、接头形式及所用规范确定循环容许次数。"
+    }
+  ],
+  "seed_group_statistics": [
+    {
+      "key": "U09p343881_ETM_TwrBsMxt",
+      "mean": 3.0168387040370583,
+      "sd": 0.36807439969836003,
+      "cv": 12.200665524670313,
+      "fourthMomentEquivalent": 3.0710272383343122,
+      "leaveOneOutMaxDeviation": 3.697817785498647,
+      "seedValues": [
+        {
+          "seed": "S01",
+          "del": 3.0916161391498744
+        },
+        {
+          "seed": "S02",
+          "del": 3.0051094385894106
+        },
+        {
+          "seed": "S03",
+          "del": 2.4839408652570203
+        },
+        {
+          "seed": "S04",
+          "del": 3.506442856254251
+        },
+        {
+          "seed": "S05",
+          "del": 2.735136954898302
+        },
+        {
+          "seed": "S06",
+          "del": 3.278785970073491
+        }
+      ]
+    },
+    {
+      "key": "U09p343881_ETM_TwrBsMyt",
+      "mean": 20.083945277699147,
+      "sd": 3.759282188520607,
+      "cv": 18.717847198552402,
+      "fourthMomentEquivalent": 20.952907459617066,
+      "leaveOneOutMaxDeviation": 7.7532893747272125,
+      "seedValues": [
+        {
+          "seed": "S01",
+          "del": 21.627905141197164
+        },
+        {
+          "seed": "S02",
+          "del": 17.222375824154135
+        },
+        {
+          "seed": "S03",
+          "del": 18.704478862684162
+        },
+        {
+          "seed": "S04",
+          "del": 21.433642895871692
+        },
+        {
+          "seed": "S05",
+          "del": 15.491882124246828
+        },
+        {
+          "seed": "S06",
+          "del": 26.02338681804091
+        }
+      ]
+    },
+    {
+      "key": "U09p343881_NTM_TwrBsMxt",
+      "mean": 1.8931305558559852,
+      "sd": 0.21601393588853166,
+      "cv": 11.410408818363836,
+      "fourthMomentEquivalent": 1.9224670431040367,
+      "leaveOneOutMaxDeviation": 3.5323536260272514,
+      "seedValues": [
+        {
+          "seed": "S01",
+          "del": 2.014926262429941
+        },
+        {
+          "seed": "S02",
+          "del": 1.8519081134063438
+        },
+        {
+          "seed": "S03",
+          "del": 1.5328452458189739
+        },
+        {
+          "seed": "S04",
+          "del": 2.1854068080277482
+        },
+        {
+          "seed": "S05",
+          "del": 1.8597673085721464
+        },
+        {
+          "seed": "S06",
+          "del": 1.9139295968807581
+        }
+      ]
+    },
+    {
+      "key": "U09p343881_NTM_TwrBsMyt",
+      "mean": 12.162721097854046,
+      "sd": 1.6212121544293403,
+      "cv": 13.329354026833535,
+      "fourthMomentEquivalent": 12.42436721146392,
+      "leaveOneOutMaxDeviation": 3.7757890268343863,
+      "seedValues": [
+        {
+          "seed": "S01",
+          "del": 14.21485462002862
+        },
+        {
+          "seed": "S02",
+          "del": 10.723518598436467
+        },
+        {
+          "seed": "S03",
+          "del": 12.20608112854534
+        },
+        {
+          "seed": "S04",
+          "del": 13.658940741905766
+        },
+        {
+          "seed": "S05",
+          "del": 10.013646110429653
+        },
+        {
+          "seed": "S06",
+          "del": 12.159285387778427
+        }
+      ]
+    },
+    {
+      "key": "U11p4_ETM_TwrBsMxt",
+      "mean": 3.8838195288575363,
+      "sd": 0.2854402848412728,
+      "cv": 7.349473442841405,
+      "fourthMomentEquivalent": 3.908236458228352,
+      "leaveOneOutMaxDeviation": 2.276709872308813,
+      "seedValues": [
+        {
+          "seed": "S01",
+          "del": 3.9582751989240217
+        },
+        {
+          "seed": "S02",
+          "del": 3.836230230660081
+        },
+        {
+          "seed": "S03",
+          "del": 3.332868313990062
+        },
+        {
+          "seed": "S04",
+          "del": 4.096488305303119
+        },
+        {
+          "seed": "S05",
+          "del": 4.005563168639272
+        },
+        {
+          "seed": "S06",
+          "del": 4.0734919556286595
+        }
+      ]
+    },
+    {
+      "key": "U11p4_ETM_TwrBsMyt",
+      "mean": 23.346437280714373,
+      "sd": 2.3831697302497856,
+      "cv": 10.2078518516332,
+      "fourthMomentEquivalent": 23.64175521724342,
+      "leaveOneOutMaxDeviation": 3.4321315818021447,
+      "seedValues": [
+        {
+          "seed": "S01",
+          "del": 19.529929549540455
+        },
+        {
+          "seed": "S02",
+          "del": 22.545704690366588
+        },
+        {
+          "seed": "S03",
+          "del": 23.005397834265203
+        },
+        {
+          "seed": "S04",
+          "del": 26.802478501532033
+        },
+        {
+          "seed": "S05",
+          "del": 24.126683193619535
+        },
+        {
+          "seed": "S06",
+          "del": 24.068429914962422
+        }
+      ]
+    },
+    {
+      "key": "U11p4_NTM_TwrBsMxt",
+      "mean": 2.4890567049985166,
+      "sd": 0.21190162677337698,
+      "cv": 8.51333062633072,
+      "fourthMomentEquivalent": 2.5099224402355333,
+      "leaveOneOutMaxDeviation": 2.5278976941825126,
+      "seedValues": [
+        {
+          "seed": "S01",
+          "del": 2.570565567285969
+        },
+        {
+          "seed": "S02",
+          "del": 2.576437143100544
+        },
+        {
+          "seed": "S03",
+          "del": 2.0836101012331545
+        },
+        {
+          "seed": "S04",
+          "del": 2.7023848527126955
+        },
+        {
+          "seed": "S05",
+          "del": 2.4948912480840715
+        },
+        {
+          "seed": "S06",
+          "del": 2.5064513175746663
+        }
+      ]
+    },
+    {
+      "key": "U11p4_NTM_TwrBsMyt",
+      "mean": 15.75594386090335,
+      "sd": 1.8750559208700803,
+      "cv": 11.90062580460715,
+      "fourthMomentEquivalent": 16.034661149038595,
+      "leaveOneOutMaxDeviation": 3.3717842349901717,
+      "seedValues": [
+        {
+          "seed": "S01",
+          "del": 13.449593653864929
+        },
+        {
+          "seed": "S02",
+          "del": 14.951700300481535
+        },
+        {
+          "seed": "S03",
+          "del": 14.678679764398131
+        },
+        {
+          "seed": "S04",
+          "del": 18.1483694360669
+        },
+        {
+          "seed": "S05",
+          "del": 15.405235411704123
+        },
+        {
+          "seed": "S06",
+          "del": 17.902084598904477
+        }
+      ]
+    },
+    {
+      "key": "U19p202140_ETM_TwrBsMxt",
+      "mean": 8.512877051371015,
+      "sd": 1.110259823157081,
+      "cv": 13.04212214574709,
+      "fourthMomentEquivalent": 8.675499332509975,
+      "leaveOneOutMaxDeviation": 3.2609455465436143,
+      "seedValues": [
+        {
+          "seed": "S01",
+          "del": 9.452719931811009
+        },
+        {
+          "seed": "S02",
+          "del": 9.468855047640668
+        },
+        {
+          "seed": "S03",
+          "del": 6.500467943798728
+        },
+        {
+          "seed": "S04",
+          "del": 8.848487007732897
+        },
+        {
+          "seed": "S05",
+          "del": 8.103552839895034
+        },
+        {
+          "seed": "S06",
+          "del": 8.703179537347767
+        }
+      ]
+    },
+    {
+      "key": "U19p202140_ETM_TwrBsMyt",
+      "mean": 22.61861544561819,
+      "sd": 1.2149103187839583,
+      "cv": 5.371285089067279,
+      "fourthMomentEquivalent": 22.699650172874726,
+      "leaveOneOutMaxDeviation": 1.630743263024248,
+      "seedValues": [
+        {
+          "seed": "S01",
+          "del": 22.517050437558943
+        },
+        {
+          "seed": "S02",
+          "del": 22.308608089960014
+        },
+        {
+          "seed": "S03",
+          "del": 20.78293312261225
+        },
+        {
+          "seed": "S04",
+          "del": 24.323114873025418
+        },
+        {
+          "seed": "S05",
+          "del": 22.237583741641032
+        },
+        {
+          "seed": "S06",
+          "del": 23.54240240891149
+        }
+      ]
+    },
+    {
+      "key": "U19p202140_NTM_TwrBsMxt",
+      "mean": 6.446060342844601,
+      "sd": 0.9253835771777068,
+      "cv": 14.35580072105471,
+      "fourthMomentEquivalent": 6.596210774993784,
+      "leaveOneOutMaxDeviation": 3.3816382101332643,
+      "seedValues": [
+        {
+          "seed": "S01",
+          "del": 6.697713897689617
+        },
+        {
+          "seed": "S02",
+          "del": 7.161854780789787
+        },
+        {
+          "seed": "S03",
+          "del": 4.834630973739653
+        },
+        {
+          "seed": "S04",
+          "del": 7.418514830080838
+        },
+        {
+          "seed": "S05",
+          "del": 6.047662516213149
+        },
+        {
+          "seed": "S06",
+          "del": 6.515985058554563
+        }
+      ]
+    },
+    {
+      "key": "U19p202140_NTM_TwrBsMyt",
+      "mean": 17.06999570537103,
+      "sd": 1.0974248511703455,
+      "cv": 6.428969696958058,
+      "fourthMomentEquivalent": 17.15744905546668,
+      "leaveOneOutMaxDeviation": 2.121272884084646,
+      "seedValues": [
+        {
+          "seed": "S01",
+          "del": 16.76414591186944
+        },
+        {
+          "seed": "S02",
+          "del": 17.029173983349125
+        },
+        {
+          "seed": "S03",
+          "del": 15.377264291508167
+        },
+        {
+          "seed": "S04",
+          "del": 18.699510797007378
+        },
+        {
+          "seed": "S05",
+          "del": 16.873795686524808
+        },
+        {
+          "seed": "S06",
+          "del": 17.676083561967282
+        }
+      ]
+    }
+  ],
+  "method": "DEL source kN m converted to MN m. Sample SD n-1. Group equivalent moment is fourth root of equal-weight fourth moment of individual DELs. Leave-one-out max relative difference compares each five-seed group equivalent with full six-seed value. Not material damage or proof of convergence.",
+  "remaining": [
+    "R57 actual production steel material cards and applicable fatigue curve grades require separate exact input audit",
+    "Full design-prestress nonlinear response and fixed point stress histories not present in audited full-solution receipt",
+    "Full annual operating bin coverage and material life not yet verified",
+    "Page-level visual review pending"
+  ]
+}
