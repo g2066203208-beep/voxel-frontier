@@ -2043,9 +2043,9 @@
         {
           "id": "v11-mesh",
           "kind": "figure",
-          "text": "图2-4　低预压整塔承重塔身及第17节混凝土塔段有限元网格",
-          "figure_asset": "./thesis-figures/图2-1 低预压整塔承重塔身及第17节混凝土塔段有限元网格.png",
-          "figure_caption_match": "图2-2　低预压整塔承重塔身及第17节混凝土塔段有限元网格"
+          "text": "图2-4　R57混合塔架有限元模型及局部网格",
+          "figure_asset": "./r57-model-plates/R57_model_plate.svg",
+          "figure_caption_match": "图2-4　R57混合塔架有限元模型及局部网格"
         },
         {
           "kind": "text",
@@ -2053,7 +2053,7 @@
           "has_media": false,
           "has_math": false,
           "id": "v32b-native-mesh",
-          "text": "R57钢—混转换法兰采用6912个C3D8I单元。初始构形下55 296个积分点的Jacobian均为正，最小缩放Jacobian为0.997975。"
+          "text": "图2-4展示R57整机装配、塔架分段、钢—混转换区、第31节配筋、法兰俯视及顶部截面。图件依据实际有限元节点和单元连接关系投影，局部视图采用独立比例；叶片及钢筋分别以B31和T3D2单元中心线表示。R57钢—混转换法兰采用6912个C3D8I单元。初始构形下55 296个积分点的Jacobian均为正，最小缩放Jacobian为0.997975。"
         },
         {
           "id": "b0208",
@@ -9175,7 +9175,7 @@
     }
   ],
   "online_revision": {
-    "version": "V33.2",
+    "version": "V33.3",
     "title_revision": {
       "date": "2026-12-07",
       "previous_title": "风震作用下钢—混凝土混合式风力机塔筒水平接缝张开特性研究",
@@ -9726,6 +9726,31 @@
           "after": "（4）36组OpenFAST算例各取100～700 s有效段，塔底双向弯矩共获得48 070条循环记录及72个等效弯矩，最大等效弯矩为26.802 MN·m。三个正常湍流风速箱合计折合340.92 h/年；建立了由固定材料点应力至累积损伤的分材料评价方法，尚未获得各构件年损伤及疲劳寿命。"
         }
       ]
+    },
+    "figure_2_4_revision": {
+      "date": "2026-12-07",
+      "base_blob": "1fe6c09078bd219b5f09992e45e1bf5a178e4d4e",
+      "source_asset": "public/thesis-studio/r57-model-plates/R57_model_plate.svg",
+      "source_asset_sha": "b54961860d5ae9cf1797d9a0e6df46ae12ba4e56",
+      "source_inp": "public/thesis-studio/inp-archive/R57_NATIVE_REPAIR/R57_NTM_PILOT.inp",
+      "source_inp_blob": "8cf61e0cd09713ff59df6345291a39e7dd116555",
+      "old_block": {
+        "id": "v11-mesh",
+        "kind": "figure",
+        "text": "图2-4　低预压整塔承重塔身及第17节混凝土塔段有限元网格",
+        "figure_asset": "./thesis-figures/图2-1 低预压整塔承重塔身及第17节混凝土塔段有限元网格.png",
+        "figure_caption_match": "图2-2　低预压整塔承重塔身及第17节混凝土塔段有限元网格"
+      },
+      "new_block": {
+        "id": "v11-mesh",
+        "kind": "figure",
+        "text": "图2-4　R57混合塔架有限元模型及局部网格",
+        "figure_asset": "./r57-model-plates/R57_model_plate.svg",
+        "figure_caption_match": "图2-4　R57混合塔架有限元模型及局部网格"
+      },
+      "old_mesh_text": "R57钢—混转换法兰采用6912个C3D8I单元。初始构形下55 296个积分点的Jacobian均为正，最小缩放Jacobian为0.997975。",
+      "selection": "核对2026-10-09阶段汇报第5页原始整机与配筋图；旧模型不作为R57网格证据，改用已归档R57实际节点单元矢量图，旧图仅从正文移除，历史资产保留。",
+      "validation": "SVG完整性、数据审计、正文引用已核对；在线实际渲染和A4分页未验收。"
     }
   }
 }
