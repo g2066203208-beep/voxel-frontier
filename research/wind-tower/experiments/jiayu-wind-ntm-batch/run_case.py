@@ -4,7 +4,7 @@ from pathlib import Path
 import numpy as np
 
 P=argparse.ArgumentParser()
-P.add_argument('--speed',type=float,required=True,choices=[4.5,5.5,6.5,7.5,8.5])
+P.add_argument('--speed',type=float,required=True,choices=[4,5,6,7,8,9])
 P.add_argument('--seed-index',type=int,required=True,choices=range(1,7))
 a=P.parse_args()
 root=Path.cwd()

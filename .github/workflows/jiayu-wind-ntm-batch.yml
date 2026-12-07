@@ -14,9 +14,9 @@ jobs:
   wind:
     strategy:
       fail-fast: false
-      max-parallel: 5
+      max-parallel: 1
       matrix:
-        speed: [4.5, 5.5, 6.5, 7.5, 8.5]
+        speed: [4]
     runs-on: windows-latest
     timeout-minutes: 350
     defaults:
@@ -92,18 +92,18 @@ jobs:
           from pathlib import Path
           import csv
           files=sorted(Path('results').rglob('metrics.csv'))
-          if len(files)!=30: raise ValueError(f'Expected 30 verified metric files, got {len(files)}')
+          if len(files)!=6: raise ValueError(f'Expected 6 verified metric files, got {len(files)}')
           rows=[]
           for f in files:
               with f.open() as s:
                   reader=csv.DictReader(s); fields=reader.fieldnames; rows.extend(reader)
-          if len({(r['reference_hub_speed_mps'],r['seed_index']) for r in rows})!=30: raise ValueError('Duplicate or missing cases')
+          if len({(r['reference_hub_speed_mps'],r['seed_index']) for r in rows})!=6: raise ValueError('Duplicate or missing cases')
           with open('jiayu-ntm-summary.csv','w',newline='') as f:
               w=csv.DictWriter(f,fieldnames=fields); w.writeheader(); w.writerows(rows)
-          print('Verified all 30 wind-only cases')
+          print('Verified all six 4 m/s wind-only cases')
           PY
       - uses: actions/upload-artifact@v4
         with:
-          name: jiayu-ntm-verified-summary
+          name: jiayu-ntm-4-verified-summary
           path: jiayu-ntm-summary.csv
           retention-days: 30
