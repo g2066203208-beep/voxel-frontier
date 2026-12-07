@@ -52,6 +52,36 @@ def read_outb(p):
     f.close()
     return t0+dt*np.arange(nt),cols,units,vals,scales,offsets
 
+def fix_model_paths(fst):
+    """Point the legacy ../Rotor references at Rotor in the extracted archive."""
+    def check(owner,key):
+        m=re.search(r'(?m)^\s*"([^"\r\n]+)"[ \t]+'+re.escape(key)+r'(?=[ \t]|$)',owner.read_text(encoding='utf-8-sig'))
+        if not m: raise ValueError(f'{owner.name}: no path for {key}')
+        value=m[1].replace(chr(92),'/')
+        target=(owner.parent/value).resolve()
+        if not target.is_relative_to(case.resolve()) or not target.is_file():
+            raise FileNotFoundError(f'{owner.name}: {key} => {target}')
+        return target
+    patch(fst,'AeroFile','"Rotor/DTU_10MW_RWT_AeroDyn15.dat"')
+    ed=check(fst,'EDFile')
+    for i in range(1,4):
+        key=f'BldFile({i})'
+        patch(ed,key,'"Rotor/DTU_10MW_ElastoDyn_Blades.dat"')
+        check(ed,key)
+    check(ed,'TwrFile')
+    aero=check(fst,'AeroFile')
+    for i in range(1,4): check(aero,f'ADBlFile({i})')
+    for value in re.findall(r'(?m)^\s*"(Airfoils/[^"]+)"',aero.read_text(encoding='utf-8-sig')):
+        target=aero.parent/value
+        # The original cylinder input differs only in letter case (Windows runner).
+        if not target.is_file() and not any(x.is_file() and x.name.casefold()==target.name.casefold() for x in target.parent.glob('*')):
+            raise FileNotFoundError(value)
+    check(fst,'InflowFile')
+    servo=check(fst,'ServoFile')
+    check(servo,'DLL_FileName')
+    check(servo,'DLL_InFile')
+    return ed
+
 def main():
     with zipfile.ZipFile(pub/'blade-aero/original-inputs.zip') as z:
         for member in z.namelist():
@@ -72,10 +102,11 @@ def main():
     for k,v in {'TMax':700,'TStart':100,'DT_Out':0.05,'OutFileFmt':2}.items(): patch(fst,k,v)
     for k,v in {'WindType':3,'FileName_BTS':'"new_wind.bts"'}.items(): patch(ifw,k,v)
     patch(srv,'DLL_FileName','"libdiscon.dll"')
+    ed=fix_model_paths(fst)
     receipt={'state':'STARTED','wind_type':'NTM','reference_hub_speed_mps':a.speed,'seed_index':a.seed_index,'seed':seed,'retained_seconds':[100,700],'windfield_seconds':800,'openfast_seconds':700,'controller':'ROSCO v2.6.0 replacement; historical DLL byte match not asserted','reference_input_zip_sha256':digest(pub/'blade-aero/original-inputs.zip'),'wind_input_sha256':digest(wind_in),'openfast_sha256':digest(exe),'turbsim_sha256':digest(turb),'controller_sha256':digest(dll)}
     def save():
         (out/'receipt.json').write_text(json.dumps(receipt,indent=2)+'\n',encoding='utf8')
-    for p in (wind_in,fst,ifw,srv): shutil.copyfile(p,out/p.name)
+    for p in (wind_in,fst,ifw,srv,ed): shutil.copyfile(p,out/p.name)
     save()
     run(turb,wind_in.name,out/'turbsim.log','TurbSim terminated normally')
     bts=case/'new_wind.bts'
