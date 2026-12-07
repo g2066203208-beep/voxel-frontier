@@ -43,6 +43,11 @@ jobs:
           '@ | Set-Content -Encoding ascii "$p/START.cmd"
           $ps = Get-Content "$p/bootstrap.ps1" -Raw
           $ps = $ps.Replace('$ProgressPreference=''Continue''', '$ProgressPreference=''Continue''' + [Environment]::NewLine + 'Start-Transcript -Path (Join-Path $PSScriptRoot ''startup.log'') -Append')
+          # Windows PowerShell 5.1 uses .NET Framework, which lacks the overwrite overload.
+          $pattern = '(?im)^([ \t]*)\[System\.IO\.Compression\.ZipFile\]::ExtractToDirectory\(([^,\r\n]+),\s*([^,\r\n]+),\s*\$true\s*\)'
+          $matches = [regex]::Matches($ps, $pattern)
+          if ($matches.Count -eq 0) { throw 'Expected incompatible ExtractToDirectory call not found; inspect bootstrap.ps1' }
+          $ps = [regex]::Replace($ps, $pattern, '$1Expand-Archive -LiteralPath ($2) -DestinationPath ($3) -Force')
           Set-Content -Encoding ascii "$p/bootstrap.ps1" $ps
           Compress-Archive -Path $p -DestinationPath "$env:RUNNER_TEMP/R57_WIND_LOCAL_TESTED.zip"
           "R57_ROOT=$p" | Out-File -FilePath $env:GITHUB_ENV -Append
