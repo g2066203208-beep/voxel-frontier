@@ -2682,6 +2682,28 @@
           "word_body_index": 644
         },
         {
+          "id": "wind36-v9-coverage",
+          "kind": "text",
+          "style": "Normal",
+          "text": "基于161.368806 m轮毂高度的ERA5外推序列，4～9 m/s风速区间占全部小时的51.83%，占4～25 m/s区间内小时数的89.24%。图3-8a将这一区间与已有三档代表风速并列。为增加常见运行风速的覆盖，另布置4.5、5.5、6.5、7.5和8.5 m/s五档正常湍流工况，每档6个随机种子。下文整机统计仍以已归档的36组为样本，未计入增补工况。",
+          "has_media": false,
+          "has_math": false,
+          "word_body_index": 644,
+          "online_only": true
+        },
+        {
+          "id": "wind36-v9-freq",
+          "kind": "figure",
+          "style": "图题",
+          "text": "图3-8a　嘉鱼轮毂高度风速频率与OpenFAST计算工况布置",
+          "has_media": false,
+          "has_math": false,
+          "word_body_index": 644,
+          "figure_asset": "./wind-figures/wind36-review/era5-coverage.svg",
+          "figure_caption_match": "图3-8a　嘉鱼轮毂高度风速频率与OpenFAST计算工况布置",
+          "online_only": true
+        },
+        {
           "id": "v7-0352-00",
           "kind": "h3",
           "style": "论文一级标题",
@@ -2961,6 +2983,40 @@
             ]
           ],
           "word_body_index": 637
+        },
+        {
+          "id": "wind36-v9-input",
+          "kind": "text",
+          "style": "Normal",
+          "text": "除上述独立输入校核外，另对历史36组TurbSim归档轮毂时程按0.025 s原步长提取100～700 s内可用样本。以11.4 m/s为例，NTM和ETM分别对6个种子等权平均，所得纵向风速均值分别为11.424和11.437 m/s，样本标准差分别为2.270和3.523 m/s。图3-12a采用同一种子编号S01展示两种湍流条件下三分量时程；图3-12b给出六种子纵向功率谱的均值和范围，并以按样本方差归一的Kaimal谱比较谱形。该比较不代替对湍流强度和空间相干性的核查。",
+          "has_media": false,
+          "has_math": false,
+          "word_body_index": 637,
+          "online_only": true
+        },
+        {
+          "id": "wind36-v9-uvw",
+          "kind": "figure",
+          "style": "图题",
+          "text": "图3-12a　额定风速下历史NTM与ETM轮毂三分量风速时程",
+          "has_media": false,
+          "has_math": false,
+          "word_body_index": 637,
+          "figure_asset": "./wind-figures/wind36-review/a/02-wind-time.webp",
+          "figure_caption_match": "图3-12a　额定风速下历史NTM与ETM轮毂三分量风速时程",
+          "online_only": true
+        },
+        {
+          "id": "wind36-v9-kaimal",
+          "kind": "figure",
+          "style": "图题",
+          "text": "图3-12b　额定风速下历史轮毂纵向风速谱与Kaimal参考谱",
+          "has_media": false,
+          "has_math": false,
+          "word_body_index": 637,
+          "figure_asset": "./wind-figures/wind36-review/a/03-kaimal.webp",
+          "figure_caption_match": "图3-12b　额定风速下历史轮毂纵向风速谱与Kaimal参考谱",
+          "online_only": true
         },
         {
           "id": "b0358",
@@ -4056,7 +4112,7 @@
           "id": "b0507",
           "kind": "text",
           "style": "Normal",
-          "text": "36个分区阻尼工况均计算至700 s。",
+          "text": "历史36组OpenFAST整机算例均计算至700 s。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 650
@@ -4183,6 +4239,46 @@
           "figure_caption_match": "图3-20　三组参考风速下NTM与ETM整机峰值响应比较"
         },
         {
+          "id": "wind36-v9-sync-text",
+          "kind": "text",
+          "style": "Normal",
+          "text": "为区分代表时程与极值控制工况，图3-20a在11.4 m/s下选取NTM和ETM各自的S01，统一给出100～700 s的轮毂纵向风速、轴向风轮推力、塔顶前后向位移和塔底前后向弯矩。该对照用于显示扰动与响应在同一时间轴上的变化，不以响应极值选取种子。",
+          "has_media": false,
+          "has_math": false,
+          "online_only": true
+        },
+        {
+          "id": "wind36-v9-sync",
+          "kind": "figure",
+          "style": "图题",
+          "text": "图3-20a　额定风速下轮毂风速、风轮推力及塔筒响应时程",
+          "has_media": false,
+          "has_math": false,
+          "figure_asset": "./wind-figures/wind36-review/a/05-response.webp",
+          "figure_caption_match": "图3-20a　额定风速下轮毂风速、风轮推力及塔筒响应时程",
+          "online_only": true
+        },
+        {
+          "id": "wind36-v9-stat-text",
+          "kind": "text",
+          "style": "Normal",
+          "text": "图3-20b以每个种子的分量绝对峰值作为散点，同时标出组内均值和极值范围。36个原始输出中，塔顶前后向位移（YawBrTDxp）和塔底前后向弯矩（TwrBsMyt）的最大绝对值分别为2.184 m和343.70 MN·m，均对应U09p343881_ETM_S06，峰值时刻分别为652.70 s和652.50 s。这里的单向分量与表3-14和表3-15的双向合量口径不同，不能将其数值混用。",
+          "has_media": false,
+          "has_math": false,
+          "online_only": true
+        },
+        {
+          "id": "wind36-v9-stat",
+          "kind": "figure",
+          "style": "图题",
+          "text": "图3-20b　36组历史工况的响应分量绝对峰值与种子离散性",
+          "has_media": false,
+          "has_math": false,
+          "figure_asset": "./wind-figures/wind36-review/a/06-stat.webp",
+          "figure_caption_match": "图3-20b　36组历史工况的响应分量绝对峰值与种子离散性",
+          "online_only": true
+        },
+        {
           "id": "b0525",
           "kind": "text",
           "style": "Normal",
@@ -4257,6 +4353,28 @@
           "has_media": false,
           "has_math": false,
           "word_body_index": 671
+        },
+        {
+          "id": "wind36-v9-psd-text",
+          "kind": "text",
+          "style": "Normal",
+          "text": "图3-20c按参考风速及湍流类型比较塔底前后向弯矩功率谱。以0.05 s步长的600 s有效时程为输入，采用4096点Hann窗、50%重叠和分段去均值的Welch法，绘制同组6个种子的谱均值与范围。图中结构模型的一阶频率仅用于对照，不能将谱峰直接归为该OpenFAST模型的模态频率。",
+          "has_media": false,
+          "has_math": false,
+          "word_body_index": 671,
+          "online_only": true
+        },
+        {
+          "id": "wind36-v9-psd",
+          "kind": "figure",
+          "style": "图题",
+          "text": "图3-20c　不同风况下塔底前后向弯矩功率谱",
+          "has_media": false,
+          "has_math": false,
+          "word_body_index": 671,
+          "figure_asset": "./wind-figures/wind36-review/a/07-load-psd.webp",
+          "figure_caption_match": "图3-20c　不同风况下塔底前后向弯矩功率谱",
+          "online_only": true
         },
         {
           "id": "b0529",
