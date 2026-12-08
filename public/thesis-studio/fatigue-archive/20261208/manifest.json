@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-08",
+  "version": "V1",
+  "flange": {
+    "source": "法兰三工况疲劳合集.pdf",
+    "pages": 37,
+    "bytes": 11741420,
+    "sha256": "cf0a27940aa21bcaf71f4640689455892fa952a064cfdb6c93437ccd071b2ef4",
+    "parts": 10,
+    "part_bytes": 1200000,
+    "drive": "https://drive.google.com/file/d/1qAj2-J1UKlNSGKgnYhXZsx_IFTwjpxb6/view",
+    "audit": "12/12 wind and combined embedded images have identical SHA-256; provenance verification pending"
+  },
+  "steel": {
+    "pages": 13,
+    "bytes": 911211,
+    "sha256": "3dc190893ff79f1620c174df9cacdd5ce525a36c42a86bdeda7a7a57d44f0991"
+  },
+  "dynamic": {
+    "pages": 11,
+    "bytes": 1217612,
+    "sha256": "f5121ab681ad4e62ac89416d4a53f42fa8f1a60be8077a7d0e915786b4e635e1"
+  }
+}
