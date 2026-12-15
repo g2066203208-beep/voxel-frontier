@@ -2696,6 +2696,14 @@
           "has_media": false
         },
         {
+          "id": "a18-modal-mass",
+          "kind": "text",
+          "text": "进一步采用既有35单元连续梁简化模型（70单元加密对照）的水平弯曲有效质量分析。该模型采用158 m OpenFAST塔架截面、塔顶集中平动质量及固定底部，不包含预应力、接触和RNA转动惯量。第一至第四阶同一方向弯曲模态累计有效质量比例分别为53.03%、75.25%、84.28%、88.54%，达到85%、90%、95%及97%的最少阶数分别为4、5、9、12阶。该结果说明只比较前四阶频率与动力分析截断阶数选择是两个不同的问题。简化模型前四阶属于单方向弯曲序列，不能与详细空间模型前四阶按编号直接匹配。",
+          "style": "Normal",
+          "has_math": false,
+          "has_media": false
+        },
+        {
           "id": "v32-head-2-5-4",
           "kind": "h3",
           "style": "论文二级标题",
@@ -6279,6 +6287,14 @@
           "has_math": false
         },
         {
+          "id": "a18-long-period",
+          "kind": "text",
+          "text": "详细整塔前两阶周期为6.492 s及6.470 s，分别超过6 s约8.20%及7.83%。建筑抗震设计标准GB/T 50011的第5.1.4节对超出常规6 s周期的地震影响系数提出专项研究要求。该规定作为长周期输入研究的参考边界，不能直接认定适用于风力机塔架；所采用的0.1～10 s参数化谱尚需专门的场地危险性与长周期依据，不得由6 s以内谱形简单外推即宣称符合规范。",
+          "style": "Normal",
+          "has_math": false,
+          "has_media": false
+        },
+        {
           "id": "adv31-ch3-comb",
           "kind": "h2",
           "style": "论文一级标题",
@@ -6361,6 +6377,14 @@
           "text": "荷载强度扩展采用既有风时程和地震动作为基准。DTU参考机组的切入、额定、切出风速分别为4、11.4、25 m/s[10]。现有36组整机风况仅覆盖9.344、11.4及19.202 m/s；GB/T 18451.1—2022及IEC 61400-1设计体系区分发电与停机状态，极端湍流不等同于极端风速模型[23,64]。本文按风况和结构响应指标确定扩展情景，不将运行风统计外推为停机极端风荷载。",
           "has_media": false,
           "has_math": false
+        },
+        {
+          "id": "a18-iec-base",
+          "kind": "text",
+          "text": "IEC 61400-1:2019基础版第11.6节的地震条件评价采用475 a重现期地震动，并要求比较额定风速发电平均荷载、额定风速紧急停机荷载以及无风和切出风速下空转或停机荷载，再确定与地震作用组合的运行荷载。该条文规定的组合评价与本文随机风时程的确定性同时作用不完全相同；2025修订版对应条款尚未完整核实，本文不据此宣称已完成规范设计组合。",
+          "style": "Normal",
+          "has_math": false,
+          "has_media": false
         },
         {
           "id": "s2-wind-stat-intro",
@@ -6743,6 +6767,92 @@
           "id": "s3-prob-limit",
           "kind": "text",
           "text": "小时风速4～9 m/s的样本占比为51.83%，显著高于12～20 m/s的0.64%；这为正常背景风的工况取样提供统计依据。20 m/s及以上在该样本内没有出现，不能由此推定极端风发生概率为零，也不能取消设计极端风研究。上述概率仅为条件概率模型示例，不构成实际工程的联合重现期。",
+          "style": "Normal",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "a18-mean-method",
+          "kind": "text",
+          "text": "为量化正常发电候选工况的平均荷载，利用36组整机历史输出的塔底双向弯矩时间均值，计算各随机实现的平均弯矩矢量模，再对同组6个实现作等权统计。该量与逐时合弯矩的均值及峰值不同。历史整机截面内力包含结构运动效应，只用于运行荷载量级比较，不作为施加于结构的外部风荷载。",
+          "style": "Normal",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "a18-mean-cap",
+          "kind": "caption",
+          "text": "表3-25　不同运行风况下塔底平均弯矩矢量模的统计",
+          "style": "Caption",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "a18-mean-table",
+          "kind": "table",
+          "rows": [
+            [
+              "参考风速/(m·s⁻¹)",
+              "湍流",
+              "六种子平均/(MN·m)",
+              "种子间标准差/(MN·m)",
+              "最小～最大/(MN·m)",
+              "峰值合弯矩均值/(MN·m)"
+            ],
+            [
+              "9.344",
+              "NTM",
+              "177.43",
+              "2.78",
+              "174.04～180.91",
+              "271.73"
+            ],
+            [
+              "9.344",
+              "ETM",
+              "167.19",
+              "7.46",
+              "159.72～178.08",
+              "310.51"
+            ],
+            [
+              "11.400",
+              "NTM",
+              "193.46",
+              "6.20",
+              "185.81～200.38",
+              "290.48"
+            ],
+            [
+              "11.400",
+              "ETM",
+              "174.31",
+              "8.71",
+              "164.62～183.98",
+              "322.56"
+            ],
+            [
+              "19.202",
+              "NTM",
+              "108.31",
+              "1.37",
+              "106.37～110.57",
+              "219.17"
+            ],
+            [
+              "19.202",
+              "ETM",
+              "104.97",
+              "2.04",
+              "102.42～108.36",
+              "254.73"
+            ]
+          ]
+        },
+        {
+          "id": "a18-mean-result",
+          "kind": "text",
+          "text": "额定风速正常湍流6个随机实现的平均弯矩矢量模均值为193.46 MN·m，种子间标准差为6.20 MN·m，变异系数3.20%；同组峰值合弯矩均值为290.48 MN·m。两种统计量代表不同荷载需求，不应互相替代。现有资料尚未覆盖额定紧急停机及切出风速停机运行荷载的对照，因此不能确定地震设计组合的控制机组状态。",
           "style": "Normal",
           "has_math": false,
           "has_media": false
@@ -9151,6 +9261,33 @@
       "new_figure": "4-11",
       "new_table": "3-24",
       "source_directory": "research/wind-tower/manuscript-history/2026-12-15-advisor-stage3-response/"
+    },
+    "advisor18_20261215": {
+      "sources": [
+        {
+          "path": "public/thesis-studio/wind-figures/historical-control/statistics.csv",
+          "ref": "0c20aa66b1ceec01852c052f82a6a1cff77139ae",
+          "blob": "acba3e31c175b750ea7b2067b183a2f64092e24f"
+        },
+        {
+          "path": "public/thesis-studio/primary-data/wind-36-envelopes.csv",
+          "ref": "0c20aa66b1ceec01852c052f82a6a1cff77139ae",
+          "blob": "c4bfb8a8d3f7d0d6ca652e3cd17fde539b0c8f59"
+        },
+        {
+          "path": "research/wind-tower/experiments/T079/real-records/S08_158M_BEAM_PROXY_MODAL_20261102.csv",
+          "ref": "63f963e252977295efd7630639e15c430846d6f7",
+          "blob": "55a00b58d0fe0db19dc982780be611c1bb462df5"
+        },
+        {
+          "path": "research/wind-tower/experiments/T079/real-records/S08_158M_BEAM_PROXY_RECEIPT_20261102.json",
+          "ref": "63f963e252977295efd7630639e15c430846d6f7",
+          "blob": "eec65677fe0bc79ac9285de03053eeeddfc880bc"
+        }
+      ],
+      "scope": "mean operating moment statistics; directional beam effective mass; design combination scope",
+      "new_table": "3-25",
+      "source_directory": "research/wind-tower/manuscript-history/2026-12-15-advisor-18-evidence/"
     }
   }
 }

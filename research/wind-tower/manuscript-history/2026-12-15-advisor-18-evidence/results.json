@@ -1,0 +1,522 @@
+{
+  "sources": [
+    {
+      "path": "public/thesis-studio/wind-figures/historical-control/statistics.csv",
+      "ref": "0c20aa66b1ceec01852c052f82a6a1cff77139ae",
+      "blob": "acba3e31c175b750ea7b2067b183a2f64092e24f"
+    },
+    {
+      "path": "public/thesis-studio/primary-data/wind-36-envelopes.csv",
+      "ref": "0c20aa66b1ceec01852c052f82a6a1cff77139ae",
+      "blob": "c4bfb8a8d3f7d0d6ca652e3cd17fde539b0c8f59"
+    },
+    {
+      "path": "research/wind-tower/experiments/T079/real-records/S08_158M_BEAM_PROXY_MODAL_20261102.csv",
+      "ref": "63f963e252977295efd7630639e15c430846d6f7",
+      "blob": "55a00b58d0fe0db19dc982780be611c1bb462df5"
+    },
+    {
+      "path": "research/wind-tower/experiments/T079/real-records/S08_158M_BEAM_PROXY_RECEIPT_20261102.json",
+      "ref": "63f963e252977295efd7630639e15c430846d6f7",
+      "blob": "eec65677fe0bc79ac9285de03053eeeddfc880bc"
+    }
+  ],
+  "cases": [
+    {
+      "case": "U09p343881_ETM_S01",
+      "meanMx_kNm": 9911.824153729063,
+      "meanMy_kNm": 160732.85620246694,
+      "normMeanMoment_MNm": 161.0381796999002,
+      "peakResultant_MNm": 331.4443577732196,
+      "meanThrust_kN": 1174.3980656417793
+    },
+    {
+      "case": "U09p343881_ETM_S02",
+      "meanMx_kNm": 10161.563944215097,
+      "meanMy_kNm": 177787.62749789067,
+      "normMeanMoment_MNm": 178.07778601813618,
+      "peakResultant_MNm": 286.24713064543334,
+      "meanThrust_kN": 1276.321048882447
+    },
+    {
+      "case": "U09p343881_ETM_S03",
+      "meanMx_kNm": 9150.823362570578,
+      "meanMy_kNm": 162849.5438457829,
+      "normMeanMoment_MNm": 163.1064422363278,
+      "peakResultant_MNm": 297.6181840160532,
+      "meanThrust_kN": 1188.5216339558574
+    },
+    {
+      "case": "U09p343881_ETM_S04",
+      "meanMx_kNm": 9083.806472914475,
+      "meanMy_kNm": 159463.6634311271,
+      "normMeanMoment_MNm": 159.72218222561682,
+      "peakResultant_MNm": 313.9108323711925,
+      "meanThrust_kN": 1171.5304311293232
+    },
+    {
+      "case": "U09p343881_ETM_S05",
+      "meanMx_kNm": 9948.86727581064,
+      "meanMy_kNm": 173943.7842151644,
+      "normMeanMoment_MNm": 174.22806899912362,
+      "peakResultant_MNm": 289.81111584017384,
+      "meanThrust_kN": 1253.1414302962237
+    },
+    {
+      "case": "U09p343881_ETM_S06",
+      "meanMx_kNm": 9678.617254670942,
+      "meanMy_kNm": 166685.6552171134,
+      "normMeanMoment_MNm": 166.96641364993386,
+      "peakResultant_MNm": 344.01274639407484,
+      "meanThrust_kN": 1212.2483068543795
+    },
+    {
+      "case": "U09p343881_NTM_S01",
+      "meanMx_kNm": 9796.052494612399,
+      "meanMy_kNm": 178620.6366887457,
+      "normMeanMoment_MNm": 178.88905638850602,
+      "peakResultant_MNm": 288.4948473174189,
+      "meanThrust_kN": 1281.7232586697112
+    },
+    {
+      "case": "U09p343881_NTM_S02",
+      "meanMx_kNm": 9926.295349704087,
+      "meanMy_kNm": 180634.83345699374,
+      "normMeanMoment_MNm": 180.9073641326008,
+      "peakResultant_MNm": 270.97718693368864,
+      "meanThrust_kN": 1293.6526403147564
+    },
+    {
+      "case": "U09p343881_NTM_S03",
+      "meanMx_kNm": 9243.704783814619,
+      "meanMy_kNm": 173973.90742608145,
+      "normMeanMoment_MNm": 174.2193058855105,
+      "peakResultant_MNm": 265.9472041515682,
+      "meanThrust_kN": 1254.838199504122
+    },
+    {
+      "case": "U09p343881_NTM_S04",
+      "meanMx_kNm": 9186.451226175155,
+      "meanMy_kNm": 173801.0738347016,
+      "normMeanMoment_MNm": 174.0436846088541,
+      "peakResultant_MNm": 271.2016519154486,
+      "meanThrust_kN": 1255.678657102024
+    },
+    {
+      "case": "U09p343881_NTM_S05",
+      "meanMx_kNm": 9777.398345829402,
+      "meanMy_kNm": 178757.8542933899,
+      "normMeanMoment_MNm": 179.02504849877806,
+      "peakResultant_MNm": 256.54472973760954,
+      "meanThrust_kN": 1282.6504265616136
+    },
+    {
+      "case": "U09p343881_NTM_S06",
+      "meanMx_kNm": 9541.594432403299,
+      "meanMy_kNm": 177267.58824782967,
+      "normMeanMoment_MNm": 177.52419516086968,
+      "peakResultant_MNm": 277.2423159857085,
+      "meanThrust_kN": 1274.487661699452
+    },
+    {
+      "case": "U11p4_ETM_S01",
+      "meanMx_kNm": 11971.782330833083,
+      "meanMy_kNm": 164180.2535132241,
+      "normMeanMoment_MNm": 164.6161572138148,
+      "peakResultant_MNm": 318.99192183471274,
+      "meanThrust_kN": 1190.4231506488627
+    },
+    {
+      "case": "U11p4_ETM_S02",
+      "meanMx_kNm": 12476.87181418656,
+      "meanMy_kNm": 183555.4851436135,
+      "normMeanMoment_MNm": 183.97904352554656,
+      "peakResultant_MNm": 315.26900087482386,
+      "meanThrust_kN": 1306.4249956030098
+    },
+    {
+      "case": "U11p4_ETM_S03",
+      "meanMx_kNm": 11827.296288837602,
+      "meanMy_kNm": 171276.2403083466,
+      "normMeanMoment_MNm": 171.6841152572551,
+      "peakResultant_MNm": 328.3340237801089,
+      "meanThrust_kN": 1233.8555039124637
+    },
+    {
+      "case": "U11p4_ETM_S04",
+      "meanMx_kNm": 11042.118903750013,
+      "meanMy_kNm": 164566.10688202578,
+      "normMeanMoment_MNm": 164.93614499008663,
+      "peakResultant_MNm": 327.87472479418034,
+      "meanThrust_kN": 1197.1878233717466
+    },
+    {
+      "case": "U11p4_ETM_S05",
+      "meanMx_kNm": 12178.88373106908,
+      "meanMy_kNm": 183426.51779239645,
+      "normMeanMoment_MNm": 183.83039095421418,
+      "peakResultant_MNm": 320.6714758235874,
+      "meanThrust_kN": 1305.543392998384
+    },
+    {
+      "case": "U11p4_ETM_S06",
+      "meanMx_kNm": 11902.517227921508,
+      "meanMy_kNm": 176410.2488028218,
+      "normMeanMoment_MNm": 176.81132825425655,
+      "peakResultant_MNm": 324.24737485801694,
+      "meanThrust_kN": 1264.8290124487464
+    },
+    {
+      "case": "U11p4_NTM_S01",
+      "meanMx_kNm": 12151.31918225302,
+      "meanMy_kNm": 185408.94185874777,
+      "normMeanMoment_MNm": 185.8067013835871,
+      "peakResultant_MNm": 287.5479333343959,
+      "meanThrust_kN": 1317.7481367054058
+    },
+    {
+      "case": "U11p4_NTM_S02",
+      "meanMx_kNm": 12483.202876381454,
+      "meanMy_kNm": 199991.20912101585,
+      "normMeanMoment_MNm": 200.38042339444934,
+      "peakResultant_MNm": 285.59754311189306,
+      "meanThrust_kN": 1405.3336976944138
+    },
+    {
+      "case": "U11p4_NTM_S03",
+      "meanMx_kNm": 12080.010743999545,
+      "meanMy_kNm": 191054.8652834318,
+      "normMeanMoment_MNm": 191.43638162074998,
+      "peakResultant_MNm": 297.1552137309365,
+      "meanThrust_kN": 1352.0936030858297
+    },
+    {
+      "case": "U11p4_NTM_S04",
+      "meanMx_kNm": 11593.70514547421,
+      "meanMy_kNm": 187378.87982766682,
+      "normMeanMoment_MNm": 187.73720623379748,
+      "peakResultant_MNm": 292.5904536270411,
+      "meanThrust_kN": 1332.6261073895394
+    },
+    {
+      "case": "U11p4_NTM_S05",
+      "meanMx_kNm": 12341.334518400572,
+      "meanMy_kNm": 199835.283668739,
+      "normMeanMoment_MNm": 200.21600619496044,
+      "peakResultant_MNm": 282.1258640142639,
+      "meanThrust_kN": 1404.231116274283
+    },
+    {
+      "case": "U11p4_NTM_S06",
+      "meanMx_kNm": 12144.959700957292,
+      "meanMy_kNm": 194802.89595246845,
+      "normMeanMoment_MNm": 195.18111670345093,
+      "peakResultant_MNm": 297.8797343392972,
+      "meanThrust_kN": 1374.5937435701312
+    },
+    {
+      "case": "U19p202140_ETM_S01",
+      "meanMx_kNm": 17589.608219682374,
+      "meanMy_kNm": 104448.5376830168,
+      "normMeanMoment_MNm": 105.91926803675759,
+      "peakResultant_MNm": 281.58163617079316,
+      "meanThrust_kN": 815.0737978845601
+    },
+    {
+      "case": "U19p202140_ETM_S02",
+      "meanMx_kNm": 17488.268790269904,
+      "meanMy_kNm": 100914.15505863665,
+      "normMeanMoment_MNm": 102.4182905367947,
+      "peakResultant_MNm": 235.983636589737,
+      "meanThrust_kN": 794.2964745482329
+    },
+    {
+      "case": "U19p202140_ETM_S03",
+      "meanMx_kNm": 17653.691726845296,
+      "meanMy_kNm": 106914.5120999526,
+      "normMeanMoment_MNm": 108.36219695612209,
+      "peakResultant_MNm": 262.1480081339886,
+      "meanThrust_kN": 831.2940905838245
+    },
+    {
+      "case": "U19p202140_ETM_S04",
+      "meanMx_kNm": 16014.88886553415,
+      "meanMy_kNm": 102893.05212180069,
+      "normMeanMoment_MNm": 104.1319203717813,
+      "peakResultant_MNm": 259.14828582160726,
+      "meanThrust_kN": 810.7814109188624
+    },
+    {
+      "case": "U19p202140_ETM_S05",
+      "meanMx_kNm": 17631.657792687536,
+      "meanMy_kNm": 103603.22017943351,
+      "normMeanMoment_MNm": 105.09282843308871,
+      "peakResultant_MNm": 233.4537693359828,
+      "meanThrust_kN": 810.5614237613106
+    },
+    {
+      "case": "U19p202140_ETM_S06",
+      "meanMx_kNm": 17025.28555230641,
+      "meanMy_kNm": 102491.84793175221,
+      "normMeanMoment_MNm": 103.89629079328576,
+      "peakResultant_MNm": 256.080362001526,
+      "meanThrust_kN": 804.6660588228718
+    },
+    {
+      "case": "U19p202140_NTM_S01",
+      "meanMx_kNm": 17574.958467795375,
+      "meanMy_kNm": 107235.36255176748,
+      "normMeanMoment_MNm": 108.66601192071855,
+      "peakResultant_MNm": 219.9002979937506,
+      "meanThrust_kN": 832.0447676079115
+    },
+    {
+      "case": "U19p202140_NTM_S02",
+      "meanMx_kNm": 17452.107019719148,
+      "meanMy_kNm": 104929.12094384595,
+      "normMeanMoment_MNm": 106.37056200601734,
+      "peakResultant_MNm": 207.3301594568613,
+      "meanThrust_kN": 819.0537900914576
+    },
+    {
+      "case": "U19p202140_NTM_S03",
+      "meanMx_kNm": 17516.57084378519,
+      "meanMy_kNm": 109176.08939179937,
+      "normMeanMoment_MNm": 110.57236883151012,
+      "peakResultant_MNm": 221.54447242632367,
+      "meanThrust_kN": 844.939184487626
+    },
+    {
+      "case": "U19p202140_NTM_S04",
+      "meanMx_kNm": 16319.170804097837,
+      "meanMy_kNm": 106861.35213497754,
+      "normMeanMoment_MNm": 108.10024937921739,
+      "peakResultant_MNm": 230.88008357572184,
+      "meanThrust_kN": 833.9640757022175
+    },
+    {
+      "case": "U19p202140_NTM_S05",
+      "meanMx_kNm": 17546.732425363327,
+      "meanMy_kNm": 106964.01313209474,
+      "normMeanMoment_MNm": 108.39367105200483,
+      "peakResultant_MNm": 209.69251276108335,
+      "meanThrust_kN": 830.8734921823708
+    },
+    {
+      "case": "U19p202140_NTM_S06",
+      "meanMx_kNm": 17140.742721134215,
+      "meanMy_kNm": 106378.3447891165,
+      "normMeanMoment_MNm": 107.75043991141875,
+      "peakResultant_MNm": 225.6695222335443,
+      "meanThrust_kN": 828.0144641773278
+    }
+  ],
+  "groups": [
+    {
+      "u": 9.343881,
+      "type": "NTM",
+      "meanOfNormMeans_MNm": 177.43477577918648,
+      "sampleSD_MNm": 2.7766710670892323,
+      "cv": 0.01564896765527371,
+      "min": 174.0436846088541,
+      "max": 180.9073641326008,
+      "normOfGroupMean_MNm": 177.4347146434911,
+      "meanPeak_MNm": 271.7346560069071,
+      "meanThrust_kN": 1273.8384739752798
+    },
+    {
+      "u": 9.343881,
+      "type": "ETM",
+      "meanOfNormMeans_MNm": 167.1898454715064,
+      "sampleSD_MNm": 7.462130120162324,
+      "cv": 0.04463267550201827,
+      "min": 159.72218222561682,
+      "max": 178.07778601813618,
+      "normOfGroupMean_MNm": 167.18958998821864,
+      "meanPeak_MNm": 310.50739450669124,
+      "meanThrust_kN": 1212.6934861266684
+    },
+    {
+      "u": 11.4,
+      "type": "NTM",
+      "meanOfNormMeans_MNm": 193.45963925516585,
+      "sampleSD_MNm": 6.1954257503124825,
+      "cv": 0.032024383867174246,
+      "min": 185.8067013835871,
+      "max": 200.38042339444934,
+      "normOfGroupMean_MNm": 193.45948428246265,
+      "meanPeak_MNm": 290.48279035963793,
+      "meanThrust_kN": 1364.4377341199336
+    },
+    {
+      "u": 11.4,
+      "type": "ETM",
+      "meanOfNormMeans_MNm": 174.30953003252898,
+      "sampleSD_MNm": 8.707696649776631,
+      "cv": 0.04995536760469513,
+      "min": 164.6161572138148,
+      "max": 183.97904352554656,
+      "normOfGroupMean_MNm": 174.30914735480187,
+      "meanPeak_MNm": 322.564753660905,
+      "meanThrust_kN": 1249.7106464972023
+    },
+    {
+      "u": 19.20214,
+      "type": "NTM",
+      "meanOfNormMeans_MNm": 108.30888385014784,
+      "sampleSD_MNm": 1.3689830631412536,
+      "cv": 0.012639619341247464,
+      "min": 106.37056200601734,
+      "max": 110.57236883151012,
+      "normOfGroupMean_MNm": 108.30791085530693,
+      "meanPeak_MNm": 219.1695080745475,
+      "meanThrust_kN": 831.4816290414851
+    },
+    {
+      "u": 19.20214,
+      "type": "ETM",
+      "meanOfNormMeans_MNm": 104.97013252130502,
+      "sampleSD_MNm": 2.039100135930888,
+      "cv": 0.01942552692802428,
+      "min": 102.4182905367947,
+      "max": 108.36219695612209,
+      "normOfGroupMean_MNm": 104.96862857639265,
+      "meanPeak_MNm": 254.7326163422725,
+      "meanThrust_kN": 811.1122094199437
+    }
+  ],
+  "modes": [
+    {
+      "mode": 1,
+      "f": 0.1604889710470726,
+      "T": 6.230957762865167,
+      "mass": 0.5302868513742554,
+      "cum": 0.5302868513742554,
+      "meshDiff": 1.3162557709549345e-7
+    },
+    {
+      "mode": 2,
+      "f": 0.9089336057055148,
+      "T": 1.1001903700367635,
+      "mass": 0.22223778031663705,
+      "cum": 0.7525246316908925,
+      "meshDiff": 4.109101601412327e-7
+    },
+    {
+      "mode": 3,
+      "f": 2.6956851242271083,
+      "T": 0.3709632074653802,
+      "mass": 0.09027469020255913,
+      "cum": 0.8427993218934515,
+      "meshDiff": 0.000011319987257703948
+    },
+    {
+      "mode": 4,
+      "f": 5.76342353719608,
+      "T": 0.17350798419484237,
+      "mass": 0.04258531948275451,
+      "cum": 0.8853846413762061,
+      "meshDiff": 0.00007110237514042805
+    },
+    {
+      "mode": 5,
+      "f": 9.497918665003896,
+      "T": 0.10528622483203691,
+      "mass": 0.024212968005550697,
+      "cum": 0.9095976093817568,
+      "meshDiff": 0.0001903426722264378
+    },
+    {
+      "mode": 6,
+      "f": 14.211212046805228,
+      "T": 0.07036697480175919,
+      "mass": 0.01823403657427982,
+      "cum": 0.9278316459560366,
+      "meshDiff": 0.00032615402621588997
+    },
+    {
+      "mode": 7,
+      "f": 20.649472137969013,
+      "T": 0.04842738803774358,
+      "mass": 0.013256847402384751,
+      "cum": 0.9410884933584214,
+      "meshDiff": 0.0007391722415893843
+    },
+    {
+      "mode": 8,
+      "f": 27.688087901949395,
+      "T": 0.036116614608464694,
+      "mass": 0.008570130543567098,
+      "cum": 0.9496586239019885,
+      "meshDiff": 0.0016714312007391925
+    },
+    {
+      "mode": 9,
+      "f": 35.14397839018771,
+      "T": 0.028454376704237973,
+      "mass": 0.007187887602671196,
+      "cum": 0.9568465115046597,
+      "meshDiff": 0.0021249383093447332
+    },
+    {
+      "mode": 10,
+      "f": 44.76342351294732,
+      "T": 0.022339667557168884,
+      "mass": 0.0063549101137670766,
+      "cum": 0.9632014216184268,
+      "meshDiff": 0.002928684689212526
+    },
+    {
+      "mode": 11,
+      "f": 55.61434223272138,
+      "T": 0.017980973249947706,
+      "mass": 0.004674601219920288,
+      "cum": 0.9678760228383471,
+      "meshDiff": 0.0055113553503753
+    },
+    {
+      "mode": 12,
+      "f": 66.08125985625668,
+      "T": 0.015132883395008675,
+      "mass": 0.0035769102656690926,
+      "cum": 0.9714529331040161,
+      "meshDiff": 0.0072626660492540705
+    }
+  ],
+  "cut": [
+    {
+      "threshold": 0.85,
+      "mode": 4,
+      "cumulative": 0.8853846413762061
+    },
+    {
+      "threshold": 0.9,
+      "mode": 5,
+      "cumulative": 0.9095976093817568
+    },
+    {
+      "threshold": 0.95,
+      "mode": 9,
+      "cumulative": 0.9568465115046597
+    },
+    {
+      "threshold": 0.97,
+      "mode": 12,
+      "cumulative": 0.9714529331040161
+    }
+  ],
+  "receipt": {
+    "classification": "NONPRODUCTION_CONDITIONAL_LINEAR_158M_BEAM_PROXY_NOT_ABAQUS_E",
+    "assumptions": [
+      "perfectly continuous linear Euler-Bernoulli beam, fixed base",
+      "no prestress/contact/cracking/soil/foundation",
+      "RNA mass at 158m; CG offset, inertia, blades ignored",
+      "horizontal HNE/HNN only; HNZ vertical not represented",
+      "5% equal modal damping assumed",
+      "base shear/moment are elastic restoring components, not total dynamic support reactions",
+      "35 segments from 70 OpenFAST paired stations, tiny interstation gaps closed"
+    ]
+  },
+  "T1": 6.491820306413918,
+  "T2": 6.469560716827327
+}
