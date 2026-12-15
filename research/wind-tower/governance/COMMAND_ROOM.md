@@ -1,3 +1,10 @@
+## 2026-12-15｜导师18项专项：运行荷载组合与逐节研究证据 · END
+- main提交 f9db21925191ba29bf35b6b26fac28e7c2f67891、edbcd042f983485567c9e7ea69329dbed5516da7；正文blob 5b17f8b2ae31292cb88fb7e4b758bac662d7eed3 → e9e5edc79df41c5242e69cd22d6c4ff47e33f1ad；真实结果 a4a4df3a65c1a520b3acbccf9e9bc04d3cb5e58c、逐节矩阵 d81b7b56e795e564e0ea56d70b3ebf0a00237a6c、18项验收 f3ae30dd8e64d68b6b126e04b631f26a65d8f902、两SVG bbc40d73df58d995d56b2cac87bb27a66f0c30a0/ab37724375e176e53216054f2fe72e80b879ca95、既有工作室阅读页 e59da19b06c6f4e08e509f45bed503c6de5e5f59。回读核查：{"unique":true,"toc":true,"matrix":true,"requirements":true,"cases":true,"figures":true,"embed":true,"tables":true}。Git blob非独立SHA256。
+- 36例源统计和包络按case连接，六种子等权，额定NTM的平均弯矩矢量模组均值193.45964 MN·m、样本SD6.19543、CV3.2024%，同组峰值合弯矩均值290.48279 MN·m。不是外部风载或逐时合量均值。新增表3-25、图3-35。独立35/70单元梁有效质量达到85/90/95/97%分别需4/5/9/12阶，非详细空间模型配对验证，新增图2-8。
+- IEC61400-1:2019基础版§11.6印刷79页，公开预览文本核实475a、额定正常发电平均、紧急停机、无风/切出风速空转或停机；截图失败，2025修订条文未验。GB/T50011—2010（2024版）5.1.4长周期6s边界仅用于方法参考；详细模型前两周期6.49182/6.46956s，超6s约8.20/7.83%。未认定该建筑条款直接适用风机。
+- GeoNet官方HTTPS及AWS目录实际DNS失败，未取得新波形；既有3事件5对ESM/USGS记录20频带点无设计合格。低风速分支HEAD 7a8f9362的PR/push/dispatch查询无run；运行模态分支HEAD e05e2570的run 45452284473四项输入恢复失败，工件不等于线性化通过；未穷尽其他历史提交，未新增OpenFAST/TurbSim或Abaqus计算。现有18项细化与原M01–M11映射，89标题证据索引覆盖全部目录，非逐句科学验收。高强度正式波组、高风速停机计算、多阶独立验证、局部破坏和改进未完成；未取得原始会议转录、未验Word/PPT/PDF、图件视觉或实际部署，未代发群。不合并PR。
+- 完整证据、程序、数值及源Git对象：[本轮档案](https://github.com/g2066203208-beep/voxel-frontier/tree/main/research/wind-tower/manuscript-history/2026-12-15-advisor-18-evidence/)。
+
 ## 2026-12-15｜导师18项专项：荷载组合与逐节证据落实 · START
 - 网页版GPT；read_base_sha=63f963e252977295efd7630639e15c430846d6f7；main=0c20aa66b1ceec01852c052f82a6a1cff77139ae。已读根/研究AGENTS、指挥室、白皮书、MASTER、会议纪要、V31正文及导师矩阵/回复/模态证据。用户上传18项总指令已读。继承前三阶段结果，查历史风工况分支及官方地震数据新入口、规范地震与运行荷载组合，恢复已归档真实对照数据，落实18项及逐节矩阵；不新增Abaqus工作、不合并PR。
 
