@@ -1,0 +1,37 @@
+name: Advisor R57 input preparation only
+on:
+  push:
+    branches: [research/advisor-highwind-prep-20261215]
+    paths:
+      - '.github/workflows/advisor-abaqus-prepare-20261215.yml'
+      - 'research/wind-tower/experiments/ADVISOR_ABAQUS_PREP_20261215/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            research/wind-tower/formal-run/R57-v1/
+            research/wind-tower/experiments/ADVISOR_ABAQUS_PREP_20261215/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify original archive and generate standalone baseline INPs without solver
+        run: python research/wind-tower/experiments/ADVISOR_ABAQUS_PREP_20261215/prepare_only.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: r57-preparation-only
+          path: |
+            abaqus-preparation/receipt.json
+            abaqus-preparation/original-run.py
+            abaqus-preparation/decks/
+          if-no-files-found: warn
+          retention-days: 30
