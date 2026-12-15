@@ -1,3 +1,6 @@
+## 2026-12-15｜V31导师意见落实与正文重构 · START
+- 网页版GPT；READ_BASE_SHA=467aeabb1241c8dfd82aa200dae07fd7239266db；main=3bd0c11e5bd8c221a769c00008a2773cc10764ff。用户本轮明确授权执行上传总指令，取消V30作为新稿主线、历史成果保留。已读根/研究AGENTS、指挥室最近交接、白皮书最新增量、导师会议纪要、V30、MASTER、在线正文源及工作台加载逻辑；正文源blob 790ea9b92e417bf89d4a831c9577da58a3126eda。拟新建独立V31在线正文及落实矩阵，保留原稿、计算、图表档案，不修改本机Abaqus、不合并PR。已初查Wang 2025、Dong 2025、Ishihara 2024及2026过渡段研究出版页；不把摘要当全文。责任：网页版GPT论文及非Abaqus研究。
+
 ## 2026-12-15｜导师会议意见归档 · END
 - main 3bd0c11e5bd8c221a769c00008a2773cc10764ff 已回读三个文件：[会议纪要](https://github.com/g2066203208-beep/voxel-frontier/blob/main/research/wind-tower/governance/ADVISOR_MEETING_REVIEW_20261215.md)（blob 1f9300f607de3375a374ed61b6f7a5ca90039233）、[工作室阅读页](https://github.com/g2066203208-beep/voxel-frontier/blob/main/public/thesis-studio/advisor-meeting-20261215/index.html)（blob 963cf2a29b9a99e14fc9646bec9caefade37cd30）、首页导航（blob 4172e8be7c3823fda600e22429d964ab742fabfe）。归档导师意见11项、拟议六章框架、V30冲突及后续清单；原疲劳主线、论文正文、模型和计算全部保留。私人逐字转录不上传公开仓库。未执行求解、未合并PR，未核验线上Pages部署。下一责任：用户确认方向，随后按确认范围修改论文；不重复派发旧计算。
 
