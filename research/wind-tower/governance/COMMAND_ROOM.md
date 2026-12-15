@@ -1,3 +1,6 @@
+## 2026-12-15｜导师18项专项：荷载组合与逐节证据落实 · START
+- 网页版GPT；read_base_sha=63f963e252977295efd7630639e15c430846d6f7；main=0c20aa66b1ceec01852c052f82a6a1cff77139ae。已读根/研究AGENTS、指挥室、白皮书、MASTER、会议纪要、V31正文及导师矩阵/回复/模态证据。用户上传18项总指令已读。继承前三阶段结果，查历史风工况分支及官方地震数据新入口、规范地震与运行荷载组合，恢复已归档真实对照数据，落实18项及逐节矩阵；不新增Abaqus工作、不合并PR。
+
 ## 2026-12-15｜导师第三阶段：历史整机源数据恢复与独立定量研究 · END
 - main提交 0c20aa66b1ceec01852c052f82a6a1cff77139ae；V31正文blob 50a88a3b6e631fa69e1595f1a26cf7f170b64b91 → 5b17f8b2ae31292cb88fb7e4b758bac662d7eed3；实际回读正文、计算结果 b94bbbfa882404808038764e690ab90a3d3d5414、程序 dcaa19100925f338f448acddf9d53a4225221848、数据表 1ac32f1e9020c7c217e0845e1f06751f6ebcebc3、SVG ef058c778342e81a7bec6d71aa6a885ed6a6c11d。Git blob标识，未独立计算SHA256。核验：{"toc":true,"unique":true,"sections":true,"wind":true,"bins":true,"figure":true,"equations":true,"newBlocks":19}。
 - [本轮完整源数据与复算程序](https://github.com/g2066203208-beep/voxel-frontier/tree/main/research/wind-tower/manuscript-history/2026-12-15-advisor-stage3-response/)。T071/T072归档31段同截面同刻力，U09p343881_ETM_S06，158m整机、100–700s，采样0.05s。用重建毛截面计算A、I、Z、M/Z及M/Z−N/A。测点中心最大差0.07011m。底段M=340.245MN·m、Z=13.512m³、名义弯曲25.182MPa；z=60.026m控制段M=212.180MN·m、Z=7.683m³、名义27.616MPa；同刻名义轴弯拉侧25.013MPa；最上混凝土测点110.530m名义13.906MPa。不同段峰值不同时，非实际材料应力，未计PT和换算截面，不作损伤判据。新4.6.3及图4-11。
