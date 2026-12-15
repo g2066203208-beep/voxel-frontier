@@ -1,3 +1,11 @@
+## 2026-12-15｜V31 导师意见落实第一批：研究主线及在线正文
+
+- 用户上传总指令授权M01–M11；来源为[导师会议纪要](https://github.com/g2066203208-beep/voxel-frontier/blob/main/research/wind-tower/governance/ADVISOR_MEETING_REVIEW_20261215.md)。旧在线正文blob 790ea9b92e417bf89d4a831c9577da58a3126eda 保留不变；新正文blob e15969e44788bd33d27bd0cf97a2cdea53e8e92a，main正文提交 da811e2efbbc682e27c7caf53955885d09e9dca0。文件使用Git blob SHA核验，本轮未独立复算SHA256。
+- 新版封面/中英文摘要/绪论（独立研究问题及技术路线）/第三章组合理论/第四章用语/第五章过渡区受力/第六章结论同步。第五章原疲劳内容完整留在历史稿；现有2–4章数据继承，不宣称已完成新增非线性计算。目录87个标题逐一匹配，ID唯一，旧正文blob不变，JS语法检查通过，M01–M11页面与记录均存在。
+- 本次实质复算采用旧正文表4-9：法兰动态Mises峰值138.72、11.89、143.10 MPa；钢段129.17、12.20、132.95 MPa。组合作用相对单独风分别增加3.16%、2.93%，法兰/钢段场极值比1.074、0.975、1.076。原场图归档目录已确认存在，未独立读取PDF或ODB；新稿表5-1来自原表计算，不是新求解或真实同点应力集中系数。线性扰动应力与初始应力应按同点张量组合，不能相加Mises标量。
+- 文献公开页：Wang 2025 DOI 10.1016/j.ymssp.2025.112583；Dong 2025 DOI 10.3390/buildings15203786；Ishihara 2024 DOI 10.1016/j.istruc.2024.105886；新增候选锥直转换段 DOI 10.19912/j.0254-0096.tynxb.2024-2428。仅公开页面/摘要核查，未完成全文图表核验，不把现有过渡段改进方法称为创新。
+- [落实矩阵](https://github.com/g2066203208-beep/voxel-frontier/blob/main/research/wind-tower/governance/ADVISOR_IMPLEMENTATION_V31_20261215.md)；[新稿](https://github.com/g2066203208-beep/voxel-frontier/blob/main/public/thesis-studio/editor-data/manuscript-advisor-v31.json)；工作室原编辑器默认V31，旧版以?version=legacy访问，本地DB及公开草稿路径分离。main矩阵提交475ff31d9f044fc39e47424502d88597e3442dd6。Pages线上浏览器、正式Word/PDF、全篇图内文字、原始图与新增规范工况及局部破坏/改进验证未验收。未修改INP/执行Abaqus/合并PR。下一增量优先核前四阶文献原值与适用规范，独立非Abaqus研究。
+
 ### 2026-12-06｜v0.32.237 — 绪论正文与六章图文整合
 
 - 主站基准8e2e8a97；继承第一章独立修订08ab4154及第二章新增预应力锚固示意。主站提交 72e3cb68eb165dab0aef262d49f0a03e9618d061，正文源/目标Git blob b7dd75444b88a0b6e9be682df194723b0593c548 / ee30dc55a27e2e7463f958e814db7e6147dd0577（本轮未另算SHA256，不将Git blob标为SHA256）。第一章13项标题，50块，4522正文字符，4图1表；新增[149]–[156]，65项目录及正文完全一致，第一章引文编号全部可定位，第二至第五章逐块等值。
