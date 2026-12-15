@@ -5,14 +5,15 @@
  */
 (()=>{
 const $=id=>document.getElementById(id);
-const SOURCE='./editor-data/manuscript-v8-bem.json';
+const LEGACY=new URLSearchParams(location.search).get('version')==='legacy';
+const SOURCE=LEGACY?'./editor-data/manuscript-v8-bem.json':'./editor-data/manuscript-advisor-v31.json';
 const PDF='./downloads/10MW-thesis-v8r9-he28-20261123.pdf';
 const WORD_PARTS=Array.from({length:15},(_,i)=>'./downloads/10MW-thesis-v8r9-he28-20261123.part'+String(i+1).padStart(2,'0')+'.bin');
 const DRIVE_WORD='https://docs.google.com/document/d/1KbJ-KUWdEdQsmjow1yFd4Vb40icm7bWL/edit';
-const REMOTE='https://api.github.com/repos/g2066203208-beep/voxel-frontier/contents/public/thesis-studio/editor-data/owner-published-draft.json';
-const REMOTE_PUBLIC='./editor-data/owner-published-draft.json';
-const STORE_KEY='jy-thesis-word-editor-v1';
-const DB_NAME='jy-thesis-editor';
+const REMOTE='https://api.github.com/repos/g2066203208-beep/voxel-frontier/contents/public/thesis-studio/editor-data/'+(LEGACY?'owner-published-draft.json':'owner-published-draft-advisor-v31.json');
+const REMOTE_PUBLIC='./editor-data/'+(LEGACY?'owner-published-draft.json':'owner-published-draft-advisor-v31.json');
+const STORE_KEY=LEGACY?'jy-thesis-word-editor-v1':'jy-thesis-advisor-v31';
+const DB_NAME=LEGACY?'jy-thesis-editor':'jy-thesis-editor-advisor-v31';
 const state={source:null,chapter:'03',patches:{},versions:[],baseSha:'',lastSaved:0,dirty:false,db:null,remoteSha:null,search:'',focusBlock:null};
 let saveTimer=null,toastTimer=null;
 const E=(tag,className,text)=>{const el=document.createElement(tag);if(className)el.className=className;if(text!==undefined)el.textContent=String(text);return el;};
