@@ -53,6 +53,9 @@ assert m and 'BldNd_BladesOut' not in s
 rotor=['RtAero'+k+'h' for k in ('Fx','Fy','Fz','Mx','My','Mz')]
 s=s[:m.start()]+''.join('"'+k+'"\n' for k in rotor if not re.search(r'"'+k+r'"',s))+s[m.start():m.end()]+'\n---------------------- NODE OUTPUTS --------------------------------------------\n3 BldNd_BladesOut\n99 BldNd_BlOutNd\nOutList\n"Fx"\n"Fy"\n"Mm"\n"Fn"\n"Ft"\n"Fl"\n"Fd"\n"VRel"\n"Alpha"\nEND\n'
 ad.write_text(s,encoding='utf8')
+# The archived ElastoDyn references ../Rotor; preserve both original relative locations.
+shutil.copytree(case/'Rotor',out/'Rotor')
+shutil.copytree(case/'Control',out/'Control')
 config={'source':receipt,'speed_m_s':a.speed,'wind_type':'uniform steady, no shear; screening only, not NTM/ETM or verified shutdown','edits':edits,'runtime_sha256':sha(a.exe),'controller_sha256':sha(a.dll),'controller':'ROSCO 2.6.0 replacement, original DLL byte identity unverified','tower_aero':False,'fe_mapping':'HOLD: no validated global distributed-load mapping'}
 (out/'config.json').write_text(json.dumps(config,indent=2))
 with (out/'solver.log').open('w',encoding='utf8') as f:
