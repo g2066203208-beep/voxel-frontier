@@ -1,3 +1,10 @@
+## 2026-12-15｜导师第三阶段：历史整机源数据恢复与独立定量研究 · END
+- main提交 0c20aa66b1ceec01852c052f82a6a1cff77139ae；V31正文blob 50a88a3b6e631fa69e1595f1a26cf7f170b64b91 → 5b17f8b2ae31292cb88fb7e4b758bac662d7eed3；实际回读正文、计算结果 b94bbbfa882404808038764e690ab90a3d3d5414、程序 dcaa19100925f338f448acddf9d53a4225221848、数据表 1ac32f1e9020c7c217e0845e1f06751f6ebcebc3、SVG ef058c778342e81a7bec6d71aa6a885ed6a6c11d。Git blob标识，未独立计算SHA256。核验：{"toc":true,"unique":true,"sections":true,"wind":true,"bins":true,"figure":true,"equations":true,"newBlocks":19}。
+- [本轮完整源数据与复算程序](https://github.com/g2066203208-beep/voxel-frontier/tree/main/research/wind-tower/manuscript-history/2026-12-15-advisor-stage3-response/)。T071/T072归档31段同截面同刻力，U09p343881_ETM_S06，158m整机、100–700s，采样0.05s。用重建毛截面计算A、I、Z、M/Z及M/Z−N/A。测点中心最大差0.07011m。底段M=340.245MN·m、Z=13.512m³、名义弯曲25.182MPa；z=60.026m控制段M=212.180MN·m、Z=7.683m³、名义27.616MPa；同刻名义轴弯拉侧25.013MPa；最上混凝土测点110.530m名义13.906MPa。不同段峰值不同时，非实际材料应力，未计PT和换算截面，不作损伤判据。新4.6.3及图4-11。
+- 恢复原有140单元独立梁模型：刚接无重力/含重力首频0.171208/0.164307Hz，刚度990.52/911.35kN/m；静力标定节间/连续折减模型0.135709/0.137102Hz，非独立实测验证。已归档分布质量相对顶环集中表示广义质量差74.15t，不是物理质量差。
+- 36组已归档控制信号实际统计，19.202m/s ETM平均转速9.587rpm、桨距16.68°、平均功率9.952MW、瞬时风速最大36.054m/s、最小发电功率2.431MW；非停机EWM。2005–2025年184080小时风数据，4–9m/s占51.8264%，12–20m/s占0.6448%；以假设地震率1/475a及独立风况计算条件事件概率示例，不是实际场址联合危险性。M01/M03/M06/M07/M09增量已写入正文、矩阵及书面回复。
+- 新地震获取：GeoNet https://www.geonet.org.nz/data/supplementary/nzsmdb 官方756条工程分析候选，数据ZIP网页访问失败，容器API DNS解析失败；ESM https://esm-db.eu/esmws/eventdata/1/ 官方入口已查。未取得新波形；未穷尽全部历史风计算，仅检索两分支树及控制数据回执，未找到13档完整OUTB。未新增OpenFAST、TurbSim或结构求解；未完成高强度正式波组、详细模型多阶独立验证、局部破坏和改进。SVG基本结构已验，未做视觉渲染/正式Word/PDF/实际部署。不合并PR。
+
 ## 2026-12-15｜导师第三阶段：历史整机源数据恢复与独立定量研究 · START
 - 网页版GPT；read_base_sha=60036eacd08f0f2a1d82b880f01dbc2030adf3e3；main=6f7637289c28cbacc12db2243b8a6bdd30ac8827。已读根/研究AGENTS、最新指挥室/白皮书/MASTER、导师纪要/矩阵/书面回复及V31正文blob 50a88a3b6e631fa69e1595f1a26cf7f170b64b91。按用户第三阶段总指令，拟核查两分支树及历史OpenFAST控制数据、实际风环境小时统计与组合概率、既有独立动力学结果；尝试取得新地震记录（本会话容器DNS失败），不复算上一轮拟合，不修改Abaqus，不合并PR。责任：网页版GPT。
 
