@@ -669,6 +669,14 @@
           "has_math": false
         },
         {
+          "id": "toc-s3-height-heading",
+          "kind": "text",
+          "text": "　　4.6.3 截面几何变化对沿高程受力需求的影响",
+          "style": "Normal",
+          "has_math": false,
+          "has_media": false
+        },
+        {
           "id": "toc-v25-ch4-summary-title",
           "kind": "text",
           "style": "Normal",
@@ -2660,6 +2668,30 @@
           "kind": "text",
           "style": "Normal",
           "text": "依据DTU参考机组设计参数[10]，6～9.6 r/min的转速区间对应1P频带0.100～0.160 Hz及3P频带0.300～0.480 Hz。详细整塔第一阶频率0.15404 Hz位于1P频带内，等效交会转速为9.242 r/min。第三、第四阶频率高于该名义3P频带上限。该比较仅用于初步频率间隔筛查，实际共振响应取决于运行状态下的模态频率、激励幅值、振型及气动阻尼，不能据此判定发生共振。",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "s3-beam-evidence",
+          "kind": "text",
+          "text": "为进一步区分质量、重力几何刚度与节间柔度的影响，采用已有的独立Euler–Bernoulli梁模型对照。该模型由140个梁单元组成，以文献[9]的塔段几何及配筋换算截面建立。在连续刚接假定下，不计重力与计入重力几何刚度的一阶频率分别为0.17121 Hz和0.16431 Hz，侧向刚度分别为990.5 kN/m和911.3 kN/m。计入重力后侧向刚度降低7.99%，频率降低4.03%。",
+          "style": "Normal",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "s3-beam-fit",
+          "kind": "text",
+          "text": "以文献推覆曲线0～0.50 m区间辨识的侧向刚度634.28 kN/m为目标，采用相同节间转动刚度的模型与连续截面统一刚度折减模型，分别得到一阶频率0.135709 Hz及0.137102 Hz。两种方法均可解释整体侧向柔度，不能仅依据频率与推覆斜率唯一确定局部接触刚度。上述结果属于已有静力标定的梁模型交叉对照，不属于详细整塔模型的独立实测验证。",
+          "style": "Normal",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "s3-mass-distribution",
+          "kind": "text",
+          "text": "在既有一阶振型及顶环水平位移归一化的条件下，轮毂、机舱、叶片的分布平动质量相对于同质量顶环集中表示的广义质量增加值分别为9.33、26.86、37.96 t，合计74.15 t。该差异反映同一归一化振型下的动能差异，不能视为物理质量增加。质量表示与整体柔度的作用不应合并为单一刚度修正系数。",
+          "style": "Normal",
           "has_math": false,
           "has_media": false
         },
@@ -4965,6 +4997,22 @@
           "word_body_index": 665
         },
         {
+          "id": "s3-controller-actual",
+          "kind": "text",
+          "text": "由36组已保存控制器输出可知，19.202 m/s下NTM及ETM的六种子平均转速分别为9.592和9.587 r/min，平均叶片1桨距角为16.60°和16.68°，平均发电功率为9.986和9.952 MW。此时已保存样本的风轮轴向推力系数均值为0.1168和0.1173，明显低于11.4 m/s组的0.6087和0.5778。高风速组平均转速接近额定而桨距角明显增大，与推力系数下降相一致。",
+          "style": "Normal",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "s3-controller-cutout",
+          "kind": "text",
+          "text": "19.202 m/s极端湍流组轮毂纵向瞬时风速最大值达36.05 m/s，超过参考机组名义切出风速25 m/s，而该组已保存样本发电功率最小值仍为2.431 MW。瞬时风速越过切出风速不能据此认定停机；应结合控制器滤波、停机逻辑及实际状态信号判断。该组不能替代独立停机极端风工况。",
+          "style": "Normal",
+          "has_math": false,
+          "has_media": false
+        },
+        {
           "id": "wind-r11-008",
           "kind": "caption",
           "style": "Caption",
@@ -6628,6 +6676,78 @@
           "has_media": false
         },
         {
+          "id": "s3-joint-wind-bins",
+          "kind": "text",
+          "text": "以已有2005—2025年轮毂高度外推风速的184080个逐小时样本估计风速区间占比。在地震到达与小时风速统计独立、事件时刻均匀抽样的假设下，各风速区间占比可作为条件风况概率的参数化估计。表3-24以假设地震到达率1/475 a⁻¹、考察期20 a计算与不同背景风速区间同时出现的事件概率。该假设未包含机组可利用率、实际控制状态和场址地震危险性；小时均值统计不代表瞬时阵风。",
+          "style": "Normal",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "s3-prob-tab-cap",
+          "kind": "caption",
+          "text": "表3-24　不同背景风速区间的样本占比及条件事件概率示例",
+          "style": "Caption",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "s3-prob-tab",
+          "kind": "table",
+          "rows": [
+            [
+              "风速区间/(m·s⁻¹)",
+              "样本小时数",
+              "小时占比/%",
+              "20年组合事件概率示例/%"
+            ],
+            [
+              "[0, 4)",
+              "77180",
+              "41.927",
+              "1.7499"
+            ],
+            [
+              "[4, 9)",
+              "95402",
+              "51.826",
+              "2.1585"
+            ],
+            [
+              "[9, 12)",
+              "10311",
+              "5.601",
+              "0.2356"
+            ],
+            [
+              "[12, 20)",
+              "1187",
+              "0.645",
+              "0.0271"
+            ],
+            [
+              "[20, 25)",
+              "0",
+              "0.000",
+              "0.0000"
+            ],
+            [
+              "≥25",
+              "0",
+              "0.000",
+              "0.0000"
+            ]
+          ]
+        },
+        {
+          "id": "s3-prob-limit",
+          "kind": "text",
+          "text": "小时风速4～9 m/s的样本占比为51.83%，显著高于12～20 m/s的0.64%；这为正常背景风的工况取样提供统计依据。20 m/s及以上在该样本内没有出现，不能由此推定极端风发生概率为零，也不能取消设计极端风研究。上述概率仅为条件概率模型示例，不构成实际工程的联合重现期。",
+          "style": "Normal",
+          "has_math": false,
+          "has_media": false
+        },
+        {
           "id": "b0642",
           "kind": "h2",
           "style": "论文一级标题",
@@ -7804,6 +7924,84 @@
           "text": "候选控制截面应根据相同初始状态下的截面内力、材料总应力和变形需求综合识别。过渡法兰代表工况的动力应力场极值及评价边界见第5.2节。"
         },
         {
+          "id": "s3-height-heading",
+          "kind": "h3",
+          "text": "4.6.3 截面几何变化对沿高程受力需求的影响",
+          "style": "Heading 3",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "s3-height-intro",
+          "kind": "text",
+          "text": "为辨识混凝土塔段沿高程的整体受力需求，另取158 m整机模型中9.344 m/s极端湍流第6随机实现的31段截面荷载。统计窗口为100～700 s、采样间隔0.05 s。按塔段逐一对应参考截面外径与内径，截面测点与几何中心高度的最大差值约0.070 m。以均质未开裂圆环毛截面作为名义指标，令外径为D、内径为d，截面面积A及截面抵抗矩Z分别为",
+          "style": "Normal",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "s3-gross-formula",
+          "kind": "text",
+          "text": "（4-4）",
+          "style": "Normal",
+          "has_math": true,
+          "has_media": false,
+          "equation_label": "4-4",
+          "equation_latex": "A=\\frac{\\pi}{4}(D^2-d^2),\\qquad Z=\\frac{\\pi(D^4-d^4)}{32D}"
+        },
+        {
+          "id": "s3-gross-formula2",
+          "kind": "text",
+          "text": "在各段最大合弯矩发生时刻，取同截面同一时刻轴力N及合弯矩M，以压缩为正，定义名义弯曲需求σb及拉侧名义轴弯应力σn：",
+          "style": "Normal",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "s3-gross-stress",
+          "kind": "text",
+          "text": "（4-5）",
+          "style": "Normal",
+          "has_math": true,
+          "has_media": false,
+          "equation_label": "4-5",
+          "equation_latex": "\\sigma_b=\\frac{M}{Z},\\qquad\\sigma_n=\\frac{M}{Z}-\\frac{N}{A}"
+        },
+        {
+          "id": "s3-gross-scope",
+          "kind": "text",
+          "text": "计算采用未开裂毛截面，不计预应力、配筋换算、截面应力重分布、接触及材料非线性，仅用于比较不同高程截面所受名义力学需求。各段峰值发生时刻不同，沿高包络不是同一时刻内力分布。",
+          "style": "Normal",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "s3-height-fig",
+          "kind": "figure",
+          "text": "图4-11　代表性极端湍流工况下混凝土塔段弯矩及名义弯曲需求沿高分布",
+          "style": "Normal",
+          "has_math": false,
+          "has_media": false,
+          "figure_asset": "./thesis-figures/V31-stage3-height-section.svg",
+          "figure_caption_match": "图4-11　代表性极端湍流工况下混凝土塔段弯矩及名义弯曲需求沿高分布"
+        },
+        {
+          "id": "s3-height-result",
+          "kind": "text",
+          "text": "如图4-11所示，底部测点（z=1.76 m）的最大合弯矩为340.24 MN·m，名义弯曲需求为25.18 MPa；z=60.03 m处的合弯矩降至212.18 MN·m，但毛截面抵抗矩由13.512 m³降至7.683 m³，名义弯曲需求升至27.62 MPa，为31段中的最大值。考虑同一时刻轴力的拉侧名义轴弯应力为25.01 MPa。最上部混凝土测点（z=110.53 m）的名义弯曲需求为13.91 MPa。",
+          "style": "Normal",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "s3-height-meaning",
+          "kind": "text",
+          "text": "上述结果说明合弯矩沿高程减小不意味着名义弯曲需求同步减小，塔段直径及壁厚变化会改变控制区域。该结果来自独立整机截面力及重建毛截面几何，不能与详细有限元模型的实际材料应力直接比较。最上部测点位于112 m钢混转换位置以下，不能据此判定过渡法兰局部应力或损伤。",
+          "style": "Normal",
+          "has_math": false,
+          "has_media": false
+        },
+        {
           "id": "v25-ch4-summary-title",
           "kind": "h2",
           "text": "4.7 本章小结",
@@ -7812,7 +8010,7 @@
         {
           "id": "v25-ch4-summary",
           "kind": "text",
-          "text": "（1）风荷载、地震作用及其组合作用的控制工况随响应指标变化。基准降阶模型中，叠加CACS地震动增加同窗位移及筋束应力峰值，叠加PFAS地震动增加同窗绝对加速度峰值。\n（2）加速度对高阶模态较位移更敏感；筋束配置的响应排序受地震记录、阻尼和输入时刻影响。\n（3）三项代表工况的已保存场帧显示，组合作用下法兰动态Mises应力峰值较单独风荷载增加3.16%，同一地震相位的场极值增加4.43%。该结果为过渡连接区局部分析提供候选位置与工况，不能作为总应力超限或破坏判据。"
+          "text": "（1）风荷载、地震作用及其组合作用的控制工况随响应指标变化。基准降阶模型中，叠加CACS地震动增加同窗位移及筋束应力峰值，叠加PFAS地震动增加同窗绝对加速度峰值。\n（2）加速度对高阶模态较位移更敏感；筋束配置的响应排序受地震记录、阻尼和输入时刻影响。\n（3）三项代表工况的已保存场帧显示，组合作用下法兰动态Mises应力峰值较单独风荷载增加3.16%，同一地震相位的场极值增加4.43%。该结果为过渡连接区局部分析提供候选位置与工况，不能作为总应力超限或破坏判据。\n（4）代表性9.344 m/s极端湍流整机荷载的31段毛截面分析表明，约60 m处名义弯曲需求最大；该沿高筛查结果反映截面几何影响，不作为局部损伤判据。"
         }
       ]
     },
@@ -7895,6 +8093,14 @@
           "text": "式中，σ为应力张量，n为截面单位法向量，r为积分点相对O的位置矢量，F和M分别以N及N·m计。截面内力可用于表征整体与局部传力关系；局部边界荷载应满足合力与合矩平衡。",
           "has_media": false,
           "has_math": false
+        },
+        {
+          "id": "s3-transition-link",
+          "kind": "text",
+          "text": "第四章沿高程名义需求计算表明，在代表性强风作用下，混凝土段的控制截面并不必然位于塔底或过渡区。过渡连接区的局部受力评价需考虑截面合力、合矩及刚度变化所造成的应力重分布；单独风况的毛截面指标不能替代过渡法兰在三类荷载下的总应力及材料状态。",
+          "style": "Normal",
+          "has_math": false,
+          "has_media": false
         },
         {
           "id": "adv31-ch5-2",
@@ -8898,6 +9104,53 @@
       "candidate_count": 4,
       "events": 3,
       "table": "3-23"
+    },
+    "stage3_20261215": {
+      "source_blobs": [
+        {
+          "path": "research/wind-tower/experiments/T071/T071_31SEG_GEOMETRY_REBAR_BASELINE.csv",
+          "ref": "60036eacd08f0f2a1d82b880f01dbc2030adf3e3",
+          "blob": "dff6e86d822dd5cc7dac971bb093aa6d9b8352dd"
+        },
+        {
+          "path": "research/wind-tower/experiments/T072/T072_U09p343881_ETM_S06_31SEG_SAME_TIME_ACTIONS.csv",
+          "ref": "60036eacd08f0f2a1d82b880f01dbc2030adf3e3",
+          "blob": "2f78ae6a2e99805297fecef85c119b8cbcbd910d"
+        },
+        {
+          "path": "public/thesis-studio/wind-figures/historical-control/statistics.csv",
+          "ref": "6f7637289c28cbacc12db2243b8a6bdd30ac8827",
+          "blob": "acba3e31c175b750ea7b2067b183a2f64092e24f"
+        },
+        {
+          "path": "public/thesis-studio/primary-data/era5-wind-bins.csv",
+          "ref": "6f7637289c28cbacc12db2243b8a6bdd30ac8827",
+          "blob": "1bae743b385d4f24c8b5af3e0b445aae30d40c6f"
+        },
+        {
+          "path": "research/wind-tower/he-response-reproduction/mass-and-stiffness/models.csv",
+          "ref": "6f7637289c28cbacc12db2243b8a6bdd30ac8827",
+          "blob": "7498e3a41ed31917ca661a0e0f9486fe498d1dfb"
+        },
+        {
+          "path": "research/wind-tower/he-response-reproduction/mass-and-stiffness/alternative.csv",
+          "ref": "6f7637289c28cbacc12db2243b8a6bdd30ac8827",
+          "blob": "d679e7739c5d21edbb3f1e8cb12d2d3352e8b1ca"
+        },
+        {
+          "path": "research/wind-tower/he-response-reproduction/mass-and-stiffness/rna_mass.csv",
+          "ref": "6f7637289c28cbacc12db2243b8a6bdd30ac8827",
+          "blob": "d326ced18b255609dfa14748ae2049eaf61f73a0"
+        }
+      ],
+      "scope": "historic independent beam evidence; 36 control channels; ERA5 conditional wind probability; new gross-section longitudinal screening from same-section paired action snapshots",
+      "new_equations": [
+        "4-4",
+        "4-5"
+      ],
+      "new_figure": "4-11",
+      "new_table": "3-24",
+      "source_directory": "research/wind-tower/manuscript-history/2026-12-15-advisor-stage3-response/"
     }
   }
 }
