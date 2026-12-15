@@ -1,0 +1,83 @@
+name: Advisor 22mps NTM and 1ETM OpenFAST research
+on:
+  push:
+    branches: [research/advisor-highwind-prep-20261215]
+    paths:
+      - '.github/workflows/advisor-turbulent-highwind-20261215.yml'
+      - 'research/wind-tower/experiments/ADVISOR_TURBULENT_HIGHWIND_20261215/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  openfast:
+    runs-on: windows-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        wind_type: ['NTM', '1ETM']
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            research/wind-tower/experiments/ADVISOR_TURBULENT_HIGHWIND_20261215/
+            public/thesis-studio/wind-figures/blade-aero/original-inputs.zip
+            public/thesis-studio/wind-figures/blade-aero/source_receipt.json
+            public/thesis-studio/wind-figures/native/native-full-19.20214-NTM/case.inp
+            public/thesis-studio/wind-figures/native/native-full-19.20214-1ETM/case.inp
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Restore version-pinned solver and controller
+        run: |
+          $ErrorActionPreference = 'Stop'
+          New-Item -ItemType Directory -Force bin | Out-Null
+          curl.exe -fLsS --retry 3 https://github.com/OpenFAST/openfast/releases/download/v3.5.3/openfast_x64.exe -o bin/openfast_x64.exe
+          if ($LASTEXITCODE -ne 0) { throw 'OpenFAST v3.5.3 unavailable' }
+          curl.exe -fLsS --retry 3 https://github.com/OpenFAST/openfast/releases/download/v3.5.3/TurbSim_x64.exe -o bin/TurbSim_x64.exe
+          if ($LASTEXITCODE -ne 0) { throw 'TurbSim v3.5.3 unavailable' }
+          $release = Invoke-RestMethod -Uri 'https://api.github.com/repos/NatLabRockies/ROSCO/releases/tags/v2.6.0' -ErrorAction SilentlyContinue
+          $asset = $release.assets | Where-Object { $_.name -match '^(lib)?discon.*\.dll$' -and $_.name -notmatch '32' } | Select-Object -First 1
+          if ($asset) {
+            curl.exe -fLsS --retry 3 $asset.browser_download_url -o bin/libdiscon.dll
+            if ($LASTEXITCODE -ne 0) { throw 'ROSCO download failed' }
+          } else {
+            & "$env:CONDA\Scripts\conda.exe" create --yes --prefix "$pwd\rosco-env" --channel conda-forge --override-channels rosco=2.6.0
+            if ($LASTEXITCODE -ne 0) { throw 'ROSCO 2.6.0 unavailable' }
+            $dll = Get-ChildItem rosco-env -Recurse -Filter libdiscon.dll | Select-Object -First 1
+            if (-not $dll) { throw 'Controller DLL missing' }
+            Copy-Item $dll.FullName bin/libdiscon.dll
+            Get-ChildItem rosco-env\Library\bin -Filter *.dll | Copy-Item -Destination bin -Force
+          }
+          Get-FileHash bin/openfast_x64.exe,bin/libdiscon.dll -Algorithm SHA256 | Format-List
+      - name: Install output reader
+        run: python -m pip install "git+https://github.com/OpenFAST/openfast_toolbox.git" numpy pandas
+      - name: Generate 800 s turbulent wind and run 700 s OpenFAST
+        run: |
+          $env:PATH = "$pwd\bin;$env:PATH"
+          python research/wind-tower/experiments/ADVISOR_TURBULENT_HIGHWIND_20261215/run_turbulent.py --speed 22 --wind-type "${{ matrix.wind_type }}" --seed 104729 --exe bin/openfast_x64.exe --dll bin/libdiscon.dll --turb bin/TurbSim_x64.exe
+          if ($LASTEXITCODE -ne 0) { throw 'Solver or result acceptance failed' }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: advisor-turbulent-22-${{ matrix.wind_type }}
+          path: |
+            turbulence-result/*.json
+            turbulence-result/*.csv
+            turbulence-result/*.log
+            turbulence-result/*.inp
+            turbulence-result/case/*.bts
+            turbulence-result/case/*.sum
+            turbulence-result/case/*.outb
+            turbulence-result/case/*.sum
+            turbulence-result/case/*.fst
+            turbulence-result/case/*.dat
+            turbulence-result/case/Rotor/*.dat
+            turbulence-result/case/Control/*.dat
+          if-no-files-found: warn
+          retention-days: 30
