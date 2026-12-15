@@ -1,3 +1,6 @@
+## 2026-12-15｜M03 V31多阶频率补充
+- 回读何文PDF第36/47页的既有文本索引及详细整塔30阶原始归档CSV，已增[证据记录](https://github.com/g2066203208-beep/voxel-frontier/blob/main/research/wind-tower/governance/V31_MODAL_EVIDENCE_20261215.md)及正文表2-9。前四阶0.15404、0.15457、0.52687、0.57229 Hz；何文0.1361为数值结果、非实测，表3-4/4-1不列第2–4阶。同阶频率差13.18%，需振型配对；未取得原页截图/新求解，不晋级验证。正文提交 c62dbe41580a100a9827f2f68e1f95ae39fb34ac。原模型与历史稿不变。
+
 ## 2026-12-15｜V31 导师意见落实第一批：研究主线及在线正文
 
 - 用户上传总指令授权M01–M11；来源为[导师会议纪要](https://github.com/g2066203208-beep/voxel-frontier/blob/main/research/wind-tower/governance/ADVISOR_MEETING_REVIEW_20261215.md)。旧在线正文blob 790ea9b92e417bf89d4a831c9577da58a3126eda 保留不变；新正文blob e15969e44788bd33d27bd0cf97a2cdea53e8e92a，main正文提交 da811e2efbbc682e27c7caf53955885d09e9dca0。文件使用Git blob SHA核验，本轮未独立复算SHA256。
