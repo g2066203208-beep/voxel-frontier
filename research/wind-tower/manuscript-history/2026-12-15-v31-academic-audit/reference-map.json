@@ -1,0 +1,972 @@
+{
+  "base_blob": "e26c93f6c46c3c539d233fcf41d19f22e3724501",
+  "notes": "完整旧参考文献及新旧编号映射；null表示未在当前可读正文引用中出现，仍保留在历史原稿与此表；尚未核图内嵌编号。",
+  "map": [
+    {
+      "old": 1,
+      "new": 9,
+      "canonical": 1,
+      "reference": "[1] 何泽瑜. 大型混塔式风力机的建模与可靠度分析[D]. 长沙: 湖南大学, 2024."
+    },
+    {
+      "old": 2,
+      "new": 10,
+      "canonical": 2,
+      "reference": "[2] BAK C, ZAHLE F, BITSCHE R, et al. Description of the DTU 10 MW Reference Wind Turbine[R]. DTU Wind Energy, 2013."
+    },
+    {
+      "old": 3,
+      "new": null,
+      "canonical": 3,
+      "reference": "[3] XU J, WANG D, HE Z Y, et al. Nonlinear dynamic response analysis of large hybrid tower wind turbines[J]. Acta Energiae Solaris Sinica, 2026, 47(2): 508-516. DOI:10.19912/j.0254-0096.tynxb.2024-1794."
+    },
+    {
+      "old": 4,
+      "new": null,
+      "canonical": 4,
+      "reference": "[4] MALVERN L E. Introduction to the Mechanics of a Continuous Medium[M]. Englewood Cliffs, NJ: Prentice-Hall, 1969."
+    },
+    {
+      "old": 5,
+      "new": 17,
+      "canonical": 5,
+      "reference": "[5] KENNA A. The Response and Optimisation of Hybrid Wind Turbine Towers[D]. Dublin: Trinity College Dublin, 2019."
+    },
+    {
+      "old": 6,
+      "new": 23,
+      "canonical": 6,
+      "reference": "[6] International Electrotechnical Commission. IEC 61400-1:2019+AMD1:2025 CSV, Wind energy generation systems - Part 1: Design requirements[S]. Geneva: IEC, 2025."
+    },
+    {
+      "old": 7,
+      "new": 46,
+      "canonical": 7,
+      "reference": "[7] Copernicus Climate Change Service (C3S). ERA5 hourly data on single levels from 1940 to present[DB/OL]. Climate Data Store. DOI:10.24381/cds.adbb2d47."
+    },
+    {
+      "old": 8,
+      "new": 47,
+      "canonical": 8,
+      "reference": "[8] YANG X, JIANG X, LIANG S, et al. Spatiotemporal variation of power law exponent on the use of wind energy[J]. Applied Energy, 2024, 356:122441. DOI:10.1016/j.apenergy.2023.122441."
+    },
+    {
+      "old": 9,
+      "new": 56,
+      "canonical": 9,
+      "reference": "[9] HANNESDÓTTIR Á, KELLY M, DIMITROV N. Extreme wind fluctuations: joint statistics, extreme turbulence, and impact on wind turbine loads[J]. Wind Energy Science, 2019, 4:325-342."
+    },
+    {
+      "old": 10,
+      "new": 24,
+      "canonical": 10,
+      "reference": "[10] JONKMAN B J. TurbSim User's Guide v2.00.00[R]. NREL/OpenFAST Documentation."
+    },
+    {
+      "old": 11,
+      "new": null,
+      "canonical": 11,
+      "reference": "[11] OpenFAST Developers. AeroDyn Input Files; Appendix - List of Output Channels; version-specific OutListParameters.xlsx[EB/OL]. OpenFAST Documentation."
+    },
+    {
+      "old": 12,
+      "new": null,
+      "canonical": 12,
+      "reference": "[12] DASSAULT SYSTÈMES SIMULIA. Natural Frequency Extraction[EB/OL]. Abaqus Documentation, 2024."
+    },
+    {
+      "old": 13,
+      "new": null,
+      "canonical": 13,
+      "reference": "[13] DASSAULT SYSTÈMES SIMULIA. Concrete Damaged Plasticity; Defining a concrete damaged plasticity model; *CONCRETE DAMAGED PLASTICITY[EB/OL]. Abaqus 2024/2025 Documentation."
+    },
+    {
+      "old": 14,
+      "new": null,
+      "canonical": 14,
+      "reference": "[14] JONKMAN J M, BUHL M L Jr. FAST User’s Guide – Updated August 2005[R]. NREL/TP-500-38230. Golden, CO: National Renewable Energy Laboratory, 2005. DOI:10.2172/15020796."
+    },
+    {
+      "old": 15,
+      "new": null,
+      "canonical": 15,
+      "reference": "[15] OpenFAST Developers. ElastoDyn Input Files - OpenFAST v5.0.0 Documentation[EB/OL]. 2026. https://openfast.readthedocs.io/en/main/source/user/elastodyn/input.html [2026-08-20]."
+    },
+    {
+      "old": 16,
+      "new": null,
+      "canonical": 16,
+      "reference": "[16] JONKMAN J. ElastoDyn Tower Input File[EB/OL]. NREL/OpenFAST Forum, 2024-11-09. https://forums.nrel.gov/t/elastodyn-tower-input-file/7814 [2026-08-20]."
+    },
+    {
+      "old": 17,
+      "new": 58,
+      "canonical": 17,
+      "reference": "[17] OpenFAST Developers. OpenFAST Documentation - OpenFAST v5.0.0[EB/OL]. 2026. https://openfast.readthedocs.io/en/main/ [2026-08-20]."
+    },
+    {
+      "old": 18,
+      "new": null,
+      "canonical": 18,
+      "reference": "[18] HANSEN M H, HENRIKSEN L C. Basic DTU Wind Energy Controller[R]. DTU Wind Energy Report E-0028. Roskilde: DTU Wind Energy, 2013."
+    },
+    {
+      "old": 19,
+      "new": 36,
+      "canonical": 19,
+      "reference": "[19] 中华人民共和国住房和城乡建设部. 混凝土结构设计标准: GB/T 50010—2010（2024年局部修订）[S]."
+    },
+    {
+      "old": 20,
+      "new": 28,
+      "canonical": 20,
+      "reference": "[20] WANG D, XU J, HE Z, YU Q, TANG W, HE G, WU Q. High-fidelity integrated co-simulation model for dynamic analysis of onshore wind turbines with Steel-Concrete Hybrid Tower[J]. Mechanical Systems and Signal Processing, 2025, 230:112583. DOI:10.1016/j.ymssp.2025.112583."
+    },
+    {
+      "old": 21,
+      "new": null,
+      "canonical": 21,
+      "reference": "[21] ASME. V&V 10-2019 (R2025): Standard for Verification and Validation in Computational Solid Mechanics[S]. New York: ASME, 2019, reaffirmed 2025."
+    },
+    {
+      "old": 22,
+      "new": null,
+      "canonical": 22,
+      "reference": "[22] ROY C J, OBERKAMPF W L. A comprehensive framework for verification, validation, and uncertainty quantification in scientific computing[J]. Computer Methods in Applied Mechanics and Engineering, 2011, 200(25-28):2131-2144. DOI:10.1016/j.cma.2011.03.016."
+    },
+    {
+      "old": 23,
+      "new": null,
+      "canonical": 23,
+      "reference": "[23] JONKMAN J. OpenFAST 2nd order Linearization[EB/OL]. NREL Forum, 2020-05-12."
+    },
+    {
+      "old": 24,
+      "new": null,
+      "canonical": 24,
+      "reference": "[24] JONKMAN J. Rotor and Nacelle Mass moment of Inertia Tensors[EB/OL]. NREL Forum, 2022-08-29/30."
+    },
+    {
+      "old": 25,
+      "new": null,
+      "canonical": 25,
+      "reference": "[25] JONKMAN J. Input Parameters of Tower for BModes and ElastoDyn (IEA 15 MW)[EB/OL]. NREL Forum, 2024-05-04."
+    },
+    {
+      "old": 26,
+      "new": null,
+      "canonical": 26,
+      "reference": "[26] DASSAULT SYSTÈMES SIMULIA. Querying Mass Properties[EB/OL]. Abaqus 2025 Documentation."
+    },
+    {
+      "old": 27,
+      "new": null,
+      "canonical": 27,
+      "reference": "[27] DASSAULT SYSTÈMES SIMULIA. Assembly object: getMassProperties[EB/OL]. Abaqus 2024 Scripting Reference."
+    },
+    {
+      "old": 28,
+      "new": 27,
+      "canonical": 28,
+      "reference": "[28] BROWN K, BORTOLOTTI P, BRANLARD E, et al. One-to-one aeroservoelastic validation of operational loads and performance of a 2.8 MW wind turbine model in OpenFAST[J]. Wind Energy Science, 2024, 9:1791-1810. DOI:10.5194/wes-9-1791-2024."
+    },
+    {
+      "old": 29,
+      "new": null,
+      "canonical": 29,
+      "reference": "[29] MACKOJC A, MACKOJC K, MCGOWAN R, BARLTROP N. Frequency-Domain Analysis of an FEM-Based Rotor-Nacelle Model for Wind Turbines: Results Comparison with OpenFAST[J]. Energies, 2026, 19(1):169. DOI:10.3390/en19010169."
+    },
+    {
+      "old": 30,
+      "new": 38,
+      "canonical": 30,
+      "reference": "[30] WANG et al. Numerical study on grout layer replacement for horizontal joint of wind turbine prestressed concrete tower[J]. 2025."
+    },
+    {
+      "old": 31,
+      "new": null,
+      "canonical": 31,
+      "reference": "[31] 史鑫宇, 等. 混凝土损伤塑性模型在ABAQUS中的应用及参数影响研究[J]. 2021."
+    },
+    {
+      "old": 32,
+      "new": 37,
+      "canonical": 32,
+      "reference": "[32] LI Q F, GUO W, KUANG Y H. Parameter calculation and verification of concrete plastic damage model of ABAQUS[J]. IOP Conference Series: Materials Science and Engineering, 2020, 794:012036. DOI:10.1088/1757-899X/794/1/012036."
+    },
+    {
+      "old": 33,
+      "new": 45,
+      "canonical": 33,
+      "reference": "[33] COLES S. An Introduction to Statistical Modeling of Extreme Values[M]. London: Springer, 2001. DOI:10.1007/978-1-4471-3675-0."
+    },
+    {
+      "old": 34,
+      "new": null,
+      "canonical": 34,
+      "reference": "[34] KABSCH W. A solution for the best rotation to relate two sets of vectors[J]. Acta Crystallographica Section A, 1976, 32(5):922-923. DOI:10.1107/S0567739476001873."
+    },
+    {
+      "old": 35,
+      "new": null,
+      "canonical": 35,
+      "reference": "[35] GERE J M, GOODNO B J. Mechanics of Materials[M]. 8th ed. Boston: Cengage Learning, 2013."
+    },
+    {
+      "old": 36,
+      "new": null,
+      "canonical": 36,
+      "reference": "[36] VIRTANEN P, GOMMERS R, OLIPHANT T E, et al. SciPy 1.0: fundamental algorithms for scientific computing in Python[J]. Nature Methods, 2020, 17:261-272. DOI:10.1038/s41592-019-0686-2."
+    },
+    {
+      "old": 37,
+      "new": null,
+      "canonical": 37,
+      "reference": "[37] 嘉鱼县发展和改革局. 嘉鱼县发展和改革局关于华润嘉鱼簰洲湾200 MW风力发电项目核准的通知：嘉发改审批〔2023〕34号[Z]. 2023-03-15."
+    },
+    {
+      "old": 38,
+      "new": null,
+      "canonical": 38,
+      "reference": "[38] 华润电力湖北有限公司. 华润嘉鱼簰洲湾200 MW风力发电项目建设项目环境影响报告表（生态影响类—公示版）[R]. 2023."
+    },
+    {
+      "old": 39,
+      "new": 20,
+      "canonical": 39,
+      "reference": "[39] HERSBACH H, BELL B, BERRISFORD P, et al. The ERA5 global reanalysis[J]. Quarterly Journal of the Royal Meteorological Society, 2020, 146(730):1999-2049. DOI:10.1002/qj.3803."
+    },
+    {
+      "old": 40,
+      "new": null,
+      "canonical": 40,
+      "reference": "[40] OPENFAST DEVELOPERS. OpenFAST Reference Frame[EB/OL]. OpenFAST Documentation, 2026."
+    },
+    {
+      "old": 41,
+      "new": null,
+      "canonical": 41,
+      "reference": "[41] DASSAULT SYSTÈMES SIMULIA. Embedded Elements; *EMBEDDED ELEMENT[EB/OL]. Abaqus 2024 Documentation."
+    },
+    {
+      "old": 42,
+      "new": null,
+      "canonical": 42,
+      "reference": "[42] DASSAULT SYSTÈMES SIMULIA. Springs; Spring Element Library[EB/OL]. Abaqus 2024/2025 Documentation."
+    },
+    {
+      "old": 43,
+      "new": null,
+      "canonical": 43,
+      "reference": "[43] 国家市场监督管理总局, 国家标准化管理委员会. 预应力混凝土用钢绞线: GB/T 5224—2023[S]. 北京: 中国标准出版社, 2023. 发布2023-08-06, 实施2024-03-01."
+    },
+    {
+      "old": 44,
+      "new": null,
+      "canonical": 44,
+      "reference": "[44] DASSAULT SYSTÈMES SIMULIA. Defining Rebar as an Element Property; *INITIAL CONDITIONS; *PRESTRESS HOLD[EB/OL]. Abaqus 2024/2025 Documentation."
+    },
+    {
+      "old": 45,
+      "new": null,
+      "canonical": 45,
+      "reference": "[45] DASSAULT SYSTÈMES SIMULIA. *CONTROLS; About Convergence and Time Integration Criteria; Convergence Criteria for Nonlinear Problems[EB/OL]. Abaqus 2024/2025 Documentation."
+    },
+    {
+      "old": 46,
+      "new": null,
+      "canonical": 46,
+      "reference": "[46] DASSAULT SYSTÈMES SIMULIA. Whole/Total Energy Output Variables (ALLIE, ALLAE)[EB/OL]. Abaqus 2024/2025 Documentation."
+    },
+    {
+      "old": 47,
+      "new": null,
+      "canonical": 47,
+      "reference": "[47] DASSAULT SYSTÈMES SIMULIA. Three-Dimensional Solid Element Library; Continuum Elements with Incompatible Modes[EB/OL]. Abaqus 2024 Documentation."
+    },
+    {
+      "old": 48,
+      "new": 44,
+      "canonical": 48,
+      "reference": "[48] ECMWF/Copernicus. ERA5: How to calculate wind speed and wind direction from u and v components of the wind?[EB/OL]. Copernicus Knowledge Base, 2024."
+    },
+    {
+      "old": 49,
+      "new": null,
+      "canonical": 49,
+      "reference": "[49] NREL. Wind Resource Assessment Handbook[R]. NREL/SR-440-22223. Golden, CO: National Renewable Energy Laboratory, 1997."
+    },
+    {
+      "old": 50,
+      "new": 42,
+      "canonical": 50,
+      "reference": "[50] ALLEMANG R J. The Modal Assurance Criterion—Twenty Years of Use and Abuse[J]. Sound & Vibration, 2003, 37(8):14-23."
+    },
+    {
+      "old": 51,
+      "new": null,
+      "canonical": 51,
+      "reference": "[51] DASSAULT SYSTÈMES SIMULIA. Integrated Output; Section Variables[EB/OL]. Abaqus 2024 Documentation."
+    },
+    {
+      "old": 52,
+      "new": null,
+      "canonical": 52,
+      "reference": "[52] DASSAULT SYSTÈMES SIMULIA. The Free Body Toolset; View Cut Resultant Force and Moment[EB/OL]. Abaqus 2024 Documentation."
+    },
+    {
+      "old": 53,
+      "new": null,
+      "canonical": 53,
+      "reference": "[53] DASSAULT SYSTÈMES SIMULIA. Distributing Coupling Constraints; Distributing Coupling Elements[EB/OL]. Abaqus 2024 Documentation."
+    },
+    {
+      "old": 54,
+      "new": null,
+      "canonical": 54,
+      "reference": "[54] DASSAULT SYSTÈMES SIMULIA. General and Perturbation Procedures; Multiple Load Case Analysis[EB/OL]. Abaqus 2024 Documentation."
+    },
+    {
+      "old": 55,
+      "new": null,
+      "canonical": 55,
+      "reference": "[55] MORRIS M D. Factorial Sampling Plans for Preliminary Computational Experiments[J]. Technometrics, 1991, 33(2):161-174. DOI:10.1080/00401706.1991.10484804."
+    },
+    {
+      "old": 56,
+      "new": null,
+      "canonical": 56,
+      "reference": "[56] CAMPOLONGO F, CARIBONI J, SALTELLI A. An effective screening design for sensitivity analysis of large models[J]. Environmental Modelling & Software, 2007, 22(10):1509-1518. DOI:10.1016/j.envsoft.2006.10.004."
+    },
+    {
+      "old": 57,
+      "new": null,
+      "canonical": 57,
+      "reference": "[57] McKAY M D, BECKMAN R J, CONOVER W J. A Comparison of Three Methods for Selecting Values of Input Variables in the Analysis of Output from a Computer Code[J]. Technometrics, 1979, 21(2):239-245. DOI:10.1080/00401706.1979.10489755."
+    },
+    {
+      "old": 58,
+      "new": null,
+      "canonical": 58,
+      "reference": "[58] SACKS J, WELCH W J, MITCHELL T J, WYNN H P. Design and Analysis of Computer Experiments[J]. Statistical Science, 1989, 4(4):409-435. DOI:10.1214/ss/1177012413."
+    },
+    {
+      "old": 59,
+      "new": null,
+      "canonical": 59,
+      "reference": "[59] DEB K, PRATAP A, AGARWAL S, MEYARIVAN T. A Fast and Elitist Multiobjective Genetic Algorithm: NSGA-II[J]. IEEE Transactions on Evolutionary Computation, 2002, 6(2):182-197. DOI:10.1109/4235.996017."
+    },
+    {
+      "old": 60,
+      "new": 43,
+      "canonical": 60,
+      "reference": "[60] SCIPY DEVELOPERS. scipy.interpolate.interpn; RegularGridInterpolator[EB/OL]. SciPy Documentation."
+    },
+    {
+      "old": 61,
+      "new": null,
+      "canonical": 61,
+      "reference": "[61] DASSAULT SYSTÈMES SIMULIA. Element Integration Point Variables—Concrete Damaged Plasticity[EB/OL]. Abaqus 2024 Documentation."
+    },
+    {
+      "old": 62,
+      "new": null,
+      "canonical": 62,
+      "reference": "[62] OPENFAST DEVELOPERS. Linearization[EB/OL]. OpenFAST Documentation."
+    },
+    {
+      "old": 63,
+      "new": 3,
+      "canonical": 63,
+      "reference": "[63] LI Z, XU B, WANG J, CHEN H, GE H. Experimental and two-scale numerical studies on the behavior of prestressed concrete-steel hybrid wind turbine tower models[J]. Engineering Structures, 2023, 279:115622. DOI:10.1016/j.engstruct.2023.115622."
+    },
+    {
+      "old": 64,
+      "new": 16,
+      "canonical": 64,
+      "reference": "[64] CHENG Y, CAO L, LIU J, WANG Y, ZHOU X. Intelligent analysis of dynamic characteristics of steel-concrete hybrid wind turbine tower based on adaptive vibration mode[J]. Structures, 2024, 68:107235. DOI:10.1016/j.istruc.2024.107235."
+    },
+    {
+      "old": 65,
+      "new": 59,
+      "canonical": 65,
+      "reference": "[65] HUANG X, LI B, ZHOU X, WANG Y, ZHU R. Geometric optimisation analysis of Steel-Concrete hybrid wind turbine towers[J]. Structures, 2022, 35:1125-1137. DOI:10.1016/j.istruc.2021.08.036."
+    },
+    {
+      "old": 66,
+      "new": null,
+      "canonical": 66,
+      "reference": "[66] CHENG Y, ZHAO Y, QI H, ZHOU X. Intelligent optimal design of steel-concrete hybrid wind turbine tower based on evolutionary algorithm[J]. Journal of Constructional Steel Research, 2024, 218:108729. DOI:10.1016/j.jcsr.2024.108729."
+    },
+    {
+      "old": 67,
+      "new": null,
+      "canonical": 67,
+      "reference": "[67] CHENG Y, LIU J, QI H, ZHAO Y, ZHOU X. Generative design of steel-prestressed concrete hybrid wind turbine tower based on machine learning and multi-objective optimization[J]. Engineering Structures, 2025, 341:120835. DOI:10.1016/j.engstruct.2025.120835."
+    },
+    {
+      "old": 68,
+      "new": null,
+      "canonical": 68,
+      "reference": "[68] HARTE M, BASU B, NIELSEN S R K. Dynamic analysis of wind turbines including soil-structure interaction[J]. Engineering Structures, 2012, 45:509-518. DOI:10.1016/j.engstruct.2012.06.041."
+    },
+    {
+      "old": 69,
+      "new": null,
+      "canonical": 69,
+      "reference": "[69] DASSAULT SYSTÈMES SIMULIA. Rotary Inertia[EB/OL]. Abaqus 2025 Documentation."
+    },
+    {
+      "old": 70,
+      "new": null,
+      "canonical": 70,
+      "reference": "[70] DASSAULT SYSTÈMES SIMULIA. Rigid Body Definition—Rigid Body Mass and Inertial Properties[EB/OL]. Abaqus 2024 Documentation."
+    },
+    {
+      "old": 71,
+      "new": null,
+      "canonical": 71,
+      "reference": "[71] LI Z, CHEN H, XU B, GE H. Hybrid Wind Turbine Towers Optimization with a Parallel Updated Particle Swarm Algorithm[J]. Applied Sciences, 2021, 11(18):8683. DOI:10.3390/app11188683."
+    },
+    {
+      "old": 72,
+      "new": null,
+      "canonical": 72,
+      "reference": "[72] AL-SANAD S, PAROL J, WANG L, KOLIOS A. Design optimisation of wind turbine towers with reliability-based calibration of partial safety factors[J]. Energy Reports, 2023, 9:2548-2556. DOI:10.1016/j.egyr.2023.01.090."
+    },
+    {
+      "old": 73,
+      "new": null,
+      "canonical": 73,
+      "reference": "[73] JONES D R, SCHONLAU M, WELCH W J. Efficient Global Optimization of Expensive Black-Box Functions[J]. Journal of Global Optimization, 1998, 13:455-492. DOI:10.1023/A:1008306431147."
+    },
+    {
+      "old": 74,
+      "new": null,
+      "canonical": 74,
+      "reference": "[74] VIANA F A C, HAFTKA R T, STEFFEN V Jr. Multiple surrogates: how cross-validation errors can help us to obtain the best predictor[J]. Structural and Multidisciplinary Optimization, 2009, 39:439-457. DOI:10.1007/s00158-008-0338-0."
+    },
+    {
+      "old": 75,
+      "new": null,
+      "canonical": 75,
+      "reference": "[75] ROBERTSON A N, SHALER K, SETHURAMAN L, JONKMAN J. Sensitivity analysis of the effect of wind characteristics and turbine properties on wind turbine loads[J]. Wind Energy Science, 2019, 4:479-513. DOI:10.5194/wes-4-479-2019."
+    },
+    {
+      "old": 76,
+      "new": null,
+      "canonical": 76,
+      "reference": "[76] ZHU J, ZHOU Z, CAI X. Multi-objective aerodynamic and structural integrated optimization design of wind turbines at the system level through a coupled blade-tower model[J]. Renewable Energy, 2020, 150:523-537. DOI:10.1016/j.renene.2020.01.013."
+    },
+    {
+      "old": 77,
+      "new": null,
+      "canonical": 77,
+      "reference": "[77] YOSHIDA S. Wind Turbine Tower Optimization Method Using a Genetic Algorithm[J]. Wind Engineering, 2006, 30(6):453-469. DOI:10.1260/030952406779994150."
+    },
+    {
+      "old": 78,
+      "new": null,
+      "canonical": 78,
+      "reference": "[78] BRANKE J, DEB K, DIEROLF H, OSSWALD M. Finding Knees in Multi-objective Optimization[C]//Parallel Problem Solving from Nature—PPSN VIII. LNCS 3242. Berlin: Springer, 2004:722-731. DOI:10.1007/978-3-540-30217-9_73."
+    },
+    {
+      "old": 79,
+      "new": null,
+      "canonical": 79,
+      "reference": "[79] 王丹, 徐军, 贺广零, 等. 风电机组混凝土-钢混合塔筒技术现状与发展趋势[J]. 土木与环境工程学报, 2025, 47(6):151-167. DOI:10.11835/j.issn.2096-6717.2023.103."
+    },
+    {
+      "old": 80,
+      "new": null,
+      "canonical": 80,
+      "reference": "[80] JI W, LI R, XUE W, et al. Evaluation of ERA5 wind parameter with in-situ data offshore China[J]. PLoS One, 2025, 20(5):e0317751. DOI:10.1371/journal.pone.0317751."
+    },
+    {
+      "old": 81,
+      "new": null,
+      "canonical": 81,
+      "reference": "[81] 张田, 侯正猛, 李晓琴, 等. 混凝土塑性损伤模型参数计算方法研究[J]. 计算力学学报, 2024, 41(6):1130-1137. DOI:10.7511/jslx20230913003."
+    },
+    {
+      "old": 82,
+      "new": null,
+      "canonical": 82,
+      "reference": "[82] MURTAZIN I R, FEDORENKO R V, LUKIN A V, et al. Parameter identification of the concrete damaged plasticity model[J]. Magazine of Civil Engineering, 2025, 18(6):13808. DOI:10.34910/MCE.138.8."
+    },
+    {
+      "old": 83,
+      "new": null,
+      "canonical": 83,
+      "reference": "[83] WILEY W, JONKMAN J, ROBERTSON A. Sensitivity analysis of numerical modeling input parameters on floating offshore wind turbine loads in extreme idling conditions[J]. Wind Energy Science, 2025, 10:941-970. DOI:10.5194/wes-10-941-2025."
+    },
+    {
+      "old": 84,
+      "new": null,
+      "canonical": 84,
+      "reference": "[84] International Electrotechnical Commission. IEC 61400-15-1:2025, Wind energy generation systems-Part 15-1: Site suitability input conditions for wind power plants[S]. Geneva: IEC, 2025."
+    },
+    {
+      "old": 85,
+      "new": null,
+      "canonical": 85,
+      "reference": "[85] LEE Y H, BAYAT S, ALLISON J T. Wind turbine control co-design using dynamic system derivative function surrogate model (DFSM) based on OpenFAST linearization[J]. Applied Energy, 2025, 396:126203. DOI:10.1016/j.apenergy.2025.126203."
+    },
+    {
+      "old": 86,
+      "new": 12,
+      "canonical": 86,
+      "reference": "[86] TAN J-K, ZHENG W-L, LAN Y-S, et al. Torsional behaviour of horizontal joints in prestressed concrete towers for wind turbines[J]. Engineering Structures, 2025, 336:120443. DOI:10.1016/j.engstruct.2025.120443."
+    },
+    {
+      "old": 87,
+      "new": null,
+      "canonical": 87,
+      "reference": "[87] HAMMOUD H G. Load catalogue for site suitability assessment and design optimization in offshore wind energy[D]. Delft: Delft University of Technology, 2024."
+    },
+    {
+      "old": 88,
+      "new": 6,
+      "canonical": 88,
+      "reference": "[88] REN W, ZHOU X H, DENG R, LI S Z, WANG Y H. Compression-bending behavior of thin-walled prestressed concrete tower with horizontal joint for wind turbines: Experimental study and calculation model[J]. Thin-Walled Structures, 2025, 211:113154. DOI:10.1016/j.tws.2025.113154."
+    },
+    {
+      "old": 89,
+      "new": null,
+      "canonical": 89,
+      "reference": "[89] REN W, ZHOU X H, DENG R, ZENG W, WANG Y H. Experimental study on the combined compression-bending-torsion behavior of prestressed concrete towers for wind turbines considering horizontal joints[J]. Thin-Walled Structures, 2025, 215:113570. DOI:10.1016/j.tws.2025.113570."
+    },
+    {
+      "old": 90,
+      "new": null,
+      "canonical": 90,
+      "reference": "[90] WANG Y, XU S, ZHOU X, ZHANG L, HUANG X. Lateral load behavior of prestressed segmental concrete towers with hollow tapered geometry[J]. Thin-Walled Structures, 2025, 209:112914. DOI:10.1016/j.tws.2025.112914."
+    },
+    {
+      "old": 91,
+      "new": 19,
+      "canonical": 91,
+      "reference": "[91] HAO X, HAO H, ZHANG L, et al. Analysis on influence factors of static and dynamic response of prefabricated prestressed steel-concrete hybrid tower for onshore wind turbines[J]. Results in Engineering, 2026, 30:111045. DOI:10.1016/j.rineng.2026.111045."
+    },
+    {
+      "old": 92,
+      "new": null,
+      "canonical": 92,
+      "reference": "[92] XU W, ZHOU J, WANG J. Optimization Model of Steel-Prestressed Concrete Hybrid Wind Turbine Tower: Using a Combined Differential Whale Optimization Algorithm[J]. The Structural Design of Tall and Special Buildings, 2025, 34(5):e70014. DOI:10.1002/tal.70014."
+    },
+    {
+      "old": 93,
+      "new": null,
+      "canonical": 93,
+      "reference": "[93] SINGH D, DWIGHT R P, VIRÉ A C. Probabilistic surrogate modeling of damage equivalent loads on onshore and offshore wind turbines using mixture density networks[J]. Wind Energy Science, 2024, 9:1885-1904. DOI:10.5194/wes-9-1885-2024."
+    },
+    {
+      "old": 94,
+      "new": null,
+      "canonical": 94,
+      "reference": "[94] FERREIRA Y A, VERNIZZI G J, FUTAI M M, FRANZINI G R. Modeling strategies for wind turbines considering soil-structure interaction[J]. Ocean Engineering, 2024, 309:118310. DOI:10.1016/j.oceaneng.2024.118310."
+    },
+    {
+      "old": 95,
+      "new": null,
+      "canonical": 95,
+      "reference": "[95] HUANG X, CUI J, ZHOU X, ZHU D, WANG Y, LI T. Fatigue analysis of segmental precast post-tensioned concrete towers under operational wind turbine loads[J]. Engineering Structures, 2025, 334:120295. DOI:10.1016/j.engstruct.2025.120295."
+    },
+    {
+      "old": 96,
+      "new": null,
+      "canonical": 96,
+      "reference": "[96] TAN J K, ZHENG W L, WANG Y H, et al. Finite element modelling and design of concrete wind turbine towers subjected to combined compression and bending[J]. Structures, 2025, 77:108811. DOI:10.1016/j.istruc.2025.108811."
+    },
+    {
+      "old": 97,
+      "new": null,
+      "canonical": 97,
+      "reference": "[97] MEDEIROS I S, BELLO M I M C V, LIMA D M. Influence of soil-structure interaction on the behavior of the tower-foundation system of a horizontal-axis wind turbine[J]. The Structural Design of Tall and Special Buildings, 2024, 33(16):e2163. DOI:10.1002/tal.2163."
+    },
+    {
+      "old": 98,
+      "new": 13,
+      "canonical": 98,
+      "reference": "[98] TAN J K, ZHENG W L, ZHOU Y, WANG Y H, LI Y E, JIN S S. Study on the compression-bending capacity of horizontal joints in prestressed concrete towers for wind turbines[J]. Structures, 2025, 72:108292. DOI:10.1016/j.istruc.2025.108292."
+    },
+    {
+      "old": 99,
+      "new": 14,
+      "canonical": 99,
+      "reference": "[99] REN W, ZHAO O, ZHOU X H, DENG R, WANG Y H. Bending mechanism and ultimate capacity of the opening horizontal joints of prestressed concrete towers for wind turbines[J]. Structures, 2026, 91:112527. DOI:10.1016/j.istruc.2026.112527."
+    },
+    {
+      "old": 100,
+      "new": 7,
+      "canonical": 100,
+      "reference": "[100] XU J, HE Z, WANG D, HE G, WU Q, ZHANG Z. Nonlinear dynamic response analyses of Onshore Wind Turbines with Steel–Concrete Hybrid Tower using a co-simulation approach[J]. Renewable Energy, 2025, 243:122475. DOI:10.1016/j.renene.2025.122475."
+    },
+    {
+      "old": 101,
+      "new": 15,
+      "canonical": 101,
+      "reference": "[101] XING K, ZHANG Z, TANG S, JIANG W, LACIDOGNA G, XU J. Research on dynamic characteristics of wind turbine hybrid towers under environmental influences based on operational modal identification and refined finite element simulation[J]. Frontiers in Built Environment, 2026, 11:1728006. DOI:10.3389/fbuil.2025.1728006."
+    },
+    {
+      "old": 102,
+      "new": 26,
+      "canonical": 102,
+      "reference": "[102] ABBAS N J, ZALKIND D S, PAO L Y, WRIGHT A D. A reference open-source controller for fixed and floating offshore wind turbines[J]. Wind Energy Science, 2022, 7:53-73. DOI:10.5194/wes-7-53-2022."
+    },
+    {
+      "old": 103,
+      "new": null,
+      "canonical": 103,
+      "reference": "[103] BRANLARD E, JONKMAN B, PIRRUNG G R, DIXON K, JONKMAN J. Dynamic inflow and unsteady aerodynamics models for modal and stability analyses in OpenFAST[J]. Journal of Physics: Conference Series, 2022, 2265:032044. DOI:10.1088/1742-6596/2265/3/032044."
+    },
+    {
+      "old": 104,
+      "new": 54,
+      "canonical": 104,
+      "reference": "[104] BING008. DTU-10MW-Landbased-OpenFAST-v3.3.0: land-based DTU 10 MW reference wind turbine model with a ROSCO controller[CP/OL]. GitHub repository. https://github.com/Bing008/DTU-10MW-Landbased-OpenFAST-v3.3.0 [2026-08-27]."
+    },
+    {
+      "old": 105,
+      "new": null,
+      "canonical": 105,
+      "reference": "[105] NREL/NatLabRockies. ROSCO: Reference OpenSource Controller for wind turbine applications[CP/OL]. GitHub repository. https://github.com/NatLabRockies/ROSCO [2026-08-27]."
+    },
+    {
+      "old": 106,
+      "new": null,
+      "canonical": 106,
+      "reference": "[106] BIR G S. User's Guide to MBC3[R]. NREL/TP-500-44327. Golden, CO: National Renewable Energy Laboratory, 2010."
+    },
+    {
+      "old": 107,
+      "new": null,
+      "canonical": 107,
+      "reference": "[107] JOHNSON N, JONKMAN J, WRIGHT A, ROBERTSON A, HAYMAN G. Verification of Floating Offshore Wind Linearization Functionality in OpenFAST[J]. Journal of Physics: Conference Series, 2019, 1356(1): 012022. DOI: 10.1088/1742-6596/1356/1/012022."
+    },
+    {
+      "old": 108,
+      "new": 57,
+      "canonical": 108,
+      "reference": "[108] JEONG M, LOTH E, QIN C, PHADNIS M, PUSCH M, PAO L. Operational Pitch Actuation Dynamics for Offshore Wind Turbines Ranging from 5 to 50 MW[J]. Wind Energy, 2025, 28:e2975. DOI:10.1002/we.2975."
+    },
+    {
+      "old": 109,
+      "new": 50,
+      "canonical": 109,
+      "reference": "[109] LIVERUD KRATHE V, JONKMAN J, GEBEL J, RIVERA-ARREBA I, NEJAD A R, BACHYNSKI-POLIĆ E. Investigation of Main Bearing Fatigue Estimate Sensitivity to Synthetic Turbulence Models Using a Novel Drivetrain Model Implemented in OpenFAST[J]. Wind Energy, 2025, 28(3): e70005. DOI:10.1002/we.70005."
+    },
+    {
+      "old": 110,
+      "new": 48,
+      "canonical": 110,
+      "reference": "[110] PAPI F, TROISE G, BEHRENS DE LUNA R, SAVERIN J, PEREZ-BECKER S, MARTEN D, DUCASSE M L, BIANCHINI A. Quantifying the impact of modeling fidelity on different substructure concepts – Part 2: Code-to-code comparison in realistic environmental conditions[J]. Wind Energy Science, 2024, 9:981-1004. DOI:10.5194/wes-9-981-2024."
+    },
+    {
+      "old": 111,
+      "new": 49,
+      "canonical": 111,
+      "reference": "[111] BROK M, BARKATI M L, AMOUR A, ARBAOUI A. Pre-qualification method for offshore wind turbines under normal operating conditions in the Moroccan Atlantic metocean[J]. Results in Engineering, 2026, 32:112484. DOI:10.1016/j.rineng.2026.112484."
+    },
+    {
+      "old": 112,
+      "new": 21,
+      "canonical": 112,
+      "reference": "[112] MA Y, XU J, WU Y, LI M Z, STANLEY R, LAW B, SKINNER M. Wind dataset assessment and energy estimation for potential future offshore wind farm development areas on the Scotian Shelf[J]. Wind Energy Science, 2025, 10:2965-2999. DOI:10.5194/wes-10-2965-2025."
+    },
+    {
+      "old": 113,
+      "new": 22,
+      "canonical": 113,
+      "reference": "[113] JOURDIER B. Evaluation of ERA5, MERRA-2, COSMO-REA6, NEWA and AROME to simulate wind power production over France[J]. Advances in Science and Research, 2020, 17:63-77. DOI:10.5194/asr-17-63-2020."
+    },
+    {
+      "old": 114,
+      "new": 8,
+      "canonical": 114,
+      "reference": "[114] 李守振, 周绪红, 王宇航, 甘丹, 朱嵘华. 考虑P–Δ效应的钢混凝土混合塔筒动力响应分析[J]. 东南大学学报(自然科学版), 2024, 54(1):9-16. DOI:10.3969/j.issn.1001-0505.2024.01.002."
+    },
+    {
+      "old": 115,
+      "new": null,
+      "canonical": 115,
+      "reference": "[115] 国家市场监督管理总局, 国家标准化管理委员会. 风能发电系统 风力发电机组塔架和基础设计要求: GB/T 42600—2023[S]. 北京: 中国标准出版社, 2023.（等同采用IEC 61400-6:2020）"
+    },
+    {
+      "old": 116,
+      "new": null,
+      "canonical": 116,
+      "reference": "[116] INTERNATIONAL ELECTROTECHNICAL COMMISSION. IEC 61400-6:2020+AMD1:2025 CSV, Wind energy generation systems—Part 6: Tower and foundation design requirements[S]. Geneva: IEC, 2025."
+    },
+    {
+      "old": 117,
+      "new": null,
+      "canonical": 117,
+      "reference": "[117] DASSAULT SYSTÈMES SIMULIA. Material damping[EB/OL]. Abaqus 2025 Documentation, 2025."
+    },
+    {
+      "old": 118,
+      "new": null,
+      "canonical": 118,
+      "reference": "[118] DASSAULT SYSTÈMES SIMULIA. Linear perturbation steps; *DYNAMIC; Configuring a dynamic, implicit procedure[EB/OL]. Abaqus 2025 Documentation, 2025."
+    },
+    {
+      "old": 119,
+      "new": 53,
+      "canonical": 119,
+      "reference": "[119] OpenFAST Developers. AeroDyn v3.5.3: Input Files and Modeling Considerations[EB/OL]. OpenFAST Documentation, 2023."
+    },
+    {
+      "old": 120,
+      "new": 29,
+      "canonical": 120,
+      "reference": "[120] CLOUGH R W, PENZIEN J. Dynamics of Structures[M]. 3rd ed. Berkeley, CA: Computers & Structures, Inc., 2003."
+    },
+    {
+      "old": 121,
+      "new": null,
+      "canonical": 121,
+      "reference": "[121] SAYED M, KLEIN L, LUTZ T, KRÄMER E. The impact of the aerodynamic model fidelity on the aeroelastic response of a multi-megawatt wind turbine[J]. Renewable Energy, 2019, 140:304-318. DOI:10.1016/j.renene.2019.03.046."
+    },
+    {
+      "old": 122,
+      "new": null,
+      "canonical": 122,
+      "reference": "[122] BERROTH J, JACOBS G, KROLL T, SCHELENZ R. Investigation on pitch system loads by means of an integral multi body simulation approach[J]. Journal of Physics: Conference Series, 2016, 753:112002. DOI:10.1088/1742-6596/753/11/112002."
+    },
+    {
+      "old": 123,
+      "new": 60,
+      "canonical": 123,
+      "reference": "[123] GUMA G, BANGGA G, LUTZ T, KRÄMER E. Aeroelastic analysis of wind turbines under turbulent inflow conditions[J]. Wind Energy Science, 2021, 6:93-110. DOI:10.5194/wes-6-93-2021."
+    },
+    {
+      "old": 124,
+      "new": null,
+      "canonical": 124,
+      "reference": "[124] MINER M A. Cumulative damage in fatigue[J]. Journal of Applied Mechanics, 1945, 12(3): A159-A164."
+    },
+    {
+      "old": 125,
+      "new": 61,
+      "canonical": 125,
+      "reference": "[125] ASTM INTERNATIONAL. ASTM E1049-85(2017), Standard Practices for Cycle Counting in Fatigue Analysis[S]. West Conshohocken, PA: ASTM International, 2017."
+    },
+    {
+      "old": 126,
+      "new": 25,
+      "canonical": 126,
+      "reference": "[126] NING S A. A simple solution method for the blade element momentum equations with guaranteed convergence[J]. Wind Energy, 2014, 17(9): 1327-1345. DOI: 10.1002/we.1636."
+    },
+    {
+      "old": 127,
+      "new": 51,
+      "canonical": 127,
+      "reference": "[127] NING S A, HAYMAN G, DAMIANI R, JONKMAN J. Development and validation of a new blade element momentum skewed-wake model within AeroDyn[R]. NREL/CP-5000-63217, 2014."
+    },
+    {
+      "old": 128,
+      "new": 52,
+      "canonical": 128,
+      "reference": "[128] BUHL M L Jr. A new empirical relationship between thrust coefficient and induction factor for the turbulent windmill state[R]. NREL/TP-500-36834, 2005."
+    },
+    {
+      "old": 129,
+      "new": null,
+      "canonical": 129,
+      "reference": "[129] OPENFAST. AeroDyn input file documentation (TwrAero option)[EB/OL]. https://openfast.readthedocs.io/en/v3.5.3/source/user/aerodyn/input.html."
+    },
+    {
+      "old": 130,
+      "new": null,
+      "canonical": 130,
+      "reference": "[130] OPENFAST. ElastoDyn Users Guide and Theory Manual (v3.5.3): Kane's dynamics, kinematics and structural degrees of freedom[EB/OL]. https://openfast.readthedocs.io/en/v3.5.3/source/user/elastodyn/."
+    },
+    {
+      "old": 131,
+      "new": null,
+      "canonical": 131,
+      "reference": "[131] OPENFAST. AeroDyn v3.5.3 Coordinate Systems: inertial, hub and blade azimuthal offsets[EB/OL]. https://openfast.readthedocs.io/en/v3.5.3/source/user/aerodyn/coordsys.html."
+    },
+    {
+      "old": 132,
+      "new": null,
+      "canonical": 132,
+      "reference": "[132] GALHARDO A, BISCAYA A, SANTOS J P, et al. Predicting wind turbine aerodynamic loads using laser-scanned blade geometry with validation based on operational and structural data[J]. Wind Energy Science, 2026, 11: 4059–4075. DOI: 10.5194/wes-11-4059-2026."
+    },
+    {
+      "old": 133,
+      "new": null,
+      "canonical": 133,
+      "reference": "[133] AL-SANAD S, PAROL J, WANG L, et al. Structural optimisation framework for onshore wind turbine towers considering multiple design constraints[J]. International Journal of Sustainable Energy, 2022, 41(5): 469–491. DOI: 10.1080/14786451.2021.1953495."
+    },
+    {
+      "old": 134,
+      "new": 39,
+      "canonical": 134,
+      "reference": "[134] CHEN J, XU Y, LI J. Numerical investigation of the strengthening method by circumferential prestressing to improve the fatigue life of embedded-ring concrete foundation for onshore wind turbine tower[J]. Energies, 2020, 13(3): 533. DOI:10.3390/en13030533."
+    },
+    {
+      "old": 135,
+      "new": 55,
+      "canonical": 135,
+      "reference": "[135] ZHENG C, WANG Y, WENG J, DING B, ZHONG J. Dynamic characteristics analysis of a multi-pile wind turbine under the action of wind–seismic coupling[J]. Energies, 2025, 18(11): 2833. DOI:10.3390/en18112833."
+    },
+    {
+      "old": 136,
+      "new": null,
+      "canonical": 136,
+      "reference": "[136] SUN Z, ZHU W J, SHEN W Z, et al. Aerodynamic analysis of coning effects on the DTU 10 MW wind turbine rotor[J]. Energies, 2020, 13(21): 5753. DOI:10.3390/en13215753."
+    },
+    {
+      "old": 137,
+      "new": null,
+      "canonical": 137,
+      "reference": "[137] QIU C, YOSHIDA S, HU Z, et al. A coupled aero-hydro-elastic-mooring simulation framework for floating offshore multi-rotor wind turbines[J]. Journal of Marine Science and Engineering, 2026, 14(16): 1489. DOI:10.3390/jmse14161489."
+    },
+    {
+      "old": 138,
+      "new": 40,
+      "canonical": 138,
+      "reference": "[138] 国家能源局. 风电机组混凝土—钢混合塔筒设计规范: NB/T 10907—2021[S]. 北京: 中国水利水电出版社, 2022."
+    },
+    {
+      "old": 139,
+      "new": 41,
+      "canonical": 139,
+      "reference": "[139] 中华人民共和国住房和城乡建设部. 高耸结构设计标准: GB 50135—2019[S]. 2019."
+    },
+    {
+      "old": 140,
+      "new": 4,
+      "canonical": 140,
+      "reference": "[140] WU X G, ZHANG X S, ZHANG Q T, et al. Design and behavior of 160 m-tall post-tensioned precast concrete-steel hybrid wind turbine tower[J]. Steel and Composite Structures, 2022, 44(3): 407–421. DOI:10.12989/scs.2022.44.3.407."
+    },
+    {
+      "old": 141,
+      "new": 62,
+      "canonical": 141,
+      "reference": "[141] PADRÓN L A, CARBONARI S, DEZI F, et al. Seismic response of large offshore wind turbines on monopile foundations including dynamic soil–structure interaction[J]. Ocean Engineering, 2022, 257:111653. DOI:10.1016/j.oceaneng.2022.111653."
+    },
+    {
+      "old": 142,
+      "new": null,
+      "canonical": 142,
+      "reference": "[142] ZHAO Y, LI X, WANG X, et al. Fatigue Life Evaluation of Wind Turbine Tower Based on Measured Data[J]. Advances in Civil Engineering, 2023, 2023: 1100725. DOI: 10.1155/2023/1100725."
+    },
+    {
+      "old": 143,
+      "new": null,
+      "canonical": 143,
+      "reference": "[143] QU C, MIAO P, LI C, et al. Fatigue Life Evaluation of a Steel–Prestressed Concrete Hybrid Tower Under Prestress Relaxation Using a Bidirectionally Coupled Damage Model and Neural Network Surrogate[J]. Buildings, 2026, 16(19): 3854. DOI: 10.3390/buildings16193854."
+    },
+    {
+      "old": 144,
+      "new": 30,
+      "canonical": 144,
+      "reference": "[144] WANG W, JI B, MA H, DIAO H, ZHANG Z. Research on the dynamic response and disaster-resistance performance enhancement of hybrid tower under strong wind and earthquake[J]. Resilient Cities and Structures, 2026, 5(2):47–64. DOI:10.1016/j.rcns.2026.03.002."
+    },
+    {
+      "old": 145,
+      "new": 11,
+      "canonical": 145,
+      "reference": "[145] FÜRLL F, KLEIN F, HARTWIG S, KANG C, BETZ T, MARX S. Experimental and analytical study on the load-bearing capacity of segmented tower structures with dry joints under combined loading[J]. Structural Concrete, 2024, 25(5):3347–3360. DOI:10.1002/suco.202300873."
+    },
+    {
+      "old": 146,
+      "new": 6,
+      "canonical": 88,
+      "reference": "[146] REN W, ZHOU X H, DENG R, et al. Compression-bending behavior of thin-walled prestressed concrete tower with horizontal joint for wind turbines: Experimental study and calculation model[J]. Thin-Walled Structures, 2025, 211: 113154. DOI:10.1016/j.tws.2025.113154."
+    },
+    {
+      "old": 147,
+      "new": 31,
+      "canonical": 147,
+      "reference": "[147] MENG J, DAI K, ZHAO Z, et al. Study on the aerodynamic damping for the seismic analysis of wind turbines in operation[J]. Renewable Energy, 2020, 159: 1224–1242. DOI:10.1016/j.renene.2020.05.181."
+    },
+    {
+      "old": 148,
+      "new": 5,
+      "canonical": 148,
+      "reference": "[148] DONG Y, HE M, ZENG K, et al. Structural analysis methods and key influencing factors on the performance of segmented steel–concrete hybrid wind turbine towers[J]. Buildings, 2025, 15(20): 3786. DOI:10.3390/buildings15203786."
+    },
+    {
+      "old": 149,
+      "new": 1,
+      "canonical": 149,
+      "reference": "[149] 国际能源网国能能源研究院. 中国能源数据报告（2025）：2015—2024年全国风电装机容量及增速（图131）[EB/OL]. 2025-06-30. https://wind.in-en.com/html/wind-2460438.shtml."
+    },
+    {
+      "old": 150,
+      "new": 2,
+      "canonical": 150,
+      "reference": "[150] 国家能源局. 国家能源局发布2025年全国电力统计数据[EB/OL]. 2026-01-29. https://www.nea.gov.cn/20260129/6874f211acd0417eab7ac10c3061a7c2/c.html."
+    },
+    {
+      "old": 151,
+      "new": null,
+      "canonical": 151,
+      "reference": "[151] 国家能源局. 国家能源局发布2026年1-10月份全国电力统计数据[EB/OL]. 2026-11-25. https://www.nea.gov.cn/20261125/155af4f250be4ce99ae523fff16801f0/c.html."
+    },
+    {
+      "old": 152,
+      "new": 20,
+      "canonical": 39,
+      "reference": "[152] HERSBACH H, BELL B, BERRISFORD P, et al. The ERA5 global reanalysis[J]. Quarterly Journal of the Royal Meteorological Society, 2020, 146(730): 1999–2049. DOI:10.1002/qj.3803."
+    },
+    {
+      "old": 153,
+      "new": 32,
+      "canonical": 153,
+      "reference": "[153] ISHIHARA T, IIDA Y, WANG L. Numerical study of combined seismic and aerodynamic loads on wind turbine support structures by coupled and uncoupled approaches[J]. Structures, 2024, 60:105886. DOI:10.1016/j.istruc.2024.105886."
+    },
+    {
+      "old": 154,
+      "new": 33,
+      "canonical": 154,
+      "reference": "[154] WANG W, et al. Research on the Dynamic Response of Hybrid Tower Wind Turbines Under Combined Earthquake–Wind Multi-Hazard Conditions[J/OL]. Journal of Earthquake Engineering, 2026-05-16. DOI:10.1080/13632469.2026.2671807."
+    },
+    {
+      "old": 155,
+      "new": 18,
+      "canonical": 155,
+      "reference": "[155] 李泽宇. 预应力混凝土-钢混合风电塔架结构优化及性能分析[D]. 长沙: 湖南大学, 2024."
+    },
+    {
+      "old": 156,
+      "new": 17,
+      "canonical": 5,
+      "reference": "[156] KENNA A. The Response and Optimisation of Hybrid Wind Turbine Towers[D]. Dublin: Trinity College Dublin, 2019."
+    },
+    {
+      "old": 157,
+      "new": 35,
+      "canonical": 157,
+      "reference": "[157] HUANG X G, LI B K, ZHOU X H, et al. Computational Study of Steel–Concrete Hybrid Wind Turbine Tower Seismic Performance[J]. Journal of Earthquake Engineering, 2023, 27(10):2796–2817. DOI:10.1080/13632469.2022.2121789."
+    },
+    {
+      "old": 158,
+      "new": null,
+      "canonical": 158,
+      "reference": "[158] 丁力, 刘哲锋, 雷华山, 王玉奎. 基于Pushover方法的风电混合塔筒失效过程分析[J]. 水力发电, 2026, 52(9):91–98."
+    },
+    {
+      "old": 159,
+      "new": null,
+      "canonical": 159,
+      "reference": "[159] 孟亮, 彭文兵, 王子为, 马洪伟, 楚晨晖. 风电混塔筒节脱开面积和接触应力算法探讨[J]. 太阳能学报, 2026, 47(11):387–395. DOI:10.19912/j.0254-0096.tynxb.2025-1007."
+    },
+    {
+      "old": 160,
+      "new": null,
+      "canonical": 160,
+      "reference": "[160] PENG W, WANG Z, LI Z. Calculation Method for the Detachment Range and Contact Stress of Horizontal Joints of Precast Concrete Wind Turbine Tower[J]. The Structural Design of Tall and Special Buildings, 2026, 35(8):e70169. DOI:10.1002/tal.70169."
+    },
+    {
+      "old": 161,
+      "new": 34,
+      "canonical": 161,
+      "reference": "[161] 张玉红, 赵帆, 杨阳, 等. 风电混塔锥-直过渡段非线性受力性能研究[J]. 太阳能学报, 2026, 47(5): 314-323. DOI:10.19912/j.0254-0096.tynxb.2024-2428."
+    }
+  ]
+}
