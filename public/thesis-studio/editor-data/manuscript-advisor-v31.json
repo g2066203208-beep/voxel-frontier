@@ -2704,6 +2704,13 @@
           "has_media": false
         },
         {
+          "id": "a18-modal-fig",
+          "kind": "figure",
+          "text": "图2-8　独立连续梁模型累计有效质量随单向模态阶数的变化",
+          "figure_asset": "./thesis-figures/V31-advisor18-modal-mass.svg",
+          "figure_caption_match": "图2-8　独立连续梁模型累计有效质量随单向模态阶数的变化"
+        },
+        {
           "id": "v32-head-2-5-4",
           "kind": "h3",
           "style": "论文二级标题",
@@ -6858,6 +6865,13 @@
           "has_media": false
         },
         {
+          "id": "a18-moment-fig",
+          "kind": "figure",
+          "text": "图3-35　不同运行风况的塔底平均弯矩矢量模与峰值合弯矩对照",
+          "figure_asset": "./thesis-figures/V31-advisor18-operating-moment.svg",
+          "figure_caption_match": "图3-35　不同运行风况的塔底平均弯矩矢量模与峰值合弯矩对照"
+        },
+        {
           "id": "b0642",
           "kind": "h2",
           "style": "论文一级标题",
@@ -9287,7 +9301,11 @@
       ],
       "scope": "mean operating moment statistics; directional beam effective mass; design combination scope",
       "new_table": "3-25",
-      "source_directory": "research/wind-tower/manuscript-history/2026-12-15-advisor-18-evidence/"
+      "source_directory": "research/wind-tower/manuscript-history/2026-12-15-advisor-18-evidence/",
+      "new_figures": [
+        "图2-8　独立连续梁模型累计有效质量随单向模态阶数的变化",
+        "图3-35　不同运行风况的塔底平均弯矩矢量模与峰值合弯矩对照"
+      ]
     }
   }
 }
