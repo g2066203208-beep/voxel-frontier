@@ -1,3 +1,6 @@
+## 2026-12-15｜导师第三阶段：历史整机源数据恢复与独立定量研究 · START
+- 网页版GPT；read_base_sha=60036eacd08f0f2a1d82b880f01dbc2030adf3e3；main=6f7637289c28cbacc12db2243b8a6bdd30ac8827。已读根/研究AGENTS、最新指挥室/白皮书/MASTER、导师纪要/矩阵/书面回复及V31正文blob 50a88a3b6e631fa69e1595f1a26cf7f170b64b91。按用户第三阶段总指令，拟核查两分支树及历史OpenFAST控制数据、实际风环境小时统计与组合概率、既有独立动力学结果；尝试取得新地震记录（本会话容器DNS失败），不复算上一轮拟合，不修改Abaqus，不合并PR。责任：网页版GPT。
+
 ## 2026-12-15｜导师要求专项：高强度候选地震谱与研究主线 · END
 - main提交 6f7637289c28cbacc12db2243b8a6bdd30ac8827；正文blob 5070f2bdb352bcdf82c2c427d1cf461a0320a8c5 → 50a88a3b6e631fa69e1595f1a26cf7f170b64b91。回读正文表3-23、8次拟合结果（blob e0d9b5c41c772123a39201f198ccd3795a68cc21）及逐条回复（blob 7ba444fb03bc1709d725df083a712fe75c775de5）。[计算及完整源证据](https://github.com/g2066203208-beep/voxel-frontier/tree/main/research/wind-tower/manuscript-history/2026-12-15-advisor-load-screen/)。
 - 继承26条备用记录严格筛查：4条、3事件。使用实际谱数据，31周期点、两组三事件组合、四档倍率2/3/4/6，0.5–3受限最小二乘拟合。优选组合SBT/CADA/CSA最大偏差分别46.63%、44.97%、44.14%、46.31%，均不满足20%研究筛查；事件数量亦不足。研究阈值非规范要求。未增加实测记录或执行结构求解，不宣称M05关闭。历史主波组不变。
