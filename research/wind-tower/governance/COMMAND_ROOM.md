@@ -1,3 +1,6 @@
+## 2026-12-15｜V31第二阶段独立科研 · START
+- 网页版GPT；read_base_sha=1b3b7913fde3bab6bf58fbe48e93bf677dc6c46f；main=8cfe59d5115ba4c4c9cdbf338b294faa8c0d5fb7。已读取根/研究AGENTS、指挥室/白皮书最新交接、会议纪要、落实矩阵、M03频率证据、V31正文blob 7aec54e0d2e9287fb437425f27bcc50f1c28492c。用户授权第二阶段科研。范围：非Abaqus独立频率差异诊断、真实风工况统计、地震幅值与谱研究、荷载组合规范查证及正文/图表；不修改原始结果、不执行本机Abaqus、不合并PR。责任：网页版GPT。
+
 ## 2026-12-15｜V31学位论文质量审查第一批 · END
 - 原稿blob e26c93f6c46c3c539d233fcf41d19f22e3724501 → 当前正文blob 7aec54e0d2e9287fb437425f27bcc50f1c28492c；正文提交 294469f2c779d097d2541731ed39c82db45104fd、de717bab7ea979f8ceeea4d8c71ddf26aae8025e。使用Git blob身份，未独立计算SHA256。保留历史原稿及完整文献著录、[逐块差异与引用映射](https://github.com/g2066203208-beep/voxel-frontier/tree/main/research/wind-tower/manuscript-history/2026-12-15-v31-academic-audit/)。
 - 实际精修绪论，分列风与地震荷载组合研究，核对何文PDF第12–17页既有文本索引、Dong 2025全文相关章节、Wang 2025和张玉红2026出版页；新增张玉红锥直转换段文献，不移植其结果。复核GB/T7713.1—2025和GB/T7714—2025现行日期；学校正式模板页面访问失败，尚未取得全文及版式条文。
