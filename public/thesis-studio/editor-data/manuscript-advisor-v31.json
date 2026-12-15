@@ -6550,6 +6550,76 @@
           ]
         },
         {
+          "id": "advisor-m05-method",
+          "kind": "text",
+          "text": "为减少高强度情景对原基准记录大倍率调幅的依赖，进一步考察独立备用记录。既有备用库26条已核查记录中，按长周期频带、持续时间和处理敏感性等研究筛查条件，仅SBT、VLN、CADA及CSA四条通过，其中SBT与VLN属于同一地震事件。取每事件一条记录，形成两组各含三事件的候选组合。在基准目标谱的1.47874～10 s频段（31个采样点）对每组的平均谱进行受限最小二乘拟合，单条记录倍率限定为0.5～3.0。该限制及最大谱偏差20%的判别值为本文的候选筛查条件，不作为规范规定。",
+          "style": "Normal",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "advisor-m05-caption",
+          "kind": "caption",
+          "text": "表3-23　高强度候选地震动组合的受限谱拟合结果",
+          "style": "Caption",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "advisor-m05-table",
+          "kind": "table",
+          "rows": [
+            [
+              "目标谱倍率",
+              "优选候选台站",
+              "各记录倍率",
+              "相对偏差RMS/%",
+              "最大绝对偏差/%",
+              "筛查结果"
+            ],
+            [
+              "2",
+              "SBT、CADA、CSA",
+              "1.333、0.500、1.117",
+              "23.68",
+              "46.63",
+              "不满足"
+            ],
+            [
+              "3",
+              "SBT、CADA、CSA",
+              "2.142、0.500、1.753",
+              "22.39",
+              "44.97",
+              "不满足"
+            ],
+            [
+              "4",
+              "SBT、CADA、CSA",
+              "2.950、0.500、2.389",
+              "21.77",
+              "44.14",
+              "不满足"
+            ],
+            [
+              "6",
+              "SBT、CADA、CSA",
+              "3.000、2.444、3.000",
+              "27.06",
+              "46.31",
+              "不满足"
+            ]
+          ]
+        },
+        {
+          "id": "advisor-m05-finding",
+          "kind": "text",
+          "text": "两组候选在各强度尺度下均未满足20%最大偏差筛查条件。按相对偏差均方根选取的较优组合均为SBT、CADA及CSA，最大绝对偏差为44.14%～46.63%。在6倍目标谱情景下，两条记录倍率达到设定上限3.0，且一阶周期处平均谱低于目标谱25.16%。因此，现有备用记录既不能满足候选波组的事件数量要求，也不能通过本节采用的谱形筛查，尚不能作为新增正式高强度地震动输入。应保留基准七波组及强度敏感性结果，另行扩大具有充分长周期有效频带的天然地震动来源。",
+          "style": "Normal",
+          "has_math": false,
+          "has_media": false
+        },
+        {
           "id": "s2-prob-example",
           "kind": "text",
           "style": "Normal",
@@ -8814,6 +8884,20 @@
         "s2-ref-67",
         "v18-ref"
       ]
+    },
+    "advisor_m05_screen_20261215": {
+      "source_blobs": {
+        "public/thesis-studio/seismic-archive/second-suite/ordinary-rescreen/rescreen.json": "83edd1ebbe7533723451823e747bf942a0f5b73a",
+        "public/thesis-studio/seismic-archive/v7/suite_spectrum.csv": "75460c052108d160410ad40872bb29ac663cdc44",
+        "public/thesis-studio/seismic-archive/second-suite/ordinary-rescreen/spec_EMSC-20161030_0000029_SBT.csv": "3f62ebc72d3174d7e38fd30dec873368e1d7a7b4",
+        "public/thesis-studio/seismic-archive/second-suite/ordinary-rescreen/spec_EMSC-20160824_0000006_CADA.csv": "3ff46848f36a4d82ae171480241c0aeb313a4ebb",
+        "public/thesis-studio/seismic-archive/second-suite/ordinary-rescreen/spec_EMSC-20161026_0000095_CSA.csv": "1143a35d0389e3975f989e6079c945f251032eb8",
+        "public/thesis-studio/seismic-archive/second-suite/ordinary-rescreen/spec_EMSC-20161030_0000029_VLN.csv": "dc09a3d355d2ba30bc0eb03882f7dbdc75e27626"
+      },
+      "scope": "strict archived ordinary alternatives, bounded relative least squares, not formal design suite",
+      "candidate_count": 4,
+      "events": 3,
+      "table": "3-23"
     }
   }
 }
