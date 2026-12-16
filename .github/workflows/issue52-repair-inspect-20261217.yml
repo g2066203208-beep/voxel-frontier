@@ -1,0 +1,44 @@
+name: Inspect current repair targets without solver
+on:
+  push:
+    branches: [fix/issue52-evidence-thesis-20261217]
+    paths: ['.github/workflows/issue52-repair-inspect-20261217.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts
+            public/thesis-studio
+            .github/workflows
+            package.json
+      - name: Inspect scientific and browser contracts
+        run: |
+          python - <<'PY'
+          import json,re,pathlib
+          root=pathlib.Path('public/thesis-studio')
+          for p in root.glob('*.js'):
+              s=p.read_text()
+              if any(x in s for x in ['evidence-dataset','evidence-detail','data-dataset']):
+                  print('EVIDENCE_FILE',p)
+                  for i,l in enumerate(s.splitlines()):
+                      if any(x in l for x in ['evidence-dataset','evidence-detail','data-dataset','evidence-select','evidence-nav','evidence-categories']):print(i+1,l[:1500])
+          for p in pathlib.Path('.github/workflows').glob('*'):
+              s=p.read_text()
+              if 'qa-jiayu-browser' in s or 'Paper Studio CI' in s:print('QA_WORKFLOW',p,s[:6500])
+          j=json.loads((root/'editor-data/manuscript-advisor-v31.json').read_text())
+          print('METADATA',json.dumps({k:v for k,v in j.items() if k!='chapters'},ensure_ascii=False)[:11000])
+          for c in j['chapters']:
+              print('CHAPTER',c['id'],c['title'])
+              for i,b in enumerate(c['blocks']):
+                  t=b.get('text','')
+                  if c['id'] in ['05','06'] or ('[38]' in t) or re.search(r'rigid|shaft|native|rotat|summary|method|contrib',b.get('id',''),re.I):print('BLOCK',c['id'],i,json.dumps(b,ensure_ascii=False)[:3500])
+          print('BUILD_SCRIPTS',[str(p) for p in pathlib.Path('scripts').glob('*') if re.search('thesis|advisor|docx|word|export|pdf',p.name,re.I)])
+          print('PACKAGE',pathlib.Path('package.json').read_text()[:5000])
+          PY

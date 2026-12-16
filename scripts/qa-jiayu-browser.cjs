@@ -4,7 +4,7 @@ const assert=require("node:assert/strict");
 const path=require("node:path");
 const fs=require("node:fs");
 const {chromium}=require("playwright");
-const URL_SITE="https://g2066203208-beep.github.io/voxel-frontier/thesis-studio/";
+const URL_SITE=process.env.STUDIO_BASE_URL||"https://g2066203208-beep.github.io/voxel-frontier/thesis-studio/";
 const out=path.join(process.cwd(),"artifacts","ui");
 fs.mkdirSync(out,{recursive:true});
 async function main(){
@@ -13,7 +13,7 @@ async function main(){
  const fail=[];
  page.on("pageerror",e=>{const trace=e.stack||e.message;fail.push("PAGE_ERROR "+trace);console.error("CHROMIUM_PAGE_ERROR",trace)});
  page.on("response",r=>{
-  if(r.status()===404&&r.url().includes("/voxel-frontier/thesis-studio/"))fail.push("MISSING_ASSET "+r.url());
+  if(r.status()===404&&r.url().includes(new URL(URL_SITE).pathname))fail.push("MISSING_ASSET "+r.url());
  });
  const response=await page.goto(URL_SITE,{waitUntil:"domcontentloaded",timeout:60000});
  assert.equal(response.status(),200,"site HTTP 200");
@@ -31,42 +31,74 @@ async function main(){
  // T091 direct original-data views: no GitHub navigation/download required.
  await page.locator('button[data-view="evidence"]').click();
  await page.locator("#evidence-view").waitFor({state:"visible",timeout:15000});
- await page.locator("#evidence-reader .evidence-detail .evidence-table tbody tr").first().waitFor({timeout:30000});
- assert.equal(await page.locator("#evidence-reader .evidence-dataset-card").count(),11,
-   "9 source tables + one real-wave source status + 92 parameter archive");
- assert.equal(await page.locator("#evidence-reader .evidence-detail .evidence-table tbody tr").count(),31,
-   "ERA5 full source bin table should have 31 rows");
- assert.ok((await page.locator("#evidence-reader").innerText()).includes("184,080"),
-   "ERA5 full 21-year source clock visible");
+ await page.waitForFunction(()=>["complete","failed"].includes(document.querySelector("#evidence-reader")?.dataset.renderState),null,{timeout:60000});
+ const sourceErrors=await page.locator("#evidence-reader .evidence-error").allTextContents();
+ assert.equal(await page.locator("#evidence-reader").getAttribute("data-render-state"),"complete","original sources render or explicitly disclose known absence; unexpected load errors: "+JSON.stringify(sourceErrors));
+ assert.equal(await page.locator("#evidence-reader .evidence-error").count(),0,"no swallowed source fetch/table errors");
+ const evidenceResponse=await page.request.get(new URL("./primary-data/manifest.json",URL_SITE).href);
+ assert.ok(evidenceResponse.ok(),"original data manifest accessible");
+ const evidenceManifest=await evidenceResponse.json();
+ assert.equal(evidenceManifest.datasets.length,9,"nine archived source datasets retained");
+ const expectedEvidenceIds=[...evidenceManifest.datasets.map(x=>x.id),"esm-full","model-92"].sort();
+ const evidenceArticles=page.locator("#evidence-reader .evidence-record-full[data-evidence-id]");
+ assert.equal(await evidenceArticles.count(),11,"nine source datasets plus waveform and model parameter archive rendered inline");
+ assert.deepEqual((await evidenceArticles.evaluateAll(nodes=>nodes.map(x=>x.dataset.evidenceId))).sort(),expectedEvidenceIds,"all original dataset identities present exactly once");
+ const era5Record=page.locator('#evidence-reader [data-evidence-id="era5-wind-bins"]');
+ assert.equal(await era5Record.locator(".evidence-table tbody tr").count(),31,"ERA5 source bin table has exactly 31 rows; other source tables counted separately");
+ const era5Note=evidenceManifest.datasets.find(x=>x.id==="era5-wind-bins").note;
+ assert.ok((await era5Record.innerText()).includes(era5Note),"ERA5 original provenance and derived-data limitation are displayed verbatim");
+ assert.ok(/184080/.test(era5Note.replace(/,/g,""))&&era5Note.includes("不是原始"),"derived 31-bin statistics are not falsely described as the complete raw ERA5 archive");
  await page.screenshot({path:path.join(out,"jiayu-era5-original-data.png"),fullPage:false});
- await page.locator("#evidence-reader .evidence-dataset-card").filter({hasText:"ESM三分量同步加速度"}).click();
- const esmFigure=page.locator("#evidence-reader .evidence-detail .thesis-inline-figure img");
+ const esmRecord=page.locator('#evidence-reader [data-evidence-id="esm-full"]');
+ await esmRecord.scrollIntoViewIfNeeded();
+ if(!evidenceManifest.waveform.src){assert.equal(await esmRecord.locator('[data-evidence-availability="unarchived"]').count(),1,"missing full waveform is visibly disclosed, not fabricated");}
+ const esmFigure=esmRecord.locator(".thesis-inline-figure img").first();
  await esmFigure.waitFor({timeout:25000});
  await esmFigure.scrollIntoViewIfNeeded();
  await page.waitForFunction(()=>{
-   const x=document.querySelector("#evidence-reader .evidence-detail .thesis-inline-figure img");
+   const x=document.querySelector('#evidence-reader [data-evidence-id="esm-full"] .thesis-inline-figure img');
    return x&&x.complete&&x.naturalWidth>300;
  },null,{timeout:30000});
  await page.screenshot({path:path.join(out,"jiayu-real-esm-3component-original.png"),fullPage:false});
  await page.locator('button[data-view="thesis"]').click();
  await page.locator("#thesis-view").waitFor({state:"visible",timeout:15000});
- await page.locator("#thesis-reader .thesis-full-article h2").first().waitFor({timeout:35000});
- assert.equal(await page.locator("#thesis-reader .thesis-chapter-tab").count(),6,
-  "six complete original manuscript chapters");
+ await page.locator('#publication-status-note[data-revision="V31-EVIDENCE-REPAIR-20261217"]').waitFor({timeout:15000});
+ assert.ok((await page.locator("#publication-status-note").innerText()).includes("尚非送审定稿"),"current review state is visible and does not relabel historical downloads as current");
+ await page.locator('#thesis-reader .current-thesis-content[data-render-state="complete"]').waitFor({timeout:30000});
+ assert.equal(await page.locator("#thesis-reader .thesis-chapter-tab[data-chapter]").count(),6,"six canonical current chapters");
+ const canonicalResponse=await page.request.get(new URL("./editor-data/manuscript-advisor-v31.json",URL_SITE).href);
+ assert.ok(canonicalResponse.ok(),"canonical editor manuscript accessible");
+ const canonicalBytes=await canonicalResponse.body();
+ const canonical=JSON.parse(canonicalBytes.toString("utf8"));
+ const canonicalHash=require("node:crypto").createHash("sha256").update(canonicalBytes).digest("hex");
+ assert.equal(await page.locator("#thesis-reader .current-thesis-content").getAttribute("data-source-sha256"),canonicalHash,"homepage and editor read identical JSON bytes");
+ const sixChapters=canonical.chapters.filter(c=>["01","02","03","04","05","06"].includes(c.id));
+ assert.equal(await page.locator("#thesis-reader .current-manuscript-block").count(),sixChapters.reduce((n,c)=>n+c.blocks.length,0),"all canonical blocks rendered, not old markdown excerpts");
  await page.locator('#thesis-reader .thesis-chapter-tab[data-chapter="03"]').click();
- await page.waitForFunction(()=>{
-  const x=document.querySelector("#thesis-reader .thesis-full-article");
-  return x?.innerText.includes("184080")&&x?.innerText.length>12000;
- },null,{timeout:30000});
- await page.locator("#thesis-reader .thesis-full-article .katex").first().waitFor({timeout:20000});
- assert.ok((await page.locator("#thesis-reader .thesis-full-article .katex").count())>0,
-  "real original equations must be typeset as KaTeX MathML, not raw LaTeX");
+ const currentChapter3=page.locator('#manuscript-chapter-03 .thesis-full-article');
+ assert.ok((await currentChapter3.innerText()).length>12000,"complete current chapter 3 shown");
+ assert.ok((await page.locator('#thesis-reader [data-block-id="v36-shaft-limit"]').innerText()).includes("1.2552%"),"corrected same-ramp metric visible in current reader");
+ assert.equal(await page.locator("#thesis-reader .equation-render-error").count(),0,"canonical equations render without suppressed errors");
+ await page.locator('#thesis-reader [data-thesis-mode="historical"]').click();
+ await page.locator('#thesis-reader .current-thesis-content[data-render-state="historical"]').waitFor({timeout:30000});
+ assert.equal(await page.locator('#thesis-reader .thesis-full-article[data-source="loaded"]').count(),6,"all six original historical chapters remain separately readable");
+ await page.locator('#thesis-reader [data-thesis-mode="current"]').click();
+ await page.locator('#thesis-reader .current-thesis-content[data-render-state="complete"]').waitFor({timeout:30000});
+ await page.locator('#thesis-reader .thesis-chapter-tab[data-chapter="03"]').click();
  await page.screenshot({path:path.join(out,"jiayu-six-chapter-thesis-inline.png"),fullPage:false});
  await page.locator('button[data-view="windResource"]').click();
- await page.locator('#module-view .source-inline-open').filter({hasText:"风资源证据图谱"}).click();
- await page.locator('#original-source-inline-reader .evidence-table tbody tr').first().waitFor({timeout:30000});
- assert.ok((await page.locator('#original-source-inline-reader .evidence-table tbody tr').count())>=1,
-  "GitHub research TSV displays as full original in-page table without redirect");
+ const catalogResponse=await page.request.get(new URL("./data/catalog.json",URL_SITE).href);
+ assert.ok(catalogResponse.ok(),"registered module source catalog available");
+ const catalog=await catalogResponse.json();
+ const windModule=catalog.modules.find(x=>x.id==="windResource");
+ assert.ok(windModule,"registered wind-resource module exists");
+ const tableSource=(windModule.links||[]).find(x=>x.kind!=="template"&&/\.(csv|tsv)$/i.test(x.url)&&x.url.includes("/voxel-frontier/blob/"));
+ assert.ok(tableSource,"wind-resource module retains its original registered data table");
+ const sourceDocument=page.locator('#module-view .record-source-workspace[data-module="windResource"] .record-document').filter({has:page.locator(".record-heading h2",{hasText:tableSource.label})});
+ await sourceDocument.waitFor({timeout:30000});
+ await sourceDocument.locator('.record-table tbody tr').first().waitFor({timeout:40000});
+ assert.equal(await sourceDocument.getAttribute("data-source"),"loaded","registered research table actually fetched and rendered inline");
+ assert.ok((await sourceDocument.locator('.record-table tbody tr').count())>=1,"original registered rows render without obsolete card navigation");
  await page.screenshot({path:path.join(out,"jiayu-research-source-inline.png"),fullPage:false});
  await page.locator('button[data-view="literature"]').click();
  await page.locator("#journal-original-pages .journal-page").first().waitFor({timeout:30000});

@@ -1,0 +1,22 @@
+[
+  {
+    "path": "public/thesis-studio/primary-evidence.js",
+    "old": " root.replaceChildren(E(\"p\",\"evidence-hint\",\"读取全部科研原始记录…\"));",
+    "new": " root.dataset.renderState=\"loading\";\n root.replaceChildren(E(\"p\",\"evidence-hint\",\"读取全部科研原始记录…\"));"
+  },
+  {
+    "path": "public/thesis-studio/primary-evidence.js",
+    "old": "    section.append(article);\n    await dataset(entry,article);",
+    "new": "    article.dataset.evidenceId=entry.id;\n    section.append(article);\n    await dataset(entry,article);"
+  },
+  {
+    "path": "public/thesis-studio/primary-evidence.js",
+    "old": "    section.append(article);await wave(m.waveform,article);",
+    "new": "    article.dataset.evidenceId=\"esm-full\";\n    section.append(article);await wave(m.waveform,article);"
+  },
+  {
+    "path": "public/thesis-studio/primary-evidence.js",
+    "old": "    section.append(article);await model(m.model_settings,article);",
+    "new": "    article.dataset.evidenceId=\"model-92\";\n    section.append(article);await model(m.model_settings,article);"
+  }
+]

@@ -109,7 +109,9 @@ async function wave(w,host){
   img.addEventListener("error",()=>{img.hidden=true;note.textContent="源级原图加载失败，拒绝使用替代图"});
   original.append(img,note);
   host.append(original);
-  err(host,"32,040×3全量原始数值目前尚未完成严格SHA一致性归档："+w.warning);
+  const unavailable=E("p","evidence-status-unavailable","32,040×3全量原始数值目前尚未完成严格SHA一致性归档："+w.warning);
+  unavailable.dataset.evidenceAvailability="unarchived";
+  host.append(unavailable);
   return
  }
  host.append(E("p","evidence-wave-note",w.source+" · "+w.license+" · "+w.status+" · SHA256 "+w.csv_sha256));
@@ -171,6 +173,8 @@ async function selected(host,m){
 async function show(){
  const root=document.getElementById("evidence-reader");
  if(!root)return;
+ root.dataset.renderState="loading";
+ root.dataset.renderState="loading";
  root.replaceChildren(E("p","evidence-hint","读取全部科研原始记录…"));
  try{
   const m=await load();
@@ -182,19 +186,26 @@ async function show(){
    root.append(section);
    for(const entry of m.datasets.filter(x=>x.group===group)){
     const article=E("article","evidence-detail evidence-record-full");
+    article.dataset.evidenceId=entry.id;
+    article.dataset.evidenceId=entry.id;
     section.append(article);
     await dataset(entry,article);
    }
    if(group==="地震源"){
     const article=E("article","evidence-detail evidence-record-full");
+    article.dataset.evidenceId="esm-full";
+    article.dataset.evidenceId="esm-full";
     section.append(article);await wave(m.waveform,article);
    }
    if(group==="结构历史"){
     const article=E("article","evidence-detail evidence-record-full");
+    article.dataset.evidenceId="model-92";
+    article.dataset.evidenceId="model-92";
     section.append(article);await model(m.model_settings,article);
    }
   }
- }catch(e){root.replaceChildren(E("p","evidence-error","原始科研数据无法加载："+e.message))}
+  root.dataset.renderState=root.querySelector(".evidence-error")?"failed":"complete";
+ }catch(e){root.dataset.renderState="failed";root.replaceChildren(E("p","evidence-error","原始科研数据无法加载："+e.message))}
 }
 async function showModule(id,root){
  const map={windResource:["era5-wind-bins","era5-direction"],windLoad:["ntm18-load-summary","ntm18-annual-clock"],seismic:["esm-spectrum","esm-component-peaks"],structure:["bf1-30-frequencies","bf1-rebar-31"],fatigue:["ntm18-load-summary"]};

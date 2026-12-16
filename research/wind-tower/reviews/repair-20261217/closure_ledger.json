@@ -1,0 +1,108 @@
+{
+  "scope": "Confirmed data/text/UI corrections; not a replacement for missing engineering computations",
+  "findings": [
+    {
+      "id": "A01",
+      "issue": "核心局部结构研究",
+      "status": "BLOCKED_RESEARCH",
+      "action": "未生成不存在的局部损伤或改进结果；保留已计算结果与方法边界。"
+    },
+    {
+      "id": "A02",
+      "issue": "结论与必做研究边界",
+      "status": "TEXT_FIXED_RESEARCH_PENDING",
+      "action": "明确改进及复算仍属本研究核心未完成项，不将其写成已取得成果。"
+    },
+    {
+      "id": "A03",
+      "issue": "总体路线",
+      "status": "PENDING_CODEX_REVIEW",
+      "action": "尊重用户确定的总体分工，不另造已批准路线。"
+    },
+    {
+      "id": "A04",
+      "issue": "旧升速/时间步混淆",
+      "status": "FIXED_SUMMARY",
+      "action": "删除当前警告中的错误归因，原值原文保存在不可变快照；增量数冲突显式保留待核。"
+    },
+    {
+      "id": "A05",
+      "issue": "百分比定义",
+      "status": "FIXED_ARITHMETIC",
+      "action": "统一以dt=.01 s为分母；区分绝对峰、正峰、峰峰、末值及样本RMS。"
+    },
+    {
+      "id": "A06",
+      "issue": "原生证据传输",
+      "status": "BLOCKED_MISSING_FILES",
+      "action": "指定路径未找到的summary/CSV不伪造；记录HTTP状态与待回传证据。"
+    },
+    {
+      "id": "A07",
+      "issue": "给定运动验收含义",
+      "status": "FIXED_CLAIM",
+      "action": "末角/转速一致不再被解释为独立工程动力验证。"
+    },
+    {
+      "id": "A08",
+      "issue": "刚性残量",
+      "status": "PENDING_NATIVE_EXPLANATION",
+      "action": "保留原生残量及能量记录，未把单点吻合等同于全部通过。"
+    },
+    {
+      "id": "A09",
+      "issue": "无质量警告",
+      "status": "FIXED_CRITERION_NATIVE_PENDING",
+      "action": "不得自动判无害或错误；须分析约束后活动自由度及有效惯量。"
+    },
+    {
+      "id": "A10",
+      "issue": "虚拟映射守恒",
+      "status": "FIXED_CLAIM_PHYSICS_PENDING",
+      "action": "显式区分代数守恒、虚拟目标构形与Abaqus实际运动。"
+    },
+    {
+      "id": "A11",
+      "issue": "塔身载荷范围",
+      "status": "SCOPE_PRESERVED",
+      "action": "固定中心线、近地面延拓、Cd及局部压力适用性不升级为真实全耦合。"
+    },
+    {
+      "id": "A12",
+      "issue": "前四阶模态",
+      "status": "CLAIM_FIXED_VALIDATION_PENDING",
+      "action": "不把原型复现0.79%与详细模型13.18%混用；质量/边界影响保留。"
+    },
+    {
+      "id": "A13",
+      "issue": "局部应力和损伤",
+      "status": "CLAIM_FIXED_RESULTS_PENDING",
+      "action": "动态扰动场与约1 s保存帧不是同点总应力、严格峰值或损伤证据。"
+    },
+    {
+      "id": "A14",
+      "issue": "扩展地震/停机",
+      "status": "SCOPE_PRESERVED",
+      "action": "研究谱和规定控制瞬态不得直接称正式规范设计工况。"
+    },
+    {
+      "id": "A15",
+      "issue": "工作室与文档版本",
+      "status": "UI_AND_LABEL_FIXED_EXPORT_PENDING",
+      "action": "当前在线修订稿与历史Word/PDF分开标识；浏览器完整回归另存真实结果；未伪称新Word/PDF已验收。"
+    },
+    {
+      "id": "A16",
+      "issue": "参考文献38",
+      "status": "METADATA_FIXED",
+      "action": "根据出版社正式条目补齐作者、题目、期刊、卷号、文章号和DOI；不声称全部67篇已验真。"
+    }
+  ],
+  "solvers_invoked": false,
+  "production_INPs_modified": false,
+  "formal_submission_ready": false,
+  "current_docx_pdf_verified": false,
+  "source_main": "2df7a43dc16d68e2347bf0041fc02ca7d87596f4",
+  "source_research": "382eaa2c3368242a33648e3ea1b13435e65074ca",
+  "manuscript_sha256": "29bc3fe203ee8b43586d22bd79aa031e7fce922094b96092f79d3389fe80a2e9"
+}

@@ -1,0 +1,18 @@
+{
+  "baseline": "dt_max=.01 s; ramp=5 s",
+  "comparison": "dt_max=.005 s; ramp=5 s",
+  "percentages": {
+    "end_theta": 0.0,
+    "end_omega": 0.0,
+    "ctm1_absolute_peak": 1.2551556772153944,
+    "ctm1_positive_peak": 4.556419108099959,
+    "ctm1_peak_to_peak": 2.5698251861492456,
+    "ctm1_end_abs": -7.169803802799015,
+    "ctm1_last5_rms": -0.2991959452635839,
+    "allke_end": 0.0921485140901926,
+    "allvd_end": -0.018879441105786123,
+    "allwk_end": 0.09272221761359262
+  },
+  "source_metrics_preserved": true,
+  "raw_data_independently_read": false
+}
