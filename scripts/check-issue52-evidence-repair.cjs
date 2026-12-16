@@ -33,13 +33,24 @@ assert.equal(manuscript.publication_state.current_docx_pdf_verified,false);
 assert.equal(manuscript.publication_state.historical_downloads_are_current,false);
 assert.deepEqual(manuscript.chapters.map(x=>x.id),before.chapters.map(x=>x.id));
 let blocks=0,figures=0,equations=0,tables=0;
-const ids=new Set();
+const ids=new Set(),externalFigures=[];
+const assetRoot=path.resolve("public/thesis-studio");
 for(let i=0;i<manuscript.chapters.length;i++){
  const c=manuscript.chapters[i],old=before.chapters[i];assert.equal(c.blocks.length,old.blocks.length);
  for(let n=0;n<c.blocks.length;n++){
   const b=c.blocks[n],o=old.blocks[n];assert.equal(b.id,o.id);assert.ok(b.id&&!ids.has(b.id),"unique block IDs");ids.add(b.id);blocks++;
   for(const key of ["rows","equation_latex","equation_label","figure_asset"])assert.deepEqual(b[key],o[key],b.id+" "+key+" unchanged");
-  if(b.figure_asset){figures++;assert.ok(fs.existsSync(path.resolve("public/thesis-studio",b.figure_asset)),b.figure_asset);}
+  if(b.figure_asset){
+   figures++;
+   if(/^https:\/\//i.test(b.figure_asset)){
+    const url=new URL(b.figure_asset);assert.equal(url.protocol,"https:");assert.ok(url.hostname);
+    externalFigures.push({block:b.id,url:url.href,validation:"Requires actual browser image decode; not a local file"});
+   }else{
+    assert.ok(b.figure_asset.startsWith("./"),"explicit relative local asset: "+b.figure_asset);
+    const local=path.resolve(assetRoot,b.figure_asset);assert.ok(local.startsWith(assetRoot+path.sep),"asset stays in studio");
+    assert.ok(fs.existsSync(local),b.figure_asset);
+   }
+  }
   if(b.equation_latex)equations++;if(b.kind==="table")tables++;
  }
 }
@@ -57,4 +68,5 @@ assert.ok(editor.includes("crypto.subtle.digest('SHA-256',sourceBytes)"));
 assert.ok(editor.includes("await writeStore('legacy-draft',saved)"),"old local edits preserved rather than overwritten");
 const ledger=j(review+"/closure_ledger.json");assert.equal(ledger.formal_submission_ready,false);assert.equal(ledger.findings.length,16);
 assert.equal(ledger.manuscript_sha256,sha(manuscriptPath));
+console.log("EXTERNAL_FIGURE_DECODE_REQUIRED",JSON.stringify(externalFigures));
 console.log("EVIDENCE_REPAIR_REGRESSION_PASS",JSON.stringify({cases:summary.runs.length,blocks,figures,equations,tables,raw_results_modified:false,full_tower_approved:false}));
