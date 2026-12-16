@@ -1,0 +1,458 @@
+{
+  "source_archive_manifest": "e9626f614682509cd45370effbeada6b5ec7004f1c5edda6fe5798cb824b43f2",
+  "baseline_reconstruction_max_rel_to_target": 4.4269691548327887e-10,
+  "spectral_column": "RotD50_scaled",
+  "column_scaled": true,
+  "results": {
+    "K1_CAP3": {
+      "target_multiplier": 1,
+      "raw_scale_cap": 3.0,
+      "raw_scale_floor": 0.5,
+      "scales": {
+        "EQ01": 0.6731657606415016,
+        "EQ02": 1.2099999488639857,
+        "EQ03": 1.0301800862859538,
+        "EQ04": 1.73170032607998,
+        "EQ05": 0.8013289275649771,
+        "EQ06": 3.0,
+        "EQ07": 0.6901088054426494
+      },
+      "all_period_rms": 0.0753861056231915,
+      "all_period_max_abs_error": 0.13020716430139045,
+      "focus_max_abs_error": 0.13020716430139045,
+      "research_gate": true,
+      "scope": "parameterized inherited research spectrum, not 7/8-degree engineering design certification"
+    },
+    "K2_CAP3": {
+      "target_multiplier": 2,
+      "raw_scale_cap": 3.0,
+      "raw_scale_floor": 0.5,
+      "scales": {
+        "EQ01": 2.4654070039518547,
+        "EQ02": 1.718376128345095,
+        "EQ03": 2.9206422095754214,
+        "EQ04": 3.0,
+        "EQ05": 1.7999965536680629,
+        "EQ06": 3.0,
+        "EQ07": 1.0333740270999037
+      },
+      "all_period_rms": 0.07752593026654785,
+      "all_period_max_abs_error": 0.1379938432707717,
+      "focus_max_abs_error": 0.13799384327077124,
+      "research_gate": true,
+      "scope": "parameterized inherited research spectrum, not 7/8-degree engineering design certification",
+      "candidate_files": {
+        "EQ01": {
+          "sha256": "4d7143dcbdfd85b2eccdf919f0a6a00d1f642cee4bc077b94d989b1430989f80",
+          "samples": 40000,
+          "columns": [
+            "time_s",
+            "H1_m_s2",
+            "H2_m_s2"
+          ]
+        },
+        "EQ02": {
+          "sha256": "532ee5750fa7975c2d133afcd64eb2c165aa08381b406b6b93c910d31f9ef892",
+          "samples": 20600,
+          "columns": [
+            "time_s",
+            "H1_m_s2",
+            "H2_m_s2"
+          ]
+        },
+        "EQ03": {
+          "sha256": "1b3dcaf5497fb1464e3d456cf1e54974f86b0e476a2604fe92ebfaee48487e3b",
+          "samples": 37864,
+          "columns": [
+            "time_s",
+            "H1_m_s2",
+            "H2_m_s2"
+          ]
+        },
+        "EQ04": {
+          "sha256": "885dfcfe3a2bfd86d725e88e84358f8c9f4f1af9560cc275614b49534f64e6f5",
+          "samples": 16000,
+          "columns": [
+            "time_s",
+            "H1_m_s2",
+            "H2_m_s2"
+          ]
+        },
+        "EQ05": {
+          "sha256": "3521e48dceff1ed299102172ebd6bb1058fc33ac0fd2b06a647a3d7fabf2530a",
+          "samples": 17000,
+          "columns": [
+            "time_s",
+            "H1_m_s2",
+            "H2_m_s2"
+          ]
+        },
+        "EQ06": {
+          "sha256": "80031aee80a6492bb372da886ad0821dbb339402c64e01c678c7088b1e50df8e",
+          "samples": 36000,
+          "columns": [
+            "time_s",
+            "H1_m_s2",
+            "H2_m_s2"
+          ]
+        },
+        "EQ07": {
+          "sha256": "29773fed7f1f00d50efbd3bf0a2f74157231623ecf20fdfbf11547b6ce61589c",
+          "samples": 49800,
+          "columns": [
+            "time_s",
+            "H1_m_s2",
+            "H2_m_s2"
+          ]
+        }
+      }
+    },
+    "K3_CAP3": {
+      "target_multiplier": 3,
+      "raw_scale_cap": 3.0,
+      "raw_scale_floor": 0.5,
+      "scales": {
+        "EQ01": 3.0,
+        "EQ02": 3.0,
+        "EQ03": 3.0,
+        "EQ04": 3.0,
+        "EQ05": 3.0,
+        "EQ06": 3.0,
+        "EQ07": 3.0
+      },
+      "all_period_rms": 0.08181871239539891,
+      "all_period_max_abs_error": 0.21017640522392023,
+      "focus_max_abs_error": 0.08302522949171742,
+      "research_gate": false,
+      "scope": "parameterized inherited research spectrum, not 7/8-degree engineering design certification"
+    },
+    "K4_CAP3": {
+      "target_multiplier": 4,
+      "raw_scale_cap": 3.0,
+      "raw_scale_floor": 0.5,
+      "scales": {
+        "EQ01": 3.0,
+        "EQ02": 3.0,
+        "EQ03": 3.0,
+        "EQ04": 3.0,
+        "EQ05": 3.0,
+        "EQ06": 3.0,
+        "EQ07": 3.0
+      },
+      "all_period_rms": 0.2910991943171806,
+      "all_period_max_abs_error": 0.40763230391794014,
+      "focus_max_abs_error": 0.312268922118788,
+      "research_gate": false,
+      "scope": "parameterized inherited research spectrum, not 7/8-degree engineering design certification"
+    },
+    "K6_CAP3": {
+      "target_multiplier": 6,
+      "raw_scale_cap": 3.0,
+      "raw_scale_floor": 0.5,
+      "scales": {
+        "EQ01": 3.0,
+        "EQ02": 3.0,
+        "EQ03": 3.0,
+        "EQ04": 3.0,
+        "EQ05": 3.0,
+        "EQ06": 3.0,
+        "EQ07": 3.0
+      },
+      "all_period_rms": 0.5256467480419986,
+      "all_period_max_abs_error": 0.6050882026119602,
+      "focus_max_abs_error": 0.5415126147458587,
+      "research_gate": false,
+      "scope": "parameterized inherited research spectrum, not 7/8-degree engineering design certification"
+    },
+    "K1_CAP5": {
+      "target_multiplier": 1,
+      "raw_scale_cap": 5.0,
+      "raw_scale_floor": 0.5,
+      "scales": {
+        "EQ01": 0.6220287018696525,
+        "EQ02": 0.5,
+        "EQ03": 0.5,
+        "EQ04": 1.7022115114645424,
+        "EQ05": 0.8777629847085021,
+        "EQ06": 4.207071613561271,
+        "EQ07": 0.8800637309476692
+      },
+      "all_period_rms": 0.07135360126226484,
+      "all_period_max_abs_error": 0.12843604206415193,
+      "focus_max_abs_error": 0.12843604206414694,
+      "research_gate": true,
+      "scope": "parameterized inherited research spectrum, not 7/8-degree engineering design certification"
+    },
+    "K2_CAP5": {
+      "target_multiplier": 2,
+      "raw_scale_cap": 5.0,
+      "raw_scale_floor": 0.5,
+      "scales": {
+        "EQ01": 1.576143747126782,
+        "EQ02": 2.4425599596223417,
+        "EQ03": 2.476640462541065,
+        "EQ04": 3.4885152244301056,
+        "EQ05": 1.5738105297490117,
+        "EQ06": 5.0,
+        "EQ07": 1.2302485357073731
+      },
+      "all_period_rms": 0.07662620223370002,
+      "all_period_max_abs_error": 0.13189370667228784,
+      "focus_max_abs_error": 0.13189370667228772,
+      "research_gate": true,
+      "scope": "parameterized inherited research spectrum, not 7/8-degree engineering design certification",
+      "candidate_files": {
+        "EQ01": {
+          "sha256": "d847b09081cf90d61d7ebef6ae2faa5406dfa437c7a31afef62b4d4df4ccf9c7",
+          "samples": 40000,
+          "columns": [
+            "time_s",
+            "H1_m_s2",
+            "H2_m_s2"
+          ]
+        },
+        "EQ02": {
+          "sha256": "46330687ba39668d7c7e9ffdf589f33c8d487804849458f41011d5ff9806315d",
+          "samples": 20600,
+          "columns": [
+            "time_s",
+            "H1_m_s2",
+            "H2_m_s2"
+          ]
+        },
+        "EQ03": {
+          "sha256": "c803de14f3bf083d38361cb4f79b389bd05f461ba77e336bb960516cd2e89699",
+          "samples": 37864,
+          "columns": [
+            "time_s",
+            "H1_m_s2",
+            "H2_m_s2"
+          ]
+        },
+        "EQ04": {
+          "sha256": "beee94471a0e10837b9772b1cc8e934c5231ef2ebefd4a8be47cb62f1ba6096c",
+          "samples": 16000,
+          "columns": [
+            "time_s",
+            "H1_m_s2",
+            "H2_m_s2"
+          ]
+        },
+        "EQ05": {
+          "sha256": "cf5b4ce647c9e223756ec73d095a52a1bb2fc799fadf4fa0030704b666eb883c",
+          "samples": 17000,
+          "columns": [
+            "time_s",
+            "H1_m_s2",
+            "H2_m_s2"
+          ]
+        },
+        "EQ06": {
+          "sha256": "3cbad4d534877d3d0d498ed1fffe8a2603a111aa19bd0eb216a25ed205be8f55",
+          "samples": 36000,
+          "columns": [
+            "time_s",
+            "H1_m_s2",
+            "H2_m_s2"
+          ]
+        },
+        "EQ07": {
+          "sha256": "408562c7f5cfa3b25abc014a06774dab455e6ce0ad758aabb50f57987b8033d6",
+          "samples": 49800,
+          "columns": [
+            "time_s",
+            "H1_m_s2",
+            "H2_m_s2"
+          ]
+        }
+      }
+    },
+    "K3_CAP5": {
+      "target_multiplier": 3,
+      "raw_scale_cap": 5.0,
+      "raw_scale_floor": 0.5,
+      "scales": {
+        "EQ01": 3.1164474389730206,
+        "EQ02": 3.47773228228545,
+        "EQ03": 4.483053771860602,
+        "EQ04": 5.0,
+        "EQ05": 2.440269846357464,
+        "EQ06": 5.0,
+        "EQ07": 1.5539780616982062
+      },
+      "all_period_rms": 0.07853129611607673,
+      "all_period_max_abs_error": 0.13541027741561495,
+      "focus_max_abs_error": 0.13541027741561495,
+      "research_gate": true,
+      "scope": "parameterized inherited research spectrum, not 7/8-degree engineering design certification",
+      "candidate_files": {
+        "EQ01": {
+          "sha256": "b855e2a0240da843f19cb29e9fd98eab2728e61f93ee1ef950683f7ebaee6ccc",
+          "samples": 40000,
+          "columns": [
+            "time_s",
+            "H1_m_s2",
+            "H2_m_s2"
+          ]
+        },
+        "EQ02": {
+          "sha256": "4c6a9dfe14a1f29724ab68d20bfb10eed784453f5175dc438a5ac4ed9f2e8728",
+          "samples": 20600,
+          "columns": [
+            "time_s",
+            "H1_m_s2",
+            "H2_m_s2"
+          ]
+        },
+        "EQ03": {
+          "sha256": "3c85dfc9a5c08d99dd6045158661de89acc7cee95a1d899a16dc03bf9eadfcda",
+          "samples": 37864,
+          "columns": [
+            "time_s",
+            "H1_m_s2",
+            "H2_m_s2"
+          ]
+        },
+        "EQ04": {
+          "sha256": "bae8c4c84ff274bc19d45b3496f2ee9ff80faeb1071358ad86112ff4b211db03",
+          "samples": 16000,
+          "columns": [
+            "time_s",
+            "H1_m_s2",
+            "H2_m_s2"
+          ]
+        },
+        "EQ05": {
+          "sha256": "5a2ca15135835cad04e4aa7699fb3cea6a33b1bcef0caf860cd3f3c2c85778fe",
+          "samples": 17000,
+          "columns": [
+            "time_s",
+            "H1_m_s2",
+            "H2_m_s2"
+          ]
+        },
+        "EQ06": {
+          "sha256": "3cbad4d534877d3d0d498ed1fffe8a2603a111aa19bd0eb216a25ed205be8f55",
+          "samples": 36000,
+          "columns": [
+            "time_s",
+            "H1_m_s2",
+            "H2_m_s2"
+          ]
+        },
+        "EQ07": {
+          "sha256": "1e3ac0dcf0658d687e10aa7519894c97769a1b2337f306e08e20582679571ca5",
+          "samples": 49800,
+          "columns": [
+            "time_s",
+            "H1_m_s2",
+            "H2_m_s2"
+          ]
+        }
+      }
+    },
+    "K4_CAP5": {
+      "target_multiplier": 4,
+      "raw_scale_cap": 5.0,
+      "raw_scale_floor": 0.5,
+      "scales": {
+        "EQ01": 5.0,
+        "EQ02": 5.0,
+        "EQ03": 5.0,
+        "EQ04": 5.0,
+        "EQ05": 3.86507468190319,
+        "EQ06": 5.0,
+        "EQ07": 2.70291854637092
+      },
+      "all_period_rms": 0.07070922453980642,
+      "all_period_max_abs_error": 0.14388971093907044,
+      "focus_max_abs_error": 0.11453628411270111,
+      "research_gate": true,
+      "scope": "parameterized inherited research spectrum, not 7/8-degree engineering design certification",
+      "candidate_files": {
+        "EQ01": {
+          "sha256": "b7d977f4c62922acd46c418e048f2fbb441acabfdd318344ebf9788bebfbf4ae",
+          "samples": 40000,
+          "columns": [
+            "time_s",
+            "H1_m_s2",
+            "H2_m_s2"
+          ]
+        },
+        "EQ02": {
+          "sha256": "cfa09cf039b0f55f673bcbc0fb20f6e2826d9b08ce2462c096c5253e1908722d",
+          "samples": 20600,
+          "columns": [
+            "time_s",
+            "H1_m_s2",
+            "H2_m_s2"
+          ]
+        },
+        "EQ03": {
+          "sha256": "8f47464ea8fa83830e091699b6ca699f67e900f2fee9b7e2a04fc1c1c3005d45",
+          "samples": 37864,
+          "columns": [
+            "time_s",
+            "H1_m_s2",
+            "H2_m_s2"
+          ]
+        },
+        "EQ04": {
+          "sha256": "bae8c4c84ff274bc19d45b3496f2ee9ff80faeb1071358ad86112ff4b211db03",
+          "samples": 16000,
+          "columns": [
+            "time_s",
+            "H1_m_s2",
+            "H2_m_s2"
+          ]
+        },
+        "EQ05": {
+          "sha256": "60d08d5e1ad308ffa3677832e07f3322cb1eaf7f3f166509392b5b42b8387454",
+          "samples": 17000,
+          "columns": [
+            "time_s",
+            "H1_m_s2",
+            "H2_m_s2"
+          ]
+        },
+        "EQ06": {
+          "sha256": "3cbad4d534877d3d0d498ed1fffe8a2603a111aa19bd0eb216a25ed205be8f55",
+          "samples": 36000,
+          "columns": [
+            "time_s",
+            "H1_m_s2",
+            "H2_m_s2"
+          ]
+        },
+        "EQ07": {
+          "sha256": "b09b6a94ae1a6361475e9e320cc54ef75befce0dcf6549c5c6e996c7b69a659e",
+          "samples": 49800,
+          "columns": [
+            "time_s",
+            "H1_m_s2",
+            "H2_m_s2"
+          ]
+        }
+      }
+    },
+    "K6_CAP5": {
+      "target_multiplier": 6,
+      "raw_scale_cap": 5.0,
+      "raw_scale_floor": 0.5,
+      "scales": {
+        "EQ01": 5.0,
+        "EQ02": 5.0,
+        "EQ03": 5.0,
+        "EQ04": 5.0,
+        "EQ05": 5.0,
+        "EQ06": 5.0,
+        "EQ07": 5.0
+      },
+      "all_period_rms": 0.214733433490054,
+      "all_period_max_abs_error": 0.3418136710199333,
+      "focus_max_abs_error": 0.2358543579097644,
+      "research_gate": false,
+      "scope": "parameterized inherited research spectrum, not 7/8-degree engineering design certification"
+    }
+  }
+}

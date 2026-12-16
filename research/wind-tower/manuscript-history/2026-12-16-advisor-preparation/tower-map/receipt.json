@@ -1,0 +1,162 @@
+{
+  "NTM": {
+    "artifact": 16880676252,
+    "BTS_sha256": "c3bc8ad0ff601414ce218ffc0adfc416b009dd7fe408dc1aa7ab056d7ecba94c",
+    "header": {
+      "id": 8,
+      "nz": 51,
+      "ny": 51,
+      "ntwr": 16,
+      "nt": 16000,
+      "dt": 0.05000000074505806,
+      "zmin": 1.368804931640625,
+      "zmax": 261.3688049316406,
+      "zbottom": 61.368804931640625,
+      "zhub": 161.36880493164062,
+      "duplicate_plane_max_m_s": 0.0
+    },
+    "rho": 1.225,
+    "Cd": 0.5,
+    "covered_height_m": 158.00000272999995,
+    "force_x_N": {
+      "mean": 96904.07822352329,
+      "std": 21205.04545154739,
+      "min": 44737.1216016734,
+      "max": 164956.96928468885,
+      "abs_peak": 164956.96928468885
+    },
+    "first_moment_x_Nm": {
+      "mean": 8165767.116474568,
+      "std": 1806665.010231741,
+      "min": 3731704.1622648328,
+      "max": 14285260.377609208,
+      "abs_peak": 14285260.377609208
+    },
+    "force_y_N": {
+      "mean": -66.28128437374018,
+      "std": 2309.519491745022,
+      "min": -8569.842732755815,
+      "max": 8764.484145914237,
+      "abs_peak": 8764.484145914237
+    },
+    "first_moment_y_Nm": {
+      "mean": -2250.8234165205517,
+      "std": 201477.63293791903,
+      "min": -730081.561986532,
+      "max": 896019.9038518639,
+      "abs_peak": 896019.9038518639
+    },
+    "ring_force_error_N": 2.3283064365386963e-10,
+    "ring_first_moment_error_Nm": 1.6763806343078613e-08,
+    "geometry_gaps": [],
+    "native_lowest_wind_m": 1.368804931640625,
+    "near_ground_assumption": "linear to zero velocity at ground, constant continuation sensitivity only",
+    "constant_minus_linear_peak_force_N": 965.8417898327918,
+    "constant_minus_linear_peak_moment_Nm": 495.1998587608088,
+    "candidate_FE_mapping": {
+      "matrix": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "ramp_s": 10,
+      "amplitudes": 144,
+      "node_force_residual_N": 2.3283064365386963e-10,
+      "node_moment_residual_Nm": 1.6763806343078613e-08
+    },
+    "status": "FULL_HEIGHT_MODELED_TOWER_DRAG_CANDIDATE",
+    "scope": "stationary centerline wind, circular drag; near-ground modeled; native ring node candidates only; no relative motion, interference, RNA loads or Abaqus solution"
+  },
+  "1ETM": {
+    "artifact": 16883310285,
+    "BTS_sha256": "08417f096bd9ad99d64f507860a3299269785f8d215ef383ec69277c7d51da26",
+    "header": {
+      "id": 8,
+      "nz": 51,
+      "ny": 51,
+      "ntwr": 16,
+      "nt": 16000,
+      "dt": 0.05000000074505806,
+      "zmin": 1.368804931640625,
+      "zmax": 261.3688049316406,
+      "zbottom": 61.368804931640625,
+      "zhub": 161.36880493164062,
+      "duplicate_plane_max_m_s": 0.0
+    },
+    "rho": 1.225,
+    "Cd": 0.5,
+    "covered_height_m": 158.00000272999995,
+    "force_x_N": {
+      "mean": 99480.92161543442,
+      "std": 26977.372284339595,
+      "min": 36814.660181212654,
+      "max": 188949.16271841395,
+      "abs_peak": 188949.16271841395
+    },
+    "first_moment_x_Nm": {
+      "mean": 8340138.571417973,
+      "std": 2296066.852544142,
+      "min": 2980888.925826039,
+      "max": 16392286.962415522,
+      "abs_peak": 16392286.962415522
+    },
+    "force_y_N": {
+      "mean": -96.7384812694303,
+      "std": 3014.5065461452136,
+      "min": -11755.841445498974,
+      "max": 11451.06388951477,
+      "abs_peak": 11755.841445498974
+    },
+    "first_moment_y_Nm": {
+      "mean": -3428.394314391592,
+      "std": 260392.13413787875,
+      "min": -959234.0801738905,
+      "max": 1200546.4774628582,
+      "abs_peak": 1200546.4774628582
+    },
+    "ring_force_error_N": 2.6193447411060333e-10,
+    "ring_first_moment_error_Nm": 2.2351741790771484e-08,
+    "geometry_gaps": [],
+    "native_lowest_wind_m": 1.368804931640625,
+    "near_ground_assumption": "linear to zero velocity at ground, constant continuation sensitivity only",
+    "constant_minus_linear_peak_force_N": 1294.5559436175745,
+    "constant_minus_linear_peak_moment_Nm": 663.7359526018961,
+    "candidate_FE_mapping": {
+      "matrix": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "ramp_s": 10,
+      "amplitudes": 144,
+      "node_force_residual_N": 2.6193447411060333e-10,
+      "node_moment_residual_Nm": 2.0489096641540527e-08
+    },
+    "status": "FULL_HEIGHT_MODELED_TOWER_DRAG_CANDIDATE",
+    "scope": "stationary centerline wind, circular drag; near-ground modeled; native ring node candidates only; no relative motion, interference, RNA loads or Abaqus solution"
+  }
+}
