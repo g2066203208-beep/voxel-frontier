@@ -1,0 +1,45 @@
+name: Archive validated distributed load contribution figure
+on:
+  push:
+    branches: [research/advisor-highwind-prep-20261215]
+    paths: ['.github/workflows/advisor-contribution-archive-20261216.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/advisor-highwind-prep-20261215
+          sparse-checkout: |
+            research/wind-tower/governance/
+            public/thesis-studio/thesis-figures/
+      - name: Archive exact successful contribution outputs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          curl -fLsS --retry 3 -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/16961331520/zip" -o contribution.zip
+          unzip -tq contribution.zip
+          unzip -q contribution.zip -d /tmp/contribution
+          root=research/wind-tower/manuscript-history/2026-12-16-load-contribution
+          mkdir -p "$root"
+          cp "$(find /tmp/contribution -name receipt.json)" "$root/"
+          cp "$(find /tmp/contribution -name statistics.csv)" "$root/"
+          cp "$(find /tmp/contribution -name V35-external-moment-history-psd.svg)" public/thesis-studio/thesis-figures/
+          sha256sum contribution.zip > "$root/archive.sha256"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f --sparse "$root" public/thesis-studio/thesis-figures/V35-external-moment-history-psd.svg
+          git diff --cached --quiet && exit 0
+          git commit -m 'research: archive original external load contribution statistics and scientific plot'
+          for attempt in 1 2 3; do
+            git fetch --depth=30 origin research/advisor-highwind-prep-20261215
+            git rebase FETCH_HEAD
+            if git push origin HEAD:research/advisor-highwind-prep-20261215; then exit 0; fi
+          done
+          exit 1
