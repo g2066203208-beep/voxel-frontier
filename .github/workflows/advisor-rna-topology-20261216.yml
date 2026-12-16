@@ -1,0 +1,37 @@
+name: Audit native R57 RNA topology without solver
+on:
+  push:
+    branches: [research/advisor-highwind-prep-20261215]
+    paths: ['.github/workflows/advisor-rna-topology-20261216.yml','research/wind-tower/experiments/ADVISOR_RNA_NATIVE_20261216/audit_r57_topology.py']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  topology:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            research/wind-tower/experiments/ADVISOR_RNA_NATIVE_20261216/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==1.26.4
+      - name: Recover verified baseline INP
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl -fLsS --retry 3 -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/16948217892/zip" -o baseline.zip
+          unzip -tq baseline.zip
+          unzip -q baseline.zip -d baseline
+      - name: Inspect actual beam elements and constraints
+        run: python research/wind-tower/experiments/ADVISOR_RNA_NATIVE_20261216/audit_r57_topology.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: R57-native-RNA-topology
+          path: rna-topology/
+          retention-days: 90
