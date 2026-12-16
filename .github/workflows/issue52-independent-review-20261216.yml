@@ -7,7 +7,7 @@ on:
       - 'research/wind-tower/experiments/ISSUE52_INDEPENDENT_REVIEW_20261216/**'
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 jobs:
   review:
     runs-on: ubuntu-latest
