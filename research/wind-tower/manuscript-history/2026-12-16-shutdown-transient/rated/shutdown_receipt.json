@@ -1,0 +1,26 @@
+{
+  "case_speed_m_s": 11.4,
+  "event_time_s": 120,
+  "pre_power_kW": 9970.970955382969,
+  "post_peak_abs_power_kW": 0.0,
+  "pre_gen_torque_kNm": 198.94368722650412,
+  "post_peak_abs_torque_kNm": 0.0,
+  "pre_mean_rpm": 9.572127007228966,
+  "max_rpm_after_event": 11.244572923745364,
+  "final_mean_rpm": 0.025336986870924862,
+  "final_pitch_deg": [
+    89.99972043047882,
+    89.99972043047882,
+    89.99972043047882
+  ],
+  "pitch_rates_deg_s": [
+    2.0,
+    2.0,
+    2.0
+  ],
+  "peak_tower_base_My_kNm_before": 219628.93649966829,
+  "peak_tower_base_My_kNm_after": 219919.3167445251,
+  "status": "GENERATOR_TRIP_FEATHER_TRANSIENT_PASS",
+  "rotor_stopped": true,
+  "scope": "prescribed override + generator trip, retained native mechanical brake setting; no certification of turbine emergency shutdown"
+}
