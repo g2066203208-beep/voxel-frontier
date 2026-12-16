@@ -1,0 +1,84 @@
+name: Repair and verify current production editor contract
+on:
+  push:
+    branches: [fix/issue52-evidence-thesis-20261217]
+    paths: ['.github/workflows/repair-live-editor-contract-20261217.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: fix/issue52-evidence-thesis-20261217
+          sparse-checkout: |
+            tests
+            .github/workflows
+            public/thesis-studio/editor-data
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Use actual canonical JSON and content fingerprint in existing full editor tests
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          p=Path('tests/thesis-live-e2e.cjs');s=p.read_text()
+          old="const source = JSON.parse(fs.readFileSync(path.join(__dirname,'../public/thesis-studio/editor-data/manuscript-v8-bem.json'),'utf8'));"
+          new="const sourceBytes=fs.readFileSync(path.join(__dirname,'../public/thesis-studio/editor-data/manuscript-advisor-v31.json'));\nconst source=JSON.parse(sourceBytes.toString('utf8'));\nconst sourceSha=require('node:crypto').createHash('sha256').update(sourceBytes).digest('hex');"
+          if old in s:
+              assert s.count(old)==1;s=s.replace(old,new)
+              assert s.count('meta.includes(source.source.sha256.slice(0,16))')==1
+              s=s.replace('meta.includes(source.source.sha256.slice(0,16))','meta.includes(sourceSha.slice(0,16))')
+              s=s.replace("checks.json_contains_edit=true;","assert.equal(JSON.parse(fs.readFileSync(p1,'utf8')).base_sha256,sourceSha,'exported patch base is the exact canonical JSON, not historical Word');\n  checks.json_contains_edit=true;")
+              s=s.replace("console.log('LIVE_THESIS_EDITOR_E2E_PASS',JSON.stringify({version,checks,source_title:titleBlock?.text,url:SITE}));","console.log('LIVE_THESIS_EDITOR_E2E_PASS',JSON.stringify({version,source_sha256:sourceSha,checks,source_title:titleBlock?.text,url:SITE}));")
+              p.write_text(s)
+          else:assert new in s
+          for marker in ['reload_retains_edit_and_preview','local_test_reverted','html_contains_edit_and_all_figure_table_equation_blocks','live_toc_from_chapter_headings','chapter_navigation_figures_tables_math']:
+              assert marker in s,marker
+          w=Path('.github/workflows/thesis-live-e2e.yml');text=w.read_text()
+          target="      - 'public/thesis-studio/editor-data/manuscript-v8-bem.json'"
+          added="      - 'public/thesis-studio/editor-data/manuscript-advisor-v31.json'"
+          if added not in text:
+              assert text.count(target)==1;text=text.replace(target,target+'\n'+added);w.write_text(text)
+          print('CURRENT_SOURCE_EDITOR_CONTRACT_FIXED; all edit/save/preview/export/revert checks retained')
+          PY
+          node --check tests/thesis-live-e2e.cjs
+      - name: Install isolated browser runner
+        run: |
+          npm install --prefix /tmp/current-editor --no-save --ignore-scripts playwright@1.56.1
+          /tmp/current-editor/node_modules/.bin/playwright install --with-deps chromium > /tmp/editor-browser-install.log 2>&1 || { tail -80 /tmp/editor-browser-install.log; exit 1; }
+      - name: Actual production edit save reload preview export and restore
+        env:
+          NODE_PATH: /tmp/current-editor/node_modules
+        run: |
+          set -euo pipefail
+          node tests/thesis-live-e2e.cjs 2>&1 | tee live-editor-contract.log
+      - name: Preserve verified test contract, not user browser edits
+        run: |
+          set -euo pipefail
+          git config user.name 'CAE evidence repair'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add tests/thesis-live-e2e.cjs .github/workflows/thesis-live-e2e.yml
+          if ! git diff --cached --quiet; then
+            git commit -m 'test: validate production editor against current manuscript bytes and patch provenance'
+            for attempt in 1 2 3; do
+              git fetch --depth=30 origin fix/issue52-evidence-thesis-20261217
+              git rebase FETCH_HEAD
+              if git push origin HEAD:fix/issue52-evidence-thesis-20261217; then break; fi
+              test "$attempt" != 3
+            done
+          fi
+          git rev-parse HEAD > verified-editor-test-commit.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: current-production-editor-verification
+          path: |
+            live-editor-contract.log
+            verified-editor-test-commit.txt
+            tests/thesis-live-e2e.cjs
+          retention-days: 90
+          if-no-files-found: warn
