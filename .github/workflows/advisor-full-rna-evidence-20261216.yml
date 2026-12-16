@@ -1,0 +1,50 @@
+name: Archive complete RNA and synchronized distributed-load validation
+on:
+  push:
+    branches: [research/advisor-highwind-prep-20261215]
+    paths: ['.github/workflows/advisor-full-rna-evidence-20261216.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/advisor-highwind-prep-20261215
+          sparse-checkout: |
+            research/wind-tower/governance/
+      - name: Recover actual verification receipts and complete load resultant time histories
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          root=research/wind-tower/manuscript-history/2026-12-16-rna-full
+          mkdir -p "$root"
+          while read -r name id; do
+            mkdir -p "/tmp/$name" "$root/$name"
+            curl -fLsS --retry 3 -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" -o "/tmp/$name.zip"
+            unzip -tq "/tmp/$name.zip"
+            unzip -q "/tmp/$name.zip" -d "/tmp/$name"
+            sha256sum "/tmp/$name.zip" > "$root/$name/archive.sha256"
+            cd "/tmp/$name"
+            find . -type f \( -name 'receipt.json' -o -name 'mesh_inventory.json' -o -name 'replay_comparison.json' -o -name 'external_resultants.csv' -o -name 'native_rotor_schedule.csv' -o -name 'diagnostic.csv' -o -name 'wrench_closure.csv' -o -name '*.inp' \) -exec cp --parents '{}' "$GITHUB_WORKSPACE/$root/$name/" \;
+            cd "$GITHUB_WORKSPACE"
+          done <<'EOF'
+          native-NTM 16958508372
+          native-1ETM 16957808911
+          mapping-NTM 16960751332
+          mapping-1ETM 16959639008
+          distributed-NTM 16959764057
+          distributed-1ETM 16960923529
+          shaft 16961081374
+          EOF
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f --sparse "$root"
+          git diff --cached --quiet && exit 0
+          git commit -m 'research: archive complete RNA load mapping and shaft preparation with true time histories'
+          git push origin HEAD:research/advisor-highwind-prep-20261215
