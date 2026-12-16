@@ -90,16 +90,16 @@ def parse(case):
                 current_step=line
                 dynamic=bool(re.search(r'name\s*=\s*DYN_',line,re.I))
             if key=='*END STEP':dynamic=False
-            if case=='EQ04' and key in ('*STEP','*BOUNDARY','*AMPLITUDE','*BASE MOTION','*DYNAMIC'): print('EQ04_KEY',dynamic,line,flush=True)
+            if case=='EQ04' and key in ('*STEP','*BOUNDARY','*AMPLITUDE','*BASE MOTION','*DYNAMIC','*DLOAD'): print('EQ04_KEY',dynamic,line,flush=True)
             if key=='*AMPLITUDE':
                 m=re.search(r'(?i)\bname\s*=\s*([^,]+)',line);assert m,line
                 name=m[1].strip().upper();header=line
-            elif dynamic and key in ('*CLOAD','*BOUNDARY','*BASE MOTION'):
+            elif dynamic and key in ('*CLOAD','*BOUNDARY','*BASE MOTION','*DLOAD'):
                 m=re.search(r'(?i)\bamplitude\s*=\s*([^,]+)',line)
                 if m:refs.append({'keyword':key,'amplitude':m[1].strip().upper(),'header':line,'data':[]})
         elif name is not None:
             vals.extend(float(q) for q in line.split(',') if q.strip())
-        elif dynamic and key in ('*CLOAD','*BOUNDARY','*BASE MOTION') and refs:
+        elif dynamic and key in ('*CLOAD','*BOUNDARY','*BASE MOTION','*DLOAD') and refs:
             # Only attach data to an explicitly amplitude-bearing keyword.
             if refs[-1]['keyword']==key:refs[-1]['data'].append(line)
     flush()
@@ -128,8 +128,8 @@ parsed={c:parse(c) for c in selected}
 pairs={}
 for wind in ['NTM','1ETM']:
     wr=compare(parsed[wind+'_FULL'],parsed[wind+'_EQ04'],0,'*CLOAD')
-    er=compare(parsed['EQ04'],parsed[wind+'_EQ04'],30,'*BOUNDARY')
+    er=compare(parsed['EQ04'],parsed[wind+'_EQ04'],30,'*DLOAD')
     pairs[wind]={'wind':wr,'earthquake':er,'wind_count':len(wr),'earthquake_count':len(er),'status':'PASS_COMMON_INTERVAL' if len(wr)==150 and len(er)==2 and all(x['status']=='PASS_COMMON_INTERVAL' for x in wr+er) else 'HOLD_PAIRING'}
 (out/'pairing.json').write_text(json.dumps(pairs,indent=2))
-print('PAIRING',[(k,x['wind_count'],x['earthquake_count'],x['status']) for k,x in pairs.items()])
+print('PAIRING',[(k,x['wind_count'],x['earthquake_count'],x['status']) for k,x in pairs.items()]); print('SEISMIC_DLOAD_REFS', [r for r in parsed['EQ04'][1] if r['keyword']=='*DLOAD']); print('EARTHQUAKE_PAIRS',[(k,v['earthquake']) for k,v in pairs.items()])
 if any(x['status']!='PASS_COMMON_INTERVAL' for x in pairs.values()):sys.exit(2)
