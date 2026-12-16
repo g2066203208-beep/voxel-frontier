@@ -1,0 +1,224 @@
+{
+  "archive_index_count": 50,
+  "results": {
+    "spin": {
+      "source_sha256": "5180614ba1bc6da497de4cfc56ebdfa56f6b2c29ce6adb9371de0db0c229e931",
+      "native_sha256": "786fae89c1844661f6b0ea875b622b112accdd8819271f5c752561cbdbee8fe1",
+      "odb_sha256": "f4f8bf0b13bc7b14dd0e208524d1cd2bdfcd6868e44d324e138c270e6c2aa2ba",
+      "odb_bytes": 15676240,
+      "exact_expected_input_diff": true,
+      "original_mass_kg": 676727.2338445096,
+      "repaired_mass_kg": 676727.2338445096,
+      "original_mass_features": 155,
+      "rigid_rotor_point_mass_inertia_kg_m2": 155887366.27475291,
+      "rigid_startup_torque_estimate_Nm": 313430146.992784,
+      "rotor_point_mass_kg": 230687.23384450964,
+      "original_density_error_confirmed": true,
+      "native_completed": true,
+      "root_trajectory_recomputed_max_error_m": 1.6160475029458845e-06,
+      "rotation": {
+        "count": 1004,
+        "peak_abs": 9.801769256591797,
+        "peak_t": 10.0,
+        "final": 9.801769256591797
+      },
+      "velocity": {
+        "count": 1004,
+        "peak_abs": 1.0053097009658813,
+        "peak_t": 0.6299999952316284,
+        "final": 1.0053097009658813
+      },
+      "connector_torque": {
+        "count": 1004,
+        "peak_abs": 591259968.0,
+        "peak_t": 8.979999542236328,
+        "final": -429473440.0
+      },
+      "connector_reaction_moment": {
+        "count": 1004,
+        "peak_abs": 591259968.0,
+        "peak_t": 8.979999542236328,
+        "final": -429473440.0
+      },
+      "steady_torque_abs_peak_after_2s_Nm": 591259968.0,
+      "energy": {
+        "variables": {
+          "ALLKE": {
+            "count": 1004,
+            "peak_abs": 190857696.0,
+            "peak_t": 6.110000133514404,
+            "final": 40686052.0
+          },
+          "ALLIE": {
+            "count": 1004,
+            "peak_abs": 29854276.0,
+            "peak_t": 0.5199999809265137,
+            "final": 19439194.0
+          },
+          "ALLWK": {
+            "count": 1004,
+            "peak_abs": 206610464.0,
+            "peak_t": 7.179999828338623,
+            "final": 85030848.0
+          },
+          "ALLVD": {
+            "count": 1004,
+            "peak_abs": 25886322.0,
+            "peak_t": 10.0,
+            "final": 25886322.0
+          },
+          "ETOTAL": {
+            "count": 1004,
+            "peak_abs": 5983028.0,
+            "peak_t": 9.579999923706055,
+            "final": 980720.6875
+          }
+        },
+        "max_energy_drift_over_peak_work": 0.028958010568138504
+      },
+      "weight_N": 6638694.164014639,
+      "native_audit": {
+        "odb": "C:\\MC\\ISSUE52_SHAFT_NATIVE_A\\spin\\s1run.odb",
+        "step": "SPIN_TEST",
+        "last_frame_time_s": 10.0,
+        "frames": 201,
+        "expected_angle_rad": 9.801769079200156,
+        "actual_angle_rad": 9.801769256591797,
+        "actual_omega_rad_s": 1.0053097009658813,
+        "max_connector_torque_abs_Nm": 591259968.0,
+        "hub_bearing_gap_m": 9.408816930043377e-20,
+        "max_root_geometry_error_m": 1.790394629664651e-06,
+        "max_nacelle_translation_m": 2.2439114518602343e-32,
+        "checks": {
+          "full_10s": true,
+          "hub_bearing_translation_closure": true,
+          "root_rotation_geometry": true,
+          "fixed_nacelle": true,
+          "final_unwrapped_rotation": true,
+          "final_angular_velocity": true
+        },
+        "status": "KINEMATIC_DIAGNOSTIC_PASS"
+      },
+      "msg_summary_lines": [
+        "TOTAL OF       1003  INCREMENTS",
+        "0  CUTBACKS IN AUTOMATIC INCREMENTATION",
+        "0  ANALYSIS WARNINGS ARE NUMERICAL PROBLEM MESSAGES",
+        "0  ANALYSIS WARNINGS ARE NEGATIVE EIGENVALUE MESSAGES"
+      ]
+    },
+    "gravity": {
+      "source_sha256": "467df9c720d2560523b3818554c249281f9d8c6250c7155203e8d27abc7419be",
+      "native_sha256": "b522e9ad8745589eae434bf1be06b3449cbdd478958856bf09e20563ae3e53bd",
+      "odb_sha256": "f9b325ba63178d1ba52d874c79c13111c4393bc1b3e532e0940475a9a05dd94c",
+      "odb_bytes": 16196484,
+      "exact_expected_input_diff": true,
+      "original_mass_kg": 676727.2338445096,
+      "repaired_mass_kg": 676727.2338445096,
+      "original_mass_features": 155,
+      "rigid_rotor_point_mass_inertia_kg_m2": 155887366.27475291,
+      "rigid_startup_torque_estimate_Nm": 313430146.992784,
+      "rotor_point_mass_kg": 230687.23384450964,
+      "original_density_error_confirmed": true,
+      "native_completed": true,
+      "root_trajectory_recomputed_max_error_m": 1.6160475029458845e-06,
+      "rotation": {
+        "count": 1004,
+        "peak_abs": 9.801769256591797,
+        "peak_t": 10.0,
+        "final": 9.801769256591797
+      },
+      "velocity": {
+        "count": 1004,
+        "peak_abs": 1.0053097009658813,
+        "peak_t": 0.6299999952316284,
+        "final": 1.0053097009658813
+      },
+      "connector_torque": {
+        "count": 1004,
+        "peak_abs": 588199424.0,
+        "peak_t": 8.979999542236328,
+        "final": -427979680.0
+      },
+      "connector_reaction_moment": {
+        "count": 1004,
+        "peak_abs": 588199424.0,
+        "peak_t": 8.979999542236328,
+        "final": -427979680.0
+      },
+      "steady_torque_abs_peak_after_2s_Nm": 588199424.0,
+      "energy": {
+        "variables": {
+          "ALLKE": {
+            "count": 1004,
+            "peak_abs": 190793984.0,
+            "peak_t": 6.110000133514404,
+            "final": 40849832.0
+          },
+          "ALLIE": {
+            "count": 1004,
+            "peak_abs": 29870420.0,
+            "peak_t": 0.5199999809265137,
+            "final": 19537936.0
+          },
+          "ALLWK": {
+            "count": 1004,
+            "peak_abs": 206630432.0,
+            "peak_t": 7.179999828338623,
+            "final": 85454048.0
+          },
+          "ALLVD": {
+            "count": 1004,
+            "peak_abs": 25887926.0,
+            "peak_t": 10.0,
+            "final": 25887926.0
+          },
+          "ETOTAL": {
+            "count": 1004,
+            "peak_abs": 5806036.0,
+            "peak_t": 9.579999923706055,
+            "final": 821647.8125
+          }
+        },
+        "max_energy_drift_over_peak_work": 0.028098651756187434
+      },
+      "weight_N": 6638694.164014639,
+      "native_audit": {
+        "odb": "C:\\MC\\ISSUE52_SHAFT_NATIVE_A\\gravity\\g1run.odb",
+        "step": "SPIN_TEST",
+        "last_frame_time_s": 10.0,
+        "frames": 201,
+        "expected_angle_rad": 9.801769079200156,
+        "actual_angle_rad": 9.801769256591797,
+        "actual_omega_rad_s": 1.0053097009658813,
+        "max_connector_torque_abs_Nm": 588199424.0,
+        "hub_bearing_gap_m": 7.735363982255539e-20,
+        "max_root_geometry_error_m": 1.790394629664651e-06,
+        "max_nacelle_translation_m": 3.4698630160708054e-31,
+        "checks": {
+          "full_10s": true,
+          "hub_bearing_translation_closure": true,
+          "root_rotation_geometry": true,
+          "fixed_nacelle": true,
+          "final_unwrapped_rotation": true,
+          "final_angular_velocity": true
+        },
+        "locked_gravity_nacelle_reaction_N": [
+          -2.3770107410170382e-11,
+          6638694.0,
+          -0.0
+        ],
+        "gravity_review": "Compare Y reaction with independently verified total native RNA mass times 9.81; no automatic engineering pass.",
+        "status": "KINEMATIC_DIAGNOSTIC_PASS"
+      },
+      "gravity_reaction_N": 6638694.0,
+      "gravity_relative_error": 2.4705858604232704e-08,
+      "msg_summary_lines": [
+        "TOTAL OF       1015  INCREMENTS",
+        "0  CUTBACKS IN AUTOMATIC INCREMENTATION",
+        "0  ANALYSIS WARNINGS ARE NUMERICAL PROBLEM MESSAGES",
+        "0  ANALYSIS WARNINGS ARE NEGATIVE EIGENVALUE MESSAGES"
+      ]
+    }
+  },
+  "scope": "archive, exact input diff, raw DAT/STA/MSG and ODB-exported histories independently checked; no native ODB reader on runner; no production approval"
+}

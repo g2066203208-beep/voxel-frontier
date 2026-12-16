@@ -1,0 +1,115 @@
+{
+  "source": "OpenFAST v3.5.3 ServoDyn.f90 lines 5429-5436, 5493-5501, 5812",
+  "speed_m_s": 22.0,
+  "wind_type": "uniform steady generator trip + collective feather maneuver at 120 s; research-only",
+  "pitch_rates_deg_s": [
+    2.0,
+    2.0,
+    2.0
+  ],
+  "HSSBrMode_original": "0",
+  "THSSBrDp_original": "9999.9",
+  "edits": [
+    {
+      "file": "DTU_10MW_RWT.fst",
+      "field": "TMax",
+      "old": "700",
+      "new": "180"
+    },
+    {
+      "file": "DTU_10MW_RWT.fst",
+      "field": "TStart",
+      "old": "100",
+      "new": "100"
+    },
+    {
+      "file": "DTU_10MW_RWT.fst",
+      "field": "DT_Out",
+      "old": "0.05",
+      "new": "0.05"
+    },
+    {
+      "file": "DTU_10MW_RWT.fst",
+      "field": "OutFileFmt",
+      "old": "2",
+      "new": "2"
+    },
+    {
+      "file": "DTU_10MW_InflowWind.dat",
+      "field": "WindType",
+      "old": "3",
+      "new": "1"
+    },
+    {
+      "file": "DTU_10MW_InflowWind.dat",
+      "field": "HWindSpeed",
+      "old": "11.4",
+      "new": "22.0"
+    },
+    {
+      "file": "DTU_10MW_InflowWind.dat",
+      "field": "PLexp",
+      "old": "0",
+      "new": "0"
+    },
+    {
+      "file": "Control\\DTU_10MW_RWT_ServoDyn.dat",
+      "field": "DLL_FileName",
+      "old": "\"libdiscon.dll\"",
+      "new": "\"libdiscon.dll\""
+    },
+    {
+      "file": "Control\\DTU_10MW_RWT_ServoDyn.dat",
+      "field": "TPitManS(1)",
+      "old": "9999.9",
+      "new": "120"
+    },
+    {
+      "file": "Control\\DTU_10MW_RWT_ServoDyn.dat",
+      "field": "BlPitchF(1)",
+      "old": "0",
+      "new": "90"
+    },
+    {
+      "file": "Control\\DTU_10MW_RWT_ServoDyn.dat",
+      "field": "TPitManS(2)",
+      "old": "9999.9",
+      "new": "120"
+    },
+    {
+      "file": "Control\\DTU_10MW_RWT_ServoDyn.dat",
+      "field": "BlPitchF(2)",
+      "old": "0",
+      "new": "90"
+    },
+    {
+      "file": "Control\\DTU_10MW_RWT_ServoDyn.dat",
+      "field": "TPitManS(3)",
+      "old": "9999.9",
+      "new": "120"
+    },
+    {
+      "file": "Control\\DTU_10MW_RWT_ServoDyn.dat",
+      "field": "BlPitchF(3)",
+      "old": "0",
+      "new": "90"
+    },
+    {
+      "file": "Control\\DTU_10MW_RWT_ServoDyn.dat",
+      "field": "GenTiStp",
+      "old": "True",
+      "new": "True"
+    },
+    {
+      "file": "Control\\DTU_10MW_RWT_ServoDyn.dat",
+      "field": "TimGenOf",
+      "old": "9999.9",
+      "new": "120"
+    }
+  ],
+  "runtime_sha256": "0cc8147fdda188365b8eacda8a831e74fafef59440d71185d66c3272af9e176a",
+  "controller_sha256": "7aebb0d2166c0cc095d11c2b7bc13da136547c557b0f331dcdce84fe181802aa",
+  "controller": "ROSCO 2.6.0 replacement, original DLL byte identity unverified",
+  "tower_aero": false,
+  "fe_mapping": "HOLD: no validated global distributed-load mapping"
+}

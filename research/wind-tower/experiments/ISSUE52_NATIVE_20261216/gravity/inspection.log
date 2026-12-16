@@ -1,0 +1,28 @@
+{
+  "odb": "C:\\MC\\ISSUE52_SHAFT_NATIVE_A\\gravity\\g1run.odb",
+  "step": "SPIN_TEST",
+  "last_frame_time_s": 10.0,
+  "frames": 201,
+  "expected_angle_rad": 9.801769079200156,
+  "actual_angle_rad": 9.801769256591797,
+  "actual_omega_rad_s": 1.0053097009658813,
+  "max_connector_torque_abs_Nm": 588199424.0,
+  "hub_bearing_gap_m": 7.735363982255539e-20,
+  "max_root_geometry_error_m": 1.790394629664651e-06,
+  "max_nacelle_translation_m": 3.4698630160708054e-31,
+  "checks": {
+    "full_10s": true,
+    "hub_bearing_translation_closure": true,
+    "root_rotation_geometry": true,
+    "fixed_nacelle": true,
+    "final_unwrapped_rotation": true,
+    "final_angular_velocity": true
+  },
+  "locked_gravity_nacelle_reaction_N": [
+    -2.3770107410170382e-11,
+    6638694.0,
+    -0.0
+  ],
+  "gravity_review": "Compare Y reaction with independently verified total native RNA mass times 9.81; no automatic engineering pass.",
+  "status": "KINEMATIC_DIAGNOSTIC_PASS"
+}

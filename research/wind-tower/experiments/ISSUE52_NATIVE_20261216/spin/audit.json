@@ -1,0 +1,22 @@
+{
+  "odb": "C:\\MC\\ISSUE52_SHAFT_NATIVE_A\\spin\\s1run.odb",
+  "step": "SPIN_TEST",
+  "last_frame_time_s": 10.0,
+  "frames": 201,
+  "expected_angle_rad": 9.801769079200156,
+  "actual_angle_rad": 9.801769256591797,
+  "actual_omega_rad_s": 1.0053097009658813,
+  "max_connector_torque_abs_Nm": 591259968.0,
+  "hub_bearing_gap_m": 9.408816930043377e-20,
+  "max_root_geometry_error_m": 1.790394629664651e-06,
+  "max_nacelle_translation_m": 2.2439114518602343e-32,
+  "checks": {
+    "full_10s": true,
+    "hub_bearing_translation_closure": true,
+    "root_rotation_geometry": true,
+    "fixed_nacelle": true,
+    "final_unwrapped_rotation": true,
+    "final_angular_velocity": true
+  },
+  "status": "KINEMATIC_DIAGNOSTIC_PASS"
+}

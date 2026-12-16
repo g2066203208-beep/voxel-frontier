@@ -1,0 +1,69 @@
+{
+  "history_inventory": {
+    "SPIN_TEST": {
+      "Assembly ASSEMBLY": [
+        "ALLIE",
+        "ALLKE",
+        "ALLVD",
+        "ALLWK",
+        "ETOTAL"
+      ],
+      "Element ASSEMBLY.9900001": [
+        "CRM1",
+        "CTM1",
+        "CUR1",
+        "CVR1"
+      ],
+      "Node RNA_FLEX_DPM-1.900001": [
+        "U1",
+        "U2",
+        "U3",
+        "UR1",
+        "UR2",
+        "UR3",
+        "V1",
+        "V2",
+        "V3",
+        "VR1",
+        "VR2",
+        "VR3"
+      ],
+      "Node RNA_FLEX_DPM-1.900002": [
+        "RF1",
+        "RF2",
+        "RF3",
+        "RM1",
+        "RM2",
+        "RM3",
+        "U1",
+        "U2",
+        "U3",
+        "UR1",
+        "UR2",
+        "UR3"
+      ]
+    }
+  },
+  "original_mass_count": 155,
+  "independent_mass_kg": 676727.2338445096,
+  "weight_N": 6638694.164014639,
+  "root_labels": [
+    100001,
+    101001,
+    102001,
+    200001,
+    201001,
+    202001
+  ],
+  "root_trajectory_max_error_m": 1.7903946298120201e-06,
+  "final_rotation_from_geometry_rad": {
+    "100001": 9.801769095443806,
+    "101001": 9.801768947723565,
+    "102001": 9.80176886221809,
+    "200001": 9.801769085249536,
+    "201001": 9.801768916797755,
+    "202001": 9.80176897800645
+  },
+  "raw_CUR1_final_rad": 9.801769256591797,
+  "unwrapped_CUR1_final_rad": 9.801769256591797
+}
