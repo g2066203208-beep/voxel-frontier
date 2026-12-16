@@ -1,0 +1,89 @@
+name: Preserve validated advisor native research archives in draft release
+on:
+  push:
+    branches: [research/advisor-highwind-prep-20261215]
+    paths: ['.github/workflows/advisor-durable-archive-20261216.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: advisor-native-draft-archive-20261216
+  cancel-in-progress: false
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - name: Preserve original artifacts with SHA256 and release asset verification
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag=windtower-advisor-native-20261216
+          if ! gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release create "$tag" --repo "$GITHUB_REPOSITORY" --draft --target "$GITHUB_SHA" --title "Advisor native research source archive (DRAFT)" --notes "Research archive only, never publish automatically. Includes validated native OpenFAST, virtual rotor transfer, tower load fragments, earthquake candidate INPs, and isolated shaft preparation. Not approved engineering results; no new Abaqus solve."
+          fi
+          test "$(gh release view "$tag" --repo "$GITHUB_REPOSITORY" --json isDraft --jq .isDraft)" = true
+          mkdir -p archive-audit
+          printf 'artifact_id\tasset_name\tbytes\tsha256\tverified_release_asset_id\n' > archive-audit/archive.tsv
+          while read -r id file; do
+            curl -fLsS --retry 3 -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" -o "$file"
+            unzip -tq "$file"
+            digest=$(sha256sum "$file" | cut -d' ' -f1)
+            size=$(stat -c%s "$file")
+            count=$(gh release view "$tag" --repo "$GITHUB_REPOSITORY" --json assets --jq ".assets | map(select(.name == \"$file\")) | length")
+            if [ "$count" = 0 ]; then
+              gh release upload "$tag" "$file" --repo "$GITHUB_REPOSITORY"
+            fi
+            gh api "repos/$GITHUB_REPOSITORY/releases" --paginate > releases.json
+            python - "$tag" "$file" "$digest" "$size" <<'PY'
+          import json,sys
+          tag,file,sha,size=sys.argv[1:]
+          # gh api --paginate can concatenate arrays; decode sequentially.
+          s=open('releases.json').read().strip();dec=json.JSONDecoder();rs=[]
+          while s:
+              a,n=dec.raw_decode(s);rs.extend(a);s=s[n:].lstrip()
+          rel=[r for r in rs if r['tag_name']==tag];assert len(rel)==1 and rel[0]['draft']
+          assets=[a for a in rel[0]['assets'] if a['name']==file];assert len(assets)==1
+          a=assets[0];assert a['size']==int(size),(a['size'],size)
+          assert a.get('digest') in (None,'sha256:'+sha),a.get('digest')
+          open('asset-id.txt','w').write(str(a['id']))
+          open('asset-digest.txt','w').write(a.get('digest') or '')
+          PY
+            aid=$(cat asset-id.txt)
+            if [ "$(cat asset-digest.txt)" != "sha256:$digest" ]; then
+              gh api -H "Accept: application/octet-stream" "repos/$GITHUB_REPOSITORY/releases/assets/$aid" > restored.zip
+              test "$(sha256sum restored.zip | cut -d' ' -f1)" = "$digest"
+              rm restored.zip
+            fi
+            printf '%s\t%s\t%s\t%s\t%s\n' "$id" "$file" "$size" "$digest" "$aid" >> archive-audit/archive.tsv
+            echo "ARCHIVE_PASS $id $file $size $digest $aid"
+            rm "$file"
+          done <<'EOF'
+          16948076767 original-five-openfast-artifacts.zip
+          16948191351 recovered-five-openfast-native-results.zip
+          16948217892 paired-baseline-INPs.zip
+          16948253553 higher-seismic-candidate-INPs.zip
+          16950325569 full-height-tower-loads.zip
+          16958508372 native-moving-NTM.zip
+          16957808911 native-moving-1ETM.zip
+          16960751332 virtual-R57-mapped-NTM.zip
+          16959639008 virtual-R57-mapped-1ETM.zip
+          16959764057 distributed-NTM-HOLD.zip
+          16960923529 distributed-1ETM-HOLD.zip
+          16961081374 isolated-shaft-candidate-INPs.zip
+          EOF
+          test "$(wc -l < archive-audit/archive.tsv)" = 13
+          cp archive-audit/archive.tsv SHA256_ASSET_RECEIPT.tsv
+          if [ "$(gh release view "$tag" --repo "$GITHUB_REPOSITORY" --json assets --jq '.assets | map(select(.name == "SHA256_ASSET_RECEIPT.tsv")) | length')" = 0 ]; then
+            gh release upload "$tag" SHA256_ASSET_RECEIPT.tsv --repo "$GITHUB_REPOSITORY"
+          fi
+          gh release view "$tag" --repo "$GITHUB_REPOSITORY" --json isDraft,tagName,url,assets > archive-audit/release.json
+          test "$(gh release view "$tag" --repo "$GITHUB_REPOSITORY" --json isDraft --jq .isDraft)" = true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: durable-archive-verification
+          path: archive-audit/
+          retention-days: 90
