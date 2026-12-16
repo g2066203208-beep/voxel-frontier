@@ -84,25 +84,68 @@ stats={c:{'mean':float(df[c].mean()),'std':float(df[c].std()),'min':float(df[c].
 (out/'result.json').write_text(json.dumps({'status':'SCREEN_PASS','speed_m_s':a.speed,'time_start':float(t[0]),'time_end':float(t[-1]),'samples':len(t),'outb_sha256':sha(f),'blade_node_channels':len(nodes),'stats':stats,'scope':'5 s inertial output and moving VTK geometry pilot; not full operating time series','fe_mapping':config['fe_mapping']},indent=2))
 print('SCREEN_PASS',a.speed,len(t),flush=True)
 
-# Keep native VTK meshes for actual blade load point locations and hub reference.
-vtks=list(case.rglob('*.vtk'))
-assert vtks,'VTK output missing'
-print('VTK_MESHES',len(vtks),[str(p.relative_to(case)) for p in vtks[:20]],flush=True)
-import re
-def points(p):
-    s=p.read_text(encoding='utf8',errors='strict')
-    m=re.search(r'(?im)^POINTS\s+(\d+)\s+\w+\s*$',s)
-    assert m,p
-    n=int(m[1])
-    tail=s[m.end():].split()
-    return np.array([float(x) for x in tail[:3*n]]).reshape(n,3)
-# Native reference lines are retained too. Time pairing and wrench integration are a separate gate.
-mesh={}
-for b in range(1,4):
-    fs=[p for p in vtks if re.search(r'\.AD_Blade'+str(b)+r'\.',p.name,re.I)]
-    assert fs,('missing blade vtk',b,[x.name for x in vtks[:10]])
-    mesh[str(b)]=[{'name':p.name,'points':len(points(p))} for p in fs]
-hubs=[p for p in vtks if re.search(r'\.AD_HubMotion\.',p.name,re.I)]
-assert hubs
-(out/'mesh_inventory.json').write_text(json.dumps({'blade_meshes':mesh,'hub_meshes':[{'name':p.name,'points':len(points(p))} for p in hubs],'gate':'native geometry availability only'},indent=2))
-print('MESH_GATE_PASS',[(b,len(fs)) for b,fs in mesh.items()],len(hubs))
+# OpenFAST v3.5.3 MeshWrVTK writes XML PolyData .vtp (not legacy .vtk).
+# Source: modules/nwtc-library/src/ModMesh.f90:276-390,
+# ModMesh_Mapping.f90:5032-5163 and AeroDyn_IO.f90:283-320.
+import xml.etree.ElementTree as ET
+vtps=list(case.rglob('*.vtp'))
+assert vtps,('VTP output missing', [str(p) for p in case.rglob('*') if p.is_file()][:100])
+def mesh(p):
+    piece=ET.parse(p).getroot().find('./PolyData/Piece')
+    assert piece is not None,p
+    n=int(piece.attrib['NumberOfPoints'])
+    node=piece.find('./Points/DataArray')
+    assert node.attrib.get('format')=='ascii'
+    xyz=np.fromstring(node.text,sep=' ').reshape(n,3)
+    assert np.isfinite(xyz).all()
+    conn=piece.find("./Lines/DataArray[@Name='connectivity']")
+    edges=np.fromstring(conn.text,sep=' ',dtype=int).reshape(-1,2) if conn is not None else np.empty((0,2),int)
+    return xyz,edges
+def select(stem):
+    files={}
+    for p in vtps:
+        m=re.search(r'\.'+stem+r'\.(\d+)\.vtp$',p.name,re.I)
+        if m:
+            k=int(m[1]);assert k not in files;files[k]=p
+    refs=[p for p in vtps if p.name.lower().endswith('.'+stem.lower()+'_reference.vtp')]
+    assert len(refs)==1,(stem,refs)
+    assert set(files)==set(range(len(t))),(stem,sorted(files),len(t))
+    return refs[0],files
+assert np.allclose(t,np.arange(len(t))*.05,atol=1e-7)
+h_ref,h_files=select('AD_HubMotion')
+F=np.zeros((len(t),3));M=np.zeros_like(F)
+blade_positions=[];blade_forces=[];blade_moments=[]
+for b in (1,2,3):
+    ref,files=select('AD_Blade'+str(b))
+    x0,edges=mesh(ref);assert x0.shape==(40,3) and len(edges)==39
+    assert set(edges.ravel())==set(range(40))
+    L=np.linalg.norm(x0[edges[:,1]]-x0[edges[:,0]],axis=1)
+    assert np.all(L>0)
+    xyz=np.stack([mesh(files[i])[0] for i in range(len(t))])
+    forces=np.stack([np.stack([df[col(f'AB{b}N{n:03d}F{k}i')].to_numpy(float) for k in 'xyz'],1) for n in range(1,41)],1)
+    moments=np.stack([np.stack([df[col(f'AB{b}N{n:03d}M{k}i')].to_numpy(float) for k in 'xyz'],1) for n in range(1,41)],1)
+    # Native OUTB units must be line force and line moment.
+    for k in 'xyz':
+        assert col(f'AB{b}N001F{k}i').endswith('_[N/m]')
+        assert col(f'AB{b}N001M{k}i').endswith('_[N-m/m]')
+    hub=np.stack([mesh(h_files[i])[0][0] for i in range(len(t))])
+    relative=xyz-hub[:,None,:]
+    nodalF=np.zeros_like(forces);nodalM=np.zeros_like(moments)
+    for (i,j),l in zip(edges,L):
+        fi,fj=forces[:,i],forces[:,j];mi,mj=moments[:,i],moments[:,j]
+        nodalF[:,i]+=l/6*(2*fi+fj);nodalF[:,j]+=l/6*(fi+2*fj)
+        correction=l/12*np.cross(relative[:,j]-relative[:,i],fi+fj)
+        nodalM[:,i]+=l/6*(2*mi+mj)+correction
+        nodalM[:,j]+=l/6*(mi+2*mj)-correction
+    F+=nodalF.sum(1);M+=(nodalM+np.cross(relative,nodalF)).sum(1)
+    blade_positions.append(xyz);blade_forces.append(nodalF);blade_moments.append(nodalM)
+refF=np.stack([df[col('RtAeroF'+k+'i')].to_numpy(float) for k in 'xyz'],1)
+refM=np.stack([df[col('RtAeroM'+k+'i')].to_numpy(float) for k in 'xyz'],1)
+ef=float(np.max(np.linalg.norm(F-refF,axis=1))/max(np.max(np.linalg.norm(refF,axis=1)),1))
+em=float(np.max(np.linalg.norm(M-refM,axis=1))/max(np.max(np.linalg.norm(refM,axis=1)),1))
+np.savez_compressed(out/'moving_blade_point_loads.npz',time_s=t,position_m=np.stack(blade_positions,1),force_N=np.stack(blade_forces,1),moment_Nm=np.stack(blade_moments,1),hub_m=hub)
+np.savetxt(out/'wrench_closure.csv',np.column_stack([t,F,refF,M,refM]),delimiter=',',header='time,Fx,Fy,Fz,refFx,refFy,refFz,Mx,My,Mz,refMx,refMy,refMz',comments='')
+rec={'source':'OpenFAST v3.5.3 native VTP and OUTB','frames':len(t),'nodes_per_blade':40,'relative_peak_force_error':ef,'relative_peak_moment_error':em,'status':'NATIVE_WRENCH_PASS' if max(ef,em)<.005 else 'HOLD_WRENCH','scope':'five-second pilot only; R57 fixed blade geometry mapping not validated'}
+(out/'mesh_inventory.json').write_text(json.dumps(rec,indent=2))
+print('NATIVE_WRENCH',json.dumps(rec),flush=True)
+assert max(ef,em)<.005,rec
