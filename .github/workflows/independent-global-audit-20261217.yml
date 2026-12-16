@@ -1,0 +1,70 @@
+name: Independent cross-snapshot thesis audit
+on:
+  push:
+    branches: [research/independent-global-audit-20261217]
+    paths:
+      - '.github/workflows/independent-global-audit-20261217.yml'
+      - 'research/wind-tower/audits/20261217-global-audit/audit_inventory.py'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: research/wind-tower/audits/20261217-global-audit/
+      - uses: actions/checkout@v4
+        with:
+          ref: 2df7a43dc16d68e2347bf0041fc02ca7d87596f4
+          path: snapshot-main
+          lfs: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            public/thesis-studio/editor-data/manuscript-advisor-v31.json
+            research/wind-tower/governance/
+            research/wind-tower/formal-run/R57-v1/README.md
+            research/wind-tower/formal-run/R57-v1/verification.json
+            public/thesis-studio/inp-archive/R57_NATIVE/R57_record.md
+            scripts/qa-jiayu-browser.cjs
+            public/thesis-studio/index.html
+            public/thesis-studio/editor.html
+            public/thesis-studio/editor.js
+      - uses: actions/checkout@v4
+        with:
+          ref: 382eaa2c3368242a33648e3ea1b13435e65074ca
+          path: snapshot-research
+          lfs: false
+          sparse-checkout: |
+            research/wind-tower/experiments/ISSUE52_RIGID_REFERENCE_20261216/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Audit complete manuscript blocks and indexed file paths
+        run: python research/wind-tower/audits/20261217-global-audit/audit_inventory.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: independent-global-thesis-audit
+          path: audit-output/
+          if-no-files-found: error
+          retention-days: 90
+      - name: Preserve source-indexed audit outputs only in isolated audit branch
+        run: |
+          set -euo pipefail
+          dest=research/wind-tower/audits/20261217-global-audit/evidence
+          mkdir -p "$dest"
+          cp -r audit-output/. "$dest/"
+          git config user.name 'CAE independent review'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f --sparse "$dest"
+          git diff --cached --quiet && exit 0
+          git commit -m 'audit: preserve frozen six-chapter text, asset checks and source-indexed evidence'
+          for attempt in 1 2 3; do
+            git fetch --depth=30 origin research/independent-global-audit-20261217
+            git rebase FETCH_HEAD
+            if git push origin HEAD:research/independent-global-audit-20261217; then exit 0; fi
+          done
+          exit 1
