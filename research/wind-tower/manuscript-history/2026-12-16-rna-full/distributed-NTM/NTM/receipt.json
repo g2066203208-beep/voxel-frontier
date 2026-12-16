@@ -1,0 +1,179 @@
+{
+  "case": "NTM",
+  "source_native_sha256": "0130c4acfca7a5e50e34a8d1bde8b791b6a030391eb2654eb32babb91c09be84",
+  "source_mapped_sha256": "36a55c2b7873269a8f78df03df5de694b58efee74a315500ff27a15c5e41b40c",
+  "source_tower_sha256": "0f8dd8456f454277ffbeefa07bdd3294680312111128594430107d7ed7086c87",
+  "samples": 12001,
+  "time_range_s": [
+    0.0,
+    600.0
+  ],
+  "ramp_s": 10,
+  "rna_node_sets": 153,
+  "rna_amplitudes": 918,
+  "tower_amplitudes": 144,
+  "total_amplitudes": 1062,
+  "base_reference_rotor_force_residual_N": 1.863554421996479e-09,
+  "base_reference_rotor_moment_residual_Nm": 2.390144629742481e-07,
+  "axis": [
+    0.0,
+    -0.08715574274765817,
+    0.9961946980917455
+  ],
+  "spin_sign": 1,
+  "native_initial_azimuth_deg": 79.036563916996,
+  "native_azimuth_root_increment_max_diff_rad": 0.00021147553671127528,
+  "native_speed_azimuth_derivative_max_diff_rad_s": 0.0020278612753720227,
+  "rpm_range": [
+    7.5522004542313494,
+    11.227977601302662
+  ],
+  "pitch_range_deg": [
+    11.798730783770642,
+    22.587260042549424
+  ],
+  "rotor_force": {
+    "mean": [
+      -37106.347155511656,
+      -33021.18357248306,
+      553842.2142411079
+    ],
+    "min": [
+      -199071.96334119895,
+      -303069.42243229365,
+      0.0
+    ],
+    "max": [
+      126026.69257605121,
+      188752.26420651493,
+      1407415.5632390415
+    ],
+    "peak_norm": 1429380.6895474822
+  },
+  "tower_force": {
+    "mean": [
+      -60.86761385114324,
+      0.0,
+      96018.17069846964
+    ],
+    "min": [
+      -8569.842732755811,
+      0.0,
+      0.0
+    ],
+    "max": [
+      8764.484145914244,
+      0.0,
+      164956.96928468888
+    ],
+    "peak_norm": 165027.82370479638
+  },
+  "rotor_moment": {
+    "mean": [
+      94423150.93891631,
+      -70348.60138921393,
+      15812882.205673479
+    ],
+    "min": [
+      0.0,
+      -17766906.705061004,
+      -10048620.872883778
+    ],
+    "max": [
+      232594052.35088962,
+      25487750.9475263,
+      45246518.78663552
+    ],
+    "peak_norm": 234530122.10354605
+  },
+  "tower_moment": {
+    "mean": [
+      8092336.915467025,
+      2.2700614039376533e-12,
+      970.725345766533
+    ],
+    "min": [
+      0.0,
+      0.0,
+      -896019.9038518639
+    ],
+    "max": [
+      14285260.377609205,
+      4.3474400526576355e-12,
+      730081.5619865318
+    ],
+    "peak_norm": 14287981.233519452
+  },
+  "total_force": {
+    "mean": [
+      -37167.21476936272,
+      -33021.18357248306,
+      649860.3849395794
+    ],
+    "min": [
+      -199701.7800334834,
+      -303069.42243229365,
+      0.0
+    ],
+    "max": [
+      122478.2029914668,
+      188752.26420651493,
+      1477037.089287854
+    ],
+    "peak_norm": 1497961.2482479354
+  },
+  "total_moment": {
+    "mean": [
+      102515487.854383,
+      -70348.60138921393,
+      15813852.931019235
+    ],
+    "min": [
+      0.0,
+      -17766906.705061004,
+      -10254195.6301724
+    ],
+    "max": [
+      237796221.3837597,
+      25487750.9475263,
+      44949433.74692923
+    ],
+    "peak_norm": 239677400.4069748
+  },
+  "files": {
+    "external_resultants.csv": {
+      "sha256": "5938b62cb483e477be8365266f741bec3b7066e590f8ed1b09bf63e778434e86",
+      "bytes": 5761592
+    },
+    "native_rotor_schedule.csv": {
+      "sha256": "1bb99526dd9bb7a563c57b8beea5f9e15fc1b800430300725fd1dfaa1ee9261e",
+      "bytes": 2700375
+    },
+    "rna_amplitudes.inc": {
+      "sha256": "5009ccd56240b14628446037a56350791b1cacd2cf5d1e39704cc5d42b61e47f",
+      "bytes": 388345015
+    },
+    "rna_cloads.inc": {
+      "sha256": "2cda4179a0799804c91fad2c1b1a087df5e79427267c94ec226f8a41561073f7",
+      "bytes": 49572
+    },
+    "rna_node_sets.inc": {
+      "sha256": "c819e75298825037cbf1927bb32027096aba11a0ea9da329214f9de1dd88436d",
+      "bytes": 8874
+    },
+    "tower_amplitudes.inc": {
+      "sha256": "0b79a091d121588de60e6b1b3f8590da35e7a3acb573d73b65eec0eda77d23f3",
+      "bytes": 60611542
+    },
+    "tower_assembly_nsets.inc": {
+      "sha256": "785229d489e4fd3623703baa7236c06f1d1b42a3692713233f008fe09e5da5eb",
+      "bytes": 18336
+    },
+    "tower_dynamic_cloads.inc": {
+      "sha256": "d1099c6f618f9dd9befd9af4300b945eb8e8c106d0283eb0b83a738b89624f0c",
+      "bytes": 10512
+    }
+  },
+  "status": "STATIC_DISTRIBUTED_FRAGMENTS_ONLY_ROTATING_FE_HOLD",
+  "scope": "Abaqus compatible fragment candidates only, no standalone production INP, no generator/brake model or machine surface drag, no actual rotating FE geometry validation"
+}

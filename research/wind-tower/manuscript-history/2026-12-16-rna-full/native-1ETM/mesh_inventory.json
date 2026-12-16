@@ -1,0 +1,12 @@
+{
+  "source": "OpenFAST v3.5.3 native VTP and OUTB",
+  "original_bts_sha256": "08417f096bd9ad99d64f507860a3299269785f8d215ef383ec69277c7d51da26",
+  "replay_max_relative_error": 1.0524328663366331e-05,
+  "source_artifact": 16883310285,
+  "frames": 12001,
+  "nodes_per_blade": 40,
+  "relative_peak_force_error": 1.15761595826286e-05,
+  "relative_peak_moment_error": 2.042587488754784e-05,
+  "status": "NATIVE_WRENCH_PASS",
+  "scope": "full 600 s retained native moving-geometry time series; R57 fixed blade mapping not validated"
+}

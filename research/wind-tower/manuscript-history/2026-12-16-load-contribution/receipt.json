@@ -1,0 +1,169 @@
+{
+  "results": {
+    "NTM": {
+      "samples": 11801,
+      "start_s": 10.0,
+      "end_s": 600.0,
+      "force_Z_kN": {
+        "rotor": {
+          "mean": 558.9895743918669,
+          "std": 153.83480580293158,
+          "min": 95.09109415677983,
+          "max": 1407.4155632390414,
+          "abs_peak": 1407.4155632390414
+        },
+        "tower": {
+          "mean": 96.65073573610049,
+          "std": 21.25393209305054,
+          "min": 44.73712160167341,
+          "max": 164.95696928468888,
+          "abs_peak": 164.95696928468888
+        },
+        "total": {
+          "mean": 655.6403101279674,
+          "std": 153.287505375633,
+          "min": 169.80542832710262,
+          "max": 1477.037089287854,
+          "abs_peak": 1477.037089287854
+        },
+        "tower_fraction_mean": 0.14741426700447424,
+        "correlation": -0.09478511762056015,
+        "var_rotor": 23665.14747642567,
+        "var_tower": 451.72962941600366,
+        "twice_covariance": -619.8178015569549,
+        "variance_total": 23497.059304284718,
+        "sum_independent_abs_peaks": 1572.3725325237303,
+        "simultaneous_total_abs_peak": 1477.037089287854
+      },
+      "moment_X_MNm": {
+        "rotor": {
+          "mean": 95.28373158054318,
+          "std": 25.145460501701237,
+          "min": 20.703477477360185,
+          "max": 232.59405235088963,
+          "abs_peak": 232.59405235088963
+        },
+        "tower": {
+          "mean": 8.150775084503247,
+          "std": 1.817025590558127,
+          "min": 3.731704162264835,
+          "max": 14.285260377609205,
+          "abs_peak": 14.285260377609205
+        },
+        "total": {
+          "mean": 103.43450666504643,
+          "std": 24.878456925338696,
+          "min": 26.9259719760263,
+          "max": 237.7962213837597,
+          "abs_peak": 237.7962213837597
+        },
+        "tower_fraction_mean": 0.07880131444816602,
+        "correlation": -0.18229554417236696,
+        "var_rotor": 632.2941838426171,
+        "var_tower": 3.3015819967431104,
+        "twice_covariance": -16.65814685342722,
+        "variance_total": 618.937618985933,
+        "sum_independent_abs_peaks": 246.87931272849883,
+        "simultaneous_total_abs_peak": 237.7962213837597
+      },
+      "rpm_mean": 9.594481353018132,
+      "rpm_min": 7.5522004542313494,
+      "rpm_max": 11.227977601302662,
+      "oneP_mean_Hz": 0.1599080225503022,
+      "threeP_mean_Hz": 0.4797240676509066,
+      "welch_df_Hz": 0.0048828125,
+      "dominant_external_moment_spectral_peaks_Hz": [
+        0.0634765625,
+        0.0830078125,
+        0.1123046875,
+        0.4541015625,
+        0.478515625
+      ],
+      "source_resultants_sha256": "5938b62cb483e477be8365266f741bec3b7066e590f8ed1b09bf63e778434e86",
+      "source_schedule_sha256": "1bb99526dd9bb7a563c57b8beea5f9e15fc1b800430300725fd1dfaa1ee9261e"
+    },
+    "1ETM": {
+      "samples": 11801,
+      "start_s": 10.0,
+      "end_s": 600.0,
+      "force_Z_kN": {
+        "rotor": {
+          "mean": 546.7324291225954,
+          "std": 194.47680396414134,
+          "min": -60.93631153934248,
+          "max": 1406.8352174751763,
+          "abs_peak": 1406.8352174751763
+        },
+        "tower": {
+          "mean": 99.16167120085866,
+          "std": 27.038217470358486,
+          "min": 36.814660181212645,
+          "max": 188.94916271841396,
+          "abs_peak": 188.94916271841396
+        },
+        "total": {
+          "mean": 645.894100323454,
+          "std": 194.13240954219717,
+          "min": 20.294181269605737,
+          "max": 1465.4881875242831,
+          "abs_peak": 1465.4881875242831
+        },
+        "tower_fraction_mean": 0.15352620677476383,
+        "correlation": -0.08224131782432925,
+        "var_rotor": 37821.22728010705,
+        "var_tower": 731.0652039743991,
+        "twice_covariance": -864.9000494220858,
+        "variance_total": 37687.39243465937,
+        "sum_independent_abs_peaks": 1595.78438019359,
+        "simultaneous_total_abs_peak": 1465.4881875242831
+      },
+      "moment_X_MNm": {
+        "rotor": {
+          "mean": 92.8682485018208,
+          "std": 31.79339246374965,
+          "min": -8.527736165607445,
+          "max": 230.67175420655897,
+          "abs_peak": 230.67175420655897
+        },
+        "tower": {
+          "mean": 8.321609788395921,
+          "std": 2.3094112637916644,
+          "min": 2.980888925826039,
+          "max": 16.392286962415522,
+          "abs_peak": 16.392286962415522
+        },
+        "total": {
+          "mean": 101.18985829021672,
+          "std": 31.489359522988117,
+          "min": -1.1207136204181976,
+          "max": 234.8239036057406,
+          "abs_peak": 234.8239036057406
+        },
+        "tower_fraction_mean": 0.08223758713575029,
+        "correlation": -0.1673391215605136,
+        "var_rotor": 1010.8198043540132,
+        "var_tower": 5.333380385327814,
+        "twice_covariance": -24.5734215713385,
+        "variance_total": 991.5797631680025,
+        "sum_independent_abs_peaks": 247.06404116897448,
+        "simultaneous_total_abs_peak": 234.8239036057406
+      },
+      "rpm_mean": 9.587829873087783,
+      "rpm_min": 7.044297657097123,
+      "rpm_max": 11.669659544211777,
+      "oneP_mean_Hz": 0.15979716455146303,
+      "threeP_mean_Hz": 0.47939149365438916,
+      "welch_df_Hz": 0.0048828125,
+      "dominant_external_moment_spectral_peaks_Hz": [
+        0.0634765625,
+        0.078125,
+        0.1123046875,
+        0.478515625,
+        0.13671875
+      ],
+      "source_resultants_sha256": "dc49218cc96f5ed28f1cc6ab742f387a2a99d75d746ee1dbe3db91ef7bb26bb2",
+      "source_schedule_sha256": "75535427e06150847f74985672fa2a4dd8ad08a53b9e64652da7a7439cec95a8"
+    }
+  },
+  "scope": "external nominal-base aerodynamic resultant candidates, ramp removed, no structural response or resonance identification"
+}
