@@ -1,0 +1,56 @@
+name: Prepare synchronized full-height rotor and tower distributed loads
+on:
+  push:
+    branches: [research/advisor-highwind-prep-20261215]
+    paths: ['.github/workflows/advisor-distributed-prep-20261216.yml','research/wind-tower/experiments/ADVISOR_DISTRIBUTED_PREP_20261216/**']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - kind: NTM
+            native: '16958508372'
+            mapping: '16960751332'
+          - kind: 1ETM
+            native: '16957808911'
+            mapping: '16959639008'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            research/wind-tower/experiments/ADVISOR_DISTRIBUTED_PREP_20261216/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==1.26.4
+      - name: Recover validated native loads and full-height tower fragments
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          while read -r name id; do
+            mkdir -p "$name"
+            curl -fLsS --retry 3 -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" -o "$name.zip"
+            unzip -tq "$name.zip"
+            unzip -q "$name.zip" -d "$name"
+          done <<'EOF'
+          native ${{ matrix.native }}
+          mapping ${{ matrix.mapping }}
+          tower 16950325569
+          EOF
+      - name: Prepare synchronized candidate load fragments without solver
+        run: python research/wind-tower/experiments/ADVISOR_DISTRIBUTED_PREP_20261216/prepare.py --kind "${{ matrix.kind }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: distributed-22mps-${{ matrix.kind }}-ROTATING-FE-HOLD
+          path: combined-load-prep/
+          retention-days: 90
+          if-no-files-found: warn
