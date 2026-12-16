@@ -1,4 +1,4 @@
-name: Verify scalable RNA transfer using real pilot
+name: Map both complete native 22mps RNA time histories
 on:
   push:
     branches: [research/advisor-highwind-prep-20261215]
@@ -18,6 +18,14 @@ permissions:
 jobs:
   mapping:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - kind: NTM
+            artifact: '16958508372'
+          - kind: 1ETM
+            artifact: '16957808911'
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
@@ -31,7 +39,7 @@ jobs:
       - name: Recover validated native motion and actual FE topology
         env:
           GH_TOKEN: ${{ github.token }}
-          NATIVE_ID: ${{ inputs.native_artifact_id || '16956027973' }}
+          NATIVE_ID: ${{ matrix.artifact }}
         run: |
           set -euo pipefail
           [[ "$NATIVE_ID" =~ ^[0-9]+$ ]]
@@ -58,6 +66,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: virtual-R57-RNA-transfer-not-for-solve
+          name: virtual-R57-RNA-transfer-${{ matrix.kind }}-not-for-solve
           path: virtual-transfer/
           retention-days: 90
