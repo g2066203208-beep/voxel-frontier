@@ -1,0 +1,38 @@
+name: Prepare and compare matched R57 W E WE input decks
+on:
+  push:
+    branches: [research/advisor-highwind-prep-20261215]
+    paths:
+      - '.github/workflows/advisor-paired-prep-20261216.yml'
+      - 'research/wind-tower/experiments/ADVISOR_PAIRED_PREP_20261216/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            research/wind-tower/formal-run/R57-v1/
+            research/wind-tower/experiments/ADVISOR_PAIRED_PREP_20261216/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==1.26.4
+      - name: Prepare and compare amplitude values only
+        run: python research/wind-tower/experiments/ADVISOR_PAIRED_PREP_20261216/prepare_pairs.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: paired-baseline-decks-and-audit
+          path: |
+            paired-preparation/receipt.json
+            paired-preparation/pairing.json
+            paired-preparation/decks/
+          retention-days: 30
+          if-no-files-found: error
