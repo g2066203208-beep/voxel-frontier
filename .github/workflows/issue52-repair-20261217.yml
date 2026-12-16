@@ -1,0 +1,88 @@
+name: Repair and verify Issue52 evidence and thesis
+on:
+  push:
+    branches: [fix/issue52-evidence-thesis-20261217]
+    paths:
+      - '.github/workflows/issue52-repair-20261217.yml'
+      - 'scripts/repair-issue52-evidence-20261217.py'
+      - 'scripts/repair-studio-qa-20261217.py'
+      - 'scripts/repair-thesis-claims-20261217.py'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: issue52-repair-20261217
+  cancel-in-progress: false
+jobs:
+  repair:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: fix/issue52-evidence-thesis-20261217
+          sparse-checkout: |
+            scripts
+            public/thesis-studio
+            research/wind-tower/reviews/repair-20261217
+            research/wind-tower/experiments/ISSUE52_RIGID_REFERENCE_20261216
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Apply numeric, manuscript and UI-contract repairs without solver
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python scripts/repair-issue52-evidence-20261217.py
+          python scripts/repair-thesis-claims-20261217.py
+          python scripts/repair-studio-qa-20261217.py
+          node --check public/thesis-studio/primary-evidence.js
+          node --check scripts/qa-jiayu-browser.cjs
+          node scripts/verify-studio-display.cjs
+      - name: Preserve tested static corrections without changing main or original native input
+        run: |
+          set -euo pipefail
+          git config user.name 'CAE evidence repair'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f --sparse research/wind-tower/reviews/repair-20261217 research/wind-tower/experiments/ISSUE52_RIGID_REFERENCE_20261216/issue52_stage1_summary.json research/wind-tower/experiments/ISSUE52_RIGID_REFERENCE_20261216/flex_sensitivity_summary.json research/wind-tower/experiments/ISSUE52_RIGID_REFERENCE_20261216/flex_stage1_manifest.txt public/thesis-studio/editor-data/manuscript-advisor-v31.json public/thesis-studio/review-status.json public/thesis-studio/primary-evidence.js scripts/qa-jiayu-browser.cjs
+          if ! git diff --cached --quiet; then
+            git commit -m 'fix: correct RNA summaries, manuscript evidence boundaries and current evidence-reader QA'
+            for attempt in 1 2 3; do
+              git fetch --depth=30 origin fix/issue52-evidence-thesis-20261217
+              git rebase FETCH_HEAD
+              if git push origin HEAD:fix/issue52-evidence-thesis-20261217; then break; fi
+              test "$attempt" != 3
+            done
+          fi
+          git rev-parse HEAD > repair-tested-commit.txt
+      - name: Install browser verification
+        run: |
+          npm install --prefix /tmp/issue52-qa --no-save --ignore-scripts playwright@1.55.0
+          /tmp/issue52-qa/node_modules/.bin/playwright install --with-deps chromium
+      - name: Run full desktop and mobile browser regression against repaired files
+        env:
+          NODE_PATH: /tmp/issue52-qa/node_modules
+          STUDIO_BASE_URL: http://127.0.0.1:8765/public/thesis-studio/
+        run: |
+          set -euo pipefail
+          python -m http.server 8765 --bind 127.0.0.1 > /tmp/studio-server.log 2>&1 &
+          server=$!
+          trap 'kill "$server"' EXIT
+          for attempt in 1 2 3 4 5; do curl -fsS "$STUDIO_BASE_URL" >/dev/null && break || sleep 1; done
+          node scripts/qa-jiayu-browser.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: issue52-repair-tests-and-screenshots
+          path: |
+            artifacts/ui/
+            research/wind-tower/reviews/repair-20261217/
+            public/thesis-studio/review-status.json
+            repair-tested-commit.txt
+            /tmp/studio-server.log
+          retention-days: 90
+          if-no-files-found: warn
