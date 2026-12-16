@@ -5,6 +5,9 @@ on:
     paths:
       - '.github/workflows/issue52-final-repair-20261217.yml'
       - 'scripts/repair-current-reader-20261217.py'
+      - 'scripts/repair-reader-qa-contract-20261217.py'
+      - 'scripts/check-current-reader-browser.cjs'
+      - 'scripts/check-issue52-evidence-repair.cjs'
       - 'public/thesis-studio/current-thesis-reader.js'
   workflow_dispatch:
 permissions:
@@ -40,6 +43,7 @@ jobs:
           python scripts/repair-thesis-claims-20261217.py
           if ! grep -q 'expectedEvidenceIds' scripts/qa-jiayu-browser.cjs; then python scripts/repair-studio-qa-20261217.py; fi
           if ! grep -q 'homepage and editor read identical JSON bytes' scripts/qa-jiayu-browser.cjs; then python scripts/repair-current-reader-20261217.py; fi
+          python scripts/repair-reader-qa-contract-20261217.py
           python scripts/finalize-issue52-repair-20261217.py
           node --check public/thesis-studio/primary-evidence.js
           node --check public/thesis-studio/current-thesis-reader.js
@@ -47,6 +51,7 @@ jobs:
           node --check public/thesis-studio/publication-status.js
           node --check scripts/qa-jiayu-browser.cjs
           node scripts/verify-studio-display.cjs
+          node scripts/check-issue52-evidence-repair.cjs
       - name: Commit actual content corrections on repair branch only
         run: |
           set -euo pipefail
@@ -54,7 +59,7 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add -f --sparse research/wind-tower/reviews/repair-20261217 research/wind-tower/experiments/ISSUE52_RIGID_REFERENCE_20261216/issue52_stage1_summary.json research/wind-tower/experiments/ISSUE52_RIGID_REFERENCE_20261216/flex_sensitivity_summary.json research/wind-tower/experiments/ISSUE52_RIGID_REFERENCE_20261216/flex_stage1_manifest.txt public/thesis-studio/editor-data/manuscript-advisor-v31.json public/thesis-studio/review-status.json public/thesis-studio/primary-evidence.js public/thesis-studio/current-thesis-reader.js public/thesis-studio/manuscript-workbench.js public/thesis-studio/index.html scripts/qa-jiayu-browser.cjs
           if ! git diff --cached --quiet; then
-            git commit -m 'fix: unify current thesis reading and protect source-versioned drafts; preserve historical archive'
+            git commit -m 'fix: align source-data disclosure tests with actual archive and validate current manuscript identity'
             for attempt in 1 2 3; do
               git fetch --depth=30 origin fix/issue52-evidence-thesis-20261217
               git rebase FETCH_HEAD
@@ -66,7 +71,7 @@ jobs:
       - name: Install real browser verification
         run: |
           npm install --prefix /tmp/issue52-qa --no-save --ignore-scripts playwright@1.55.0
-          /tmp/issue52-qa/node_modules/.bin/playwright install --with-deps chromium
+          /tmp/issue52-qa/node_modules/.bin/playwright install --with-deps chromium > /tmp/browser-install.log 2>&1 || { tail -80 /tmp/browser-install.log; exit 1; }
       - name: Test current and historical manuscripts, all source data and desktop/mobile readers
         env:
           NODE_PATH: /tmp/issue52-qa/node_modules
@@ -78,7 +83,14 @@ jobs:
           server=$!
           trap 'kill "$server"' EXIT
           for attempt in 1 2 3 4 5; do curl -fsS "$STUDIO_BASE_URL" >/dev/null && break || sleep 1; done
-          node scripts/qa-jiayu-browser.cjs
+          set +e
+          node scripts/check-current-reader-browser.cjs > artifacts/ui/current-reader-test.log 2>&1
+          current=$?
+          node scripts/qa-jiayu-browser.cjs > artifacts/ui/full-browser-test.log 2>&1
+          full=$?
+          cat artifacts/ui/current-reader-test.log
+          cat artifacts/ui/full-browser-test.log
+          test "$current" = 0 && test "$full" = 0
       - uses: actions/upload-artifact@v4
         if: always()
         with:
