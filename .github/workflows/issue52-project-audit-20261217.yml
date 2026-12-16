@@ -1,0 +1,89 @@
+name: Issue52 pinned project consistency audit
+on:
+  push:
+    branches: [review/issue52-project-audit-20261217]
+    paths: ['.github/workflows/issue52-project-audit-20261217.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Read pinned documents and evidence without solver
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir audit
+          cat > audit/audit.py <<'PY'
+          import os,json,urllib.request,urllib.parse,urllib.error,base64,pathlib,hashlib,re,collections
+          repo='g2066203208-beep/voxel-frontier'
+          main='2df7a43dc16d68e2347bf0041fc02ca7d87596f4'
+          research='382eaa2c3368242a33648e3ea1b13435e65074ca'
+          out=pathlib.Path('audit'); evidence=[]
+          def api(path):
+              req=urllib.request.Request('https://api.github.com/repos/'+repo+'/'+path,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json'})
+              with urllib.request.urlopen(req,timeout=45) as r:return json.load(r)
+          def get(path,ref):
+              try:
+                  j=api('contents/'+urllib.parse.quote(path,safe='/')+'?ref='+ref)
+                  b=base64.b64decode(j['content']); assert hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==j['sha']
+                  evidence.append({'path':path,'ref':ref,'blob':j['sha'],'sha256':hashlib.sha256(b).hexdigest(),'bytes':len(b)})
+                  return b
+              except urllib.error.HTTPError as e:
+                  if e.code==404:evidence.append({'path':path,'ref':ref,'status':'404'});return None
+                  raise
+          mp='public/thesis-studio/editor-data/manuscript-advisor-v31.json'
+          doc=json.loads(get(mp,main));(out/'manuscript-main.json').write_text(json.dumps(doc,ensure_ascii=False,indent=2))
+          tree=api('git/trees/'+main+'?recursive=1'); assert not tree['truncated']
+          paths={x['path'] for x in tree['tree']}; assets=[]; captions=[];ids=[];chapters=[]
+          for c in doc['chapters']:
+              texts=[];headings=[]
+              for i,b in enumerate(c['blocks']):
+                  ids.append((b.get('id'),c['id'],i))
+                  text=b.get('text','')
+                  if b.get('kind')=='table':text=json.dumps(b.get('rows'),ensure_ascii=False)
+                  texts.append(f"[{i} {b.get('id')} {b.get('kind')}] {text}")
+                  if b.get('kind')=='heading' or re.search(r'heading|标题',b.get('style',''),re.I):headings.append([i,text])
+                  if b.get('kind') in ('figure','caption'):
+                      num=re.match(r'\s*([图表])\s*(\d+[-－–.]\d+)',text)
+                      if num:captions.append((num.group(1)+num.group(2).replace('－','-').replace('–','-'),c['id'],i,text))
+                  for key in ('figure_asset','image','src'):
+                      if isinstance(b.get(key),str) and b[key].startswith('./'):
+                          target='public/thesis-studio/'+b[key][2:]
+                          assets.append({'block':b.get('id'),'path':target,'exists_in_main':target in paths})
+              joined='\n'.join(texts);(out/('chapter-'+c['id']+'.txt')).write_text(joined)
+              summary={'id':c['id'],'title':c.get('title'),'blocks':len(c['blocks']),'characters':sum(len(b.get('text','')) for b in c['blocks']),'headings':headings}
+              chapters.append(summary);print('CHAPTER',json.dumps(summary,ensure_ascii=False))
+              if c['id'] in ('05','06'):print('FULL_CHAPTER',c['id'],joined)
+          dupids={k:v for k,v in collections.Counter(x[0] for x in ids if x[0]).items() if v>1}
+          dupcaps={k:v for k,v in collections.Counter(x[0] for x in captions).items() if v>1}
+          print('DUPLICATE_IDS',json.dumps(dupids));print('DUPLICATE_CAPTIONS',json.dumps(dupcaps,ensure_ascii=False));print('MISSING_ASSETS',json.dumps([x for x in assets if not x['exists_in_main']],ensure_ascii=False))
+          p='research/wind-tower/experiments/ISSUE52_RIGID_REFERENCE_20261216/'
+          ss=get(p+'issue52_stage1_summary.json',research); sens=get(p+'flex_sensitivity_summary.json',research)
+          summary=json.loads(ss);sen=json.loads(sens)
+          for name in ('FLEX_R5_DT005_summary.json','FLEX_R5_DT005_history_raw.csv','flex_stage1_manifest.txt'):
+              value=get(p+name,research)
+              if value:(out/name).write_bytes(value)
+          (out/'stage-summary.json').write_bytes(ss);(out/'sensitivity.json').write_bytes(sens)
+          cases=sen['same_ramp_comparison']['cases'];a,b=cases
+          def change(key,absolute=False):
+              x,y=a[key],b[key]
+              if absolute:x,y=abs(x),abs(y)
+              return 100*(y-x)/abs(x)
+          calc={'ctm1_absolute_peak_percent':100*(max(abs(b['ctm1_min_Nm']),abs(b['ctm1_max_Nm']))/max(abs(a['ctm1_min_Nm']),abs(a['ctm1_max_Nm']))-1),'ctm1_positive_peak_percent':change('ctm1_max_Nm'),'ctm1_peak_to_peak_percent':100*((b['ctm1_max_Nm']-b['ctm1_min_Nm'])/(a['ctm1_max_Nm']-a['ctm1_min_Nm'])-1),'ctm1_end_abs_percent':change('ctm1_end_Nm',True),'ctm1_last5_rms_percent':change('ctm1_last5_rms_Nm'),'ke_percent':change('allke_end_J'),'vd_percent':change('allvd_end_J'),'wk_percent':change('allwk_end_J')}
+          print('RECALCULATED',json.dumps(calc));print('STALE_WARNINGS',json.dumps(summary.get('warnings'),ensure_ascii=False))
+          governance=api('contents/research/wind-tower/governance?ref='+research)
+          print('GOVERNANCE_FILES',json.dumps([x['name'] for x in governance],ensure_ascii=False))
+          audit={'pinned_main':main,'pinned_research':research,'chapters':chapters,'duplicate_ids':dupids,'duplicate_captions':dupcaps,'assets':assets,'numeric_recalculation':calc,'manifest_files':evidence,'scope':'Static pinned-source inspection, not native ODB read, no Abaqus/OpenFAST solve; caption duplicate scan excludes text/table occurrences.'}
+          (out/'audit.json').write_text(json.dumps(audit,ensure_ascii=False,indent=2));print('STATIC_AUDIT_COMPLETE')
+          PY
+          python audit/audit.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pinned-project-audit-no-solver
+          path: audit/
+          retention-days: 90
+          if-no-files-found: error
