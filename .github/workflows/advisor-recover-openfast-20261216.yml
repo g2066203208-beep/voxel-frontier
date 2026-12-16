@@ -1,0 +1,93 @@
+name: Recover five completed OpenFAST cases without solver
+on:
+  push:
+    branches: [research/advisor-highwind-prep-20261215]
+    paths:
+      - '.github/workflows/advisor-recover-openfast-20261216.yml'
+      - 'research/wind-tower/experiments/ADVISOR_RECOVERY_20261216/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            research/wind-tower/experiments/ADVISOR_RECOVERY_20261216/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==1.26.4
+      - name: Download five original artifacts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p recovered /tmp/original-artifacts
+          while read -r name id; do
+            mkdir -p "recovered/$name"
+            curl -fLsS --retry 3 -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" -o "/tmp/original-artifacts/$name.zip"
+            unzip -tq "/tmp/original-artifacts/$name.zip"
+            unzip -q "/tmp/original-artifacts/$name.zip" -d "recovered/$name"
+          done <<'EOF'
+          uniform_11p4 16880415287
+          uniform_22 16879004651
+          uniform_24 16878492604
+          NTM_22 16880676252
+          ETM_22 16883310285
+          EOF
+          sha256sum /tmp/original-artifacts/*.zip > original-archives.sha256
+      - name: Decode native binary output and independently verify coverage
+        run: python research/wind-tower/experiments/ADVISOR_RECOVERY_20261216/recover.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: recovered-native-results
+          path: |
+            recovery-results/
+            original-archives.sha256
+          retention-days: 90
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: preserved-original-five-artifacts
+          path: /tmp/original-artifacts/*.zip
+          retention-days: 90
+          compression-level: 0
+          if-no-files-found: warn
+  archive:
+    if: always() && needs.recover.result != 'cancelled'
+    needs: recover
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/advisor-highwind-prep-20261215
+          sparse-checkout: |
+            research/wind-tower/experiments/ADVISOR_RECOVERY_20261216/
+      - uses: actions/download-artifact@v4
+        with:
+          name: recovered-native-results
+          path: evidence
+      - name: Commit receipts and native channel inventory without large raw arrays
+        run: |
+          set -euo pipefail
+          target=research/wind-tower/experiments/ADVISOR_RECOVERY_20261216/evidence
+          mkdir -p "$target"
+          cp evidence/original-archives.sha256 "$target/"
+          cd evidence/recovery-results
+          find . -type f \( -name '*.json' -o -name 'channels.csv' -o -name 'blade_statistics.csv' -o -name 'summary.csv' -o -name 'error.txt' \) -exec cp --parents '{}' "$GITHUB_WORKSPACE/$target/" \;
+          cd "$GITHUB_WORKSPACE"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add "$target"
+          git diff --cached --quiet && exit 0
+          git commit -m 'research: archive actual five-case recovery receipts and native output audit'
+          git push origin HEAD:research/advisor-highwind-prep-20261215
