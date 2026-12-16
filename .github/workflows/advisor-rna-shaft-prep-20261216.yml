@@ -1,0 +1,45 @@
+name: Prepare isolated native R57 shaft kinematic test decks
+on:
+  push:
+    branches: [research/advisor-highwind-prep-20261215]
+    paths: ['.github/workflows/advisor-rna-shaft-prep-20261216.yml','research/wind-tower/experiments/ADVISOR_RNA_SHAFT_PREP_20261216/**']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            research/wind-tower/experiments/ADVISOR_RNA_SHAFT_PREP_20261216/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==1.26.4
+      - name: Restore verified baseline and topology
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          while read -r name id; do
+            mkdir -p "$name"
+            curl -fLsS --retry 3 -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" -o "$name.zip"
+            unzip -tq "$name.zip"
+            unzip -q "$name.zip" -d "$name"
+          done <<'EOF'
+          baseline 16948217892
+          topology 16956583015
+          EOF
+      - name: Extract original part and prepare isolated shaft test inputs without solver
+        run: python research/wind-tower/experiments/ADVISOR_RNA_SHAFT_PREP_20261216/prepare.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: native-R57-shaft-candidate-INPs-no-datacheck
+          path: shaft-pilot/
+          retention-days: 90
+          if-no-files-found: warn
