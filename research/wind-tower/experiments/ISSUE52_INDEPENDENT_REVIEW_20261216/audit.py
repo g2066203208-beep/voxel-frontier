@@ -48,6 +48,7 @@ def energy(hist):
 receipts={}
 for kind,tag,srcname,expected_sha in [('spin','s','RNA_SHAFT_SPIN_ONLY.inp','5180614ba1bc6da497de4cfc56ebdfa56f6b2c29ce6adb9371de0db0c229e931'),('gravity','g','RNA_SHAFT_GRAVITY_SPIN.inp','467df9c720d2560523b3818554c249281f9d8c6250c7155203e8d27abc7419be')]:
     original=one(Path('original'),srcname);assert sha(original.read_bytes())==expected_sha
+    assert sha((root/srcname).read_bytes())==expected_sha
     orig=text(original)
     f=one(root,tag+'1run.odb');assert f.stat().st_size>0
     folder=f.parent
@@ -117,7 +118,7 @@ BEAM,RNA_FLEX_DPM-1.9800002,RNA_FLEX_DPM-1.900002
     # Native solver text, not summary.
     origdat=text(folder/(tag+'0dc.dat'));assert re.search(r'(?is)general dynamic step.{0,500}(?:density|densities)|(?:density|densities).{0,500}general dynamic step',origdat)
     dc=text(folder/(tag+'1dc.dat'))
-    dclog=text(folder/(tag+'1dc.log'))
+    dclog=text(folder/(tag+'1dc.console.log' if kind=='spin' else tag+'1dc.log'))
     assert 'ANALYSIS DATACHECK COMPLETE' in (dc+dclog).upper()
     sta=text(folder/(tag+'1run.sta'));msg=text(folder/(tag+'1run.msg'));log=text(folder/(tag+'1run.log'))
     assert 'THE ANALYSIS HAS COMPLETED SUCCESSFULLY' in sta.upper()
