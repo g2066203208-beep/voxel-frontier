@@ -1,0 +1,48 @@
+name: Prepare higher-intensity seismic candidate INPs without solver
+on:
+  push:
+    branches: [research/advisor-highwind-prep-20261215]
+    paths:
+      - '.github/workflows/advisor-seismic-inp-20261216.yml'
+      - 'research/wind-tower/experiments/ADVISOR_SEISMIC_REFIT_20261216/prepare_seismic.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            research/wind-tower/formal-run/R57-v1/
+            public/thesis-studio/seismic-archive/v7/
+            research/wind-tower/experiments/ADVISOR_SEISMIC_REFIT_20261216/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==1.26.4
+      - name: Restore passed spectral research candidates
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          curl -fLsS --retry 3 -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/16950295025/zip" -o refit.zip
+          unzip -tq refit.zip
+          unzip -q refit.zip -d refit
+      - name: Prepare and verify actual independent INPs, no solver
+        run: python research/wind-tower/experiments/ADVISOR_SEISMIC_REFIT_20261216/prepare_seismic.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: R57-higher-intensity-seismic-candidates-no-solve
+          path: |
+            seismic-candidate-decks/receipt.json
+            seismic-candidate-decks/K2_CAP3/
+            seismic-candidate-decks/K4_CAP5/
+          retention-days: 90
+          if-no-files-found: warn
