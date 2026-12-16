@@ -1,0 +1,10 @@
+{
+  "time_samples": 101,
+  "max_position_mismatch_m": 0.1385131191529637,
+  "max_offset_couple_sum_Nm": 140536.1775207452,
+  "max_offset_couple_to_physical_couple_ratio": 0.16048867039225242,
+  "force_residual_rel": 7.842852111254058e-16,
+  "moment_residual_rel": 7.41697004714734e-16,
+  "scope": "virtual moving R57 target nodes interpolated from OpenFAST motion; not Abaqus solved geometry, not an approved boundary prescription",
+  "status": "MOVING_TRANSFER_EQUILIBRIUM_PASS_FE_MODEL_HOLD"
+}
