@@ -4,7 +4,7 @@ const assert=require("node:assert/strict");
 const path=require("node:path");
 const fs=require("node:fs");
 const {chromium}=require("playwright");
-const URL_SITE="https://g2066203208-beep.github.io/voxel-frontier/thesis-studio/";
+const URL_SITE=process.env.STUDIO_BASE_URL||"https://g2066203208-beep.github.io/voxel-frontier/thesis-studio/";
 const out=path.join(process.cwd(),"artifacts","ui");
 fs.mkdirSync(out,{recursive:true});
 async function main(){
@@ -31,20 +31,29 @@ async function main(){
  // T091 direct original-data views: no GitHub navigation/download required.
  await page.locator('button[data-view="evidence"]').click();
  await page.locator("#evidence-view").waitFor({state:"visible",timeout:15000});
- await page.locator("#evidence-reader .evidence-detail .evidence-table tbody tr").first().waitFor({timeout:30000});
- assert.equal(await page.locator("#evidence-reader .evidence-dataset-card").count(),11,
-   "9 source tables + one real-wave source status + 92 parameter archive");
- assert.equal(await page.locator("#evidence-reader .evidence-detail .evidence-table tbody tr").count(),31,
-   "ERA5 full source bin table should have 31 rows");
+ await page.waitForFunction(()=>["complete","failed"].includes(document.querySelector("#evidence-reader")?.dataset.renderState),null,{timeout:60000});
+ assert.equal(await page.locator("#evidence-reader").getAttribute("data-render-state"),"complete","all original datasets finish loading without errors");
+ assert.equal(await page.locator("#evidence-reader .evidence-error").count(),0,"no swallowed source fetch/table errors");
+ const evidenceResponse=await page.request.get(new URL("./primary-data/manifest.json",URL_SITE).href);
+ assert.ok(evidenceResponse.ok(),"original data manifest accessible");
+ const evidenceManifest=await evidenceResponse.json();
+ assert.equal(evidenceManifest.datasets.length,9,"nine archived source datasets retained");
+ const expectedEvidenceIds=[...evidenceManifest.datasets.map(x=>x.id),"esm-full","model-92"].sort();
+ const evidenceArticles=page.locator("#evidence-reader .evidence-record-full[data-evidence-id]");
+ assert.equal(await evidenceArticles.count(),11,"nine source datasets plus waveform and model parameter archive rendered inline");
+ assert.deepEqual((await evidenceArticles.evaluateAll(nodes=>nodes.map(x=>x.dataset.evidenceId))).sort(),expectedEvidenceIds,"all original dataset identities present exactly once");
+ const era5Record=page.locator('#evidence-reader [data-evidence-id="era5-wind-bins"]');
+ assert.equal(await era5Record.locator(".evidence-table tbody tr").count(),31,"ERA5 source bin table has exactly 31 rows; other source tables counted separately");
  assert.ok((await page.locator("#evidence-reader").innerText()).includes("184,080"),
    "ERA5 full 21-year source clock visible");
  await page.screenshot({path:path.join(out,"jiayu-era5-original-data.png"),fullPage:false});
- await page.locator("#evidence-reader .evidence-dataset-card").filter({hasText:"ESM三分量同步加速度"}).click();
- const esmFigure=page.locator("#evidence-reader .evidence-detail .thesis-inline-figure img");
+ const esmRecord=page.locator('#evidence-reader [data-evidence-id="esm-full"]');
+ await esmRecord.scrollIntoViewIfNeeded();
+ const esmFigure=esmRecord.locator(".thesis-inline-figure img").first();
  await esmFigure.waitFor({timeout:25000});
  await esmFigure.scrollIntoViewIfNeeded();
  await page.waitForFunction(()=>{
-   const x=document.querySelector("#evidence-reader .evidence-detail .thesis-inline-figure img");
+   const x=document.querySelector('#evidence-reader [data-evidence-id="esm-full"] .thesis-inline-figure img');
    return x&&x.complete&&x.naturalWidth>300;
  },null,{timeout:30000});
  await page.screenshot({path:path.join(out,"jiayu-real-esm-3component-original.png"),fullPage:false});

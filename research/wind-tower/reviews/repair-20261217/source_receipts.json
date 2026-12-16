@@ -1,0 +1,38 @@
+[
+  {
+    "path": "research/wind-tower/experiments/ISSUE52_RIGID_REFERENCE_20261216/issue52_stage1_summary.json",
+    "ref": "382eaa2c3368242a33648e3ea1b13435e65074ca",
+    "availability": "retrieved",
+    "git_blob_sha": "ea9104a5384fdff742034e92b8093eddf4fef73d",
+    "sha256": "6797d30d8cc4c0757231761bd12c6479fb1ec26dffc9a11ad04c9b61c069bb7f",
+    "bytes": 5044
+  },
+  {
+    "path": "research/wind-tower/experiments/ISSUE52_RIGID_REFERENCE_20261216/flex_sensitivity_summary.json",
+    "ref": "382eaa2c3368242a33648e3ea1b13435e65074ca",
+    "availability": "retrieved",
+    "git_blob_sha": "62dfde1a521043756522534bc3ac06d90200b00e",
+    "sha256": "1caa9c3c3b417fadcf628cbdb123f0a6f814ef782ce8c353d022947ba6249c8c",
+    "bytes": 2032
+  },
+  {
+    "path": "research/wind-tower/experiments/ISSUE52_RIGID_REFERENCE_20261216/flex_stage1_manifest.txt",
+    "ref": "382eaa2c3368242a33648e3ea1b13435e65074ca",
+    "availability": "retrieved",
+    "git_blob_sha": "fe87cd8f388cb44c3d39c35346cd1874850d91bb",
+    "sha256": "21981758d60197cedc37711b26e4bca5a102568abaf94a68e91be8a5305857af",
+    "bytes": 497
+  },
+  {
+    "path": "research/wind-tower/experiments/ISSUE52_RIGID_REFERENCE_20261216/FLEX_R5_DT005_summary.json",
+    "ref": "382eaa2c3368242a33648e3ea1b13435e65074ca",
+    "availability": "not_found_at_pinned_path",
+    "http_status": 404
+  },
+  {
+    "path": "research/wind-tower/experiments/ISSUE52_RIGID_REFERENCE_20261216/FLEX_R5_DT005_history_raw.csv",
+    "ref": "382eaa2c3368242a33648e3ea1b13435e65074ca",
+    "availability": "not_found_at_pinned_path",
+    "http_status": 404
+  }
+]

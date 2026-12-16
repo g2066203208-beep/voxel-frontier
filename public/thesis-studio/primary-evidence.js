@@ -171,6 +171,7 @@ async function selected(host,m){
 async function show(){
  const root=document.getElementById("evidence-reader");
  if(!root)return;
+ root.dataset.renderState="loading";
  root.replaceChildren(E("p","evidence-hint","读取全部科研原始记录…"));
  try{
   const m=await load();
@@ -182,19 +183,23 @@ async function show(){
    root.append(section);
    for(const entry of m.datasets.filter(x=>x.group===group)){
     const article=E("article","evidence-detail evidence-record-full");
+    article.dataset.evidenceId=entry.id;
     section.append(article);
     await dataset(entry,article);
    }
    if(group==="地震源"){
     const article=E("article","evidence-detail evidence-record-full");
+    article.dataset.evidenceId="esm-full";
     section.append(article);await wave(m.waveform,article);
    }
    if(group==="结构历史"){
     const article=E("article","evidence-detail evidence-record-full");
+    article.dataset.evidenceId="model-92";
     section.append(article);await model(m.model_settings,article);
    }
   }
- }catch(e){root.replaceChildren(E("p","evidence-error","原始科研数据无法加载："+e.message))}
+  root.dataset.renderState=root.querySelector(".evidence-error")?"failed":"complete";
+ }catch(e){root.dataset.renderState="failed";root.replaceChildren(E("p","evidence-error","原始科研数据无法加载："+e.message))}
 }
 async function showModule(id,root){
  const map={windResource:["era5-wind-bins","era5-direction"],windLoad:["ntm18-load-summary","ntm18-annual-clock"],seismic:["esm-spectrum","esm-component-peaks"],structure:["bf1-30-frequencies","bf1-rebar-31"],fatigue:["ntm18-load-summary"]};

@@ -1,0 +1,91 @@
+{
+  "scope": "FLEX_R5_DT005 vs FLEX_R5_DT01 at identical 5 s ramp; FLEX_R05_DT005 is a separate 0.5 s ramp reference",
+  "same_ramp_comparison": {
+    "ramp_s": 5.0,
+    "cases": [
+      {
+        "case": "FLEX_R5_DT01",
+        "dt_max_s": 0.01,
+        "increments": 1003,
+        "end_theta_rad": 7.539822578430176,
+        "end_omega_rad_s": 1.0053097009658813,
+        "ctm1_min_Nm": -60899856.0,
+        "ctm1_max_Nm": 40301736.0,
+        "ctm1_end_Nm": -20378884.0,
+        "ctm1_last5_rms_Nm": 28126062.649902683,
+        "allke_end_J": 73246976.0,
+        "allvd_end_J": 15297063.0,
+        "allwk_end_J": 88626008.0,
+        "etotal_end_J": -19982.302734375
+      },
+      {
+        "case": "FLEX_R5_DT005",
+        "dt_max_s": 0.005,
+        "increments": 2000,
+        "end_theta_rad": 7.539822578430176,
+        "end_omega_rad_s": 1.0053097009658813,
+        "ctm1_min_Nm": -61664244.0,
+        "ctm1_max_Nm": 42138052.0,
+        "ctm1_end_Nm": -18917758.0,
+        "ctm1_last5_rms_Nm": 28041910.61089188,
+        "allke_end_J": 73314472.0,
+        "allvd_end_J": 15294175.0,
+        "allwk_end_J": 88708184.0,
+        "etotal_end_J": -36043.4609375
+      }
+    ],
+    "relative_difference_dt005_vs_dt01_percent": {
+      "end_theta": 0.0,
+      "end_omega": 0.0,
+      "ctm1_absolute_peak": 1.2551556772153944,
+      "ctm1_positive_peak": 4.556419108099959,
+      "ctm1_peak_to_peak": 2.5698251861492456,
+      "ctm1_end_abs": -7.169803802799015,
+      "ctm1_last5_rms": -0.2991959452635839,
+      "allke_end": 0.0921485140901926,
+      "allvd_end": -0.018879441105786123,
+      "allwk_end": 0.09272221761359262
+    },
+    "metric_definitions": {
+      "signed_percent": "100*(dt005_metric-dt01_metric)/abs(dt01_metric)",
+      "ctm1_absolute_peak": "max(abs(minimum),abs(maximum)) over the reported history",
+      "ctm1_positive_peak": "reported maximum CTM1",
+      "ctm1_peak_to_peak": "reported maximum minus reported minimum",
+      "ctm1_end_abs": "absolute value of reported final CTM1",
+      "ctm1_last5_rms": "reported sample RMS, not independently recomputed or time-weighted without raw history",
+      "energy": "reported final values, not whole-history energy convergence"
+    }
+  },
+  "ramp_sensitivity_reference": {
+    "FLEX_R05_DT005_end_theta_rad": 9.801769256591797,
+    "FLEX_R5_DT005_end_theta_rad": 7.539822578430176,
+    "difference_rad": 2.261946678161621,
+    "difference_percent_relative_to_5s": 30.0,
+    "interpretation": "The large difference is associated with the prescribed acceleration/ramp duration (0.5 s versus 5 s), not the 0.005 s versus 0.01 s time increment at the same 5 s ramp. This is a diagnostic conclusion, not full-tower acceptance."
+  },
+  "superseded_percentage_report": {
+    "values": {
+      "end_theta": 0.0,
+      "end_omega": 0.0,
+      "ctm1_abs_range_max": 1.4248792708038218,
+      "ctm1_end_abs": 7.167813932257028,
+      "ctm1_last5_rms": -0.2989330907479644,
+      "allke_end": 0.0920144023731093,
+      "allvd_end": -0.01888492712541792,
+      "allwk_end": 0.09271473063476646
+    },
+    "reason": "Original percentage definitions/denominators were inconsistent with the published case values. Retained for provenance; not current results."
+  },
+  "repair_provenance": {
+    "source_commit": "382eaa2c3368242a33648e3ea1b13435e65074ca",
+    "repair_id": "issue52-20261217",
+    "evidence_scope": "Summary-level arithmetic correction only; no independent native ODB/history verification."
+  },
+  "acceptance": {
+    "reported_endpoint_agreement": true,
+    "whole_history_convergence": "not_established",
+    "local_stress_convergence": "not_established",
+    "engineering_validation": "HOLD",
+    "connector_warning": "requires effective-DOF and constraint/inertia analysis; neither automatic failure nor automatic pass"
+  }
+}
