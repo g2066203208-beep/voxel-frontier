@@ -26,8 +26,21 @@ jobs:
         run: |
           python -m pip install numpy
           python research/wind-tower/experiments/ISSUE52_RIGID_REFERENCE_20261216/prepare.py
+          python research/wind-tower/experiments/ISSUE52_RIGID_REFERENCE_20261216/compare_native.py
       - uses: actions/upload-artifact@v4
         with:
           name: issue52-rigid-reference-static
           path: out/
           if-no-files-found: error
+      - name: Preserve static evidence and inputs in research branch
+        run: |
+          dest=research/wind-tower/experiments/ISSUE52_RIGID_REFERENCE_20261216/generated
+          mkdir -p "$dest"
+          cp out/* "$dest/"
+          git config user.name 'CAE research automation'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f "$dest"
+          if ! git diff --cached --quiet; then
+            git commit -m "research: preserve verified rotor reference inputs and comparison data"
+            git push origin HEAD:research/advisor-highwind-prep-20261215
+          fi
