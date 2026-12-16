@@ -7,6 +7,8 @@ on:
       - 'scripts/repair-issue52-evidence-20261217.py'
       - 'scripts/repair-studio-qa-20261217.py'
       - 'scripts/repair-thesis-claims-20261217.py'
+      - 'scripts/finalize-issue52-repair-20261217.py'
+      - 'public/thesis-studio/publication-status.js'
   workflow_dispatch:
 permissions:
   contents: write
@@ -40,7 +42,9 @@ jobs:
           python scripts/repair-issue52-evidence-20261217.py
           python scripts/repair-thesis-claims-20261217.py
           python scripts/repair-studio-qa-20261217.py
+          python scripts/finalize-issue52-repair-20261217.py
           node --check public/thesis-studio/primary-evidence.js
+          node --check public/thesis-studio/publication-status.js
           node --check scripts/qa-jiayu-browser.cjs
           node scripts/verify-studio-display.cjs
       - name: Preserve tested static corrections without changing main or original native input
@@ -48,7 +52,7 @@ jobs:
           set -euo pipefail
           git config user.name 'CAE evidence repair'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -f --sparse research/wind-tower/reviews/repair-20261217 research/wind-tower/experiments/ISSUE52_RIGID_REFERENCE_20261216/issue52_stage1_summary.json research/wind-tower/experiments/ISSUE52_RIGID_REFERENCE_20261216/flex_sensitivity_summary.json research/wind-tower/experiments/ISSUE52_RIGID_REFERENCE_20261216/flex_stage1_manifest.txt public/thesis-studio/editor-data/manuscript-advisor-v31.json public/thesis-studio/review-status.json public/thesis-studio/primary-evidence.js scripts/qa-jiayu-browser.cjs
+          git add -f --sparse research/wind-tower/reviews/repair-20261217 research/wind-tower/experiments/ISSUE52_RIGID_REFERENCE_20261216/issue52_stage1_summary.json research/wind-tower/experiments/ISSUE52_RIGID_REFERENCE_20261216/flex_sensitivity_summary.json research/wind-tower/experiments/ISSUE52_RIGID_REFERENCE_20261216/flex_stage1_manifest.txt public/thesis-studio/editor-data/manuscript-advisor-v31.json public/thesis-studio/review-status.json public/thesis-studio/primary-evidence.js public/thesis-studio/index.html scripts/qa-jiayu-browser.cjs
           if ! git diff --cached --quiet; then
             git commit -m 'fix: correct RNA summaries, manuscript evidence boundaries and current evidence-reader QA'
             for attempt in 1 2 3; do
