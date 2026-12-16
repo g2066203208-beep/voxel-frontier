@@ -1,0 +1,45 @@
+name: Analyze actual full rotor and tower external load contributions
+on:
+  push:
+    branches: [research/advisor-highwind-prep-20261215]
+    paths: ['.github/workflows/advisor-load-contribution-20261216.yml','research/wind-tower/experiments/ADVISOR_LOAD_CONTRIBUTION_20261216/**']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            research/wind-tower/experiments/ADVISOR_LOAD_CONTRIBUTION_20261216/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==1.26.4 scipy==1.11.4 matplotlib==3.8.4
+      - name: Recover actual candidate time histories
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          while read -r name id; do
+            mkdir -p "$name"
+            curl -fLsS --retry 3 -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" -o "$name.zip"
+            unzip -tq "$name.zip"
+            unzip -q "$name.zip" -d "$name"
+          done <<'EOF'
+          NTM 16959764057
+          1ETM 16960923529
+          EOF
+      - name: Compare synchronized rotor and tower loads and external moment spectra
+        run: python research/wind-tower/experiments/ADVISOR_LOAD_CONTRIBUTION_20261216/analyze.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: actual-distributed-wind-load-contribution
+          path: wind-contribution/
+          retention-days: 90
+          if-no-files-found: warn
