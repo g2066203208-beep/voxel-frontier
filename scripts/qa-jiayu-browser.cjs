@@ -18,7 +18,10 @@ async function main(){
  const response=await page.goto(URL_SITE,{waitUntil:"domcontentloaded",timeout:60000});
  assert.equal(response.status(),200,"site HTTP 200");
  await page.locator("#module-grid .module-card").first().waitFor({timeout:30000});
- assert.equal((await page.locator(".doc-access").count()),3,"three original sources on homepage");
+ const originalButtons=page.locator(".doc-access[data-open-document]");
+ assert.equal(await originalButtons.count(),3,"three original document reader entries on homepage");
+ assert.deepEqual((await originalButtons.evaluateAll(nodes=>nodes.map(x=>x.dataset.openDocument))).sort(),["he-thesis","jiayu-eia","jiayu-gov"],"each original document entry retains correct identity");
+ console.log("HOME_ORIGINALS_OK",await originalButtons.count(),"all research access entries",await page.locator(".doc-access").count());
  assert.equal((await page.locator(".metric-grid").count()),0,"remove vanity metrics");
  assert.equal((await page.locator(".original-source-preview").count()),0,"no distracting embedded PDF thumbnails on homepage");
  await page.locator("#featured-figures .figure-card").first().waitFor({timeout:18000});

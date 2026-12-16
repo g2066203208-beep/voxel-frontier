@@ -30,7 +30,12 @@ function confirmFile(name,rel,expectedSha256,expectedGitSha){
 }
 for(const f of fig.images)confirmFile("original figure",path.posix.join("figures",f.p),null,f.sha);
 for(const d of m.datasets)confirmFile("research dataset",d.src.replace(/^\.\//,""),d.provenance?.sha256);
-for(const d of m.chapters)confirmFile("manuscript chapter",d.src.replace(/^\.\//,""),d.provenance?.sha256);
+for(const d of m.chapters){
+ if(d.display_revision){
+  confirmFile("immutable original manuscript chapter",d.display_revision.original_snapshot,d.provenance?.sha256,d.provenance?.git_blob_sha);
+  confirmFile("revised historical manuscript chapter",d.src.replace(/^\.\//,""),d.display_revision.sha256,d.display_revision.git_blob_sha);
+ }else confirmFile("manuscript chapter",d.src.replace(/^\.\//,""),d.provenance?.sha256);
+}
 for(const d of ref.entries.filter(x=>x.status==="indexed"&&x.url?.startsWith("./"))){
  const local=d.url.replace(/^\.\//,"").split("/").map(decodeURIComponent).join("/");
  confirmFile("published PDF",local);
