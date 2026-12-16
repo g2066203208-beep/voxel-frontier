@@ -45,8 +45,9 @@ async function main(){
  assert.deepEqual((await evidenceArticles.evaluateAll(nodes=>nodes.map(x=>x.dataset.evidenceId))).sort(),expectedEvidenceIds,"all original dataset identities present exactly once");
  const era5Record=page.locator('#evidence-reader [data-evidence-id="era5-wind-bins"]');
  assert.equal(await era5Record.locator(".evidence-table tbody tr").count(),31,"ERA5 source bin table has exactly 31 rows; other source tables counted separately");
- assert.ok((await page.locator("#evidence-reader").innerText()).includes("184,080"),
-   "ERA5 full 21-year source clock visible");
+ const era5Note=evidenceManifest.datasets.find(x=>x.id==="era5-wind-bins").note;
+ assert.ok((await era5Record.innerText()).includes(era5Note),"ERA5 original provenance and derived-data limitation are displayed verbatim");
+ assert.ok(/184080/.test(era5Note.replace(/,/g,""))&&era5Note.includes("不是原始"),"derived 31-bin statistics are not falsely described as the complete raw ERA5 archive");
  await page.screenshot({path:path.join(out,"jiayu-era5-original-data.png"),fullPage:false});
  const esmRecord=page.locator('#evidence-reader [data-evidence-id="esm-full"]');
  await esmRecord.scrollIntoViewIfNeeded();
