@@ -1,0 +1,33 @@
+name: Refit seven actual seismic records for bounded higher-intensity research
+on:
+  push:
+    branches: [research/advisor-highwind-prep-20261215]
+    paths:
+      - '.github/workflows/advisor-seismic-refit-20261216.yml'
+      - 'research/wind-tower/experiments/ADVISOR_SEISMIC_REFIT_20261216/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  refit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            public/thesis-studio/seismic-archive/v7/
+            research/wind-tower/experiments/ADVISOR_SEISMIC_REFIT_20261216/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==1.26.4 scipy==1.11.4
+      - name: Verify original records and fit bounded scaling coefficients
+        run: python research/wind-tower/experiments/ADVISOR_SEISMIC_REFIT_20261216/refit.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: bounded-seismic-research-candidates
+          path: seismic-refit/
+          retention-days: 90
+          if-no-files-found: warn
