@@ -1,0 +1,54 @@
+{
+  "source_sha256": "c51650b7ba732546e45d0152399954793ea7962b6b29a08b9edcde844eb1eef5",
+  "source_topology_sha256": "da17b22b2b0adcb1853ae1148f5ce6187313bb3b4800e209ef005f26a8e68ea3",
+  "native_part_sha256": "83aaf51443e5ebd69fcb8c43dbe4584edf1143cef9d9daefd6a0aa43d90ee7cb",
+  "original_nodes": 308,
+  "beam_sections": 150,
+  "mass_features": 155,
+  "rotary_inertia_features": 155,
+  "retained_MPC_count": 150,
+  "new_massless_bearing_node": 9900001,
+  "rotor_tie_nodes": [
+    100001,
+    101001,
+    102001,
+    200001,
+    201001,
+    202001
+  ],
+  "nacelle_reference": 900002,
+  "hub_reference": 900001,
+  "axis": [
+    0.0,
+    -0.08715574274765817,
+    0.9961946980917455
+  ],
+  "centroid_line_angle_deg": 0.38154340270725295,
+  "test_angular_speed_rad_s": 1.0053096491487339,
+  "status": "STATIC_PREPARATION_ONLY_NO_DATACHECK",
+  "files": [
+    {
+      "file": "RNA_SHAFT_SPIN_ONLY.inp",
+      "sha256": "5180614ba1bc6da497de4cfc56ebdfa56f6b2c29ce6adb9371de0db0c229e931",
+      "bytes": 177467
+    },
+    {
+      "file": "RNA_SHAFT_GRAVITY_SPIN.inp",
+      "sha256": "467df9c720d2560523b3818554c249281f9d8c6250c7155203e8d27abc7419be",
+      "bytes": 177699
+    }
+  ],
+  "limitations": [
+    "No full tower coupling in these isolated tests.",
+    "No aerodynamic load or generator-torque model in the isolated tests.",
+    "Original damping and inertia retained; rotating-dynamics implications still require verification.",
+    "Rotation sign, connector output names, gravity transition and numerical stability must be checked in native Abaqus.",
+    "The test does not establish production full-tower rotating geometry or final dynamic load mapping."
+  ],
+  "official_references": [
+    "https://docs.software.vt.edu/abaqusv2025/English/SIMACAEELMRefMap/simaelm-c-connectiontypedesc-hinge.htm",
+    "https://docs.software.vt.edu/abaqusv2025/English/SIMACAEKEYRefMap/simakey-r-connectorsection.htm",
+    "https://docs.software.vt.edu/abaqusv2025/English/SIMACAEKEYRefMap/simakey-r-connectormotion.htm",
+    "https://docs.software.vt.edu/abaqusv2025/English/SIMACAEOUTRefMap/simaout-c-std-wholeelementvariables.htm"
+  ]
+}

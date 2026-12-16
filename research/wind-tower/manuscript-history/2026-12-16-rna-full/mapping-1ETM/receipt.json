@@ -1,0 +1,18 @@
+{
+  "source_sha256": "5979b98b006cc2c8b3b9dbd0b1494fc069afcac9f5afc3694f353422ae987a77",
+  "topology_sha256": "da17b22b2b0adcb1853ae1148f5ce6187313bb3b4800e209ef005f26a8e68ea3",
+  "samples": 12001,
+  "source_to_target_blades": [
+    0,
+    2,
+    1
+  ],
+  "root_rotation_fit_max_m": 1.7891298643029694e-05,
+  "position_mismatch_max_m": 0.13852114779174254,
+  "offset_couple_sum_peak_Nm": 76863.0119083015,
+  "max_offset_to_native_couple_ratio": 0.10128564133755312,
+  "force_rel": 1.142365676338193e-15,
+  "moment_rel": 1.1830313002298194e-15,
+  "status": "VIRTUAL_TRANSFER_PASS_FE_DYNAMICS_HOLD",
+  "scope": "virtual moving target from OpenFAST; not validated Abaqus rotating model or applied load cards"
+}
