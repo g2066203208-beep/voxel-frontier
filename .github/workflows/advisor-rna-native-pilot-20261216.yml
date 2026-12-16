@@ -72,6 +72,7 @@ jobs:
             rna-native-pilot/case/*.dat
             rna-native-pilot/case/Rotor/*.dat
             rna-native-pilot/case/Control/*.dat
-            rna-native-pilot/case/**/*.vtk
+            rna-native-pilot/case/**/*.vtp
+            rna-native-pilot/*.npz
           if-no-files-found: warn
           retention-days: 30
