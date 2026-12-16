@@ -3,7 +3,9 @@ const fs = require('node:fs');
 const assert = require('node:assert/strict');
 const path = require('node:path');
 const SITE = 'https://g2066203208-beep.github.io/voxel-frontier/thesis-studio/manuscript-workbench.html';
-const source = JSON.parse(fs.readFileSync(path.join(__dirname,'../public/thesis-studio/editor-data/manuscript-v8-bem.json'),'utf8'));
+const sourceBytes=fs.readFileSync(path.join(__dirname,'../public/thesis-studio/editor-data/manuscript-advisor-v31.json'));
+const source=JSON.parse(sourceBytes.toString('utf8'));
+const sourceSha=require('node:crypto').createHash('sha256').update(sourceBytes).digest('hex');
 const version = source.online_revision?.version || '当前文稿';
 const allBlocks = source.chapters.flatMap(c=>c.blocks);
 const titleBlock = allBlocks.find(b=>b.id==='b0002');
@@ -26,7 +28,7 @@ const count = (s,re)=>(s.match(re)||[]).length;
      const frame=page.locator('#pdf-frame');
      const raw=await frame.getAttribute('srcdoc')||'';
      const loaded=raw.includes('class="cover"')&&source.chapters.filter(c=>c.id!=='front').every(c=>raw.includes('id="chapter-'+c.id+'"'));
-     if(meta.includes(version)&&meta.includes(source.source.sha256.slice(0,16))&&loaded&&await page.locator('#chapter-list button').count()===source.chapters.length){
+     if(meta.includes(version)&&meta.includes(sourceSha.slice(0,16))&&loaded&&await page.locator('#chapter-list button').count()===source.chapters.length){
       online=true;break;
      }
      console.log('Waiting for expected version and current preview',meta.slice(0,160),loaded);
@@ -89,6 +91,7 @@ const count = (s,re)=>(s.match(re)||[]).length;
   await page.getByRole('button',{name:'导出修改备份 JSON（可恢复）',exact:true}).click();
   const d=await dp; const p1='/tmp/thesis-live-test-backup.json';await d.saveAs(p1);
   assert.ok(JSON.stringify(JSON.parse(fs.readFileSync(p1,'utf8')).patches).includes(marker));
+  assert.equal(JSON.parse(fs.readFileSync(p1,'utf8')).base_sha256,sourceSha,'exported patch base is the exact canonical JSON, not historical Word');
   checks.json_contains_edit=true;
   const hp=page.waitForEvent('download');
   await page.getByRole('button',{name:'导出当前全文 HTML',exact:true}).click();
@@ -112,7 +115,7 @@ const count = (s,re)=>(s.match(re)||[]).length;
   checks.local_test_reverted=true;
   assert.equal(errors.length,0,'Browser errors: '+errors.join('; '));
   checks.no_browser_errors=true;
-  console.log('LIVE_THESIS_EDITOR_E2E_PASS',JSON.stringify({version,checks,source_title:titleBlock?.text,url:SITE}));
+  console.log('LIVE_THESIS_EDITOR_E2E_PASS',JSON.stringify({version,source_sha256:sourceSha,checks,source_title:titleBlock?.text,url:SITE}));
  }catch(e){console.error('LIVE_THESIS_EDITOR_E2E_FAIL',e.stack||String(e));console.error('CHECKS',JSON.stringify(checks));process.exitCode=1;}
  finally{await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1});
