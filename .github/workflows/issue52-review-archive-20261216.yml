@@ -1,0 +1,50 @@
+name: Archive independently verified native shaft review
+on:
+  push:
+    branches: [research/advisor-highwind-prep-20261215]
+    paths: ['.github/workflows/issue52-review-archive-20261216.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/advisor-highwind-prep-20261215
+          sparse-checkout: |
+            research/wind-tower/governance/
+      - name: Recover actual audit result
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          target=research/wind-tower/manuscript-history/2026-12-16-issue52-independent
+          mkdir -p "$target"
+          curl -fLsS --retry 3 -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/16963999384/zip" -o review.zip
+          unzip -tq review.zip
+          unzip -q review.zip -d "$target"
+          sha256sum review.zip > "$target/archive.sha256"
+          python - "$target" <<'PY'
+          import json,sys
+          from pathlib import Path
+          p=Path(sys.argv[1]); j=json.loads((p/'receipt.json').read_text())
+          assert j['archive_index_count']==50
+          for k,v in j['results'].items():
+              assert v['native_completed'] and v['exact_expected_input_diff'] and v['original_mass_kg']==v['repaired_mass_kg']
+          print('INDEPENDENT_ARCHIVE_PASS',list(j['results']))
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f --sparse "$target"
+          git diff --cached --quiet && exit 0
+          git commit -m 'research: retain independent native shaft audit receipt'
+          for attempt in 1 2 3; do
+            git fetch --depth=30 origin research/advisor-highwind-prep-20261215
+            git rebase FETCH_HEAD
+            if git push origin HEAD:research/advisor-highwind-prep-20261215; then exit 0; fi
+          done
+          exit 1
