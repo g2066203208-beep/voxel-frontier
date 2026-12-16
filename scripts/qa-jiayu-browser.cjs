@@ -87,10 +87,18 @@ async function main(){
  await page.locator('#thesis-reader .thesis-chapter-tab[data-chapter="03"]').click();
  await page.screenshot({path:path.join(out,"jiayu-six-chapter-thesis-inline.png"),fullPage:false});
  await page.locator('button[data-view="windResource"]').click();
- await page.locator('#module-view .source-inline-open').filter({hasText:"风资源证据图谱"}).click();
- await page.locator('#original-source-inline-reader .evidence-table tbody tr').first().waitFor({timeout:30000});
- assert.ok((await page.locator('#original-source-inline-reader .evidence-table tbody tr').count())>=1,
-  "GitHub research TSV displays as full original in-page table without redirect");
+ const catalogResponse=await page.request.get(new URL("./data/catalog.json",URL_SITE).href);
+ assert.ok(catalogResponse.ok(),"registered module source catalog available");
+ const catalog=await catalogResponse.json();
+ const windModule=catalog.modules.find(x=>x.id==="windResource");
+ assert.ok(windModule,"registered wind-resource module exists");
+ const tableSource=(windModule.links||[]).find(x=>x.kind!=="template"&&/\.(csv|tsv)$/i.test(x.url)&&x.url.includes("/voxel-frontier/blob/"));
+ assert.ok(tableSource,"wind-resource module retains its original registered data table");
+ const sourceDocument=page.locator('#module-view .record-source-workspace[data-module="windResource"] .record-document').filter({has:page.locator(".record-heading h2",{hasText:tableSource.label})});
+ await sourceDocument.waitFor({timeout:30000});
+ await sourceDocument.locator('.record-table tbody tr').first().waitFor({timeout:40000});
+ assert.equal(await sourceDocument.getAttribute("data-source"),"loaded","registered research table actually fetched and rendered inline");
+ assert.ok((await sourceDocument.locator('.record-table tbody tr').count())>=1,"original registered rows render without obsolete card navigation");
  await page.screenshot({path:path.join(out,"jiayu-research-source-inline.png"),fullPage:false});
  await page.locator('button[data-view="literature"]').click();
  await page.locator("#journal-original-pages .journal-page").first().waitFor({timeout:30000});
