@@ -1,0 +1,45 @@
+name: Audit original earthquake boundary cards in generated paired decks
+on:
+  push:
+    branches: [research/advisor-highwind-prep-20261215]
+    paths: ['.github/workflows/advisor-earthquake-boundary-audit-20261216.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Retrieve existing generated input artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          curl -fLsS --retry 3 -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/16948558611/zip" -o input.zip
+          unzip -q input.zip -d inputs
+      - name: Print all native seismic references and dynamic boundary blocks
+        run: |
+          python - <<'PY'
+          import json,re
+          from pathlib import Path
+          root=Path('inputs')
+          j=json.loads(next(root.rglob('pairing.json')).read_text())
+          for w,p in j.items():
+              from collections import Counter
+              print('PAIR_WIND',w,Counter(x['status'] for x in p['wind']))
+          for f in root.rglob('*.inp'):
+              if not f.stem.endswith('EQ04'): continue
+              print('CASE',f.name)
+              dynamic=False; keep=False
+              for n,l in enumerate(f.open(),1):
+                  s=l.strip()
+                  if s.startswith('**'): continue
+                  if s.startswith('*'):
+                      if re.match(r'^\*step\b',s,re.I): dynamic=bool(re.search(r'name\s*=\s*DYN_',s,re.I))
+                      if re.match(r'^\*end step\b',s,re.I): dynamic=False
+                      keep=dynamic and bool(re.match(r'^\*(Boundary|Base Motion)\b',s,re.I))
+                  if keep or ('EQ_X_EAST_SI' in s.upper() or 'EQ_Z_MINUS_NORTH_SI' in s.upper()) or (dynamic and ('ACCELERATION' in s.upper() or 'BASE MOTION' in s.upper())):
+                      print(n,s)
+          PY
