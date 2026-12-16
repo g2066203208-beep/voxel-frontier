@@ -47,4 +47,9 @@ jobs:
           git add -f --sparse "$root"
           git diff --cached --quiet && exit 0
           git commit -m 'research: archive complete RNA load mapping and shaft preparation with true time histories'
-          git push origin HEAD:research/advisor-highwind-prep-20261215
+          for attempt in 1 2 3; do
+            git fetch --depth=30 origin research/advisor-highwind-prep-20261215
+            git rebase FETCH_HEAD
+            if git push origin HEAD:research/advisor-highwind-prep-20261215; then exit 0; fi
+          done
+          exit 1
