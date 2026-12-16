@@ -90,15 +90,16 @@ def parse(case):
                 current_step=line
                 dynamic=bool(re.search(r'name\s*=\s*DYN_',line,re.I))
             if key=='*END STEP':dynamic=False
+            if case=='EQ04' and key in ('*STEP','*BOUNDARY','*AMPLITUDE','*BASE MOTION','*DYNAMIC'): print('EQ04_KEY',dynamic,line,flush=True)
             if key=='*AMPLITUDE':
                 m=re.search(r'(?i)\bname\s*=\s*([^,]+)',line);assert m,line
                 name=m[1].strip().upper();header=line
-            elif dynamic and key in ('*CLOAD','*BOUNDARY'):
+            elif dynamic and key in ('*CLOAD','*BOUNDARY','*BASE MOTION'):
                 m=re.search(r'(?i)\bamplitude\s*=\s*([^,]+)',line)
                 if m:refs.append({'keyword':key,'amplitude':m[1].strip().upper(),'header':line,'data':[]})
         elif name is not None:
             vals.extend(float(q) for q in line.split(',') if q.strip())
-        elif dynamic and key in ('*CLOAD','*BOUNDARY') and refs:
+        elif dynamic and key in ('*CLOAD','*BOUNDARY','*BASE MOTION') and refs:
             # Only attach data to an explicitly amplitude-bearing keyword.
             if refs[-1]['keyword']==key:refs[-1]['data'].append(line)
     flush()
