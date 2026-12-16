@@ -1,0 +1,46 @@
+name: Diagnose fixed R57 blade mapping from verified native motion
+on:
+  push:
+    branches: [research/advisor-highwind-prep-20261215]
+    paths:
+      - '.github/workflows/advisor-rna-fixed-map-20261216.yml'
+      - 'research/wind-tower/experiments/ADVISOR_RNA_FIXED_MAP_20261216/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  diagnostic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            research/wind-tower/experiments/ADVISOR_RNA_FIXED_MAP_20261216/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==1.26.4
+      - name: Recover verified native motion and R57 topology
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          while read -r name id; do
+            mkdir -p "$name"
+            curl -fLsS --retry 3 -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" -o "$name.zip"
+            unzip -tq "$name.zip"
+            unzip -q "$name.zip" -d "$name"
+          done <<'EOF'
+          pilot 16956027973
+          topology 16956583015
+          EOF
+      - name: Evaluate equilibrium and offset-couple artifacts
+        run: python research/wind-tower/experiments/ADVISOR_RNA_FIXED_MAP_20261216/diagnostic.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: R57-fixed-RNA-mapping-diagnostic-not-for-solve
+          path: fixed-map/
+          retention-days: 90
