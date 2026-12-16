@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#112c33">
+  <meta name="description" content="湖北嘉鱼风机工作室：风资源、混塔、地震、论文及原始文件阅读。">
+  <title>湖北嘉鱼风机工作室 · 一体化科研工作台</title>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./academic-reader.css">
+  <link rel="stylesheet" href="./vendor/katex/katex.min.css">
+  <script defer src="./reader.js"></script>
+  <script defer src="./references.js"></script>
+  <script defer src="./full-references.js"></script>
+  <script defer src="./inline-atlas.js"></script>
+  <script defer src="./journal-pages.js"></script>
+  <script defer src="./primary-evidence.js"></script>
+  <script defer src="./vendor/katex/katex.min.js"></script>
+  <script defer src="./math-typeset.js"></script>
+  <script defer src="./thesis-inline.js"></script>
+  <script defer src="./source-inline.js"></script>
+  <script defer src="./figures.js"></script>
+  <script defer src="./module-reader.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+<div class="app-shell">
+  <div id="overlay" class="overlay" hidden></div>
+  <aside id="sidebar" class="sidebar" aria-label="工作室研究导航">
+    <a class="brand" href="#overview" aria-label="湖北嘉鱼风机工作室首页">
+      <span class="brand-logo" aria-hidden="true"><svg viewBox="0 0 46 46" fill="none"><path d="M23 12v26M13 38h20M23 18 11 7M23 18 40 13M23 18 18 35" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><circle cx="23" cy="18" r="3.5" fill="currentColor"/></svg></span>
+      <span class="brand-words"><b>湖北嘉鱼<br>风机工作室</b><small>WIND RESEARCH STUDIO</small></span>
+    </a>
+    <div class="sidebar-meta">RESEARCH WORKSPACE <span class="sidebar-meta-chip">JY</span></div>
+    <nav id="nav" class="sidebar-nav"></nav>
+    <div class="sidebar-bottom"><a href="./rebar-verification/" style="font-weight:700;color:#c6ffb8">第二章 · 配筋规范与计算验证</a><a href="./novelty-review-20261202/">论文创新性查新 · 第7.2节审阅</a>
+      <a href="./simplified-study-20261203/">风震简化研究 · 七章审阅稿</a> <a href="./manuscript-workbench.html?version=legacy">历史疲劳版论文（保留）</a> <a href="./advisor-implementation-20261215/" style="font-weight:700;color:#c6ffb8">导师意见落实矩阵 · V31</a> <a href="./advisor-meeting-20261215/" style="font-weight:700;color:#c6ffb8">导师会议意见 · 2026-12-15归档</a> <a href="./writing-plan-20261206/" style="font-weight:700;color:#c6ffb8">六章正文写作与图表配置</a> <a href="./r57-model-plates/" style="font-weight:700;color:#7ce7ce">R57 塔架三维模型图版</a> <a href="./inp-archive/" style="font-weight:700;color:#7ce7ce">INP 模型档案 · 版本下载</a><a href="./seismic-archive/" style="font-weight:700;color:#7ce7ce">地震动档案 · 数据与检测</a><a href="./seismic-archive/journal-figures/" style="font-weight:700;color:#7ce7ce">地震动 · 期刊图件在线阅读</a><a href="./he-thesis-comparison/" style="font-weight:700;color:#c6ffb8">📖 何泽瑜90页逐页对照 · 论文补写审查</a><a href="./manuscript-workbench.html" style="font-weight:700;color:#7ce7ce">✍ 在线编辑论文 · 自动保存 / 下载</a><a href="./figure-reference-review.html" style="font-weight:700;color:#c6ffb8">正式图件 · 文献原图拼图核对</a><a href="./chapter2-compare.html">第二章逐页对照 · 27页</a><a href="./chapter3-academic-revision.html">第三章学术精修 · 49段</a><a href="#evidence" data-unified-view="evidence">真实科学数据</a><a href="#thesis" data-unified-view="thesis">论文六章全文</a><a href="#figures" data-unified-view="figures">科研原图 · 图集</a><a href="#library" data-unified-view="library">文件资料 · 上传下载</a><a href="#notes" data-unified-view="notes">论文写作 · 研究记录</a><a href="../wind-twin.html" target="_blank" rel="noopener noreferrer">混塔结构可视化 ↗</a></div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar">
+      <div class="topbar-left"><button class="menu-toggle" id="menu-toggle" type="button" aria-controls="sidebar" aria-expanded="false" aria-label="展开研究导航"><span></span><span></span><span></span></button><span class="top-breadcrumb">JIAYU / RESEARCH</span><span class="crumb-divider">/</span><span id="page-title">科研总览</span></div>
+      <div class="topbar-right"><div class="search-wrap"><span class="search-symbol" aria-hidden="true">⌕</span><label class="sr-only" for="global-search">检索研究专题与资料</label><input type="search" id="global-search" autocomplete="off" placeholder="搜索研究专题、报告或证据…"><kbd>/</kbd></div><a class="top-archive" href="#figures" data-unified-view="figures">科研原图</a><a class="top-archive" href="#library" data-unified-view="library">文件资料</a><a class="top-archive" id="command-link" href="#" target="_blank" rel="noopener noreferrer">研究指挥室 <span>↗</span></a></div>
+    </header>
+    <main id="main" class="main-content" tabindex="-1">
+      <section id="search-panel" class="search-panel" hidden aria-label="搜索结果"></section>
+      <section id="overview-view" class="view home-compact">
+        <header class="academic-heading">
+          <div><span class="section-kicker">HUBEI · JIAYU / WIND ENERGY</span><h1>湖北嘉鱼风机工作室</h1><p>场址 · 风载 · 地震 · 混合塔架 · 疲劳 · 论文</p></div>
+          <div class="academic-actions"><button type="button" id="start-modules" class="btn-home">研究专题</button><button type="button" data-unified-view="evidence" class="btn-home emphasis">ERA5与地震原始数据</button><button type="button" data-unified-view="thesis" class="btn-home">论文全文</button><button type="button" data-unified-view="figures" class="btn-home emphasis">阅读原件</button><button type="button" data-unified-view="literature" class="btn-home">参考文献</button><button type="button" data-unified-view="library" class="btn-home">文件资料</button></div>
+        </header>
+        <section class="primary-docs">
+          <div class="section-head compact"><div><span class="section-kicker">DOCUMENTS</span><h2>原始文献</h2></div></div>
+          <div class="doc-access-list"><a class="doc-access" href="./rebar-verification/"><span class="doc-access-type">计算验证</span><strong>配筋设计 · 规范原表、31段数据与独立复算</strong><span class="doc-access-read">站内阅读 / 下载 ↗</span></a>
+            <button type="button" class="doc-access" data-open-document="jiayu-gov"><span class="doc-access-type">地方文件</span><strong>嘉鱼县政府项目文件</strong><span class="doc-access-read">阅读 <span aria-hidden="true">↗</span></span></button>
+            <button type="button" class="doc-access" data-open-document="jiayu-eia"><span class="doc-access-type">工程资料</span><strong>华润嘉鱼簰洲湾200MW风电项目环评</strong><span class="doc-access-read">阅读 <span aria-hidden="true">↗</span></span></button>
+            <button type="button" class="doc-access" data-open-document="he-thesis"><span class="doc-access-type">论文原文</span><strong>何泽瑜 · 混合塔架论文（2024）</strong><span class="doc-access-read">阅读 <span aria-hidden="true">↗</span></span></button>
+            <a class="doc-access" href="./chapter2-compare.html"><span class="doc-access-type">论文对照</span><strong>两篇论文第二章 · 27页逐页原文核查</strong><span class="doc-access-read">站内阅读 <span aria-hidden="true">↗</span></span></a>
+            <a class="doc-access" href="./chapter3-academic-revision.html"><span class="doc-access-type">论文精修</span><strong>第三章风场与载荷 · 学术精修49段</strong><span class="doc-access-read">站内阅读 / 下载 <span aria-hidden="true">↗</span></span></a>
+          </div>
+          <div class="corpus-home-entry" aria-label="完整学术文献与原始资料">
+            <div class="corpus-home-stats"><span><b>81</b> PDF档案</span><span><b>163</b> 参考文献</span><span><b>395</b> 来源原页</span><span><b>40</b> 授权完整原文页</span></div>
+            <button type="button" data-unified-view="literature" class="corpus-home-open">阅读GitHub全部文献原件 · 站内逐页展示</button>
+          </div>
+        </section>
+        <div id="module-directory" class="directory-block">
+          <div class="section-head compact"><div><span class="section-kicker">DISCIPLINES</span><h2>研究专题</h2></div></div>
+          <div class="discipline-filters" id="discipline-filters" aria-label="研究领域筛选"></div>
+          <div class="module-grid" id="module-grid"></div>
+        </div>
+        <section class="home-source-figures">
+          <div class="section-head compact"><div><span class="section-kicker">SELECTED SCIENTIFIC FIGURES</span><h2>精选研究图</h2></div><button type="button" class="text-button" data-unified-view="figures">图集 <span aria-hidden="true">↗</span></button></div>
+          <div id="featured-figures" class="figure-featured-grid"></div>
+        </section>
+      </section>
+      <section id="figures-view" class="view figures-view" hidden>
+        <header class="archive-heading"><span class="section-kicker">SOURCE ARCHIVE</span><h1>原始文献与科研图集</h1></header>
+        <section id="joint-atlas" class="inline-atlas" aria-labelledby="joint-atlas-title">
+          <div class="atlas-head"><span class="section-kicker">JOURNAL ORIGINALS · JOINT MECHANICS</span><h2 id="joint-atlas-title">水平接缝 · 期刊原图</h2><p>原图就在本页完整显示，不必打开GitHub或下载。3张已归档的Springer原始PNG、2张开放许可的出版方原图；出版方若阻止嵌入，将如实提示，不使用替代图。</p></div>
+          <div id="joint-atlas-gallery" class="atlas-journal-list" aria-live="off"></div>
+          <details class="atlas-bibliography" open><summary>水平接缝24篇核心论文 · 全部文献信息直接阅读</summary><div id="joint-atlas-papers" class="atlas-paper-grid"></div></details>
+        </section>
+        <section id="original-documents" class="reader-section">
+          <div class="reader-shell" id="reader-shell">
+            <aside class="reader-aside" aria-label="文献导航">
+              <span class="reader-label">文献</span>
+              <div id="reader-doc-list" class="reader-doc-list"></div>
+              <div class="reader-sidebar-tabs" aria-label="PDF阅读导航">
+                <button type="button" data-reader-side="outline" class="active">目录</button>
+                <button type="button" data-reader-side="thumbs">页面</button>
+                <button type="button" data-reader-side="search">查找</button>
+              </div>
+              <div class="reader-sidebar-find"><input id="reader-query" type="search" placeholder="搜索文内关键词…" aria-label="PDF全文检索"><button type="button" id="reader-search-button">查找</button></div>
+              <div id="reader-nav-content" class="reader-nav-content"><div id="reader-search-results"></div></div>
+            </aside>
+            <div class="reader-main">
+              <header class="reader-header"><div><span class="reader-label">DOCUMENT READER</span><h2 id="reader-title">嘉鱼县政府项目文件</h2><small id="reader-subtitle">PDF 原件</small></div><a id="reader-download" download>下载 PDF ↓</a></header>
+              <div class="reader-toolbar" role="toolbar" aria-label="PDF阅读操作">
+                <button id="reader-prev" type="button" aria-label="上一页">‹</button>
+                <label class="reader-page-label"><input id="reader-page" type="number" min="1" value="1" aria-label="跳至页码"><span id="reader-total">/ —</span></label>
+                <button id="reader-next" type="button" aria-label="下一页">›</button>
+                <span class="reader-toolbar-sep"></span>
+                <button id="reader-fit" type="button">适宽</button>
+                <button id="reader-zoom-out" type="button" aria-label="缩小">−</button>
+                <span id="reader-zoom-label" aria-live="polite">适合宽度</span>
+                <button id="reader-zoom-in" type="button" aria-label="放大">+</button>
+                <span class="reader-toolbar-sep"></span>
+                <button id="reader-text-mode" type="button">文字阅读</button>
+                <button id="reader-rotate" type="button" aria-label="旋转90度">旋转</button>
+                <button id="reader-fullscreen" type="button">全屏</button>
+              </div>
+              <div class="reader-status" id="reader-status" role="status" aria-live="polite">准备就绪</div>
+              <div id="reader-stage" class="reader-stage" tabindex="0" aria-label="PDF阅读区域；左右方向键翻页">
+                <div id="reader-sheet" class="reader-sheet"><canvas id="reader-canvas"></canvas><div id="reader-loading" class="reader-loading" hidden>正在呈现页面…</div></div>
+                <div id="reader-reflow" class="reader-reflow" hidden></div>
+                <div id="reader-fallback" class="reader-fallback" hidden><div id="reader-fallback-note" class="reader-fallback-note"></div><iframe id="reader-fallback-frame" title="浏览器内置PDF阅读器"></iframe></div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <details class="archive-appendix" id="he-original-pages"><summary><span>何泽瑜论文原始页图</span><span id="he-page-count">11页 · 点击展开</span></summary><div id="he-original-grid" class="figure-grid he-page-grid"></div></details>
+        <section id="atlas-complete" class="inline-atlas atlas-complete" aria-labelledby="atlas-complete-title">
+          <div class="atlas-head"><span class="section-kicker">COMPLETE REGISTERED IMAGE READER</span><h2 id="atlas-complete-title">工作室全部已归档图片 · 连续阅读</h2><p>541张已归档图像（包含395张文献原页）全部在本页按原始图幅呈现，滚动时按需加载。不分页、不跳转、不要求下载。原图与本研究原创图按文件类别区分。</p></div>
+          <div class="atlas-toolbar">
+            <label><span>检索图号 / 文件名</span><input id="atlas-complete-search" type="search" placeholder="全文图片检索…" autocomplete="off"></label>
+            <label><span>原图类别</span><select id="atlas-complete-category"><option value="">所有已归档图片</option></select></label>
+          </div>
+          <p id="atlas-complete-count" class="atlas-counter" role="status" aria-live="polite">读取原图索引中…</p>
+          <div id="atlas-complete-grid" class="atlas-file-grid"></div>
+        </section>
+        <section class="complete-figure-catalog" hidden>
+          <div class="section-head compact"><div><span class="section-kicker">SCIENTIFIC FIGURES</span><h2>科研图集</h2></div><span class="section-note" id="figure-count">—</span></div>
+          <div class="figure-toolbar">
+            <label class="sr-only" for="figure-search">按图号或文件名检索</label>
+            <input type="search" id="figure-search" placeholder="图号、研究工况、文件名…">
+            <label class="sr-only" for="figure-category">图片分类</label>
+            <select id="figure-category"><option value="">全部研究方向</option></select>
+            <button type="button" id="figure-show-all" class="figure-filter-more" aria-pressed="false">包含文献扫描</button>
+          </div>
+          <div id="figure-grid" class="figure-grid"></div>
+          <nav class="figure-pagination" aria-label="图集翻页">
+            <button type="button" id="figure-prev">上一页</button>
+            <span id="figure-pageinfo">1 / 1</span>
+            <button type="button" id="figure-next">下一页</button>
+          </nav>
+        </section>
+      </section>
+      <section id="evidence-view" class="view unified-panel" hidden aria-label="原始科学数据研究室">
+        <header class="academic-heading"><div><span class="section-kicker">VERIFIED RESEARCH DATA · INLINE</span><h1>真实数据 · ERA5 / 地震 / 风载 / 结构</h1><p>原始表格、完整数值、实测波形与统计曲线在同一工作室直接阅读；来源不符即拒绝展示。</p></div></header>
+        <div id="evidence-reader" class="evidence-reader" aria-live="off"></div>
+      </section>
+      <section id="thesis-view" class="view unified-panel" hidden aria-label="六章学位论文全文阅读">
+        <header class="academic-heading"><div><span class="section-kicker">SIX-CHAPTER ORIGINAL MANUSCRIPT</span><h1>学位论文 · 六章完整原文</h1><p>按研究分支逐字节归档六章正文，原图直接内嵌；含证据边界与待验证内容，不冒充已经通过送审。</p></div></header>
+        <p class="chapter-two-access"><a href="./chapter2-compare.html">第二章逐页对照 · 18页本论文 + 9页何泽瑜原版</a></p>
+        <p class="chapter-two-access"><a href="./chapter3-academic-revision.html">第三章学术精修 · 49段修订全文及下载</a></p>
+        <div id="thesis-reader" class="thesis-inline-reader"></div>
+      </section>
+      <section id="library-view" class="view unified-panel" hidden>
+        <div class="unified-heading"><span class="section-kicker">RESEARCH DATA</span><h1>文件资料</h1></div>
+        <iframe id="library-frame" title="湖北嘉鱼风机工作室 · 文件资料" loading="lazy" referrerpolicy="same-origin"></iframe>
+      </section>
+      <section id="notes-view" class="view unified-panel" hidden>
+        <div class="unified-heading"><span class="section-kicker">RESEARCH RECORDS</span><h1>论文写作与研究记录</h1></div>
+        <div class="notes-toolbar" id="notes-toolbar" aria-label="科研记录分类">
+          <button type="button" data-notes-section="workflow" class="selected">研究全过程</button>
+          <button type="button" data-notes-section="manuscript">论文写作</button>
+          <button type="button" data-notes-section="experiments">实验记录</button>
+          <button type="button" data-notes-section="references">参考文献</button>
+          <button type="button" data-notes-section="datasets">数据记录</button>
+          <button type="button" data-notes-section="reviews">论文审查</button>
+          <button type="button" data-notes-section="replications">论文复盘</button>
+          <button type="button" data-notes-section="models">模型档案</button>
+        </div>
+        <iframe id="notes-frame" title="湖北嘉鱼风机工作室 · 科研记录" loading="lazy" referrerpolicy="same-origin"></iframe>
+      </section>
+      <section id="module-view" class="view" hidden><div class="module-header"><div class="module-header-top"><span id="module-tag" class="module-tag"></span><span id="module-stage" class="stage-chip"></span></div><div class="module-title-row"><div><span id="module-english" class="module-english"></span><h1 id="module-title"></h1><p id="module-description"></p></div><span id="module-code" class="large-code"></span></div></div><div id="module-body" class="module-body"></div></section>
+    </main>
+    <dialog id="figure-lightbox" class="figure-lightbox" aria-label="科研原图预览">
+      <div class="figure-lightbox-bar">
+        <div><small id="figure-zoom-topic"></small><h2 id="figure-zoom-name"></h2></div>
+        <button type="button" id="figure-close" class="figure-close" aria-label="关闭原图预览">×</button>
+      </div>
+      <div class="figure-zoom-stage"><img id="figure-zoom-image" alt=""></div>
+      <div class="figure-lightbox-footer">
+        <span id="figure-zoom-path"></span>
+        <div><button id="figure-download" type="button">下载原图 ↓</button></div>
+      </div>
+    </dialog>
+    <footer class="footer"><span><strong>JIAYU WIND RESEARCH STUDIO</strong> · 湖北嘉鱼风机工作室</span><span id="release-version">v1.7.1</span></footer>
+  </div>
+</div>
+</body></html>

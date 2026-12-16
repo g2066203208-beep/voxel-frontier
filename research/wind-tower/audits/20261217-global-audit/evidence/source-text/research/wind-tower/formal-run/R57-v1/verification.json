@@ -1,0 +1,23 @@
+{
+  "baseline_commit": "bf3d28112808a6666af84ce5272a442bf57b1a8d",
+  "zip_sha256": "aa396ff963b41b47c35c1236aa841ed943e05be1fcc1f8036b3e6055428a07c0",
+  "cases": 25,
+  "data_checks": [
+    {
+      "job": "R57_NTM_PILOT",
+      "input_sha256": "d6853b59b6dbc345b5d9f657180e862be666fb4d0460d65cf13b4bdfdbdce940",
+      "datacheck": true
+    },
+    {
+      "job": "R57_EQ04",
+      "input_sha256": "c51650b7ba732546e45d0152399954793ea7962b6b29a08b9edcde844eb1eef5",
+      "datacheck": true
+    },
+    {
+      "job": "R57_1ETM_EQ04",
+      "input_sha256": "75b4b03b9a1f2556a33ac0961d6d23f391e1f352ca0597cd73c1a7f00fac8d98",
+      "datacheck": true
+    }
+  ],
+  "full_solutions": 0
+}

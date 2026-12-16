@@ -1,0 +1,144 @@
+{
+  "snapshots": {
+    "main": "2df7a43dc16d68e2347bf0041fc02ca7d87596f4",
+    "research": "382eaa2c3368242a33648e3ea1b13435e65074ca"
+  },
+  "chapter_count": 7,
+  "chapter_statistics": [
+    {
+      "id": "front",
+      "title": "扉页、目录与前置内容",
+      "blocks": 100,
+      "kinds": {
+        "text": 97,
+        "h1": 3
+      },
+      "text_characters": 3166,
+      "caption_count": 0,
+      "pending_or_process_blocks": 1
+    },
+    {
+      "id": "01",
+      "title": "第一章 绪论",
+      "blocks": 50,
+      "kinds": {
+        "h1": 1,
+        "h2": 4,
+        "text": 32,
+        "figure": 4,
+        "h3": 7,
+        "caption": 1,
+        "table": 1
+      },
+      "text_characters": 3923,
+      "caption_count": 5,
+      "pending_or_process_blocks": 1
+    },
+    {
+      "id": "02",
+      "title": "第二章 混合塔筒有限元模型建立与验证",
+      "blocks": 113,
+      "kinds": {
+        "h1": 1,
+        "h2": 6,
+        "text": 70,
+        "caption": 9,
+        "table": 9,
+        "figure": 7,
+        "h3": 11
+      },
+      "text_characters": 8742,
+      "caption_count": 16,
+      "pending_or_process_blocks": 6
+    },
+    {
+      "id": "03",
+      "title": "第三章 风与地震荷载模型",
+      "blocks": 343,
+      "kinds": {
+        "h1": 1,
+        "h2": 7,
+        "text": 216,
+        "h3": 15,
+        "caption": 45,
+        "table": 32,
+        "figure": 27
+      },
+      "text_characters": 22936,
+      "caption_count": 72,
+      "pending_or_process_blocks": 22
+    },
+    {
+      "id": "04",
+      "title": "第四章 风与地震荷载作用下混合塔筒动力响应",
+      "blocks": 105,
+      "kinds": {
+        "h1": 1,
+        "h2": 7,
+        "text": 57,
+        "paragraph": 1,
+        "caption": 9,
+        "table": 9,
+        "h3": 10,
+        "figure": 11
+      },
+      "text_characters": 7628,
+      "caption_count": 20,
+      "pending_or_process_blocks": 5
+    },
+    {
+      "id": "05",
+      "title": "第五章 钢—混凝土过渡连接区受力性能及结构改进",
+      "blocks": 35,
+      "kinds": {
+        "h1": 1,
+        "h2": 5,
+        "h3": 7,
+        "text": 20,
+        "caption": 1,
+        "table": 1
+      },
+      "text_characters": 1779,
+      "caption_count": 1,
+      "pending_or_process_blocks": 1
+    },
+    {
+      "id": "06",
+      "title": "第六章 结论与展望",
+      "blocks": 78,
+      "kinds": {
+        "h1": 3,
+        "text": 73,
+        "h2": 2
+      },
+      "text_characters": 12568,
+      "caption_count": 0,
+      "pending_or_process_blocks": 4
+    }
+  ],
+  "figure_asset_count": 63,
+  "missing_figure_assets": [
+    {
+      "chapter": "01",
+      "block": "ch1-integrated-20261206-012",
+      "index": 11,
+      "asset": "https://mdpi-res.com/buildings/buildings-15-03786/article_deploy/html/images/buildings-15-03786-g002.png",
+      "git_path": "public/thesis-studio/https:/mdpi-res.com/buildings/buildings-15-03786/article_deploy/html/images/buildings-15-03786-g002.png",
+      "exists": false,
+      "caption": "图1-2　预制节段式混塔及转换区构造（引自Dong等[5]图2，CC BY 4.0）"
+    },
+    {
+      "chapter": "01",
+      "block": "ch1-integrated-20261206-018",
+      "index": 15,
+      "asset": "https://www.frontiersin.org/files/Articles/1728006/xml-images/fbuil-11-1728006-g009.webp",
+      "git_path": "public/thesis-studio/https:/www.frontiersin.org/files/Articles/1728006/xml-images/fbuil-11-1728006-g009.webp",
+      "exists": false,
+      "caption": "图1-3　混塔精细有限元模型及主要构件（引自Xing等[15]图9，CC BY）"
+    }
+  ],
+  "caption_duplicate_keys": [],
+  "caption_order_reversals": 0,
+  "textual_pending_or_process_blocks": 40,
+  "scope": "Static source audit only: no solver, no ODB opening, no validation of file content from names alone, no manuscript edits."
+}

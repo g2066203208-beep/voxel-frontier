@@ -1,0 +1,569 @@
+[
+  {
+    "chapter": "01",
+    "block": "ch1-integrated-20261206-004",
+    "index": 3,
+    "asset": "./thesis-figures/CH1-wind-capacity-2015-2025.svg",
+    "git_path": "public/thesis-studio/thesis-figures/CH1-wind-capacity-2015-2025.svg",
+    "exists": true,
+    "caption": "图1-1　2015—2025年我国风电累计装机容量及增长率（数据来源：[1,2]；增长率及年末净增量由相邻年末累计值计算）"
+  },
+  {
+    "chapter": "01",
+    "block": "ch1-integrated-20261206-012",
+    "index": 11,
+    "asset": "https://mdpi-res.com/buildings/buildings-15-03786/article_deploy/html/images/buildings-15-03786-g002.png",
+    "git_path": "public/thesis-studio/https:/mdpi-res.com/buildings/buildings-15-03786/article_deploy/html/images/buildings-15-03786-g002.png",
+    "exists": false,
+    "caption": "图1-2　预制节段式混塔及转换区构造（引自Dong等[5]图2，CC BY 4.0）"
+  },
+  {
+    "chapter": "01",
+    "block": "ch1-integrated-20261206-018",
+    "index": 15,
+    "asset": "https://www.frontiersin.org/files/Articles/1728006/xml-images/fbuil-11-1728006-g009.webp",
+    "git_path": "public/thesis-studio/https:/www.frontiersin.org/files/Articles/1728006/xml-images/fbuil-11-1728006-g009.webp",
+    "exists": false,
+    "caption": "图1-3　混塔精细有限元模型及主要构件（引自Xing等[15]图9，CC BY）"
+  },
+  {
+    "chapter": "01",
+    "block": "adv31-ch1-route-fig",
+    "index": 49,
+    "asset": "./thesis-figures/CH1-advisor-v31-roadmap.svg",
+    "git_path": "public/thesis-studio/thesis-figures/CH1-advisor-v31-roadmap.svg",
+    "exists": true,
+    "caption": "图1-4　本文研究技术路线"
+  },
+  {
+    "chapter": "02",
+    "block": "r57-dimensioned-front-elevation",
+    "index": 7,
+    "asset": "./thesis-figures/R57_front_elevation_annotated.jpg",
+    "git_path": "public/thesis-studio/thesis-figures/R57_front_elevation_annotated.jpg",
+    "exists": true,
+    "caption": "图2-1　混合塔筒正立面及主要尺寸"
+  },
+  {
+    "chapter": "02",
+    "block": "r16-cdp-figure",
+    "index": 28,
+    "asset": "./thesis-figures/图2-2 C65与C70混凝土应力—应变及损伤因子—应变曲线.svg",
+    "git_path": "public/thesis-studio/thesis-figures/图2-2 C65与C70混凝土应力—应变及损伤因子—应变曲线.svg",
+    "exists": true,
+    "caption": "图2-2　C65与C70混凝土应力—应变及损伤因子—应变曲线"
+  },
+  {
+    "chapter": "02",
+    "block": "r57-prestress-anchorage-detail",
+    "index": 49,
+    "asset": "./thesis-figures/R57_prestress_anchorage_detail.jpg",
+    "git_path": "public/thesis-studio/thesis-figures/R57_prestress_anchorage_detail.jpg",
+    "exists": true,
+    "caption": "图2-3　预应力筋布置及顶部夹片锚固构造示意"
+  },
+  {
+    "chapter": "02",
+    "block": "v11-mesh",
+    "index": 56,
+    "asset": "./r57-model-plates/R57_model_plate.svg",
+    "git_path": "public/thesis-studio/r57-model-plates/R57_model_plate.svg",
+    "exists": true,
+    "caption": "图2-4　混合塔架有限元模型及局部网格"
+  },
+  {
+    "chapter": "02",
+    "block": "b0219",
+    "index": 68,
+    "asset": "./thesis-figures/图2-7 两组历史推覆算例塔顶反力—位移曲线（归档图数字化重绘）.png",
+    "git_path": "public/thesis-studio/thesis-figures/图2-7 两组历史推覆算例塔顶反力—位移曲线（归档图数字化重绘）.png",
+    "exists": true,
+    "caption": "图2-5　两组推覆算例塔顶反力—位移曲线（原曲线数字化）"
+  },
+  {
+    "chapter": "02",
+    "block": "b0237",
+    "index": 87,
+    "asset": "./thesis-figures/图2-9 一阶水平弯曲频率对比.png",
+    "git_path": "public/thesis-studio/thesis-figures/图2-9 一阶水平弯曲频率对比.png",
+    "exists": true,
+    "caption": "图2-6　一阶水平弯曲频率对比"
+  },
+  {
+    "chapter": "02",
+    "block": "b0240",
+    "index": 89,
+    "asset": "./thesis-figures/图2-10 前30阶模态累计有效质量参与率.png",
+    "git_path": "public/thesis-studio/thesis-figures/图2-10 前30阶模态累计有效质量参与率.png",
+    "exists": true,
+    "caption": "图2-7　前30阶模态累计有效质量参与率"
+  },
+  {
+    "chapter": "02",
+    "block": "a18-modal-fig",
+    "index": 107,
+    "asset": "./thesis-figures/V31-advisor18-modal-mass.svg",
+    "git_path": "public/thesis-studio/thesis-figures/V31-advisor18-modal-mass.svg",
+    "exists": true,
+    "caption": "图2-8　独立连续梁模型累计有效质量随单向模态阶数的变化"
+  },
+  {
+    "chapter": "03",
+    "block": "b0332",
+    "index": 21,
+    "asset": "./thesis-figures/图3-1 2005—2025年ERA5年平均风速变化.svg",
+    "git_path": "public/thesis-studio/thesis-figures/图3-1 2005—2025年ERA5年平均风速变化.svg",
+    "exists": true,
+    "caption": "图3-1　2005—2025年ERA5年平均风速变化"
+  },
+  {
+    "chapter": "03",
+    "block": "b0335",
+    "index": 23,
+    "asset": "./thesis-figures/图3-2 2005—2025年ERA5 100 m逐小时风速经验超越曲线.svg",
+    "git_path": "public/thesis-studio/thesis-figures/图3-2 2005—2025年ERA5 100 m逐小时风速经验超越曲线.svg",
+    "exists": true,
+    "caption": "图3-2　2005—2025年ERA5 100 m逐小时风速经验超越曲线"
+  },
+  {
+    "chapter": "03",
+    "block": "b0341",
+    "index": 25,
+    "asset": "./thesis-figures/图3-3 2005—2025年ERA5月平均风速气候态.svg",
+    "git_path": "public/thesis-studio/thesis-figures/图3-3 2005—2025年ERA5月平均风速气候态.svg",
+    "exists": true,
+    "caption": "图3-3　2005—2025年ERA5月平均风速气候态"
+  },
+  {
+    "chapter": "03",
+    "block": "b0344",
+    "index": 27,
+    "asset": "./thesis-figures/图3-4 2005—2025年ERA5 100 m风速—风向联合频率玫瑰图.svg",
+    "git_path": "public/thesis-studio/thesis-figures/图3-4 2005—2025年ERA5 100 m风速—风向联合频率玫瑰图.svg",
+    "exists": true,
+    "caption": "图3-4　2005—2025年ERA5 100 m风速—风向联合频率玫瑰图"
+  },
+  {
+    "chapter": "03",
+    "block": "b0346",
+    "index": 28,
+    "asset": "./thesis-figures/图3-5 ERA5高风样本（V100≥P95=8.385 m-s）方向玫瑰图.svg",
+    "git_path": "public/thesis-studio/thesis-figures/图3-5 ERA5高风样本（V100≥P95=8.385 m-s）方向玫瑰图.svg",
+    "exists": true,
+    "caption": "图3-5　ERA5高风样本（V100≥P95=8.385 m/s）方向玫瑰图"
+  },
+  {
+    "chapter": "03",
+    "block": "b0349",
+    "index": 30,
+    "asset": "./thesis-figures/图3-6 ERA5 10—100 m逐时风切变指数分布.svg",
+    "git_path": "public/thesis-studio/thesis-figures/图3-6 ERA5 10—100 m逐时风切变指数分布.svg",
+    "exists": true,
+    "caption": "图3-6　ERA5 10—100 m逐时风切变指数分布"
+  },
+  {
+    "chapter": "03",
+    "block": "b0351",
+    "index": 31,
+    "asset": "./thesis-figures/图3-7 160 m风速外推与项目公开值交叉核查.svg",
+    "git_path": "public/thesis-studio/thesis-figures/图3-7 160 m风速外推与项目公开值交叉核查.svg",
+    "exists": true,
+    "caption": "图3-7　160 m高度风速外推结果与环评值对比"
+  },
+  {
+    "chapter": "03",
+    "block": "b0354",
+    "index": 33,
+    "asset": "./thesis-figures/图3-8 ERA5年最大风速GEV返回水平敏感性.svg",
+    "git_path": "public/thesis-studio/thesis-figures/图3-8 ERA5年最大风速GEV返回水平敏感性.svg",
+    "exists": true,
+    "caption": "图3-8　ERA5年最大风速GEV返回水平敏感性"
+  },
+  {
+    "chapter": "03",
+    "block": "wind36-v9-freq",
+    "index": 39,
+    "asset": "./wind-figures/wind36-review/era5-coverage.svg",
+    "git_path": "public/thesis-studio/wind-figures/wind36-review/era5-coverage.svg",
+    "exists": true,
+    "caption": "图3-9　嘉鱼轮毂高度风速频率与OpenFAST计算工况布置"
+  },
+  {
+    "chapter": "03",
+    "block": "wind-r11-006",
+    "index": 76,
+    "asset": "./thesis-figures/图3-9 随机风场离散示意图.svg",
+    "git_path": "public/thesis-studio/thesis-figures/图3-9 随机风场离散示意图.svg",
+    "exists": true,
+    "caption": "图3-10　随机风场离散示意图"
+  },
+  {
+    "chapter": "03",
+    "block": "wind-r11-002",
+    "index": 79,
+    "asset": "./thesis-figures/图3-10 轮毂中心纵向风速时程.png",
+    "git_path": "public/thesis-studio/thesis-figures/图3-10 轮毂中心纵向风速时程.png",
+    "exists": true,
+    "caption": "图3-11　轮毂中心纵向风速时程"
+  },
+  {
+    "chapter": "03",
+    "block": "wind-r11-004",
+    "index": 81,
+    "asset": "./thesis-figures/图3-11 轮毂中心风速自谱与Kaimal目标谱对比.png",
+    "git_path": "public/thesis-studio/thesis-figures/图3-11 轮毂中心风速自谱与Kaimal目标谱对比.png",
+    "exists": true,
+    "caption": "图3-12　轮毂中心风速自谱与Kaimal目标谱对比"
+  },
+  {
+    "chapter": "03",
+    "block": "wind-r21-fig6",
+    "index": 83,
+    "asset": "./thesis-figures/图3-12 额定风速下两种湍流输入的平均纵向风速和湍流强度剖面.png",
+    "git_path": "public/thesis-studio/thesis-figures/图3-12 额定风速下两种湍流输入的平均纵向风速和湍流强度剖面.png",
+    "exists": true,
+    "caption": "图3-13　额定风速下两种湍流输入的平均纵向风速和湍流强度剖面"
+  },
+  {
+    "chapter": "03",
+    "block": "wind36-v9-uvw",
+    "index": 88,
+    "asset": "./wind-figures/wind36-review/a/02-wind-time.webp",
+    "git_path": "public/thesis-studio/wind-figures/wind36-review/a/02-wind-time.webp",
+    "exists": true,
+    "caption": "图3-14　额定风速下NTM与ETM轮毂三分量风速时程"
+  },
+  {
+    "chapter": "03",
+    "block": "wind36-v9-kaimal",
+    "index": 89,
+    "asset": "./wind-figures/wind36-review/a/03-kaimal.webp",
+    "git_path": "public/thesis-studio/wind-figures/wind36-review/a/03-kaimal.webp",
+    "exists": true,
+    "caption": "图3-15　额定风速下轮毂纵向风速谱与Kaimal参考谱"
+  },
+  {
+    "chapter": "03",
+    "block": "v8-012",
+    "index": 96,
+    "asset": "./thesis-figures/图3-13 环形流管与叶片展向离散示意图.svg",
+    "git_path": "public/thesis-studio/thesis-figures/图3-13 环形流管与叶片展向离散示意图.svg",
+    "exists": true,
+    "caption": "图3-16　环形流管与叶片展向离散示意图"
+  },
+  {
+    "chapter": "03",
+    "block": "v8-022",
+    "index": 104,
+    "asset": "./thesis-figures/图3-14 叶素相对速度、攻角及气动力分解示意图.svg",
+    "git_path": "public/thesis-studio/thesis-figures/图3-14 叶素相对速度、攻角及气动力分解示意图.svg",
+    "exists": true,
+    "caption": "图3-17　叶素相对速度、攻角及气动力分解示意图"
+  },
+  {
+    "chapter": "03",
+    "block": "wind-r14-005",
+    "index": 152,
+    "asset": "./thesis-figures/图3-15 额定风速下塔身纵向风阻线荷载沿高程分布.svg",
+    "git_path": "public/thesis-studio/thesis-figures/图3-15 额定风速下塔身纵向风阻线荷载沿高程分布.svg",
+    "exists": true,
+    "caption": "图3-18　额定风速下塔身纵向风阻线荷载沿高程分布"
+  },
+  {
+    "chapter": "03",
+    "block": "wind-r14-007",
+    "index": 154,
+    "asset": "./thesis-figures/图3-16 额定风速下塔身风阻合力及基底一阶矩时程.svg",
+    "git_path": "public/thesis-studio/thesis-figures/图3-16 额定风速下塔身风阻合力及基底一阶矩时程.svg",
+    "exists": true,
+    "caption": "图3-19　额定风速下塔身风阻合力及基底一阶矩时程"
+  },
+  {
+    "chapter": "03",
+    "block": "wind-r14-009",
+    "index": 156,
+    "asset": "./thesis-figures/图3-17 不同参考风速下塔身风阻峰值及阻力系数敏感性.svg",
+    "git_path": "public/thesis-studio/thesis-figures/图3-17 不同参考风速下塔身风阻峰值及阻力系数敏感性.svg",
+    "exists": true,
+    "caption": "图3-20　不同参考风速下塔身风阻峰值及阻力系数敏感性"
+  },
+  {
+    "chapter": "03",
+    "block": "wind-r11-008",
+    "index": 172,
+    "asset": "./thesis-figures/图3-21 三组参考风速下NTM与ETM整机峰值响应比较.svg",
+    "git_path": "public/thesis-studio/thesis-figures/图3-21 三组参考风速下NTM与ETM整机峰值响应比较.svg",
+    "exists": true,
+    "caption": "图3-21　三组参考风速下NTM与ETM整机峰值响应比较"
+  },
+  {
+    "chapter": "03",
+    "block": "wind36-v9-sync",
+    "index": 174,
+    "asset": "./wind-figures/wind36-review/a/05-response.webp",
+    "git_path": "public/thesis-studio/wind-figures/wind36-review/a/05-response.webp",
+    "exists": true,
+    "caption": "图3-22　额定风速下轮毂风速、风轮推力及塔筒响应时程"
+  },
+  {
+    "chapter": "03",
+    "block": "wind36-v9-stat",
+    "index": 176,
+    "asset": "./wind-figures/wind36-review/a/06-stat.webp",
+    "git_path": "public/thesis-studio/wind-figures/wind36-review/a/06-stat.webp",
+    "exists": true,
+    "caption": "图3-23　36组OpenFAST工况的响应分量绝对峰值与种子离散性"
+  },
+  {
+    "chapter": "03",
+    "block": "wind36-v9-psd",
+    "index": 182,
+    "asset": "./wind-figures/wind36-review/a/07-load-psd.webp",
+    "git_path": "public/thesis-studio/wind-figures/wind36-review/a/07-load-psd.webp",
+    "exists": true,
+    "caption": "图3-24　不同风况下塔底前后向弯矩功率谱"
+  },
+  {
+    "chapter": "03",
+    "block": "r55-rna-009",
+    "index": 199,
+    "asset": "./thesis-figures/图3-18 额定风速下RNA参考点六分量等效气动荷载时程.svg",
+    "git_path": "public/thesis-studio/thesis-figures/图3-18 额定风速下RNA参考点六分量等效气动荷载时程.svg",
+    "exists": true,
+    "caption": "图3-25　额定风速下RNA参考点六分量等效气动荷载时程"
+  },
+  {
+    "chapter": "03",
+    "block": "b0384",
+    "index": 212,
+    "asset": "./thesis-figures/图3-19 前两阶水平弯曲振型的截面平均值与多项式拟合.png",
+    "git_path": "public/thesis-studio/thesis-figures/图3-19 前两阶水平弯曲振型的截面平均值与多项式拟合.png",
+    "exists": true,
+    "caption": "图3-26　前两阶水平弯曲振型的截面平均值与多项式拟合"
+  },
+  {
+    "chapter": "03",
+    "block": "v11-validation",
+    "index": 224,
+    "asset": "./thesis-figures/图3-33 低预压配置下纯风起始段的塔顶位移和加速度对照.png",
+    "git_path": "public/thesis-studio/thesis-figures/图3-33 低预压配置下纯风起始段的塔顶位移和加速度对照.png",
+    "exists": true,
+    "caption": "图3-27　低预压配置下单独风荷载起始段的塔顶位移和加速度对照"
+  },
+  {
+    "chapter": "03",
+    "block": "v25-wind-load-interface",
+    "index": 226,
+    "asset": "./thesis-figures/V25-风荷载向塔架模型传递路径.svg",
+    "git_path": "public/thesis-studio/thesis-figures/V25-风荷载向塔架模型传递路径.svg",
+    "exists": true,
+    "caption": "图3-28　风轮及塔身风荷载向塔架模型的传递路径"
+  },
+  {
+    "chapter": "03",
+    "block": "eq-r10-010",
+    "index": 236,
+    "asset": "./thesis-figures/图3-29 七组基准地震动双水平加速度时程.png",
+    "git_path": "public/thesis-studio/thesis-figures/图3-29 七组基准地震动双水平加速度时程.png",
+    "exists": true,
+    "caption": "图3-29　七组基准地震动双水平加速度时程"
+  },
+  {
+    "chapter": "03",
+    "block": "eq-r10-012",
+    "index": 238,
+    "asset": "./thesis-figures/图3-30 七组基准地震动功率谱密度.png",
+    "git_path": "public/thesis-studio/thesis-figures/图3-30 七组基准地震动功率谱密度.png",
+    "exists": true,
+    "caption": "图3-30　七组基准地震动功率谱密度"
+  },
+  {
+    "chapter": "03",
+    "block": "eq-r10-016",
+    "index": 241,
+    "asset": "./thesis-figures/图3-31 七组基准地震动反应谱及参数化研究目标谱.png",
+    "git_path": "public/thesis-studio/thesis-figures/图3-31 七组基准地震动反应谱及参数化研究目标谱.png",
+    "exists": true,
+    "caption": "图3-31　七组基准地震动反应谱及参数化研究目标谱"
+  },
+  {
+    "chapter": "03",
+    "block": "eq-r10-024",
+    "index": 248,
+    "asset": "./thesis-figures/图3-32 两组近断层脉冲候选记录速度时程（研究诊断）.png",
+    "git_path": "public/thesis-studio/thesis-figures/图3-32 两组近断层脉冲候选记录速度时程（研究诊断）.png",
+    "exists": true,
+    "caption": "图3-32　两组近断层脉冲地震动速度时程"
+  },
+  {
+    "chapter": "03",
+    "block": "s2-wind-fig",
+    "index": 280,
+    "asset": "./thesis-figures/V31-stage2-wind-thrust-moment.svg",
+    "git_path": "public/thesis-studio/thesis-figures/V31-stage2-wind-thrust-moment.svg",
+    "exists": true,
+    "caption": "图3-33　不同参考风速及湍流类型下的风轮推力与塔底弯矩"
+  },
+  {
+    "chapter": "03",
+    "block": "s2-seis-fig",
+    "index": 287,
+    "asset": "./thesis-figures/V31-stage2-scaled-spectra.svg",
+    "git_path": "public/thesis-studio/thesis-figures/V31-stage2-scaled-spectra.svg",
+    "exists": true,
+    "caption": "图3-34　不同统一调幅倍数下七波平均反应谱及基准目标谱"
+  },
+  {
+    "chapter": "03",
+    "block": "a18-moment-fig",
+    "index": 304,
+    "asset": "./thesis-figures/V31-advisor18-operating-moment.svg",
+    "git_path": "public/thesis-studio/thesis-figures/V31-advisor18-operating-moment.svg",
+    "exists": true,
+    "caption": "图3-35　不同运行风况的塔底平均弯矩矢量模与峰值合弯矩对照"
+  },
+  {
+    "chapter": "03",
+    "block": "v32-highwind-fig",
+    "index": 307,
+    "asset": "./thesis-figures/V32-highwind-native-comparison.svg",
+    "git_path": "public/thesis-studio/thesis-figures/V32-highwind-native-comparison.svg",
+    "exists": true,
+    "caption": "图3-36　扩展风速下桨距角、风轮轴向气动力与塔底弯矩波动"
+  },
+  {
+    "chapter": "03",
+    "block": "v33-tower-fig",
+    "index": 313,
+    "asset": "./thesis-figures/V33-tower-profile.svg",
+    "git_path": "public/thesis-studio/thesis-figures/V33-tower-profile.svg",
+    "exists": true,
+    "caption": "图3-37　22 m/s全高塔身分布风阻均值与绝对峰值"
+  },
+  {
+    "chapter": "03",
+    "block": "v33-seismic-fig",
+    "index": 318,
+    "asset": "./thesis-figures/V33-seismic-fit.svg",
+    "git_path": "public/thesis-studio/thesis-figures/V33-seismic-fit.svg",
+    "exists": true,
+    "caption": "图3-38　2倍与4倍研究目标谱及七波拟合平均谱"
+  },
+  {
+    "chapter": "03",
+    "block": "v34-rna-map-fig",
+    "index": 322,
+    "asset": "./thesis-figures/V34-rna-transfer-comparison.svg",
+    "git_path": "public/thesis-studio/thesis-figures/V34-rna-transfer-comparison.svg",
+    "exists": true,
+    "caption": "图3-39　固定与虚拟移动构形的荷载传递位置差及附加力矩时程"
+  },
+  {
+    "chapter": "03",
+    "block": "v35-contribution-fig",
+    "index": 331,
+    "asset": "./thesis-figures/V35-external-moment-history-psd.svg",
+    "git_path": "public/thesis-studio/thesis-figures/V35-external-moment-history-psd.svg",
+    "exists": true,
+    "caption": "图3-40　同步气动外力矩时程与功率谱"
+  },
+  {
+    "chapter": "04",
+    "block": "deg26-8",
+    "index": 38,
+    "asset": "./thesis-figures/图4-1 两种风输入下七组地震对应的震后峰值.png",
+    "git_path": "public/thesis-studio/thesis-figures/图4-1 两种风输入下七组地震对应的震后峰值.png",
+    "exists": true,
+    "caption": "图4-1　两种风输入下七组地震动作用期间的响应峰值"
+  },
+  {
+    "chapter": "04",
+    "block": "results-4-2",
+    "index": 46,
+    "asset": "./thesis-figures/图4-2 设计配置下14个联合工况在三项需求中的名次（1为最大）.png",
+    "git_path": "public/thesis-studio/thesis-figures/图4-2 设计配置下14个联合工况在三项需求中的名次（1为最大）.png",
+    "exists": true,
+    "caption": "图4-2　设计配置下14个组合工况在三项需求中的名次（1为最大）"
+  },
+  {
+    "chapter": "04",
+    "block": "v11-displacement1",
+    "index": 50,
+    "asset": "./thesis-figures/图4-3 极端湍流与EQ01～EQ04联合作用下两种预压配置的塔顶水平相对位移时程.png",
+    "git_path": "public/thesis-studio/thesis-figures/图4-3 极端湍流与EQ01～EQ04联合作用下两种预压配置的塔顶水平相对位移时程.png",
+    "exists": true,
+    "caption": "图4-3　极端湍流与EQ01～EQ04组合作用下两种预压配置的塔顶水平相对位移时程"
+  },
+  {
+    "chapter": "04",
+    "block": "v11-displacement2",
+    "index": 51,
+    "asset": "./thesis-figures/图4-4 极端湍流与EQ05～EQ07联合作用下两种预压配置的塔顶水平相对位移时程.png",
+    "git_path": "public/thesis-studio/thesis-figures/图4-4 极端湍流与EQ05～EQ07联合作用下两种预压配置的塔顶水平相对位移时程.png",
+    "exists": true,
+    "caption": "图4-4　极端湍流与EQ05～EQ07组合作用下两种预压配置的塔顶水平相对位移时程"
+  },
+  {
+    "chapter": "04",
+    "block": "v11-acceleration1",
+    "index": 52,
+    "asset": "./thesis-figures/图4-5 极端湍流与EQ01～EQ04联合作用下两种预压配置的塔顶水平绝对加速度时程.png",
+    "git_path": "public/thesis-studio/thesis-figures/图4-5 极端湍流与EQ01～EQ04联合作用下两种预压配置的塔顶水平绝对加速度时程.png",
+    "exists": true,
+    "caption": "图4-5　极端湍流与EQ01～EQ04组合作用下两种预压配置的塔顶水平绝对加速度时程"
+  },
+  {
+    "chapter": "04",
+    "block": "v11-acceleration2",
+    "index": 53,
+    "asset": "./thesis-figures/图4-6 极端湍流与EQ05～EQ07联合作用下两种预压配置的塔顶水平绝对加速度时程.png",
+    "git_path": "public/thesis-studio/thesis-figures/图4-6 极端湍流与EQ05～EQ07联合作用下两种预压配置的塔顶水平绝对加速度时程.png",
+    "exists": true,
+    "caption": "图4-6　极端湍流与EQ05～EQ07组合作用下两种预压配置的塔顶水平绝对加速度时程"
+  },
+  {
+    "chapter": "04",
+    "block": "ed10-fig-5-1",
+    "index": 69,
+    "asset": "./thesis-figures/图5-1 阻尼及起震时刻对三项联合响应包络变化率的影响.png",
+    "git_path": "public/thesis-studio/thesis-figures/图5-1 阻尼及起震时刻对三项联合响应包络变化率的影响.png",
+    "exists": true,
+    "caption": "图4-7　阻尼及起震时刻对三项联合响应包络变化率的影响"
+  },
+  {
+    "chapter": "04",
+    "block": "v17-designfig",
+    "index": 78,
+    "asset": "./thesis-figures/筋束配置与风震响应包络.png",
+    "git_path": "public/thesis-studio/thesis-figures/筋束配置与风震响应包络.png",
+    "exists": true,
+    "caption": "图4-8　相同有效预压力下各配置相对八股基准的响应包络变化"
+  },
+  {
+    "chapter": "04",
+    "block": "v18-phasefig",
+    "index": 81,
+    "asset": "./thesis-figures/地震到时与筋束设计取舍.png",
+    "git_path": "public/thesis-studio/thesis-figures/地震到时与筋束设计取舍.png",
+    "exists": true,
+    "caption": "图4-9　起震时刻变化下的加速度排序与三种筋束配置的最大相对损失"
+  },
+  {
+    "chapter": "04",
+    "block": "v20-intensity",
+    "index": 91,
+    "asset": "./thesis-figures/地震动幅值与控制台站.png",
+    "git_path": "public/thesis-studio/thesis-figures/地震动幅值与控制台站.png",
+    "exists": true,
+    "caption": "图4-10　四条地震记录的幅值处理对控制台站与筋束加速度排序的影响（阻尼比2%）"
+  },
+  {
+    "chapter": "04",
+    "block": "s3-height-fig",
+    "index": 100,
+    "asset": "./thesis-figures/V31-stage3-height-section.svg",
+    "git_path": "public/thesis-studio/thesis-figures/V31-stage3-height-section.svg",
+    "exists": true,
+    "caption": "图4-11　代表性极端湍流工况下混凝土塔段弯矩及名义弯曲需求沿高分布"
+  }
+]

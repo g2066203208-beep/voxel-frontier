@@ -1,0 +1,234 @@
+{
+  "schema": 1,
+  "source": {
+    "name": "10MW混塔论文_V8R9_整机运动学与动力学正式修订版.docx",
+    "sha256": "4313b5eca4157f53015377082e7edcfb41b6c68ed8bd459b0efc49589171639f",
+    "bytes": 40960498,
+    "pdf": "./downloads/10MW-thesis-v8r9-he28-20261123.pdf",
+    "docx": null,
+    "extraction": "Original Word drawings, equations and body order preserved; chapter 2 original tables and editorial revisions integrated; independent scientific validation still required.",
+    "docx_parts_pattern": "./downloads/10MW-thesis-v8r9-he28-20261123.partNN.bin",
+    "docx_parts": 15,
+    "figure_recovery": "All four existing Chapter 2 images professionally replotted; raw ODB not available, traces digitized from original archived figures and numerical endpoints kept from logged results.",
+    "editorial_scope": "V8-R9: 37 native BEM/aero formulas preserved, 31 original V7 evidence-boundary corrections retained; five §3.4.1 paragraphs corrected against He PDF27 on verified geometry, frame, six-component tower interface, and prestress/connection assumptions. Physical wind mapping, W/E/WE, Miner and optimization remain unverified.；R43：2.3节补充候选钢筋构造、斜压敏感性、620状态及1860状态数据图表；原生模型未验收，图件参考对照待完成。；R50：同步31段锚固区计算、塔身风载映射和七组地震输入及塔身风震诊断参数；均为实际静态核验，未写入未求解的结构响应。；R53：从84季度原始ERA5包重新计算并恢复第三章8幅缺失图，保留原图题；同类参考原图对照待补。"
+  },
+  "online_revision": {
+    "version": "V31-ADVISOR-20261215",
+    "date": "2026-12-15",
+    "base_blob": "790ea9b92e417bf89d4a831c9577da58a3126eda",
+    "scope": "导师方向修订：改封面、摘要、绪论、荷载组合作用方法、第四章术语、第五章局部受力初稿及结论；保留旧版完整母本及图件。新增数值为既有表4-9的复算；不宣称新增求解、破坏验证或正式Word/PDF。",
+    "historical": "./editor-data/manuscript-v8-bem.json",
+    "modal_increment": {
+      "source_blob": "e2615f285323dab97fb939c01e476ba55e79e4a8",
+      "he_text_index_blob": "7bb7ab0c0ee3c79dee924b44634911f56e885a07",
+      "scope": "前四阶原值回读及文献表3-4/4-1文本核对；未新增求解；未核原PDF图或第三、四阶振型身份。"
+    },
+    "academic_audit_20261215": {
+      "base_blob": "e26c93f6c46c3c539d233fcf41d19f22e3724501",
+      "scope": "绪论重写与文献更新、正文引文顺序重编、章节术语/表号、概率及局部应力公式排版；非新增求解。图像内嵌引文、全篇逐页及Word/PDF待验。",
+      "references_before": 160,
+      "references_after": 62,
+      "reference_mapping": "research/wind-tower/manuscript-history/2026-12-15-v31-academic-audit/reference-map.json",
+      "changed_blocks": 195,
+      "followup": [
+        {
+          "id": "b0200",
+          "before": "普通钢筋采用T3D2桁架单元，通过嵌入约束与混凝土实体连接。原型复现、早期精细模型及后续配筋方案分别采用不同的钢筋材料参数，材料等级不得跨模型混用。各模型的配筋构造及其适用范围见第2.4.2节。",
+          "after": "普通钢筋采用T3D2桁架单元，通过嵌入约束与混凝土实体连接。文献原型复现模型沿用其数值材料标识S345，早期精细模型采用HRB335，后续配筋候选模型的纵筋、环筋及拉筋分别采用HRB400、HRB400及HPB300。上述参数对应不同模型，不应跨模型混用。配筋构造见第2.4.2节。"
+        },
+        {
+          "id": "rev25-rebar-physical",
+          "before": "REV25计算模型采用内外双层HRB400环向钢筋，直径16 mm，名义轴向间距不大于120 mm，离散模型最大间距118.000003 mm；径向拉筋采用HPB300，直径6 mm，周向最大间距499.740519 mm，竖向最大间距约472 mm。按环筋中心线与钢筋半径计算的最小净保护层厚度为32 mm。",
+          "after": "配筋候选模型采用内外双层HRB400环向钢筋，直径16 mm，名义轴向间距不大于120 mm，离散模型最大间距118 mm；径向拉筋采用HPB300，直径6 mm，周向最大间距499.74 mm，竖向最大间距约472 mm。按环筋中心线及半径计算的最小净保护层厚度为32 mm。"
+        },
+        {
+          "id": "rev25-rebar-equivalence",
+          "before": "为降低整体动力分析的离散成本，将原始1908圈环筋（每圈96个T3D2单元，共183168个）沿高度按体积及竖向一阶矩守恒等效为678圈；REV25在保留各圈高度、材料、全部拉筋及连接节点的条件下进行周向合并。设单圈原、新折线长度分别为L₀、L₁，等效截面A₁=A₀L₀/L₁，满足A₁L₁=A₀L₀。REV25保留37848个环筋单元及15168个拉筋单元；相对REV24，整机单元数由105392减至78152。各环体积相对误差最大为1.33×10⁻¹⁵，截面积相对调整最大为0.1967%，对角惯量相对差最大为0.4437%。",
+          "after": "为降低离散成本，将原始1908圈环筋（每圈96个T3D2单元，共183168个）沿高度按体积及竖向一阶矩守恒等效为678圈，再在保留各圈高度、材料、全部拉筋及连接节点的条件下进行周向合并。设单圈原、新折线长度分别为L₀、L₁，等效截面A₁=A₀L₀/L₁，满足A₁L₁=A₀L₀。周向合并后保留37848个环筋单元及15168个拉筋单元，整机单元数由105392减至78152。各环体积相对误差最大为1.33×10⁻¹⁵，截面积相对调整最大为0.1967%，对角惯量相对差最大为0.4437%。"
+        }
+      ]
+    },
+    "stage2_20261215": {
+      "source_blobs": {
+        "wind": "891e7b099b506822dcc3dbaaad07bf52e7fab159",
+        "env": "c4bfb8a8d3f7d0d6ca652e3cd17fde539b0c8f59",
+        "spectrum": "75460c052108d160410ad40872bb29ac663cdc44",
+        "suite": "d22ee28d53467ff41b93fd778308d656404d4315",
+        "manuscript": "7aec54e0d2e9287fb437425f27bcc50f1c28492c"
+      },
+      "scope": "36-case wind stats; historical seven-wave spectrum scaling and modal-band interpolation; conditional stiffness/mass ratio and stress bounds; no new solver runs",
+      "metrics": {
+        "headings": 91,
+        "figures": 55,
+        "tables": 42,
+        "formula": 61,
+        "refs": 67
+      },
+      "source_directory": "research/wind-tower/manuscript-history/2026-12-15-v31-stage2-research/",
+      "changed_ids": [
+        "s2-modal-rayleigh",
+        "s2-rayleigh",
+        "s2-modal-diagnostic",
+        "s2-measured",
+        "s2-rotor",
+        "b0522",
+        "eq-r10-003",
+        "adv31-ch3-comb5",
+        "s2-wind-stat-intro",
+        "s2-wind-stat-cap",
+        "s2-wind-stat-table",
+        "s2-wind-fig",
+        "s2-wind-interpret",
+        "s2-wind-cases",
+        "s2-seis-strength",
+        "s2-seis-scale-cap",
+        "s2-seis-scale-tab",
+        "s2-seis-scale-note",
+        "s2-seis-fig",
+        "s2-modal-spectrum",
+        "s2-mode-spect-cap",
+        "s2-mode-spect-tab",
+        "s2-prob-example",
+        "s2-wind-mech",
+        "v18-prior",
+        "s2-stress-bound-intro",
+        "s2-stress-bound",
+        "s2-stress-bound-result",
+        "adv31-ch5-5a",
+        "s2-ref-63",
+        "s2-ref-64",
+        "s2-ref-65",
+        "s2-ref-66",
+        "s2-ref-67",
+        "v18-ref"
+      ]
+    },
+    "advisor_m05_screen_20261215": {
+      "source_blobs": {
+        "public/thesis-studio/seismic-archive/second-suite/ordinary-rescreen/rescreen.json": "83edd1ebbe7533723451823e747bf942a0f5b73a",
+        "public/thesis-studio/seismic-archive/v7/suite_spectrum.csv": "75460c052108d160410ad40872bb29ac663cdc44",
+        "public/thesis-studio/seismic-archive/second-suite/ordinary-rescreen/spec_EMSC-20161030_0000029_SBT.csv": "3f62ebc72d3174d7e38fd30dec873368e1d7a7b4",
+        "public/thesis-studio/seismic-archive/second-suite/ordinary-rescreen/spec_EMSC-20160824_0000006_CADA.csv": "3ff46848f36a4d82ae171480241c0aeb313a4ebb",
+        "public/thesis-studio/seismic-archive/second-suite/ordinary-rescreen/spec_EMSC-20161026_0000095_CSA.csv": "1143a35d0389e3975f989e6079c945f251032eb8",
+        "public/thesis-studio/seismic-archive/second-suite/ordinary-rescreen/spec_EMSC-20161030_0000029_VLN.csv": "dc09a3d355d2ba30bc0eb03882f7dbdc75e27626"
+      },
+      "scope": "strict archived ordinary alternatives, bounded relative least squares, not formal design suite",
+      "candidate_count": 4,
+      "events": 3,
+      "table": "3-23"
+    },
+    "stage3_20261215": {
+      "source_blobs": [
+        {
+          "path": "research/wind-tower/experiments/T071/T071_31SEG_GEOMETRY_REBAR_BASELINE.csv",
+          "ref": "60036eacd08f0f2a1d82b880f01dbc2030adf3e3",
+          "blob": "dff6e86d822dd5cc7dac971bb093aa6d9b8352dd"
+        },
+        {
+          "path": "research/wind-tower/experiments/T072/T072_U09p343881_ETM_S06_31SEG_SAME_TIME_ACTIONS.csv",
+          "ref": "60036eacd08f0f2a1d82b880f01dbc2030adf3e3",
+          "blob": "2f78ae6a2e99805297fecef85c119b8cbcbd910d"
+        },
+        {
+          "path": "public/thesis-studio/wind-figures/historical-control/statistics.csv",
+          "ref": "6f7637289c28cbacc12db2243b8a6bdd30ac8827",
+          "blob": "acba3e31c175b750ea7b2067b183a2f64092e24f"
+        },
+        {
+          "path": "public/thesis-studio/primary-data/era5-wind-bins.csv",
+          "ref": "6f7637289c28cbacc12db2243b8a6bdd30ac8827",
+          "blob": "1bae743b385d4f24c8b5af3e0b445aae30d40c6f"
+        },
+        {
+          "path": "research/wind-tower/he-response-reproduction/mass-and-stiffness/models.csv",
+          "ref": "6f7637289c28cbacc12db2243b8a6bdd30ac8827",
+          "blob": "7498e3a41ed31917ca661a0e0f9486fe498d1dfb"
+        },
+        {
+          "path": "research/wind-tower/he-response-reproduction/mass-and-stiffness/alternative.csv",
+          "ref": "6f7637289c28cbacc12db2243b8a6bdd30ac8827",
+          "blob": "d679e7739c5d21edbb3f1e8cb12d2d3352e8b1ca"
+        },
+        {
+          "path": "research/wind-tower/he-response-reproduction/mass-and-stiffness/rna_mass.csv",
+          "ref": "6f7637289c28cbacc12db2243b8a6bdd30ac8827",
+          "blob": "d326ced18b255609dfa14748ae2049eaf61f73a0"
+        }
+      ],
+      "scope": "historic independent beam evidence; 36 control channels; ERA5 conditional wind probability; new gross-section longitudinal screening from same-section paired action snapshots",
+      "new_equations": [
+        "4-4",
+        "4-5"
+      ],
+      "new_figure": "4-11",
+      "new_table": "3-24",
+      "source_directory": "research/wind-tower/manuscript-history/2026-12-15-advisor-stage3-response/"
+    },
+    "advisor18_20261215": {
+      "sources": [
+        {
+          "path": "public/thesis-studio/wind-figures/historical-control/statistics.csv",
+          "ref": "0c20aa66b1ceec01852c052f82a6a1cff77139ae",
+          "blob": "acba3e31c175b750ea7b2067b183a2f64092e24f"
+        },
+        {
+          "path": "public/thesis-studio/primary-data/wind-36-envelopes.csv",
+          "ref": "0c20aa66b1ceec01852c052f82a6a1cff77139ae",
+          "blob": "c4bfb8a8d3f7d0d6ca652e3cd17fde539b0c8f59"
+        },
+        {
+          "path": "research/wind-tower/experiments/T079/real-records/S08_158M_BEAM_PROXY_MODAL_20261102.csv",
+          "ref": "63f963e252977295efd7630639e15c430846d6f7",
+          "blob": "55a00b58d0fe0db19dc982780be611c1bb462df5"
+        },
+        {
+          "path": "research/wind-tower/experiments/T079/real-records/S08_158M_BEAM_PROXY_RECEIPT_20261102.json",
+          "ref": "63f963e252977295efd7630639e15c430846d6f7",
+          "blob": "eec65677fe0bc79ac9285de03053eeeddfc880bc"
+        }
+      ],
+      "scope": "mean operating moment statistics; directional beam effective mass; design combination scope",
+      "new_table": "3-25",
+      "source_directory": "research/wind-tower/manuscript-history/2026-12-15-advisor-18-evidence/",
+      "new_figures": [
+        "图2-8　独立连续梁模型累计有效质量随单向模态阶数的变化",
+        "图3-35　不同运行风况的塔底平均弯矩矢量模与峰值合弯矩对照"
+      ]
+    },
+    "highwind_20261216": {
+      "base_blob": "e9e5edc79df41c5242e69cd22d6c4ff47e33f1ad",
+      "source_run": 49686248845,
+      "summary_blob": "5bb2502d45268c3046c11bdd118d4ee856114564",
+      "validation": "research/wind-tower/experiments/ADVISOR_RECOVERY_20261216/evidence/validation.json",
+      "scope": "five native OpenFAST runs recovered without rerun; no Abaqus solve, mapping HOLD",
+      "new_table": "3-26",
+      "new_figure": "3-36"
+    },
+    "rna_transfer_20261216": {
+      "source_run": 49704154789,
+      "topology_run": 49704393235,
+      "diagnostic_run": 49704928455,
+      "archive_run": 49705006152,
+      "full_replay_run": 49704558300,
+      "source_data_sha": "879326db86d409eb27320b6cb97c6d1e938a7194",
+      "scope": "verified 5 s transfer diagnostic, not solved rotating FE model"
+    },
+    "full_rna_20261216": {
+      "native_run": 49704558300,
+      "mapping_run": 49713201448,
+      "distributed_run": 49713596677,
+      "shaft_prep_run": 49713429380,
+      "contribution_run": 49714162828,
+      "archive_run": 49714207538,
+      "draft_release_id": 484239687,
+      "scope": "source integration and static load candidate preparation only; native rotating Abaqus HOLD"
+    },
+    "issue52_native_review_20261216": {
+      "native_commit": "f23af6531fc9c87b050a84749fd13187723ee3f8",
+      "independent_run": 49723533364,
+      "issue_comment": 7759939875,
+      "shutdown_run": 49713837182,
+      "scope": "independent evidence and CSV recalculation, not native ODB reopening; isolated kinematics PASS dynamics HOLD"
+    }
+  }
+}

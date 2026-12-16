@@ -1,0 +1,1028 @@
+[
+  {
+    "chapter": "01",
+    "block": "ch1-integrated-20261206-004",
+    "index": 3,
+    "type": "图",
+    "number": "1-1",
+    "n": 1,
+    "text": "图1-1　2015—2025年我国风电累计装机容量及增长率（数据来源：[1,2]；增长率及年末净增量由相邻年末累计值计算）"
+  },
+  {
+    "chapter": "01",
+    "block": "ch1-integrated-20261206-012",
+    "index": 11,
+    "type": "图",
+    "number": "1-2",
+    "n": 2,
+    "text": "图1-2　预制节段式混塔及转换区构造（引自Dong等[5]图2，CC BY 4.0）"
+  },
+  {
+    "chapter": "01",
+    "block": "ch1-integrated-20261206-018",
+    "index": 15,
+    "type": "图",
+    "number": "1-3",
+    "n": 3,
+    "text": "图1-3　混塔精细有限元模型及主要构件（引自Xing等[15]图9，CC BY）"
+  },
+  {
+    "chapter": "01",
+    "block": "ch1-integrated-20261206-036",
+    "index": 34,
+    "type": "表",
+    "number": "1-1",
+    "n": 1,
+    "text": "表1-1　混合塔筒动力响应及局部受力代表性研究"
+  },
+  {
+    "chapter": "01",
+    "block": "adv31-ch1-route-fig",
+    "index": 49,
+    "type": "图",
+    "number": "1-4",
+    "n": 4,
+    "text": "图1-4　本文研究技术路线"
+  },
+  {
+    "chapter": "02",
+    "block": "b0187",
+    "index": 5,
+    "type": "表",
+    "number": "2-1",
+    "n": 1,
+    "text": "表2-1　参考机组与混合塔架的主要参数"
+  },
+  {
+    "chapter": "02",
+    "block": "r57-dimensioned-front-elevation",
+    "index": 7,
+    "type": "图",
+    "number": "2-1",
+    "n": 1,
+    "text": "图2-1　混合塔筒正立面及主要尺寸"
+  },
+  {
+    "chapter": "02",
+    "block": "rev2_text_02",
+    "index": 9,
+    "type": "表",
+    "number": "2-2",
+    "n": 2,
+    "text": "表2-2　混凝土塔段几何参数与纵筋数量"
+  },
+  {
+    "chapter": "02",
+    "block": "rev2_text_05",
+    "index": 12,
+    "type": "表",
+    "number": "2-3",
+    "n": 3,
+    "text": "表2-3　钢塔段几何参数"
+  },
+  {
+    "chapter": "02",
+    "block": "b0197",
+    "index": 24,
+    "type": "表",
+    "number": "2-4",
+    "n": 4,
+    "text": "表2-4　混凝土损伤塑性模型的参数及取值依据"
+  },
+  {
+    "chapter": "02",
+    "block": "r16-cdp-figure",
+    "index": 28,
+    "type": "图",
+    "number": "2-2",
+    "n": 2,
+    "text": "图2-2　C65与C70混凝土应力—应变及损伤因子—应变曲线"
+  },
+  {
+    "chapter": "02",
+    "block": "r16-cdp-tabcap",
+    "index": 30,
+    "type": "表",
+    "number": "2-5",
+    "n": 5,
+    "text": "表2-5　C65和C70混凝土物理力学与单轴本构参数"
+  },
+  {
+    "chapter": "02",
+    "block": "r57-prestress-anchorage-detail",
+    "index": 49,
+    "type": "图",
+    "number": "2-3",
+    "n": 3,
+    "text": "图2-3　预应力筋布置及顶部夹片锚固构造示意"
+  },
+  {
+    "chapter": "02",
+    "block": "v11-mesh",
+    "index": 56,
+    "type": "图",
+    "number": "2-4",
+    "n": 4,
+    "text": "图2-4　混合塔架有限元模型及局部网格"
+  },
+  {
+    "chapter": "02",
+    "block": "b0219",
+    "index": 68,
+    "type": "图",
+    "number": "2-5",
+    "n": 5,
+    "text": "图2-5　两组推覆算例塔顶反力—位移曲线（原曲线数字化）"
+  },
+  {
+    "chapter": "02",
+    "block": "b0221",
+    "index": 70,
+    "type": "表",
+    "number": "2-6",
+    "n": 6,
+    "text": "表2-6　整塔推覆分析结果对比"
+  },
+  {
+    "chapter": "02",
+    "block": "b0227",
+    "index": 73,
+    "type": "表",
+    "number": "2-7",
+    "n": 7,
+    "text": "表2-7　有限元模型的静力响应校核"
+  },
+  {
+    "chapter": "02",
+    "block": "b0234",
+    "index": 85,
+    "type": "表",
+    "number": "2-8",
+    "n": 8,
+    "text": "表2-8　原型复现模型的质量与模态参数"
+  },
+  {
+    "chapter": "02",
+    "block": "b0237",
+    "index": 87,
+    "type": "图",
+    "number": "2-6",
+    "n": 6,
+    "text": "图2-6　一阶水平弯曲频率对比"
+  },
+  {
+    "chapter": "02",
+    "block": "adv31-modal-cap",
+    "index": 95,
+    "type": "表",
+    "number": "2-9",
+    "n": 9,
+    "text": "表2-9　详细整塔模型前四阶频率及文献对照"
+  },
+  {
+    "chapter": "02",
+    "block": "a18-modal-fig",
+    "index": 107,
+    "type": "图",
+    "number": "2-8",
+    "n": 8,
+    "text": "图2-8　独立连续梁模型累计有效质量随单向模态阶数的变化"
+  },
+  {
+    "chapter": "03",
+    "block": "v7-0314-00",
+    "index": 7,
+    "type": "表",
+    "number": "3-1",
+    "n": 1,
+    "text": "表3-1　嘉鱼风电项目与参考机组参数对比"
+  },
+  {
+    "chapter": "03",
+    "block": "b0326",
+    "index": 17,
+    "type": "表",
+    "number": "3-2",
+    "n": 2,
+    "text": "表3-2　嘉鱼场址风速资料完整性与长期统计量"
+  },
+  {
+    "chapter": "03",
+    "block": "b0328",
+    "index": 19,
+    "type": "表",
+    "number": "3-3",
+    "n": 3,
+    "text": "表3-3　全部样本与高风速样本的风向频率"
+  },
+  {
+    "chapter": "03",
+    "block": "b0332",
+    "index": 21,
+    "type": "图",
+    "number": "3-1",
+    "n": 1,
+    "text": "图3-1　2005—2025年ERA5年平均风速变化"
+  },
+  {
+    "chapter": "03",
+    "block": "b0335",
+    "index": 23,
+    "type": "图",
+    "number": "3-2",
+    "n": 2,
+    "text": "图3-2　2005—2025年ERA5 100 m逐小时风速经验超越曲线"
+  },
+  {
+    "chapter": "03",
+    "block": "b0341",
+    "index": 25,
+    "type": "图",
+    "number": "3-3",
+    "n": 3,
+    "text": "图3-3　2005—2025年ERA5月平均风速气候态"
+  },
+  {
+    "chapter": "03",
+    "block": "b0344",
+    "index": 27,
+    "type": "图",
+    "number": "3-4",
+    "n": 4,
+    "text": "图3-4　2005—2025年ERA5 100 m风速—风向联合频率玫瑰图"
+  },
+  {
+    "chapter": "03",
+    "block": "b0346",
+    "index": 28,
+    "type": "图",
+    "number": "3-5",
+    "n": 5,
+    "text": "图3-5　ERA5高风样本（V100≥P95=8.385 m/s）方向玫瑰图"
+  },
+  {
+    "chapter": "03",
+    "block": "b0349",
+    "index": 30,
+    "type": "图",
+    "number": "3-6",
+    "n": 6,
+    "text": "图3-6　ERA5 10—100 m逐时风切变指数分布"
+  },
+  {
+    "chapter": "03",
+    "block": "b0351",
+    "index": 31,
+    "type": "图",
+    "number": "3-7",
+    "n": 7,
+    "text": "图3-7　160 m高度风速外推结果与环评值对比"
+  },
+  {
+    "chapter": "03",
+    "block": "b0354",
+    "index": 33,
+    "type": "图",
+    "number": "3-8",
+    "n": 8,
+    "text": "图3-8　ERA5年最大风速GEV返回水平敏感性"
+  },
+  {
+    "chapter": "03",
+    "block": "b0330",
+    "index": 35,
+    "type": "表",
+    "number": "3-4",
+    "n": 4,
+    "text": "表3-4　风切变指数与160 m高度风速对比"
+  },
+  {
+    "chapter": "03",
+    "block": "wind36-v9-freq",
+    "index": 39,
+    "type": "图",
+    "number": "3-9",
+    "n": 9,
+    "text": "图3-9　嘉鱼轮毂高度风速频率与OpenFAST计算工况布置"
+  },
+  {
+    "chapter": "03",
+    "block": "b0499",
+    "index": 41,
+    "type": "表",
+    "number": "3-5",
+    "n": 5,
+    "text": "表3-5　嘉鱼场址轮毂高度风速及代表风速取值"
+  },
+  {
+    "chapter": "03",
+    "block": "wind-r11-006",
+    "index": 76,
+    "type": "图",
+    "number": "3-10",
+    "n": 10,
+    "text": "图3-10　随机风场离散示意图"
+  },
+  {
+    "chapter": "03",
+    "block": "wind-r11-002",
+    "index": 79,
+    "type": "图",
+    "number": "3-11",
+    "n": 11,
+    "text": "图3-11　轮毂中心纵向风速时程"
+  },
+  {
+    "chapter": "03",
+    "block": "wind-r11-004",
+    "index": 81,
+    "type": "图",
+    "number": "3-12",
+    "n": 12,
+    "text": "图3-12　轮毂中心风速自谱与Kaimal目标谱对比"
+  },
+  {
+    "chapter": "03",
+    "block": "wind-r21-fig6",
+    "index": 83,
+    "type": "图",
+    "number": "3-13",
+    "n": 13,
+    "text": "图3-13　额定风速下两种湍流输入的平均纵向风速和湍流强度剖面"
+  },
+  {
+    "chapter": "03",
+    "block": "b0493",
+    "index": 85,
+    "type": "表",
+    "number": "3-6",
+    "n": 6,
+    "text": "表3-6　两批随机风场的主要计算参数"
+  },
+  {
+    "chapter": "03",
+    "block": "wind36-v9-uvw",
+    "index": 88,
+    "type": "图",
+    "number": "3-14",
+    "n": 14,
+    "text": "图3-14　额定风速下NTM与ETM轮毂三分量风速时程"
+  },
+  {
+    "chapter": "03",
+    "block": "wind36-v9-kaimal",
+    "index": 89,
+    "type": "图",
+    "number": "3-15",
+    "n": 15,
+    "text": "图3-15　额定风速下轮毂纵向风速谱与Kaimal参考谱"
+  },
+  {
+    "chapter": "03",
+    "block": "v8-012",
+    "index": 96,
+    "type": "图",
+    "number": "3-16",
+    "n": 16,
+    "text": "图3-16　环形流管与叶片展向离散示意图"
+  },
+  {
+    "chapter": "03",
+    "block": "v8-022",
+    "index": 104,
+    "type": "图",
+    "number": "3-17",
+    "n": 17,
+    "text": "图3-17　叶素相对速度、攻角及气动力分解示意图"
+  },
+  {
+    "chapter": "03",
+    "block": "v8-163",
+    "index": 137,
+    "type": "表",
+    "number": "3-7",
+    "n": 7,
+    "text": "表3-7　风轮气动模型的主要参数"
+  },
+  {
+    "chapter": "03",
+    "block": "b0441",
+    "index": 140,
+    "type": "表",
+    "number": "3-8",
+    "n": 8,
+    "text": "表3-8　参考机组控制系统主要参数"
+  },
+  {
+    "chapter": "03",
+    "block": "wind-r14-005",
+    "index": 152,
+    "type": "图",
+    "number": "3-18",
+    "n": 18,
+    "text": "图3-18　额定风速下塔身纵向风阻线荷载沿高程分布"
+  },
+  {
+    "chapter": "03",
+    "block": "wind-r14-007",
+    "index": 154,
+    "type": "图",
+    "number": "3-19",
+    "n": 19,
+    "text": "图3-19　额定风速下塔身风阻合力及基底一阶矩时程"
+  },
+  {
+    "chapter": "03",
+    "block": "wind-r14-009",
+    "index": 156,
+    "type": "图",
+    "number": "3-20",
+    "n": 20,
+    "text": "图3-20　不同参考风速下塔身风阻峰值及阻力系数敏感性"
+  },
+  {
+    "chapter": "03",
+    "block": "b0520",
+    "index": 167,
+    "type": "表",
+    "number": "3-9",
+    "n": 9,
+    "text": "表3-9　OpenFAST正常湍流和极端湍流工况响应统计"
+  },
+  {
+    "chapter": "03",
+    "block": "wind-r11-008",
+    "index": 172,
+    "type": "图",
+    "number": "3-21",
+    "n": 21,
+    "text": "图3-21　三组参考风速下NTM与ETM整机峰值响应比较"
+  },
+  {
+    "chapter": "03",
+    "block": "wind36-v9-sync",
+    "index": 174,
+    "type": "图",
+    "number": "3-22",
+    "n": 22,
+    "text": "图3-22　额定风速下轮毂风速、风轮推力及塔筒响应时程"
+  },
+  {
+    "chapter": "03",
+    "block": "wind36-v9-stat",
+    "index": 176,
+    "type": "图",
+    "number": "3-23",
+    "n": 23,
+    "text": "图3-23　36组OpenFAST工况的响应分量绝对峰值与种子离散性"
+  },
+  {
+    "chapter": "03",
+    "block": "b0526",
+    "index": 178,
+    "type": "表",
+    "number": "3-10",
+    "n": 10,
+    "text": "表3-10　OpenFAST工况的响应峰值、均方根与等效载荷"
+  },
+  {
+    "chapter": "03",
+    "block": "wind36-v9-psd",
+    "index": 182,
+    "type": "图",
+    "number": "3-24",
+    "n": 24,
+    "text": "图3-24　不同风况下塔底前后向弯矩功率谱"
+  },
+  {
+    "chapter": "03",
+    "block": "r55-rna-005",
+    "index": 196,
+    "type": "表",
+    "number": "3-11",
+    "n": 11,
+    "text": "表3-11　额定风速下塔顶参考点等效气动力和力矩峰值"
+  },
+  {
+    "chapter": "03",
+    "block": "r55-rna-009",
+    "index": 199,
+    "type": "图",
+    "number": "3-25",
+    "n": 25,
+    "text": "图3-25　额定风速下RNA参考点六分量等效气动荷载时程"
+  },
+  {
+    "chapter": "03",
+    "block": "r50-map-003",
+    "index": 206,
+    "type": "表",
+    "number": "3-12",
+    "n": 12,
+    "text": "表3-12　额定风速下塔身风载节点分配的力与力矩残差"
+  },
+  {
+    "chapter": "03",
+    "block": "b0384",
+    "index": 212,
+    "type": "图",
+    "number": "3-26",
+    "n": 26,
+    "text": "图3-26　前两阶水平弯曲振型的截面平均值与多项式拟合"
+  },
+  {
+    "chapter": "03",
+    "block": "b0423",
+    "index": 213,
+    "type": "表",
+    "number": "3-13",
+    "n": 13,
+    "text": "表3-13　两种模型的风轮—机舱组件空间惯性参数"
+  },
+  {
+    "chapter": "03",
+    "block": "b0450",
+    "index": 217,
+    "type": "表",
+    "number": "3-14",
+    "n": 14,
+    "text": "表3-14　塔架结构等效参数与模态参数"
+  },
+  {
+    "chapter": "03",
+    "block": "b0471",
+    "index": 221,
+    "type": "表",
+    "number": "3-15",
+    "n": 15,
+    "text": "表3-15　整机动力模型与风轮—机舱组件的参数及计算结果"
+  },
+  {
+    "chapter": "03",
+    "block": "v11-validation",
+    "index": 224,
+    "type": "图",
+    "number": "3-27",
+    "n": 27,
+    "text": "图3-27　低预压配置下单独风荷载起始段的塔顶位移和加速度对照"
+  },
+  {
+    "chapter": "03",
+    "block": "v25-wind-load-interface",
+    "index": 226,
+    "type": "图",
+    "number": "3-28",
+    "n": 28,
+    "text": "图3-28　风轮及塔身风荷载向塔架模型的传递路径"
+  },
+  {
+    "chapter": "03",
+    "block": "eq-r10-007",
+    "index": 233,
+    "type": "表",
+    "number": "3-16",
+    "n": 16,
+    "text": "表3-16　基准地震动记录与调幅参数"
+  },
+  {
+    "chapter": "03",
+    "block": "eq-r10-010",
+    "index": 236,
+    "type": "图",
+    "number": "3-29",
+    "n": 29,
+    "text": "图3-29　七组基准地震动双水平加速度时程"
+  },
+  {
+    "chapter": "03",
+    "block": "eq-r10-012",
+    "index": 238,
+    "type": "图",
+    "number": "3-30",
+    "n": 30,
+    "text": "图3-30　七组基准地震动功率谱密度"
+  },
+  {
+    "chapter": "03",
+    "block": "eq-r10-016",
+    "index": 241,
+    "type": "图",
+    "number": "3-31",
+    "n": 31,
+    "text": "图3-31　七组基准地震动反应谱及参数化研究目标谱"
+  },
+  {
+    "chapter": "03",
+    "block": "eq-r10-017",
+    "index": 242,
+    "type": "表",
+    "number": "3-17",
+    "n": 17,
+    "text": "表3-17　长周期目标谱与基准地震动平均谱的偏差"
+  },
+  {
+    "chapter": "03",
+    "block": "eq-r10-022",
+    "index": 246,
+    "type": "表",
+    "number": "3-18",
+    "n": 18,
+    "text": "表3-18　近断层脉冲地震动候选记录"
+  },
+  {
+    "chapter": "03",
+    "block": "eq-r10-024",
+    "index": 248,
+    "type": "图",
+    "number": "3-32",
+    "n": 32,
+    "text": "图3-32　两组近断层脉冲地震动速度时程"
+  },
+  {
+    "chapter": "03",
+    "block": "r50-eq-002",
+    "index": 259,
+    "type": "表",
+    "number": "3-19",
+    "n": 19,
+    "text": "表3-19　整塔动力分析工况与动力分析参数"
+  },
+  {
+    "chapter": "03",
+    "block": "s2-wind-stat-cap",
+    "index": 278,
+    "type": "表",
+    "number": "3-20",
+    "n": 20,
+    "text": "表3-20　不同参考风速下风轮推力及塔底合弯矩统计"
+  },
+  {
+    "chapter": "03",
+    "block": "s2-wind-fig",
+    "index": 280,
+    "type": "图",
+    "number": "3-33",
+    "n": 33,
+    "text": "图3-33　不同参考风速及湍流类型下的风轮推力与塔底弯矩"
+  },
+  {
+    "chapter": "03",
+    "block": "s2-seis-scale-cap",
+    "index": 284,
+    "type": "表",
+    "number": "3-21",
+    "n": 21,
+    "text": "表3-21　基准七波组统一强度倍数下的输入幅值范围"
+  },
+  {
+    "chapter": "03",
+    "block": "s2-seis-fig",
+    "index": 287,
+    "type": "图",
+    "number": "3-34",
+    "n": 34,
+    "text": "图3-34　不同统一调幅倍数下七波平均反应谱及基准目标谱"
+  },
+  {
+    "chapter": "03",
+    "block": "s2-mode-spect-cap",
+    "index": 289,
+    "type": "表",
+    "number": "3-22",
+    "n": 22,
+    "text": "表3-22　详细整塔前四阶周期对应的平均谱加速度"
+  },
+  {
+    "chapter": "03",
+    "block": "advisor-m05-caption",
+    "index": 292,
+    "type": "表",
+    "number": "3-23",
+    "n": 23,
+    "text": "表3-23　高强度候选地震动组合的受限谱拟合结果"
+  },
+  {
+    "chapter": "03",
+    "block": "s3-prob-tab-cap",
+    "index": 297,
+    "type": "表",
+    "number": "3-24",
+    "n": 24,
+    "text": "表3-24　不同背景风速区间的样本占比及条件事件概率示例"
+  },
+  {
+    "chapter": "03",
+    "block": "a18-mean-cap",
+    "index": 301,
+    "type": "表",
+    "number": "3-25",
+    "n": 25,
+    "text": "表3-25　不同运行风况下塔底平均弯矩矢量模的统计"
+  },
+  {
+    "chapter": "03",
+    "block": "a18-moment-fig",
+    "index": 304,
+    "type": "图",
+    "number": "3-35",
+    "n": 35,
+    "text": "图3-35　不同运行风况的塔底平均弯矩矢量模与峰值合弯矩对照"
+  },
+  {
+    "chapter": "03",
+    "block": "v32-highwind-table-cap",
+    "index": 305,
+    "type": "表",
+    "number": "3-26",
+    "n": 26,
+    "text": "表3-26　扩展风速下整机运行参数及塔底弯矩分量统计"
+  },
+  {
+    "chapter": "03",
+    "block": "v32-highwind-fig",
+    "index": 307,
+    "type": "图",
+    "number": "3-36",
+    "n": 36,
+    "text": "图3-36　扩展风速下桨距角、风轮轴向气动力与塔底弯矩波动"
+  },
+  {
+    "chapter": "03",
+    "block": "v33-tower-cap",
+    "index": 311,
+    "type": "表",
+    "number": "3-27",
+    "n": 27,
+    "text": "表3-27　22 m/s全高塔身纵向风阻统计"
+  },
+  {
+    "chapter": "03",
+    "block": "v33-tower-fig",
+    "index": 313,
+    "type": "图",
+    "number": "3-37",
+    "n": 37,
+    "text": "图3-37　22 m/s全高塔身分布风阻均值与绝对峰值"
+  },
+  {
+    "chapter": "03",
+    "block": "v33-seismic-cap",
+    "index": 316,
+    "type": "表",
+    "number": "3-28",
+    "n": 28,
+    "text": "表3-28　不同目标谱倍率和原始缩放上限的拟合结果"
+  },
+  {
+    "chapter": "03",
+    "block": "v33-seismic-fig",
+    "index": 318,
+    "type": "图",
+    "number": "3-38",
+    "n": 38,
+    "text": "图3-38　2倍与4倍研究目标谱及七波拟合平均谱"
+  },
+  {
+    "chapter": "03",
+    "block": "v34-rna-map-cap",
+    "index": 320,
+    "type": "表",
+    "number": "3-29",
+    "n": 29,
+    "text": "表3-29　旋转叶片荷载向固定与虚拟移动结构节点传递的对比"
+  },
+  {
+    "chapter": "03",
+    "block": "v34-rna-map-fig",
+    "index": 322,
+    "type": "图",
+    "number": "3-39",
+    "n": 39,
+    "text": "图3-39　固定与虚拟移动构形的荷载传递位置差及附加力矩时程"
+  },
+  {
+    "chapter": "03",
+    "block": "v35-full-map-cap",
+    "index": 326,
+    "type": "表",
+    "number": "3-30",
+    "n": 30,
+    "text": "表3-30　22 m/s全时程叶片气动力传递核查"
+  },
+  {
+    "chapter": "03",
+    "block": "v35-contrib-cap",
+    "index": 329,
+    "type": "表",
+    "number": "3-31",
+    "n": 31,
+    "text": "表3-31　22 m/s同步气动外荷载的风轮与塔身贡献"
+  },
+  {
+    "chapter": "03",
+    "block": "v35-contribution-fig",
+    "index": 331,
+    "type": "图",
+    "number": "3-40",
+    "n": 40,
+    "text": "图3-40　同步气动外力矩时程与功率谱"
+  },
+  {
+    "chapter": "03",
+    "block": "v36-shutdown-cap",
+    "index": 338,
+    "type": "表",
+    "number": "3-32",
+    "n": 32,
+    "text": "表3-32　定时脱网及顺桨瞬态计算结果"
+  },
+  {
+    "chapter": "04",
+    "block": "ed10-tab-4-1",
+    "index": 13,
+    "type": "表",
+    "number": "4-1",
+    "n": 1,
+    "text": "表4-1　设计预压模型在各工况下的峰值响应"
+  },
+  {
+    "chapter": "04",
+    "block": "deg26-8",
+    "index": 38,
+    "type": "图",
+    "number": "4-1",
+    "n": 1,
+    "text": "图4-1　两种风输入下七组地震动作用期间的响应峰值"
+  },
+  {
+    "chapter": "04",
+    "block": "ed10-tab-4-2",
+    "index": 41,
+    "type": "表",
+    "number": "4-2",
+    "n": 2,
+    "text": "表4-2　风与地震荷载组合工况各响应指标的前两位峰值及相对差值"
+  },
+  {
+    "chapter": "04",
+    "block": "results-4-2",
+    "index": 46,
+    "type": "图",
+    "number": "4-2",
+    "n": 2,
+    "text": "图4-2　设计配置下14个组合工况在三项需求中的名次（1为最大）"
+  },
+  {
+    "chapter": "04",
+    "block": "caption-4-3",
+    "index": 47,
+    "type": "表",
+    "number": "4-3",
+    "n": 3,
+    "text": "表4-3　按位移筛选工况时风与地震荷载响应包络的低估率"
+  },
+  {
+    "chapter": "04",
+    "block": "v11-displacement1",
+    "index": 50,
+    "type": "图",
+    "number": "4-3",
+    "n": 3,
+    "text": "图4-3　极端湍流与EQ01～EQ04组合作用下两种预压配置的塔顶水平相对位移时程"
+  },
+  {
+    "chapter": "04",
+    "block": "v11-displacement2",
+    "index": 51,
+    "type": "图",
+    "number": "4-4",
+    "n": 4,
+    "text": "图4-4　极端湍流与EQ05～EQ07组合作用下两种预压配置的塔顶水平相对位移时程"
+  },
+  {
+    "chapter": "04",
+    "block": "v11-acceleration1",
+    "index": 52,
+    "type": "图",
+    "number": "4-5",
+    "n": 5,
+    "text": "图4-5　极端湍流与EQ01～EQ04组合作用下两种预压配置的塔顶水平绝对加速度时程"
+  },
+  {
+    "chapter": "04",
+    "block": "v11-acceleration2",
+    "index": 53,
+    "type": "图",
+    "number": "4-6",
+    "n": 6,
+    "text": "图4-6　极端湍流与EQ05～EQ07组合作用下两种预压配置的塔顶水平绝对加速度时程"
+  },
+  {
+    "chapter": "04",
+    "block": "v335-dyn-caption",
+    "index": 56,
+    "type": "表",
+    "number": "4-4",
+    "n": 4,
+    "text": "表4-4　三类代表工况下整塔位移及构件动力应力极值"
+  },
+  {
+    "chapter": "04",
+    "block": "ed10-tab-5-1",
+    "index": 63,
+    "type": "表",
+    "number": "4-5",
+    "n": 5,
+    "text": "表4-5　筋束面积、质量和几何刚度对风与地震荷载响应包络的影响"
+  },
+  {
+    "chapter": "04",
+    "block": "ed10-tab-5-2",
+    "index": 67,
+    "type": "表",
+    "number": "4-6",
+    "n": 6,
+    "text": "表4-6　不同阻尼与起震时刻下两种预压配置的响应包络差异"
+  },
+  {
+    "chapter": "04",
+    "block": "ed10-fig-5-1",
+    "index": 69,
+    "type": "图",
+    "number": "4-7",
+    "n": 7,
+    "text": "图4-7　阻尼及起震时刻对三项联合响应包络变化率的影响"
+  },
+  {
+    "chapter": "04",
+    "block": "v17-tabcap",
+    "index": 75,
+    "type": "表",
+    "number": "4-7",
+    "n": 7,
+    "text": "表4-7　不同筋束配置的有效预压力与峰值响应"
+  },
+  {
+    "chapter": "04",
+    "block": "v17-designfig",
+    "index": 78,
+    "type": "图",
+    "number": "4-8",
+    "n": 8,
+    "text": "图4-8　相同有效预压力下各配置相对八股基准的响应包络变化"
+  },
+  {
+    "chapter": "04",
+    "block": "v18-phasefig",
+    "index": 81,
+    "type": "图",
+    "number": "4-9",
+    "n": 9,
+    "text": "图4-9　起震时刻变化下的加速度排序与三种筋束配置的最大相对损失"
+  },
+  {
+    "chapter": "04",
+    "block": "v18-tabcap",
+    "index": 82,
+    "type": "表",
+    "number": "4-8",
+    "n": 8,
+    "text": "表4-8　不同起震时刻和地震记录下的最大加速度相对差值"
+  },
+  {
+    "chapter": "04",
+    "block": "v19-caption",
+    "index": 85,
+    "type": "表",
+    "number": "4-9",
+    "n": 9,
+    "text": "表4-9　不同阻尼与地震记录组的筋束配置对比"
+  },
+  {
+    "chapter": "04",
+    "block": "v20-intensity",
+    "index": 91,
+    "type": "图",
+    "number": "4-10",
+    "n": 10,
+    "text": "图4-10　四条地震记录的幅值处理对控制台站与筋束加速度排序的影响（阻尼比2%）"
+  },
+  {
+    "chapter": "04",
+    "block": "s3-height-fig",
+    "index": 100,
+    "type": "图",
+    "number": "4-11",
+    "n": 11,
+    "text": "图4-11　代表性极端湍流工况下混凝土塔段弯矩及名义弯曲需求沿高分布"
+  },
+  {
+    "chapter": "05",
+    "block": "adv31-ch5-cap",
+    "index": 14,
+    "type": "表",
+    "number": "5-1",
+    "n": 1,
+    "text": "表5-1　代表工况下过渡法兰及钢塔段动态应力场极值对比"
+  }
+]
