@@ -38,11 +38,7 @@ jobs:
           else:assert new in s
           for marker in ['reload_retains_edit_and_preview','local_test_reverted','html_contains_edit_and_all_figure_table_equation_blocks','live_toc_from_chapter_headings','chapter_navigation_figures_tables_math']:
               assert marker in s,marker
-          w=Path('.github/workflows/thesis-live-e2e.yml');text=w.read_text()
-          target="      - 'public/thesis-studio/editor-data/manuscript-v8-bem.json'"
-          added="      - 'public/thesis-studio/editor-data/manuscript-advisor-v31.json'"
-          if added not in text:
-              assert text.count(target)==1;text=text.replace(target,target+'\n'+added);w.write_text(text)
+          assert "      - 'public/thesis-studio/editor-data/manuscript-advisor-v31.json'" in Path('.github/workflows/thesis-live-e2e.yml').read_text()
           print('CURRENT_SOURCE_EDITOR_CONTRACT_FIXED; all edit/save/preview/export/revert checks retained')
           PY
           node --check tests/thesis-live-e2e.cjs
@@ -61,7 +57,7 @@ jobs:
           set -euo pipefail
           git config user.name 'CAE evidence repair'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add tests/thesis-live-e2e.cjs .github/workflows/thesis-live-e2e.yml
+          git add tests/thesis-live-e2e.cjs
           if ! git diff --cached --quiet; then
             git commit -m 'test: validate production editor against current manuscript bytes and patch provenance'
             for attempt in 1 2 3; do
