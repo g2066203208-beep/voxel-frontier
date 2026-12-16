@@ -109,7 +109,9 @@ async function wave(w,host){
   img.addEventListener("error",()=>{img.hidden=true;note.textContent="源级原图加载失败，拒绝使用替代图"});
   original.append(img,note);
   host.append(original);
-  err(host,"32,040×3全量原始数值目前尚未完成严格SHA一致性归档："+w.warning);
+  const unavailable=E("p","evidence-status-unavailable","32,040×3全量原始数值目前尚未完成严格SHA一致性归档："+w.warning);
+  unavailable.dataset.evidenceAvailability="unarchived";
+  host.append(unavailable);
   return
  }
  host.append(E("p","evidence-wave-note",w.source+" · "+w.license+" · "+w.status+" · SHA256 "+w.csv_sha256));

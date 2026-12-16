@@ -69,13 +69,14 @@
   const status=E("p","thesis-source-line"),content=E("div","current-thesis-content");container.replaceChildren(controls,status,content);
   let version=0;
   async function select(mode){
-   const request=++version;container.dataset.thesisMode=mode;
+   const request=++version;current.disabled=true;historical.disabled=true;container.dataset.thesisMode=mode;
    current.setAttribute("aria-pressed",String(mode==="current"));historical.setAttribute("aria-pressed",String(mode==="historical"));
    const note=document.getElementById("publication-status-note");if(note)note.hidden=mode==="historical";
    status.textContent=mode==="current"?"当前在线工作稿，与编辑器使用同一正文源；历史Word/PDF不是本轮导出。":"当前阅读的是历史六章原稿，保留来源原貌，不代表当前修订结论。";
    content.replaceChildren(E("p","thesis-loading","读取正文…"));content.dataset.renderState="loading";
    try{if(mode==="current")await loadCurrent(content);else{delete content.dataset.manuscriptSource;await legacyShow(content);if(request===version)content.dataset.renderState="historical";}}
    catch(error){if(request===version){content.replaceChildren(E("p","evidence-error","正文读取失败："+error.message));content.dataset.renderState="failed";}console.error("CURRENT_MANUSCRIPT_ERROR",error);}
+   finally{if(request===version){current.disabled=false;historical.disabled=false;}}
   }
   current.onclick=()=>select("current");historical.onclick=()=>select("historical");await select("current");
  }

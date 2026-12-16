@@ -9685,8 +9685,8 @@
     }
   ],
   "online_revision": {
-    "version": "V31-ADVISOR-20261215",
-    "date": "2026-12-15",
+    "version": "V31-EVIDENCE-REPAIR-20261217",
+    "date": "2026-12-17",
     "base_blob": "790ea9b92e417bf89d4a831c9577da58a3126eda",
     "scope": "导师方向修订：改封面、摘要、绪论、荷载组合作用方法、第四章术语、第五章局部受力初稿及结论；保留旧版完整母本及图件。新增数值为既有表4-9的复算；不宣称新增求解、破坏验证或正式Word/PDF。",
     "historical": "./editor-data/manuscript-v8-bem.json",
@@ -9923,7 +9923,9 @@
         "b0830"
       ],
       "paper_38_source": "https://link.springer.com/article/10.1186/s40069-025-00800-5",
-      "new_native_odb_independently_read": false
+      "new_native_odb_independently_read": false,
+      "current_reader_source_unified": true,
+      "local_draft_identity": "SHA256 of actual canonical JSON bytes; old drafts preserved in legacy backup rather than automatically overlaid"
     }
   },
   "publication_state": {
