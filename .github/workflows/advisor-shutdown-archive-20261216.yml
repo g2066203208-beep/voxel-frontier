@@ -1,0 +1,60 @@
+name: Archive verified generator-trip feather research transients
+on:
+  push:
+    branches: [research/advisor-highwind-prep-20261215]
+    paths: ['.github/workflows/advisor-shutdown-archive-20261216.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/advisor-highwind-prep-20261215
+          sparse-checkout: |
+            research/wind-tower/governance/
+      - name: Verify actual source output and archive result receipts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          root=research/wind-tower/manuscript-history/2026-12-16-shutdown-transient
+          mkdir -p "$root"
+          while read -r name id; do
+            mkdir -p "/tmp/$name" "$root/$name"
+            curl -fLsS --retry 3 -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" -o "/tmp/$name.zip"
+            unzip -tq "/tmp/$name.zip"
+            unzip -q "/tmp/$name.zip" -d "/tmp/$name"
+            sha256sum "/tmp/$name.zip" > "$root/$name/archive.sha256"
+            cd "/tmp/$name"
+            find . -type f \( -name 'config.json' -o -name 'result.json' -o -name 'shutdown_receipt.json' -o -name 'operating_and_aero.csv' -o -name 'solver.log' \) -exec cp --parents '{}' "$GITHUB_WORKSPACE/$root/$name/" \;
+            cd "$GITHUB_WORKSPACE"
+          done <<'EOF'
+          rated 16961076822
+          highwind 16961076692
+          EOF
+          python - "$root" <<'PY'
+          import json,sys,hashlib
+          from pathlib import Path
+          root=Path(sys.argv[1])
+          for d in root.iterdir():
+              j=json.loads(next(d.rglob('shutdown_receipt.json')).read_text())
+              assert j['status']=='GENERATOR_TRIP_FEATHER_TRANSIENT_PASS' and j['rotor_stopped']
+              assert 'OpenFAST terminated normally' in next(d.rglob('solver.log')).read_text(errors='replace')
+              print('SHUTDOWN_ARCHIVE_PASS',d.name,j)
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f --sparse "$root"
+          git diff --cached --quiet && exit 0
+          git commit -m 'research: archive native rated and high-wind trip-feather transient evidence'
+          for attempt in 1 2 3; do
+            git fetch --depth=30 origin research/advisor-highwind-prep-20261215
+            git rebase FETCH_HEAD
+            if git push origin HEAD:research/advisor-highwind-prep-20261215; then exit 0; fi
+          done
+          exit 1
