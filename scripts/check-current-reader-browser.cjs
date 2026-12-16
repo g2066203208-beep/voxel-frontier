@@ -31,14 +31,15 @@ const out=path.join(process.cwd(),'artifacts','ui');fs.mkdirSync(out,{recursive:
   await page.locator('#thesis-reader [data-thesis-mode="historical"]').click();
   await page.locator('#thesis-reader .current-thesis-content[data-render-state="historical"]').waitFor({timeout:40000});
   report.historical_loaded=await page.locator('#thesis-reader .thesis-full-article[data-source="loaded"]').count();assert.equal(report.historical_loaded,6);
-  // Separate page reads exact same bytes; no user browser state is touched.
   const editor=await browser.newPage({viewport:{width:1440,height:900}});
   await editor.goto(new URL('./manuscript-workbench.html#chapter-03',base).href,{waitUntil:'domcontentloaded',timeout:60000});
   await editor.waitForFunction(()=>document.querySelector('#source-status')?.textContent.includes('正文指纹'),null,{timeout:40000});
   report.editor_status=await editor.locator('#source-status').innerText();
   assert.ok(report.editor_status.includes(digest.slice(0,16)),report.editor_status);
-  assert.ok((await editor.locator('[data-block="v36-shaft-limit"]').innerText()).includes('1.2552%'));
-  await editor.locator('[data-block="v36-shaft-limit"]').scrollIntoViewIfNeeded();
+  const editedBlock=editor.locator('.paper-block[data-block="v36-shaft-limit"]');
+  assert.equal(await editedBlock.count(),1,'exact canonical editor block wrapper');
+  assert.ok((await editedBlock.innerText()).includes('1.2552%'));
+  await editedBlock.scrollIntoViewIfNeeded();
   await editor.screenshot({path:path.join(out,'current-editor-source-match.png'),fullPage:false});await editor.close();
   report.status='PASS';console.log('CURRENT_READER_BROWSER_PASS',JSON.stringify(report));
  }catch(error){report.status='FAIL';report.failure=String(error);try{await page.screenshot({path:path.join(out,'current-reader-failure.png'),fullPage:false});}catch{}console.error('CURRENT_READER_BROWSER_FAIL',JSON.stringify(report));throw error;}
