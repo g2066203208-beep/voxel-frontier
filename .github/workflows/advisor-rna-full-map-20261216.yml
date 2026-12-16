@@ -1,0 +1,63 @@
+name: Verify scalable RNA transfer using real pilot
+on:
+  push:
+    branches: [research/advisor-highwind-prep-20261215]
+    paths:
+      - '.github/workflows/advisor-rna-full-map-20261216.yml'
+      - 'research/wind-tower/experiments/ADVISOR_RNA_FULL_MAP_20261216/**'
+  workflow_dispatch:
+    inputs:
+      native_artifact_id:
+        description: Validated native moving-source result artifact ID; default is the 5 s pilot
+        required: true
+        default: '16956027973'
+        type: string
+permissions:
+  contents: read
+  actions: read
+jobs:
+  mapping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            research/wind-tower/experiments/ADVISOR_RNA_FULL_MAP_20261216/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==1.26.4
+      - name: Recover validated native motion and actual FE topology
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NATIVE_ID: ${{ inputs.native_artifact_id || '16956027973' }}
+        run: |
+          set -euo pipefail
+          [[ "$NATIVE_ID" =~ ^[0-9]+$ ]]
+          while read -r name id; do
+            mkdir -p "$name"
+            curl -fLsS --retry 3 -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" -o "$name.zip"
+            unzip -tq "$name.zip"
+            unzip -q "$name.zip" -d "$name"
+          done <<EOF
+          native $NATIVE_ID
+          topology 16956583015
+          EOF
+      - name: Transfer to virtual moving geometry and verify source gate
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import json
+          f=list(Path('native').rglob('mesh_inventory.json'))
+          assert len(f)==1
+          j=json.loads(f[0].read_text())
+          assert j['status']=='NATIVE_WRENCH_PASS',j
+          PY
+          python research/wind-tower/experiments/ADVISOR_RNA_FULL_MAP_20261216/transfer.py --source native --topology "$(find topology -name topology.json)" --out virtual-transfer
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: virtual-R57-RNA-transfer-not-for-solve
+          path: virtual-transfer/
+          retention-days: 90
