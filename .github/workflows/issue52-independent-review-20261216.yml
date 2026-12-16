@@ -1,0 +1,39 @@
+name: Independently verify Issue52 native shaft evidence
+on:
+  push:
+    branches: [research/advisor-highwind-prep-20261215]
+    paths:
+      - '.github/workflows/issue52-independent-review-20261216.yml'
+      - 'research/wind-tower/experiments/ISSUE52_INDEPENDENT_REVIEW_20261216/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            research/wind-tower/experiments/ISSUE52_INDEPENDENT_REVIEW_20261216/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==1.26.4
+      - name: Download original and returned native bytes from draft release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh api -H "Accept: application/octet-stream" "repos/$GITHUB_REPOSITORY/releases/assets/888627947" > native.zip
+          gh api -H "Accept: application/octet-stream" "repos/$GITHUB_REPOSITORY/releases/assets/888545925" > source.zip
+      - name: Audit exact repaired input, native logs, history and mass
+        run: python research/wind-tower/experiments/ISSUE52_INDEPENDENT_REVIEW_20261216/audit.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: issue52-independent-review
+          path: independent-audit/
+          retention-days: 90
+          if-no-files-found: warn
