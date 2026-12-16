@@ -102,10 +102,10 @@ SHAFT_HINGE, 4, {omega:.15g}
 *Node Output
 U, UR, V, A, RF, RM
 *Element Output, elset=SHAFT_HINGE
-CU, CV, CTF, CTM
+CU, CTF
 *Output, history, frequency=1
 *Element Output, elset=SHAFT_HINGE
-CU4, CV4, CTM1
+CUR1, CVR1, CTM1, CRM1
 *Node Output, nset=NACELLE_RP
 U, UR, RF, RM
 *Node Output, nset=HUB_RP
@@ -133,6 +133,6 @@ for tag,s in [('RNA_SHAFT_SPIN_ONLY',common+spin),('RNA_SHAFT_GRAVITY_SPIN',comm
     assert all(l in s for l in mpc[0]['data'])
     files.append({'file':f.name,'sha256':sha(f),'bytes':f.stat().st_size})
 # Handoff contract: native data check first, then isolated kinematic checks.
-receipt={'source_sha256':sha(source),'source_topology_sha256':sha(topfile),'native_part_sha256':hashlib.sha256(part.encode('utf8')).hexdigest(),'original_nodes':308,'beam_sections':150,'mass_features':155,'rotary_inertia_features':155,'retained_MPC_count':150,'new_massless_bearing_node':9900001,'rotor_tie_nodes':root,'nacelle_reference':900002,'hub_reference':900001,'axis':axis.tolist(),'centroid_line_angle_deg':angle,'test_angular_speed_rad_s':omega,'status':'STATIC_PREPARATION_ONLY_NO_DATACHECK','files':files,'limitations':['No full tower coupling in these isolated tests.','No aerodynamic load or generator-torque model in the isolated tests.','Original damping and inertia retained; rotating-dynamics implications still require verification.','Rotation sign, connector output names, gravity transition and numerical stability must be checked in native Abaqus.','The test does not establish production full-tower rotating geometry or final dynamic load mapping.'],'official_references':['https://docs.software.vt.edu/abaqusv2025/English/SIMACAEELMRefMap/simaelm-c-connectiontypedesc-hinge.htm','https://docs.software.vt.edu/abaqusv2025/English/SIMACAEKEYRefMap/simakey-r-connectorsection.htm','https://docs.software.vt.edu/abaqusv2025/English/SIMACAEKEYRefMap/simakey-r-connectormotion.htm']}
+receipt={'source_sha256':sha(source),'source_topology_sha256':sha(topfile),'native_part_sha256':hashlib.sha256(part.encode('utf8')).hexdigest(),'original_nodes':308,'beam_sections':150,'mass_features':155,'rotary_inertia_features':155,'retained_MPC_count':150,'new_massless_bearing_node':9900001,'rotor_tie_nodes':root,'nacelle_reference':900002,'hub_reference':900001,'axis':axis.tolist(),'centroid_line_angle_deg':angle,'test_angular_speed_rad_s':omega,'status':'STATIC_PREPARATION_ONLY_NO_DATACHECK','files':files,'limitations':['No full tower coupling in these isolated tests.','No aerodynamic load or generator-torque model in the isolated tests.','Original damping and inertia retained; rotating-dynamics implications still require verification.','Rotation sign, connector output names, gravity transition and numerical stability must be checked in native Abaqus.','The test does not establish production full-tower rotating geometry or final dynamic load mapping.'],'official_references':['https://docs.software.vt.edu/abaqusv2025/English/SIMACAEELMRefMap/simaelm-c-connectiontypedesc-hinge.htm','https://docs.software.vt.edu/abaqusv2025/English/SIMACAEKEYRefMap/simakey-r-connectorsection.htm','https://docs.software.vt.edu/abaqusv2025/English/SIMACAEKEYRefMap/simakey-r-connectormotion.htm','https://docs.software.vt.edu/abaqusv2025/English/SIMACAEOUTRefMap/simaout-c-std-wholeelementvariables.htm']}
 (out/'receipt.json').write_text(json.dumps(receipt,indent=2))
 print('SHAFT_PREPARATION',json.dumps(receipt),flush=True)
