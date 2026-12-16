@@ -172,6 +172,7 @@ async function show(){
  const root=document.getElementById("evidence-reader");
  if(!root)return;
  root.dataset.renderState="loading";
+ root.dataset.renderState="loading";
  root.replaceChildren(E("p","evidence-hint","读取全部科研原始记录…"));
  try{
   const m=await load();
@@ -184,16 +185,19 @@ async function show(){
    for(const entry of m.datasets.filter(x=>x.group===group)){
     const article=E("article","evidence-detail evidence-record-full");
     article.dataset.evidenceId=entry.id;
+    article.dataset.evidenceId=entry.id;
     section.append(article);
     await dataset(entry,article);
    }
    if(group==="地震源"){
     const article=E("article","evidence-detail evidence-record-full");
     article.dataset.evidenceId="esm-full";
+    article.dataset.evidenceId="esm-full";
     section.append(article);await wave(m.waveform,article);
    }
    if(group==="结构历史"){
     const article=E("article","evidence-detail evidence-record-full");
+    article.dataset.evidenceId="model-92";
     article.dataset.evidenceId="model-92";
     section.append(article);await model(m.model_settings,article);
    }

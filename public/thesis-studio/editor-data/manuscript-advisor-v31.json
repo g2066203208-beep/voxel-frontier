@@ -5391,7 +5391,12 @@
           "style": "Normal",
           "text": "沿每支叶片参考弧长建立气动40节点至结构51节点的对应关系，将等效力按相邻结构节点权重分配，并计入气动作用点至目标插值点的偏心力矩。固定参考构形与由OpenFAST运动几何插值得到的虚拟构形分别用于对照。偏心补偿使映射前后合力矩在代数上保持一致，残差用于检验计算实现，不能独立证明局部应力、动力能量或结构实际运动正确。虚拟构形不是Abaqus求解位移，也不同时作为强制位移边界施加。对照结果见表3-29及图3-39。",
           "has_media": false,
-          "has_math": false
+          "has_math": false,
+          "evidence_scope": {
+            "model": "OpenFAST_geometry_to_virtual_RNA_target",
+            "level": "mapping_arithmetic_diagnostic",
+            "not_validated_as": "Abaqus_solved_motion"
+          }
         },
         {
           "id": "v35-full-native",
@@ -7119,7 +7124,12 @@
           "style": "Normal",
           "text": "选取2倍目标谱/上限3和4倍目标谱/上限5两组候选，分别生成七份纯地震及两份既有基准风震联合输入，共18份独立INP。仅替换双水平地震幅值，联合工况保留原有30 s起震平移与基准风荷载；原始波形方位、时标及幅值经数值核查。两组候选不得直接称为7度、8度正式设计波组；场址长周期设计谱与规范依据、结构响应仍需另行验证。",
           "has_media": false,
-          "has_math": false
+          "has_math": false,
+          "evidence_scope": {
+            "model": "seven_record_parameterized_research_spectrum",
+            "level": "input_preparation",
+            "not_validated_as": "7_or_8_degree_code_design_suite"
+          }
         },
         {
           "id": "v34-rna-map-cap",
@@ -7192,7 +7202,12 @@
           "style": "Normal",
           "text": "两组600 s有效气动时程各包含12001个样本，气动120节点的等效荷载传至153个虚拟移动结构节点。NTM与1ETM最大位置差分别为0.138502 m和0.138521 m，附加节点力矩模值之和峰值分别为68.503 kN·m和76.863 kN·m；整体力系计算残差均小于1.4×10⁻¹⁵。每组形成918条叶片力及力矩幅值，与144条塔身风阻幅值组成1062条候选幅值，采用前10 s平滑加载。幅值数量和力系残差不构成全塔加载有效性的证明：初始方位、变转速、桨距、初始平衡及实际有限元运动构形仍须一致性验证。",
           "has_math": false,
-          "has_media": false
+          "has_media": false,
+          "evidence_scope": {
+            "model": "virtual_target_rotor_and_stationary_centerline_tower_drag",
+            "level": "candidate_external_load_fragments",
+            "not_validated_as": "production_rotating_FE_load"
+          }
         },
         {
           "id": "v35-full-map-cap",
@@ -7324,7 +7339,11 @@
           "style": "Normal",
           "text": "两个隔离RNA原始输入均因动力分析步缺少有效非零密度材料而未通过Abaqus/Standard 2025原生数据检查。修复副本仅将固定机舱参考点集中质量中的1 kg等质量转移至中心对称、有密度的桁架载体，并增加相应固定多点约束与能量输出，原叶片梁与转子质量不变。修复后两模型均完成10 s独立转轴运动，分别保留201个动力场帧。独立复核依据原始求解日志和ODB导出时程核算，模型质量为676727.234 kg，重力平衡时机舱竖向反力6638694.0 N，与自重计算差0.164 N。六叶根空间轨迹重新计算的最大差约1.62 μm，末转角9.801769 rad，末角速度1.005310 rad/s。",
           "has_math": false,
-          "has_media": false
+          "has_media": false,
+          "evidence_scope": {
+            "model": "isolated_1kg_carrier_repaired_RNA",
+            "level": "initial_pair_kinematic_and_gravity_evidence_review"
+          }
         },
         {
           "id": "v36-shaft-limit",
@@ -7332,7 +7351,12 @@
           "style": "Normal",
           "text": "在最初0.5 s升速的隔离柔性算例中，无重力及重力后运动的连接器反力矩绝对峰值分别为591.260和588.199 MN·m，均在8.98 s出现。随后两组刚性及三组柔性验证的已提交汇总表明：同为5 s升速，最大时间增量0.01 s与0.005 s的末转角均为7.539822578 rad、末角速度均为1.005309701 rad/s；以0.01 s结果为分母，0.005 s结果的末动能、阻尼耗能和外功变化分别为+0.0921%、−0.0189%和+0.0927%，力矩绝对峰值、正峰值和峰峰值变化分别为+1.2552%、+4.5564%和+2.5698%，末时刻力矩绝对值变化为−7.1698%，末5 s样本RMS变化为−0.2992%。这些数值只支持所报告统计量的步长敏感性比较，不证明全时程、梁内力、局部应力或整塔动力学已收敛。0.5 s与5 s升速的30%末角差来自不同给定运动历程，不能归因于时间步。",
           "has_math": false,
-          "has_media": false
+          "has_media": false,
+          "evidence_scope": {
+            "model": "isolated_RNA_rigid_and_flexible_diagnostics",
+            "level": "latest_reported_summary_comparison",
+            "new_raw_histories_independently_read": false
+          }
         },
         {
           "id": "v36-shutdown-method",
@@ -7386,7 +7410,12 @@
           "style": "Normal",
           "text": "两算例脱网后发电功率及发电机转矩均降至零，叶片末段桨距接近90°，末5 s平均转速分别为0.025和0.047 r/min。22 m/s算例脱网后塔底My绝对峰值比脱网前10 s峰值增加79.20%，反映所设顺桨过程可能产生显著瞬态响应。此结果来自规定控制时序的简化整机数值模型，非正式规范紧急停机设计工况；塔底弯矩为整机响应，不得直接作为有限元外荷载。",
           "has_math": false,
-          "has_media": false
+          "has_media": false,
+          "evidence_scope": {
+            "model": "prescribed_generator_trip_and_feather_OpenFAST",
+            "level": "specific_control_scenario",
+            "not_validated_as": "certified_emergency_shutdown_DLC"
+          }
         },
         {
           "id": "b0642",
@@ -8815,7 +8844,12 @@
               "0.975",
               "1.076"
             ]
-          ]
+          ],
+          "evidence_scope": {
+            "model": "three_existing_modal_dynamic_cases",
+            "level": "stored_frame_perturbation_stress_envelope",
+            "not_validated_as": "same_point_total_stress_or_damage"
+          }
         },
         {
           "id": "adv31-ch5-22a",
@@ -9015,7 +9049,11 @@
           "text": "（1）原型复现模型一阶水平弯曲频率与文献数值模型相差0.79%。低预应力详细整塔模型的一阶振型MAC为0.99969，一阶频率却高13.18%。两项结果分别属于不同模型，不能相互替代。振型相关性接近并不证明频率一致；结合静力柔度差异，需进一步在统一质量、边界、预应力及截面刚度条件下解释差异，前四阶同类振型验证尚不完整。",
           "has_media": false,
           "has_math": false,
-          "word_body_index": 940
+          "word_body_index": 940,
+          "evidence_scope": {
+            "model": "prototype_reproduction_and_low_prestress_detailed_tower_distinct",
+            "level": "numerical_comparison_not_experimental_validation"
+          }
         },
         {
           "id": "v31-con-fat-result",
@@ -9023,7 +9061,12 @@
           "style": "Normal",
           "text": "（2）在1%模态阻尼、30 s起震条件下，设计预压30阶模型的14个组合工况中，极端湍流与CACS地震动组合输入控制塔顶水平位移及筋束拉应力增量，峰值分别为1.9180 m及50.315 MPa；极端湍流与PFAS地震动组合输入控制水平绝对加速度，峰值为1.0448 m/s²。",
           "has_media": false,
-          "has_math": false
+          "has_math": false,
+          "evidence_scope": {
+            "model": "design_prestress_30_mode_model",
+            "level": "existing_reduced_modal_result",
+            "not_validated_as": "new_rotating_full_tower"
+          }
         },
         {
           "id": "b0797",

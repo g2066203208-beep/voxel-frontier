@@ -18,30 +18,5 @@
     "path": "public/thesis-studio/primary-evidence.js",
     "old": "    section.append(article);await model(m.model_settings,article);",
     "new": "    article.dataset.evidenceId=\"model-92\";\n    section.append(article);await model(m.model_settings,article);"
-  },
-  {
-    "path": "public/thesis-studio/primary-evidence.js",
-    "old": " }catch(e){root.replaceChildren(E(\"p\",\"evidence-error\",\"原始科研数据无法加载：\"+e.message))}",
-    "new": "  root.dataset.renderState=root.querySelector(\".evidence-error\")?\"failed\":\"complete\";\n }catch(e){root.dataset.renderState=\"failed\";root.replaceChildren(E(\"p\",\"evidence-error\",\"原始科研数据无法加载：\"+e.message))}"
-  },
-  {
-    "path": "scripts/qa-jiayu-browser.cjs",
-    "old": "const URL_SITE=\"https://g2066203208-beep.github.io/voxel-frontier/thesis-studio/\";",
-    "new": "const URL_SITE=process.env.STUDIO_BASE_URL||\"https://g2066203208-beep.github.io/voxel-frontier/thesis-studio/\";"
-  },
-  {
-    "path": "scripts/qa-jiayu-browser.cjs",
-    "old": " await page.locator(\"#evidence-reader .evidence-detail .evidence-table tbody tr\").first().waitFor({timeout:30000});\n assert.equal(await page.locator(\"#evidence-reader .evidence-dataset-card\").count(),11,\n   \"9 source tables + one real-wave source status + 92 parameter archive\");\n assert.equal(await page.locator(\"#evidence-reader .evidence-detail .evidence-table tbody tr\").count(),31,\n   \"ERA5 full source bin table should have 31 rows\");",
-    "new": " await page.waitForFunction(()=>[\"complete\",\"failed\"].includes(document.querySelector(\"#evidence-reader\")?.dataset.renderState),null,{timeout:60000});\n assert.equal(await page.locator(\"#evidence-reader\").getAttribute(\"data-render-state\"),\"complete\",\"all original datasets finish loading without errors\");\n assert.equal(await page.locator(\"#evidence-reader .evidence-error\").count(),0,\"no swallowed source fetch/table errors\");\n const evidenceResponse=await page.request.get(new URL(\"./primary-data/manifest.json\",URL_SITE).href);\n assert.ok(evidenceResponse.ok(),\"original data manifest accessible\");\n const evidenceManifest=await evidenceResponse.json();\n assert.equal(evidenceManifest.datasets.length,9,\"nine archived source datasets retained\");\n const expectedEvidenceIds=[...evidenceManifest.datasets.map(x=>x.id),\"esm-full\",\"model-92\"].sort();\n const evidenceArticles=page.locator(\"#evidence-reader .evidence-record-full[data-evidence-id]\");\n assert.equal(await evidenceArticles.count(),11,\"nine source datasets plus waveform and model parameter archive rendered inline\");\n assert.deepEqual((await evidenceArticles.evaluateAll(nodes=>nodes.map(x=>x.dataset.evidenceId))).sort(),expectedEvidenceIds,\"all original dataset identities present exactly once\");\n const era5Record=page.locator('#evidence-reader [data-evidence-id=\"era5-wind-bins\"]');\n assert.equal(await era5Record.locator(\".evidence-table tbody tr\").count(),31,\"ERA5 source bin table has exactly 31 rows; other source tables counted separately\");"
-  },
-  {
-    "path": "scripts/qa-jiayu-browser.cjs",
-    "old": " await page.locator(\"#evidence-reader .evidence-dataset-card\").filter({hasText:\"ESM三分量同步加速度\"}).click();\n const esmFigure=page.locator(\"#evidence-reader .evidence-detail .thesis-inline-figure img\");",
-    "new": " const esmRecord=page.locator('#evidence-reader [data-evidence-id=\"esm-full\"]');\n await esmRecord.scrollIntoViewIfNeeded();\n const esmFigure=esmRecord.locator(\".thesis-inline-figure img\").first();"
-  },
-  {
-    "path": "scripts/qa-jiayu-browser.cjs",
-    "old": "   const x=document.querySelector(\"#evidence-reader .evidence-detail .thesis-inline-figure img\");",
-    "new": "   const x=document.querySelector('#evidence-reader [data-evidence-id=\"esm-full\"] .thesis-inline-figure img');"
   }
 ]

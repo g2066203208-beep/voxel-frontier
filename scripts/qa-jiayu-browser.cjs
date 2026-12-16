@@ -13,7 +13,7 @@ async function main(){
  const fail=[];
  page.on("pageerror",e=>{const trace=e.stack||e.message;fail.push("PAGE_ERROR "+trace);console.error("CHROMIUM_PAGE_ERROR",trace)});
  page.on("response",r=>{
-  if(r.status()===404&&r.url().includes("/voxel-frontier/thesis-studio/"))fail.push("MISSING_ASSET "+r.url());
+  if(r.status()===404&&r.url().includes(new URL(URL_SITE).pathname))fail.push("MISSING_ASSET "+r.url());
  });
  const response=await page.goto(URL_SITE,{waitUntil:"domcontentloaded",timeout:60000});
  assert.equal(response.status(),200,"site HTTP 200");
@@ -59,6 +59,8 @@ async function main(){
  await page.screenshot({path:path.join(out,"jiayu-real-esm-3component-original.png"),fullPage:false});
  await page.locator('button[data-view="thesis"]').click();
  await page.locator("#thesis-view").waitFor({state:"visible",timeout:15000});
+ await page.locator('#publication-status-note[data-revision="V31-EVIDENCE-REPAIR-20261217"]').waitFor({timeout:15000});
+ assert.ok((await page.locator("#publication-status-note").innerText()).includes("尚非送审定稿"),"current review state is visible and does not relabel historical downloads as current");
  await page.locator("#thesis-reader .thesis-full-article h2").first().waitFor({timeout:35000});
  assert.equal(await page.locator("#thesis-reader .thesis-chapter-tab").count(),6,
   "six complete original manuscript chapters");
