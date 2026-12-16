@@ -1,0 +1,60 @@
+"use strict";
+const assert=require("node:assert/strict");
+const fs=require("node:fs"),path=require("node:path"),crypto=require("node:crypto");
+const prefix="research/wind-tower/experiments/ISSUE52_RIGID_REFERENCE_20261216";
+const review="research/wind-tower/reviews/repair-20261217";
+const j=p=>JSON.parse(fs.readFileSync(p,"utf8"));
+const sha=p=>crypto.createHash("sha256").update(fs.readFileSync(p)).digest("hex");
+const summary=j(prefix+"/issue52_stage1_summary.json");
+const sens=j(prefix+"/flex_sensitivity_summary.json");
+const source="382eaa2c3368242a33648e3ea1b13435e65074ca";
+assert.equal(summary.repair_provenance.source_commit,source);
+assert.equal(summary.repair_provenance.raw_data_modified,false);
+assert.equal(summary.repair_provenance.solver_invoked,false);
+assert.equal(summary.runs.length,5);
+assert.equal(new Set(summary.runs.map(x=>x.case)).size,5);
+const dt01=summary.runs.find(x=>x.case==="FLEX_R5_DT01");
+assert.equal(dt01.increments,null,"unverified conflicting count is not guessed");
+assert.deepEqual(dt01.reported_increment_counts,{stage_summary:1000,same_ramp_summary:1003});
+assert.equal(summary.approval,"ISOLATED_REPORTED_DIAGNOSTICS_ONLY_FULL_TOWER_HOLD");
+assert.equal(sha(review+"/source_snapshots/"+source+"/issue52_stage1_summary.json"),summary.repair_provenance.source_summary_sha256);
+assert.equal(sha(review+"/source_snapshots/"+source+"/flex_sensitivity_summary.json"),summary.repair_provenance.source_sensitivity_sha256);
+const [a,b]=sens.same_ramp_comparison.cases;
+const delta=(a,b)=>100*(b-a)/Math.abs(a);
+const metrics=sens.same_ramp_comparison.relative_difference_dt005_vs_dt01_percent;
+const expected={ctm1_absolute_peak:delta(Math.max(Math.abs(a.ctm1_min_Nm),Math.abs(a.ctm1_max_Nm)),Math.max(Math.abs(b.ctm1_min_Nm),Math.abs(b.ctm1_max_Nm))),ctm1_positive_peak:delta(a.ctm1_max_Nm,b.ctm1_max_Nm),ctm1_peak_to_peak:delta(a.ctm1_max_Nm-a.ctm1_min_Nm,b.ctm1_max_Nm-b.ctm1_min_Nm),ctm1_end_abs:delta(Math.abs(a.ctm1_end_Nm),Math.abs(b.ctm1_end_Nm)),ctm1_last5_rms:delta(a.ctm1_last5_rms_Nm,b.ctm1_last5_rms_Nm),allke_end:delta(a.allke_end_J,b.allke_end_J),allvd_end:delta(a.allvd_end_J,b.allvd_end_J),allwk_end:delta(a.allwk_end_J,b.allwk_end_J)};
+for(const [k,v] of Object.entries(expected))assert.ok(Math.abs(metrics[k]-v)<1e-10,k);
+assert.equal(sens.acceptance.whole_history_convergence,"not_established");
+assert.equal(sens.acceptance.engineering_validation,"HOLD");
+const manuscriptPath="public/thesis-studio/editor-data/manuscript-advisor-v31.json";
+const manuscript=j(manuscriptPath),before=j(review+"/source_snapshots/manuscript-before-repair.json");
+assert.equal(manuscript.online_revision.version,"V31-EVIDENCE-REPAIR-20261217");
+assert.equal(manuscript.publication_state.current_docx_pdf_verified,false);
+assert.equal(manuscript.publication_state.historical_downloads_are_current,false);
+assert.deepEqual(manuscript.chapters.map(x=>x.id),before.chapters.map(x=>x.id));
+let blocks=0,figures=0,equations=0,tables=0;
+const ids=new Set();
+for(let i=0;i<manuscript.chapters.length;i++){
+ const c=manuscript.chapters[i],old=before.chapters[i];assert.equal(c.blocks.length,old.blocks.length);
+ for(let n=0;n<c.blocks.length;n++){
+  const b=c.blocks[n],o=old.blocks[n];assert.equal(b.id,o.id);assert.ok(b.id&&!ids.has(b.id),"unique block IDs");ids.add(b.id);blocks++;
+  for(const key of ["rows","equation_latex","equation_label","figure_asset"])assert.deepEqual(b[key],o[key],b.id+" "+key+" unchanged");
+  if(b.figure_asset){figures++;assert.ok(fs.existsSync(path.resolve("public/thesis-studio",b.figure_asset)),b.figure_asset);}
+  if(b.equation_latex)equations++;if(b.kind==="table")tables++;
+ }
+}
+const flat=manuscript.chapters.flatMap(x=>x.blocks);const by=id=>flat.find(b=>b.id===id);
+assert.ok(by("v36-shaft-limit").text.includes("1.2552%"));
+assert.ok(by("adv31-ch5-4a").text.includes("不包含改进前后复算"));
+assert.ok(by("b0799").text.includes("本研究仍须完成的核心任务"));
+assert.ok(by("b0830").text.includes("10.1186/s40069-025-00800-5"));
+assert.equal(by("v35-full-map").evidence_scope.level,"candidate_external_load_fragments");
+const currentReader=fs.readFileSync("public/thesis-studio/current-thesis-reader.js","utf8");
+assert.ok(currentReader.includes('const SOURCE="./editor-data/manuscript-advisor-v31.json"'));
+assert.ok(currentReader.includes("api.showLegacy=legacyShow"),"historical reader retained");
+const editor=fs.readFileSync("public/thesis-studio/manuscript-workbench.js","utf8");
+assert.ok(editor.includes("crypto.subtle.digest('SHA-256',sourceBytes)"));
+assert.ok(editor.includes("await writeStore('legacy-draft',saved)"),"old local edits preserved rather than overwritten");
+const ledger=j(review+"/closure_ledger.json");assert.equal(ledger.formal_submission_ready,false);assert.equal(ledger.findings.length,16);
+assert.equal(ledger.manuscript_sha256,sha(manuscriptPath));
+console.log("EVIDENCE_REPAIR_REGRESSION_PASS",JSON.stringify({cases:summary.runs.length,blocks,figures,equations,tables,raw_results_modified:false,full_tower_approved:false}));
