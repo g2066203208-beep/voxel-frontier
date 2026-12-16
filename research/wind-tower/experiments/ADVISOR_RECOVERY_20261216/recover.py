@@ -48,7 +48,7 @@ def read_outb(path):
     return t0+dt*np.arange(nt),names,units,values,description
 groups=('Fx','Fy','Mm','Fn','Ft','Fl','Fd','VRel','Alpha')
 rotor=['RtAero'+k+'h' for k in ('Fx','Fy','Fz','Mx','My','Mz')]
-oper=['RotSpeed','GenPwr','BldPitch1','BldPitch2','BldPitch3']
+oper=['RotSpeed','GenPwr','BldPitch1','BldPitch2','BldPitch3','Azimuth','Wind1VelX','Wind1VelY','Wind1VelZ','YawPos']
 base=['TwrBs'+k for k in ('Fxt','Fyt','Fzt','Mxt','Myt','Mzt')]
 req=oper+rotor+base
 all_summary=[]
@@ -65,7 +65,7 @@ for case,(run,artifact,speed,kind) in CASES.items():
         print(case,'RAW_HEADER',len(names),names[:30],names[-30:],flush=True)
         lookup={s.casefold():i for i,s in enumerate(names)}
         get=lambda k:v[:,lookup[k.casefold()]-1]
-        node_pat=re.compile(r'^B([123])N(\d{1,3})('+'|'.join(groups)+r')$',re.I)
+        node_pat=re.compile(r'^A?B([123])N(\d{1,3})('+'|'.join(groups)+r')$',re.I)
         mapping={}
         for i,k in enumerate(names):
             m=node_pat.fullmatch(k)
