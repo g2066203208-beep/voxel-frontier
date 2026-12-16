@@ -22,7 +22,8 @@ for l in inp.open(encoding='utf8'):
         k=key(s);mode=None
         if k=='*PART':
             part=param(s,'name')
-            if re.fullmatch(r'[CS]SEG_\d+',part,re.I):parts[part]={}
+            if re.fullmatch(r'[CS]SEG_\d+',part,re.I) or ('FLANGE' in part.upper() and ('TRANS' in part.upper() or 'TRANSITION' in part.upper())):parts[part]={}
+            print('PART_NAME',part,flush=True)
         elif k=='*END PART':part=None
         elif k=='*NODE' and part in parts:mode='node'
         elif k=='*INSTANCE':
@@ -35,7 +36,7 @@ for l in inp.open(encoding='utf8'):
         a=s.split(',');parts[part][int(a[0])]=list(map(float,a[1:4]))
     elif mode=='instance':
         insts[inst]['placement'].append(list(map(float,s.split(','))))
-assert len(parts)==35 and len(insts)==35,(list(parts),list(insts))
+assert len(parts)>=35 and len(parts)==len(insts),(list(parts),list(insts))
 segments=[]
 for name,info in insts.items():
     p=info['part'];labels=np.array(list(parts[p]));xyz=np.array(list(parts[p].values()))
@@ -56,8 +57,10 @@ for name,info in insts.items():
         low_labels=labels[outer_lo].tolist(),high_labels=labels[outer_hi].tolist()))
 segments.sort(key=lambda x:x['bottom_m'])
 assert abs(segments[0]['bottom_m'])<1e-4 and abs(segments[-1]['top_m']-158)<1e-3
-assert all(abs(a['top_m']-b['bottom_m'])<.02 for a,b in zip(segments,segments[1:])),[(a['part'],b['part'],a['top_m']-b['bottom_m']) for a,b in zip(segments,segments[1:])]
-(out/'geometry.json').write_text(json.dumps({'source_sha256':sha(inp),'axis':'Abaqus global Y','segments':segments},indent=2))
+gaps=[{'lower':a['part'],'upper':b['part'],'gap_m':b['bottom_m']-a['top_m']} for a,b in zip(segments,segments[1:]) if abs(a['top_m']-b['bottom_m'])>.001]
+assert all(g['gap_m']>=-.001 and g['gap_m']<=.101 for g in gaps),gaps
+print('GEOMETRY_GAPS',gaps,flush=True)
+(out/'geometry.json').write_text(json.dumps({'source_sha256':sha(inp),'axis':'Abaqus global Y','segments':segments,'unmodeled_geometry_gaps':gaps},indent=2))
 print('GEOMETRY',[(s['part'],s['bottom_m'],s['top_m'],s['D_bottom'],s['D_top']) for s in segments],flush=True)
 def bts_centerline(file):
     with file.open('rb') as f:
@@ -144,7 +147,7 @@ for kind,artifact in [('NTM',16880676252),('1ETM',16883310285)]:
     stat=lambda x:dict(mean=float(x.mean()),std=float(x.std(ddof=1)),min=float(x.min()),max=float(x.max()),abs_peak=float(np.max(abs(x))))
     result[kind]={'artifact':artifact,'BTS_sha256':sha(file),'header':head,'rho':rho,'Cd':cd,'covered_height_m':covered,
         'force_x_N':stat(actual[:,0]),'first_moment_x_Nm':stat(moment[:,0]),'force_y_N':stat(actual[:,1]),'first_moment_y_Nm':stat(moment[:,1]),
-        'ring_force_error_N':ef,'ring_first_moment_error_Nm':em,'status':'FULL_HEIGHT_CANDIDATE' if covered>=157.99 else 'PARTIAL_HEIGHT_NO_EXTRAPOLATION',
+        'ring_force_error_N':ef,'ring_first_moment_error_Nm':em,'geometry_gaps':gaps,'status':'FULL_HEIGHT_CANDIDATE' if covered>=157.99 else 'PARTIAL_HEIGHT_NO_EXTRAPOLATION',
         'scope':'stationary centerline wind, circular drag, no relative motion, no rotor/tower interference, no approved FE mapping'}
     print('TOWER_RESULT',kind,json.dumps(result[kind]),flush=True)
 with (out/'segment_statistics.csv').open('w',newline='') as f:
