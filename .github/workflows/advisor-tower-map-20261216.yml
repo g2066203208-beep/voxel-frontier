@@ -1,0 +1,48 @@
+name: Prepare full-height tower wind candidate nodal loads
+on:
+  push:
+    branches: [research/advisor-highwind-prep-20261215]
+    paths:
+      - '.github/workflows/advisor-tower-map-20261216.yml'
+      - 'research/wind-tower/experiments/ADVISOR_TOWER_MAP_20261216/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  drag:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            research/wind-tower/experiments/ADVISOR_TOWER_MAP_20261216/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==1.26.4
+      - name: Restore verified input and original two BTS files
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          while read -r name id; do
+            mkdir -p "$name"
+            curl -fLsS --retry 3 -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" -o "$name.zip"
+            unzip -tq "$name.zip"
+            unzip -q "$name.zip" -d "$name"
+          done <<'EOF'
+          baseline 16948217892
+          NTM 16880676252
+          1ETM 16883310285
+          EOF
+      - name: Compute native geometry and tower drag candidates
+        run: python research/wind-tower/experiments/ADVISOR_TOWER_MAP_20261216/tower_map.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: full-height-tower-wind-candidate
+          path: tower-map/
+          retention-days: 90
+          if-no-files-found: warn
