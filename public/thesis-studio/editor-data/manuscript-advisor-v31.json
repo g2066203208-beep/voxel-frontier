@@ -753,7 +753,7 @@
           "id": "toc-adv31-ch5-3",
           "kind": "text",
           "style": "Normal",
-          "text": "　5.3 局部应力与损伤评价方法",
+          "text": "　5.3 静动力总应力与控制部位分析",
           "has_media": false,
           "has_math": false
         },
@@ -761,7 +761,7 @@
           "id": "toc-adv31-ch5-31",
           "kind": "text",
           "style": "Normal",
-          "text": "　　5.3.1 初始应力与动力应力组合",
+          "text": "　　5.3.1 应力张量重建与单独风荷载结果",
           "has_media": false,
           "has_math": false
         },
@@ -769,7 +769,7 @@
           "id": "toc-adv31-ch5-32",
           "kind": "text",
           "style": "Normal",
-          "text": "　　5.3.2 材料状态及局部承载评价",
+          "text": "　　5.3.2 材料状态与控制位置比较",
           "has_media": false,
           "has_math": false
         },
@@ -8938,7 +8938,7 @@
           "id": "adv31-ch5-3",
           "kind": "h2",
           "style": "论文一级标题",
-          "text": "5.3 局部应力与损伤评价方法",
+          "text": "5.3 静动力总应力与控制部位分析",
           "has_media": false,
           "has_math": false
         },
@@ -8946,7 +8946,7 @@
           "id": "adv31-ch5-31",
           "kind": "h3",
           "style": "论文二级标题",
-          "text": "5.3.1 初始应力与动力应力组合",
+          "text": "5.3.1 应力张量重建与单独风荷载结果",
           "has_media": false,
           "has_math": false
         },
@@ -8954,7 +8954,7 @@
           "id": "adv31-ch5-31a",
           "kind": "text",
           "style": "Normal",
-          "text": "在同一线性化平衡状态、同一积分点和同一坐标系下，静动力总应力张量可表示为",
+          "text": "线性扰动步输出平衡态附近的应力增量。对同一实例、单元、积分点和坐标基底，采用初始平衡应力与动力扰动张量重建总应力：",
           "has_media": false,
           "has_math": false
         },
@@ -8990,9 +8990,79 @@
           "id": "acad31-mises-p",
           "kind": "text",
           "style": "Normal",
-          "text": "其中I为二阶单位张量，冒号表示双点积。Mises等效应力为应力偏张量的范数，不能直接将静力与动力Mises标量相加。对于涉及塑性、损伤或接触状态变化的分析，应依据全过程应力及内部状态变量评价材料性能。",
+          "text": "其中I为二阶单位张量，冒号表示双点积。先对六个应力分量进行张量叠加，再计算等效应力；不同空间位置的Mises极值不作标量相加。",
           "has_media": false,
           "has_math": false
+        },
+        {
+          "id": "total17-existing-result",
+          "kind": "text",
+          "style": "Normal",
+          "text": "既有单独风荷载后处理以Gravity末帧为静态基态，对DYN_NTM_PILOT的600 s扰动历程逐帧重建，共601个场帧。静态应力包络最大值为315.000 MPa，重建总应力包络最大值为342.205 MPa；两包络最大值之差为27.205 MPa、相对增加8.64%。该增幅描述区域包络变化，不作为同一积分点的应力增量。法兰原生输入中的弹性模量为206 GPa，初始屈服参数为315 MPa；与钢塔段345 MPa参数分别使用。",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "total17-cap",
+          "kind": "caption",
+          "style": "表题",
+          "text": "表5-2　过渡法兰材料参数与既有单独风总应力结果",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "total17-table",
+          "kind": "table",
+          "rows": [
+            [
+              "项目",
+              "数值",
+              "数据来源或定义"
+            ],
+            [
+              "法兰厚度 / mm",
+              "100",
+              "原始实体节点几何"
+            ],
+            [
+              "弹性模量 / GPa",
+              "206",
+              "法兰材料Elastic输入"
+            ],
+            [
+              "初始屈服参数 / MPa",
+              "315",
+              "法兰材料Plastic首点"
+            ],
+            [
+              "静态基态Mises包络峰值 / MPa",
+              "315.000",
+              "既有单风后处理记录"
+            ],
+            [
+              "静动力总应力Mises包络峰值 / MPa",
+              "342.205",
+              "600 s张量重建结果记录"
+            ],
+            [
+              "总应力峰值/初始屈服参数",
+              "1.0864",
+              "局部需求筛选参照"
+            ]
+          ],
+          "evidence_scope": {
+            "analysis": "source INP parsing and archived report comparison",
+            "source_original_inp_sha256": "5eb50f015b4137af578eeeba3680646f022c5b3bd613c65710d017cf5cd4744f",
+            "source_baseline_inp_sha256": "c51650b7ba732546e45d0152399954793ea7962b6b29a08b9edcde844eb1eef5"
+          }
+        },
+        {
+          "id": "total17-material-meaning",
+          "kind": "text",
+          "style": "Normal",
+          "text": "由总应力峰值与材料初始屈服参数的参照比可见，局部需求已达到需要考察塑性重分布的量级。该线性化重建结果用于确定局部材料状态检查范围；后续强度评价采用同一材料点的总应力与塑性状态，不将动态扰动应力或疲劳示例材料强度代入。",
+          "has_math": false,
+          "has_media": false
         },
         {
           "id": "s2-stress-bound-intro",
@@ -9016,7 +9086,7 @@
           "id": "s2-stress-bound-result",
           "kind": "text",
           "style": "Normal",
-          "text": "对第5.2.3节57 s的已报告法兰极值，理论区间为130.06～144.00 MPa，实际组合作用场极值143.10 MPa位于该区间内，距理论上界0.90 MPa。此为基于场包络的条件一致性诊断，不证明相同积分点张量满足叠加，亦不构成静动力总应力屈服、损伤或承载力判定。",
+          "text": "第5.2.3节同步相位的法兰场极值给出130.06～144.00 MPa的一致性区间，组合作用143.10 MPa落在该区间内。这一场包络比较与表5-2的静动力总应力重建分别报告。",
           "has_math": false,
           "has_media": false
         },
@@ -9024,7 +9094,7 @@
           "id": "adv31-ch5-32",
           "kind": "h3",
           "style": "论文二级标题",
-          "text": "5.3.2 材料状态及局部承载评价",
+          "text": "5.3.2 材料状态与控制位置比较",
           "has_media": false,
           "has_math": false
         },
@@ -9032,9 +9102,92 @@
           "id": "adv31-ch5-32a",
           "kind": "text",
           "style": "Normal",
-          "text": "钢材状态应依据对应本构、同点总应力及必要的塑性应变评价；混凝土应结合主应力、拉压损伤及应变，预应力筋应采用总轴向应力并核查锚固传力。现有模态动力场不提供经验证的非线性损伤演化，不能据此判定法兰屈服、混凝土破坏或连接失效。当前过渡法兰的理想绑定连接约束了界面相对运动，其应力结果不构成界面分离、滑移或真实螺栓失效的模拟证据。",
+          "text": "依据原始实体单元连接关系定位各评价指标的控制区域。表5-3采用单元质心坐标表示空间位置，积分点或节点标识仍按原始结果保留。原生输入与正式基准输入的法兰节点、单元、装配位置及材料参数一致，故相同单元标签可用于本组几何定位。",
           "has_media": false,
           "has_math": false
+        },
+        {
+          "id": "total17-positions-cap",
+          "kind": "caption",
+          "style": "表题",
+          "text": "表5-3　不同评价指标对应的法兰控制单元位置",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "total17-positions",
+          "kind": "table",
+          "rows": [
+            [
+              "评价指标",
+              "单元及结果位置",
+              "质心X / m",
+              "质心Y / m",
+              "质心Z / m",
+              "质心半径 / m"
+            ],
+            [
+              "风与组合作用扰动峰值",
+              "6756 / 积分点6",
+              "-0.4165",
+              "112.0833",
+              "2.4225",
+              "2.4581"
+            ],
+            [
+              "单独地震扰动峰值",
+              "6734 / 积分点5",
+              "1.1736",
+              "112.0833",
+              "2.1610",
+              "2.4591"
+            ],
+            [
+              "地震27 s相位场峰值",
+              "6738 / 积分点6",
+              "0.8506",
+              "112.0833",
+              "2.3062",
+              "2.4581"
+            ],
+            [
+              "既有疲劳后处理热点",
+              "6649 / 节点10105",
+              "0.4243",
+              "112.0833",
+              "-2.3472",
+              "2.3852"
+            ]
+          ],
+          "evidence_scope": {
+            "analysis": "source INP parsing and archived report comparison",
+            "source_original_inp_sha256": "5eb50f015b4137af578eeeba3680646f022c5b3bd613c65710d017cf5cd4744f",
+            "source_baseline_inp_sha256": "c51650b7ba732546e45d0152399954793ea7962b6b29a08b9edcde844eb1eef5"
+          }
+        },
+        {
+          "id": "total17-spatial-result",
+          "kind": "text",
+          "style": "Normal",
+          "text": "风与组合作用的动态峰值均位于6756号单元，其质心半径为2.4581 m；地震控制单元6734、6738的质心半径约2.4591 m和2.4581 m。三者均处于法兰上部外缘单元层，高程范围112.0667～112.1000 m，工况变化主要改变控制扇区。由此可将上部外缘带作为局部受力分析的优先区域，并沿相邻单元比较应力分布，而非仅保留单个极值。",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "total17-hotspot-distinction",
+          "kind": "text",
+          "style": "Normal",
+          "text": "既有疲劳后处理标记的热点为6649号单元、10105号节点，位置在法兰上表面；它与6756号动态峰值单元不同。疲劳热点受循环幅值、平均应力及示例S–N曲线共同影响，总应力峰值则取决于静态基态与扰动张量的组合。因此分别使用“动态应力控制点”“总应力控制点”和“疲劳热点”，不以其中一种位置替代其他指标的控制位置。",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "total17-mechanism",
+          "kind": "text",
+          "style": "Normal",
+          "text": "就当前真实结果而言，已确定的是法兰上部外缘的高需求区域及其随荷载类型变化的环向位置。具体受力机理按该区域的径向、环向及竖向应力分量、上下表面差异和塑性状态比较；钢材采用总应力与塑性应变，邻接混凝土采用主应力及拉压状态，预应力筋采用总轴向应力。相同工况下的材料状态结果用于选择局部改进对象。",
+          "has_math": false,
+          "has_media": false
         },
         {
           "id": "adv31-ch5-4",
@@ -9064,7 +9217,7 @@
           "id": "adv31-ch5-5a",
           "kind": "text",
           "style": "Normal",
-          "text": "三类荷载下，过渡法兰与钢塔段的动态应力包络具有相近量级。过渡法兰组合作用峰值为143.10 MPa，较单独风荷载的全时程峰值增加3.16%，较相同风历时的峰值增加4.43%。风荷载与组合作用的控制点均为单元6756的第6积分点，但对应时刻由343 s变为57 s；单独地震作用的控制点发生变化。全环及局部图共同表明，局部评价应同时保留控制位置与荷载相位信息。后续总应力和材料状态评价采用5.3节的统一张量定义。",
+          "text": "三类荷载下，法兰动态应力的控制单元均位于上部外缘带，风与组合作用对应相同的6756号单元，但峰值时刻分别为343 s和57 s。既有单独风总应力重建记录由静态包络315.000 MPa增至342.205 MPa，表明静态基态对局部受力评价不可忽略。疲劳热点6649号单元与动态峰值单元不同，材料状态与潜在破坏位置应按相应物理指标分别确定。",
           "has_media": false,
           "has_math": false
         }
@@ -10008,6 +10161,37 @@
         "adv31-ch5-5a"
       ],
       "solver_invoked": false
+    },
+    "flange_total_stress_20261217": {
+      "source_main": "0242ba28083718081e384a125bc62e092bd22408",
+      "parent_manuscript_sha256": "ba04ee736b321fceb76d343a6dfd4351f48747d87bcaf3699a99023bbb0c38d3",
+      "source_original_inp_sha256": "5eb50f015b4137af578eeeba3680646f022c5b3bd613c65710d017cf5cd4744f",
+      "source_baseline_inp_sha256": "c51650b7ba732546e45d0152399954793ea7962b6b29a08b9edcde844eb1eef5",
+      "geometry_material_signature": "2bc1ff49810e10b8ca8c0aeb2a59cfb0ef0ae182e754d1c6180e5d76c3ca4fc0",
+      "source_report_sha256": "e6d0800c50e15abf7958d0910358490d3b4f9f26ed00e1ff402a332df3b2ba06",
+      "added_block_ids": [
+        "total17-existing-result",
+        "total17-cap",
+        "total17-table",
+        "total17-material-meaning",
+        "total17-positions-cap",
+        "total17-positions",
+        "total17-spatial-result",
+        "total17-hotspot-distinction",
+        "total17-mechanism"
+      ],
+      "changed_existing_block_ids": [
+        "adv31-ch5-3",
+        "adv31-ch5-31",
+        "adv31-ch5-31a",
+        "acad31-mises-p",
+        "s2-stress-bound-result",
+        "adv31-ch5-32",
+        "adv31-ch5-32a",
+        "adv31-ch5-5a"
+      ],
+      "solver_invoked": false,
+      "raw_stress_history_recomputed": false
     }
   },
   "publication_state": {

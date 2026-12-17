@@ -1,0 +1,157 @@
+{
+  "status": "EXISTING_RESULT_ANALYSIS_COMPLETE",
+  "source_original_zip_sha256": "791ee44d20889fc54553cf58478ea9b507d3020032165b9a452cd16f1bd745ac",
+  "source_original_inp_member": "R57_NTM_PILOT.inp",
+  "source_original_inp_sha256": "5eb50f015b4137af578eeeba3680646f022c5b3bd613c65710d017cf5cd4744f",
+  "source_paired_input_sha256": "c51650b7ba732546e45d0152399954793ea7962b6b29a08b9edcde844eb1eef5",
+  "matching_original_and_paired_flange": true,
+  "geometry_material_signature": "2bc1ff49810e10b8ca8c0aeb2a59cfb0ef0ae182e754d1c6180e5d76c3ca4fc0",
+  "material": {
+    "name": "Q355_FLANGE_PLATE_T100",
+    "E_Pa": 206000000000.0,
+    "nu": 0.3,
+    "density_kg_m3": 7850.0,
+    "plastic_table_Pa": [
+      [
+        315000000.0,
+        0.0
+      ]
+    ]
+  },
+  "historical_result": {
+    "base_state_reported_max_mises_MPa": 315.0,
+    "reported_reconstructed_total_max_mises_MPa": 342.205,
+    "duration_s": 600,
+    "reported_frames": 601,
+    "frame_spacing_s": 1.0,
+    "fatigue_hotspot_element": 6649,
+    "fatigue_hotspot_node": 10105,
+    "reported_total_peak_location": null,
+    "source_report_sha256": "e6d0800c50e15abf7958d0910358490d3b4f9f26ed00e1ff402a332df3b2ba06",
+    "old_chapter_sha256": "088359b2fda59fad7b4cfd7d37de52a34553806e47daafa4d92f739b3df90edf"
+  },
+  "derived_comparison": {
+    "envelope_max_ratio": 1.0863650793650794,
+    "envelope_max_difference_MPa": 27.204999999999984,
+    "envelope_max_increase_percent": 8.636507936507943,
+    "flange_initial_yield_MPa": 315.0,
+    "total_peak_to_baseline_initial_yield_reference": 1.0863650793650794
+  },
+  "control_elements": [
+    {
+      "element": 6756,
+      "role": "风与组合作用扰动峰值",
+      "result_location": "积分点6",
+      "centroid_m": [
+        -0.41645880774999994,
+        112.08333333555001,
+        2.4225287425
+      ],
+      "radius_m": 2.458064980180789,
+      "azimuth_X_to_Z_deg": 99.75441619727388,
+      "y_span_m": [
+        112.0666666701,
+        112.100000001
+      ],
+      "node_labels": [
+        7404,
+        7405,
+        7621,
+        7620,
+        9996,
+        9997,
+        10213,
+        10212
+      ]
+    },
+    {
+      "element": 6734,
+      "role": "单独地震扰动峰值",
+      "result_location": "积分点5",
+      "centroid_m": [
+        1.1735902125,
+        112.08333333555001,
+        2.1610221875
+      ],
+      "radius_m": 2.4591321399516293,
+      "azimuth_X_to_Z_deg": 61.49486266634498,
+      "y_span_m": [
+        112.0666666701,
+        112.100000001
+      ],
+      "node_labels": [
+        7382,
+        7383,
+        7599,
+        7598,
+        9974,
+        9975,
+        10191,
+        10190
+      ]
+    },
+    {
+      "element": 6738,
+      "role": "地震27 s相位场峰值",
+      "result_location": "积分点6",
+      "centroid_m": [
+        0.8506004659999999,
+        112.08333333555001,
+        2.306200805
+      ],
+      "radius_m": 2.4580649514897006,
+      "azimuth_X_to_Z_deg": 69.75441590362306,
+      "y_span_m": [
+        112.0666666701,
+        112.100000001
+      ],
+      "node_labels": [
+        7386,
+        7387,
+        7603,
+        7602,
+        9978,
+        9979,
+        10195,
+        10194
+      ]
+    },
+    {
+      "element": 6649,
+      "role": "既有疲劳后处理热点",
+      "result_location": "节点10105",
+      "centroid_m": [
+        0.4242569355,
+        112.08333333555001,
+        -2.3472154725
+      ],
+      "radius_m": 2.3852493416125804,
+      "azimuth_X_to_Z_deg": 280.2455380651145,
+      "y_span_m": [
+        112.0666666701,
+        112.100000001
+      ],
+      "node_labels": [
+        7297,
+        7298,
+        7514,
+        7513,
+        9889,
+        9890,
+        10106,
+        10105
+      ]
+    }
+  ],
+  "fatigue_hotspot_node_coordinate_m": [
+    0.422895014,
+    112.100000001,
+    -2.39835691
+  ],
+  "manuscript_sha256": "149eba6e1f669284a4b81a03c8054e8c9918a559f6a16b99e7ef6e969135f79b",
+  "new_tables": [
+    "5-2",
+    "5-3"
+  ],
+  "scope": "Existing input geometry/material extraction and archived single-wind stress result interpretation. No new ODB read, solve, engineering yield certification or implied total-stress hotspot."
+}
