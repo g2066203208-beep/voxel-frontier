@@ -1,0 +1,11 @@
+{
+  "R4": "2a18029a328ae9201c1a8daa3868558fb2d1bcdecb4a76e25e316198bee1064a",
+  "candidate": "43456910b5f424a487da1500b3ddc782a3f3a0dd3c816f54194959f83028833c",
+  "actual": "59d54ae1db07b09855e4867487239f23bbb9c5400e06cc3b832ab3855e2da316",
+  "changed": [
+    "FLANGE_SOLID",
+    "PT_36X15P2",
+    "Q355 flange material"
+  ],
+  "unchanged": "R4 equations, constraints, PT 1280 MPa, elastic concrete, model and step settings, entire EQ04 history. Line endings normalized LF."
+}

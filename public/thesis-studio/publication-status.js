@@ -19,7 +19,7 @@
       title.textContent="在线证据修订稿 · 尚非送审定稿";
       const details=document.createElement("details");
       const summary=document.createElement("summary");summary.textContent="版本与结果范围";
-      const text=document.createElement("p");text.textContent="本页正文为当前在线工作稿。原Word、PDF和分卷下载保留为历史版本，不包含本轮全部修正；尚未完成对应新版Word/PDF的逐页验收。隔离RNA、候选载荷与整塔动力响应采用不同验收范围，局部损伤和结构改进复算仍未完成。";
+      const text=document.createElement("p");text.textContent="本页正文为当前在线工作稿。原Word、PDF和分卷下载保留为历史版本，不包含本轮全部修正；尚未完成对应新版Word/PDF的逐页验收。第五章已纳入三种构造的纯震与附加静力对照；正式非线性及代表组合工况验证另按研究进度完善。";
       text.style.margin=".4rem 0";
       const link=document.createElement("a");link.href=data.issue;link.textContent="GitHub原始证据与整改记录";link.target="_blank";link.rel="noopener noreferrer";
       details.append(summary,text,link);box.append(title,details);
