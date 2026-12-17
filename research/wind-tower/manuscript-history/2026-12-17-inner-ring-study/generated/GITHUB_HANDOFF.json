@@ -1,0 +1,12 @@
+{
+  "scope": "Exact prepared INP bytes reproduced from existing source; no Abaqus invocation",
+  "original_chat_handoff_zip_sha256": "c77811db83862d0c4045634860e92918a66ebf907a936bac9ac3cd40a1b5f554",
+  "inputs": {
+    "IR120_paired_EQ04_PREPARED_NOT_RUN.inp": "d588624d342e0a0ee02edbba8bf7dc7fd1025a12ecac34f407d605bfe0108766",
+    "IR140_paired_EQ04_PREPARED_NOT_RUN.inp": "43456910b5f424a487da1500b3ddc782a3f3a0dd3c816f54194959f83028833c"
+  },
+  "github_input_zip_sha256": "f908f3262e36596b65d371c7eb3c39c711b7f03dc109d5171b44ce694a0801eb",
+  "github_input_zip_bytes": 3151758,
+  "solver_invoked": false,
+  "native_data_check_performed": false
+}

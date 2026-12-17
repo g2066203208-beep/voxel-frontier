@@ -1,0 +1,68 @@
+name: Integrate actual native inner-ring comparison
+on:
+  push:
+    branches: [research/chapter54-integration-20261217]
+    paths: ['.github/workflows/chapter54-integration-20261217.yml','scripts/integrate-inner-ring-20261217.py']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  integrate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts
+            public/thesis-studio
+            research/wind-tower/manuscript-history/2026-12-17-inner-ring-study
+            research/wind-tower/manuscript-history/2026-12-17-flange-return
+            research/wind-tower/manuscript-history/2026-12-17-flange-total-stress
+            research/wind-tower/manuscript-history/2026-12-17-flange-sections
+            research/wind-tower/experiments/FLANGE_INNER_RING_20261217
+            research/wind-tower/experiments/ISSUE52_RIGID_REFERENCE_20261216
+            research/wind-tower/reviews/repair-20261217
+            research/wind-tower/governance
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Recompute actual tensor and section results and integrate thesis
+        run: |
+          set -euo pipefail
+          pip install numpy==1.26.4
+          python scripts/integrate-inner-ring-20261217.py
+          node scripts/check-issue52-evidence-repair.cjs
+          node scripts/verify-studio-display.cjs
+          node --check public/thesis-studio/publication-status.js
+      - name: Preserve verified manuscript and derived outputs
+        run: |
+          set -euo pipefail
+          git config user.name 'CAE thesis research'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f --sparse public/thesis-studio/editor-data/manuscript-advisor-v31.json public/thesis-studio/thesis-figures/inner-ring-20261217 public/thesis-studio/review-status.json public/thesis-studio/publication-status.js research/wind-tower/manuscript-history/2026-12-17-inner-ring-integration research/wind-tower/governance/ADVISOR_18_REQUIREMENTS_20261215.md scripts/check-issue52-evidence-repair.cjs
+          git commit -m 'thesis: integrate native inner-ring comparison and independently derived section actions'
+          git push origin HEAD:research/chapter54-integration-20261217
+          git rev-parse HEAD > integrated-commit.txt
+      - name: Verify current manuscript actual browser rendering
+        run: |
+          set -euo pipefail
+          npm install --prefix /tmp/ir-qa --no-save --ignore-scripts playwright@1.55.0
+          /tmp/ir-qa/node_modules/.bin/playwright install --with-deps chromium > /tmp/browser-install.log 2>&1 || { tail -60 /tmp/browser-install.log; exit 1; }
+          mkdir -p artifacts/ui
+          python -m http.server 8765 --bind 127.0.0.1 > artifacts/ui/server.log 2>&1 &
+          server=$!
+          trap 'kill "$server"' EXIT
+          sleep 1
+          NODE_PATH=/tmp/ir-qa/node_modules STUDIO_BASE_URL=http://127.0.0.1:8765/public/thesis-studio/ node scripts/check-current-reader-browser.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: inner-ring-integration-evidence
+          path: |
+            research/wind-tower/manuscript-history/2026-12-17-inner-ring-integration
+            public/thesis-studio/thesis-figures/inner-ring-20261217
+            integrated-commit.txt
+            artifacts/
+          retention-days: 90
+          if-no-files-found: warn

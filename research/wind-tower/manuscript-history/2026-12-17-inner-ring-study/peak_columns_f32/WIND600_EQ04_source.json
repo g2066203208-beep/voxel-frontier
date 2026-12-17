@@ -1,0 +1,14 @@
+{
+  "source_path": "C:\\MC\\R57_FORMAL_STAGED_PT_V2\\R57\\runs\\R57_WIND_600S_CURRENT_PILOT\\R4_WIND600_EQ04\\R4_WIND600_EQ04.odb",
+  "source_bytes": 3255473676,
+  "source_mtime_ns": 1796668415929186300,
+  "source_sha256_from_prior_receipt": "b516311c8929e65923f18535242f56ec16453eeff43e0d4c314fa7d6745046bf",
+  "sha256_recomputed_this_read": false,
+  "case": "WIND600_EQ04",
+  "frames_read_for_S": 2,
+  "elements_per_frame": 3,
+  "S_values_read": 48,
+  "read_only": true,
+  "solver_invoked": false,
+  "coordinate_validation": "ODB coordinates compared exactly after IEEE-754 float32 rounding of planned coordinates; verified all 24 node coordinates"
+}
