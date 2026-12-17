@@ -1,0 +1,93 @@
+name: Analyze returned native flange data and publish chapter results
+on:
+  push:
+    branches: [research/flange-return-analysis-20261217]
+    paths:
+      - '.github/workflows/flange-return-analysis-20261217.yml'
+      - 'research/wind-tower/experiments/FLANGE_RETURN_ANALYSIS_20261217/**'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: flange-return-analysis-20261217
+  cancel-in-progress: false
+jobs:
+  analyze:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/flange-return-analysis-20261217
+          sparse-checkout: |
+            scripts
+            public/thesis-studio
+            research/wind-tower/experiments/FLANGE_RETURN_ANALYSIS_20261217
+            research/wind-tower/experiments/ISSUE52_RIGID_REFERENCE_20261216
+            research/wind-tower/manuscript-history/2026-12-17-flange-total-stress
+            research/wind-tower/manuscript-history/2026-12-17-flange-sections
+            research/wind-tower/manuscript-history/2026-12-17-flange-return
+            research/wind-tower/reviews/repair-20261217
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Read returned original archive and recalculate CSV results
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh api -H 'Accept: application/octet-stream' repos/g2066203208-beep/voxel-frontier/releases/assets/894346728 > native-return.zip
+          pip install numpy==1.26.4 pandas==2.2.3 matplotlib==3.8.4
+          python research/wind-tower/experiments/FLANGE_RETURN_ANALYSIS_20261217/analyze.py
+          if ! grep -q '"flange_return_20261217"' public/thesis-studio/editor-data/manuscript-advisor-v31.json; then python research/wind-tower/experiments/FLANGE_RETURN_ANALYSIS_20261217/publish.py; fi
+          node scripts/check-issue52-evidence-repair.cjs
+          node scripts/verify-studio-display.cjs
+      - name: Save actual results and manuscript on analysis branch
+        run: |
+          set -euo pipefail
+          git config user.name 'CAE native-result analysis'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f --sparse research/wind-tower/manuscript-history/2026-12-17-flange-return public/thesis-studio/thesis-figures/flange-return-20261217 public/thesis-studio/editor-data/manuscript-advisor-v31.json scripts/check-issue52-evidence-repair.cjs
+          if ! git diff --cached --quiet; then
+            git commit -m 'thesis: record actual flange total-stress locations, thickness components and native plastic strain'
+            for attempt in 1 2 3; do
+              git fetch --depth=30 origin research/flange-return-analysis-20261217
+              git rebase FETCH_HEAD
+              if git push origin HEAD:research/flange-return-analysis-20261217; then break; fi
+              test "$attempt" != 3
+            done
+          fi
+          git rev-parse HEAD > tested-return-commit.txt
+      - name: Install isolated browser
+        run: |
+          npm install --prefix /tmp/flange-return --no-save --ignore-scripts playwright@1.55.0
+          /tmp/flange-return/node_modules/.bin/playwright install --with-deps chromium > /tmp/browser-install.log 2>&1 || { tail -60 /tmp/browser-install.log; exit 1; }
+      - name: Verify current reader, actual figures, formulas and new material results
+        env:
+          NODE_PATH: /tmp/flange-return/node_modules
+          STUDIO_BASE_URL: http://127.0.0.1:8765/public/thesis-studio/
+        run: |
+          set -euo pipefail
+          mkdir -p artifacts/ui
+          python -m http.server 8765 --bind 127.0.0.1 > artifacts/ui/server.log 2>&1 &
+          server=$!
+          trap 'kill "$server"' EXIT
+          node scripts/check-current-reader-browser.cjs 2>&1 | tee artifacts/ui/current-reader.log
+          node <<'JS'
+          const {chromium}=require('playwright'),fs=require('fs'),assert=require('assert/strict');
+          (async()=>{const b=await chromium.launch({headless:true,args:['--no-sandbox']});const p=await b.newPage({viewport:{width:1440,height:1000},reducedMotion:'reduce'});await p.goto(process.env.STUDIO_BASE_URL,{waitUntil:'domcontentloaded'});await p.locator('button[data-view="thesis"]').click();await p.locator('#thesis-reader .current-thesis-content[data-render-state="complete"]').waitFor({timeout:60000});await p.addStyleTag({content:'*{scroll-behavior:auto!important;transition:none!important;animation:none!important}'});for(const id of ['ret17-case-table','ret17-profile-fig','ret17-plastic-table','ret17-plastic-fig']){const e=p.locator('#thesis-reader [data-block-id="'+id+'"]');await e.scrollIntoViewIfNeeded();await e.locator('img').evaluateAll(async imgs=>{for(const img of imgs){img.loading='eager';await img.decode();}});await p.waitForTimeout(400);await e.screenshot({path:'artifacts/ui/'+id+'.png'});assert.ok((await e.innerText()).length>0||await e.locator('img').count());}await b.close();console.log('RETURNED_RESULTS_VISIBLE_PASS');})().catch(e=>{console.error(e);process.exit(1)});
+          JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: actual-returned-flange-analysis
+          path: |
+            research/wind-tower/manuscript-history/2026-12-17-flange-return/
+            public/thesis-studio/thesis-figures/flange-return-20261217/
+            artifacts/ui/
+            tested-return-commit.txt
+          retention-days: 90
+          if-no-files-found: error
