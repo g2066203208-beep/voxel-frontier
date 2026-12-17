@@ -1,0 +1,126 @@
+name: Prepare and verify native flange section analysis
+on:
+  push:
+    branches: [research/ch5-section-paths-20261217]
+    paths:
+      - '.github/workflows/flange-section-method-20261217.yml'
+      - 'research/wind-tower/experiments/FLANGE_SECTION_PATHS_20261217/*.py'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: flange-section-method-20261217
+  cancel-in-progress: false
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/ch5-section-paths-20261217
+          sparse-checkout: |
+            public/thesis-studio
+            scripts
+            research/wind-tower/experiments/FLANGE_SECTION_PATHS_20261217
+            research/wind-tower/experiments/ISSUE52_RIGID_REFERENCE_20261216
+            research/wind-tower/reviews/repair-20261217
+            research/wind-tower/manuscript-history/2026-12-17-flange-total-stress
+            research/wind-tower/manuscript-history/2026-12-17-flange-sections
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Recover exact archived native input, calculate only geometry
+        run: |
+          set -euo pipefail
+          pip install numpy==1.26.4
+          python - <<'PY'
+          from pathlib import Path
+          import zipfile,hashlib
+          src=Path('public/thesis-studio/inp-archive/R57_NATIVE/R57_native_model.zip')
+          assert hashlib.sha256(src.read_bytes()).hexdigest()=='791ee44d20889fc54553cf58478ea9b507d3020032165b9a452cd16f1bd745ac'
+          with zipfile.ZipFile(src) as z:
+              assert z.testzip() is None
+              names=[x for x in z.namelist() if x.endswith('R57_NTM_PILOT.inp')]
+              assert len(names)==1,names
+              raw=z.read(names[0])
+          assert hashlib.sha256(raw).hexdigest()=='5eb50f015b4137af578eeeba3680646f022c5b3bd613c65710d017cf5cd4744f'
+          Path('/tmp/native-flange-source.inp').write_bytes(raw)
+          p=Path('research/wind-tower/experiments/FLANGE_SECTION_PATHS_20261217/flange_section_postprocess.py')
+          s=p.read_text()
+          if "encoding='utf8-sig'" in s:
+              assert s.count("encoding='utf8-sig'")==1
+              p.write_text(s.replace("encoding='utf8-sig'","encoding='utf-8-sig'"))
+          PY
+          python research/wind-tower/experiments/FLANGE_SECTION_PATHS_20261217/flange_section_geometry.py --inp /tmp/native-flange-source.inp --out research/wind-tower/manuscript-history/2026-12-17-flange-sections
+      - name: Test tensor arithmetic and native-CSV interface with explicitly synthetic fixtures
+        env:
+          SECTION_PLAN: ${{ github.workspace }}/research/wind-tower/manuscript-history/2026-12-17-flange-sections/section_plan.json
+        run: |
+          set -euo pipefail
+          python research/wind-tower/experiments/FLANGE_SECTION_PATHS_20261217/test_flange_sections.py 2>&1 | tee section-math-tests.log
+          python research/wind-tower/experiments/FLANGE_SECTION_PATHS_20261217/publish_section_method.py
+          node scripts/check-issue52-evidence-repair.cjs
+          node scripts/verify-studio-display.cjs
+      - name: Save actual source-based calculations and revised manuscript
+        run: |
+          set -euo pipefail
+          git config user.name 'CAE thesis research'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f --sparse research/wind-tower/manuscript-history/2026-12-17-flange-sections research/wind-tower/experiments/FLANGE_SECTION_PATHS_20261217/flange_section_postprocess.py public/thesis-studio/editor-data/manuscript-advisor-v31.json scripts/check-issue52-evidence-repair.cjs
+          git commit -m 'thesis: preserve actual flange material-point coordinates, thickness paths and component method'
+          for attempt in 1 2 3; do
+            git fetch --depth=30 origin research/ch5-section-paths-20261217
+            git rebase FETCH_HEAD
+            if git push origin HEAD:research/ch5-section-paths-20261217; then break; fi
+            test "$attempt" != 3
+          done
+          git rev-parse HEAD > tested-section-commit.txt
+      - name: Install isolated browser
+        run: |
+          npm install --prefix /tmp/flange-sections --no-save --ignore-scripts playwright@1.55.0
+          /tmp/flange-sections/node_modules/.bin/playwright install --with-deps chromium >/tmp/section-browser.log 2>&1 || { tail -60 /tmp/section-browser.log; exit 1; }
+      - name: Verify all current formulae, figures, source identity and actual new table
+        env:
+          NODE_PATH: /tmp/flange-sections/node_modules
+          STUDIO_BASE_URL: http://127.0.0.1:8765/public/thesis-studio/
+        run: |
+          set -euo pipefail
+          mkdir -p artifacts/ui
+          python -m http.server 8765 --bind 127.0.0.1 >artifacts/ui/server.log 2>&1 &
+          server=$!
+          trap 'kill "$server"' EXIT
+          sleep 1
+          node scripts/check-current-reader-browser.cjs 2>&1 | tee artifacts/ui/current-reader.log
+          node <<'JS'
+          const {chromium}=require('playwright'),assert=require('node:assert/strict');
+          (async()=>{
+            const browser=await chromium.launch({headless:true,args:['--no-sandbox','--disable-dev-shm-usage']});
+            const page=await browser.newPage({viewport:{width:1440,height:1000},reducedMotion:'reduce'});
+            await page.goto(process.env.STUDIO_BASE_URL,{waitUntil:'domcontentloaded'});
+            await page.locator('button[data-view="thesis"]').click();
+            await page.locator('#thesis-reader .current-thesis-content[data-render-state="complete"]').waitFor({timeout:40000});
+            await page.addStyleTag({content:'*{scroll-behavior:auto!important}'});
+            const t=page.locator('#current-sec17-table');assert.equal(await t.locator('tbody tr').count(),3);assert.ok((await t.innerText()).includes('2148—4452—6756'));
+            await t.scrollIntoViewIfNeeded();await page.screenshot({path:'artifacts/ui/section17-table.png',fullPage:false});
+            await page.locator('#current-sec17-eq1').scrollIntoViewIfNeeded();
+            assert.equal(await page.locator('#current-sec17-eq1 .katex').count(),1);assert.equal(await page.locator('#current-sec17-eq2 .katex').count(),1);
+            await page.screenshot({path:'artifacts/ui/section17-method.png',fullPage:false});await browser.close();
+            console.log('NATIVE_SECTION_DISPLAY_PASS');
+          })().catch(e=>{console.error(e);process.exit(1)});
+          JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: native-flange-section-geometry-and-method
+          path: |
+            research/wind-tower/manuscript-history/2026-12-17-flange-sections/
+            research/wind-tower/experiments/FLANGE_SECTION_PATHS_20261217/
+            artifacts/ui/
+            section-math-tests.log
+            tested-section-commit.txt
+          retention-days: 90
+          if-no-files-found: error
