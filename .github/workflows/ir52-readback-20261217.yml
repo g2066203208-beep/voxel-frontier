@@ -1,0 +1,31 @@
+name: IR52 verify four native archives
+on:
+  push:
+    branches: [research/ch5-inner-ring-handoff-20261217]
+    paths: ['.github/workflows/ir52-readback-20261217.yml']
+permissions:
+  contents: read
+jobs:
+  readback:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Verify release bytes and all ZIP members
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import hashlib,subprocess,zipfile,pathlib,json
+          for i,name,size,digest in [[895604180, "IR52_CDP_CHECK_20261217.zip", 22122126, "31ac0550826a7c6b9e9f376d23124c29540b996a8fe7f37e9374518e949d91b9"], [895608644, "IR52_R120_20261217.zip", 380745797, "f7af759022278d36ab66c856b89d48f70529ad59fc84e03a5079bb2a697c4036"], [895608671, "IR52_R140_20261217.zip", 380961469, "97b4245c4bf9e27074e715f96585a4f4483691d698e7928cc522fac4e3e202a0"], [895656629, "IR52_STATIC_20261217.zip", 205711928, "07a04d13b797acfdaf0046505a1005c28acbcc6c5ec3dab18658cd5ea744581c"]]:
+              p=pathlib.Path(name)
+              with p.open('wb') as f:subprocess.run(['gh','api','repos/g2066203208-beep/voxel-frontier/releases/assets/'+str(i),'-H','Accept: application/octet-stream'],stdout=f,check=True)
+              assert p.stat().st_size==size and hashlib.sha256(p.read_bytes()).hexdigest()==digest
+              with zipfile.ZipFile(p) as z:
+                  assert z.testzip() is None
+                  members=z.read('SHA256.txt').decode().splitlines()
+                  assert len(members)+1==len(z.namelist())
+                  for line in members:
+                      h,n=line.split('  ',1)
+                      assert hashlib.sha256(z.read(n)).hexdigest()==h,n
+                  print('VERIFIED',name,i,size,digest,len(members))
+          PY
