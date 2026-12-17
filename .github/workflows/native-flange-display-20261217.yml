@@ -1,0 +1,66 @@
+name: Capture native flange figure display
+on:
+  push:
+    branches: [research/repository-reading-20261217]
+    paths: ['.github/workflows/native-flange-display-20261217.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  display:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: public/thesis-studio
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install isolated browser
+        run: |
+          npm install --prefix /tmp/flange-display --no-save --ignore-scripts playwright@1.55.0 pngjs@7.0.0
+          /tmp/flange-display/node_modules/.bin/playwright install --with-deps chromium >/tmp/browser-install.log 2>&1 || { tail -60 /tmp/browser-install.log; exit 1; }
+      - name: Verify real visible figures, no source modification
+        env:
+          NODE_PATH: /tmp/flange-display/node_modules
+        run: |
+          mkdir -p display-evidence
+          python -m http.server 8765 --bind 127.0.0.1 >display-evidence/server.log 2>&1 &
+          server=$!
+          trap 'kill "$server"' EXIT
+          node <<'JS'
+          const {chromium}=require('playwright'),{PNG}=require('pngjs'),fs=require('node:fs'),assert=require('node:assert/strict');
+          (async()=>{
+            const browser=await chromium.launch({headless:true,args:['--no-sandbox','--disable-dev-shm-usage']});
+            const page=await browser.newPage({viewport:{width:1440,height:1000},reducedMotion:'reduce'});
+            await page.goto('http://127.0.0.1:8765/public/thesis-studio/',{waitUntil:'domcontentloaded'});
+            await page.locator('button[data-view="thesis"]').click();
+            await page.locator('#thesis-reader .current-thesis-content[data-render-state="complete"]').waitFor({timeout:60000});
+            await page.addStyleTag({content:'html,body,*{scroll-behavior:auto!important;transition:none!important;animation:none!important}'});
+            const report=[];
+            for(const n of [1,2,3]){
+              const id='reuse17-flange-fig'+n;
+              const block=page.locator('#thesis-reader [data-block-id="'+id+'"]');
+              const img=block.locator('img');await img.evaluate(async e=>{e.loading='eager';await e.decode();e.scrollIntoView({behavior:'instant',block:'center'});});
+              await page.evaluate(()=>document.fonts.ready);
+              await page.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))));
+              await page.waitForTimeout(500);
+              const buffer=await block.screenshot({path:'display-evidence/figure-'+n+'.png',animations:'disabled'});
+              const png=PNG.sync.read(buffer);let colored=0,nonwhite=0;
+              for(let i=0;i<png.data.length;i+=4){const c=[png.data[i],png.data[i+1],png.data[i+2]];if(Math.max(...c)-Math.min(...c)>50)colored++;if(Math.min(...c)<220)nonwhite++;}
+              const info=await img.evaluate(e=>({url:e.src,width:e.naturalWidth,height:e.naturalHeight,complete:e.complete,rect:e.getBoundingClientRect().toJSON(),visibility:getComputedStyle(e).visibility,opacity:getComputedStyle(e).opacity}));
+              report.push({id,...info,colored_pixels:colored,nonwhite_pixels:nonwhite,screenshot_width:png.width,screenshot_height:png.height});
+              console.log('FIGURE_DISPLAY',JSON.stringify(report.at(-1)));
+              assert.ok(colored>1000,'actual rendered contour pixels visible: '+id);assert.ok(info.width>1000&&info.complete);
+            }
+            fs.writeFileSync('display-evidence/receipt.json',JSON.stringify(report,null,2));await browser.close();
+          })().catch(e=>{console.error(e);process.exit(1)});
+          JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: native-flange-visible-pages
+          path: display-evidence/
+          retention-days: 90
+          if-no-files-found: error
