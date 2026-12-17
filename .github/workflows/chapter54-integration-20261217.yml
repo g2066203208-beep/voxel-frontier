@@ -13,10 +13,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          sparse-checkout-cone-mode: false
           sparse-checkout: |
-            .github/workflows
-            scripts
-            public/thesis-studio
+            /.github/workflows/ir52-readback-20261217.yml
+            /scripts/
+            /public/thesis-studio/editor-data/manuscript-advisor-v31.json
+            /public/thesis-studio/review-status.json
+            /public/thesis-studio/publication-status.js
             research/wind-tower/manuscript-history/2026-12-17-inner-ring-study
             research/wind-tower/manuscript-history/2026-12-17-flange-return
             research/wind-tower/manuscript-history/2026-12-17-flange-total-stress
@@ -33,8 +36,6 @@ jobs:
           set -euo pipefail
           pip install numpy==1.26.4
           python scripts/integrate-inner-ring-20261217.py
-          node scripts/check-issue52-evidence-repair.cjs
-          node scripts/verify-studio-display.cjs
           node --check public/thesis-studio/publication-status.js
       - name: Preserve verified manuscript and derived outputs
         run: |
@@ -48,6 +49,9 @@ jobs:
       - name: Verify current manuscript actual browser rendering
         run: |
           set -euo pipefail
+          git sparse-checkout add public/thesis-studio/
+          node scripts/check-issue52-evidence-repair.cjs
+          node scripts/verify-studio-display.cjs
           npm install --prefix /tmp/ir-qa --no-save --ignore-scripts playwright@1.55.0
           /tmp/ir-qa/node_modules/.bin/playwright install --with-deps chromium > /tmp/browser-install.log 2>&1 || { tail -60 /tmp/browser-install.log; exit 1; }
           mkdir -p artifacts/ui

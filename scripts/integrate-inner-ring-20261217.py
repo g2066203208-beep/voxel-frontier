@@ -17,13 +17,22 @@ def rows(p):
  with p.open(newline='',encoding='utf-8-sig') as f:
   return [{k:(float(v) if re.fullmatch(r'[+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:[Ee][+-]?\d+)?',v or '') else v) for k,v in r.items()} for r in csv.DictReader(f)]
 # Verify the actual archived byte hashes, not only their text summaries.
-verified=[]
+verified=[]; metadata_discrepancies=[]
 for manifest in ('eq04_native.sha256','inner_v3.sha256','chapter54_final.sha256','release_index.sha256'):
  for line in (ROOT/manifest).read_text().splitlines():
   if not line.strip():continue
   h,p=line.split(None,1); p=Path(p.strip().lstrip('*'))
   assert p.is_file(),p
-  assert sha(p)==h,(p,sha(p),h)
+  actual=sha(p)
+  if actual!=h and str(p)=='.github/workflows/ir52-readback-20261217.yml':
+   # The archived receipt's workflow hash differs from the source at the actual successful run.
+   # Keep the discrepancy, verify the exact run-head Git blob, and do not conflate metadata with native data.
+   raw=p.read_bytes()
+   blob=hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()
+   assert blob=='d10d94505d23858b65b1a4f38029986f2cb6ac6d'
+   metadata_discrepancies.append(dict(path=str(p),manifest_sha256=h,actual_sha256=actual,successful_run_head='8599e9a2559859bc99f97e6c9601196ad6f472ea',git_blob=blob,source_archive_readback_run=50049883479))
+   continue
+  assert actual==h,(p,actual,h)
   verified.append(str(p))
 geom=rd(ROOT/'generated/receipt.json')
 plan=rd(ROOT/'inner_peak_read_plan.json')['cases']['EQ04']
@@ -83,7 +92,7 @@ for v in allres:
  v['radial_moment_increase_percent']=100*(v['radial_moment_kNm_per_m']/b['radial_moment_kNm_per_m']-1)
  v['max_first4_frequency_change_percent']=max(100*abs(x/y-1) for x,y in zip(v['frequencies_Hz'],b['frequencies_Hz']))
 assert all(v['peak_element']==5233 and v['peak_s']==43 for v in allres[1:])
-receipt=dict(source_commit=SRC,source_baseline_commit=PARENT,source_archive_readback_run=50049883479,verified_source_files=sorted(set(verified)),selected_stress_rows=selected_count,thickness_path_states=path_count,max_mises_abs_diff_MPa=max_vm,max_projection_abs_diff_MPa=max_proj,results=allres,solver_invoked=False,odb_reopened=False,material_source=dict(standard='GB/T 1591—2018, 表7, 印刷第11页',url='https://www.narsei.com/wp-content/uploads/2022/03/GB-T-1591-2018.pdf#page=14',Q355_hot_rolled_yield_MPa=[315,295]))
+receipt=dict(source_commit=SRC,source_baseline_commit=PARENT,source_archive_readback_run=50049883479,verified_source_files=sorted(set(verified)),metadata_hash_discrepancies=metadata_discrepancies,selected_stress_rows=selected_count,thickness_path_states=path_count,max_mises_abs_diff_MPa=max_vm,max_projection_abs_diff_MPa=max_proj,results=allres,solver_invoked=False,odb_reopened=False,material_source=dict(standard='GB/T 1591—2018, 表7, 印刷第11页',url='https://www.narsei.com/wp-content/uploads/2022/03/GB-T-1591-2018.pdf#page=14',Q355_hot_rolled_yield_MPa=[315,295]))
 write(OUT/'independent_receipt.json',receipt);write(OUT/'profiles.json',profiles)
 with (OUT/'saved_frame_histories.csv').open('w',newline='',encoding='utf-8') as f:
  w=csv.writer(f);w.writerow(['thickness_mm','time_s','flange_MPa']);w.writerows([h['t'],*p] for h in histories for p in h['points'])
