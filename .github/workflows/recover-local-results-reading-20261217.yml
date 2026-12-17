@@ -1,0 +1,46 @@
+name: Recover original local-result atlases for reading
+on:
+  push:
+    branches: [research/repository-reading-20261217]
+    paths: ['.github/workflows/recover-local-results-reading-20261217.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  restore:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: b38af23cf57932612d9d57bb12e0a7912984135d
+          sparse-checkout: |
+            public/thesis-studio/fatigue-archive/20261208/
+            public/thesis-studio/stage-reports/20261207/
+      - name: Restore exact archived PDFs without reprocessing numerical results
+        run: |
+          mkdir -p original-atlases
+          python - <<'PY'
+          from pathlib import Path
+          import json,hashlib,shutil
+          src=Path('public/thesis-studio/fatigue-archive/20261208')
+          out=Path('original-atlases');m=json.loads((src/'manifest.json').read_text())
+          pieces=sorted((src/'flange/parts').glob('part-*.bin'));assert len(pieces)==10
+          raw=b''.join(p.read_bytes() for p in pieces)
+          expected='cf0a27940aa21bcaf71f4640689455892fa952a064cfdb6c93437ccd071b2ef4'
+          assert len(raw)==11741420 and hashlib.sha256(raw).hexdigest()==expected
+          assert raw.startswith(b'%PDF-')
+          (out/'flange-original-37p.pdf').write_bytes(raw)
+          for name in ('dynamic-contours.pdf','steel-tower-fatigue.pdf'):
+            shutil.copy2(src/name,out/name)
+          shutil.copy2(src/'manifest.json',out/'source-manifest.json')
+          shutil.copy2('public/thesis-studio/stage-reports/20261207/FLANGE_FATIGUE_ADDENDUM_20261208.md',out/'original-addendum.md')
+          receipt={'source_commit':'b38af23cf57932612d9d57bb12e0a7912984135d','flange_parts':len(pieces),'solver_invoked':False,'files':{p.name:{'bytes':p.stat().st_size,'sha256':hashlib.sha256(p.read_bytes()).hexdigest()} for p in out.iterdir()}}
+          (out/'receipt.json').write_text(json.dumps(receipt,indent=2));print(json.dumps(receipt,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: original-local-result-atlases
+          path: original-atlases/
+          retention-days: 90
+          if-no-files-found: error

@@ -34,12 +34,16 @@ assert.equal(manuscript.publication_state.historical_downloads_are_current,false
 assert.deepEqual(manuscript.chapters.map(x=>x.id),before.chapters.map(x=>x.id));
 let blocks=0,figures=0,equations=0,tables=0;
 const ids=new Set(),externalFigures=[];
+const extension=manuscript.online_revision.native_flange_source_reuse_20261217;
+const approvedAdded=new Set(extension?.added_block_ids||[]);
+if(extension){assert.equal(extension.solver_invoked,false);assert.deepEqual(extension.source_pages,[7,8,9]);}
 const assetRoot=path.resolve("public/thesis-studio");
 for(let i=0;i<manuscript.chapters.length;i++){
- const c=manuscript.chapters[i],old=before.chapters[i];assert.equal(c.blocks.length,old.blocks.length);
+ const c=manuscript.chapters[i],old=before.chapters[i];const oldById=new Map(old.blocks.map(b=>[b.id,b]));assert.equal(c.blocks.length,old.blocks.length+c.blocks.filter(b=>approvedAdded.has(b.id)).length);
  for(let n=0;n<c.blocks.length;n++){
-  const b=c.blocks[n],o=old.blocks[n];assert.equal(b.id,o.id);assert.ok(b.id&&!ids.has(b.id),"unique block IDs");ids.add(b.id);blocks++;
-  for(const key of ["rows","equation_latex","equation_label","figure_asset"])assert.deepEqual(b[key],o[key],b.id+" "+key+" unchanged");
+  const b=c.blocks[n],o=oldById.get(b.id);assert.ok(o||approvedAdded.has(b.id),"only source-indexed additions");assert.ok(b.id&&!ids.has(b.id),"unique block IDs");ids.add(b.id);blocks++;
+  if(o){for(const key of ["rows","equation_latex","equation_label","figure_asset"])assert.deepEqual(b[key],o[key],b.id+" "+key+" unchanged");}
+  else if(b.figure_asset){assert.equal(b.evidence_scope.source_sha256,extension.source_pdf_sha256);assert.ok(extension.source_pages.includes(b.evidence_scope.source_page));}
   if(b.figure_asset){
    figures++;
    if(/^https:\/\//i.test(b.figure_asset)){
@@ -67,6 +71,7 @@ const editor=fs.readFileSync("public/thesis-studio/manuscript-workbench.js","utf
 assert.ok(editor.includes("crypto.subtle.digest('SHA-256',sourceBytes)"));
 assert.ok(editor.includes("await writeStore('legacy-draft',saved)"),"old local edits preserved rather than overwritten");
 const ledger=j(review+"/closure_ledger.json");assert.equal(ledger.formal_submission_ready,false);assert.equal(ledger.findings.length,16);
-assert.equal(ledger.manuscript_sha256,sha(manuscriptPath));
+assert.equal(ledger.manuscript_sha256,extension?extension.parent_manuscript_sha256:sha(manuscriptPath));
+assert.equal([...approvedAdded].filter(id=>ids.has(id)).length,approvedAdded.size,"all source-indexed additions are present");
 console.log("EXTERNAL_FIGURE_DECODE_REQUIRED",JSON.stringify(externalFigures));
 console.log("EVIDENCE_REPAIR_REGRESSION_PASS",JSON.stringify({cases:summary.runs.length,blocks,figures,equations,tables,raw_results_modified:false,full_tower_approved:false}));
