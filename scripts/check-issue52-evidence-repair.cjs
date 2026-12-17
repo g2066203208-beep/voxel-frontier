@@ -38,7 +38,9 @@ const extension=manuscript.online_revision.native_flange_source_reuse_20261217;
 const totalStress=manuscript.online_revision.flange_total_stress_20261217;
 const sections=manuscript.online_revision.flange_section_method_20261217;
 const returned=manuscript.online_revision.flange_return_20261217;
-const approvedAdded=new Set([...(extension?.added_block_ids||[]),...(totalStress?.added_block_ids||[]),...(sections?.added_block_ids||[]),...(returned?.added_block_ids||[])]);
+const improvementPrep=manuscript.online_revision.flange_improvement_preparation_20261217;
+const approvedAdded=new Set([...(improvementPrep?.added_block_ids||[]),...(extension?.added_block_ids||[]),...(totalStress?.added_block_ids||[]),...(sections?.added_block_ids||[]),...(returned?.added_block_ids||[])]);
+if(improvementPrep){assert.equal(improvementPrep.solver_invoked,false);assert.equal(improvementPrep.new_structural_response,false);const g=j(improvementPrep.receipt);assert.equal(g.anchor_count,36);assert.equal(g.geometry_cases.length,3);assert.ok(g.geometry_cases.every(x=>x.anchor_nodes_unchanged&&x.bearing_plane_unchanged&&x.steel_interface_unchanged&&x.min_gauss_jacobian_m3>0));}
 if(returned){assert.equal(returned.solver_invoked,false);const a=j(returned.receipt);assert.equal(a.archive_sha256,returned.source_archive_sha256);assert.equal(a.verified_receipt_files.length,18);assert.equal(a.cases.length,3);assert.ok(a.independent_recalculation.every(x=>x.max_component_abs_difference_MPa<1e-8));}
 if(sections){assert.equal(sections.solver_invoked,false);assert.equal(sections.new_stress_history_generated,false);const g=j(sections.geometry_receipt);assert.equal(g.lines,16);assert.equal(g.original_ip_samples,96);assert.ok(g.targets.every(p=>p.inside_steel_bottom_projection&&p.inside_bottom_bearing_projection));}
 if(totalStress){assert.equal(totalStress.solver_invoked,false);assert.equal(totalStress.raw_stress_history_recomputed,false);const record=j("research/wind-tower/manuscript-history/2026-12-17-flange-total-stress/receipt.json");assert.equal(record.matching_original_and_paired_flange,true);assert.equal(record.material.plastic_table_Pa[0][0],315e6);assert.equal(record.historical_result.reported_total_peak_location,null);assert.equal(record.historical_result.fatigue_hotspot_element,6649);}
@@ -66,7 +68,7 @@ for(let i=0;i<manuscript.chapters.length;i++){
 }
 const flat=manuscript.chapters.flatMap(x=>x.blocks);const by=id=>flat.find(b=>b.id===id);
 assert.ok(by("v36-shaft-limit").text.includes("1.2552%"));
-assert.ok(by("adv31-ch5-4a").text.includes("不包含改进前后复算"));
+assert.equal(by("adv31-ch5-4a").evidence_scope?.response_comparison_completed,false);
 assert.ok(by("b0799").text.includes("本研究仍须完成的核心任务"));
 assert.ok(by("b0830").text.includes("10.1186/s40069-025-00800-5"));
 assert.equal(by("v35-full-map").evidence_scope.level,"candidate_external_load_fragments");

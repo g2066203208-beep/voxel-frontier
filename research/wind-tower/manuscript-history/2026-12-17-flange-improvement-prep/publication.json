@@ -1,0 +1,29 @@
+{
+  "receipt": "research/wind-tower/manuscript-history/2026-12-17-flange-improvement-prep/receipt.json",
+  "source_main": "fd3adc896f12227edee53dd51baef9a445b67287",
+  "source_inp_sha256": "5eb50f015b4137af578eeeba3680646f022c5b3bd613c65710d017cf5cd4744f",
+  "parent_manuscript_sha256": "3b1663a85c85c76cfb936799220bed992dfbce6f9d960018bf16d152231fcc71",
+  "added_block_ids": [
+    "imp17-layout-heading",
+    "imp17-layout-text",
+    "imp17-layout-caption",
+    "imp17-layout-table",
+    "imp17-geometry-heading",
+    "imp17-profile-text",
+    "imp17-thickness-equation",
+    "imp17-profile-definition",
+    "imp17-geometry-caption",
+    "imp17-geometry-table",
+    "imp17-controlled-material",
+    "imp17-comparison-protocol",
+    "imp17-current-stage",
+    "imp17-toc-1",
+    "imp17-toc-2",
+    "imp17-submodel-reference"
+  ],
+  "solver_invoked": false,
+  "new_structural_response": false,
+  "geometry_cases": 3,
+  "authors_selected_sensitivity_dimensions": true,
+  "manuscript_sha256": "fbfa98500133503cd566afe61e013a61191ba7330dae3bdceb00df8c849dfc0c"
+}

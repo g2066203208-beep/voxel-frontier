@@ -1,0 +1,194 @@
+{
+  "source_inp_sha256": "5eb50f015b4137af578eeeba3680646f022c5b3bd613c65710d017cf5cd4744f",
+  "flange_translation_m": [
+    0.0,
+    112.0,
+    0.0
+  ],
+  "source_part_sha256": "04778ab857b0b15403f32a6308141a561f5f17ada0e28238c3756a8124dcd37b",
+  "anchor_count": 36,
+  "anchor_node_count": 144,
+  "anchor_radius_range_m": [
+    1.7499999424635582,
+    1.7500000275573249
+  ],
+  "nominal_bearing_inner_radius_m": 1.985,
+  "actual_bearing_node_radius_range_m": [
+    1.980923691404725,
+    2.4850001100286883
+  ],
+  "steel_bottom_node_radius_range_m": [
+    2.4446609,
+    2.4836521372485616
+  ],
+  "anchor_to_nominal_bearing_inner_offset_mm": 235.00003109209143,
+  "control_points": [
+    {
+      "case": "EQ04",
+      "element": 6082,
+      "integration_point": 6,
+      "time_s": 28.0,
+      "dynamic_step": "R4_EQ04_ONLY",
+      "base_step": "Gravity",
+      "column_bottom_to_top": [
+        1474,
+        3778,
+        6082
+      ],
+      "position_m": [
+        1.1560432041785689,
+        112.09295583933405,
+        1.7782312613627111
+      ],
+      "radius_m": 2.1209767346237136,
+      "under_steel_wall_projection": false,
+      "above_bearing_band": true
+    },
+    {
+      "case": "WIND600_EQ04",
+      "element": 6114,
+      "integration_point": 5,
+      "time_s": 57.0,
+      "dynamic_step": "R4_WIND600_EQ04",
+      "base_step": "Gravity",
+      "column_bottom_to_top": [
+        1506,
+        3810,
+        6114
+      ],
+      "position_m": [
+        -0.7119514655776659,
+        112.09295583933405,
+        1.9979923223261404
+      ],
+      "radius_m": 2.1210488465408783,
+      "under_steel_wall_projection": false,
+      "above_bearing_band": true
+    }
+  ],
+  "geometry_profile": {
+    "radius_knots_m": [
+      1.82,
+      1.985,
+      2.22,
+      2.34
+    ],
+    "added_thickness_shape": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "scale_mm": [
+      0,
+      20,
+      40
+    ],
+    "interpretation": "author-selected one-factor sensitivity geometry; no improvement claimed"
+  },
+  "geometry_cases": [
+    {
+      "case": "G0",
+      "max_added_thickness_mm": 0.0,
+      "max_thickness_mm": 100.0,
+      "original_nodes": 10368,
+      "elements": 6912,
+      "changed_nodes": 0,
+      "volume_m3": 1.1271757070806847,
+      "mass_kg": 8848.329300583375,
+      "added_mass_kg": 0.0,
+      "relative_added_flange_mass_percent": 0.0,
+      "min_gauss_jacobian_m3": 2.1342401720226593e-06,
+      "plateau_area_per_unit_width_ratio": 1.0,
+      "plateau_second_moment_ratio": 1.0,
+      "anchor_nodes_unchanged": true,
+      "bearing_plane_unchanged": true,
+      "steel_interface_unchanged": true,
+      "constitutive_comparison": "same original Q355_FLANGE_PLATE_T100 numerical material, 315 MPa perfect plasticity; geometry-only factor study, not a thickness-grade procurement specification",
+      "file": "G0_flange_part.inp"
+    },
+    {
+      "case": "G20",
+      "max_added_thickness_mm": 20.0,
+      "max_thickness_mm": 120.0,
+      "original_nodes": 10368,
+      "elements": 6912,
+      "changed_nodes": 3096,
+      "volume_m3": 1.2260326596992168,
+      "mass_kg": 9624.356378638851,
+      "added_mass_kg": 776.0270780554771,
+      "relative_added_flange_mass_percent": 8.770323206713314,
+      "min_gauss_jacobian_m3": 2.1342401720226593e-06,
+      "plateau_area_per_unit_width_ratio": 1.2,
+      "plateau_second_moment_ratio": 1.7279999999999998,
+      "anchor_nodes_unchanged": true,
+      "bearing_plane_unchanged": true,
+      "steel_interface_unchanged": true,
+      "constitutive_comparison": "same original Q355_FLANGE_PLATE_T100 numerical material, 315 MPa perfect plasticity; geometry-only factor study, not a thickness-grade procurement specification",
+      "file": "G20_flange_part.inp"
+    },
+    {
+      "case": "G40",
+      "max_added_thickness_mm": 40.0,
+      "max_thickness_mm": 140.0,
+      "original_nodes": 10368,
+      "elements": 6912,
+      "changed_nodes": 3096,
+      "volume_m3": 1.324889612317742,
+      "mass_kg": 10400.383456694275,
+      "added_mass_kg": 1552.0541561109,
+      "relative_added_flange_mass_percent": 17.54064641342601,
+      "min_gauss_jacobian_m3": 2.1342401720226593e-06,
+      "plateau_area_per_unit_width_ratio": 1.4000000000000001,
+      "plateau_second_moment_ratio": 2.7440000000000007,
+      "anchor_nodes_unchanged": true,
+      "bearing_plane_unchanged": true,
+      "steel_interface_unchanged": true,
+      "constitutive_comparison": "same original Q355_FLANGE_PLATE_T100 numerical material, 315 MPa perfect plasticity; geometry-only factor study, not a thickness-grade procurement specification",
+      "file": "G40_flange_part.inp"
+    }
+  ],
+  "original_volume_m3": 1.1271757070806847,
+  "original_mass_kg": 8848.329300583375,
+  "solver_invoked": false,
+  "new_structural_response": false,
+  "scope": "Actual load-path geometry and source-derived one-factor part variants. No original full input modified, no new stress results. Case values are proposed numerical parameters, not dimensions attributed to reference literature.",
+  "files": {
+    "G40_node_changes.csv": {
+      "bytes": 263978,
+      "sha256": "2c0c58569eec2c83ba1ab63c5edef0ee021e44db95666f1946823d628d559223"
+    },
+    "native_anchor_geometry.json": {
+      "bytes": 17633,
+      "sha256": "2acd7f4e2ce549834e5f741a3f0e9bdd1a1b733661f552244ba69f28c53b46fa"
+    },
+    "geometry_comparison.csv": {
+      "bytes": 1348,
+      "sha256": "7b976952b82f6dbe3ba9707c969bec2a42539e2fc5a8d1c50d1c7cb88eb3d3c9"
+    },
+    "G0_node_changes.csv": {
+      "bytes": 54,
+      "sha256": "9cb8c1ad18eb1ad81e2a93c85847e77d6b774107c24e5a1d20fe268d8bfbdb00"
+    },
+    "G20_node_changes.csv": {
+      "bytes": 260250,
+      "sha256": "35a2f086cac61b48e9d1755b31ecfcf751ebc982b5dc9e070e02f3c0a723230d"
+    },
+    "G20_flange_part.inp": {
+      "bytes": 929768,
+      "sha256": "5b78067b5dd6ed52cc1e1c7879cf147b03885ed8ce5e8786c9c44e1cf0f6af5f"
+    },
+    "G40_flange_part.inp": {
+      "bytes": 929688,
+      "sha256": "2681fa9927414e9fce9aa64e5faabea2e6fda617da40f79f314d0a9e0e2b81dd"
+    },
+    "control_frame_plan.json": {
+      "bytes": 23757,
+      "sha256": "90239143b85d5849be25fd69ce9ace9336ef2cd3c07d14c7d3c2787ae5d0bb66"
+    },
+    "G0_flange_part.inp": {
+      "bytes": 940916,
+      "sha256": "1212d047d2e574d76bafa0530febf910eb76abe8e4d855a24f87a47259cbe6ea"
+    }
+  }
+}

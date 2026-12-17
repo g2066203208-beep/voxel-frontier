@@ -793,9 +793,25 @@
           "id": "toc-adv31-ch5-4",
           "kind": "text",
           "style": "Normal",
-          "text": "　5.4 结构改进的评价方法",
+          "text": "　5.4 局部变厚方案及比较方法",
           "has_media": false,
           "has_math": false
+        },
+        {
+          "id": "imp17-toc-1",
+          "kind": "text",
+          "style": "Normal",
+          "text": "　　5.4.1 传力位置与改进区域",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "imp17-toc-2",
+          "kind": "text",
+          "style": "Normal",
+          "text": "　　5.4.2 局部变厚参数与对照设置",
+          "has_math": false,
+          "has_media": false
         },
         {
           "id": "toc-adv31-ch5-5",
@@ -9535,7 +9551,7 @@
           "id": "adv31-ch5-4",
           "kind": "h2",
           "style": "论文一级标题",
-          "text": "5.4 结构改进的评价方法",
+          "text": "5.4 局部变厚方案及比较方法",
           "has_media": false,
           "has_math": false
         },
@@ -9543,9 +9559,178 @@
           "id": "adv31-ch5-4a",
           "kind": "text",
           "style": "Normal",
-          "text": "结构改进应由已验证的控制机制出发，先确定控制材料点、截面内力、初始预应力状态及候选失效形式，再选择对应的局部构造参数。原结构与候选结构应采用一致外部时程、评价窗及物理边界，分别建立自身平衡初态；同时比较局部总应力、变形、相邻部位需求、整体质量和动力特性。当前动态扰动场只能用于筛选局部研究位置，尚不足以选定具体改进构造。本文现有结果不包含改进前后复算，因此不报告未经计算的改善比例或优化效果。",
+          "text": "参照整体—局部分析及过渡构造改进研究[3,28]，将内侧总应力控制区和外缘传力区分别评价。根据原模型的实际锚固、承压和钢塔接口位置，设置仅改变法兰局部厚度的对照组；保持界面坐标、预应力连接和材料本构一致，用以分离局部几何刚度的影响。",
           "has_media": false,
-          "has_math": false
+          "has_math": false,
+          "evidence_scope": {
+            "level": "geometry_and_comparison_preparation",
+            "new_structural_response": false,
+            "response_comparison_completed": false
+          }
+        },
+        {
+          "id": "imp17-layout-heading",
+          "kind": "h3",
+          "style": "三级标题",
+          "text": "5.4.1 传力位置与改进区域",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "imp17-layout-text",
+          "kind": "text",
+          "style": "Normal",
+          "text": "由36组预应力顶端位移约束的实际节点和权重反算，锚固作用点参考半径为1.750 m。混凝土顶端承压带的名义内半径为1.985 m，二者径向投影偏置为235 mm。钢塔底壁节点位于半径2.445～2.484 m的外侧窄带。纯震和组合工况的重建总应力控制点均位于约2.121 m处，处于承压带内而不在钢塔壁正下方。该几何关系表明，不能将所有局部高应力归于同一个外缘传力截面。",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "imp17-layout-caption",
+          "kind": "caption",
+          "style": "表题",
+          "text": "表5-8　原法兰的锚固、承压及控制位置",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "imp17-layout-table",
+          "kind": "table",
+          "rows": [
+            [
+              "位置",
+              "参考半径/m",
+              "确定方式"
+            ],
+            [
+              "预应力锚固作用点",
+              "1.750",
+              "36组原始约束节点及权重"
+            ],
+            [
+              "混凝土顶端承压带内缘",
+              "1.985",
+              "原顶面名义几何"
+            ],
+            [
+              "纯震总应力控制点6082/IP6",
+              "2.120977",
+              "原单元积分点坐标"
+            ],
+            [
+              "组合总应力控制点6114/IP5",
+              "2.121049",
+              "原单元积分点坐标"
+            ],
+            [
+              "钢塔底壁节点范围",
+              "2.444661～2.483652",
+              "原钢塔底面网格"
+            ]
+          ]
+        },
+        {
+          "id": "imp17-geometry-heading",
+          "kind": "h3",
+          "style": "三级标题",
+          "text": "5.4.2 局部变厚参数与对照设置",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "imp17-profile-text",
+          "kind": "text",
+          "style": "Normal",
+          "text": "局部变厚区取半径1.820～2.340 m，1.985～2.220 m为等增厚区，两侧采用连续线性过渡。增厚方向取法兰上方，底部承压面维持原高程；锚固节点所在区域及外侧钢塔连接带不改变。最大增厚量取0、20和40 mm，分别作为原结构和两组单因素几何对照。参数由本研究选取，不作为参考文献给定的最优尺寸。",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "imp17-thickness-equation",
+          "kind": "equation",
+          "style": "公式",
+          "text": "局部厚度参数化",
+          "equation_latex": "t(r)=t_0+\\Delta t\\,\\phi(r),\\qquad t_0=100\\,\\mathrm{mm}",
+          "equation_label": "5-8",
+          "has_math": true,
+          "has_media": false
+        },
+        {
+          "id": "imp17-profile-definition",
+          "kind": "text",
+          "style": "Normal",
+          "text": "形函数φ在1.820、1.985、2.220、2.340 m四个半径处依次取0、1、1、0，其间线性插值，区间外为0。各组保留原10368个节点、6912个C3D8I单元和单元连接；通过厚度方向节点坐标变换实现几何变化。表5-9的质量由实际单元体积积分计算，而非按理想圆环近似。",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "imp17-geometry-caption",
+          "kind": "caption",
+          "style": "表题",
+          "text": "表5-9　局部变厚几何对照组",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "imp17-geometry-table",
+          "kind": "table",
+          "rows": [
+            [
+              "对照组",
+              "最大板厚/mm",
+              "法兰质量/t",
+              "增加质量/t",
+              "原法兰增重/%",
+              "最大厚度处截面惯性矩比"
+            ],
+            [
+              "原结构",
+              "100",
+              "8.848",
+              "0.000",
+              "0.00",
+              "1.000"
+            ],
+            [
+              "局部增厚Ⅰ",
+              "120",
+              "9.624",
+              "0.776",
+              "8.77",
+              "1.728"
+            ],
+            [
+              "局部增厚Ⅱ",
+              "140",
+              "10.400",
+              "1.552",
+              "17.54",
+              "2.744"
+            ]
+          ]
+        },
+        {
+          "id": "imp17-controlled-material",
+          "kind": "text",
+          "style": "Normal",
+          "text": "为单独考察几何效应，三组数值对照沿用原法兰的弹性模量、泊松比及315 MPa理想弹塑性模型，不引入材料强度提高。表中截面惯性矩比为相同单位宽度矩形截面的几何比值，不表示实际应力或塑性应变按该比例降低。制造用厚板材料与实际构造选型应另按对应产品厚度确定。",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "imp17-comparison-protocol",
+          "kind": "text",
+          "style": "Normal",
+          "text": "原结构与变厚结构采用相同外部荷载或由同一整体模型提供的局部边界，并各自建立重力与预应力平衡态。局部模型边界应避开重点评价区域；改变局部刚度时，结合整体模型的荷载控制特征选择位移或应力驱动方法[69]。对比量包括同一材料区域的应力六分量、厚度分布、已有塑性应变、接口反力与增加质量，不能将不同节点的独立峰值拼成同点变化。",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "imp17-current-stage",
+          "kind": "text",
+          "style": "Normal",
+          "text": "目前已形成三组部件几何及其节点变更清单，受力改善幅度由原结构与改进结构的对应计算取得。内侧控制截面的分量只需读取纯震28 s和组合57 s及各自基态，不重复全法兰全时程扫描。",
+          "has_math": false,
+          "has_media": false
         },
         {
           "id": "adv31-ch5-5",
@@ -10247,6 +10432,14 @@
           "text": "致谢",
           "has_math": false,
           "has_media": false
+        },
+        {
+          "id": "imp17-submodel-reference",
+          "kind": "text",
+          "style": "Normal",
+          "text": "[69] DASSAULT SYSTÈMES SIMULIA. Abaqus 2025 Documentation: About Submodeling[EB/OL]. https://docs.software.vt.edu/abaqusv2025/English/SIMACAEANLRefMap/simaanl-c-submodeloverview.htm.",
+          "has_math": false,
+          "has_media": false
         }
       ]
     }
@@ -10611,6 +10804,34 @@
         "total17-mechanism",
         "adv31-ch5-5a"
       ]
+    },
+    "flange_improvement_preparation_20261217": {
+      "receipt": "research/wind-tower/manuscript-history/2026-12-17-flange-improvement-prep/receipt.json",
+      "source_main": "fd3adc896f12227edee53dd51baef9a445b67287",
+      "source_inp_sha256": "5eb50f015b4137af578eeeba3680646f022c5b3bd613c65710d017cf5cd4744f",
+      "parent_manuscript_sha256": "3b1663a85c85c76cfb936799220bed992dfbce6f9d960018bf16d152231fcc71",
+      "added_block_ids": [
+        "imp17-layout-heading",
+        "imp17-layout-text",
+        "imp17-layout-caption",
+        "imp17-layout-table",
+        "imp17-geometry-heading",
+        "imp17-profile-text",
+        "imp17-thickness-equation",
+        "imp17-profile-definition",
+        "imp17-geometry-caption",
+        "imp17-geometry-table",
+        "imp17-controlled-material",
+        "imp17-comparison-protocol",
+        "imp17-current-stage",
+        "imp17-toc-1",
+        "imp17-toc-2",
+        "imp17-submodel-reference"
+      ],
+      "solver_invoked": false,
+      "new_structural_response": false,
+      "geometry_cases": 3,
+      "authors_selected_sensitivity_dimensions": true
     }
   },
   "publication_state": {
