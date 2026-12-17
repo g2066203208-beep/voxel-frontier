@@ -1,0 +1,96 @@
+name: Verify and archive original S84 editable vehicle
+on:
+  push:
+    branches: [design/iv-vehicle-study-20261217]
+    paths:
+      - '.github/workflows/iv-s84-delivery.yml'
+      - 'design/iv-vehicle-study/polish_exports.py'
+      - 'design/iv-vehicle-study/check_blockbench.cjs'
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: iv-s84-delivery
+  cancel-in-progress: false
+jobs:
+  deliver:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: design/iv-vehicle-study-20261217
+          sparse-checkout: design/iv-vehicle-study
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Restore actual successfully rendered original assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh api -H 'Accept: application/octet-stream' repos/g2066203208-beep/voxel-frontier/actions/artifacts/17104673039/zip > rendered.zip
+          echo 'e64e540e9257630e135db22effa669ce8202394eadc5e72748e9c6bebeb5064d  rendered.zip' | sha256sum -c -
+          unzip -tq rendered.zip
+          unzip -q rendered.zip
+          pip install Pillow==11.3.0
+          python design/iv-vehicle-study/polish_exports.py
+      - name: Open actual BBMODEL in official editor
+        run: |
+          set -euo pipefail
+          npm install --prefix /tmp/s84-editor --no-save --ignore-scripts playwright@1.55.0
+          /tmp/s84-editor/node_modules/.bin/playwright install --with-deps chromium > /tmp/s84-browser-install.log 2>&1 || { tail -60 /tmp/s84-browser-install.log; exit 1; }
+          NODE_PATH=/tmp/s84-editor/node_modules node design/iv-vehicle-study/check_blockbench.cjs
+      - name: Package checked original files and research notes
+        run: |
+          set -euo pipefail
+          cp design/iv-vehicle-study/polish_exports.py fieldline-s84/source/
+          cp design/iv-vehicle-study/REFERENCE_STUDY.md design/iv-vehicle-study/reference_manifest.json fieldline-s84/
+          python design/iv-vehicle-study/finalize_s84.py
+          python - <<'PY'
+          from pathlib import Path
+          import json,hashlib,zipfile
+          r=Path('fieldline-s84')
+          p=r/'README_中文.md';s=p.read_text();s+='\n## 最终导出检查\n\n`fieldline_s84_iv_body.obj`与`fieldline_s84_iv_wheel.obj`为减少静态对象数量的IV接入版本；保留玻璃、灯和活动部件命名。完整OBJ和Blockbench工程保留细分编辑零件。Blockbench版使用Blender校正后的面顺序和UV，大于四边的凸面拆为三角面。实际官方网页版打开检查见`blockbench_import_receipt.json`及预览截图。\n\n`build_receipt.json`和`render_receipt.json`记录各生成阶段的文件身份，最终交付文件身份以`SHA256_manifest.json`为准。\n'
+          p.write_text(s)
+          files={p.relative_to(r).as_posix():{'bytes':p.stat().st_size,'sha256':hashlib.sha256(p.read_bytes()).hexdigest()} for p in r.rglob('*') if p.is_file() and p.name!='SHA256_manifest.json'}
+          (r/'SHA256_manifest.json').write_text(json.dumps(files,indent=2))
+          with zipfile.ZipFile('Fieldline_S84_Original_Model.zip','w',zipfile.ZIP_DEFLATED) as z:
+              for p in sorted(r.rglob('*')):
+                  if p.is_file():z.write(p,'Fieldline_S84/'+p.relative_to(r).as_posix())
+          q=Path('Fieldline_S84_Original_Model.zip');print('FINAL_ORIGINAL_ZIP',q.stat().st_size,hashlib.sha256(q.read_bytes()).hexdigest())
+          PY
+      - name: Save original artifacts permanently on design branch only
+        run: |
+          set -euo pipefail
+          dest=design/iv-vehicle-study/fieldline-s84
+          mkdir -p "$dest"
+          cp -a fieldline-s84/. "$dest/"
+          cp Fieldline_S84_Original_Model.zip design/iv-vehicle-study/
+          git config user.name 'Original vehicle modeling'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f --sparse "$dest" design/iv-vehicle-study/Fieldline_S84_Original_Model.zip
+          if ! git diff --cached --quiet; then
+            git commit -m 'model: archive original S84 blend, bbmodel, OBJ, GLB, atlas and actual renders'
+            for attempt in 1 2 3; do
+              git fetch --depth=20 origin design/iv-vehicle-study-20261217
+              git rebase FETCH_HEAD
+              if git push origin HEAD:design/iv-vehicle-study-20261217; then break; fi
+              test "$attempt" != 3
+            done
+          fi
+          git rev-parse HEAD > delivered-commit.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: S84-checked-original-delivery
+          path: |
+            Fieldline_S84_Original_Model.zip
+            fieldline-s84/
+            delivered-commit.txt
+          retention-days: 90
+          if-no-files-found: error
