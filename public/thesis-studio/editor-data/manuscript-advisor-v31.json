@@ -8792,7 +8792,7 @@
           "id": "adv31-ch5-21a",
           "kind": "text",
           "style": "Normal",
-          "text": "选取第4.5节中的正常湍流风、EQ04地震动及二者组合作用三项代表工况。应力取各工况已保存场帧中的积分点极值，场输出间隔约1 s，因此所列峰值为离散场输出峰值，而非连续时程的严格最大值。",
+          "text": "选取第4.5节正常湍流风、EQ04地震作用及二者组合作用工况。采用相同法兰网格与积分点输出，分别提取全时程包络和起震后相同相位的应力场。下文应力均指模态动力步相对平衡态的扰动量，极值取约1 s间隔的已保存场帧；云图保留原生节点外推显示，统计数值取积分点，两个输出位置不混用。",
           "has_media": false,
           "has_math": false
         },
@@ -8855,9 +8855,51 @@
           "id": "adv31-ch5-22a",
           "kind": "text",
           "style": "Normal",
-          "text": "表5-1中，组合作用较单独风荷载的过渡法兰和钢塔段动态Mises应力场峰值分别增加3.16%和2.93%。法兰与钢塔段各自场极值之比分别为1.074、0.975和1.076；该比值反映两个区域的包络量级，不能作为同一位置的应力集中系数。",
+          "text": "表5-1中，组合作用下过渡法兰和钢塔段的动态Mises峰值较单独风荷载分别增加3.16%和2.93%。两区域包络之比分别为1.074、0.975和1.076。图5-1显示法兰沿环向分布不均，高应力区集中于局部扇区；图5-2进一步给出控制积分点邻域。风荷载与组合作用均由单元6756的第6积分点控制，地震作用则由单元6734的第5积分点控制。",
           "has_media": false,
           "has_math": false
+        },
+        {
+          "id": "reuse17-flange-fig1",
+          "kind": "figure",
+          "style": "图题",
+          "text": "图5-1　三类荷载作用下过渡法兰动态Mises应力分布",
+          "has_math": false,
+          "has_media": false,
+          "online_only": true,
+          "figure_asset": "./thesis-figures/native-flange-reuse-20261217/flange-full-ring.png",
+          "evidence_scope": {
+            "source_pdf": "fatigue-archive/20261208/dynamic-contours.pdf",
+            "source_page": 7,
+            "source_sha256": "f5121ab681ad4e62ac89416d4a53f42fa8f1a60be8077a7d0e915786b4e635e1",
+            "quantity": "modal perturbation stress",
+            "operation": "exact source-page raster/crop, no contour regeneration"
+          }
+        },
+        {
+          "id": "reuse17-flange-fig2",
+          "kind": "figure",
+          "style": "图题",
+          "text": "图5-2　过渡法兰控制积分点邻域的动态应力分布",
+          "has_math": false,
+          "has_media": false,
+          "online_only": true,
+          "figure_asset": "./thesis-figures/native-flange-reuse-20261217/flange-critical-region.png",
+          "evidence_scope": {
+            "source_pdf": "fatigue-archive/20261208/dynamic-contours.pdf",
+            "source_page": 8,
+            "source_sha256": "f5121ab681ad4e62ac89416d4a53f42fa8f1a60be8077a7d0e915786b4e635e1",
+            "quantity": "modal perturbation stress",
+            "operation": "exact source-page raster/crop, no contour regeneration"
+          }
+        },
+        {
+          "id": "reuse17-flange-mechanism",
+          "kind": "text",
+          "style": "Normal",
+          "text": "单独风荷载的法兰峰值出现在343 s，组合作用的峰值提前至57 s，即起震后27 s；控制位置相同而控制时刻变化。三类工况不采用同一个独立峰值时刻代表全部局部响应，包络结果与同步相位结果分别列示。图5-2的显示区域为控制单元质心周围0.40 m，图中裁切边界仅用于局部观察。",
+          "has_math": false,
+          "has_media": false
         },
         {
           "id": "adv31-ch5-23",
@@ -8871,9 +8913,26 @@
           "id": "adv31-ch5-23a",
           "kind": "text",
           "style": "Normal",
-          "text": "组合作用法兰场极值出现在57 s；与同风历时57 s及地震相位27 s的单独作用场对照，法兰动态Mises极值分别为137.03、6.97及143.10 MPa。组合作用相对于同历时单独风荷载增加4.43%。单独作用场极值可能来自不同积分点，且Mises应力是应力张量的非线性标量函数，不能通过相加两个场极值获得组合应力。",
+          "text": "以组合作用法兰控制时刻57 s为基准，单独风荷载取相同风历时57 s，单独地震作用取记录第27 s。图5-3中三者的法兰应力场极值分别为137.03、6.97和143.10 MPa，组合作用相对于同历时风荷载增加4.43%。风荷载与组合作用仍对应单元6756的第6积分点，地震场的控制位置为单元6738的第6积分点。因此采用同步场及各自控制点报告荷载效应，张量组合方法见5.3节。",
           "has_media": false,
           "has_math": false
+        },
+        {
+          "id": "reuse17-flange-fig3",
+          "kind": "figure",
+          "style": "图题",
+          "text": "图5-3　起震后27 s对应相位的过渡法兰动态应力对比",
+          "has_math": false,
+          "has_media": false,
+          "online_only": true,
+          "figure_asset": "./thesis-figures/native-flange-reuse-20261217/flange-same-phase.png",
+          "evidence_scope": {
+            "source_pdf": "fatigue-archive/20261208/dynamic-contours.pdf",
+            "source_page": 9,
+            "source_sha256": "f5121ab681ad4e62ac89416d4a53f42fa8f1a60be8077a7d0e915786b4e635e1",
+            "quantity": "modal perturbation stress",
+            "operation": "exact source-page raster/crop, no contour regeneration"
+          }
         },
         {
           "id": "adv31-ch5-3",
@@ -9005,7 +9064,7 @@
           "id": "adv31-ch5-5a",
           "kind": "text",
           "style": "Normal",
-          "text": "三项代表工况的已保存场帧中，过渡法兰组合作用动态Mises场极值为143.10 MPa，较单独风荷载场极值增加3.16%。该比较定位的是离散时刻、区域包络意义下的受力需求；约1 s场输出不能保证捕获连续时程严格峰值。条件范数区间只用于一致性诊断，不证明同点应力叠加成立。局部控制材料点、破坏模式以及结构改进有效性仍须由同点总应力、实际构造和对照计算确定。",
+          "text": "三类荷载下，过渡法兰与钢塔段的动态应力包络具有相近量级。过渡法兰组合作用峰值为143.10 MPa，较单独风荷载的全时程峰值增加3.16%，较相同风历时的峰值增加4.43%。风荷载与组合作用的控制点均为单元6756的第6积分点，但对应时刻由343 s变为57 s；单独地震作用的控制点发生变化。全环及局部图共同表明，局部评价应同时保留控制位置与荷载相位信息。后续总应力和材料状态评价采用5.3节的统一张量定义。",
           "has_media": false,
           "has_math": false
         }
@@ -9926,6 +9985,29 @@
       "new_native_odb_independently_read": false,
       "current_reader_source_unified": true,
       "local_draft_identity": "SHA256 of actual canonical JSON bytes; old drafts preserved in legacy backup rather than automatically overlaid"
+    },
+    "native_flange_source_reuse_20261217": {
+      "source_main": "b38af23cf57932612d9d57bb12e0a7912984135d",
+      "parent_manuscript_sha256": "29bc3fe203ee8b43586d22bd79aa031e7fce922094b96092f79d3389fe80a2e9",
+      "source_pdf_sha256": "f5121ab681ad4e62ac89416d4a53f42fa8f1a60be8077a7d0e915786b4e635e1",
+      "source_pages": [
+        7,
+        8,
+        9
+      ],
+      "added_block_ids": [
+        "reuse17-flange-fig1",
+        "reuse17-flange-fig2",
+        "reuse17-flange-mechanism",
+        "reuse17-flange-fig3"
+      ],
+      "changed_text_ids": [
+        "adv31-ch5-21a",
+        "adv31-ch5-22a",
+        "adv31-ch5-23a",
+        "adv31-ch5-5a"
+      ],
+      "solver_invoked": false
     }
   },
   "publication_state": {

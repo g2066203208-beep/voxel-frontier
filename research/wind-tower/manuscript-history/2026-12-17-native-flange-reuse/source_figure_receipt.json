@@ -1,0 +1,126 @@
+{
+  "source_pdf": "public/thesis-studio/fatigue-archive/20261208/dynamic-contours.pdf",
+  "source_sha256": "f5121ab681ad4e62ac89416d4a53f42fa8f1a60be8077a7d0e915786b4e635e1",
+  "figures": [
+    {
+      "page": 7,
+      "asset": "public/thesis-studio/thesis-figures/native-flange-reuse-20261217/flange-full-ring.png",
+      "asset_sha256": "d119b344d313e1234e2793b08bb9ff053d69deff520aa4bf6f8e9b938a1e6671",
+      "crop_pdf_points": [
+        0.0,
+        100.0,
+        1152.0,
+        570.0
+      ],
+      "native_images": [
+        {
+          "xref": 125,
+          "width": 2200,
+          "height": 1900,
+          "embedded_sha256": "5695ddef9998a7f3236b196cab772c68a674cd9d9233a650009418e8580e4f6e"
+        },
+        {
+          "xref": 129,
+          "width": 2200,
+          "height": 1900,
+          "embedded_sha256": "6aa4ee0fbb5445f2b59311515b6d93cd53422009509342861d9bc785cf5c3e35"
+        },
+        {
+          "xref": 133,
+          "width": 2200,
+          "height": 1900,
+          "embedded_sha256": "1a5710db7aed1d185e6e19c3fbf9bd3ae4b0a438c46c40788abf351cf3ba1d45"
+        }
+      ],
+      "source_text": "R57 混合塔架   /   模态动力响应\n过渡法兰整环 ∙ 动态应力的 Mises 值\n07 / 11\n取各自法兰积分点控制帧。风震联合的控制帧处于地震输入期间，与纯风的控制帧不同。\n纯风 ∙ NTM\n动力步时间  343 s\n积分点值  +138.72 MPa\nFLANGE_SOLID-1   /   单元 6756   /   积分点 6\n纯地震 ∙ EQ04\n动力步时间  28 s\n积分点值  +11.89 MPa\nFLANGE_SOLID-1   /   单元 6734   /   积分点 5\n风震联合 ∙ NTM + EQ04\n动力步时间  57 s\n积分点值  +143.10 MPa\nFLANGE_SOLID-1   /   单元 6756   /   积分点 6\n应力图例单位 Pa，1 MPa = 1 000 000 Pa。积分点数据用于取值，云图按节点外推，平均阈值 75%。 同页各图采用统一分级色标，变形比例 1∶1。\nAbaqus/Viewer 2025    ∙    纯风与联合工况 600 s，纯震 79.995 s    ∙    动力场约每 1 s 保存一次\n"
+    },
+    {
+      "page": 8,
+      "asset": "public/thesis-studio/thesis-figures/native-flange-reuse-20261217/flange-critical-region.png",
+      "asset_sha256": "22dd8afbcc91a5105cbb36e8bb0eafd94e1804674a65850d366ba4801de660e3",
+      "crop_pdf_points": [
+        0.0,
+        100.0,
+        1152.0,
+        570.0
+      ],
+      "native_images": [
+        {
+          "xref": 142,
+          "width": 2200,
+          "height": 1900,
+          "embedded_sha256": "2451ff08edc6111ff4a4f0e796a1acd833b479bb44e0e940db224e9cf55f3382"
+        },
+        {
+          "xref": 144,
+          "width": 2200,
+          "height": 1900,
+          "embedded_sha256": "99291e8df03405d14382b9f879ed48ee847c5f63263cd115f8a97452552752c0"
+        },
+        {
+          "xref": 146,
+          "width": 2200,
+          "height": 1900,
+          "embedded_sha256": "17f7de319e712bd3abf36420b900cbb2fa8486ecc6c8e9a32bdbfd1d13ca72ea"
+        }
+      ],
+      "source_text": "R57 混合塔架   /   模态动力响应\n法兰控制积分点邻域\n08 / 11\n显示控制单元质心周围 0.40 m 内的单元，位置按各工况独立确定。可见截面边缘来自显示范围裁切。\n纯风 ∙ NTM\n动力步时间  343 s\n积分点值  +138.72 MPa\nFLANGE_SOLID-1   /   单元 6756   /   积分点 6\n纯地震 ∙ EQ04\n动力步时间  28 s\n积分点值  +11.89 MPa\nFLANGE_SOLID-1   /   单元 6734   /   积分点 5\n风震联合 ∙ NTM + EQ04\n动力步时间  57 s\n积分点值  +143.10 MPa\nFLANGE_SOLID-1   /   单元 6756   /   积分点 6\n应力图例单位 Pa，1 MPa = 1 000 000 Pa。积分点数据用于取值，云图按节点外推，平均阈值 75%。 同页各图采用统一分级色标，变形比例 1∶1。\nAbaqus/Viewer 2025    ∙    纯风与联合工况 600 s，纯震 79.995 s    ∙    动力场约每 1 s 保存一次\n"
+    },
+    {
+      "page": 9,
+      "asset": "public/thesis-studio/thesis-figures/native-flange-reuse-20261217/flange-same-phase.png",
+      "asset_sha256": "367b0e99431aa354dc2cd1e82d33dc759bea62e8546fc3d26771eb197e70dd9c",
+      "crop_pdf_points": [
+        0.0,
+        100.0,
+        1152.0,
+        570.0
+      ],
+      "native_images": [
+        {
+          "xref": 154,
+          "width": 2200,
+          "height": 1900,
+          "embedded_sha256": "af45fe3b2de9a0af2d338f2e89cf763d72dc123c7e26a11e34459efbf211b459"
+        },
+        {
+          "xref": 158,
+          "width": 2200,
+          "height": 1900,
+          "embedded_sha256": "26690b3029ee1a1559d4546651d21495e0ecabd33ba40b5344a5723026896455"
+        },
+        {
+          "xref": 133,
+          "width": 2200,
+          "height": 1900,
+          "embedded_sha256": "1a5710db7aed1d185e6e19c3fbf9bd3ae4b0a438c46c40788abf351cf3ba1d45"
+        }
+      ],
+      "source_text": "R57 混合塔架   /   模态动力响应\n同一地震相位下的法兰应力\n09 / 11\n以联合工况法兰控制时刻 57 s 对齐。纯风取 57 s，纯震取记录第 27 s，比较相应时刻的整环应力。\n纯风 ∙ NTM\n动力步时间  57 s\n积分点值  +137.03 MPa\nFLANGE_SOLID-1   /   单元 6756   /   积分点 6\n纯地震 ∙ EQ04\n动力步时间  27 s\n积分点值  +6.97 MPa\nFLANGE_SOLID-1   /   单元 6738   /   积分点 6\n风震联合 ∙ NTM + EQ04\n动力步时间  57 s\n积分点值  +143.10 MPa\nFLANGE_SOLID-1   /   单元 6756   /   积分点 6\n应力图例单位 Pa，1 MPa = 1 000 000 Pa。积分点数据用于取值，云图按节点外推，平均阈值 75%。 同页各图采用统一分级色标，变形比例 1∶1。\nAbaqus/Viewer 2025    ∙    纯风与联合工况 600 s，纯震 79.995 s    ∙    动力场约每 1 s 保存一次\n"
+    }
+  ],
+  "revision": {
+    "source_main": "b38af23cf57932612d9d57bb12e0a7912984135d",
+    "parent_manuscript_sha256": "29bc3fe203ee8b43586d22bd79aa031e7fce922094b96092f79d3389fe80a2e9",
+    "source_pdf_sha256": "f5121ab681ad4e62ac89416d4a53f42fa8f1a60be8077a7d0e915786b4e635e1",
+    "source_pages": [
+      7,
+      8,
+      9
+    ],
+    "added_block_ids": [
+      "reuse17-flange-fig1",
+      "reuse17-flange-fig2",
+      "reuse17-flange-mechanism",
+      "reuse17-flange-fig3"
+    ],
+    "changed_text_ids": [
+      "adv31-ch5-21a",
+      "adv31-ch5-22a",
+      "adv31-ch5-23a",
+      "adv31-ch5-5a"
+    ],
+    "solver_invoked": false
+  },
+  "manuscript_sha256": "ba04ee736b321fceb76d343a6dfd4351f48747d87bcaf3699a99023bbb0c38d3"
+}
