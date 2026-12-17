@@ -29,16 +29,19 @@ jobs:
           set -euo pipefail
           pip install numpy==1.26.4 Pillow==11.3.0
           python design/iv-vehicle-study/build_s84.py
-      - name: Install Blender renderer
+      - name: Install Blender and its system-Python numeric module
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y --no-install-recommends blender >/tmp/blender-install.log 2>&1 || { tail -80 /tmp/blender-install.log; exit 1; }
+          sudo apt-get install -y --no-install-recommends blender python3-numpy >/tmp/blender-install.log 2>&1 || { tail -80 /tmp/blender-install.log; exit 1; }
           blender --version
       - name: Render actual mesh and export native scene and GLB
         run: |
           set -euo pipefail
-          blender --background --threads 4 --python design/iv-vehicle-study/render_s84.py > blender-render.log 2>&1 || { tail -100 blender-render.log; exit 1; }
+          blender --background --threads 4 --python-exit-code 1 --python design/iv-vehicle-study/render_s84.py > blender-render.log 2>&1 || { tail -100 blender-render.log; exit 1; }
           tail -25 blender-render.log
+          test -s fieldline-s84/fieldline_s84.blend
+          test -s fieldline-s84/fieldline_s84.glb
+          test -s fieldline-s84/previews/front_three_quarter.png
       - name: Package editable original assets and source code
         run: |
           set -euo pipefail
