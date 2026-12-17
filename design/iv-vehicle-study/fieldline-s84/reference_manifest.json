@@ -1,0 +1,20 @@
+{
+  "study_date": "2026-12-17",
+  "study_run_id": 50029210536,
+  "jar_code_executed": false,
+  "source_game_version": "1.20.1",
+  "packages": [
+    {"project": "immersive-vehicles", "file": "Immersive-Vehicles-1.20.1-25.0.0.jar", "bytes": 6856128, "sha256": "8205be492cb27899a72f802f8f402a0296f5c876e6b9b3a3ea350e1c413a9684", "author_download": "https://cdn.modrinth.com/data/BCzBuhJ5/versions/edzRJ7HN/Immersive-Vehicles-1.20.1-25.0.0.jar", "license": "LicenseRef-All-Rights-Reserved"},
+    {"project": "immersive-vehicles-official-content-pack", "file": "MTS Official Pack-1.20.1-V30.jar", "bytes": 71293573, "sha256": "aac46a9aa9a30009ab010391faf11e5fc1a5a22456cc01d67b54dd2fb590284f", "author_download": "https://cdn.modrinth.com/data/C7TiPPJz/versions/EBH0zw3j/MTS%20Official%20Pack-1.20.1-V30.jar", "license": "LicenseRef-All-Rights-Reserved"},
+    {"project": "immersive-vehicles-official-automobile-pack", "file": "OAmP-1.20.1-V4.jar", "bytes": 35843729, "sha256": "222bc9e38e3b242c513ee7b5e3ada668cf1c4b999eb19e296c8396c0ed950a3c", "author_download": "https://cdn.modrinth.com/data/OP76SB7W/versions/GUXmBzly/OAmP-1.20.1-V4.jar", "license": "LicenseRef-All-Rights-Reserved"}
+  ],
+  "samples": [
+    {"file": "scout.obj", "vertices": 1264, "polygons": 896, "triangles": 1792, "objects": 36, "vehicle_atlas": [256,256]},
+    {"file": "fordmustang69.obj", "vertices": 3140, "polygons": 2164, "triangles": 4304, "objects": 48, "vehicle_atlas": [512,512]},
+    {"file": "camaro.obj", "vertices": 3325, "polygons": 1998, "triangles": 3809, "objects": 49, "vehicle_atlas": [512,512]},
+    {"file": "escargot.obj", "vertices": 4100, "polygons": 2225, "triangles": 4322, "objects": 51, "vehicle_atlas": [512,512]},
+    {"file": "stationmerc.obj", "vertices": 3822, "polygons": 2528, "triangles": 4988, "objects": 58}
+  ],
+  "counting_note": "Triangles counted as n-2 per OBJ face. Official vehicle-body meshes can omit separately mounted parts. 32x32 item icons are not counted as vehicle atlases.",
+  "original_vehicle": {"name": "Fieldline S84", "third_party_geometry_or_texture_copied": false, "atlas": [256,256], "triangles": 3478, "editable_meshes": 202, "assembly_groups": 15}
+}

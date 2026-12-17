@@ -1,0 +1,68 @@
+{
+  "blockbench_meshes": 202,
+  "blockbench_triangles": 3478,
+  "resolved_name_collisions": [
+    {
+      "original": "door_hinge_right",
+      "unique_name": "door_hinge_right.001"
+    },
+    {
+      "original": "door_hinge_left",
+      "unique_name": "door_hinge_left.001"
+    }
+  ],
+  "normals_source": "actual Blender-corrected original OBJ",
+  "compact_exports": [
+    {
+      "source": "fieldline_s84_body.obj",
+      "target": "fieldline_s84_iv_body.obj",
+      "original_objects": 170,
+      "export_objects": 29,
+      "triangles": 2374,
+      "object_names": [
+        "chassis",
+        "interior",
+        "body",
+        "$door_right",
+        "translucent_window_door_right",
+        "roof",
+        "translucent_quarter_window_right",
+        "$door_left",
+        "translucent_window_door_left",
+        "translucent_quarter_window_left",
+        "$hood",
+        "engine",
+        "translucent_windscreen",
+        "$tailgate",
+        "translucent_rear_window",
+        "&headlight_-1",
+        "&front_indicator_-1",
+        "&side_indicator_-1",
+        "&tail_lamp_-1",
+        "&reverse_lamp_-1",
+        "&headlight_1",
+        "&front_indicator_1",
+        "&side_indicator_1",
+        "&tail_lamp_1",
+        "&reverse_lamp_1",
+        "spare_wheel",
+        "$steering_wheel",
+        "$gearshift",
+        "roof_rack"
+      ]
+    },
+    {
+      "source": "fieldline_s84_wheel.obj",
+      "target": "fieldline_s84_iv_wheel.obj",
+      "original_objects": 8,
+      "export_objects": 1,
+      "triangles": 276,
+      "object_names": [
+        "wheel_front_left"
+      ]
+    }
+  ],
+  "glb_images": 1,
+  "glb_geometry_bytes_unchanged": true,
+  "third_party_asset_bytes_copied": 0
+}

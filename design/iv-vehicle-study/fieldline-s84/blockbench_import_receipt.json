@@ -1,0 +1,42 @@
+{
+  "editor": "official web.blockbench.net",
+  "model": "fieldline_s84.bbmodel",
+  "expected_meshes": 202,
+  "expected_groups": 15,
+  "expected_texture_size": [
+    256,
+    256
+  ],
+  "actual": {
+    "version": "5.2.4",
+    "meshes": 202,
+    "groups": 15,
+    "texture_count": 1,
+    "texture_dimensions": [
+      256,
+      256
+    ],
+    "texture_error": 0,
+    "mesh_face_count": 1855,
+    "part_names": [
+      "body",
+      "chassis",
+      "interior",
+      "roof",
+      "roof_rack",
+      "engine",
+      "door_left",
+      "door_right",
+      "hood",
+      "tailgate",
+      "wheel_front_left",
+      "wheel_rear_left",
+      "wheel_front_right",
+      "wheel_rear_right",
+      "spare_wheel"
+    ],
+    "project_name": "fieldline_s84"
+  },
+  "status": "PASS",
+  "page_errors": []
+}

@@ -1,0 +1,77 @@
+{
+  "wheel_centres": {
+    "wheel_front_left": [
+      1.015,
+      0,
+      2.55
+    ],
+    "wheel_rear_left": [
+      1.015,
+      0,
+      -0.12
+    ],
+    "wheel_front_right": [
+      -1.015,
+      0,
+      2.55
+    ],
+    "wheel_rear_right": [
+      -1.015,
+      0,
+      -0.12
+    ]
+  },
+  "door_hinges": {
+    "door_left": [
+      0.97,
+      0.55,
+      1.88
+    ],
+    "door_right": [
+      -0.97,
+      0.55,
+      1.88
+    ]
+  },
+  "hood_hinge": [
+    0,
+    0.87,
+    1.99
+  ],
+  "seat_centres": [
+    [
+      0.48,
+      0.43,
+      0.95
+    ],
+    [
+      -0.48,
+      0.43,
+      0.95
+    ],
+    [
+      0.43,
+      0.48,
+      -0.36
+    ],
+    [
+      -0.43,
+      0.48,
+      -0.36
+    ]
+  ],
+  "engine_slot": [
+    0,
+    0.48,
+    2.58
+  ],
+  "wheel_radius": 0.43,
+  "coordinate_system": {
+    "up": "+Y",
+    "forward": "+Z",
+    "right": "+X",
+    "units": "blocks/metres",
+    "origin": "0.12 m ahead of rear axle centre at wheel-axis height"
+  },
+  "status": "Geometric mount points, not a complete running vehicle JSON"
+}

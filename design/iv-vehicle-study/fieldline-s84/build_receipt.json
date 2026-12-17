@@ -1,0 +1,39 @@
+{
+  "objects": 202,
+  "assembly_groups": 15,
+  "vertices": 2156,
+  "polygon_faces": 1655,
+  "triangles": 3478,
+  "bounds_min": [
+    -1.29,
+    -0.43,
+    -1.38
+  ],
+  "bounds_max": [
+    1.29,
+    2.067,
+    3.676174721686064
+  ],
+  "dimensions": [
+    2.58,
+    2.4970000000000003,
+    5.056174721686064
+  ],
+  "png_size": [
+    256,
+    256
+  ],
+  "mesh_finite": true,
+  "uv_in_range": true,
+  "third_party_asset_bytes_copied": 0,
+  "game_tested": false,
+  "files": {
+    "fieldline_s84_wheel.obj": "9ea9d5a12d15217a2ff3faa6cba4453913312180d8c256fdb14e70051e1b8c61",
+    "fieldline_s84_body.obj": "335726314b5f9576c5640d00e15307291208e43b52fd3c8592ae4cade2c5cb0e",
+    "fieldline_s84.bbmodel": "fc4be8c31a20a7f667e25f8add05f6be90dc8ccb4c78ec0f152c91e3783a8657",
+    "iv_mount_points.json": "bb5da2f0ff56bddb3bcdf45b28fe542b739c2bd14aa02de00509ea65d97a625b",
+    "model_source.json": "f72b563bd508b4d58c45e6f6bf4f204139b22ac790c43e648bce046fce2a22c3",
+    "fieldline_s84.obj": "c24e96bef3e3e46106776abdf12a069f1ec83bf73344ee880b1b03b382625835",
+    "fieldline_s84.mtl": "774a90ea8719f4bca27f724a21f3ea664c668faf44c20595254974248882c135"
+  }
+}

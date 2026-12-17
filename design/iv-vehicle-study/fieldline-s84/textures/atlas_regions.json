@@ -1,0 +1,299 @@
+{
+  "paint": {
+    "rect": [
+      0,
+      0,
+      64,
+      48
+    ],
+    "description": "paint"
+  },
+  "paint_dark": {
+    "rect": [
+      64,
+      0,
+      32,
+      32
+    ],
+    "description": "paint_dark"
+  },
+  "roof": {
+    "rect": [
+      96,
+      0,
+      64,
+      48
+    ],
+    "description": "roof"
+  },
+  "black": {
+    "rect": [
+      160,
+      0,
+      32,
+      32
+    ],
+    "description": "black"
+  },
+  "rubber": {
+    "rect": [
+      192,
+      0,
+      32,
+      64
+    ],
+    "description": "rubber"
+  },
+  "metal": {
+    "rect": [
+      224,
+      0,
+      32,
+      32
+    ],
+    "description": "metal"
+  },
+  "door": {
+    "rect": [
+      0,
+      48,
+      64,
+      64
+    ],
+    "description": "door"
+  },
+  "quarter": {
+    "rect": [
+      64,
+      48,
+      64,
+      64
+    ],
+    "description": "quarter"
+  },
+  "hood": {
+    "rect": [
+      128,
+      48,
+      64,
+      64
+    ],
+    "description": "hood"
+  },
+  "glass": {
+    "rect": [
+      192,
+      64,
+      32,
+      64
+    ],
+    "description": "glass"
+  },
+  "seat": {
+    "rect": [
+      224,
+      32,
+      32,
+      48
+    ],
+    "description": "seat"
+  },
+  "headlight": {
+    "rect": [
+      224,
+      80,
+      16,
+      16
+    ],
+    "description": "headlight"
+  },
+  "tail": {
+    "rect": [
+      240,
+      80,
+      16,
+      16
+    ],
+    "description": "tail"
+  },
+  "indicator": {
+    "rect": [
+      224,
+      96,
+      16,
+      16
+    ],
+    "description": "indicator"
+  },
+  "reverse": {
+    "rect": [
+      240,
+      96,
+      16,
+      16
+    ],
+    "description": "reverse"
+  },
+  "grille": {
+    "rect": [
+      0,
+      112,
+      64,
+      24
+    ],
+    "description": "grille"
+  },
+  "dash": {
+    "rect": [
+      64,
+      112,
+      64,
+      32
+    ],
+    "description": "dash"
+  },
+  "badge": {
+    "rect": [
+      128,
+      112,
+      32,
+      16
+    ],
+    "description": "badge"
+  },
+  "plate": {
+    "rect": [
+      160,
+      112,
+      32,
+      16
+    ],
+    "description": "plate"
+  },
+  "canvas": {
+    "rect": [
+      0,
+      144,
+      64,
+      32
+    ],
+    "description": "canvas"
+  },
+  "seat_dark": {
+    "rect": [
+      64,
+      144,
+      32,
+      32
+    ],
+    "description": "seat_dark"
+  },
+  "floor": {
+    "rect": [
+      96,
+      144,
+      32,
+      32
+    ],
+    "description": "floor"
+  },
+  "roofstripe": {
+    "rect": [
+      128,
+      144,
+      64,
+      16
+    ],
+    "description": "roofstripe"
+  },
+  "metal_dark": {
+    "rect": [
+      192,
+      128,
+      32,
+      32
+    ],
+    "description": "metal_dark"
+  },
+  "tyre_side": {
+    "rect": [
+      224,
+      128,
+      32,
+      32
+    ],
+    "description": "tyre_side"
+  },
+  "emblem": {
+    "rect": [
+      128,
+      160,
+      32,
+      16
+    ],
+    "description": "emblem"
+  },
+  "door_inside": {
+    "rect": [
+      0,
+      176,
+      64,
+      48
+    ],
+    "description": "door_inside"
+  },
+  "hub": {
+    "rect": [
+      64,
+      176,
+      32,
+      32
+    ],
+    "description": "hub"
+  },
+  "aux": {
+    "rect": [
+      96,
+      176,
+      16,
+      16
+    ],
+    "description": "aux"
+  },
+  "wood": {
+    "rect": [
+      96,
+      192,
+      32,
+      32
+    ],
+    "description": "wood"
+  },
+  "spare": {
+    "rect": [
+      128,
+      176,
+      64,
+      64
+    ],
+    "description": "spare"
+  },
+  "engine": {
+    "rect": [
+      192,
+      160,
+      32,
+      32
+    ],
+    "description": "engine"
+  },
+  "stripe": {
+    "rect": [
+      192,
+      208,
+      64,
+      16
+    ],
+    "description": "stripe"
+  }
+}

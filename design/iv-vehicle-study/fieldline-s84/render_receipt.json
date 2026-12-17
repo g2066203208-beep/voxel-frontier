@@ -1,0 +1,84 @@
+{
+  "blender_version": "4.0.2",
+  "world_bounds_min": [
+    -1.2899999618530273,
+    -3.6761746406555176,
+    -0.4300000071525574
+  ],
+  "world_bounds_max": [
+    1.2899999618530273,
+    1.3799999952316284,
+    2.066999912261963
+  ],
+  "mesh_objects": 202,
+  "groups": 15,
+  "renderer": "Blender Cycles CPU, actual mesh and single PNG atlas",
+  "game_runtime_tested": false,
+  "all_source_vertex_world_positions_verified": true,
+  "files": {
+    "fieldline_s84_wheel.obj": {
+      "bytes": 56979,
+      "sha256": "1dd0b44bc8831c6e1f0cff1adb114e1d04007ccb384fd8d1f9e63ca25fdf57b2"
+    },
+    "fieldline_s84_body.obj": {
+      "bytes": 517585,
+      "sha256": "1e810a914d64fd44e55db0618d21a137d670eca5cc25ba0ada978fe738a62eb0"
+    },
+    "fieldline_s84.glb": {
+      "bytes": 392788,
+      "sha256": "101d985efc3407df12d87103887d89a29ac0cebfbc2100355d12cf51288326bd"
+    },
+    "fieldline_s84.blend": {
+      "bytes": 2286440,
+      "sha256": "d2a57ef56bb7047c18bc60b4a48c1c3eb7281d5c1d32c1396e7fe067987c0603"
+    },
+    "fieldline_s84.bbmodel": {
+      "bytes": 364206,
+      "sha256": "fc4be8c31a20a7f667e25f8add05f6be90dc8ccb4c78ec0f152c91e3783a8657"
+    },
+    "iv_mount_points.json": {
+      "bytes": 1046,
+      "sha256": "bb5da2f0ff56bddb3bcdf45b28fe542b739c2bd14aa02de00509ea65d97a625b"
+    },
+    "model_source.json": {
+      "bytes": 324123,
+      "sha256": "f72b563bd508b4d58c45e6f6bf4f204139b22ac790c43e648bce046fce2a22c3"
+    },
+    "build_receipt.json": {
+      "bytes": 1144,
+      "sha256": "c6f3b8486f9d97f58147bee8f010b431dde04c065972595a96f5d480f261523f"
+    },
+    "fieldline_s84.obj": {
+      "bytes": 753041,
+      "sha256": "91961c87def774afac1f86ffba2d0f014094f18dc6537ae2ab951c004cbee962"
+    },
+    "fieldline_s84.mtl": {
+      "bytes": 89,
+      "sha256": "774a90ea8719f4bca27f724a21f3ea664c668faf44c20595254974248882c135"
+    },
+    "textures/atlas_regions.json": {
+      "bytes": 3565,
+      "sha256": "f8c159401daab8d90b70b364dc004cbd48397be4b98c520a82e6ac0757e95dd6"
+    },
+    "textures/fieldline_s84.png": {
+      "bytes": 20493,
+      "sha256": "0d1e5f6b5b1765fa15c9d0668cd57faaed30d7938cabd7e6f2fb6f91571a55fb"
+    },
+    "previews/front_three_quarter.png": {
+      "bytes": 2846425,
+      "sha256": "61a80598f79dab4ee463ce13d0b79e6c85e87750d85736ea92b0202b8c6a2560"
+    },
+    "previews/side_profile.png": {
+      "bytes": 2611754,
+      "sha256": "d11a9131bafb82abdd0fd3c28d7a51ca62f05cb230bb2d9cfd27230ebc6a24aa"
+    },
+    "previews/rear_three_quarter.png": {
+      "bytes": 2781849,
+      "sha256": "c206003be5c061c6450449bf1c0fd5d3e36f71f5056f5f2bd3611f5c50daf079"
+    },
+    "previews/open_parts.png": {
+      "bytes": 2911251,
+      "sha256": "13d23579eee6e9f669f613ab81875c93156840562e98daeb2682e8536f8178bb"
+    }
+  }
+}
