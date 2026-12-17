@@ -4,7 +4,7 @@ on:
     branches: [research/flange-return-analysis-20261217]
     paths:
       - '.github/workflows/flange-return-analysis-20261217.yml'
-      - 'research/wind-tower/experiments/FLANGE_RETURN_ANALYSIS_20261217/**'
+      - 'research/wind-tower/experiments/FLANGE_RETURN_ANALYSIS_20261217/*.py'
   workflow_dispatch:
 permissions:
   contents: write
@@ -41,6 +41,15 @@ jobs:
           set -euo pipefail
           gh api -H 'Accept: application/octet-stream' repos/g2066203208-beep/voxel-frontier/releases/assets/894346728 > native-return.zip
           pip install numpy==1.26.4 pandas==2.2.3 matplotlib==3.8.4
+          python - <<'PY'
+          from pathlib import Path
+          p=Path('research/wind-tower/experiments/FLANGE_RETURN_ANALYSIS_20261217/analyze.py');s=p.read_text()
+          old="'total_frames':sr['frames_total'],'stress_frames':sr['frames_with_S']"
+          new="'total_frames':rec['cases'][0]['frames'],'stress_frames':len(ext)"
+          if old in s:
+              assert s.count(old)==1;s=s.replace(old,new);p.write_text(s)
+          else:assert new in s
+          PY
           python research/wind-tower/experiments/FLANGE_RETURN_ANALYSIS_20261217/analyze.py
           if ! grep -q '"flange_return_20261217"' public/thesis-studio/editor-data/manuscript-advisor-v31.json; then python research/wind-tower/experiments/FLANGE_RETURN_ANALYSIS_20261217/publish.py; fi
           node scripts/check-issue52-evidence-repair.cjs
@@ -50,7 +59,7 @@ jobs:
           set -euo pipefail
           git config user.name 'CAE native-result analysis'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -f --sparse research/wind-tower/manuscript-history/2026-12-17-flange-return public/thesis-studio/thesis-figures/flange-return-20261217 public/thesis-studio/editor-data/manuscript-advisor-v31.json scripts/check-issue52-evidence-repair.cjs
+          git add -f --sparse research/wind-tower/experiments/FLANGE_RETURN_ANALYSIS_20261217/analyze.py research/wind-tower/manuscript-history/2026-12-17-flange-return public/thesis-studio/thesis-figures/flange-return-20261217 public/thesis-studio/editor-data/manuscript-advisor-v31.json scripts/check-issue52-evidence-repair.cjs
           if ! git diff --cached --quiet; then
             git commit -m 'thesis: record actual flange total-stress locations, thickness components and native plastic strain'
             for attempt in 1 2 3; do
