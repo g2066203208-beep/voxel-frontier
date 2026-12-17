@@ -1,0 +1,45 @@
+name: Retrieve returned flange data for analysis
+on:
+  push:
+    branches: [research/flange-return-analysis-20261217]
+    paths: ['.github/workflows/flange-return-retrieve-20261217.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            research/wind-tower/experiments/FLANGE_SECTION_PATHS_20261217
+            research/wind-tower/manuscript-history/2026-12-17-flange-sections
+            public/thesis-studio/editor-data
+      - name: Read exact source archive and retain current method and manuscript
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p returned-data/current
+          gh api -H 'Accept: application/octet-stream' repos/g2066203208-beep/voxel-frontier/releases/assets/894346728 > returned-data/ISSUE52_FLANGE_READONLY_AUDIT_20261217_V2.zip
+          python - <<'PY'
+          import zipfile,hashlib,pathlib,json,shutil
+          p=pathlib.Path('returned-data/ISSUE52_FLANGE_READONLY_AUDIT_20261217_V2.zip')
+          assert hashlib.sha256(p.read_bytes()).hexdigest()=='c38d9e9f6623b60a9d137e5b6a1d2a6b8692b92132da31a0366a94b9a811a1d8'
+          with zipfile.ZipFile(p) as z:
+              assert z.testzip() is None
+              print('SOURCE_MEMBERS',json.dumps([{'name':i.filename,'bytes':i.file_size} for i in z.infolist()],ensure_ascii=False))
+          root=pathlib.Path('returned-data/current')
+          for s in ['research/wind-tower/experiments/FLANGE_SECTION_PATHS_20261217','research/wind-tower/manuscript-history/2026-12-17-flange-sections']:
+              shutil.copytree(s,root/pathlib.Path(s).name)
+          shutil.copy2('public/thesis-studio/editor-data/manuscript-advisor-v31.json',root/'manuscript.json')
+          (pathlib.Path('returned-data')/'receipt.json').write_text(json.dumps({'source_asset_id':894346728,'bytes':p.stat().st_size,'sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'solver_invoked':False},indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: returned-flange-csv-and-current-method
+          path: returned-data/
+          retention-days: 90
+          if-no-files-found: error
