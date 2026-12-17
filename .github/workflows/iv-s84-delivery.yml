@@ -33,7 +33,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          gh api -H 'Accept: application/octet-stream' repos/g2066203208-beep/voxel-frontier/actions/artifacts/17104673039/zip > rendered.zip
+          curl -fLsS --retry 3 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github+json' https://api.github.com/repos/g2066203208-beep/voxel-frontier/actions/artifacts/17104673039/zip -o rendered.zip
           echo 'e64e540e9257630e135db22effa669ce8202394eadc5e72748e9c6bebeb5064d  rendered.zip' | sha256sum -c -
           unzip -tq rendered.zip
           unzip -q rendered.zip
