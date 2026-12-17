@@ -36,11 +36,9 @@ for ob in D['objects']:
 bpy.context.view_layer.update()
 pts=[o.matrix_world@v.co for o in meshes for v in o.data.vertices]
 mins=[min(p[i] for p in pts) for i in range(3)];maxs=[max(p[i] for p in pts) for i in range(3)]
-# Exact check of each source vertex, not only approximate bounding dimensions.
 for o,source in zip(meshes,D['objects']):
  for v,q in zip(o.data.vertices,source['vertices']):assert ((o.matrix_world@v.co)-Vector(xyz(q))).length<2e-6,(o.name,v.index)
 for g in groupobj.values():g['purpose']=D['groups'][g.name]['purpose']
-# Corrected outward normals and UVs, while retaining native IV game coordinates.
 def obj_export(filename,items,origin=(0,0,0)):
  lines=['# Original Fieldline S84; +Y up +Z front','mtllib fieldline_s84.mtl'];index=1;origin=Vector(origin)
  for o in items:
@@ -56,7 +54,7 @@ def obj_export(filename,items,origin=(0,0,0)):
 obj_export('fieldline_s84.obj',meshes)
 obj_export('fieldline_s84_body.obj',[o for o in meshes if not o['assembly'].startswith('wheel_')])
 obj_export('fieldline_s84_wheel.obj',[o for o in meshes if o['assembly']=='wheel_front_left'],D['groups']['wheel_front_left']['pivot'])
-scene.render.engine='CYCLES';scene.cycles.samples=32;scene.cycles.use_denoising=True
+scene.render.engine='CYCLES';scene.cycles.samples=64;scene.cycles.use_denoising=False
 scene.cycles.max_bounces=6;scene.cycles.transparent_max_bounces=8
 scene.render.resolution_x=1600;scene.render.resolution_y=1120;scene.render.resolution_percentage=100
 scene.render.image_settings.file_format='PNG';scene.render.film_transparent=False
