@@ -3,7 +3,7 @@ Run with Abaqus Python. The plan contains exact native node coordinates/connecti
 Example: abaqus python read_peak_columns.py --eq old_eq.odb --we old_we.odb --plan inner_peak_read_plan.json --out fresh-folder
 """
 from __future__ import print_function
-import argparse,csv,json,math
+import argparse,csv,json,math,struct
 from pathlib import Path
 
 def data(value):
@@ -27,7 +27,8 @@ def read(odbpath,case,plan,out):
    el=inst.getElementFromLabel(int(e));assert list(el.connectivity)==rec['connectivity']
   for n,xyz in plan['nodes'].items():
    actual=inst.getNodeFromLabel(int(n)).coordinates
-   assert max(abs(float(a)-float(b)) for a,b in zip(actual,xyz))<1e-6
+   expected=[struct.unpack('f',struct.pack('f',float(v)))[0] for v in xyz]
+   if [float(v) for v in actual] != expected: raise ValueError('ODB node coordinates do not match planned coordinates after IEEE-754 float32 storage rounding: node %s'%n)
   step=db.steps[plan['dynamic_step']]
   selected=[(i,f) for i,f in enumerate(step.frames) if abs(float(f.frameValue)-plan['time_s'])<1e-6]
   if len(selected)!=1:raise ValueError('Expected saved control frame not uniquely found; do not rescan stresses')
@@ -53,7 +54,7 @@ def read(odbpath,case,plan,out):
      ip=int(v.integrationPoint)
      rows.append([case,kind,name,idx,float(frame.frameValue),en,ip,*a,peeq.get(ip,''),json.dumps(basis) if basis is not None else 'global'])
   assert len(rows)==48
-  ident={'source_path':str(odbpath.resolve()),'source_bytes':odbpath.stat().st_size,'source_mtime_ns':odbpath.stat().st_mtime_ns,'source_sha256_from_prior_receipt':plan['prior_odb_sha256'],'sha256_recomputed_this_read':False,'case':case,'frames_read_for_S':2,'elements_per_frame':3,'S_values_read':len(rows),'read_only':True,'solver_invoked':False}
+  ident={'source_path':str(odbpath.resolve()),'source_bytes':odbpath.stat().st_size,'source_mtime_ns':odbpath.stat().st_mtime_ns,'source_sha256_from_prior_receipt':plan['prior_odb_sha256'],'sha256_recomputed_this_read':False,'case':case,'frames_read_for_S':2,'elements_per_frame':3,'S_values_read':len(rows),'read_only':True,'solver_invoked':False,'coordinate_validation':'ODB coordinates compared exactly after IEEE-754 float32 rounding of planned coordinates; verified %d nodes (%d components)'%(len(plan['nodes']),3*len(plan['nodes']))}
  finally:db.close()
  with (out/(case+'_peak_column_raw.csv')).open('w',newline='',encoding='utf8') as f:
   w=csv.writer(f);w.writerow(['case','field_role','step','frame_index','time_s','element','ip','S11_MPa','S22_MPa','S33_MPa','S12_MPa','S13_MPa','S23_MPa','stored_PEEQ','basis']);w.writerows(rows)
