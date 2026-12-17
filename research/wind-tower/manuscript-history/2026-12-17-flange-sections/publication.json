@@ -1,0 +1,25 @@
+{
+  "manuscript_sha256": "fd20e423789da9031c7a1447fb83dc26883353f8ac7986941c322e8d60773c61",
+  "added_block_ids": [
+    "sec17-heading",
+    "sec17-location",
+    "sec17-table-cap",
+    "sec17-table",
+    "sec17-paths",
+    "sec17-method",
+    "sec17-eq1",
+    "sec17-definition",
+    "sec17-eq2",
+    "sec17-implementation",
+    "toc-sec17-heading",
+    "sec17-reference"
+  ],
+  "source_inp_sha256": "5eb50f015b4137af578eeeba3680646f022c5b3bd613c65710d017cf5cd4744f",
+  "source_reference_urls": [
+    "https://docs.software.vt.edu/abaqusv2025/English/SIMACAEELMRefMap/simaelm-r-3delem.htm",
+    "https://docs.software.vt.edu/abaqusv2025/English/SIMA3DXRefImages/e3dsolid-int-pts-nls.png",
+    "https://docs.software.vt.edu/abaqusv2025/English/SIMACAETHERefMap/simathe-c-stresslinear.htm"
+  ],
+  "solver_invoked": false,
+  "new_stress_history_generated": false
+}

@@ -1,0 +1,2188 @@
+{
+  "schema": 1,
+  "instance": "FLANGE_SOLID-1",
+  "source_inp_sha256": "5eb50f015b4137af578eeeba3680646f022c5b3bd613c65710d017cf5cd4744f",
+  "source_allowed_inp_hashes": [
+    "5eb50f015b4137af578eeeba3680646f022c5b3bd613c65710d017cf5cd4744f",
+    "c51650b7ba732546e45d0152399954793ea7962b6b29a08b9edcde844eb1eef5"
+  ],
+  "coordinates": "undeformed reference global coordinates in m",
+  "element_type": "C3D8I",
+  "element_count": 12,
+  "path_count": 16,
+  "sample_count": 96,
+  "nodes": {
+    "2220": [
+      -0.402412176,
+      112.0,
+      2.40243101
+    ],
+    "2221": [
+      -0.422895014,
+      112.0,
+      2.39835691
+    ],
+    "2437": [
+      -0.430694312,
+      112.0,
+      2.44258881
+    ],
+    "2436": [
+      -0.409833729,
+      112.0,
+      2.44673824
+    ],
+    "4812": [
+      -0.402412176,
+      112.0333333351,
+      2.40243101
+    ],
+    "4813": [
+      -0.422895014,
+      112.0333333351,
+      2.39835691
+    ],
+    "5029": [
+      -0.430694312,
+      112.0333333351,
+      2.44258881
+    ],
+    "5028": [
+      -0.409833729,
+      112.0333333351,
+      2.44673824
+    ],
+    "7404": [
+      -0.402412176,
+      112.0666666701,
+      2.40243101
+    ],
+    "7405": [
+      -0.422895014,
+      112.0666666701,
+      2.39835691
+    ],
+    "7621": [
+      -0.430694312,
+      112.0666666701,
+      2.44258881
+    ],
+    "7620": [
+      -0.409833729,
+      112.0666666701,
+      2.44673824
+    ],
+    "9996": [
+      -0.402412176,
+      112.100000001,
+      2.40243101
+    ],
+    "9997": [
+      -0.422895014,
+      112.100000001,
+      2.39835691
+    ],
+    "10213": [
+      -0.430694312,
+      112.100000001,
+      2.44258881
+    ],
+    "10212": [
+      -0.409833729,
+      112.100000001,
+      2.44673824
+    ],
+    "2198": [
+      1.20121217,
+      112.0,
+      2.12236714
+    ],
+    "2199": [
+      1.12452197,
+      112.0,
+      2.16018653
+    ],
+    "2415": [
+      1.14526105,
+      112.0,
+      2.20002604
+    ],
+    "2414": [
+      1.22336566,
+      112.0,
+      2.16150904
+    ],
+    "4790": [
+      1.20121217,
+      112.0333333351,
+      2.12236714
+    ],
+    "4791": [
+      1.12452197,
+      112.0333333351,
+      2.16018653
+    ],
+    "5007": [
+      1.14526105,
+      112.0333333351,
+      2.20002604
+    ],
+    "5006": [
+      1.22336566,
+      112.0333333351,
+      2.16150904
+    ],
+    "7382": [
+      1.20121217,
+      112.0666666701,
+      2.12236714
+    ],
+    "7383": [
+      1.12452197,
+      112.0666666701,
+      2.16018653
+    ],
+    "7599": [
+      1.14526105,
+      112.0666666701,
+      2.20002604
+    ],
+    "7598": [
+      1.22336566,
+      112.0666666701,
+      2.16150904
+    ],
+    "9974": [
+      1.20121217,
+      112.100000001,
+      2.12236714
+    ],
+    "9975": [
+      1.12452197,
+      112.100000001,
+      2.16018653
+    ],
+    "10191": [
+      1.14526105,
+      112.100000001,
+      2.20002604
+    ],
+    "10190": [
+      1.22336566,
+      112.100000001,
+      2.16150904
+    ],
+    "2202": [
+      0.852716386,
+      112.0,
+      2.28177238
+    ],
+    "2203": [
+      0.832940578,
+      112.0,
+      2.28848553
+    ],
+    "2419": [
+      0.848302186,
+      112.0,
+      2.3306911
+    ],
+    "2418": [
+      0.868442714,
+      112.0,
+      2.32385421
+    ],
+    "4794": [
+      0.852716386,
+      112.0333333351,
+      2.28177238
+    ],
+    "4795": [
+      0.832940578,
+      112.0333333351,
+      2.28848553
+    ],
+    "5011": [
+      0.848302186,
+      112.0333333351,
+      2.3306911
+    ],
+    "5010": [
+      0.868442714,
+      112.0333333351,
+      2.32385421
+    ],
+    "7386": [
+      0.852716386,
+      112.0666666701,
+      2.28177238
+    ],
+    "7387": [
+      0.832940578,
+      112.0666666701,
+      2.28848553
+    ],
+    "7603": [
+      0.848302186,
+      112.0666666701,
+      2.3306911
+    ],
+    "7602": [
+      0.868442714,
+      112.0666666701,
+      2.32385421
+    ],
+    "9978": [
+      0.852716386,
+      112.100000001,
+      2.28177238
+    ],
+    "9979": [
+      0.832940578,
+      112.100000001,
+      2.28848553
+    ],
+    "10195": [
+      0.848302186,
+      112.100000001,
+      2.3306911
+    ],
+    "10194": [
+      0.868442714,
+      112.100000001,
+      2.32385421
+    ],
+    "2113": [
+      0.405563265,
+      112.0,
+      -2.30006337
+    ],
+    "2114": [
+      0.42519927,
+      112.0,
+      -2.2961576
+    ],
+    "2330": [
+      0.443370193,
+      112.0,
+      -2.39428401
+    ],
+    "2329": [
+      0.422895014,
+      112.0,
+      -2.39835691
+    ],
+    "4705": [
+      0.405563265,
+      112.0333333351,
+      -2.30006337
+    ],
+    "4706": [
+      0.42519927,
+      112.0333333351,
+      -2.2961576
+    ],
+    "4922": [
+      0.443370193,
+      112.0333333351,
+      -2.39428401
+    ],
+    "4921": [
+      0.422895014,
+      112.0333333351,
+      -2.39835691
+    ],
+    "7297": [
+      0.405563265,
+      112.0666666701,
+      -2.30006337
+    ],
+    "7298": [
+      0.42519927,
+      112.0666666701,
+      -2.2961576
+    ],
+    "7514": [
+      0.443370193,
+      112.0666666701,
+      -2.39428401
+    ],
+    "7513": [
+      0.422895014,
+      112.0666666701,
+      -2.39835691
+    ],
+    "9889": [
+      0.405563265,
+      112.100000001,
+      -2.30006337
+    ],
+    "9890": [
+      0.42519927,
+      112.100000001,
+      -2.2961576
+    ],
+    "10106": [
+      0.443370193,
+      112.100000001,
+      -2.39428401
+    ],
+    "10105": [
+      0.422895014,
+      112.100000001,
+      -2.39835691
+    ]
+  },
+  "elements": {
+    "2148": {
+      "connectivity": [
+        2220,
+        2221,
+        2437,
+        2436,
+        4812,
+        4813,
+        5029,
+        5028
+      ],
+      "type": "C3D8I"
+    },
+    "4452": {
+      "connectivity": [
+        4812,
+        4813,
+        5029,
+        5028,
+        7404,
+        7405,
+        7621,
+        7620
+      ],
+      "type": "C3D8I"
+    },
+    "6756": {
+      "connectivity": [
+        7404,
+        7405,
+        7621,
+        7620,
+        9996,
+        9997,
+        10213,
+        10212
+      ],
+      "type": "C3D8I"
+    },
+    "2126": {
+      "connectivity": [
+        2198,
+        2199,
+        2415,
+        2414,
+        4790,
+        4791,
+        5007,
+        5006
+      ],
+      "type": "C3D8I"
+    },
+    "4430": {
+      "connectivity": [
+        4790,
+        4791,
+        5007,
+        5006,
+        7382,
+        7383,
+        7599,
+        7598
+      ],
+      "type": "C3D8I"
+    },
+    "6734": {
+      "connectivity": [
+        7382,
+        7383,
+        7599,
+        7598,
+        9974,
+        9975,
+        10191,
+        10190
+      ],
+      "type": "C3D8I"
+    },
+    "2130": {
+      "connectivity": [
+        2202,
+        2203,
+        2419,
+        2418,
+        4794,
+        4795,
+        5011,
+        5010
+      ],
+      "type": "C3D8I"
+    },
+    "4434": {
+      "connectivity": [
+        4794,
+        4795,
+        5011,
+        5010,
+        7386,
+        7387,
+        7603,
+        7602
+      ],
+      "type": "C3D8I"
+    },
+    "6738": {
+      "connectivity": [
+        7386,
+        7387,
+        7603,
+        7602,
+        9978,
+        9979,
+        10195,
+        10194
+      ],
+      "type": "C3D8I"
+    },
+    "2041": {
+      "connectivity": [
+        2113,
+        2114,
+        2330,
+        2329,
+        4705,
+        4706,
+        4922,
+        4921
+      ],
+      "type": "C3D8I"
+    },
+    "4345": {
+      "connectivity": [
+        4705,
+        4706,
+        4922,
+        4921,
+        7297,
+        7298,
+        7514,
+        7513
+      ],
+      "type": "C3D8I"
+    },
+    "6649": {
+      "connectivity": [
+        7297,
+        7298,
+        7514,
+        7513,
+        9889,
+        9890,
+        10106,
+        10105
+      ],
+      "type": "C3D8I"
+    }
+  },
+  "control_points": [
+    {
+      "element": 6756,
+      "integration_point": 6,
+      "role": "wind_and_combination",
+      "point_reference_m": [
+        -0.42019779720535616,
+        112.09295583933405,
+        2.4085685330503734
+      ],
+      "radius_m": 2.4449475591874483,
+      "distance_to_top_mm": 7.044161665945126,
+      "inside_steel_bottom_projection": true,
+      "inside_bottom_bearing_projection": true,
+      "projected_steel_inner_edge_distance_mm": 19.06311340147224,
+      "projected_steel_outer_edge_distance_mm": 19.59428271191322,
+      "column_bottom_to_top": [
+        2148,
+        4452,
+        6756
+      ]
+    },
+    {
+      "element": 6734,
+      "integration_point": 5,
+      "role": "earthquake_envelope",
+      "point_reference_m": [
+        1.1896240420967303,
+        112.09295583933405,
+        2.1386621282566813
+      ],
+      "radius_m": 2.44725990862719,
+      "distance_to_top_mm": 7.044161665945126,
+      "inside_steel_bottom_projection": true,
+      "inside_bottom_bearing_projection": true,
+      "projected_steel_inner_edge_distance_mm": 7.368928174106944,
+      "projected_steel_outer_edge_distance_mm": 31.288556713332444,
+      "column_bottom_to_top": [
+        2126,
+        4430,
+        6734
+      ]
+    },
+    {
+      "element": 6738,
+      "integration_point": 6,
+      "role": "earthquake_same_phase",
+      "point_reference_m": [
+        0.8403822754451299,
+        112.09295583933405,
+        2.295980434873892
+      ],
+      "radius_m": 2.4449475508088185,
+      "distance_to_top_mm": 7.044161665945126,
+      "inside_steel_bottom_projection": true,
+      "inside_bottom_bearing_projection": true,
+      "projected_steel_inner_edge_distance_mm": 19.063052412265595,
+      "projected_steel_outer_edge_distance_mm": 19.594302800882577,
+      "column_bottom_to_top": [
+        2130,
+        4434,
+        6738
+      ]
+    }
+  ],
+  "paths": [
+    {
+      "id": "C6756_L1",
+      "anchor_element": 6756,
+      "role": "wind_and_combination",
+      "elements_bottom_to_top": [
+        2148,
+        4452,
+        6756
+      ],
+      "reference_xy_note": "global X/Z footprint; global Y is thickness",
+      "y_bottom_m": 112.0,
+      "y_top_m": 112.100000001,
+      "thickness_m": 0.10000000099999795,
+      "basis_rows_r_t_y": [
+        [
+          -0.16698648391417198,
+          0,
+          0.9859591848499522
+        ],
+        [
+          0.9859591848499522,
+          0,
+          0.16698648391417198
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "points": [
+        {
+          "element": 2148,
+          "integration_point": 1,
+          "section_point": 0,
+          "position_m": [
+            -0.4083259370835711,
+            112.00704416255351,
+            2.410929906679968
+          ],
+          "weight_m": 0.016666667549998238
+        },
+        {
+          "element": 2148,
+          "integration_point": 5,
+          "section_point": 0,
+          "position_m": [
+            -0.4083259370835712,
+            112.02628917254647,
+            2.4109299066799683
+          ],
+          "weight_m": 0.016666667549998238
+        },
+        {
+          "element": 4452,
+          "integration_point": 1,
+          "section_point": 0,
+          "position_m": [
+            -0.4083259370835711,
+            112.04037749763236,
+            2.410929906679968
+          ],
+          "weight_m": 0.01666666750000445
+        },
+        {
+          "element": 4452,
+          "integration_point": 5,
+          "section_point": 0,
+          "position_m": [
+            -0.4083259370835712,
+            112.0596225075676,
+            2.4109299066799683
+          ],
+          "weight_m": 0.01666666750000445
+        },
+        {
+          "element": 6756,
+          "integration_point": 1,
+          "section_point": 0,
+          "position_m": [
+            -0.4083259370835711,
+            112.07371083176594,
+            2.410929906679968
+          ],
+          "weight_m": 0.016666665449996287
+        },
+        {
+          "element": 6756,
+          "integration_point": 5,
+          "section_point": 0,
+          "position_m": [
+            -0.4083259370835712,
+            112.09295583933405,
+            2.4109299066799683
+          ],
+          "weight_m": 0.016666665449996287
+        }
+      ],
+      "inside_steel_bottom_projection": true,
+      "inside_bottom_bearing_projection": true
+    },
+    {
+      "id": "C6756_L2",
+      "anchor_element": 6756,
+      "role": "wind_and_combination",
+      "elements_bottom_to_top": [
+        2148,
+        4452,
+        6756
+      ],
+      "reference_xy_note": "global X/Z footprint; global Y is thickness",
+      "y_bottom_m": 112.0,
+      "y_top_m": 112.100000001,
+      "thickness_m": 0.10000000099999795,
+      "basis_rows_r_t_y": [
+        [
+          -0.17186372592179616,
+          0,
+          0.9851207335714125
+        ],
+        [
+          0.9851207335714125,
+          0,
+          0.17186372592179616
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "points": [
+        {
+          "element": 2148,
+          "integration_point": 2,
+          "section_point": 0,
+          "position_m": [
+            -0.4201977972053562,
+            112.00704416255351,
+            2.408568533050374
+          ],
+          "weight_m": 0.016666667549998238
+        },
+        {
+          "element": 2148,
+          "integration_point": 6,
+          "section_point": 0,
+          "position_m": [
+            -0.42019779720535616,
+            112.02628917254648,
+            2.4085685330503734
+          ],
+          "weight_m": 0.016666667549998238
+        },
+        {
+          "element": 4452,
+          "integration_point": 2,
+          "section_point": 0,
+          "position_m": [
+            -0.4201977972053562,
+            112.04037749763236,
+            2.408568533050374
+          ],
+          "weight_m": 0.01666666750000445
+        },
+        {
+          "element": 4452,
+          "integration_point": 6,
+          "section_point": 0,
+          "position_m": [
+            -0.42019779720535616,
+            112.05962250756761,
+            2.4085685330503734
+          ],
+          "weight_m": 0.01666666750000445
+        },
+        {
+          "element": 6756,
+          "integration_point": 2,
+          "section_point": 0,
+          "position_m": [
+            -0.4201977972053562,
+            112.07371083176594,
+            2.408568533050374
+          ],
+          "weight_m": 0.016666665449996287
+        },
+        {
+          "element": 6756,
+          "integration_point": 6,
+          "section_point": 0,
+          "position_m": [
+            -0.42019779720535616,
+            112.09295583933405,
+            2.4085685330503734
+          ],
+          "weight_m": 0.016666665449996287
+        }
+      ],
+      "inside_steel_bottom_projection": true,
+      "inside_bottom_bearing_projection": true
+    },
+    {
+      "id": "C6756_L3",
+      "anchor_element": 6756,
+      "role": "wind_and_combination",
+      "elements_bottom_to_top": [
+        2148,
+        4452,
+        6756
+      ],
+      "reference_xy_note": "global X/Z footprint; global Y is thickness",
+      "y_bottom_m": 112.0,
+      "y_top_m": 112.100000001,
+      "thickness_m": 0.10000000099999795,
+      "basis_rows_r_t_y": [
+        [
+          -0.16698648486962056,
+          0,
+          0.9859591846881329
+        ],
+        [
+          0.9859591846881329,
+          0,
+          0.16698648486962056
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "points": [
+        {
+          "element": 2148,
+          "integration_point": 3,
+          "section_point": 0,
+          "position_m": [
+            -0.41265686079464375,
+            112.00704416255351,
+            2.4365015069496256
+          ],
+          "weight_m": 0.016666667549998238
+        },
+        {
+          "element": 2148,
+          "integration_point": 7,
+          "section_point": 0,
+          "position_m": [
+            -0.4126568607946437,
+            112.02628917254647,
+            2.436501506949626
+          ],
+          "weight_m": 0.016666667549998238
+        },
+        {
+          "element": 4452,
+          "integration_point": 3,
+          "section_point": 0,
+          "position_m": [
+            -0.41265686079464375,
+            112.04037749763236,
+            2.4365015069496256
+          ],
+          "weight_m": 0.01666666750000445
+        },
+        {
+          "element": 4452,
+          "integration_point": 7,
+          "section_point": 0,
+          "position_m": [
+            -0.4126568607946437,
+            112.05962250756761,
+            2.436501506949626
+          ],
+          "weight_m": 0.01666666750000445
+        },
+        {
+          "element": 6756,
+          "integration_point": 3,
+          "section_point": 0,
+          "position_m": [
+            -0.41265686079464375,
+            112.07371083176595,
+            2.4365015069496256
+          ],
+          "weight_m": 0.016666665449996287
+        },
+        {
+          "element": 6756,
+          "integration_point": 7,
+          "section_point": 0,
+          "position_m": [
+            -0.4126568607946437,
+            112.09295583933404,
+            2.436501506949626
+          ],
+          "weight_m": 0.016666665449996287
+        }
+      ],
+      "inside_steel_bottom_projection": false,
+      "inside_bottom_bearing_projection": true
+    },
+    {
+      "id": "C6756_L4",
+      "anchor_element": 6756,
+      "role": "wind_and_combination",
+      "elements_bottom_to_top": [
+        2148,
+        4452,
+        6756
+      ],
+      "reference_xy_note": "global X/Z footprint; global Y is thickness",
+      "y_bottom_m": 112.0,
+      "y_top_m": 112.100000001,
+      "thickness_m": 0.10000000099999795,
+      "basis_rows_r_t_y": [
+        [
+          -0.17186372959713814,
+          0,
+          0.985120732930214
+        ],
+        [
+          0.985120732930214,
+          0,
+          0.17186372959713814
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "points": [
+        {
+          "element": 2148,
+          "integration_point": 4,
+          "section_point": 0,
+          "position_m": [
+            -0.42465463591642877,
+            112.00704416255351,
+            2.4341150233200315
+          ],
+          "weight_m": 0.016666667549998238
+        },
+        {
+          "element": 2148,
+          "integration_point": 8,
+          "section_point": 0,
+          "position_m": [
+            -0.42465463591642877,
+            112.02628917254647,
+            2.4341150233200315
+          ],
+          "weight_m": 0.016666667549998238
+        },
+        {
+          "element": 4452,
+          "integration_point": 4,
+          "section_point": 0,
+          "position_m": [
+            -0.42465463591642877,
+            112.04037749763236,
+            2.4341150233200315
+          ],
+          "weight_m": 0.01666666750000445
+        },
+        {
+          "element": 4452,
+          "integration_point": 8,
+          "section_point": 0,
+          "position_m": [
+            -0.42465463591642877,
+            112.05962250756761,
+            2.4341150233200315
+          ],
+          "weight_m": 0.01666666750000445
+        },
+        {
+          "element": 6756,
+          "integration_point": 4,
+          "section_point": 0,
+          "position_m": [
+            -0.42465463591642877,
+            112.07371083176594,
+            2.4341150233200315
+          ],
+          "weight_m": 0.016666665449996287
+        },
+        {
+          "element": 6756,
+          "integration_point": 8,
+          "section_point": 0,
+          "position_m": [
+            -0.42465463591642877,
+            112.09295583933405,
+            2.4341150233200315
+          ],
+          "weight_m": 0.016666665449996287
+        }
+      ],
+      "inside_steel_bottom_projection": false,
+      "inside_bottom_bearing_projection": true
+    },
+    {
+      "id": "C6734_L1",
+      "anchor_element": 6734,
+      "role": "earthquake_envelope",
+      "elements_bottom_to_top": [
+        2126,
+        4430,
+        6734
+      ],
+      "reference_xy_note": "global X/Z footprint; global Y is thickness",
+      "y_bottom_m": 112.0,
+      "y_top_m": 112.100000001,
+      "thickness_m": 0.10000000099999795,
+      "basis_rows_r_t_y": [
+        [
+          0.48610449503259323,
+          0,
+          0.8739006922466119
+        ],
+        [
+          0.8739006922466119,
+          0,
+          -0.48610449503259323
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "points": [
+        {
+          "element": 2126,
+          "integration_point": 1,
+          "section_point": 0,
+          "position_m": [
+            1.1896240420967306,
+            112.00704416255351,
+            2.138662128256682
+          ],
+          "weight_m": 0.016666667549998238
+        },
+        {
+          "element": 2126,
+          "integration_point": 5,
+          "section_point": 0,
+          "position_m": [
+            1.1896240420967303,
+            112.02628917254647,
+            2.1386621282566813
+          ],
+          "weight_m": 0.016666667549998238
+        },
+        {
+          "element": 4430,
+          "integration_point": 1,
+          "section_point": 0,
+          "position_m": [
+            1.1896240420967306,
+            112.04037749763236,
+            2.138662128256682
+          ],
+          "weight_m": 0.01666666750000445
+        },
+        {
+          "element": 4430,
+          "integration_point": 5,
+          "section_point": 0,
+          "position_m": [
+            1.1896240420967303,
+            112.0596225075676,
+            2.1386621282566813
+          ],
+          "weight_m": 0.01666666750000445
+        },
+        {
+          "element": 6734,
+          "integration_point": 1,
+          "section_point": 0,
+          "position_m": [
+            1.1896240420967306,
+            112.07371083176594,
+            2.138662128256682
+          ],
+          "weight_m": 0.016666665449996287
+        },
+        {
+          "element": 6734,
+          "integration_point": 5,
+          "section_point": 0,
+          "position_m": [
+            1.1896240420967303,
+            112.09295583933405,
+            2.1386621282566813
+          ],
+          "weight_m": 0.016666665449996287
+        }
+      ],
+      "inside_steel_bottom_projection": true,
+      "inside_bottom_bearing_projection": true
+    },
+    {
+      "id": "C6734_L2",
+      "anchor_element": 6734,
+      "role": "earthquake_envelope",
+      "elements_bottom_to_top": [
+        2126,
+        4430,
+        6734
+      ],
+      "reference_xy_note": "global X/Z footprint; global Y is thickness",
+      "y_bottom_m": 112.0,
+      "y_top_m": 112.100000001,
+      "thickness_m": 0.10000000099999795,
+      "basis_rows_r_t_y": [
+        [
+          0.4683146308568572,
+          0,
+          0.8835617728972919
+        ],
+        [
+          0.8835617728972919,
+          0,
+          -0.4683146308568572
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "points": [
+        {
+          "element": 2126,
+          "integration_point": 2,
+          "section_point": 0,
+          "position_m": [
+            1.1451743644854018,
+            112.00704416255351,
+            2.1605822775810797
+          ],
+          "weight_m": 0.016666667549998238
+        },
+        {
+          "element": 2126,
+          "integration_point": 6,
+          "section_point": 0,
+          "position_m": [
+            1.1451743644854018,
+            112.02628917254648,
+            2.16058227758108
+          ],
+          "weight_m": 0.016666667549998238
+        },
+        {
+          "element": 4430,
+          "integration_point": 2,
+          "section_point": 0,
+          "position_m": [
+            1.1451743644854018,
+            112.04037749763236,
+            2.1605822775810797
+          ],
+          "weight_m": 0.01666666750000445
+        },
+        {
+          "element": 4430,
+          "integration_point": 6,
+          "section_point": 0,
+          "position_m": [
+            1.1451743644854018,
+            112.05962250756761,
+            2.16058227758108
+          ],
+          "weight_m": 0.01666666750000445
+        },
+        {
+          "element": 6734,
+          "integration_point": 2,
+          "section_point": 0,
+          "position_m": [
+            1.1451743644854018,
+            112.07371083176594,
+            2.1605822775810797
+          ],
+          "weight_m": 0.016666665449996287
+        },
+        {
+          "element": 6734,
+          "integration_point": 6,
+          "section_point": 0,
+          "position_m": [
+            1.1451743644854018,
+            112.09295583933405,
+            2.16058227758108
+          ],
+          "weight_m": 0.016666665449996287
+        }
+      ],
+      "inside_steel_bottom_projection": true,
+      "inside_bottom_bearing_projection": true
+    },
+    {
+      "id": "C6734_L3",
+      "anchor_element": 6734,
+      "role": "earthquake_envelope",
+      "elements_bottom_to_top": [
+        2126,
+        4430,
+        6734
+      ],
+      "reference_xy_note": "global X/Z footprint; global Y is thickness",
+      "y_bottom_m": 112.0,
+      "y_top_m": 112.100000001,
+      "thickness_m": 0.10000000099999795,
+      "basis_rows_r_t_y": [
+        [
+          0.4861045001594872,
+          0,
+          0.8739006893947935
+        ],
+        [
+          0.8739006893947935,
+          0,
+          -0.4861045001594872
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "points": [
+        {
+          "element": 2126,
+          "integration_point": 3,
+          "section_point": 0,
+          "position_m": [
+            1.2022417955145979,
+            112.00704416255351,
+            2.1613458290855863
+          ],
+          "weight_m": 0.016666667549998238
+        },
+        {
+          "element": 2126,
+          "integration_point": 7,
+          "section_point": 0,
+          "position_m": [
+            1.2022417955145979,
+            112.02628917254647,
+            2.161345829085586
+          ],
+          "weight_m": 0.016666667549998238
+        },
+        {
+          "element": 4430,
+          "integration_point": 3,
+          "section_point": 0,
+          "position_m": [
+            1.2022417955145979,
+            112.04037749763236,
+            2.1613458290855863
+          ],
+          "weight_m": 0.01666666750000445
+        },
+        {
+          "element": 4430,
+          "integration_point": 7,
+          "section_point": 0,
+          "position_m": [
+            1.2022417955145979,
+            112.05962250756761,
+            2.161345829085586
+          ],
+          "weight_m": 0.01666666750000445
+        },
+        {
+          "element": 6734,
+          "integration_point": 3,
+          "section_point": 0,
+          "position_m": [
+            1.2022417955145979,
+            112.07371083176595,
+            2.1613458290855863
+          ],
+          "weight_m": 0.016666665449996287
+        },
+        {
+          "element": 6734,
+          "integration_point": 7,
+          "section_point": 0,
+          "position_m": [
+            1.2022417955145979,
+            112.09295583933404,
+            2.161345829085586
+          ],
+          "weight_m": 0.016666665449996287
+        }
+      ],
+      "inside_steel_bottom_projection": true,
+      "inside_bottom_bearing_projection": true
+    },
+    {
+      "id": "C6734_L4",
+      "anchor_element": 6734,
+      "role": "earthquake_envelope",
+      "elements_bottom_to_top": [
+        2126,
+        4430,
+        6734
+      ],
+      "reference_xy_note": "global X/Z footprint; global Y is thickness",
+      "y_bottom_m": 112.0,
+      "y_top_m": 112.100000001,
+      "thickness_m": 0.10000000099999795,
+      "basis_rows_r_t_y": [
+        [
+          0.46831462456686584,
+          0,
+          0.8835617762311786
+        ],
+        [
+          0.8835617762311786,
+          0,
+          -0.46831462456686584
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "points": [
+        {
+          "element": 2126,
+          "integration_point": 4,
+          "section_point": 0,
+          "position_m": [
+            1.1573206479032694,
+            112.00704416255351,
+            2.1834985150766517
+          ],
+          "weight_m": 0.016666667549998238
+        },
+        {
+          "element": 2126,
+          "integration_point": 8,
+          "section_point": 0,
+          "position_m": [
+            1.1573206479032692,
+            112.02628917254647,
+            2.1834985150766513
+          ],
+          "weight_m": 0.016666667549998238
+        },
+        {
+          "element": 4430,
+          "integration_point": 4,
+          "section_point": 0,
+          "position_m": [
+            1.1573206479032694,
+            112.04037749763236,
+            2.1834985150766517
+          ],
+          "weight_m": 0.01666666750000445
+        },
+        {
+          "element": 4430,
+          "integration_point": 8,
+          "section_point": 0,
+          "position_m": [
+            1.1573206479032692,
+            112.05962250756761,
+            2.1834985150766513
+          ],
+          "weight_m": 0.01666666750000445
+        },
+        {
+          "element": 6734,
+          "integration_point": 4,
+          "section_point": 0,
+          "position_m": [
+            1.1573206479032694,
+            112.07371083176594,
+            2.1834985150766517
+          ],
+          "weight_m": 0.016666665449996287
+        },
+        {
+          "element": 6734,
+          "integration_point": 8,
+          "section_point": 0,
+          "position_m": [
+            1.1573206479032692,
+            112.09295583933405,
+            2.1834985150766513
+          ],
+          "weight_m": 0.016666665449996287
+        }
+      ],
+      "inside_steel_bottom_projection": true,
+      "inside_bottom_bearing_projection": true
+    },
+    {
+      "id": "C6738_L1",
+      "anchor_element": 6738,
+      "role": "earthquake_same_phase",
+      "elements_bottom_to_top": [
+        2130,
+        4434,
+        6738
+      ],
+      "reference_xy_note": "global X/Z footprint; global Y is thickness",
+      "y_bottom_m": 112.0,
+      "y_top_m": 112.100000001,
+      "thickness_m": 0.10000000099999795,
+      "basis_rows_r_t_y": [
+        [
+          0.3483650658837578,
+          0,
+          0.9373589391859476
+        ],
+        [
+          0.9373589391859476,
+          0,
+          -0.3483650658837578
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "points": [
+        {
+          "element": 2130,
+          "integration_point": 1,
+          "section_point": 0,
+          "position_m": [
+            0.8518443424457949,
+            112.00704416255351,
+            2.2920894985864595
+          ],
+          "weight_m": 0.016666667549998238
+        },
+        {
+          "element": 2130,
+          "integration_point": 5,
+          "section_point": 0,
+          "position_m": [
+            0.851844342445795,
+            112.02628917254647,
+            2.2920894985864604
+          ],
+          "weight_m": 0.016666667549998238
+        },
+        {
+          "element": 4434,
+          "integration_point": 1,
+          "section_point": 0,
+          "position_m": [
+            0.8518443424457949,
+            112.04037749763236,
+            2.2920894985864595
+          ],
+          "weight_m": 0.01666666750000445
+        },
+        {
+          "element": 4434,
+          "integration_point": 5,
+          "section_point": 0,
+          "position_m": [
+            0.851844342445795,
+            112.0596225075676,
+            2.2920894985864604
+          ],
+          "weight_m": 0.01666666750000445
+        },
+        {
+          "element": 6738,
+          "integration_point": 1,
+          "section_point": 0,
+          "position_m": [
+            0.8518443424457949,
+            112.07371083176594,
+            2.2920894985864595
+          ],
+          "weight_m": 0.016666665449996287
+        },
+        {
+          "element": 6738,
+          "integration_point": 5,
+          "section_point": 0,
+          "position_m": [
+            0.851844342445795,
+            112.09295583933405,
+            2.2920894985864604
+          ],
+          "weight_m": 0.016666665449996287
+        }
+      ],
+      "inside_steel_bottom_projection": true,
+      "inside_bottom_bearing_projection": true
+    },
+    {
+      "id": "C6738_L2",
+      "anchor_element": 6738,
+      "role": "earthquake_same_phase",
+      "elements_bottom_to_top": [
+        2130,
+        4434,
+        6738
+      ],
+      "reference_xy_note": "global X/Z footprint; global Y is thickness",
+      "y_bottom_m": 112.0,
+      "y_top_m": 112.100000001,
+      "thickness_m": 0.10000000099999795,
+      "basis_rows_r_t_y": [
+        [
+          0.3437220054749727,
+          0,
+          0.9390714472031735
+        ],
+        [
+          0.9390714472031735,
+          0,
+          -0.3437220054749727
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "points": [
+        {
+          "element": 2130,
+          "integration_point": 2,
+          "section_point": 0,
+          "position_m": [
+            0.84038227544513,
+            112.00704416255351,
+            2.295980434873892
+          ],
+          "weight_m": 0.016666667549998238
+        },
+        {
+          "element": 2130,
+          "integration_point": 6,
+          "section_point": 0,
+          "position_m": [
+            0.8403822754451299,
+            112.02628917254648,
+            2.295980434873892
+          ],
+          "weight_m": 0.016666667549998238
+        },
+        {
+          "element": 4434,
+          "integration_point": 2,
+          "section_point": 0,
+          "position_m": [
+            0.84038227544513,
+            112.04037749763236,
+            2.295980434873892
+          ],
+          "weight_m": 0.01666666750000445
+        },
+        {
+          "element": 4434,
+          "integration_point": 6,
+          "section_point": 0,
+          "position_m": [
+            0.8403822754451299,
+            112.05962250756761,
+            2.295980434873892
+          ],
+          "weight_m": 0.01666666750000445
+        },
+        {
+          "element": 6738,
+          "integration_point": 2,
+          "section_point": 0,
+          "position_m": [
+            0.84038227544513,
+            112.07371083176594,
+            2.295980434873892
+          ],
+          "weight_m": 0.016666665449996287
+        },
+        {
+          "element": 6738,
+          "integration_point": 6,
+          "section_point": 0,
+          "position_m": [
+            0.8403822754451299,
+            112.09295583933405,
+            2.295980434873892
+          ],
+          "weight_m": 0.016666665449996287
+        }
+      ],
+      "inside_steel_bottom_projection": true,
+      "inside_bottom_bearing_projection": true
+    },
+    {
+      "id": "C6738_L3",
+      "anchor_element": 6738,
+      "role": "earthquake_same_phase",
+      "elements_bottom_to_top": [
+        2130,
+        4434,
+        6738
+      ],
+      "reference_xy_note": "global X/Z footprint; global Y is thickness",
+      "y_bottom_m": 112.0,
+      "y_top_m": 112.100000001,
+      "thickness_m": 0.10000000099999795,
+      "basis_rows_r_t_y": [
+        [
+          0.34836506999045735,
+          0,
+          0.9373589376597119
+        ],
+        [
+          0.9373589376597119,
+          0,
+          -0.34836506999045735
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "points": [
+        {
+          "element": 2130,
+          "integration_point": 3,
+          "section_point": 0,
+          "position_m": [
+            0.8608794432215365,
+            112.00704416255351,
+            2.316400551792774
+          ],
+          "weight_m": 0.016666667549998238
+        },
+        {
+          "element": 2130,
+          "integration_point": 7,
+          "section_point": 0,
+          "position_m": [
+            0.8608794432215365,
+            112.02628917254647,
+            2.316400551792774
+          ],
+          "weight_m": 0.016666667549998238
+        },
+        {
+          "element": 4434,
+          "integration_point": 3,
+          "section_point": 0,
+          "position_m": [
+            0.8608794432215365,
+            112.04037749763236,
+            2.316400551792774
+          ],
+          "weight_m": 0.01666666750000445
+        },
+        {
+          "element": 4434,
+          "integration_point": 7,
+          "section_point": 0,
+          "position_m": [
+            0.8608794432215365,
+            112.05962250756761,
+            2.316400551792774
+          ],
+          "weight_m": 0.01666666750000445
+        },
+        {
+          "element": 6738,
+          "integration_point": 3,
+          "section_point": 0,
+          "position_m": [
+            0.8608794432215365,
+            112.07371083176595,
+            2.316400551792774
+          ],
+          "weight_m": 0.016666665449996287
+        },
+        {
+          "element": 6738,
+          "integration_point": 7,
+          "section_point": 0,
+          "position_m": [
+            0.8608794432215365,
+            112.09295583933404,
+            2.316400551792774
+          ],
+          "weight_m": 0.016666665449996287
+        }
+      ],
+      "inside_steel_bottom_projection": false,
+      "inside_bottom_bearing_projection": true
+    },
+    {
+      "id": "C6738_L4",
+      "anchor_element": 6738,
+      "role": "earthquake_same_phase",
+      "elements_bottom_to_top": [
+        2130,
+        4434,
+        6738
+      ],
+      "reference_xy_note": "global X/Z footprint; global Y is thickness",
+      "y_bottom_m": 112.0,
+      "y_top_m": 112.100000001,
+      "thickness_m": 0.10000000099999795,
+      "basis_rows_r_t_y": [
+        [
+          0.3437220122265667,
+          0,
+          0.939071444731933
+        ],
+        [
+          0.939071444731933,
+          0,
+          -0.3437220122265667
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "points": [
+        {
+          "element": 2130,
+          "integration_point": 4,
+          "section_point": 0,
+          "position_m": [
+            0.849295802887538,
+            112.00704416255351,
+            2.3203327347468723
+          ],
+          "weight_m": 0.016666667549998238
+        },
+        {
+          "element": 2130,
+          "integration_point": 8,
+          "section_point": 0,
+          "position_m": [
+            0.849295802887538,
+            112.02628917254647,
+            2.3203327347468727
+          ],
+          "weight_m": 0.016666667549998238
+        },
+        {
+          "element": 4434,
+          "integration_point": 4,
+          "section_point": 0,
+          "position_m": [
+            0.849295802887538,
+            112.04037749763236,
+            2.3203327347468723
+          ],
+          "weight_m": 0.01666666750000445
+        },
+        {
+          "element": 4434,
+          "integration_point": 8,
+          "section_point": 0,
+          "position_m": [
+            0.849295802887538,
+            112.05962250756761,
+            2.3203327347468727
+          ],
+          "weight_m": 0.01666666750000445
+        },
+        {
+          "element": 6738,
+          "integration_point": 4,
+          "section_point": 0,
+          "position_m": [
+            0.849295802887538,
+            112.07371083176594,
+            2.3203327347468723
+          ],
+          "weight_m": 0.016666665449996287
+        },
+        {
+          "element": 6738,
+          "integration_point": 8,
+          "section_point": 0,
+          "position_m": [
+            0.849295802887538,
+            112.09295583933405,
+            2.3203327347468727
+          ],
+          "weight_m": 0.016666665449996287
+        }
+      ],
+      "inside_steel_bottom_projection": false,
+      "inside_bottom_bearing_projection": true
+    },
+    {
+      "id": "C6649_L1",
+      "anchor_element": 6649,
+      "role": "historical_fatigue_element",
+      "elements_bottom_to_top": [
+        2041,
+        4345,
+        6649
+      ],
+      "reference_xy_note": "global X/Z footprint; global Y is thickness",
+      "y_bottom_m": 112.0,
+      "y_top_m": 112.100000001,
+      "thickness_m": 0.10000000099999795,
+      "basis_rows_r_t_y": [
+        [
+          0.17543153786084922,
+          0,
+          -0.98449163303899
+        ],
+        [
+          -0.98449163303899,
+          0,
+          -0.17543153786084922
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "points": [
+        {
+          "element": 2041,
+          "integration_point": 1,
+          "section_point": 0,
+          "position_m": [
+            0.41341294663765027,
+            112.00704416255351,
+            -2.3200023890663903
+          ],
+          "weight_m": 0.016666667549998238
+        },
+        {
+          "element": 2041,
+          "integration_point": 5,
+          "section_point": 0,
+          "position_m": [
+            0.41341294663765027,
+            112.02628917254647,
+            -2.320002389066391
+          ],
+          "weight_m": 0.016666667549998238
+        },
+        {
+          "element": 4345,
+          "integration_point": 1,
+          "section_point": 0,
+          "position_m": [
+            0.41341294663765027,
+            112.04037749763236,
+            -2.3200023890663903
+          ],
+          "weight_m": 0.01666666750000445
+        },
+        {
+          "element": 4345,
+          "integration_point": 5,
+          "section_point": 0,
+          "position_m": [
+            0.41341294663765027,
+            112.0596225075676,
+            -2.320002389066391
+          ],
+          "weight_m": 0.01666666750000445
+        },
+        {
+          "element": 6649,
+          "integration_point": 1,
+          "section_point": 0,
+          "position_m": [
+            0.41341294663765027,
+            112.07371083176594,
+            -2.3200023890663903
+          ],
+          "weight_m": 0.016666665449996287
+        },
+        {
+          "element": 6649,
+          "integration_point": 5,
+          "section_point": 0,
+          "position_m": [
+            0.41341294663765027,
+            112.09295583933405,
+            -2.320002389066391
+          ],
+          "weight_m": 0.016666665449996287
+        }
+      ],
+      "inside_steel_bottom_projection": false,
+      "inside_bottom_bearing_projection": true
+    },
+    {
+      "id": "C6649_L2",
+      "anchor_element": 6649,
+      "role": "historical_fatigue_element",
+      "elements_bottom_to_top": [
+        2041,
+        4345,
+        6649
+      ],
+      "reference_xy_note": "global X/Z footprint; global Y is thickness",
+      "y_bottom_m": 112.0,
+      "y_top_m": 112.100000001,
+      "thickness_m": 0.10000000099999795,
+      "basis_rows_r_t_y": [
+        [
+          0.18030141432195412,
+          0,
+          -0.9836114070065998
+        ],
+        [
+          -0.9836114070065998,
+          0,
+          -0.18030141432195412
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "points": [
+        {
+          "element": 2041,
+          "integration_point": 2,
+          "section_point": 0,
+          "position_m": [
+            0.42485218574427425,
+            112.00704416255351,
+            -2.3177270004302524
+          ],
+          "weight_m": 0.016666667549998238
+        },
+        {
+          "element": 2041,
+          "integration_point": 6,
+          "section_point": 0,
+          "position_m": [
+            0.4248521857442742,
+            112.02628917254648,
+            -2.317727000430253
+          ],
+          "weight_m": 0.016666667549998238
+        },
+        {
+          "element": 4345,
+          "integration_point": 2,
+          "section_point": 0,
+          "position_m": [
+            0.42485218574427425,
+            112.04037749763236,
+            -2.3177270004302524
+          ],
+          "weight_m": 0.01666666750000445
+        },
+        {
+          "element": 4345,
+          "integration_point": 6,
+          "section_point": 0,
+          "position_m": [
+            0.4248521857442742,
+            112.05962250756761,
+            -2.317727000430253
+          ],
+          "weight_m": 0.01666666750000445
+        },
+        {
+          "element": 6649,
+          "integration_point": 2,
+          "section_point": 0,
+          "position_m": [
+            0.42485218574427425,
+            112.07371083176594,
+            -2.3177270004302524
+          ],
+          "weight_m": 0.016666665449996287
+        },
+        {
+          "element": 6649,
+          "integration_point": 6,
+          "section_point": 0,
+          "position_m": [
+            0.4248521857442742,
+            112.09295583933405,
+            -2.317727000430253
+          ],
+          "weight_m": 0.016666665449996287
+        }
+      ],
+      "inside_steel_bottom_projection": false,
+      "inside_bottom_bearing_projection": true
+    },
+    {
+      "id": "C6649_L3",
+      "anchor_element": 6649,
+      "role": "historical_fatigue_element",
+      "elements_bottom_to_top": [
+        2041,
+        4345,
+        6649
+      ],
+      "reference_xy_note": "global X/Z footprint; global Y is thickness",
+      "y_bottom_m": 112.0,
+      "y_top_m": 112.100000001,
+      "thickness_m": 0.10000000099999795,
+      "basis_rows_r_t_y": [
+        [
+          0.17543152823489055,
+          0,
+          -0.9844916347542881
+        ],
+        [
+          -0.9844916347542881,
+          0,
+          -0.17543152823489055
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "points": [
+        {
+          "element": 2041,
+          "integration_point": 3,
+          "section_point": 0,
+          "position_m": [
+            0.42352182292239243,
+            112.00704416255351,
+            -2.376731799569747
+          ],
+          "weight_m": 0.016666667549998238
+        },
+        {
+          "element": 2041,
+          "integration_point": 7,
+          "section_point": 0,
+          "position_m": [
+            0.4235218229223924,
+            112.02628917254647,
+            -2.376731799569747
+          ],
+          "weight_m": 0.016666667549998238
+        },
+        {
+          "element": 4345,
+          "integration_point": 3,
+          "section_point": 0,
+          "position_m": [
+            0.42352182292239243,
+            112.04037749763236,
+            -2.376731799569747
+          ],
+          "weight_m": 0.01666666750000445
+        },
+        {
+          "element": 4345,
+          "integration_point": 7,
+          "section_point": 0,
+          "position_m": [
+            0.4235218229223924,
+            112.05962250756761,
+            -2.376731799569747
+          ],
+          "weight_m": 0.01666666750000445
+        },
+        {
+          "element": 6649,
+          "integration_point": 3,
+          "section_point": 0,
+          "position_m": [
+            0.42352182292239243,
+            112.07371083176595,
+            -2.376731799569747
+          ],
+          "weight_m": 0.016666665449996287
+        },
+        {
+          "element": 6649,
+          "integration_point": 7,
+          "section_point": 0,
+          "position_m": [
+            0.4235218229223924,
+            112.09295583933404,
+            -2.376731799569747
+          ],
+          "weight_m": 0.016666665449996287
+        }
+      ],
+      "inside_steel_bottom_projection": false,
+      "inside_bottom_bearing_projection": true
+    },
+    {
+      "id": "C6649_L4",
+      "anchor_element": 6649,
+      "role": "historical_fatigue_element",
+      "elements_bottom_to_top": [
+        2041,
+        4345,
+        6649
+      ],
+      "reference_xy_note": "global X/Z footprint; global Y is thickness",
+      "y_bottom_m": 112.0,
+      "y_top_m": 112.100000001,
+      "thickness_m": 0.10000000099999795,
+      "basis_rows_r_t_y": [
+        [
+          0.18030141352455276,
+          0,
+          -0.9836114071527681
+        ],
+        [
+          -0.9836114071527681,
+          0,
+          -0.18030141352455276
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "points": [
+        {
+          "element": 2041,
+          "integration_point": 4,
+          "section_point": 0,
+          "position_m": [
+            0.43524078669568306,
+            112.00704416255351,
+            -2.374400700933609
+          ],
+          "weight_m": 0.016666667549998238
+        },
+        {
+          "element": 2041,
+          "integration_point": 8,
+          "section_point": 0,
+          "position_m": [
+            0.43524078669568306,
+            112.02628917254647,
+            -2.3744007009336094
+          ],
+          "weight_m": 0.016666667549998238
+        },
+        {
+          "element": 4345,
+          "integration_point": 4,
+          "section_point": 0,
+          "position_m": [
+            0.43524078669568306,
+            112.04037749763236,
+            -2.374400700933609
+          ],
+          "weight_m": 0.01666666750000445
+        },
+        {
+          "element": 4345,
+          "integration_point": 8,
+          "section_point": 0,
+          "position_m": [
+            0.43524078669568306,
+            112.05962250756761,
+            -2.3744007009336094
+          ],
+          "weight_m": 0.01666666750000445
+        },
+        {
+          "element": 6649,
+          "integration_point": 4,
+          "section_point": 0,
+          "position_m": [
+            0.43524078669568306,
+            112.07371083176594,
+            -2.374400700933609
+          ],
+          "weight_m": 0.016666665449996287
+        },
+        {
+          "element": 6649,
+          "integration_point": 8,
+          "section_point": 0,
+          "position_m": [
+            0.43524078669568306,
+            112.09295583933405,
+            -2.3744007009336094
+          ],
+          "weight_m": 0.016666665449996287
+        }
+      ],
+      "inside_steel_bottom_projection": false,
+      "inside_bottom_bearing_projection": true
+    }
+  ],
+  "native_tie_cards": [
+    "*Tie, name=TIE_C31_FLANGE-1, adjust=no, position tolerance=0.0001\nCSEG_31-1.SURF_TOP, FLANGE_SOLID-1.SURF_BEARING",
+    "*Tie, name=TIE_S01_FLANGE-1, adjust=no, position tolerance=0.0001\nSSEG_01-1.SURF_BOTTOM, FLANGE_SOLID-1.SURF_TOP"
+  ],
+  "sources": [
+    "https://docs.software.vt.edu/abaqusv2025/English/SIMACAEELMRefMap/simaelm-r-3delem.htm",
+    "https://docs.software.vt.edu/abaqusv2025/English/SIMA3DXRefImages/e3dsolid-int-pts-nls.png",
+    "https://docs.software.vt.edu/abaqusv2025/English/SIMACAETHERefMap/simathe-c-stresslinear.htm"
+  ],
+  "solver_invoked": false,
+  "scope": "Geometric sampling preparation and exact original interface mapping, not measured stress or damage."
+}

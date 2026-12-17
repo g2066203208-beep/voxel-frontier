@@ -774,6 +774,14 @@
           "has_math": false
         },
         {
+          "id": "toc-sec17-heading",
+          "kind": "text",
+          "style": "Normal",
+          "text": "　　5.3.3 控制积分点定位与板厚应力分解",
+          "has_math": false,
+          "has_media": false
+        },
+        {
           "id": "toc-adv31-ch5-4",
           "kind": "text",
           "style": "Normal",
@@ -9190,6 +9198,125 @@
           "has_media": false
         },
         {
+          "id": "sec17-heading",
+          "kind": "h3",
+          "style": "论文二级标题",
+          "text": "5.3.3 控制积分点定位与板厚应力分解",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "sec17-location",
+          "kind": "text",
+          "style": "Normal",
+          "text": "按C3D8I原生节点连接关系和积分点编号[68]，计算表5-4所列控制材料点在未变形参考构形中的位置。三个动态控制积分点距法兰上表面均为7.044 mm，其垂直投影同时位于上部钢塔底壁投影带与下部承压范围内。风与组合作用的6756号单元第6积分点，距实际钢壁内边界的平面最短距离为19.063 mm；地震控制点6734号单元第5积分点相应距离为7.369 mm。表5-3的单元质心与本表的积分点属于不同几何位置，分别用于区域定位与材料点分析。",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "sec17-table-cap",
+          "kind": "caption",
+          "style": "表题",
+          "text": "表5-4　法兰动态控制积分点及贯穿板厚的单元列",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "sec17-table",
+          "kind": "table",
+          "rows": [
+            [
+              "控制工况",
+              "单元/积分点",
+              "参考半径/m",
+              "距上表面/mm",
+              "钢壁内边距离/mm",
+              "自下而上单元列"
+            ],
+            [
+              "风及组合作用",
+              "6756/6",
+              "2.444948",
+              "7.044",
+              "19.063",
+              "2148—4452—6756"
+            ],
+            [
+              "地震包络",
+              "6734/5",
+              "2.447260",
+              "7.044",
+              "7.369",
+              "2126—4430—6734"
+            ],
+            [
+              "地震27 s相位",
+              "6738/6",
+              "2.444948",
+              "7.044",
+              "19.063",
+              "2130—4434—6738"
+            ]
+          ],
+          "evidence_scope": {
+            "source": "research/wind-tower/manuscript-history/2026-12-17-flange-sections/receipt.json",
+            "quantity": "undeformed_reference_geometry",
+            "source_inp_sha256": "5eb50f015b4137af578eeeba3680646f022c5b3bd613c65710d017cf5cd4744f"
+          }
+        },
+        {
+          "id": "sec17-paths",
+          "kind": "text",
+          "style": "Normal",
+          "text": "由控制单元的平面投影识别厚度方向相邻单元，形成三列动态控制区域和一列既有疲劳热点区域。每列包含3个实体单元，并对应4条固定平面位置的取值线；每条线沿100 mm板厚包含6个原始积分点，合计12个单元、16条线、96个取样点。应力六分量按相同材料点和时刻读取，再转换至径向、环向及竖向基底，以比较钢壁传力带内的板厚变化。",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "sec17-method",
+          "kind": "text",
+          "style": "Normal",
+          "text": "采用三维截面的膜应力与线性弯曲分解[68]。以板厚中面为原点、ζ为厚度坐标，t为实际板厚，对同一应力分量定义",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "sec17-eq1",
+          "kind": "text",
+          "style": "Normal",
+          "text": "（5-6）",
+          "has_math": true,
+          "has_media": false,
+          "equation_label": "5-6",
+          "equation_latex": "\\sigma_{ij}^{\\mathrm m}=\\frac{1}{t}\\int_{-t/2}^{t/2}\\sigma_{ij}(\\zeta)\\,\\mathrm d\\zeta,\\qquad \\sigma_{ij}^{\\mathrm b,+}=\\frac{6}{t^2}\\int_{-t/2}^{t/2}\\sigma_{ij}(\\zeta)\\,\\zeta\\,\\mathrm d\\zeta"
+        },
+        {
+          "id": "sec17-definition",
+          "kind": "text",
+          "style": "Normal",
+          "text": "式中，σᵐ为厚度平均分量，σᵇ,⁺为上表面的线性弯曲分量，下表面取相反值。径向、环向及面内剪应力用于比较膜力与板弯曲；竖向正应力及横向剪应力保留为单独传力指标。线性部分和取样点剩余部分分别为",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "sec17-eq2",
+          "kind": "text",
+          "style": "Normal",
+          "text": "（5-7）",
+          "has_math": true,
+          "has_media": false,
+          "equation_label": "5-7",
+          "equation_latex": "\\sigma_{ij}^{\\mathrm{lin}}(\\zeta)=\\sigma_{ij}^{\\mathrm m}+\\frac{2\\zeta}{t}\\sigma_{ij}^{\\mathrm b,+},\\qquad \\sigma_{ij}^{\\mathrm p}(\\zeta)=\\sigma_{ij}(\\zeta)-\\sigma_{ij}^{\\mathrm{lin}}(\\zeta)"
+        },
+        {
+          "id": "sec17-implementation",
+          "kind": "text",
+          "style": "Normal",
+          "text": "沿各层原生积分点采用两点高斯求积，在统一局部坐标下先对六个分量积分，再由膜、弯曲及其组合张量计算等效应力。该分解用于辨别厚度平均承载、板弯曲及剩余非线性分布，保持截面力和力矩一致；与同点塑性应变、相邻单元分布共同用于选择改进参数。",
+          "has_math": false,
+          "has_media": false
+        },
+        {
           "id": "adv31-ch5-4",
           "kind": "h2",
           "style": "论文一级标题",
@@ -9886,6 +10013,19 @@
           "text": "[67] PADRÓN L A, CARBONARI S, DEZI F, et al. Seismic response of large offshore wind turbines on monopile foundations including dynamic soil–structure interaction[J]. Ocean Engineering, 2022, 257:111653. DOI:10.1016/j.oceaneng.2022.111653."
         },
         {
+          "id": "sec17-reference",
+          "kind": "text",
+          "style": "Normal",
+          "has_math": false,
+          "has_media": false,
+          "text": "[68] DASSAULT SYSTÈMES. Abaqus 2025 Documentation: Three-Dimensional Solid Element Library; Computing the Stress Components[EB/OL]. 2025[2026-12-17].",
+          "source_urls": [
+            "https://docs.software.vt.edu/abaqusv2025/English/SIMACAEELMRefMap/simaelm-r-3delem.htm",
+            "https://docs.software.vt.edu/abaqusv2025/English/SIMA3DXRefImages/e3dsolid-int-pts-nls.png",
+            "https://docs.software.vt.edu/abaqusv2025/English/SIMACAETHERefMap/simathe-c-stresslinear.htm"
+          ]
+        },
+        {
           "id": "v32-acknowledgments",
           "kind": "h1",
           "style": "论文章标题",
@@ -10192,6 +10332,33 @@
       ],
       "solver_invoked": false,
       "raw_stress_history_recomputed": false
+    },
+    "flange_section_method_20261217": {
+      "parent_commit": "f4a4c7da6e083b46aa9b90cf3ed64b4146591045",
+      "parent_manuscript_sha256": "149eba6e1f669284a4b81a03c8054e8c9918a559f6a16b99e7ef6e969135f79b",
+      "added_block_ids": [
+        "sec17-heading",
+        "sec17-location",
+        "sec17-table-cap",
+        "sec17-table",
+        "sec17-paths",
+        "sec17-method",
+        "sec17-eq1",
+        "sec17-definition",
+        "sec17-eq2",
+        "sec17-implementation",
+        "toc-sec17-heading",
+        "sec17-reference"
+      ],
+      "new_table": "5-4",
+      "new_equations": [
+        "5-6",
+        "5-7"
+      ],
+      "official_reference_number": 68,
+      "geometry_receipt": "research/wind-tower/manuscript-history/2026-12-17-flange-sections/receipt.json",
+      "solver_invoked": false,
+      "new_stress_history_generated": false
     }
   },
   "publication_state": {

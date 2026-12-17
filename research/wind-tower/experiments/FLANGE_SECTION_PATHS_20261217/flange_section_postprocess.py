@@ -88,7 +88,7 @@ def process(planfile:Path,history:Path,out:Path):
     for typ in ('membrane','bending_top','sampled_residual_abs_peak'):
         headers += [typ+'_'+c+'_MPa' for c in LOCAL]
     headers += ['N_rr_MN_per_m','N_tt_MN_per_m','N_rt_MN_per_m','M_rr_MNm_per_m','M_tt_MNm_per_m','M_rt_MNm_per_m','membrane_mises_MPa','linear_top_mises_MPa','linear_bottom_mises_MPa','force_residual_MN_per_m','moment_residual_MNm_per_m']
-    with history.open(newline='',encoding='utf8-sig') as source,(out/'section_components.csv').open('w',newline='') as target:
+    with history.open(newline='',encoding='utf-8-sig') as source,(out/'section_components.csv').open('w',newline='') as target:
         reader=csv.DictReader(source);writer=csv.writer(target);writer.writerow(headers)
         for step,frame,time,values in frame_rows(reader):
             if not required<=set(values):raise ValueError('Missing original section samples: '+str(sorted(required-set(values))[:8]))
