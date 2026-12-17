@@ -1,0 +1,137 @@
+name: Prepare flange local-thickness comparison and targeted native read
+on:
+  push:
+    branches: [research/flange-improvement-prep-20261217]
+    paths:
+      - '.github/workflows/flange-improvement-prep-20261217.yml'
+      - 'research/wind-tower/experiments/FLANGE_IMPROVEMENT_PREP_20261217/**'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: flange-improvement-prep-20261217
+  cancel-in-progress: false
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/flange-improvement-prep-20261217
+          sparse-checkout: |
+            public/thesis-studio
+            scripts
+            research/wind-tower/experiments/FLANGE_IMPROVEMENT_PREP_20261217
+            research/wind-tower/experiments/FLANGE_SECTION_PATHS_20261217
+            research/wind-tower/experiments/ISSUE52_RIGID_REFERENCE_20261216
+            research/wind-tower/reviews/repair-20261217
+            research/wind-tower/manuscript-history/2026-12-17-flange-total-stress
+            research/wind-tower/manuscript-history/2026-12-17-flange-sections
+            research/wind-tower/manuscript-history/2026-12-17-flange-return
+            research/wind-tower/manuscript-history/2026-12-17-flange-improvement-prep
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Recover original input and compute interface-preserving geometry
+        run: |
+          set -euo pipefail
+          pip install numpy==1.26.4
+          python - <<'PY'
+          import hashlib,json,zipfile,sys
+          from pathlib import Path
+          p=Path('public/thesis-studio/inp-archive/R57_NATIVE/R57_native_model.zip')
+          assert hashlib.sha256(p.read_bytes()).hexdigest()=='791ee44d20889fc54553cf58478ea9b507d3020032165b9a452cd16f1bd745ac'
+          with zipfile.ZipFile(p) as z:
+              assert z.testzip() is None
+              name=[x for x in z.namelist() if x.endswith('R57_NTM_PILOT.inp')];assert len(name)==1
+              raw=z.read(name[0])
+          assert hashlib.sha256(raw).hexdigest()=='5eb50f015b4137af578eeeba3680646f022c5b3bd613c65710d017cf5cd4744f'
+          native=Path('/tmp/improvement-original.inp');native.write_bytes(raw)
+          out=Path('research/wind-tower/manuscript-history/2026-12-17-flange-improvement-prep')
+          if (out/'receipt.json').exists():
+              r=json.loads((out/'receipt.json').read_text());assert r['source_inp_sha256']==hashlib.sha256(raw).hexdigest()
+              for n,v in r['files'].items():assert hashlib.sha256((out/n).read_bytes()).hexdigest()==v['sha256'],n
+              print('EXISTING_GEOMETRY_REUSED')
+          else:
+              sys.path.insert(0,'research/wind-tower/experiments/FLANGE_IMPROVEMENT_PREP_20261217')
+              from prepare import generate
+              generate(native,out)
+          PY
+      - name: Test small native-read interface and exact-part replacement without Abaqus
+        env:
+          CONTROL_PLAN: ${{ github.workspace }}/research/wind-tower/manuscript-history/2026-12-17-flange-improvement-prep/control_frame_plan.json
+        run: |
+          set -euo pipefail
+          python -m compileall -q research/wind-tower/experiments/FLANGE_IMPROVEMENT_PREP_20261217
+          python research/wind-tower/experiments/FLANGE_IMPROVEMENT_PREP_20261217/test_prepare.py 2>&1 | tee improvement-tests.log
+          python research/wind-tower/experiments/FLANGE_IMPROVEMENT_PREP_20261217/apply_variant.py --source /tmp/improvement-original.inp --variant G20 --out /tmp/G20-nonsubmitted.inp
+          python research/wind-tower/experiments/FLANGE_IMPROVEMENT_PREP_20261217/publish.py
+          node scripts/check-issue52-evidence-repair.cjs
+          node scripts/verify-studio-display.cjs
+      - name: Save computed geometry, data and comparison-method manuscript
+        run: |
+          set -euo pipefail
+          git config user.name 'CAE source-based structural research'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f --sparse research/wind-tower/manuscript-history/2026-12-17-flange-improvement-prep public/thesis-studio/editor-data/manuscript-advisor-v31.json scripts/check-issue52-evidence-repair.cjs
+          if ! git diff --cached --quiet; then
+            git commit -m 'thesis: define local thickness comparison around actual flange load paths and preserve generated parts'
+            for attempt in 1 2 3; do
+              git fetch --depth=30 origin research/flange-improvement-prep-20261217
+              git rebase FETCH_HEAD
+              if git push origin HEAD:research/flange-improvement-prep-20261217; then break; fi
+              test "$attempt" != 3
+            done
+          fi
+          git rev-parse HEAD > tested-improvement-commit.txt
+      - name: Install isolated current-manuscript browser check
+        run: |
+          npm install --prefix /tmp/improvement-browser --no-save --ignore-scripts playwright@1.55.0
+          /tmp/improvement-browser/node_modules/.bin/playwright install --with-deps chromium >/tmp/improvement-browser.log 2>&1 || { tail -60 /tmp/improvement-browser.log; exit 1; }
+      - name: Check actual current tables and preserved figures and equations
+        env:
+          NODE_PATH: /tmp/improvement-browser/node_modules
+          STUDIO_BASE_URL: http://127.0.0.1:8765/public/thesis-studio/
+        run: |
+          set -euo pipefail
+          mkdir -p artifacts/ui
+          python -m http.server 8765 --bind 127.0.0.1 >artifacts/ui/server.log 2>&1 &
+          server=$!
+          trap 'kill "$server"' EXIT
+          sleep 1
+          node scripts/check-current-reader-browser.cjs 2>&1 | tee artifacts/ui/current-reader.log
+          node <<'JS'
+          const {chromium}=require('playwright'),assert=require('node:assert/strict');
+          (async()=>{
+            const browser=await chromium.launch({headless:true,args:['--no-sandbox','--disable-dev-shm-usage']});
+            const page=await browser.newPage({viewport:{width:1440,height:1000},reducedMotion:'reduce'});
+            await page.goto(process.env.STUDIO_BASE_URL,{waitUntil:'domcontentloaded'});
+            await page.locator('button[data-view="thesis"]').click();
+            await page.locator('#thesis-reader .current-thesis-content[data-render-state="complete"]').waitFor({timeout:40000});
+            await page.addStyleTag({content:'*{scroll-behavior:auto!important;animation:none!important;transition:none!important}'});
+            for(const [id,rows] of [['imp17-layout-table',5],['imp17-geometry-table',3]]){
+              const block=page.locator('#current-'+id);assert.equal(await block.locator('tbody tr').count(),rows);
+              await block.evaluate(e=>e.scrollIntoView({behavior:'instant',block:'center'}));
+              await page.evaluate(()=>document.fonts.ready);await page.waitForTimeout(500);
+              await page.screenshot({path:'artifacts/ui/'+id+'.png',fullPage:false});
+            }
+            assert.equal(await page.locator('#current-imp17-thickness-equation .katex').count(),1);
+            await browser.close();console.log('LOCAL_THICKNESS_METHOD_DISPLAY_PASS');
+          })().catch(e=>{console.error(e);process.exit(1)});
+          JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: flange-local-thickness-preparation
+          path: |
+            research/wind-tower/manuscript-history/2026-12-17-flange-improvement-prep/
+            research/wind-tower/experiments/FLANGE_IMPROVEMENT_PREP_20261217/
+            artifacts/ui/
+            improvement-tests.log
+            tested-improvement-commit.txt
+          retention-days: 90
+          if-no-files-found: error
