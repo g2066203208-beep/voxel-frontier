@@ -1,0 +1,99 @@
+name: Publish prepared inner-ring inputs for Codex
+on:
+  push:
+    branches: [research/ch5-inner-ring-handoff-20261217]
+    paths:
+      - '.github/workflows/inner-ring-github-handoff-20261217.yml'
+      - 'research/wind-tower/experiments/FLANGE_INNER_RING_20261217/prepare.py'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: inner-ring-github-handoff-20261217
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/ch5-inner-ring-handoff-20261217
+          sparse-checkout: |
+            research/wind-tower/experiments/FLANGE_INNER_RING_20261217
+            research/wind-tower/manuscript-history/2026-12-17-inner-ring-study
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Recover source input from existing GitHub archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          id=$(gh api "repos/$GITHUB_REPOSITORY/releases/484239687/assets?per_page=100" --paginate --jq '.[] | select(.name == "paired-baseline-INPs.zip") | .id')
+          [[ "$id" =~ ^[0-9]+$ ]]
+          gh api -H 'Accept: application/octet-stream' "repos/$GITHUB_REPOSITORY/releases/assets/$id" > baseline.zip
+          python - <<'PY'
+          import zipfile,hashlib
+          from pathlib import Path
+          with zipfile.ZipFile('baseline.zip') as z:
+              assert z.testzip() is None
+              names=[n for n in z.namelist() if Path(n).name=='R57_EQ04.inp']
+              assert len(names)==1,names
+              data=z.read(names[0])
+          assert hashlib.sha256(data).hexdigest()=='c51650b7ba732546e45d0152399954793ea7962b6b29a08b9edcde844eb1eef5'
+          Path('baseline.inp').write_bytes(data)
+          PY
+      - name: Reproduce prepared files and verify the existing handoff fingerprints
+        run: |
+          set -euo pipefail
+          pip install numpy==1.26.4
+          python research/wind-tower/experiments/FLANGE_INNER_RING_20261217/prepare.py --inp baseline.inp --out generated
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib,json,zipfile,shutil,py_compile
+          source=Path('research/wind-tower/experiments/FLANGE_INNER_RING_20261217')
+          for p in source.glob('*.py'):py_compile.compile(str(p),doraise=True)
+          expected={'IR120_paired_EQ04_PREPARED_NOT_RUN.inp':'d588624d342e0a0ee02edbba8bf7dc7fd1025a12ecac34f407d605bfe0108766','IR140_paired_EQ04_PREPARED_NOT_RUN.inp':'43456910b5f424a487da1500b3ddc782a3f3a0dd3c816f54194959f83028833c'}
+          for name,h in expected.items():assert hashlib.sha256((Path('generated')/name).read_bytes()).hexdigest()==h,name
+          dest=Path('research/wind-tower/manuscript-history/2026-12-17-inner-ring-study/generated')
+          dest.mkdir(parents=True,exist_ok=True)
+          for p in Path('generated').iterdir():
+              if p.suffix!='.inp':shutil.copy2(p,dest/p.name)
+          archive=dest/'IR120_IR140_prepared_inputs.zip'
+          with zipfile.ZipFile(archive,'w',zipfile.ZIP_DEFLATED,compresslevel=9) as z:
+              for p in sorted(Path('generated').glob('*.inp')):z.write(p,p.name)
+          with zipfile.ZipFile(archive) as z:
+              assert z.testzip() is None
+              for n,h in expected.items():assert hashlib.sha256(z.read(n)).hexdigest()==h
+          manifest={'scope':'Exact prepared INP bytes reproduced from existing source; no Abaqus invocation','original_chat_handoff_zip_sha256':'c77811db83862d0c4045634860e92918a66ebf907a936bac9ac3cd40a1b5f554','inputs':expected,'github_input_zip_sha256':hashlib.sha256(archive.read_bytes()).hexdigest(),'github_input_zip_bytes':archive.stat().st_size,'solver_invoked':False,'native_data_check_performed':False}
+          (dest/'GITHUB_HANDOFF.json').write_text(json.dumps(manifest,indent=2)+'\n')
+          print('GITHUB_INPUTS_READY',json.dumps(manifest))
+          PY
+      - name: Save files in GitHub for direct Codex checkout
+        run: |
+          set -euo pipefail
+          git config user.name 'CAE GitHub handoff'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          target=research/wind-tower/manuscript-history/2026-12-17-inner-ring-study/generated
+          git add -f --sparse "$target"
+          if ! git diff --cached --quiet; then
+            git commit -m 'research: archive exact IR120 IR140 input bytes and calculation receipts for GitHub handoff'
+            for attempt in 1 2 3; do
+              git fetch --depth=40 origin research/ch5-inner-ring-handoff-20261217
+              git rebase FETCH_HEAD
+              if git push origin HEAD:research/ch5-inner-ring-handoff-20261217; then break; fi
+              test "$attempt" != 3
+            done
+          fi
+          git rev-parse HEAD > github-handoff-commit.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: IR120-IR140-GitHub-Codex-handoff
+          path: |
+            research/wind-tower/experiments/FLANGE_INNER_RING_20261217/
+            research/wind-tower/manuscript-history/2026-12-17-inner-ring-study/
+            github-handoff-commit.txt
+          retention-days: 90
+          if-no-files-found: error
