@@ -1,0 +1,1337 @@
+{
+  "id": "05",
+  "title": "第五章 钢—混凝土过渡连接区受力性能及结构改进",
+  "blocks": [
+    {
+      "id": "adv31-ch5-h",
+      "kind": "h1",
+      "style": "论文章标题",
+      "text": "第五章 钢—混凝土过渡连接区受力性能及结构改进",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "adv31-ch5-1",
+      "kind": "h2",
+      "style": "论文一级标题",
+      "text": "5.1 过渡连接区构造及传力特征",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "adv31-ch5-11",
+      "kind": "h3",
+      "style": "论文二级标题",
+      "text": "5.1.1 研究区域与结构构造",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "adv31-ch5-11a",
+      "kind": "text",
+      "style": "Normal",
+      "text": "研究区域位于112 m混凝土塔段与上部钢塔段的转换位置。根据第二章结构模型，过渡法兰及与其相邻的钢塔筒壁、混凝土顶节和预应力锚固区域构成局部传力体系。过渡连接区与混凝土塔节之间的环向接缝属于不同构造部位，不将两者的局部受力指标直接等同。",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "adv31-ch5-12",
+      "kind": "h3",
+      "style": "论文二级标题",
+      "text": "5.1.2 截面内力与荷载传递",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "adv31-ch5-12a",
+      "kind": "text",
+      "style": "Normal",
+      "text": "过渡区截面内力可通过截面应力张量积分获得。以截面A和参考点O为基准，截面合力与合矩分别为",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "acad31-force",
+      "kind": "text",
+      "style": "Normal",
+      "text": "（5-1）",
+      "has_media": false,
+      "has_math": true,
+      "equation_label": "5-1",
+      "equation_latex": "\\mathbf F=\\int_A\\boldsymbol\\sigma\\,\\mathbf n\\,\\mathrm dA"
+    },
+    {
+      "id": "acad31-moment",
+      "kind": "text",
+      "style": "Normal",
+      "text": "（5-2）",
+      "has_media": false,
+      "has_math": true,
+      "equation_label": "5-2",
+      "equation_latex": "\\mathbf M_O=\\int_A\\mathbf r\\times(\\boldsymbol\\sigma\\,\\mathbf n)\\,\\mathrm dA"
+    },
+    {
+      "id": "acad31-section-def",
+      "kind": "text",
+      "style": "Normal",
+      "text": "式中，σ为应力张量，n为截面单位法向量，r为积分点相对O的位置矢量，F和M分别以N及N·m计。截面内力可用于表征整体与局部传力关系；局部边界荷载应满足合力与合矩平衡。",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "s3-transition-link",
+      "kind": "text",
+      "text": "第四章沿高程名义需求计算表明，在代表性强风作用下，混凝土段的控制截面并不必然位于塔底或过渡区。过渡连接区的局部受力评价需考虑截面合力、合矩及刚度变化所造成的应力重分布；单独风况的毛截面指标不能替代过渡法兰在三类荷载下的总应力及材料状态。",
+      "style": "Normal",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "adv31-ch5-2",
+      "kind": "h2",
+      "style": "论文一级标题",
+      "text": "5.2 代表工况下过渡法兰受力",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "adv31-ch5-21",
+      "kind": "h3",
+      "style": "论文二级标题",
+      "text": "5.2.1 动力应力评价及工况",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "adv31-ch5-21a",
+      "kind": "text",
+      "style": "Normal",
+      "text": "选取第4.5节正常湍流风、EQ04地震作用及二者组合作用工况。采用相同法兰网格与积分点输出，分别提取全时程包络和起震后相同相位的应力场。下文应力均指模态动力步相对平衡态的扰动量，极值取约1 s间隔的已保存场帧；云图保留原生节点外推显示，统计数值取积分点，两个输出位置不混用。",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "adv31-ch5-22",
+      "kind": "h3",
+      "style": "论文二级标题",
+      "text": "5.2.2 法兰与钢塔段应力对比",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "adv31-ch5-cap",
+      "kind": "caption",
+      "style": "Normal",
+      "text": "表5-1　代表工况下过渡法兰及钢塔段动态应力场极值对比",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "adv31-ch5-tab",
+      "kind": "table",
+      "style": "Normal",
+      "text": "",
+      "has_media": false,
+      "has_math": false,
+      "rows": [
+        [
+          "评价指标",
+          "风荷载",
+          "地震作用",
+          "组合作用"
+        ],
+        [
+          "钢塔段动态Mises峰值 / MPa",
+          "129.17",
+          "12.20",
+          "132.95"
+        ],
+        [
+          "过渡法兰动态Mises峰值 / MPa",
+          "138.72",
+          "11.89",
+          "143.10"
+        ],
+        [
+          "法兰/钢塔段场极值比",
+          "1.074",
+          "0.975",
+          "1.076"
+        ]
+      ],
+      "evidence_scope": {
+        "model": "three_existing_modal_dynamic_cases",
+        "level": "stored_frame_perturbation_stress_envelope",
+        "not_validated_as": "same_point_total_stress_or_damage"
+      }
+    },
+    {
+      "id": "adv31-ch5-22a",
+      "kind": "text",
+      "style": "Normal",
+      "text": "表5-1中，组合作用下过渡法兰和钢塔段的动态Mises峰值较单独风荷载分别增加3.16%和2.93%。两区域包络之比分别为1.074、0.975和1.076。图5-1显示法兰沿环向分布不均，高应力区集中于局部扇区；图5-2进一步给出控制积分点邻域。风荷载与组合作用均由单元6756的第6积分点控制，地震作用则由单元6734的第5积分点控制。",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "reuse17-flange-fig1",
+      "kind": "figure",
+      "style": "图题",
+      "text": "图5-1　三类荷载作用下过渡法兰动态Mises应力分布",
+      "has_math": false,
+      "has_media": false,
+      "online_only": true,
+      "figure_asset": "./thesis-figures/native-flange-reuse-20261217/flange-full-ring.png",
+      "evidence_scope": {
+        "source_pdf": "fatigue-archive/20261208/dynamic-contours.pdf",
+        "source_page": 7,
+        "source_sha256": "f5121ab681ad4e62ac89416d4a53f42fa8f1a60be8077a7d0e915786b4e635e1",
+        "quantity": "modal perturbation stress",
+        "operation": "exact source-page raster/crop, no contour regeneration"
+      }
+    },
+    {
+      "id": "reuse17-flange-fig2",
+      "kind": "figure",
+      "style": "图题",
+      "text": "图5-2　过渡法兰控制积分点邻域的动态应力分布",
+      "has_math": false,
+      "has_media": false,
+      "online_only": true,
+      "figure_asset": "./thesis-figures/native-flange-reuse-20261217/flange-critical-region.png",
+      "evidence_scope": {
+        "source_pdf": "fatigue-archive/20261208/dynamic-contours.pdf",
+        "source_page": 8,
+        "source_sha256": "f5121ab681ad4e62ac89416d4a53f42fa8f1a60be8077a7d0e915786b4e635e1",
+        "quantity": "modal perturbation stress",
+        "operation": "exact source-page raster/crop, no contour regeneration"
+      }
+    },
+    {
+      "id": "reuse17-flange-mechanism",
+      "kind": "text",
+      "style": "Normal",
+      "text": "单独风荷载的法兰峰值出现在343 s，组合作用的峰值提前至57 s，即起震后27 s；控制位置相同而控制时刻变化。三类工况不采用同一个独立峰值时刻代表全部局部响应，包络结果与同步相位结果分别列示。图5-2的显示区域为控制单元质心周围0.40 m，图中裁切边界仅用于局部观察。",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "adv31-ch5-23",
+      "kind": "h3",
+      "style": "论文二级标题",
+      "text": "5.2.3 相同作用时刻的应力对照",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "adv31-ch5-23a",
+      "kind": "text",
+      "style": "Normal",
+      "text": "以组合作用法兰控制时刻57 s为基准，单独风荷载取相同风历时57 s，单独地震作用取记录第27 s。图5-3中三者的法兰应力场极值分别为137.03、6.97和143.10 MPa，组合作用相对于同历时风荷载增加4.43%。风荷载与组合作用仍对应单元6756的第6积分点，地震场的控制位置为单元6738的第6积分点。因此采用同步场及各自控制点报告荷载效应，张量组合方法见5.3节。",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "reuse17-flange-fig3",
+      "kind": "figure",
+      "style": "图题",
+      "text": "图5-3　起震后27 s对应相位的过渡法兰动态应力对比",
+      "has_math": false,
+      "has_media": false,
+      "online_only": true,
+      "figure_asset": "./thesis-figures/native-flange-reuse-20261217/flange-same-phase.png",
+      "evidence_scope": {
+        "source_pdf": "fatigue-archive/20261208/dynamic-contours.pdf",
+        "source_page": 9,
+        "source_sha256": "f5121ab681ad4e62ac89416d4a53f42fa8f1a60be8077a7d0e915786b4e635e1",
+        "quantity": "modal perturbation stress",
+        "operation": "exact source-page raster/crop, no contour regeneration"
+      }
+    },
+    {
+      "id": "adv31-ch5-3",
+      "kind": "h2",
+      "style": "论文一级标题",
+      "text": "5.3 静动力总应力与控制部位分析",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "adv31-ch5-31",
+      "kind": "h3",
+      "style": "论文二级标题",
+      "text": "5.3.1 同点应力重建及材料参数",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "adv31-ch5-31a",
+      "kind": "text",
+      "style": "Normal",
+      "text": "线性扰动步输出平衡态附近的应力增量。对同一实例、单元、积分点和坐标基底，采用初始平衡应力与动力扰动张量重建总应力：",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "acad31-stress",
+      "kind": "text",
+      "style": "Normal",
+      "text": "（5-3）",
+      "has_media": false,
+      "has_math": true,
+      "equation_label": "5-3",
+      "equation_latex": "\\boldsymbol\\sigma(t)=\\boldsymbol\\sigma_0+\\Delta\\boldsymbol\\sigma(t)"
+    },
+    {
+      "id": "acad31-stress-p",
+      "kind": "text",
+      "style": "Normal",
+      "text": "式中，σ₀为自重与预应力平衡应力，Δσ(t)为动力扰动应力。设s为总应力偏张量，则Mises等效应力为",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "acad31-mises",
+      "kind": "text",
+      "style": "Normal",
+      "text": "（5-4）",
+      "has_media": false,
+      "has_math": true,
+      "equation_label": "5-4",
+      "equation_latex": "\\mathbf s=\\boldsymbol\\sigma-\\frac{\\operatorname{tr}(\\boldsymbol\\sigma)}{3}\\mathbf I,\\qquad\\sigma_{\\mathrm{v}}=\\sqrt{\\frac{3}{2}\\mathbf s:\\mathbf s}"
+    },
+    {
+      "id": "acad31-mises-p",
+      "kind": "text",
+      "style": "Normal",
+      "text": "其中I为二阶单位张量，冒号表示双点积。先对六个应力分量进行张量叠加，再计算等效应力；不同空间位置的Mises极值不作标量相加。",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "total17-existing-result",
+      "kind": "text",
+      "style": "Normal",
+      "text": "法兰原生材料的弹性模量为206 GPa，泊松比0.30，密度7850 kg/m³，Plastic首点为315 MPa。对实际非线性动力步直接读取总应力；对模态动力步，以Gravity末帧同积分点应力与动力扰动张量相加。三份已有ODB的实际输出及结果见5.3.4节。历史报告中的342.205 MPa未在本次三份ODB中复现，该记录保留于研究档案，不代替本次明确了材料点和时刻的结果。",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "total17-cap",
+      "kind": "caption",
+      "style": "表题",
+      "text": "表5-2　过渡法兰原生材料及几何参数",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "total17-table",
+      "kind": "table",
+      "rows": [
+        [
+          "项目",
+          "数值",
+          "来源"
+        ],
+        [
+          "法兰厚度/mm",
+          "100",
+          "原始实体节点坐标"
+        ],
+        [
+          "弹性模量/GPa",
+          "206",
+          "Elastic材料卡"
+        ],
+        [
+          "泊松比",
+          "0.30",
+          "Elastic材料卡"
+        ],
+        [
+          "密度/(kg·m⁻³)",
+          "7850",
+          "Density材料卡"
+        ],
+        [
+          "初始屈服参数/MPa",
+          "315",
+          "Plastic首点，塑性应变0"
+        ]
+      ],
+      "evidence_scope": {
+        "analysis": "source INP parsing and archived report comparison",
+        "source_original_inp_sha256": "5eb50f015b4137af578eeeba3680646f022c5b3bd613c65710d017cf5cd4744f",
+        "source_baseline_inp_sha256": "c51650b7ba732546e45d0152399954793ea7962b6b29a08b9edcde844eb1eef5"
+      }
+    },
+    {
+      "id": "total17-material-meaning",
+      "kind": "text",
+      "style": "Normal",
+      "text": "法兰与钢塔段分别使用各自材料参数。对模态动力结果，重建等效应力用于比较初始状态与扰动共同作用下的局部需求；对非线性结果，结合实际存储的等效塑性应变分析材料响应。不得以应力是否恰好接近屈服面替代塑性应变历程。",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "s2-stress-bound-intro",
+      "kind": "text",
+      "style": "Normal",
+      "text": "若单独风荷载、单独地震作用及组合作用具有相同线性化结构、同一材料点域及相同时间相位，且动力应力张量可叠加，则Mises等效应力场的最大值满足范数的三角不等式。令m_W、m_E和m_WE分别为三类作用在同一时刻、同一积分点集合中的动力Mises场极值，则",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "s2-stress-bound",
+      "kind": "text",
+      "style": "Normal",
+      "text": "（5-5）",
+      "has_math": true,
+      "has_media": false,
+      "equation_label": "5-5",
+      "equation_latex": "|m_W-m_E|\\leq m_{WE}\\leq m_W+m_E"
+    },
+    {
+      "id": "s2-stress-bound-result",
+      "kind": "text",
+      "style": "Normal",
+      "text": "第5.2.3节同步相位的法兰场极值给出130.06～144.00 MPa的一致性区间，组合作用143.10 MPa落在该区间内。这一场包络比较与表5-2的静动力总应力重建分别报告。",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "adv31-ch5-32",
+      "kind": "h3",
+      "style": "论文二级标题",
+      "text": "5.3.2 材料状态与控制位置比较",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "adv31-ch5-32a",
+      "kind": "text",
+      "style": "Normal",
+      "text": "依据原始实体单元连接关系定位各评价指标的控制区域。表5-3采用单元质心坐标表示空间位置，积分点或节点标识仍按原始结果保留。原生输入与正式基准输入的法兰节点、单元、装配位置及材料参数一致，故相同单元标签可用于本组几何定位。",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "total17-positions-cap",
+      "kind": "caption",
+      "style": "表题",
+      "text": "表5-3　不同评价指标对应的法兰控制单元位置",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "total17-positions",
+      "kind": "table",
+      "rows": [
+        [
+          "评价指标",
+          "单元及结果位置",
+          "质心X / m",
+          "质心Y / m",
+          "质心Z / m",
+          "质心半径 / m"
+        ],
+        [
+          "风与组合作用扰动峰值",
+          "6756 / 积分点6",
+          "-0.4165",
+          "112.0833",
+          "2.4225",
+          "2.4581"
+        ],
+        [
+          "单独地震扰动峰值",
+          "6734 / 积分点5",
+          "1.1736",
+          "112.0833",
+          "2.1610",
+          "2.4591"
+        ],
+        [
+          "地震27 s相位场峰值",
+          "6738 / 积分点6",
+          "0.8506",
+          "112.0833",
+          "2.3062",
+          "2.4581"
+        ],
+        [
+          "既有疲劳后处理热点",
+          "6649 / 节点10105",
+          "0.4243",
+          "112.0833",
+          "-2.3472",
+          "2.3852"
+        ]
+      ],
+      "evidence_scope": {
+        "analysis": "source INP parsing and archived report comparison",
+        "source_original_inp_sha256": "5eb50f015b4137af578eeeba3680646f022c5b3bd613c65710d017cf5cd4744f",
+        "source_baseline_inp_sha256": "c51650b7ba732546e45d0152399954793ea7962b6b29a08b9edcde844eb1eef5"
+      }
+    },
+    {
+      "id": "total17-spatial-result",
+      "kind": "text",
+      "style": "Normal",
+      "text": "表5-3和图5-1至图5-3定位的是动态扰动场：6756、6734和6738均在法兰上部外缘单元层。加入各自平衡态应力后，纯震和组合工况的控制材料点分别变为6082/IP6和6114/IP5。按原模型坐标对应，两者半径约2.121 m，距上表面7.044 mm，明显位于外缘扰动控制点半径2.445 m的内侧。因此总应力与扰动应力控制区分别保留，不将外缘扰动最大点直接称为整体最危险材料点。",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "total17-hotspot-distinction",
+      "kind": "text",
+      "style": "Normal",
+      "text": "历史疲劳热点6649号单元、10105号节点反映循环幅值和平均应力共同作用；动态扰动、重建总应力和等效塑性应变分别对应不同评价指标。当前三份ODB的材料点标识与时刻均单独列出，历史342.205 MPa不与6649/10105强行对应。",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "total17-mechanism",
+      "kind": "text",
+      "style": "Normal",
+      "text": "局部评价沿两类已识别区域开展：一类为钢塔壁投影附近的外缘扰动高需求区，另一类为总应力重建得到的内侧控制扇区。前者已有贯穿板厚分量结果，后者已由全法兰扫描确定材料点。各区域的传力机制采用同一材料点的分量与状态解释，不以不同位置的包络峰值相减推定局部应力增量。",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "sec17-heading",
+      "kind": "h3",
+      "style": "论文二级标题",
+      "text": "5.3.3 控制积分点定位与板厚应力分解",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "sec17-location",
+      "kind": "text",
+      "style": "Normal",
+      "text": "按C3D8I原生节点连接关系和积分点编号[68]，计算表5-4所列控制材料点在未变形参考构形中的位置。三个动态控制积分点距法兰上表面均为7.044 mm，其垂直投影同时位于上部钢塔底壁投影带与下部承压范围内。风与组合作用的6756号单元第6积分点，距实际钢壁内边界的平面最短距离为19.063 mm；地震控制点6734号单元第5积分点相应距离为7.369 mm。表5-3的单元质心与本表的积分点属于不同几何位置，分别用于区域定位与材料点分析。",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "sec17-table-cap",
+      "kind": "caption",
+      "style": "表题",
+      "text": "表5-4　法兰动态控制积分点及贯穿板厚的单元列",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "sec17-table",
+      "kind": "table",
+      "rows": [
+        [
+          "控制工况",
+          "单元/积分点",
+          "参考半径/m",
+          "距上表面/mm",
+          "钢壁内边距离/mm",
+          "自下而上单元列"
+        ],
+        [
+          "风及组合作用",
+          "6756/6",
+          "2.444948",
+          "7.044",
+          "19.063",
+          "2148—4452—6756"
+        ],
+        [
+          "地震包络",
+          "6734/5",
+          "2.447260",
+          "7.044",
+          "7.369",
+          "2126—4430—6734"
+        ],
+        [
+          "地震27 s相位",
+          "6738/6",
+          "2.444948",
+          "7.044",
+          "19.063",
+          "2130—4434—6738"
+        ]
+      ],
+      "evidence_scope": {
+        "source": "research/wind-tower/manuscript-history/2026-12-17-flange-sections/receipt.json",
+        "quantity": "undeformed_reference_geometry",
+        "source_inp_sha256": "5eb50f015b4137af578eeeba3680646f022c5b3bd613c65710d017cf5cd4744f"
+      }
+    },
+    {
+      "id": "sec17-paths",
+      "kind": "text",
+      "style": "Normal",
+      "text": "由控制单元的平面投影识别厚度方向相邻单元，形成三列动态控制区域和一列既有疲劳热点区域。每列包含3个实体单元，并对应4条固定平面位置的取值线；每条线沿100 mm板厚包含6个原始积分点，合计12个单元、16条线、96个取样点。应力六分量按相同材料点和时刻读取，再转换至径向、环向及竖向基底，以比较钢壁传力带内的板厚变化。",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "sec17-method",
+      "kind": "text",
+      "style": "Normal",
+      "text": "采用三维截面的膜应力与线性弯曲分解[68]。以板厚中面为原点、ζ为厚度坐标，t为实际板厚，对同一应力分量定义",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "sec17-eq1",
+      "kind": "text",
+      "style": "Normal",
+      "text": "（5-6）",
+      "has_math": true,
+      "has_media": false,
+      "equation_label": "5-6",
+      "equation_latex": "\\sigma_{ij}^{\\mathrm m}=\\frac{1}{t}\\int_{-t/2}^{t/2}\\sigma_{ij}(\\zeta)\\,\\mathrm d\\zeta,\\qquad \\sigma_{ij}^{\\mathrm b,+}=\\frac{6}{t^2}\\int_{-t/2}^{t/2}\\sigma_{ij}(\\zeta)\\,\\zeta\\,\\mathrm d\\zeta"
+    },
+    {
+      "id": "sec17-definition",
+      "kind": "text",
+      "style": "Normal",
+      "text": "式中，σᵐ为厚度平均分量，σᵇ,⁺为上表面的线性弯曲分量，下表面取相反值。径向、环向及面内剪应力用于比较膜力与板弯曲；竖向正应力及横向剪应力保留为单独传力指标。线性部分和取样点剩余部分分别为",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "sec17-eq2",
+      "kind": "text",
+      "style": "Normal",
+      "text": "（5-7）",
+      "has_math": true,
+      "has_media": false,
+      "equation_label": "5-7",
+      "equation_latex": "\\sigma_{ij}^{\\mathrm{lin}}(\\zeta)=\\sigma_{ij}^{\\mathrm m}+\\frac{2\\zeta}{t}\\sigma_{ij}^{\\mathrm b,+},\\qquad \\sigma_{ij}^{\\mathrm p}(\\zeta)=\\sigma_{ij}(\\zeta)-\\sigma_{ij}^{\\mathrm{lin}}(\\zeta)"
+    },
+    {
+      "id": "sec17-implementation",
+      "kind": "text",
+      "style": "Normal",
+      "text": "沿各层原生积分点采用两点高斯求积，在统一局部坐标下先对六个分量积分，再由膜、弯曲及其组合张量计算等效应力。该分解用于辨别厚度平均承载、板弯曲及剩余非线性分布，保持截面力和力矩一致；与同点塑性应变、相邻单元分布共同用于选择改进参数。",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "ret17-heading",
+      "kind": "h3",
+      "style": "标题3",
+      "text": "5.3.4 原生材料点与板厚分量结果"
+    },
+    {
+      "id": "ret17-case-definition",
+      "kind": "text",
+      "style": "Normal",
+      "text": "本节读取三份已经完成的结果文件。单风20 s试算为直接非线性动力结果，3481个场帧中11帧保存S；纯震及600 s风震组合作用采用相同Gravity基态与模态动力扰动，分别具有81和601个应力帧。前者作为已有非线性材料状态算例，后两者作为线性化组合需求分析，三者不混作同一线性体系下的三工况增量比较。",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "ret17-case-cap",
+      "kind": "caption",
+      "style": "表题",
+      "text": "表5-5　三份已有ODB的应力输出及全法兰控制材料点",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "ret17-case-table",
+      "kind": "table",
+      "rows": [
+        [
+          "结果文件",
+          "分析类型",
+          "实际应力帧/全部帧",
+          "记录末时刻/s",
+          "全法兰峰值/MPa",
+          "峰值时刻/s",
+          "控制单元/IP"
+        ],
+        [
+          "单风20 s试算",
+          "非线性存储总应力",
+          "11/3481",
+          "20.000",
+          "315.000",
+          "14.002",
+          "6698/4"
+        ],
+        [
+          "纯地震EQ04",
+          "基态＋模态扰动",
+          "81/81",
+          "79.995",
+          "318.469",
+          "28.000",
+          "6082/6"
+        ],
+        [
+          "600 s风震组合",
+          "基态＋模态扰动",
+          "601/601",
+          "600.000",
+          "343.466",
+          "57.000",
+          "6114/5"
+        ]
+      ]
+    },
+    {
+      "id": "ret17-global-result",
+      "kind": "text",
+      "style": "Normal",
+      "text": "纯震重建峰值318.469 MPa出现在28 s的6082/IP6，风震组合峰值343.466 MPa出现在57 s的6114/IP5。两者加入基态后，控制点均由外缘扰动点转移至半径约2.121 m的内侧区域。组合工况601个应力帧中，6114/IP5在492帧为全法兰峰值点，表明该点并非仅在单个时刻偶然控制。",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "ret17-section-cap",
+      "kind": "caption",
+      "style": "表题",
+      "text": "表5-6　已选16条路径中线性端点最大值及同刻原积分点结果",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "ret17-section-table",
+      "kind": "table",
+      "rows": [
+        [
+          "结果文件",
+          "路径/时刻",
+          "膜张量Mises/MPa",
+          "线性上端Mises/MPa",
+          "线性下端Mises/MPa",
+          "同刻路径原积分点最大Mises/MPa"
+        ],
+        [
+          "单风20 s试算",
+          "C6649_L2 / 20.000 s",
+          "94.117",
+          "464.173",
+          "389.869",
+          "315.000"
+        ],
+        [
+          "纯地震EQ04",
+          "C6649_L1 / 37.000 s",
+          "53.128",
+          "91.246",
+          "66.411",
+          "85.015"
+        ],
+        [
+          "600 s风震组合",
+          "C6756_L2 / 57.000 s",
+          "67.608",
+          "141.071",
+          "52.054",
+          "131.447"
+        ]
+      ]
+    },
+    {
+      "id": "ret17-section-result",
+      "kind": "text",
+      "style": "Normal",
+      "text": "组合工况在57 s由路径C6756_L2取得最大的线性上端等效应力141.071 MPa。该路径厚度平均分量σrr、σθθ、σyy分别为14.829、−15.938、−59.725 MPa，上端线性变化分量分别为5.086、1.352、−49.801 MPa；τry的厚度平均值与上端线性变化分量分别为10.475和35.685 MPa。相较径向、环向面内弯曲分量，竖向压应力与径向—竖向剪应力的厚度变化更明显，反映钢塔壁附近的局部传力。",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "ret17-profile-fig",
+      "kind": "figure",
+      "style": "图题",
+      "text": "图5-4　组合工况57 s时C6756_L2路径的实际应力分量",
+      "has_math": false,
+      "has_media": false,
+      "figure_asset": "./thesis-figures/flange-return-20261217/combined-thickness-components.svg",
+      "evidence_scope": {
+        "source_archive_sha256": "c38d9e9f6623b60a9d137e5b6a1d2a6b8692b92132da31a0366a94b9a811a1d8",
+        "operation": "plot original ODB-exported stress or PEEQ samples, not Abaqus contour regeneration"
+      }
+    },
+    {
+      "id": "ret17-linear-meaning",
+      "kind": "text",
+      "style": "Normal",
+      "text": "表5-6的端点值由膜及线性变化张量组合计算，原积分点值则由实际读取的六分量计算。单风试算中，线性上端投影464.173 MPa大于该路径同刻原积分点峰值；这是剔除非线性剩余分量并外推至表面的投影结果，不是新增的原生场峰值。膜、线性变化及剩余分量共同还原所采样的应力分布。",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "ret17-plastic-cap",
+      "kind": "caption",
+      "style": "表题",
+      "text": "表5-7　20 s单风试算选定单元的等效塑性应变变化",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "ret17-plastic-table",
+      "kind": "table",
+      "rows": [
+        [
+          "材料点",
+          "动力首帧PEEQ",
+          "动力末帧PEEQ",
+          "同点增加量"
+        ],
+        [
+          "6649/5",
+          "0.000000",
+          "0.011788",
+          "0.011788"
+        ],
+        [
+          "6734/7",
+          "0.000550",
+          "0.028309",
+          "0.027759"
+        ],
+        [
+          "6738/4",
+          "0.000406",
+          "0.003383",
+          "0.002978"
+        ],
+        [
+          "6756/4",
+          "0.000265",
+          "0.007863",
+          "0.007598"
+        ]
+      ]
+    },
+    {
+      "id": "ret17-plastic-result",
+      "kind": "text",
+      "style": "Normal",
+      "text": "对原已选四个单元分别取首末帧PEEQ增加量最大的积分点，6734/IP7由0.000550增加至0.028309，同点增量为0.027759；另三单元亦有明确增加。这说明20 s直接动力算例的所选材料点发生了塑性发展，不能因其Mises峰值约315 MPa而判为全程弹性。该表反映32个已导出积分点中的变化，不代表全法兰最大塑性应变。纯震与组合模态动力帧未存储PEEQ，其四个选定单元在Gravity末帧的已存PEEQ均为0。",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "ret17-plastic-fig",
+      "kind": "figure",
+      "style": "图题",
+      "text": "图5-5　20 s单风试算选定材料点的原生等效塑性应变历程",
+      "has_math": false,
+      "has_media": false,
+      "figure_asset": "./thesis-figures/flange-return-20261217/pilot-peeq-history.svg",
+      "evidence_scope": {
+        "source_archive_sha256": "c38d9e9f6623b60a9d137e5b6a1d2a6b8692b92132da31a0366a94b9a811a1d8",
+        "operation": "plot original ODB-exported stress or PEEQ samples, not Abaqus contour regeneration"
+      }
+    },
+    {
+      "id": "adv31-ch5-4",
+      "kind": "h2",
+      "style": "论文一级标题",
+      "text": "5.4 内环局部加厚方案及响应比较",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "adv31-ch5-4a",
+      "kind": "text",
+      "style": "Normal",
+      "text": "根据5.3节的内侧弯曲需求和外缘局部传力特征，设置不同内环厚度的对照模型，考察地震作用下的应力重分布、附加静力作用下的材料状态及增重代价。",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "ir17-h-1",
+      "kind": "h3",
+      "style": "论文二级标题",
+      "text": "5.4.1 内环选区及参数化构造",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "ir17-para-1",
+      "kind": "text",
+      "style": "Normal",
+      "text": "根据5.3节的材料点比较，重建总应力控制点6082/IP6和6114/IP5位于半径约2.121 m的内侧区域；外缘扰动控制点及直接动力试算中的塑性增长点位于钢塔壁下方。因此，结构参数研究分别观察内侧锚固传力区和外缘钢壁传力区，不以同一个应力极值代表二者。",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "ir17-para-2",
+      "kind": "text",
+      "style": "Normal",
+      "text": "从原始输入的36组预应力筋上端节点和108条位移方程可知，锚固点位于半径1.750 m的圆周，混凝土顶截面内半径为1.985 m，锚固线至名义承压内缘的径向距离约为235 mm。该几何关系形成预应力从内伸法兰向外侧承压带传递的路径；钢塔底壁位于外缘，采用另一条直接向下的传力路径。内侧总应力控制点位于承压带内，而非锚固点本身。",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "ir17-caption-3",
+      "kind": "caption",
+      "style": "Normal",
+      "text": "表5-8　法兰内外控制区域与荷载传递位置",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "ir17-table-4",
+      "kind": "table",
+      "style": "Normal",
+      "text": "",
+      "has_math": false,
+      "has_media": false,
+      "rows": [
+        [
+          "位置",
+          "参考半径/m",
+          "几何与结果特征"
+        ],
+        [
+          "36组预应力筋上锚点",
+          "1.750",
+          "通过原4节点加权方程与法兰相连"
+        ],
+        [
+          "混凝土顶截面名义内缘",
+          "1.985",
+          "确定内伸板约235 mm径向跨度"
+        ],
+        [
+          "纯震/组合总应力控制点",
+          "2.121",
+          "位于底部承压投影范围内，不在钢壁投影带"
+        ],
+        [
+          "原外缘扰动控制点",
+          "约2.445",
+          "位于钢塔底壁传力投影范围内"
+        ]
+      ]
+    },
+    {
+      "id": "ir17-para-5",
+      "kind": "text",
+      "style": "Normal",
+      "text": "参考整体—局部两尺度结构研究[3]的组织方式，根据本文内侧控制区域设置内环局部加厚对照。原结构板厚100 mm，内环分别取120 mm和140 mm；半径不大于2.15 m的区域等厚，2.15～2.35 m为平滑过渡带，2.35 m以外保持100 mm。过渡函数采用1−3u²+2u³，其中u=(r−2.15)/0.20，使两端斜率为零。20 mm和40 mm增量是本文根据控制区域设置的参数水平，并非文献给定的最优尺寸。",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "ir17-para-6",
+      "kind": "text",
+      "style": "Normal",
+      "text": "加厚向法兰上侧发展，底部承压面及钢塔底部连接带坐标不变。36个预应力筋上端节点随内环上表面抬高20 mm或40 mm，原锚固权重、下端节点、截面积及初始应力保持不变。三组方案使用相同的单元连接关系、6912个法兰实体单元及原有Tie定义，因而可在明确几何变化的条件下比较传力和材料响应。",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "ir17-h-2",
+      "kind": "h3",
+      "style": "论文二级标题",
+      "text": "5.4.2 材料厚度效应与截面指标",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "ir17-para-7",
+      "kind": "text",
+      "style": "Normal",
+      "text": "局部加厚构件按一体式厚板毛坯加工方案进行参数化建模。GB/T 1591—2018[69]表7规定，热轧Q355在80＜t≤100 mm及100＜t≤150 mm厚度范围内的最小屈服强度分别为315 MPa和295 MPa。因两种加厚方案的毛坯厚度为120 mm及140 mm，整个法兰材料按295 MPa取值，不能将加工后的外缘100 mm区域重新按薄板等级提高强度；弹性模量206 GPa、泊松比0.3及密度7850 kg/m³与原模型相同。",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "ir17-para-8",
+      "kind": "text",
+      "style": "Normal",
+      "text": "几何对照采用弹性板弯曲刚度D=Et³/[12(1−ν²)]和单位宽度初始屈服弯矩My=fy t²/6。相对原100 mm截面，120 mm和140 mm内环的D分别为1.728倍、2.744倍；计入295 MPa屈服参数后，My分别为1.349倍、1.836倍。二者为内环截面指标，实际应力分配由结构复算确定。",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "ir17-caption-9",
+      "kind": "caption",
+      "style": "Normal",
+      "text": "表5-9　内环局部加厚对照参数与截面指标",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "ir17-table-10",
+      "kind": "table",
+      "style": "Normal",
+      "text": "",
+      "has_math": false,
+      "has_media": false,
+      "rows": [
+        [
+          "方案",
+          "内/外厚度/mm",
+          "名义毛坯屈服/MPa",
+          "法兰质量/t",
+          "法兰增重/t",
+          "内环D/D0",
+          "内环My/My0"
+        ],
+        [
+          "基准",
+          "100/100",
+          "315",
+          "8.848",
+          "0",
+          "1.000",
+          "1.000"
+        ],
+        [
+          "IR120",
+          "120/100",
+          "295",
+          "10.073",
+          "1.224",
+          "1.728",
+          "1.349"
+        ],
+        [
+          "IR140",
+          "140/100",
+          "295",
+          "11.297",
+          "2.449",
+          "2.744",
+          "1.836"
+        ]
+      ]
+    },
+    {
+      "id": "ir17-para-11",
+      "kind": "text",
+      "style": "Normal",
+      "text": "质量按原实体网格及改变后的节点坐标进行Gauss积分，法兰孔洞随原网格保留。IR120与IR140的法兰增重分别为1.224 t和2.449 t；预应力筋上端随动带来的筋材增重分别为6.330 kg和12.660 kg，计算中分别计入。",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "ir17-fig6",
+      "kind": "figure",
+      "style": "图题",
+      "text": "图5-6　内环局部加厚及径向平滑过渡参数",
+      "has_math": false,
+      "has_media": false,
+      "online_only": true,
+      "figure_asset": "./thesis-figures/inner-ring-20261217/thickness.svg",
+      "evidence_scope": {
+        "source_commit": "0f3754f4311b67a0c7a51a104ca9ef23217f033d",
+        "source_data": "research/wind-tower/manuscript-history/2026-12-17-inner-ring-study",
+        "kind": "actual exported-data or geometry plot"
+      }
+    },
+    {
+      "id": "ir17-h-3",
+      "kind": "h3",
+      "style": "论文二级标题",
+      "text": "5.4.3 内环弯曲及地震作用下的应力重分布",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "ir17-para-12",
+      "kind": "text",
+      "style": "Normal",
+      "text": "沿板厚方向，将三层实体单元中平面自然坐标相同的六个积分点组成一条路径。在径向、环向和竖向局部坐标系内，以板厚中面为原点，向上为正。径向膜应力取径向应力沿板厚的积分除以厚度，径向弯曲分量取径向应力对中面的单位宽度一阶矩乘以6/t²。两项均按各层实际厚度进行高斯积分。弯曲分量表示线性投影在上表面的取值，与积分点处的等效应力分别列示。",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "ir17-para-13",
+      "kind": "text",
+      "style": "Normal",
+      "text": "原结构纯震28 s和风震组合57 s控制路径的径向膜应力分别为38.09和43.82 MPa，上表面径向弯曲分量分别为318.21和362.18 MPa。其中预应力与重力平衡态贡献分别为312.80和311.65 MPa，动力扰动贡献分别为5.41和50.53 MPa。两条路径上径向应力均沿厚度变号。由此可见，内环的弯曲需求在动力加载前已经形成，组合工况进一步增强了该处弯曲作用。",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "ir17-para-14",
+      "kind": "text",
+      "style": "Normal",
+      "text": "为与第5.3节纯震结果保持一致，采用相同的弹性混凝土、小变形模型和双水平地震输入。三种构造的预应力筋初始应力均取1280 MPa，各自进行预应力平衡和重力平衡，36束轴向张力之和依次为48.901、49.008和49.055 MN。法兰按理想弹塑性材料计算。各方案分别在重力平衡态提取前30阶振型，按0.005 s增量计算79.995 s地震响应。将重力平衡态应力与同一材料点的模态扰动应力按六个分量相加，再计算等效应力。动力应力场每200个增量保存一次并保留末帧，共81帧。下文峰值均指保存帧中的最大值。",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "ir17-caption-15",
+      "kind": "caption",
+      "style": "Normal",
+      "text": "表5-10　纯震28 s原控制路径的板厚分量与法兰应力（MPa）",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "ir17-table-16",
+      "kind": "table",
+      "style": "Normal",
+      "text": "",
+      "has_math": false,
+      "has_media": false,
+      "rows": [
+        [
+          "方案",
+          "路径厚度/mm",
+          "径向膜应力",
+          "径向弯曲分量",
+          "内侧6082/IP6等效应力",
+          "外缘6734/IP7等效应力"
+        ],
+        [
+          "基准",
+          "100.00",
+          "38.09",
+          "318.21",
+          "318.47",
+          "26.53"
+        ],
+        [
+          "IR120",
+          "118.93",
+          "23.35",
+          "247.31",
+          "237.61",
+          "31.21"
+        ],
+        [
+          "IR140",
+          "137.86",
+          "15.65",
+          "192.69",
+          "185.65",
+          "35.80"
+        ]
+      ]
+    },
+    {
+      "id": "ir17-para-17",
+      "kind": "text",
+      "style": "Normal",
+      "text": "表中路径穿过1474、3778和6082号单元的第2、6积分点。该列单元的部分节点位于过渡带，按节点几何插值得到的实际路径厚度略小于名义内环厚度。与原结构相比，IR120与IR140在原控制点的等效应力分别降低25.39%和41.71%，外缘观察点的等效应力分别增加17.61%和34.91%。",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "ir17-fig7",
+      "kind": "figure",
+      "style": "图题",
+      "text": "图5-7　地震作用28 s时原控制板厚路径径向应力分布",
+      "has_math": false,
+      "has_media": false,
+      "online_only": true,
+      "figure_asset": "./thesis-figures/inner-ring-20261217/radial-stress.svg",
+      "evidence_scope": {
+        "source_commit": "0f3754f4311b67a0c7a51a104ca9ef23217f033d",
+        "source_data": "research/wind-tower/manuscript-history/2026-12-17-inner-ring-study",
+        "kind": "actual exported-data or geometry plot"
+      }
+    },
+    {
+      "id": "ir17-section-result",
+      "kind": "text",
+      "style": "Normal",
+      "text": "由式（5-6）反算该路径单位宽度径向内力。100、120、140 mm方案的径向膜力分别为3.809、2.778、2.157 MN/m，径向弯矩分别为530.34、583.00、610.35 kN·m/m。改进构造的径向弯矩分别增加9.93%和15.09%，而表面线性弯曲应力降低。加厚改变局部刚度及内力分配，表面应力的降低并非来自弯矩需求的同步降低。",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "ir17-caption-18",
+      "kind": "caption",
+      "style": "Normal",
+      "text": "表5-11　纯震保存帧中的全法兰等效应力峰值及相邻构件在28 s的应力需求",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "ir17-table-19",
+      "kind": "table",
+      "style": "Normal",
+      "text": "",
+      "has_math": false,
+      "has_media": false,
+      "rows": [
+        [
+          "方案",
+          "法兰峰值/MPa",
+          "时刻/s",
+          "控制点",
+          "钢塔底节等效应力最大值/MPa",
+          "混凝土顶节最大主应力/MPa",
+          "混凝土顶节最小主应力/MPa"
+        ],
+        [
+          "基准",
+          "318.47",
+          "28",
+          "6082/IP6",
+          "23.89",
+          "8.09",
+          "−28.34"
+        ],
+        [
+          "IR120",
+          "293.89",
+          "43",
+          "5233/IP5",
+          "23.35",
+          "7.76",
+          "−27.32"
+        ],
+        [
+          "IR140",
+          "294.14",
+          "43",
+          "5233/IP5",
+          "23.02",
+          "7.53",
+          "−26.61"
+        ]
+      ]
+    },
+    {
+      "id": "ir17-fig8",
+      "kind": "figure",
+      "style": "图题",
+      "text": "图5-8　三种法兰构造的纯震保存场帧应力包络历程",
+      "has_math": false,
+      "has_media": false,
+      "online_only": true,
+      "figure_asset": "./thesis-figures/inner-ring-20261217/peak-history.svg",
+      "evidence_scope": {
+        "source_commit": "0f3754f4311b67a0c7a51a104ca9ef23217f033d",
+        "source_data": "research/wind-tower/manuscript-history/2026-12-17-inner-ring-study",
+        "kind": "actual exported-data or geometry plot"
+      }
+    },
+    {
+      "id": "ir17-para-20",
+      "kind": "text",
+      "style": "Normal",
+      "text": "两种加厚方案的控制位置均移至半径约1.777 m的锚固圈附近。内环厚度由120 mm增至140 mm时，原控制点应力继续降低，全法兰峰值却相差仅0.25 MPa。相邻构件的数值仅比较同一时刻的截面区域需求。弹性混凝土模型给出的主拉应力不能直接用于判断开裂后的承载力。模态叠加也不更新材料塑性状态，重建等效应力超过屈服参考值时，仅说明该处存在进一步开展非线性分析的必要。",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "ir17-peak-result",
+      "kind": "text",
+      "style": "Normal",
+      "text": "全法兰保存场帧峰值相对原结构分别降低7.72%和7.64%。按各自采用的材料屈服参数归一化，三种构造的峰值与屈服参数之比分别为1.0110、0.9962、0.9971，两种改进的控制值均接近295 MPa材料参数。综合评价采用局部需求、峰值迁移及增重，不以线性重建指标代替非线性承载力。",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "ir17-h-4",
+      "kind": "h3",
+      "style": "论文二级标题",
+      "text": "5.4.4 塑性增量与方案选择",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "ir17-para-21",
+      "kind": "text",
+      "style": "Normal",
+      "text": "另在三种构造各自重力平衡态上，保持竖向重力不变，按比例施加与纯震记录28 s双水平加速度反向的惯性体力，单位质量所受水平力沿X、Z向分别为−0.350864和−0.494750 N/kg。该静力加载用于比较相同水平体力下的传力变化，未计入此前地震历程和动力放大。各积分点的等效塑性应变增量取加载末值与自身重力平衡值之差。",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "ir17-caption-22",
+      "kind": "caption",
+      "style": "Normal",
+      "text": "表5-12　重力平衡态及附加静力作用下的法兰等效塑性应变",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "ir17-table-23",
+      "kind": "table",
+      "style": "Normal",
+      "text": "",
+      "has_math": false,
+      "has_media": false,
+      "rows": [
+        [
+          "方案",
+          "重力平衡态最大值",
+          "全法兰最大增量",
+          "最大增量位置",
+          "外缘最大增量",
+          "含筋束增重/t"
+        ],
+        [
+          "基准",
+          "0.001521",
+          "0.0001474",
+          "4860/IP8",
+          "0",
+          "0"
+        ],
+        [
+          "IR120",
+          "0.000981",
+          "0.0000927",
+          "4860/IP8",
+          "0",
+          "1.231"
+        ],
+        [
+          "IR140",
+          "0.000580",
+          "0.0000895",
+          "4861/IP7",
+          "0",
+          "2.461"
+        ]
+      ]
+    },
+    {
+      "id": "ir17-para-24",
+      "kind": "text",
+      "style": "Normal",
+      "text": "半径不小于2.35 m的外缘区域共含10 368个积分点。三组静力计算中，该区域包括6734/IP7在内的等效塑性应变在重力平衡及附加加载结束时均为零。第5.3节单风直接积分试算中同点出现的塑性增长属于另一加载历程，不能据本次静力结果判断风荷载下的塑性累积已消除。",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "ir17-modal-result",
+      "kind": "text",
+      "style": "Normal",
+      "text": "原结构、120 mm和140 mm方案平衡后前四阶频率分别为0.14917、0.14969、0.52572、0.57454；0.14916、0.14967、0.52572、0.57451；0.14914、0.14965、0.52572、0.57448 Hz。相对原结构，两种加厚方案的前四阶排序频率最大相对变化分别为0.013%和0.027%，表明本组模型中局部加厚对低阶频率的影响较小。",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "ir17-para-25",
+      "kind": "text",
+      "style": "Normal",
+      "text": "以减小原控制区弯曲需求、限制全法兰峰值与附加质量为目标，优先选取IR120作为后续构造复核方案。IR140对降低原控制区应力和重力平衡态塑性应变更有利，但相对IR120另增加约1.23 t，且未进一步减小纯震全法兰峰值。两种构造均应重点核查锚固圈的局部传力和钢壁下方的外缘响应。",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "adv31-ch5-5",
+      "kind": "h2",
+      "style": "论文一级标题",
+      "text": "5.5 本章小结",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "adv31-ch5-5a",
+      "kind": "text",
+      "style": "Normal",
+      "text": "过渡法兰的扰动应力和重建总应力分别由外缘与内侧区域控制。内侧路径径向弯曲主要来自预应力及重力平衡态；外缘路径竖向压应力和径向—竖向剪应力的厚度变化明显。20 s直接动力试算在已选材料点显示塑性发展。纯震对照中，120 mm与140 mm内环加厚使原控制点应力分别降低25.39%和41.71%，全法兰重建峰值分别降低7.72%和7.64%，控制点移至锚固圈。120 mm方案附加质量较少，140 mm未进一步降低全法兰峰值，因而优先选择120 mm开展后续构造复核。",
+      "has_media": false,
+      "has_math": false
+    }
+  ]
+}

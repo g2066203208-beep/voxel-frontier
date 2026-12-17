@@ -1,0 +1,42 @@
+[
+  {
+    "id": "adv31-ch5-4",
+    "before": "5.4 结构改进的评价方法",
+    "after": "5.4 内环局部加厚方案及响应比较"
+  },
+  {
+    "id": "toc-adv31-ch5-4",
+    "before": "　5.4 结构改进的评价方法",
+    "after": "　5.4 内环局部加厚方案及响应比较"
+  },
+  {
+    "id": "adv31-ch5-4a",
+    "before": "结构改进应由已验证的控制机制出发，先确定控制材料点、截面内力、初始预应力状态及候选失效形式，再选择对应的局部构造参数。原结构与候选结构应采用一致外部时程、评价窗及物理边界，分别建立自身平衡初态；同时比较局部总应力、变形、相邻部位需求、整体质量和动力特性。当前动态扰动场只能用于筛选局部研究位置，尚不足以选定具体改进构造。本文现有结果不包含改进前后复算，因此不报告未经计算的改善比例或优化效果。",
+    "after": "根据5.3节的内侧弯曲需求和外缘局部传力特征，设置不同内环厚度的对照模型，考察地震作用下的应力重分布、附加静力作用下的材料状态及增重代价。"
+  },
+  {
+    "id": "adv31-ch5-5a",
+    "before": "法兰扰动应力与重建总应力由不同区域控制：风震组合扰动峰值位于外缘6756/IP6，而总应力重建峰值343.466 MPa位于内侧6114/IP5，二者均在57 s出现。外缘板厚路径显示竖向压应力及径向—竖向剪应力变化突出，局部机制不宜仅概括为面内板弯曲。20 s直接动力试算所选材料点存在PEEQ增长，提供了已有非线性材料状态证据。原生总应力、线性重建与板厚投影按各自定义报告，共同用于区分局部传力区和材料控制区。",
+    "after": "过渡法兰的扰动应力和重建总应力分别由外缘与内侧区域控制。内侧路径径向弯曲主要来自预应力及重力平衡态；外缘路径竖向压应力和径向—竖向剪应力的厚度变化明显。20 s直接动力试算在已选材料点显示塑性发展。纯震对照中，120 mm与140 mm内环加厚使原控制点应力分别降低25.39%和41.71%，全法兰重建峰值分别降低7.72%和7.64%，控制点移至锚固圈。120 mm方案附加质量较少，140 mm未进一步降低全法兰峰值，因而优先选择120 mm开展后续构造复核。"
+  },
+  {
+    "id": "v31-con-fat",
+    "before": "（4）三项代表性模态动力场的已保存帧中，过渡法兰组合作用动态Mises场极值为143.10 MPa，较单独风荷载增加3.16%，同一作用相位的场极值增加4.43%。这些是动态扰动应力和区域包络的比较，尚未与初始平衡应力在同一材料点组合，不能据此给出屈服、损伤、最先破坏部位或结构改进结论。",
+    "after": "（4）代表性模态动力结果中，法兰风震组合作用扰动应力峰值为143.10 MPa。计入相应平衡态应力后，纯震及组合工况的重建峰值分别为318.469 MPa和343.466 MPa，控制位置移至内侧承压带。板厚分量表明内侧径向弯曲主要由预应力与重力平衡态形成，外缘表现出竖向压应力与径向—竖向剪应力的厚度变化。单风直接动力试算的已选材料点出现塑性增长。"
+  },
+  {
+    "id": "b0799",
+    "before": "现有结论受到模型层级、输出采样、载荷传递假设和验证范围的约束。多阶模态对应、实际旋转构形上的气动力传递、场址长周期设计地震输入、同点总应力与过渡区材料状态尚需补足；针对控制机制的结构改进及同条件复算是本研究仍须完成的核心任务，不作为已经取得的成果。完成上述工作后，可进一步研究不同运行控制状态、基础相互作用及不确定性对结论的影响。",
+    "after": "后续研究可进一步建立与正式工程场地相对应的长周期地震情景，完善多阶模态与运行状态验证，并在实际连接构造及材料非线性条件下研究锚固圈、钢壁传力区和混凝土顶节的协同受力。已有内环加厚对照采用小变形模态动力及独立附加静力分析；进一步开展代表性风震组合作用下的非线性验证，可完善对加厚构造适用范围的认识。"
+  },
+  {
+    "id": "b0139",
+    "before": "以10 MW参考风力机与158 m钢—预应力混凝土混合塔筒组成的研究模型为对象，研究风荷载、地震作用及其组合作用下的整体动力响应与过渡连接区受力。建立整体模型并开展静力及动力特性校核，采用随机风场、整机气动计算和双水平地震动构建动力输入。既有30阶降阶计算包含两项风荷载工况、七项地震工况及十四项组合作用工况。在相同评价时窗内，极端湍流风叠加CACS地震动后塔顶水平相对位移峰值由1.8267 m增至1.9180 m；叠加PFAS地震动后水平绝对加速度峰值由0.9325 m/s²增至1.0448 m/s²。三项代表性模态动力场结果表明，过渡法兰动态Mises应力峰值在风荷载及组合作用下分别为138.72 MPa和143.10 MPa；该指标不包含静力平衡应力，不能直接用于屈服判定。由此确定过渡连接区为后续局部受力评价的候选区域。更高荷载强度下的损伤演化、局部承载性能及针对性改进效果尚需进一步验证。",
+    "after": "以10 MW参考风力机与158 m钢—预应力混凝土混合塔筒组成的研究模型为对象，研究风荷载、地震作用及组合作用下的整体动力响应与过渡连接区受力。建立有限元模型，采用随机风场、整机气动计算和双水平地震动构建动力输入。30阶降阶计算包含两项风荷载工况、七项地震工况及十四项组合作用工况。相同评价时窗内，极端湍流风叠加CACS地震动后塔顶水平相对位移峰值由1.8267 m增至1.9180 m；叠加PFAS地震动后水平绝对加速度峰值由0.9325 m/s²增至1.0448 m/s²。过渡法兰纯震与风震组合工况的线性重建总应力峰值分别为318.469 MPa和343.466 MPa，控制位置位于内侧承压带。板厚分解揭示预应力及重力平衡态形成的内环径向弯曲需求。对比内环局部加厚至120 mm、140 mm的构造，在相同纯震输入下原控制点应力分别降低25.39%和41.71%，全法兰保存帧峰值分别降低7.72%和7.64%，控制位置转移至锚固圈。结合增重和外缘应力变化，优先选择120 mm作为后续构造复核方案。"
+  },
+  {
+    "id": "b0142",
+    "before": "A research model combining the DTU 10 MW reference wind turbine and a 158 m steel–prestressed concrete hybrid tower is investigated under wind, earthquake and combined actions. Existing static and modal comparisons are used to assess the structural model, while turbulent inflow, turbine aerodynamic calculations and paired horizontal ground motions provide dynamic inputs. The existing 30-mode reduced-order analyses comprise two wind-only, seven earthquake-only and fourteen combined cases. Within matched evaluation windows, the peak horizontal relative displacement increases from 1.8267 m to 1.9180 m when the CACS record is superposed on extreme turbulent wind; the PFAS record increases peak horizontal absolute acceleration from 0.9325 to 1.0448 m/s². In three representative modal dynamic field cases, peak dynamic von Mises stresses in the transition flange are 138.72 MPa under wind and 143.10 MPa under combined actions. These stress perturbations exclude the static equilibrium stress and cannot establish yielding. The transition region is identified as a candidate for subsequent local assessment. Damage evolution under higher load intensities, local resistance and the effectiveness of targeted modifications require further verification.",
+    "after": "A 10 MW reference wind turbine with a 158 m steel–prestressed concrete hybrid tower is investigated under wind, earthquake and combined actions. Turbulent inflow, turbine aerodynamic calculations and paired horizontal ground motions provide dynamic inputs to finite element models. The 30-mode reduced-order analyses comprise two wind-only, seven earthquake-only and fourteen combined cases. Within matched evaluation windows, the CACS record superposed on extreme turbulent wind increases peak horizontal relative displacement from 1.8267 to 1.9180 m; the PFAS record increases peak horizontal absolute acceleration from 0.9325 to 1.0448 m/s². The linearly reconstructed total von Mises stress peaks in the transition flange under earthquake-only and combined actions are 318.469 and 343.466 MPa, respectively, with the controlling points in the inner bearing region. Through-thickness decomposition identifies radial bending predominantly established in the prestress and gravity equilibrium state. Under the same earthquake input, increasing the inner-ring thickness to 120 and 140 mm reduces stress at the original controlling point by 25.39% and 41.71%, respectively. The corresponding saved-frame peaks over the flange decrease by 7.72% and 7.64%, with the controlling points shifting toward the anchorage ring. The 120 mm configuration is preferred for further structural assessment considering stress redistribution and added mass."
+  }
+]
