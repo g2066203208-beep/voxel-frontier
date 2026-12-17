@@ -1,0 +1,57 @@
+name: Build original Fieldline S84 model and actual renders
+on:
+  push:
+    branches: [design/iv-vehicle-study-20261217]
+    paths:
+      - '.github/workflows/iv-original-s84.yml'
+      - 'design/iv-vehicle-study/build_s84.py'
+      - 'design/iv-vehicle-study/render_s84.py'
+      - 'design/iv-vehicle-study/finalize_s84.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: iv-original-s84
+  cancel-in-progress: false
+jobs:
+  model:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: design/iv-vehicle-study
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Build original mesh and pixel atlas
+        run: |
+          set -euo pipefail
+          pip install numpy==1.26.4 Pillow==11.3.0
+          python design/iv-vehicle-study/build_s84.py
+      - name: Install Blender renderer
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends blender >/tmp/blender-install.log 2>&1 || { tail -80 /tmp/blender-install.log; exit 1; }
+          blender --version
+      - name: Render actual mesh and export native scene and GLB
+        run: |
+          set -euo pipefail
+          blender --background --threads 4 --python design/iv-vehicle-study/render_s84.py > blender-render.log 2>&1 || { tail -100 blender-render.log; exit 1; }
+          tail -25 blender-render.log
+      - name: Package editable original assets and source code
+        run: |
+          set -euo pipefail
+          mkdir -p fieldline-s84/source
+          cp design/iv-vehicle-study/build_s84.py design/iv-vehicle-study/render_s84.py fieldline-s84/source/
+          python design/iv-vehicle-study/finalize_s84.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: original-fieldline-s84-model
+          path: |
+            fieldline-s84/
+            Fieldline_S84_Original_Model.zip
+            blender-render.log
+          retention-days: 90
+          if-no-files-found: error
