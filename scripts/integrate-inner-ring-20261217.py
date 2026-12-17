@@ -41,7 +41,9 @@ baseline=rows(base_path)
 static=rows(ROOT/'static_result/increment.csv')
 signs=np.array([[-1,-1,-1],[1,-1,-1],[1,1,-1],[-1,1,-1],[-1,-1,1],[1,-1,1],[1,1,1],[-1,1,1]],float)
 def point(e,ip):
- q=signs[ip-1]/np.sqrt(3)
+ # Abaqus C3D8 integration-point ordering is not the connectivity-node ordering.
+ ip_signs=np.array([[x,y,z] for z in (-1,1) for y in (-1,1) for x in (-1,1)],float)
+ q=ip_signs[ip-1]/np.sqrt(3)
  nodes=np.array([plan['nodes'][str(i)] for i in plan['elements'][str(e)]['connectivity']])
  return np.prod(1+signs*q,axis=1)@nodes/8
 def matrix(p):
