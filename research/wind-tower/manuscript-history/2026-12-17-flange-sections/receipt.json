@@ -1,0 +1,92 @@
+{
+  "status": "GEOMETRY_AND_SECTION_PATHS_PREPARED",
+  "source_inp_sha256": "5eb50f015b4137af578eeeba3680646f022c5b3bd613c65710d017cf5cd4744f",
+  "columns": 4,
+  "elements": 12,
+  "lines": 16,
+  "original_ip_samples": 96,
+  "targets": [
+    {
+      "element": 6756,
+      "integration_point": 6,
+      "role": "wind_and_combination",
+      "point_reference_m": [
+        -0.42019779720535616,
+        112.09295583933405,
+        2.4085685330503734
+      ],
+      "radius_m": 2.4449475591874483,
+      "distance_to_top_mm": 7.044161665945126,
+      "inside_steel_bottom_projection": true,
+      "inside_bottom_bearing_projection": true,
+      "projected_steel_inner_edge_distance_mm": 19.06311340147224,
+      "projected_steel_outer_edge_distance_mm": 19.59428271191322,
+      "column_bottom_to_top": [
+        2148,
+        4452,
+        6756
+      ]
+    },
+    {
+      "element": 6734,
+      "integration_point": 5,
+      "role": "earthquake_envelope",
+      "point_reference_m": [
+        1.1896240420967303,
+        112.09295583933405,
+        2.1386621282566813
+      ],
+      "radius_m": 2.44725990862719,
+      "distance_to_top_mm": 7.044161665945126,
+      "inside_steel_bottom_projection": true,
+      "inside_bottom_bearing_projection": true,
+      "projected_steel_inner_edge_distance_mm": 7.368928174106944,
+      "projected_steel_outer_edge_distance_mm": 31.288556713332444,
+      "column_bottom_to_top": [
+        2126,
+        4430,
+        6734
+      ]
+    },
+    {
+      "element": 6738,
+      "integration_point": 6,
+      "role": "earthquake_same_phase",
+      "point_reference_m": [
+        0.8403822754451299,
+        112.09295583933405,
+        2.295980434873892
+      ],
+      "radius_m": 2.4449475508088185,
+      "distance_to_top_mm": 7.044161665945126,
+      "inside_steel_bottom_projection": true,
+      "inside_bottom_bearing_projection": true,
+      "projected_steel_inner_edge_distance_mm": 19.063052412265595,
+      "projected_steel_outer_edge_distance_mm": 19.594302800882577,
+      "column_bottom_to_top": [
+        2130,
+        4434,
+        6738
+      ]
+    }
+  ],
+  "scope": "Reference-geometry positions; no stress history synthesized",
+  "files": {
+    "selected_elements.txt": {
+      "sha256": "660669884f283ffa73764b3b267a1a5448778a83a645f139661334e0ddc5c977",
+      "bytes": 180
+    },
+    "section_plan.json": {
+      "sha256": "da287c2dedc7f0e13e2f2babfd354cd4d375bdda3a3f58c38ed87f89c4240e41",
+      "bytes": 50318
+    },
+    "control_point_locations.csv": {
+      "sha256": "8bcb6f4687c818511f566806685b8dda1663bdcbab994a99c8172a801d889732",
+      "bytes": 714
+    },
+    "integration_point_positions.csv": {
+      "sha256": "4aa3e44d844b70d0b192210c2780a4e83140f5ac62cba58ae950fb15290962a7",
+      "bytes": 8927
+    }
+  }
+}
