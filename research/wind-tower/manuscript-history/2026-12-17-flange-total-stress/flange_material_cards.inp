@@ -1,0 +1,10 @@
+*Material, name=Q355_FLANGE_PLATE_T100
+
+*Damping, alpha=0.014523, beta=0.00342442
+
+*Density
+7850.,
+*Elastic
+2.06e+11, 0.3
+*Plastic
+3.15e+08,0.

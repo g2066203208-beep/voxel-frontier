@@ -1,0 +1,386 @@
+{
+  "id": "05",
+  "title": "第五章 钢—混凝土过渡连接区受力性能及结构改进",
+  "blocks": [
+    {
+      "id": "adv31-ch5-h",
+      "kind": "h1",
+      "style": "论文章标题",
+      "text": "第五章 钢—混凝土过渡连接区受力性能及结构改进",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "adv31-ch5-1",
+      "kind": "h2",
+      "style": "论文一级标题",
+      "text": "5.1 过渡连接区构造及传力特征",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "adv31-ch5-11",
+      "kind": "h3",
+      "style": "论文二级标题",
+      "text": "5.1.1 研究区域与结构构造",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "adv31-ch5-11a",
+      "kind": "text",
+      "style": "Normal",
+      "text": "研究区域位于112 m混凝土塔段与上部钢塔段的转换位置。根据第二章结构模型，过渡法兰及与其相邻的钢塔筒壁、混凝土顶节和预应力锚固区域构成局部传力体系。过渡连接区与混凝土塔节之间的环向接缝属于不同构造部位，不将两者的局部受力指标直接等同。",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "adv31-ch5-12",
+      "kind": "h3",
+      "style": "论文二级标题",
+      "text": "5.1.2 截面内力与荷载传递",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "adv31-ch5-12a",
+      "kind": "text",
+      "style": "Normal",
+      "text": "过渡区截面内力可通过截面应力张量积分获得。以截面A和参考点O为基准，截面合力与合矩分别为",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "acad31-force",
+      "kind": "text",
+      "style": "Normal",
+      "text": "（5-1）",
+      "has_media": false,
+      "has_math": true,
+      "equation_label": "5-1",
+      "equation_latex": "\\mathbf F=\\int_A\\boldsymbol\\sigma\\,\\mathbf n\\,\\mathrm dA"
+    },
+    {
+      "id": "acad31-moment",
+      "kind": "text",
+      "style": "Normal",
+      "text": "（5-2）",
+      "has_media": false,
+      "has_math": true,
+      "equation_label": "5-2",
+      "equation_latex": "\\mathbf M_O=\\int_A\\mathbf r\\times(\\boldsymbol\\sigma\\,\\mathbf n)\\,\\mathrm dA"
+    },
+    {
+      "id": "acad31-section-def",
+      "kind": "text",
+      "style": "Normal",
+      "text": "式中，σ为应力张量，n为截面单位法向量，r为积分点相对O的位置矢量，F和M分别以N及N·m计。截面内力可用于表征整体与局部传力关系；局部边界荷载应满足合力与合矩平衡。",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "s3-transition-link",
+      "kind": "text",
+      "text": "第四章沿高程名义需求计算表明，在代表性强风作用下，混凝土段的控制截面并不必然位于塔底或过渡区。过渡连接区的局部受力评价需考虑截面合力、合矩及刚度变化所造成的应力重分布；单独风况的毛截面指标不能替代过渡法兰在三类荷载下的总应力及材料状态。",
+      "style": "Normal",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "adv31-ch5-2",
+      "kind": "h2",
+      "style": "论文一级标题",
+      "text": "5.2 代表工况下过渡法兰受力",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "adv31-ch5-21",
+      "kind": "h3",
+      "style": "论文二级标题",
+      "text": "5.2.1 动力应力评价及工况",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "adv31-ch5-21a",
+      "kind": "text",
+      "style": "Normal",
+      "text": "选取第4.5节正常湍流风、EQ04地震作用及二者组合作用工况。采用相同法兰网格与积分点输出，分别提取全时程包络和起震后相同相位的应力场。下文应力均指模态动力步相对平衡态的扰动量，极值取约1 s间隔的已保存场帧；云图保留原生节点外推显示，统计数值取积分点，两个输出位置不混用。",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "adv31-ch5-22",
+      "kind": "h3",
+      "style": "论文二级标题",
+      "text": "5.2.2 法兰与钢塔段应力对比",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "adv31-ch5-cap",
+      "kind": "caption",
+      "style": "Normal",
+      "text": "表5-1　代表工况下过渡法兰及钢塔段动态应力场极值对比",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "adv31-ch5-tab",
+      "kind": "table",
+      "style": "Normal",
+      "text": "",
+      "has_media": false,
+      "has_math": false,
+      "rows": [
+        [
+          "评价指标",
+          "风荷载",
+          "地震作用",
+          "组合作用"
+        ],
+        [
+          "钢塔段动态Mises峰值 / MPa",
+          "129.17",
+          "12.20",
+          "132.95"
+        ],
+        [
+          "过渡法兰动态Mises峰值 / MPa",
+          "138.72",
+          "11.89",
+          "143.10"
+        ],
+        [
+          "法兰/钢塔段场极值比",
+          "1.074",
+          "0.975",
+          "1.076"
+        ]
+      ],
+      "evidence_scope": {
+        "model": "three_existing_modal_dynamic_cases",
+        "level": "stored_frame_perturbation_stress_envelope",
+        "not_validated_as": "same_point_total_stress_or_damage"
+      }
+    },
+    {
+      "id": "adv31-ch5-22a",
+      "kind": "text",
+      "style": "Normal",
+      "text": "表5-1中，组合作用下过渡法兰和钢塔段的动态Mises峰值较单独风荷载分别增加3.16%和2.93%。两区域包络之比分别为1.074、0.975和1.076。图5-1显示法兰沿环向分布不均，高应力区集中于局部扇区；图5-2进一步给出控制积分点邻域。风荷载与组合作用均由单元6756的第6积分点控制，地震作用则由单元6734的第5积分点控制。",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "reuse17-flange-fig1",
+      "kind": "figure",
+      "style": "图题",
+      "text": "图5-1　三类荷载作用下过渡法兰动态Mises应力分布",
+      "has_math": false,
+      "has_media": false,
+      "online_only": true,
+      "figure_asset": "./thesis-figures/native-flange-reuse-20261217/flange-full-ring.png",
+      "evidence_scope": {
+        "source_pdf": "fatigue-archive/20261208/dynamic-contours.pdf",
+        "source_page": 7,
+        "source_sha256": "f5121ab681ad4e62ac89416d4a53f42fa8f1a60be8077a7d0e915786b4e635e1",
+        "quantity": "modal perturbation stress",
+        "operation": "exact source-page raster/crop, no contour regeneration"
+      }
+    },
+    {
+      "id": "reuse17-flange-fig2",
+      "kind": "figure",
+      "style": "图题",
+      "text": "图5-2　过渡法兰控制积分点邻域的动态应力分布",
+      "has_math": false,
+      "has_media": false,
+      "online_only": true,
+      "figure_asset": "./thesis-figures/native-flange-reuse-20261217/flange-critical-region.png",
+      "evidence_scope": {
+        "source_pdf": "fatigue-archive/20261208/dynamic-contours.pdf",
+        "source_page": 8,
+        "source_sha256": "f5121ab681ad4e62ac89416d4a53f42fa8f1a60be8077a7d0e915786b4e635e1",
+        "quantity": "modal perturbation stress",
+        "operation": "exact source-page raster/crop, no contour regeneration"
+      }
+    },
+    {
+      "id": "reuse17-flange-mechanism",
+      "kind": "text",
+      "style": "Normal",
+      "text": "单独风荷载的法兰峰值出现在343 s，组合作用的峰值提前至57 s，即起震后27 s；控制位置相同而控制时刻变化。三类工况不采用同一个独立峰值时刻代表全部局部响应，包络结果与同步相位结果分别列示。图5-2的显示区域为控制单元质心周围0.40 m，图中裁切边界仅用于局部观察。",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "adv31-ch5-23",
+      "kind": "h3",
+      "style": "论文二级标题",
+      "text": "5.2.3 相同作用时刻的应力对照",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "adv31-ch5-23a",
+      "kind": "text",
+      "style": "Normal",
+      "text": "以组合作用法兰控制时刻57 s为基准，单独风荷载取相同风历时57 s，单独地震作用取记录第27 s。图5-3中三者的法兰应力场极值分别为137.03、6.97和143.10 MPa，组合作用相对于同历时风荷载增加4.43%。风荷载与组合作用仍对应单元6756的第6积分点，地震场的控制位置为单元6738的第6积分点。因此采用同步场及各自控制点报告荷载效应，张量组合方法见5.3节。",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "reuse17-flange-fig3",
+      "kind": "figure",
+      "style": "图题",
+      "text": "图5-3　起震后27 s对应相位的过渡法兰动态应力对比",
+      "has_math": false,
+      "has_media": false,
+      "online_only": true,
+      "figure_asset": "./thesis-figures/native-flange-reuse-20261217/flange-same-phase.png",
+      "evidence_scope": {
+        "source_pdf": "fatigue-archive/20261208/dynamic-contours.pdf",
+        "source_page": 9,
+        "source_sha256": "f5121ab681ad4e62ac89416d4a53f42fa8f1a60be8077a7d0e915786b4e635e1",
+        "quantity": "modal perturbation stress",
+        "operation": "exact source-page raster/crop, no contour regeneration"
+      }
+    },
+    {
+      "id": "adv31-ch5-3",
+      "kind": "h2",
+      "style": "论文一级标题",
+      "text": "5.3 局部应力与损伤评价方法",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "adv31-ch5-31",
+      "kind": "h3",
+      "style": "论文二级标题",
+      "text": "5.3.1 初始应力与动力应力组合",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "adv31-ch5-31a",
+      "kind": "text",
+      "style": "Normal",
+      "text": "在同一线性化平衡状态、同一积分点和同一坐标系下，静动力总应力张量可表示为",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "acad31-stress",
+      "kind": "text",
+      "style": "Normal",
+      "text": "（5-3）",
+      "has_media": false,
+      "has_math": true,
+      "equation_label": "5-3",
+      "equation_latex": "\\boldsymbol\\sigma(t)=\\boldsymbol\\sigma_0+\\Delta\\boldsymbol\\sigma(t)"
+    },
+    {
+      "id": "acad31-stress-p",
+      "kind": "text",
+      "style": "Normal",
+      "text": "式中，σ₀为自重与预应力平衡应力，Δσ(t)为动力扰动应力。设s为总应力偏张量，则Mises等效应力为",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "acad31-mises",
+      "kind": "text",
+      "style": "Normal",
+      "text": "（5-4）",
+      "has_media": false,
+      "has_math": true,
+      "equation_label": "5-4",
+      "equation_latex": "\\mathbf s=\\boldsymbol\\sigma-\\frac{\\operatorname{tr}(\\boldsymbol\\sigma)}{3}\\mathbf I,\\qquad\\sigma_{\\mathrm{v}}=\\sqrt{\\frac{3}{2}\\mathbf s:\\mathbf s}"
+    },
+    {
+      "id": "acad31-mises-p",
+      "kind": "text",
+      "style": "Normal",
+      "text": "其中I为二阶单位张量，冒号表示双点积。Mises等效应力为应力偏张量的范数，不能直接将静力与动力Mises标量相加。对于涉及塑性、损伤或接触状态变化的分析，应依据全过程应力及内部状态变量评价材料性能。",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "s2-stress-bound-intro",
+      "kind": "text",
+      "style": "Normal",
+      "text": "若单独风荷载、单独地震作用及组合作用具有相同线性化结构、同一材料点域及相同时间相位，且动力应力张量可叠加，则Mises等效应力场的最大值满足范数的三角不等式。令m_W、m_E和m_WE分别为三类作用在同一时刻、同一积分点集合中的动力Mises场极值，则",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "s2-stress-bound",
+      "kind": "text",
+      "style": "Normal",
+      "text": "（5-5）",
+      "has_math": true,
+      "has_media": false,
+      "equation_label": "5-5",
+      "equation_latex": "|m_W-m_E|\\leq m_{WE}\\leq m_W+m_E"
+    },
+    {
+      "id": "s2-stress-bound-result",
+      "kind": "text",
+      "style": "Normal",
+      "text": "对第5.2.3节57 s的已报告法兰极值，理论区间为130.06～144.00 MPa，实际组合作用场极值143.10 MPa位于该区间内，距理论上界0.90 MPa。此为基于场包络的条件一致性诊断，不证明相同积分点张量满足叠加，亦不构成静动力总应力屈服、损伤或承载力判定。",
+      "has_math": false,
+      "has_media": false
+    },
+    {
+      "id": "adv31-ch5-32",
+      "kind": "h3",
+      "style": "论文二级标题",
+      "text": "5.3.2 材料状态及局部承载评价",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "adv31-ch5-32a",
+      "kind": "text",
+      "style": "Normal",
+      "text": "钢材状态应依据对应本构、同点总应力及必要的塑性应变评价；混凝土应结合主应力、拉压损伤及应变，预应力筋应采用总轴向应力并核查锚固传力。现有模态动力场不提供经验证的非线性损伤演化，不能据此判定法兰屈服、混凝土破坏或连接失效。当前过渡法兰的理想绑定连接约束了界面相对运动，其应力结果不构成界面分离、滑移或真实螺栓失效的模拟证据。",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "adv31-ch5-4",
+      "kind": "h2",
+      "style": "论文一级标题",
+      "text": "5.4 结构改进的评价方法",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "adv31-ch5-4a",
+      "kind": "text",
+      "style": "Normal",
+      "text": "结构改进应由已验证的控制机制出发，先确定控制材料点、截面内力、初始预应力状态及候选失效形式，再选择对应的局部构造参数。原结构与候选结构应采用一致外部时程、评价窗及物理边界，分别建立自身平衡初态；同时比较局部总应力、变形、相邻部位需求、整体质量和动力特性。当前动态扰动场只能用于筛选局部研究位置，尚不足以选定具体改进构造。本文现有结果不包含改进前后复算，因此不报告未经计算的改善比例或优化效果。",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "adv31-ch5-5",
+      "kind": "h2",
+      "style": "论文一级标题",
+      "text": "5.5 本章小结",
+      "has_media": false,
+      "has_math": false
+    },
+    {
+      "id": "adv31-ch5-5a",
+      "kind": "text",
+      "style": "Normal",
+      "text": "三类荷载下，过渡法兰与钢塔段的动态应力包络具有相近量级。过渡法兰组合作用峰值为143.10 MPa，较单独风荷载的全时程峰值增加3.16%，较相同风历时的峰值增加4.43%。风荷载与组合作用的控制点均为单元6756的第6积分点，但对应时刻由343 s变为57 s；单独地震作用的控制点发生变化。全环及局部图共同表明，局部评价应同时保留控制位置与荷载相位信息。后续总应力和材料状态评价采用5.3节的统一张量定义。",
+      "has_media": false,
+      "has_math": false
+    }
+  ]
+}

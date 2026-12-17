@@ -35,7 +35,9 @@ assert.deepEqual(manuscript.chapters.map(x=>x.id),before.chapters.map(x=>x.id));
 let blocks=0,figures=0,equations=0,tables=0;
 const ids=new Set(),externalFigures=[];
 const extension=manuscript.online_revision.native_flange_source_reuse_20261217;
-const approvedAdded=new Set(extension?.added_block_ids||[]);
+const totalStress=manuscript.online_revision.flange_total_stress_20261217;
+const approvedAdded=new Set([...(extension?.added_block_ids||[]),...(totalStress?.added_block_ids||[])]);
+if(totalStress){assert.equal(totalStress.solver_invoked,false);assert.equal(totalStress.raw_stress_history_recomputed,false);const record=j("research/wind-tower/manuscript-history/2026-12-17-flange-total-stress/receipt.json");assert.equal(record.matching_original_and_paired_flange,true);assert.equal(record.material.plastic_table_Pa[0][0],315e6);assert.equal(record.historical_result.reported_total_peak_location,null);assert.equal(record.historical_result.fatigue_hotspot_element,6649);}
 if(extension){assert.equal(extension.solver_invoked,false);assert.deepEqual(extension.source_pages,[7,8,9]);}
 const assetRoot=path.resolve("public/thesis-studio");
 for(let i=0;i<manuscript.chapters.length;i++){
