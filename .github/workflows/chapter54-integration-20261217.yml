@@ -21,6 +21,7 @@ jobs:
             /public/thesis-studio/review-status.json
             /public/thesis-studio/publication-status.js
             research/wind-tower/manuscript-history/2026-12-17-inner-ring-study
+            research/wind-tower/manuscript-history/2026-12-17-inner-ring-integration
             research/wind-tower/manuscript-history/2026-12-17-flange-return
             research/wind-tower/manuscript-history/2026-12-17-flange-total-stress
             research/wind-tower/manuscript-history/2026-12-17-flange-sections
@@ -35,7 +36,11 @@ jobs:
         run: |
           set -euo pipefail
           pip install numpy==1.26.4
-          python scripts/integrate-inner-ring-20261217.py
+          if ! grep -q '"inner_ring_comparison_20261217"' public/thesis-studio/editor-data/manuscript-advisor-v31.json; then
+            python scripts/integrate-inner-ring-20261217.py
+          else
+            test -s research/wind-tower/manuscript-history/2026-12-17-inner-ring-integration/independent_receipt.json
+          fi
           node --check public/thesis-studio/publication-status.js
       - name: Preserve verified manuscript and derived outputs
         run: |
@@ -43,8 +48,10 @@ jobs:
           git config user.name 'CAE thesis research'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add -f --sparse public/thesis-studio/editor-data/manuscript-advisor-v31.json public/thesis-studio/thesis-figures/inner-ring-20261217 public/thesis-studio/review-status.json public/thesis-studio/publication-status.js research/wind-tower/manuscript-history/2026-12-17-inner-ring-integration research/wind-tower/governance/ADVISOR_18_REQUIREMENTS_20261215.md scripts/check-issue52-evidence-repair.cjs
-          git commit -m 'thesis: integrate native inner-ring comparison and independently derived section actions'
-          git push origin HEAD:research/chapter54-integration-20261217
+          if ! git diff --cached --quiet; then
+            git commit -m 'thesis: integrate native inner-ring comparison and independently derived section actions'
+            git push origin HEAD:research/chapter54-integration-20261217
+          fi
           git rev-parse HEAD > integrated-commit.txt
       - name: Verify current manuscript actual browser rendering
         run: |
