@@ -1,0 +1,92 @@
+name: Reuse archived native flange evidence in chapter five
+on:
+  push:
+    branches: [research/repository-reading-20261217]
+    paths: ['.github/workflows/reuse-native-flange-20261217.yml','scripts/reuse-native-flange-figures-20261217.py']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  reuse:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/repository-reading-20261217
+          sparse-checkout: |
+            scripts
+            public/thesis-studio
+            research/wind-tower/reviews/repair-20261217
+            research/wind-tower/experiments/ISSUE52_RIGID_REFERENCE_20261216
+            research/wind-tower/manuscript-history/2026-12-17-native-flange-reuse
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Recover existing native figures and result interpretation
+        run: |
+          set -euo pipefail
+          pip install PyMuPDF==1.26.6
+          python scripts/reuse-native-flange-figures-20261217.py
+          python - <<'PY'
+          from pathlib import Path
+          p=Path('scripts/check-issue52-evidence-repair.cjs');s=p.read_text()
+          old='const ids=new Set(),externalFigures=[];'
+          new='const ids=new Set(),externalFigures=[];\nconst extension=manuscript.online_revision.native_flange_source_reuse_20261217;\nconst approvedAdded=new Set(extension?.added_block_ids||[]);\nif(extension){assert.equal(extension.solver_invoked,false);assert.deepEqual(extension.source_pages,[7,8,9]);}'
+          assert s.count(old)==1;s=s.replace(old,new)
+          old='const c=manuscript.chapters[i],old=before.chapters[i];assert.equal(c.blocks.length,old.blocks.length);'
+          new='const c=manuscript.chapters[i],old=before.chapters[i];const oldById=new Map(old.blocks.map(b=>[b.id,b]));assert.equal(c.blocks.length,old.blocks.length+c.blocks.filter(b=>approvedAdded.has(b.id)).length);'
+          assert s.count(old)==1;s=s.replace(old,new)
+          old='const b=c.blocks[n],o=old.blocks[n];assert.equal(b.id,o.id);assert.ok(b.id&&!ids.has(b.id),"unique block IDs");ids.add(b.id);blocks++;\n  for(const key of ["rows","equation_latex","equation_label","figure_asset"])assert.deepEqual(b[key],o[key],b.id+" "+key+" unchanged");'
+          new='const b=c.blocks[n],o=oldById.get(b.id);assert.ok(o||approvedAdded.has(b.id),"only source-indexed additions");assert.ok(b.id&&!ids.has(b.id),"unique block IDs");ids.add(b.id);blocks++;\n  if(o){for(const key of ["rows","equation_latex","equation_label","figure_asset"])assert.deepEqual(b[key],o[key],b.id+" "+key+" unchanged");}\n  else if(b.figure_asset){assert.equal(b.evidence_scope.source_sha256,extension.source_pdf_sha256);assert.ok(extension.source_pages.includes(b.evidence_scope.source_page));}'
+          assert s.count(old)==1;s=s.replace(old,new)
+          old='assert.equal(ledger.manuscript_sha256,sha(manuscriptPath));'
+          new='assert.equal(ledger.manuscript_sha256,extension?extension.parent_manuscript_sha256:sha(manuscriptPath));\nassert.equal([...approvedAdded].filter(id=>ids.has(id)).length,approvedAdded.size,"all source-indexed additions are present");'
+          assert s.count(old)==1;s=s.replace(old,new);p.write_text(s)
+          PY
+          node scripts/check-issue52-evidence-repair.cjs
+          node scripts/verify-studio-display.cjs
+      - name: Preserve source reuse in existing reading branch
+        run: |
+          set -euo pipefail
+          git config user.name 'CAE thesis research'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f --sparse public/thesis-studio/editor-data/manuscript-advisor-v31.json public/thesis-studio/thesis-figures/native-flange-reuse-20261217 research/wind-tower/manuscript-history/2026-12-17-native-flange-reuse scripts/check-issue52-evidence-repair.cjs
+          git commit -m 'thesis: place three original Abaqus flange figures and concise result comparisons in chapter five'
+          for attempt in 1 2 3; do
+            git fetch --depth=30 origin research/repository-reading-20261217
+            git rebase FETCH_HEAD
+            if git push origin HEAD:research/repository-reading-20261217; then break; fi
+            test "$attempt" != 3
+          done
+          git rev-parse HEAD > reused-manuscript-commit.txt
+      - name: Install exact browser runner
+        run: |
+          npm install --prefix /tmp/native-reuse --no-save --ignore-scripts playwright@1.55.0
+          /tmp/native-reuse/node_modules/.bin/playwright install --with-deps chromium > /tmp/browser-install.log 2>&1 || { tail -60 /tmp/browser-install.log; exit 1; }
+      - name: Verify all current figures and exact editor source
+        env:
+          NODE_PATH: /tmp/native-reuse/node_modules
+          STUDIO_BASE_URL: http://127.0.0.1:8765/public/thesis-studio/
+        run: |
+          set -euo pipefail
+          mkdir -p artifacts/ui
+          python -m http.server 8765 --bind 127.0.0.1 > artifacts/ui/server.log 2>&1 &
+          server=$!
+          trap 'kill "$server"' EXIT
+          sleep 1
+          node scripts/check-current-reader-browser.cjs 2>&1 | tee artifacts/ui/current-reader.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: native-flange-thesis-reuse
+          path: |
+            research/wind-tower/manuscript-history/2026-12-17-native-flange-reuse/
+            public/thesis-studio/thesis-figures/native-flange-reuse-20261217/
+            artifacts/ui/
+            reused-manuscript-commit.txt
+          retention-days: 90
+          if-no-files-found: error
