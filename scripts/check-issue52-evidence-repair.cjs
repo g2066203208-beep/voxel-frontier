@@ -37,7 +37,9 @@ const ids=new Set(),externalFigures=[];
 const extension=manuscript.online_revision.native_flange_source_reuse_20261217;
 const totalStress=manuscript.online_revision.flange_total_stress_20261217;
 const sections=manuscript.online_revision.flange_section_method_20261217;
-const approvedAdded=new Set([...(extension?.added_block_ids||[]),...(totalStress?.added_block_ids||[]),...(sections?.added_block_ids||[])]);
+const returned=manuscript.online_revision.flange_return_20261217;
+const approvedAdded=new Set([...(extension?.added_block_ids||[]),...(totalStress?.added_block_ids||[]),...(sections?.added_block_ids||[]),...(returned?.added_block_ids||[])]);
+if(returned){assert.equal(returned.solver_invoked,false);const a=j(returned.receipt);assert.equal(a.archive_sha256,returned.source_archive_sha256);assert.equal(a.verified_receipt_files.length,18);assert.equal(a.cases.length,3);assert.ok(a.independent_recalculation.every(x=>x.max_component_abs_difference_MPa<1e-8));}
 if(sections){assert.equal(sections.solver_invoked,false);assert.equal(sections.new_stress_history_generated,false);const g=j(sections.geometry_receipt);assert.equal(g.lines,16);assert.equal(g.original_ip_samples,96);assert.ok(g.targets.every(p=>p.inside_steel_bottom_projection&&p.inside_bottom_bearing_projection));}
 if(totalStress){assert.equal(totalStress.solver_invoked,false);assert.equal(totalStress.raw_stress_history_recomputed,false);const record=j("research/wind-tower/manuscript-history/2026-12-17-flange-total-stress/receipt.json");assert.equal(record.matching_original_and_paired_flange,true);assert.equal(record.material.plastic_table_Pa[0][0],315e6);assert.equal(record.historical_result.reported_total_peak_location,null);assert.equal(record.historical_result.fatigue_hotspot_element,6649);}
 if(extension){assert.equal(extension.solver_invoked,false);assert.deepEqual(extension.source_pages,[7,8,9]);}
@@ -47,7 +49,7 @@ for(let i=0;i<manuscript.chapters.length;i++){
  for(let n=0;n<c.blocks.length;n++){
   const b=c.blocks[n],o=oldById.get(b.id);assert.ok(o||approvedAdded.has(b.id),"only source-indexed additions");assert.ok(b.id&&!ids.has(b.id),"unique block IDs");ids.add(b.id);blocks++;
   if(o){for(const key of ["rows","equation_latex","equation_label","figure_asset"])assert.deepEqual(b[key],o[key],b.id+" "+key+" unchanged");}
-  else if(b.figure_asset){assert.equal(b.evidence_scope.source_sha256,extension.source_pdf_sha256);assert.ok(extension.source_pages.includes(b.evidence_scope.source_page));}
+  else if(b.figure_asset){if(returned?.added_block_ids.includes(b.id)){assert.equal(b.evidence_scope.source_archive_sha256,returned.source_archive_sha256);}else{assert.equal(b.evidence_scope.source_sha256,extension.source_pdf_sha256);assert.ok(extension.source_pages.includes(b.evidence_scope.source_page));}}
   if(b.figure_asset){
    figures++;
    if(/^https:\/\//i.test(b.figure_asset)){

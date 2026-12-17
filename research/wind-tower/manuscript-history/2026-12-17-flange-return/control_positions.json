@@ -1,0 +1,35 @@
+[
+  {
+    "case": "NTM_PILOT",
+    "element": 6698,
+    "ip": 3,
+    "X_m": 2.472901368832326,
+    "Y_m": 112.07371083176594,
+    "Z_m": 0.03950100151013589,
+    "reference_radius_m": 2.473216834224831,
+    "distance_to_top_mm": 26.28916923406166,
+    "coordinate_source": "archived original mesh label correspondence"
+  },
+  {
+    "case": "EQ04",
+    "element": 6082,
+    "ip": 6,
+    "X_m": 1.1560432041785689,
+    "Y_m": 112.09295583933402,
+    "Z_m": 1.7782312613627114,
+    "reference_radius_m": 2.120976734623714,
+    "distance_to_top_mm": 7.044161665973547,
+    "coordinate_source": "archived original mesh label correspondence"
+  },
+  {
+    "case": "WIND600_EQ04",
+    "element": 6114,
+    "ip": 5,
+    "X_m": -0.7119514655776659,
+    "Y_m": 112.09295583933402,
+    "Z_m": 1.9979923223261404,
+    "reference_radius_m": 2.1210488465408783,
+    "distance_to_top_mm": 7.044161665973547,
+    "coordinate_source": "archived original mesh label correspondence"
+  }
+]

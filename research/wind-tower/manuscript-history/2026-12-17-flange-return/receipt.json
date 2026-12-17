@@ -1,0 +1,320 @@
+{
+  "source_asset_id": 894346728,
+  "archive_sha256": "c38d9e9f6623b60a9d137e5b6a1d2a6b8692b92132da31a0366a94b9a811a1d8",
+  "archive_bytes": 10999555,
+  "verified_receipt_files": [
+    {
+      "file": "NTM_PILOT_SECTION_PATHS/section_path_stresses.csv",
+      "sha256": "c34cf108fe191bce77f82bdb37c7226daee370e31195ec01d02ca5848456a420",
+      "bytes": 245283
+    },
+    {
+      "file": "WIND600_EQ04_PERTURBATION/existing_peeq.csv",
+      "sha256": "157d7a7a3d97866bad45308966c7e59d02c45316275ad69d3e9411ee7c6df879",
+      "bytes": 967
+    },
+    {
+      "file": "WIND600_EQ04_PERTURBATION/frame_extrema.csv",
+      "sha256": "ea2e1bd9125b2007a11f2bcf47175272d91f49cd33200b97c99b02039fdf7902",
+      "bytes": 84360
+    },
+    {
+      "file": "WIND600_EQ04_PERTURBATION/inventory.json",
+      "sha256": "18a8e35c573655e8a9168ae787e7c4f58328c4957467aabb2fd6809f59f11d2a",
+      "bytes": 6160
+    },
+    {
+      "file": "WIND600_EQ04_PERTURBATION/selected_point_history.csv",
+      "sha256": "dbfa3fff9e839ec33cde950418762db8fbe387e37fd5b342c97d8c9ebe7f152e",
+      "bytes": 7816742
+    },
+    {
+      "file": "WIND600_EQ04_PERTURBATION/state_variable_availability.csv",
+      "sha256": "3b0706aa96c1ecf1eb00f20463ad083493c979b760997fc4bc8ca08206df45a0",
+      "bytes": 96840
+    },
+    {
+      "file": "EQ04_PERTURBATION/existing_peeq.csv",
+      "sha256": "157d7a7a3d97866bad45308966c7e59d02c45316275ad69d3e9411ee7c6df879",
+      "bytes": 967
+    },
+    {
+      "file": "EQ04_PERTURBATION/frame_extrema.csv",
+      "sha256": "046a0525a22de0f3a60203a01c61a24b577680a0444de49e134b8551b9746b04",
+      "bytes": 11090
+    },
+    {
+      "file": "EQ04_PERTURBATION/inventory.json",
+      "sha256": "cb1e9de6a544ce4b095db861c5cfd3f1c7eeb61c02a6688a8ed64c63b1d768cd",
+      "bytes": 6161
+    },
+    {
+      "file": "EQ04_PERTURBATION/selected_point_history.csv",
+      "sha256": "29c7cb803ef17ca42dbb17379d823ca58468d419b694854b56d43c701169ade1",
+      "bytes": 1121421
+    },
+    {
+      "file": "EQ04_PERTURBATION/state_variable_availability.csv",
+      "sha256": "496119b8bb0ba27b9a0f367c25c8d0d71934977c515f7399a832b62b92e3bfd9",
+      "bytes": 11480
+    },
+    {
+      "file": "EQ04_SECTION_PATHS/section_path_stresses.csv",
+      "sha256": "e5c616896ba9246842e2f70b3e0a0c9ac912d4d45ca34dadd3f609b2a0987566",
+      "bytes": 2484990
+    },
+    {
+      "file": "WIND600_EQ04_SECTION_PATHS/section_path_stresses.csv",
+      "sha256": "a0c6225e48aaf842b6a4781b116488f0ffa60e5a4dd5e757d1de675de3282677",
+      "bytes": 16894557
+    },
+    {
+      "file": "NTM_PILOT_TOTAL/existing_peeq.csv",
+      "sha256": "f9554efc4b737b76049185a7c4c1569921f9a2735723dc24bab6330978680ffc",
+      "bytes": 19373
+    },
+    {
+      "file": "NTM_PILOT_TOTAL/frame_extrema.csv",
+      "sha256": "36441e9f346ccbdb4aadebe38ae9473339b61ea276fdba8bc0222fc8d329fe1b",
+      "bytes": 1644
+    },
+    {
+      "file": "NTM_PILOT_TOTAL/inventory.json",
+      "sha256": "d7a2cd405cf6ebed7f631bf4f68a88e73f5f6df6248668d169e1310004432c3d",
+      "bytes": 332368
+    },
+    {
+      "file": "NTM_PILOT_TOTAL/selected_point_history.csv",
+      "sha256": "d5f210effcdae5d7329819b48eb369222acb67ced850de346fb01f165647c796",
+      "bytes": 116477
+    },
+    {
+      "file": "NTM_PILOT_TOTAL/state_variable_availability.csv",
+      "sha256": "55f9c353bff65d5e83a323e2d508523394189265c6dec01131e1d4c7bdf35e42",
+      "bytes": 97725
+    }
+  ],
+  "independent_recalculation": [
+    {
+      "case": "NTM_PILOT",
+      "section_rows_recomputed": 176,
+      "max_component_abs_difference_MPa": 1.1368683772161603e-13
+    },
+    {
+      "case": "EQ04",
+      "section_rows_recomputed": 1296,
+      "max_component_abs_difference_MPa": 2.1316282072803006e-14
+    },
+    {
+      "case": "WIND600_EQ04",
+      "section_rows_recomputed": 9616,
+      "max_component_abs_difference_MPa": 2.6645352591003757e-14
+    }
+  ],
+  "cases": [
+    {
+      "case": "NTM_PILOT",
+      "procedure": "*DYNAMIC",
+      "mode": "total",
+      "source_odb_sha256": "d420610263e640afe2fcb0a78f1ef7657d2583f8010412170b83aa27b3cb38cb",
+      "total_frames": 3481,
+      "stress_frames": 11,
+      "duration_s": 20.0,
+      "peak_mises_MPa": 315.0000363343542,
+      "peak_time_s": 14.001784324645996,
+      "peak_element": 6698,
+      "peak_ip": 4,
+      "section_endpoint_peak": {
+        "case": "NTM_PILOT",
+        "path": "C6649_L2",
+        "time_s": 20.0,
+        "membrane_mises_MPa": 94.11680703981143,
+        "linear_top_mises_MPa": 464.1725406018956,
+        "linear_bottom_mises_MPa": 389.86893799824327,
+        "sampled_point_max_mises_MPa_at_same_time": 315.00000428227384,
+        "membrane_rr_MPa": -34.203813971635896,
+        "membrane_tt_MPa": -73.93976725667146,
+        "membrane_yy_MPa": -62.450513464116625,
+        "membrane_rt_MPa": -2.7447933256565697,
+        "membrane_ry_MPa": -28.564184756049915,
+        "membrane_ty_MPa": 41.36512725970489,
+        "bending_top_rr_MPa": 61.89935000766996,
+        "bending_top_tt_MPa": 239.81846756304714,
+        "bending_top_yy_MPa": 307.52233718234453,
+        "bending_top_rt_MPa": -148.30048530459436,
+        "bending_top_ry_MPa": -95.06684731322002,
+        "bending_top_ty_MPa": 105.65973290892894
+      },
+      "scope": "stored total stress"
+    },
+    {
+      "case": "EQ04",
+      "procedure": "*MODAL DYNAMIC",
+      "mode": "perturbation",
+      "source_odb_sha256": "0e43e8234e38063e50acfc9485045f00fff4701638310b78ce9cd03d0e572569",
+      "total_frames": 81,
+      "stress_frames": 81,
+      "duration_s": 79.99500274658203,
+      "peak_mises_MPa": 318.468604674329,
+      "peak_time_s": 28.0,
+      "peak_element": 6082,
+      "peak_ip": 6,
+      "section_endpoint_peak": {
+        "case": "EQ04",
+        "path": "C6649_L1",
+        "time_s": 37.0,
+        "membrane_mises_MPa": 53.12773679759401,
+        "linear_top_mises_MPa": 91.24574579384611,
+        "linear_bottom_mises_MPa": 66.41112920602657,
+        "sampled_point_max_mises_MPa_at_same_time": 85.01460079869338,
+        "membrane_rr_MPa": 19.698211185072758,
+        "membrane_tt_MPa": -20.789998775854002,
+        "membrane_yy_MPa": -2.88732719298005,
+        "membrane_rt_MPa": 0.21113726518204484,
+        "membrane_ry_MPa": -23.003385225823173,
+        "membrane_ty_MPa": 0.024597573768411783,
+        "bending_top_rr_MPa": 51.78621673299602,
+        "bending_top_tt_MPa": 12.415841058912825,
+        "bending_top_yy_MPa": -15.965276539348519,
+        "bending_top_rt_MPa": -1.1668742636585905,
+        "bending_top_ry_MPa": 4.759609898811861,
+        "bending_top_ty_MPa": -0.45448218377656663
+      },
+      "scope": "Gravity tensor plus modal perturbation"
+    },
+    {
+      "case": "WIND600_EQ04",
+      "procedure": "*MODAL DYNAMIC",
+      "mode": "perturbation",
+      "source_odb_sha256": "b516311c8929e65923f18535242f56ec16453eeff43e0d4c314fa7d6745046bf",
+      "total_frames": 601,
+      "stress_frames": 601,
+      "duration_s": 600.0,
+      "peak_mises_MPa": 343.46558327077867,
+      "peak_time_s": 57.0,
+      "peak_element": 6114,
+      "peak_ip": 5,
+      "section_endpoint_peak": {
+        "case": "WIND600_EQ04",
+        "path": "C6756_L2",
+        "time_s": 57.0,
+        "membrane_mises_MPa": 67.6081539690448,
+        "linear_top_mises_MPa": 141.0712868715962,
+        "linear_bottom_mises_MPa": 52.05414696389624,
+        "sampled_point_max_mises_MPa_at_same_time": 131.44724619271562,
+        "membrane_rr_MPa": 14.828856468378037,
+        "membrane_tt_MPa": -15.938010815020702,
+        "membrane_yy_MPa": -59.72528366101041,
+        "membrane_rt_MPa": -1.1423007634128866,
+        "membrane_ry_MPa": 10.474643776029088,
+        "membrane_ty_MPa": -2.981657548954955,
+        "bending_top_rr_MPa": 5.085954041756156,
+        "bending_top_tt_MPa": 1.3520069811350306,
+        "bending_top_yy_MPa": -49.80079884609773,
+        "bending_top_rt_MPa": -0.7054798565104319,
+        "bending_top_ry_MPa": 35.68532377401859,
+        "bending_top_ty_MPa": 5.5116463694866145
+      },
+      "scope": "Gravity tensor plus modal perturbation"
+    }
+  ],
+  "control_positions": [
+    {
+      "case": "NTM_PILOT",
+      "element": 6698,
+      "ip": 3,
+      "X_m": 2.472901368832326,
+      "Y_m": 112.07371083176594,
+      "Z_m": 0.03950100151013589,
+      "reference_radius_m": 2.473216834224831,
+      "distance_to_top_mm": 26.28916923406166,
+      "coordinate_source": "archived original mesh label correspondence"
+    },
+    {
+      "case": "EQ04",
+      "element": 6082,
+      "ip": 6,
+      "X_m": 1.1560432041785689,
+      "Y_m": 112.09295583933402,
+      "Z_m": 1.7782312613627114,
+      "reference_radius_m": 2.120976734623714,
+      "distance_to_top_mm": 7.044161665973547,
+      "coordinate_source": "archived original mesh label correspondence"
+    },
+    {
+      "case": "WIND600_EQ04",
+      "element": 6114,
+      "ip": 5,
+      "X_m": -0.7119514655776659,
+      "Y_m": 112.09295583933402,
+      "Z_m": 1.9979923223261404,
+      "reference_radius_m": 2.1210488465408783,
+      "distance_to_top_mm": 7.044161665973547,
+      "coordinate_source": "archived original mesh label correspondence"
+    }
+  ],
+  "pilot_selected_plastic_increments": [
+    {
+      "element": 6649,
+      "ip": 5,
+      "initial_time_s": 0.0,
+      "final_time_s": 20.0,
+      "initial_PEEQ": 0.0,
+      "final_PEEQ": 0.0117877461016178,
+      "increase_PEEQ": 0.0117877461016178
+    },
+    {
+      "element": 6734,
+      "ip": 7,
+      "initial_time_s": 0.0,
+      "final_time_s": 20.0,
+      "initial_PEEQ": 0.0005498934187926,
+      "final_PEEQ": 0.0283093657344579,
+      "increase_PEEQ": 0.0277594723156653
+    },
+    {
+      "element": 6738,
+      "ip": 4,
+      "initial_time_s": 0.0,
+      "final_time_s": 20.0,
+      "initial_PEEQ": 0.000405832339311,
+      "final_PEEQ": 0.0033833782654255,
+      "increase_PEEQ": 0.0029775459261145
+    },
+    {
+      "element": 6756,
+      "ip": 4,
+      "initial_time_s": 0.0,
+      "final_time_s": 20.0,
+      "initial_PEEQ": 0.0002652546972967,
+      "final_PEEQ": 0.0078629627823829,
+      "increase_PEEQ": 0.007597708085086199
+    }
+  ],
+  "mesh_identity_sha256": "2bc1ff49810e10b8ca8c0aeb2a59cfb0ef0ae182e754d1c6180e5d76c3ca4fc0",
+  "solver_invoked": false,
+  "new_odb_opened": false,
+  "historical_342p205": "Not reproduced from these three ODB exports; retained only as historical reported value",
+  "complete_method": "component-wise tensor reconstruction and thickness integrals independently recalculated from native exported CSVs; full-flange extrema checked as returned per-frame records, not rescanned ODB",
+  "files": {
+    "combination_path57.json": "0b73922d82e092e68eca4305ed400c87f77b0f7a2f25809dfe7dc5f361aa6c78",
+    "combination_path57.csv": "67aacfb7ee1047e851ff37287d74c169c3a871bc3552c22ecc5bf602d43d31b4",
+    "control_positions.csv": "0878d8f5b14a74ba50e557333dbad1fffe15496c8e58b3097945110e7dac4ae7",
+    "section_peaks.json": "ffe9a3024c53c45d1f70aff4452c030cc244733c372ed25b0e168b8bc310df5e",
+    "EQ04_frame_extrema.csv": "735b997e8081fb150edeef012c44a7009f8e9ad22c09ff95073cc0fa503b3560",
+    "WIND600_EQ04_frame_extrema.csv": "5820f3898022ef2f3d0277bf5c69d08c9b4064ae39e9638e66935693b6637c4e",
+    "pilot_plastic_increment.csv": "8f783389e139b898798195ad2fdaa64156d2f93c2a24da2b5b255d8a9019d825",
+    "pilot_plastic_increment.json": "38829e6e749465e5516b79e7504c31a694943c3555f5e837e74f6b46348a2c04",
+    "control_positions.json": "f9b05539f821e6291243d5820e1b11ff5d8a4e178585beea0279e148067d4478",
+    "case_summary.json": "c3d9804e3efb066153db2b04011e70ea8fbad924425f38bb694cf0402ee30c2b",
+    "pilot_existing_peeq.csv": "43a7dbf74375e2ec8f619779a45d58cead54033542030f5de5760975f33dd20b",
+    "section_peaks.csv": "8834392fa204ad8e317bdb417036f49980845b81f99f44f3acb8812fc1c78239",
+    "NTM_PILOT_frame_extrema.csv": "7d687f75dcbba45491e35b8baa4886cb2e405c776f0b4a657512fb9fbaf40847"
+  },
+  "figures": {
+    "combined-thickness-components.svg": "9493816f85a590883b236f52f6a365f52f41f6057ed24cbab9b4d4c6a3a6f663",
+    "combined-thickness-components.png": "9eeb6584dc86a338b43de76e6f88aa2fb43e55bce909a6dc325ffde61c0e7d70",
+    "pilot-peeq-history.svg": "c485a1e25c891a379e583dc0ae60bf6e17bc881e528690074ca3dda7c5fc6b96",
+    "pilot-peeq-history.png": "1d3b3fc4bdba8ec832a330d6ff62bc98d72da80a66d8f70cd5e82d71cb05fb96"
+  }
+}
