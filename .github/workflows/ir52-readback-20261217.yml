@@ -4,7 +4,7 @@ on:
     branches: [research/ch5-inner-ring-handoff-20261217]
     paths: ['.github/workflows/ir52-readback-20261217.yml']
 permissions:
-  contents: read
+  contents: write  # draft release download, same as inner-ring handoff
 jobs:
   readback:
     runs-on: ubuntu-latest
