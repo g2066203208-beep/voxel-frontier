@@ -1,0 +1,33 @@
+name: Test existing flange ODB reader arithmetic only
+on:
+  push:
+    branches: [research/ch5-total-stress-20261217]
+    paths: ['.github/workflows/test-flange-reader-20261217.yml','research/wind-tower/workflow/extract_existing_flange_total_20261217.py']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  unit-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Retrieve exact versioned reader and test pure tensor arithmetic
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir reader-test
+          gh api "repos/$GITHUB_REPOSITORY/contents/research/wind-tower/workflow/extract_existing_flange_total_20261217.py?ref=$GITHUB_SHA" --jq '.content' | tr -d '\n' | base64 --decode > reader-test/reader.py
+          python -m pip install numpy==1.26.4
+          python -m py_compile reader-test/reader.py
+          python reader-test/reader.py --self-test | tee reader-test/test.log
+          sha256sum reader-test/reader.py > reader-test/SHA256SUMS
+          printf 'Native ODB API is not executed by these mathematical unit tests. No solver submitted.\n' > reader-test/SCOPE.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: flange-reader-mathematical-tests
+          path: reader-test/
+          retention-days: 90
