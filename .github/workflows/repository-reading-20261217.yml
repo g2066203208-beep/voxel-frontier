@@ -1,0 +1,130 @@
+name: Read research repository and all research branch archives
+on:
+  push:
+    branches: [research/repository-reading-20261217]
+    paths: ['.github/workflows/repository-reading-20261217.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: read
+  actions: read
+jobs:
+  read:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: .github/workflows
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Collect versioned text and inventory without changing models or executing a solver
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p reading-pack
+          cat > reading-pack/collect.py <<'PY'
+          import os,subprocess,json,re,hashlib,pathlib,csv,urllib.request,urllib.error,time,base64,concurrent.futures,collections
+          O=pathlib.Path('reading-pack');B=O/'blobs';B.mkdir(exist_ok=True)
+          repo=os.environ['GITHUB_REPOSITORY'];token=os.environ['GH_TOKEN']
+          def cmd(args,**kw):return subprocess.run(args,check=True,stdout=subprocess.PIPE,stderr=subprocess.PIPE,**kw).stdout
+          def api(route):
+            req=urllib.request.Request('https://api.github.com/repos/'+repo+'/'+route,headers={'Authorization':'Bearer '+token,'Accept':'application/vnd.github+json'})
+            for attempt in range(4):
+              try:
+                with urllib.request.urlopen(req,timeout=90) as r:return json.load(r)
+              except urllib.error.HTTPError as e:
+                if e.code not in (429,500,502,503,504):raise
+                time.sleep(2**attempt)
+          # All branches are enumerated. Source text is collected from research/thesis branches;
+          # unrelated game/render branches are indexed by branch metadata, not claimed as research text.
+          branches=[];page=1
+          while True:
+            a=api(f'branches?per_page=100&page={page}');branches+=a
+            if len(a)<100:break
+            page+=1
+          (O/'all-branches.json').write_text(json.dumps(branches,ensure_ascii=False,indent=2))
+          refs=[b for b in branches if b['name']=='main' or re.search(r'research|thesis|advisor|issue52|studio|paper',b['name'],re.I)]
+          print('BRANCH_COUNTS',len(branches),len(refs),flush=True)
+          for i in range(0,len(refs),30):
+            spec=['+refs/heads/'+x['name']+':refs/remotes/origin/'+x['name'] for x in refs[i:i+30]]
+            cmd(['git','fetch','--no-tags','--depth=1','--filter=blob:none','origin',*spec])
+          rows=[];selected={};counts=[]
+          def relevant(path):
+            return path.startswith(('research/wind-tower/','public/thesis-studio/')) or bool(re.search(r'wind.tower|thesis|advisor',path,re.I))
+          def select(path):
+            name=pathlib.PurePosixPath(path).name.lower();suffix=pathlib.PurePosixPath(path).suffix.lower()
+            if not relevant(path) or any(t in path for t in ('/vendor/','/node_modules/')):return None
+            if suffix in ('.md','.rst','.adoc'):return 'document'
+            if suffix=='.txt' and (re.search(r'白皮书|导师|会议|总结|要求|验收|review|result|report|audit|summary|readme|requirement|manifest|handoff|logbook|whitepaper',path,re.I)):return 'text_record'
+            if suffix=='.json' and (re.search(r'manuscript-advisor-v31|stage1_summary|sensitivity_summary|summary|receipt|verification|acceptance|catalog|manifest|selection|baseline|roadmap|plan|requirement|review-status',path,re.I)):return 'structured_evidence'
+            if suffix in ('.py','.yml','.yaml') and (path.startswith('.github/workflows/') or re.search(r'ISSUE52|ADVISOR_RNA|ADVISOR_DISTRIBUTED|ADVISOR_TOWER|ADVISOR_SEISMIC',path)):return 'method_code'
+            return None
+          for b in refs:
+            branch=b['name'];sha=b['commit']['sha']
+            raw=cmd(['git','ls-tree','-r','-z',sha]);n=0
+            for e in raw.split(b'\0'):
+              if not e:continue
+              meta,p=e.split(b'\t',1);mode,typ,obj=meta.decode().split();path=p.decode('utf8')
+              if typ!='blob':continue
+              n+=1;category=select(path)
+              if relevant(path):rows.append([branch,sha,path,obj,category or 'indexed_only'])
+              if category:
+                v=selected.setdefault(obj,{'sha':obj,'categories':set(),'locations':[]})
+                v['categories'].add(category);v['locations'].append({'branch':branch,'commit':sha,'path':path})
+            counts.append({'branch':branch,'commit':sha,'all_files':n})
+          (O/'branch-counts.json').write_text(json.dumps(counts,ensure_ascii=False,indent=2))
+          with (O/'research-file-index.csv').open('w',newline='') as f:
+            w=csv.writer(f);w.writerow(['branch','commit','path','blob_sha','reading_category']);w.writerows(rows)
+          print('INVENTORY',len(rows),'references',len(selected),'unique selected blobs',flush=True)
+          # Fetch exact selected objects in batches rather than thousands of unbounded API requests.
+          ids=list(selected);fetch_errors=[]
+          for start in range(0,len(ids),160):
+            chunk=ids[start:start+160]
+            try:cmd(['git','fetch','--no-tags','--no-write-fetch-head','origin',*chunk])
+            except subprocess.CalledProcessError as e:
+              fetch_errors.append({'offset':start,'message':e.stderr.decode(errors='replace')[-1000:]})
+              break
+          def read_blob(obj):
+            try:
+              data=cmd(['git','cat-file','blob',obj],env={**os.environ,'GIT_NO_LAZY_FETCH':'1'})
+            except subprocess.CalledProcessError:
+              j=api('git/blobs/'+obj);assert j['encoding']=='base64';data=base64.b64decode(j['content'])
+            assert hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()==obj
+            rec=selected[obj];rec['categories']=sorted(rec['categories']);rec['bytes']=len(data);rec['sha256']=hashlib.sha256(data).hexdigest()
+            if data.startswith(b'version https://git-lfs.github.com/spec/v1'):
+              rec['status']='lfs_pointer';rec['pointer']=data.decode();return rec
+            try:text=data.decode('utf-8-sig')
+            except UnicodeDecodeError:
+              rec['status']='non_utf8';return rec
+            (B/(obj+'.txt')).write_text(text,encoding='utf8');rec['status']='complete_text_retrieved';rec['lines']=len(text.splitlines())
+            return rec
+          records=[]
+          with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+            for n,rec in enumerate(pool.map(read_blob,ids),1):
+              records.append(rec)
+              if n%200==0:print('RETRIEVED',n,'/',len(ids),flush=True)
+          (O/'text-corpus-index.json').write_text(json.dumps(records,ensure_ascii=False,indent=2))
+          for route,name in [('issues/52/comments?per_page=100','issue52-comments.json'),('issues?state=all&per_page=100','issues-first-page.json'),('releases?per_page=100','release-assets.json')]:
+            (O/name).write_text(json.dumps(api(route),ensure_ascii=False,indent=2))
+          # Locate all original whitepaper/advisor/strategy variants across branches.
+          focus=[]
+          for r in records:
+            for loc in r['locations']:
+              if re.search(r'WHITEPAPER|导师|会议|总体|全局|ROADMAP|MASTER.?PLAN|PROJECT.?PLAN|ADVISOR_(MEETING|18|IMPLEMENTATION)|GLOBAL.*REVIEW',loc['path'],re.I):focus.append({**loc,'blob_sha':r['sha'],'bytes':r['bytes'],'status':r['status']})
+          (O/'priority-source-locations.json').write_text(json.dumps(focus,ensure_ascii=False,indent=2))
+          result={'all_branches':len(branches),'research_branches':len(refs),'research_file_references':len(rows),'unique_selected_blobs':len(selected),'complete_texts':sum(r['status']=='complete_text_retrieved' for r in records),'text_bytes':sum(r['bytes'] for r in records if r['status']=='complete_text_retrieved'),'branch_counts':counts,'focus_documents':len(focus),'fetch_fallbacks':fetch_errors,'scope':'All branch names enumerated, all files indexed in relevant research branches, selected unique documents/evidence/method code retrieved in full; indexed-only binary and unrelated branches are not claimed as read or validated. No scientific solver invoked.'}
+          (O/'receipt.json').write_text(json.dumps(result,ensure_ascii=False,indent=2));print('READING_PACK_COMPLETE',json.dumps({k:v for k,v in result.items() if k!='branch_counts'},ensure_ascii=False),flush=True)
+          PY
+          python reading-pack/collect.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: complete-research-context-reading
+          path: reading-pack/
+          retention-days: 90
+          if-no-files-found: error
