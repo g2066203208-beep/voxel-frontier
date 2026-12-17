@@ -1,0 +1,34 @@
+name: Prepare local procedural-city rendering dependencies
+on:
+  push:
+    branches: [design/s84-procedural-city-video-20261217]
+    paths: ['.github/workflows/s84-city-render-deps.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  dependencies:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Download exact MIT Three.js distribution, not third-party scene assets
+        run: |
+          mkdir deps
+          cd deps
+          npm pack three@0.180.0
+          tar -xzf three-0.180.0.tgz
+          mkdir -p vendor
+          cp package/build/three.module.js package/build/three.core.js package/examples/jsm/loaders/GLTFLoader.js package/examples/jsm/utils/BufferGeometryUtils.js package/LICENSE vendor/
+          sed -i "s|'../utils/BufferGeometryUtils.js'|'./BufferGeometryUtils.js'|" vendor/GLTFLoader.js
+          sha256sum vendor/* > SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: s84-city-pinned-three180
+          path: |
+            deps/vendor/
+            deps/SHA256SUMS
+          retention-days: 30
+          if-no-files-found: error
