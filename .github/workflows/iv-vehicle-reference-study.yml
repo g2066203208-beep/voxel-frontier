@@ -1,0 +1,29 @@
+name: Inspect real Immersive Vehicles models and textures
+on:
+  push:
+    branches: [design/iv-vehicle-study-20261217]
+    paths: ['.github/workflows/iv-vehicle-reference-study.yml','design/iv-vehicle-study/inspect_mods.py']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: design/iv-vehicle-study
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests==2.32.3 Pillow==11.3.0
+      - name: Download official releases and inspect archive contents without executing JARs
+        run: python design/iv-vehicle-study/inspect_mods.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: iv-reference-study-temporary
+          path: iv-reference-study/
+          retention-days: 1
+          if-no-files-found: error
