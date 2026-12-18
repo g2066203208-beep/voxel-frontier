@@ -1,0 +1,90 @@
+name: Build R52-05 independent Word review edition
+on:
+  push:
+    branches: [research/advisor-thesis-revision-20261218]
+    paths:
+      - '.github/workflows/advisor-thesis-word-review-20261218.yml'
+      - 'research/wind-tower/manuscript-history/2026-12-18-thesis-revision/thesis_review.py'
+      - 'research/wind-tower/manuscript-history/2026-12-18-thesis-revision/stage_review.py'
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 14
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/advisor-thesis-revision-20261218
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /public/thesis-studio/editor-data/manuscript-advisor-v31.json
+            /public/thesis-studio/thesis-figures/V31-R52-05/
+            /research/wind-tower/manuscript-history/2026-12-18-thesis-revision/
+            /research/wind-tower/manuscript-history/2026-12-18-followup/deliver/Thesis.docx
+            /research/wind-tower/manuscript-history/2026-12-18-followup/document/verification.json
+      - name: Install independent review renderer
+        run: |
+          sudo apt-get -qq update
+          sudo apt-get -y -qq install --no-install-recommends pandoc libreoffice-writer fonts-noto-cjk fonts-liberation2
+          python -m pip install --quiet python-docx pillow pymupdf
+      - name: Rebuild from actual archived Word and revised source
+        run: |
+          set -euo pipefail
+          git fetch --depth=1 --filter=blob:none origin 258cdf03550983c912bf689546de94f953c93848
+          python research/wind-tower/manuscript-history/2026-12-18-thesis-revision/stage_review.py /tmp/r52-review
+          cd /tmp/r52-review
+          python "$GITHUB_WORKSPACE/research/wind-tower/manuscript-history/2026-12-18-thesis-revision/thesis_review.py"
+          libreoffice -env:UserInstallation=file:///tmp/r52-lo --headless --convert-to pdf --outdir publish publish/Thesis-R52-05-review.docx
+      - name: Verify generated Word and PDF, index and render every page
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          from pathlib import Path
+          from docx import Document
+          import pymupdf as fitz,hashlib,json,re,shutil
+          from PIL import Image,ImageDraw
+          o=Path("/tmp/r52-review/publish")
+          dest=Path("research/wind-tower/manuscript-history/2026-12-18-thesis-revision/review-deliver")
+          dest.mkdir(parents=True,exist_ok=True)
+          pdf=o/"Thesis-R52-05-review.pdf";word=o/"Thesis-R52-05-review.docx"
+          doc=Document(word)
+          assert len(doc.inline_shapes)==84 and len(doc.tables)==76
+          assert len(doc.element.xpath(".//m:oMath"))==66
+          assert len(doc.element.xpath(".//w:fldSimple"))>=104
+          d=fitz.open(pdf);texts=[p.get_text().encode("utf-16","surrogatepass").decode("utf-16","replace") for p in d]
+          assert len(d)>90 and all(t.strip() for t in texts)
+          # Entire preview is rendered to review contact sheets; not a final WPS/Office verification.
+          previews=dest/"pages";previews.mkdir(exist_ok=True)
+          page_index=[]
+          for i,p in enumerate(d):
+              t=texts[i]; headings=[l.strip() for l in t.splitlines() if re.match(r"^(第[一二三四五六]章|[1-6]\.\d+(?:\.\d+)?\s|图[1-5]-\d+|表[1-5]-\d+)",l.strip())]
+              page_index.append({"page":i+1,"headings":headings,"text":t})
+          for first in range(0,len(d),6):
+              sheet=Image.new("RGB",(1800,2600),"#e4e8ec");draw=ImageDraw.Draw(sheet)
+              for j in range(min(6,len(d)-first)):
+                  p=d[first+j];pix=p.get_pixmap(matrix=fitz.Matrix(1.2,1.2),alpha=False)
+                  im=Image.frombytes("RGB",(pix.width,pix.height),pix.samples);im.thumbnail((575,820),Image.Resampling.LANCZOS)
+                  x=(j%3)*600+12;y=(j//3)*1300+40
+                  # use compact rows; crop unused bottom only after creation
+                  y=(j//3)*880+30
+                  sheet.paste(im,(x+(575-im.width)//2,y));draw.text((x,y-20),f"PDF PAGE {first+j+1}",fill="black")
+              sheet=sheet.crop((0,0,1800,1780))
+              sheet.save(previews/f"pages_{first+1:03d}_{min(first+6,len(d)):03d}.jpg",quality=78,optimize=True)
+          for f in (word,pdf):shutil.copyfile(f,dest/f.name)
+          shutil.copyfile("/tmp/r52-review/staging_receipt.json",dest/"staging_receipt.json")
+          (dest/"page_index.json").write_text(json.dumps(page_index,ensure_ascii=False,indent=2),encoding="utf8")
+          def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+          receipt=dict(version="V31-R52-05",pages=len(d),math=66,tables=76,figures=84,fields=len(doc.element.xpath(".//w:fldSimple")),sha256={p.name:sha(p) for p in (word,pdf)},scope="Independent LibreOffice review edition; not final school-template/WPS or Microsoft Office pagination acceptance. No new Abaqus solve.")
+          (dest/"verification.json").write_text(json.dumps(receipt,ensure_ascii=False,indent=2),encoding="utf8")
+          print(json.dumps(receipt,ensure_ascii=False))
+          PY
+      - name: Preserve independent preview in research branch
+        run: |
+          set -euo pipefail
+          git config user.name "CAE research"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f --sparse research/wind-tower/manuscript-history/2026-12-18-thesis-revision/review-deliver/
+          git commit -m "thesis: build and archive R52-05 independent Word/PDF review edition"
+          git push origin HEAD:research/advisor-thesis-revision-20261218
