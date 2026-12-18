@@ -19,7 +19,7 @@ for p,h in r["outputs_sha256"].items():assert sha(O/p)==h,p
 files=set(subprocess.check_output(["git","-c","core.quotepath=false","ls-tree","-r","--name-only","HEAD"]).decode().splitlines())
 new_fig=[]
 for x in b:
-    if x.get("figure_asset"):
+    if x.get("figure_asset") and not x["figure_asset"].startswith(("http://","https://")):
         path="public/thesis-studio/"+x["figure_asset"].lstrip("./")
         assert path in files or P(path).is_file(),path
         if "/V31-R52-05/" in path:
