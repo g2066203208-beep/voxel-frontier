@@ -1,0 +1,17 @@
+{
+  "original": "4a245a569e89b03d46cf3e955baf9d8c37fdd43a83cbbcc78128b8a495b6b947",
+  "IR120": "5721717cd3d2ff92764a0c6524c83dfee331b1da17e6f1d30f5f2dc4c950d756",
+  "input_sha256": "13e1e66803399617e7ba91c09c5719c16ebc1b889278ffb21126101938075841",
+  "duration": 110,
+  "dt": 0.005,
+  "wind_cloads": 150,
+  "changes": [
+    "FLANGE_SOLID",
+    "PT_36X15P2",
+    "Q355 flange material",
+    "modal step data 0.005,110.000"
+  ],
+  "version": 2025,
+  "cpus": 5,
+  "memory": "3200 mb"
+}
