@@ -1,0 +1,98 @@
+name: Integrate modal classification and load case definitions
+on:
+  push:
+    branches: [research/modal-loads-integration-20261218]
+    paths:
+      - '.github/workflows/modal-loads-integration-20261218.yml'
+      - 'scripts/modal_loads_analysis_20261218.py'
+      - 'scripts/check-modal-loads-browser-20261218.cjs'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: modal-loads-integration-20261218
+  cancel-in-progress: false
+jobs:
+  integrate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/modal-loads-integration-20261218
+          sparse-checkout: |
+            scripts
+            public/thesis-studio
+            research/wind-tower/he-response-reproduction
+            research/wind-tower/governance
+            research/wind-tower/reviews/repair-20261217
+            research/wind-tower/experiments/ISSUE52_RIGID_REFERENCE_20261216
+            research/wind-tower/manuscript-history/2026-12-17-flange-return
+            research/wind-tower/manuscript-history/2026-12-17-flange-total-stress
+            research/wind-tower/manuscript-history/2026-12-17-flange-sections
+            research/wind-tower/manuscript-history/2026-12-17-inner-ring-integration
+            research/wind-tower/manuscript-history/2026-12-18-modal-loads
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Reuse native vectors, compute characteristics and update canonical thesis
+        run: |
+          set -euo pipefail
+          pip install numpy==1.26.4 scipy==1.14.1 matplotlib==3.9.2
+          if [ ! -f /usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc ]; then
+            sudo apt-get update -qq
+            sudo apt-get install -y fonts-noto-cjk >/tmp/fonts-install.log
+          fi
+          if ! grep -q '"modal_loads_20261218"' public/thesis-studio/editor-data/manuscript-advisor-v31.json; then
+            python scripts/modal_loads_analysis_20261218.py
+          fi
+          node scripts/check-issue52-evidence-repair.cjs
+          node scripts/verify-studio-display.cjs
+          node --check scripts/check-modal-loads-browser-20261218.cjs
+      - name: Commit original-data analysis and manuscript changes on research branch
+        run: |
+          set -euo pipefail
+          git config user.name 'CAE thesis research'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f --sparse public/thesis-studio/editor-data/manuscript-advisor-v31.json public/thesis-studio/thesis-figures/modal-loads-20261218 research/wind-tower/manuscript-history/2026-12-18-modal-loads research/wind-tower/governance/ADVISOR_18_REQUIREMENTS_20261215.md scripts/check-issue52-evidence-repair.cjs
+          if ! git diff --cached --quiet; then
+            git commit -m 'thesis: identify actual first-four modes and organize comparable wind-earthquake states'
+            for attempt in 1 2 3; do
+              git fetch --depth=30 origin research/modal-loads-integration-20261218
+              git rebase FETCH_HEAD
+              if git push origin HEAD:research/modal-loads-integration-20261218; then break; fi
+              test "$attempt" != 3
+            done
+          fi
+          git rev-parse HEAD > verified-modal-loads-commit.txt
+      - name: Install browser runner
+        run: |
+          npm install --prefix /tmp/modal-loads-qa --no-save --ignore-scripts playwright@1.55.0
+          /tmp/modal-loads-qa/node_modules/.bin/playwright install --with-deps chromium >/tmp/browser-install.log 2>&1 || { tail -80 /tmp/browser-install.log; exit 1; }
+      - name: Verify all current content, editor identity and visible new research figures
+        env:
+          NODE_PATH: /tmp/modal-loads-qa/node_modules
+          STUDIO_BASE_URL: http://127.0.0.1:8765/public/thesis-studio/
+        run: |
+          set -euo pipefail
+          mkdir -p artifacts/modal-loads
+          python -m http.server 8765 --bind 127.0.0.1 > artifacts/modal-loads/server.log 2>&1 &
+          server=$!
+          trap 'kill "$server"' EXIT
+          sleep 1
+          node scripts/check-current-reader-browser.cjs 2>&1 | tee artifacts/modal-loads/full-reader.log
+          node scripts/check-modal-loads-browser-20261218.cjs 2>&1 | tee artifacts/modal-loads/new-sections.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: modal-loads-integration-evidence
+          path: |
+            artifacts/
+            verified-modal-loads-commit.txt
+            research/wind-tower/manuscript-history/2026-12-18-modal-loads/
+            public/thesis-studio/thesis-figures/modal-loads-20261218/
+          retention-days: 90
+          if-no-files-found: error
