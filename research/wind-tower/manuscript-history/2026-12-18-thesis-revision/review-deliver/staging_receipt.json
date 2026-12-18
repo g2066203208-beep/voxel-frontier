@@ -1,0 +1,427 @@
+{
+  "base_doc_sha256": "f2aed96d7dd77b6fa909afca5eb93912f186d33aa63d1ade98c3a3c838273519",
+  "source_sha256": "6cce780a2eb110bc20b646acfcdca20bfcb975edaf2694fdb42b140808bea654",
+  "figure_count": 84,
+  "figures": {
+    "ch1-integrated-20261206-004": {
+      "sha256": "d8d6d37612c24e0e16c375a025f97797e81d3ddc6413784a1c17703b43c5226e",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/CH1-wind-capacity-2015-2025.svg"
+    },
+    "ch1-integrated-20261206-012": {
+      "sha256": "f22801c81ace8dff546f0267f270e5ed7b5d6a36fdeedf0fc06902c547088348",
+      "origin": "original embedded cited figure, original crop reapplied by typesetter",
+      "asset": "https://mdpi-res.com/buildings/buildings-15-03786/article_deploy/html/images/buildings-15-03786-g002.png"
+    },
+    "ch1-integrated-20261206-018": {
+      "sha256": "6ed90f0880df1a46a41ca1d12bad82cd26392f146d798b46a4e5465938b8fa89",
+      "origin": "original embedded figure bytes",
+      "asset": "https://www.frontiersin.org/files/Articles/1728006/xml-images/fbuil-11-1728006-g009.webp"
+    },
+    "adv31-ch1-route-fig": {
+      "sha256": "d13636e12aedeb2f309861f96ff518edd041143ff861982c129a8b145a604f9d",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/CH1-advisor-v31-roadmap.svg"
+    },
+    "r57-dimensioned-front-elevation": {
+      "sha256": "b58628cc11fe877af0cafaee37b96c0a941dd6191fe55474eb2ab041274f0932",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/R57_front_elevation_annotated.jpg"
+    },
+    "r16-cdp-figure": {
+      "sha256": "25d403a20c08a5711b577881ba22a4040d9291ccdaeb1f04e560197a3505c953",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/图2-2 C65与C70混凝土应力—应变及损伤因子—应变曲线.svg"
+    },
+    "r57-prestress-anchorage-detail": {
+      "sha256": "3fa2f49cb3c9d4b54e59382d6436e2712f7ef5b4e5ee310f2427c37ba0b85e2e",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/R57_prestress_anchorage_detail.jpg"
+    },
+    "v11-mesh": {
+      "sha256": "8d0dfbfb5c5bc926015c094396af44c190ea8a5925853270668925c0f724177d",
+      "origin": "original embedded figure bytes",
+      "asset": "./r57-model-plates/R57_model_plate.svg"
+    },
+    "b0219": {
+      "sha256": "aa85a46118350f8cb9e642cefbfa09779d9c2effc791ba4ae73a29e76597eae3",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/图2-7 两组历史推覆算例塔顶反力—位移曲线（归档图数字化重绘）.png"
+    },
+    "b0237": {
+      "sha256": "e4262086b0b6b3dc1c7b253be2bf66b2bb3534ad5c776c2e2cb04c2f514915d4",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/V31-R52-Frequency.png"
+    },
+    "b0240": {
+      "sha256": "95d59c789834b8383c4c504cfedd7324cbcd7284d453807f38fead94a898b8ba",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/图2-10 前30阶模态累计有效质量参与率.png"
+    },
+    "ml18-fig9": {
+      "sha256": "58db2ff01bc8c86b2762f6de45429749bd140f685e361ddc18081dc29af81ca2",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/modal-loads-20261218/tower_first_pair.png"
+    },
+    "ml18-fig10": {
+      "sha256": "4917ad522c6e5bfc7dd0ca30a7167a6b265f3b229c466cfa785b0b6e49a67faf",
+      "origin": "new verified plotted or original Viewer composite",
+      "asset": "./thesis-figures/V31-R52-05/modal_partition.png"
+    },
+    "a18-modal-fig": {
+      "sha256": "9e5058d282b12710603dde797924dc10f0ed0b76e1ba792cc42ac9cce51619f0",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/V31-advisor18-modal-mass.svg"
+    },
+    "r53-mode-profile": {
+      "sha256": "22827d92357ab4a416f7a2908d7fd907c977df8cef7c3984c0faca8419929735",
+      "origin": "new verified plotted or original Viewer composite",
+      "asset": "./thesis-figures/V31-R52-05/modal_profiles.png"
+    },
+    "b0332": {
+      "sha256": "5af3bff0a4794b0362c7d81814c35bc530b5590e740b26d2071b678ccb24c943",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/图3-1 2005—2025年ERA5年平均风速变化.svg"
+    },
+    "b0335": {
+      "sha256": "2b732e645db4e10b73d73827de3339afa4e70534246754e326232860cff00a76",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/图3-2 2005—2025年ERA5 100 m逐小时风速经验超越曲线.svg"
+    },
+    "b0341": {
+      "sha256": "25a5312c6b18b983ba11e0dcfbdfe903e26ea06c58a0334c6afbc7abbea77353",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/图3-3 2005—2025年ERA5月平均风速气候态.svg"
+    },
+    "b0344": {
+      "sha256": "8f7d82c71970466160250f1451a85be1a7c1eea13cdfe5578b7c11730bd9ace3",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/图3-4 2005—2025年ERA5 100 m风速—风向联合频率玫瑰图.svg"
+    },
+    "b0346": {
+      "sha256": "5365c2402a19e12b6b51e876bd93ab62f033292629fc690d3705c5a84cd6a2e7",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/图3-5 ERA5高风样本（V100≥P95=8.385 m-s）方向玫瑰图.svg"
+    },
+    "b0349": {
+      "sha256": "dec86df71611adb2c0d2b5d89881bb8f9bc03082d2d64fdd373cf7b1196a77aa",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/图3-6 ERA5 10—100 m逐时风切变指数分布.svg"
+    },
+    "b0351": {
+      "sha256": "350d2132253eaf6f7cefc7c8f3a3a3a557b96edeba576d3f8fb8727bb60a03a1",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/图3-7 160 m风速外推与项目公开值交叉核查.svg"
+    },
+    "b0354": {
+      "sha256": "e989337bb4db4ee4ee0de970c443ea7a5f4f49f2ebe78c627f8e28112e2a27fb",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/图3-8 ERA5年最大风速GEV返回水平敏感性.svg"
+    },
+    "wind36-v9-freq": {
+      "sha256": "281eba52779037384a854630d9fdbb92ff67bf69a8e312bc02b9c2a0e897a4cc",
+      "origin": "original embedded figure bytes",
+      "asset": "./wind-figures/wind36-review/era5-coverage.svg"
+    },
+    "wind-r11-006": {
+      "sha256": "6ca1bfa47a8cc59b485139777c9cf9fa853fe2473e9436048fb059065c942e32",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/图3-9 随机风场离散示意图.svg"
+    },
+    "wind-r11-002": {
+      "sha256": "b7cda8254e951195f0d7782accfdf6d9caf200bc27f230f02042b44ab920a2e3",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/图3-10 轮毂中心纵向风速时程.png"
+    },
+    "wind-r11-004": {
+      "sha256": "152bac09b50a738ac5920815e402127965b032cd6329d0b0dd3c18295b5d9e08",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/图3-11 轮毂中心风速自谱与Kaimal目标谱对比.png"
+    },
+    "wind-r21-fig6": {
+      "sha256": "fc7118aae838e8ba6099ae02caa0f80535eea63ee3bf97d80d4933449418f23c",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/图3-12 额定风速下两种湍流输入的平均纵向风速和湍流强度剖面.png"
+    },
+    "wind36-v9-uvw": {
+      "sha256": "12bf18f70f1c1998ade28794dcbcd39577d483cdbf5c4bdc84e4e2cc3d950583",
+      "origin": "original embedded figure bytes",
+      "asset": "./wind-figures/wind36-review/a/02-wind-time.webp"
+    },
+    "wind36-v9-kaimal": {
+      "sha256": "1f5e03b6e19c846e747b2e3f4306d42c5e111befafe80e3b7c924f8361b5b822",
+      "origin": "original embedded figure bytes",
+      "asset": "./wind-figures/wind36-review/a/03-kaimal.webp"
+    },
+    "v8-012": {
+      "sha256": "0d85b2545a4d54e7c931b431929f3e8c1641d2b1bc638acfc13bcb2ba98570c4",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/图3-13 环形流管与叶片展向离散示意图.svg"
+    },
+    "v8-022": {
+      "sha256": "39b788711a2062bb42e5249bfd7122e95dcd074515d70c4e0e1419cb3c8fe858",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/图3-14 叶素相对速度、攻角及气动力分解示意图.svg"
+    },
+    "wind-r14-005": {
+      "sha256": "da11e619dbfcfd971d8c513ebdd7f8d0f5b5e2d02e2c6ae72334d98587acb495",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/图3-15 额定风速下塔身纵向风阻线荷载沿高程分布.svg"
+    },
+    "wind-r14-007": {
+      "sha256": "a28f762a671d5963e6427f93247d0468d0ca32293398f82fe702f8cbcd056a8a",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/图3-16 额定风速下塔身风阻合力及基底一阶矩时程.svg"
+    },
+    "wind-r14-009": {
+      "sha256": "d88e07f4294b04d04299599e43ff9ea71a885a6b71b0ead5e3b115f4568c3623",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/图3-17 不同参考风速下塔身风阻峰值及阻力系数敏感性.svg"
+    },
+    "wind-r11-008": {
+      "sha256": "91f1fe4e76024178134824dfdaf2f08102f5ab91ff12b7c075205a91bb458120",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/图3-21 三组参考风速下NTM与ETM整机峰值响应比较.svg"
+    },
+    "wind36-v9-sync": {
+      "sha256": "b2e81c880194b98afe0e2266f2eea723515d3c9fb31f972da1c9007fdda60395",
+      "origin": "original embedded figure bytes",
+      "asset": "./wind-figures/wind36-review/a/05-response.webp"
+    },
+    "wind36-v9-stat": {
+      "sha256": "c15ae4088b173f297453d5f46c85fc7e3e3068977e65b2c5d4622e72e4923656",
+      "origin": "original embedded figure bytes",
+      "asset": "./wind-figures/wind36-review/a/06-stat.webp"
+    },
+    "wind36-v9-psd": {
+      "sha256": "6272c2566fec0905fdeb4c84fc62da03024c6232ecb02f41eb69c31b86092ba6",
+      "origin": "original embedded figure bytes",
+      "asset": "./wind-figures/wind36-review/a/07-load-psd.webp"
+    },
+    "r55-rna-009": {
+      "sha256": "6d2c7ba0aef33d8b12736e544bc0dc8e2e431cdaf9ffc0ff0742aa46de7b8105",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/图3-18 额定风速下RNA参考点六分量等效气动荷载时程.svg"
+    },
+    "b0384": {
+      "sha256": "032ad2db9bc1f211eb4f821684f577ff6ed95d0ba806918286a0930a1c03bbce",
+      "origin": "new verified plotted or original Viewer composite",
+      "asset": "./thesis-figures/V31-R52-05/modal_fit.png"
+    },
+    "v11-validation": {
+      "sha256": "a44babe7da14ccdda5ae1aeab363126c47ce52859be7ecd33a67119563d9971e",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/图3-33 低预压配置下纯风起始段的塔顶位移和加速度对照.png"
+    },
+    "v25-wind-load-interface": {
+      "sha256": "7d44a2db380191b52b394a9d5184de96527e31d3f95f8c54174cf61d410a3ee2",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/V25-风荷载向塔架模型传递路径.svg"
+    },
+    "eq-r10-010": {
+      "sha256": "1436af495c88a361eed8993064f8ed959fcb09b26029c1ac6102e32962d0a601",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/图3-29 七组基准地震动双水平加速度时程.png"
+    },
+    "eq-r10-012": {
+      "sha256": "2bb49d0cc3f04de2ac1f302c3cd47da133bd0ebb6b105be159f78aa8de534ccd",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/图3-30 七组基准地震动功率谱密度.png"
+    },
+    "eq-r10-016": {
+      "sha256": "fa0aa2bb7c8976a05fc4542f388ea1291fe283a09aa93d278442f5a3979c2379",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/图3-31 七组基准地震动反应谱及参数化研究目标谱.png"
+    },
+    "eq-r10-024": {
+      "sha256": "cbfd0c78125eb6a9f6623c2e78e520fc1cda3571cde4a8a577da162e469b2df5",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/图3-32 两组近断层脉冲候选记录速度时程（研究诊断）.png"
+    },
+    "s2-wind-fig": {
+      "sha256": "d99be054b033894f49d69cdbb8efdb8c86d101f3f202ee2d22665f892e96a443",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/V31-stage2-wind-thrust-moment.svg"
+    },
+    "s2-seis-fig": {
+      "sha256": "39102a232128171fb8a7aa7264939c1cf1ad2d8e5290bfe50c6d2a87ca665fab",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/V31-stage2-scaled-spectra.svg"
+    },
+    "a18-moment-fig": {
+      "sha256": "60498269402db821da26e16f3a4cc69e2b7db7e83b7dadc7492e4c3b0b041be5",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/V31-advisor18-operating-moment.svg"
+    },
+    "v32-highwind-fig": {
+      "sha256": "abc65f3d70f4b34efbda9a7d10d2f8e964a8ad48a32ab96aef15211e1ba76389",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/V32-highwind-native-comparison.svg"
+    },
+    "v33-tower-fig": {
+      "sha256": "ed38d2a88302affb38503028f58b114b2bd2c2417c1919e8a6e4f0247ddd6b2f",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/V33-tower-profile.svg"
+    },
+    "v33-seismic-fig": {
+      "sha256": "52b6c0785cf15e0c68d4efce35e2791612871e6041cd75cc442b355480013be7",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/V33-seismic-fit.svg"
+    },
+    "v34-rna-map-fig": {
+      "sha256": "503bc70a4cae9b4e57814303a08ad932fc9a04b339ca17606aaf7a53b0966540",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/V34-rna-transfer-comparison.svg"
+    },
+    "v35-contribution-fig": {
+      "sha256": "3b68b1b36d26a832af2984e1b1274143f6941d398c593096f57cfcbb28e45223",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/V35-external-moment-history-psd.svg"
+    },
+    "r53-spectrum-fig": {
+      "sha256": "e482acd9248977a1fd5181715ad9b39dacefcef528483187b9b986b8eadf3ea2",
+      "origin": "new verified plotted or original Viewer composite",
+      "asset": "./thesis-figures/V31-R52-05/spectrum_minimax.png"
+    },
+    "deg26-8": {
+      "sha256": "fefddadafe8703ee5b74019fab814d5045037a0fb745bfa19e118525cc78adba",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/图4-1 两种风输入下七组地震对应的震后峰值.png"
+    },
+    "results-4-2": {
+      "sha256": "09fe1aa82ec8d0aaea7dcfe819b78475a4b679219d460dc03cc74f44309551db",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/图4-2 设计配置下14个联合工况在三项需求中的名次（1为最大）.png"
+    },
+    "v11-displacement1": {
+      "sha256": "f964a739c8ebab3d0894676e06ecf9eac02f6c59dd26fc44b843b1c9c12c8c0c",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/图4-3 极端湍流与EQ01～EQ04联合作用下两种预压配置的塔顶水平相对位移时程.png"
+    },
+    "v11-displacement2": {
+      "sha256": "0aa8167c4565c783a6cb6cf222d6736da1022880caff7ebfc8622f7c273916d2",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/图4-4 极端湍流与EQ05～EQ07联合作用下两种预压配置的塔顶水平相对位移时程.png"
+    },
+    "v11-acceleration1": {
+      "sha256": "25b6d81f0e3793c47b075830e85f2bbcfbc81215e09d72b977931f1d41813ff3",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/图4-5 极端湍流与EQ01～EQ04联合作用下两种预压配置的塔顶水平绝对加速度时程.png"
+    },
+    "v11-acceleration2": {
+      "sha256": "f3562b5f4072a5cfc11268f32d0d403e024a5416033a243b323fd15af191dc51",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/图4-6 极端湍流与EQ05～EQ07联合作用下两种预压配置的塔顶水平绝对加速度时程.png"
+    },
+    "ed10-fig-5-1": {
+      "sha256": "121351228ea762eecd3029e409e321f3ec2cadfba19b5c1d1b9d7208c0dcc158",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/图5-1 阻尼及起震时刻对三项联合响应包络变化率的影响.png"
+    },
+    "v17-designfig": {
+      "sha256": "a076883d0f1454837b2d6df5ce4f6328166614885d8d0a4fbdf738829b1666c7",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/筋束配置与风震响应包络.png"
+    },
+    "v18-phasefig": {
+      "sha256": "105e58c63e3c7478fdc41780866b37491ab45e24f5971b9f0f77862c0f628f93",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/地震到时与筋束设计取舍.png"
+    },
+    "v20-intensity": {
+      "sha256": "a9c60b6d1bb73a6247cd0ffa8ba87ef5ac0ad31a99ea223be66c8b883ccdaf88",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/地震动幅值与控制台站.png"
+    },
+    "s3-height-fig": {
+      "sha256": "5c5a75d08fc4e4a15f65f422043cb3ba26f15a400bf4ab2b217d347e45cbf649",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/V31-stage3-height-section.svg"
+    },
+    "ar18-strength-fig": {
+      "sha256": "ab67c77cde933150bd985544afccaabec6960295dd3d59c72811395c7a22c7c8",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/V31-stronger-spectrum-response-20261218.svg"
+    },
+    "r52-spectrum": {
+      "sha256": "b800dcb4038d623e3ae04a2fa286aaf6f018e301d9de15e773e17f9be05cbaec",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/V31-R52-EQ07.png"
+    },
+    "r53-wind-native": {
+      "sha256": "8abe6d9de4f9d1d5c532f0a9d5c4ab7aec12c53722ea1d89103fe13ecb217015",
+      "origin": "new verified plotted or original Viewer composite",
+      "asset": "./thesis-figures/V31-R52-05/wind_native.png"
+    },
+    "r53-eq-native": {
+      "sha256": "f371cd558006778cf5e0ecbdbe9f71ab0b117a214277deca7e27d2dd23d03264",
+      "origin": "new verified plotted or original Viewer composite",
+      "asset": "./thesis-figures/V31-R52-05/earthquake_native.png"
+    },
+    "reuse17-flange-fig1": {
+      "sha256": "772186402197f4107280572ccb185aae35626714379c5066a13815507c7e37e3",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/native-flange-reuse-20261217/flange-full-ring.png"
+    },
+    "reuse17-flange-fig2": {
+      "sha256": "e88810a1efcc10c1fe02959b2c4872afe6e22314df3a3272bf7aee8e66724dec",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/native-flange-reuse-20261217/flange-critical-region.png"
+    },
+    "reuse17-flange-fig3": {
+      "sha256": "de52eeeefea1047cecbebd2949b8a8c30850734f3f092a930701db8b7917a08d",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/native-flange-reuse-20261217/flange-same-phase.png"
+    },
+    "ret17-profile-fig": {
+      "sha256": "3d91e3dc9a36572ded1f5621dfcedb6452004af46917278397847a56a944829d",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/flange-return-20261217/combined-thickness-components.svg"
+    },
+    "ret17-plastic-fig": {
+      "sha256": "d018d40d71dc9e2339b304a7f725ab4bd66c1014c8957008f9c975a92aae61c3",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/flange-return-20261217/pilot-peeq-history.svg"
+    },
+    "ir17-fig6": {
+      "sha256": "1c694eb8e0d59c34aafcf92baeabc80a1a4e3920d3348a985f02987499646e68",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/inner-ring-20261217/thickness.svg"
+    },
+    "ir17-fig7": {
+      "sha256": "73381cce833c4a697efc4be00959df0d4ec1f0981c1a425189167f3c626d84b0",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/inner-ring-20261217/radial-stress.svg"
+    },
+    "ir17-fig8": {
+      "sha256": "969a73f93ccb61d737d10d29e007b63ff57d08b4efc34f9927236f657843b6de",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/inner-ring-20261217/peak-history.svg"
+    },
+    "native18-6": {
+      "sha256": "0a3fd5b3f137b7e3ec99c85ca67aafa22e5f4aa2331c3bd35bfcd3880569616f",
+      "origin": "new verified plotted or original Viewer composite",
+      "asset": "./thesis-figures/V31-R52-05/flange_viewer_pair.png"
+    },
+    "r52-anchor": {
+      "sha256": "85620a99001db05f163191b5a31193506e2f3dda80c59529fa488e5fef10e072",
+      "origin": "original embedded figure bytes",
+      "asset": "./thesis-figures/V31-R52-Anchor.png"
+    },
+    "r53-flange-history": {
+      "sha256": "e3ea9b40e6262a5429eb59ea30bbd4733da10309a800c4fa95127efb173b9cb8",
+      "origin": "new verified plotted or original Viewer composite",
+      "asset": "./thesis-figures/V31-R52-05/flange_time.png"
+    },
+    "r53-joint-native": {
+      "sha256": "510240e11236f8fc23b623808355927540aabc4e7a001a65404d154fed958d57",
+      "origin": "new verified plotted or original Viewer composite",
+      "asset": "./thesis-figures/V31-R52-05/joint_viewer.png"
+    },
+    "r53-anchor-peeq": {
+      "sha256": "41998a3ddff71190e5a671e000e108d03e6e05e3d840ef39202b8b14b381bec5",
+      "origin": "new verified plotted or original Viewer composite",
+      "asset": "./thesis-figures/V31-R52-05/anchor_peeq_points.png"
+    }
+  }
+}
