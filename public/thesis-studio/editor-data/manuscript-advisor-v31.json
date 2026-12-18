@@ -67,7 +67,7 @@
           "id": "b0139",
           "kind": "text",
           "style": "Normal",
-          "text": "以10 MW参考风力机与158 m钢—预应力混凝土混合塔筒组成的研究模型为对象，研究风荷载、地震作用及组合作用下的整体动力响应与过渡连接区受力。建立有限元模型，采用随机风场、整机气动计算和双水平地震动构建动力输入。30阶降阶计算包含两项风荷载工况、七项地震工况及十四项组合作用工况。相同评价时窗内，极端湍流风叠加CACS地震动后塔顶水平相对位移峰值由1.8267 m增至1.9180 m；叠加PFAS地震动后水平绝对加速度峰值由0.9325 m/s²增至1.0448 m/s²。过渡法兰纯震与风震组合工况的线性重建总应力峰值分别为318.469 MPa和343.466 MPa，控制位置位于内侧承压带。板厚分解揭示预应力及重力平衡态形成的内环径向弯曲需求。对比内环局部加厚至120 mm、140 mm的构造，在相同纯震输入下原控制点应力分别降低25.39%和41.71%，全法兰保存帧峰值分别降低7.72%和7.64%，控制位置转移至锚固圈。结合增重和外缘应力变化，优先选择120 mm作为后续构造复核方案。",
+          "text": "以10 MW参考风力机与158 m钢—预应力混凝土混合塔筒组成的研究模型为对象，研究风荷载、地震作用及组合作用下的整体动力响应与过渡连接区受力。建立有限元模型，采用随机风场、整机气动计算和双水平地震动构建动力输入。30阶降阶计算包含两项风荷载工况、七项地震工况及十四项组合作用工况。相同评价时窗内，极端湍流风叠加CACS地震动后塔顶水平相对位移峰值由1.8267 m增至1.9180 m；叠加PFAS地震动后水平绝对加速度峰值由0.9325 m/s²增至1.0448 m/s²。过渡法兰纯震与风震组合工况的线性重建总应力峰值分别为318.469 MPa和343.466 MPa，控制位置位于内侧承压带。板厚分解揭示预应力及重力平衡态形成的内环径向弯曲需求。对比内环局部加厚至120 mm、140 mm的构造，在相同纯震输入下原控制点应力分别降低25.39%和41.71%，全法兰保存帧峰值分别降低7.72%和7.64%，控制位置转移至锚固圈。结合增重和外缘应力变化，优先选择120 mm作为后续构造复核方案。在前110 s的单风与风震组合分析中，120 mm方案使法兰峰值需求分别降低6.85%和6.74%，但外缘应力上升。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 139
@@ -94,7 +94,7 @@
           "id": "b0142",
           "kind": "text",
           "style": "Normal",
-          "text": "A 10 MW reference wind turbine with a 158 m steel–prestressed concrete hybrid tower is investigated under wind, earthquake and combined actions. Turbulent inflow, turbine aerodynamic calculations and paired horizontal ground motions provide dynamic inputs to finite element models. The 30-mode reduced-order analyses comprise two wind-only, seven earthquake-only and fourteen combined cases. Within matched evaluation windows, the CACS record superposed on extreme turbulent wind increases peak horizontal relative displacement from 1.8267 to 1.9180 m; the PFAS record increases peak horizontal absolute acceleration from 0.9325 to 1.0448 m/s². The linearly reconstructed total von Mises stress peaks in the transition flange under earthquake-only and combined actions are 318.469 and 343.466 MPa, respectively, with the controlling points in the inner bearing region. Through-thickness decomposition identifies radial bending predominantly established in the prestress and gravity equilibrium state. Under the same earthquake input, increasing the inner-ring thickness to 120 and 140 mm reduces stress at the original controlling point by 25.39% and 41.71%, respectively. The corresponding saved-frame peaks over the flange decrease by 7.72% and 7.64%, with the controlling points shifting toward the anchorage ring. The 120 mm configuration is preferred for further structural assessment considering stress redistribution and added mass.",
+          "text": "A 10 MW reference wind turbine with a 158 m steel–prestressed concrete hybrid tower is investigated under wind, earthquake and combined actions. Turbulent inflow, turbine aerodynamic calculations and paired horizontal ground motions provide dynamic inputs to finite element models. The 30-mode reduced-order analyses comprise two wind-only, seven earthquake-only and fourteen combined cases. Within matched evaluation windows, the CACS record superposed on extreme turbulent wind increases peak horizontal relative displacement from 1.8267 to 1.9180 m; the PFAS record increases peak horizontal absolute acceleration from 0.9325 to 1.0448 m/s². The linearly reconstructed total von Mises stress peaks in the transition flange under earthquake-only and combined actions are 318.469 and 343.466 MPa, respectively, with the controlling points in the inner bearing region. Through-thickness decomposition identifies radial bending predominantly established in the prestress and gravity equilibrium state. Under the same earthquake input, increasing the inner-ring thickness to 120 and 140 mm reduces stress at the original controlling point by 25.39% and 41.71%, respectively. The corresponding saved-frame peaks over the flange decrease by 7.72% and 7.64%, with the controlling points shifting toward the anchorage ring. The 120 mm configuration is preferred for further structural assessment considering stress redistribution and added mass. Over the first 110 s, the 120 mm alternative reduced the sampled peak flange stress by 6.85% under wind alone and 6.74% under combined loading, while stress at the outer edge increased.",
           "has_media": false,
           "has_math": false,
           "word_body_index": 142
@@ -2947,6 +2947,14 @@
           "has_math": false,
           "id": "v32b-native-convergence",
           "text": "详细整塔模型的短时风致动力分析中，两种冲击事件算法在共同4.96031 s内的塔顶两水平位移峰值相对差为+0.0028%和−0.0031%，基底两弯矩峰值差为−0.163%和+3.539%，基底一向剪力峰值差为+13.628%。以本文采用的整体峰值相对差5%为比较准则，基底剪力对算法选择较敏感。该对照属于求解控制参数敏感性分析，尚不能证明整塔网格与时间步长收敛。"
+        },
+        {
+          "id": "native18-0",
+          "kind": "text",
+          "style": "Normal",
+          "text": "原型频率和详细模型的前四阶频率统一保留四位小数，便于与文献的报告精度比较。第三、四阶以叶片响应为主，缺少同构型独立振型数据，其频率仅用于说明模型的模态组成。",
+          "has_media": false,
+          "has_math": false
         },
         {
           "id": "b0309",
@@ -7756,6 +7764,14 @@
           "has_media": false
         },
         {
+          "id": "native18-1",
+          "kind": "text",
+          "style": "Normal",
+          "text": "高风速工况选取22 m/s正常湍流运行状态，与额定附近正常湍流工况比较。以塔底为原点，Y轴向上。将叶轮各气动节点的荷载归并为合力F和对塔底的合力矩M₀，参考点位置为r＝(0,160,0) m，施加力矩为M₀－r×F。塔身风阻按36段上下节点环分别加载。对全部12 001个采样时刻逐一回算，关于塔底的合力矩分量最大绝对差为2.98×10⁻⁸ N·m。此校核针对外力传递，未计入结构运动对气动力的反馈。",
+          "has_media": false,
+          "has_math": false
+        },
+        {
           "id": "b0642",
           "kind": "h2",
           "style": "论文一级标题",
@@ -9122,6 +9138,22 @@
           "has_media": false
         },
         {
+          "id": "native18-2",
+          "kind": "text",
+          "style": "Normal",
+          "text": "为核对较强输入下不同响应指标的控制记录，选取K4研究谱的EQ03与EQ05，分别完成189.315 s和84.995 s的整塔模态分析。两条记录采用相同的原构造和预压初态。按0.005 s间隔，先将X、Z方向的相对加速度分别与对应地面加速度相加，再求水平合量。160 m参考点的相对位移峰值分别为1.2210 m和0.4341 m，绝对加速度峰值分别为1.6184 m/s²和2.1173 m/s²。EQ03控制两条记录中的位移，EQ05控制加速度。该比较不涉及设防烈度认定。",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "native18-3",
+          "kind": "text",
+          "style": "Normal",
+          "text": "22 m/s正常湍流工况前110 s内，160 m参考点水平位移峰值为1.5343 m，出现于61.430 s。基底水平剪力和倾覆弯矩合量峰值分别为1.926 MN和211.748 MN·m。158 m塔顶环的位移由各节点分量平均后合成，在约1 s间隔的保存帧中，11.4 m/s与22 m/s对应峰值分别为1.8997 m和1.4643 m。两个运行样本的气动输入和相位均有差异，不能据此推断位移随风速单调减小。",
+          "has_media": false,
+          "has_math": false
+        },
+        {
           "id": "v25-ch4-summary-title",
           "kind": "h2",
           "text": "4.7 本章小结",
@@ -10454,6 +10486,40 @@
           "has_media": false
         },
         {
+          "id": "native18-4",
+          "kind": "text",
+          "style": "Normal",
+          "text": "为比较同一外载历程下的局部需求，原构造与IR120分别建立预压及重力平衡态，36束筋的轴向拉力之和为48.901 MN和49.008 MN。单风和风震组合均取0～110 s，组合于30 s输入EQ04双水平地震动。在同一积分点叠加初态和模态扰动应力张量后计算等效应力。原构造单风和组合的保存帧峰值为342.044 MPa和343.466 MPa，IR120为318.613 MPa和320.318 MPa，分别降低6.85%和6.74%。两种荷载下，控制点均由半径2.121 m处向半径1.728 m的锚固圈转移。",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "native18-5",
+          "kind": "text",
+          "style": "Normal",
+          "text": "当半径不小于2.35 m时，外缘峰值在单风下由157.626 MPa增至166.911 MPa，在组合下由162.521 MPa增至171.735 MPa。考虑毛坯厚度变化，原构造和IR120分别按315 MPa与295 MPa的屈服强度比较。组合下峰值与屈服强度之比由1.090变为1.086。局部增厚降低了峰值应力，但对该比值的改善有限。图5-9给出了IR120组合控制时刻的应力分布。",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "native18-6",
+          "kind": "figure",
+          "style": "Normal",
+          "text": "图5-9　IR120风震组合57 s时的法兰重建等效应力分布（Pa，未变形构形，节点平均阈值75%）",
+          "has_media": false,
+          "has_math": false,
+          "figure_asset": "./thesis-figures/V31-IR120-C57.png",
+          "figure_caption_match": "图5-9　IR120风震组合57 s时的法兰重建等效应力分布（Pa，未变形构形，节点平均阈值75%）"
+        },
+        {
+          "id": "native18-7",
+          "kind": "text",
+          "style": "Normal",
+          "text": "对原构造施加K4研究谱地震动后，EQ03与EQ05的法兰保存帧峰值分别为338.184 MPa和323.775 MPa，位置分别在锚固圈和内侧承压带。上述扰动分析固定接缝相对运动，不能反映接缝张开、摩擦滑移及混凝土损伤演化。超过名义屈服强度的区域应作为弹塑性复核对象。",
+          "has_media": false,
+          "has_math": false
+        },
+        {
           "id": "adv31-ch5-5",
           "kind": "h2",
           "style": "论文一级标题",
@@ -10552,6 +10618,14 @@
           "text": "（5）在相同纯震输入及各自平衡初态下，120 mm、140 mm内环方案使原控制点重建应力分别降至237.613 MPa、185.649 MPa，全法兰保存帧峰值分别为293.891 MPa、294.141 MPa。两者均发生控制位置转移；120 mm方案含筋束增重1.231 t，相比140 mm方案增重较少，且全法兰峰值未因进一步加厚而降低。以局部需求、整体峰值及附加质量综合比较，120 mm方案更适于后续构造复核。",
           "has_math": false,
           "has_media": false
+        },
+        {
+          "id": "native18-8",
+          "kind": "text",
+          "style": "Normal",
+          "text": "（6）单风及风震组合前110 s内，内环局部加厚至120 mm使法兰峰值需求分别降低6.85%和6.74%，外缘需求同时上升。考虑厚板屈服强度后，两种构造在组合工况下的峰值应力与屈服强度之比均约为1.09，锚固圈仍为重点复核部位。",
+          "has_media": false,
+          "has_math": false
         },
         {
           "id": "b0798",
