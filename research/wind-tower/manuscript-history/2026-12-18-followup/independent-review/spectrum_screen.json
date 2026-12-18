@@ -1,0 +1,665 @@
+{
+  "reviewed_commit": "258cdf03550983c912bf689546de94f953c93848",
+  "scope": "Approximate archived-spectrum pre-screen, linear interpolation of archived RotD50. No new record waveforms retrieved, no uniform-processing equivalence or code qualification claimed. Equal weights, seven distinct event records, common scale for horizontal pair, project bounds 0.5–5, at 0.1–9 s common archived periods. Prior strict gate is historical research gate, not formal compliance. Exclude duration-relaxed and source-band-HOLD candidates.",
+  "source_blob_sha": {
+    "research/wind-tower/manuscript-history/2026-12-18-followup/spec/raw_spectra.csv": "b960aa7c5f9296d606aac6b47483714319b5d61b",
+    "research/wind-tower/manuscript-history/2026-12-18-followup/spec/site.csv": "14f71a0279008b1401834c3d909fab7f2d2ab322",
+    "public/thesis-studio/seismic-archive/v7/selection.csv": "1510bde84b9db60912fd6d963e1a3a40009bc270",
+    "public/thesis-studio/seismic-archive/second-suite/ordinary-rescreen/rescreen.json": "83edd1ebbe7533723451823e747bf942a0f5b73a",
+    "research/wind-tower/manuscript-history/2026-12-18-followup/spec/targets.csv": "c8987f4e0eefec8d273d41aa422ffc65d385e4df",
+    "public/thesis-studio/seismic-archive/second-suite/ordinary-rescreen/spec_EMSC-20161030_0000029_SBT.csv": "3f62ebc72d3174d7e38fd30dec873368e1d7a7b4",
+    "public/thesis-studio/seismic-archive/second-suite/ordinary-rescreen/spec_EMSC-20160824_0000006_CADA.csv": "3ff46848f36a4d82ae171480241c0aeb313a4ebb",
+    "public/thesis-studio/seismic-archive/second-suite/ordinary-rescreen/spec_EMSC-20161026_0000095_CSA.csv": "1143a35d0389e3975f989e6079c945f251032eb8",
+    "public/thesis-studio/seismic-archive/second-suite/ordinary-rescreen/spec_EMSC-20161030_0000029_VLN.csv": "dc09a3d355d2ba30bc0eb03882f7dbdc75e27626"
+  },
+  "T1_s": 6.227050730952412,
+  "records": [
+    {
+      "id": "EQ01",
+      "event": "IT-2012-0008",
+      "station": "MODE",
+      "group": "v7",
+      "site": "C",
+      "T1": 0.07195772385544516
+    },
+    {
+      "id": "EQ02",
+      "event": "3468575",
+      "station": "FDCS",
+      "group": "v7",
+      "site": "D",
+      "T1": 0.006900414433879756
+    },
+    {
+      "id": "EQ03",
+      "event": "EMSC-20160824_0000006",
+      "station": "CIMA",
+      "group": "v7",
+      "site": "B",
+      "T1": 0.1189794842519967
+    },
+    {
+      "id": "EQ04",
+      "event": "2013p543824",
+      "station": "PFAS",
+      "group": "v7",
+      "site": "B",
+      "T1": 0.03642719559604221
+    },
+    {
+      "id": "EQ05",
+      "event": "3468635",
+      "station": "CACS",
+      "group": "v7",
+      "site": "D",
+      "T1": 0.060968603525010816
+    },
+    {
+      "id": "EQ06",
+      "event": "EMSC-20161026_0000095",
+      "station": "CTS",
+      "group": "v7",
+      "site": "C (inferred from geology)",
+      "T1": 0.021227831441478134
+    },
+    {
+      "id": "EQ07",
+      "event": "2016p858000",
+      "station": "NNZ",
+      "group": "v7",
+      "site": "B",
+      "T1": 0.15970297475832707
+    },
+    {
+      "id": "EMSC-20161030_0000029_SBT",
+      "event": "EMSC-20161030_0000029",
+      "station": "SBT",
+      "group": "ordinary_strict",
+      "site": "C (inferred from geology)",
+      "T1": 0.19237220562179458
+    },
+    {
+      "id": "EMSC-20160824_0000006_CADA",
+      "event": "EMSC-20160824_0000006",
+      "station": "CADA",
+      "group": "ordinary_strict",
+      "site": "B (inferred from geology)",
+      "T1": 0.09119653751198796
+    },
+    {
+      "id": "EMSC-20161026_0000095_CSA",
+      "event": "EMSC-20161026_0000095",
+      "station": "CSA",
+      "group": "ordinary_strict",
+      "site": "C",
+      "T1": 0.05824958443432531
+    },
+    {
+      "id": "EMSC-20161030_0000029_VLN",
+      "event": "EMSC-20161030_0000029",
+      "station": "VLN",
+      "group": "ordinary_strict",
+      "site": "C (inferred from geology)",
+      "T1": 0.06372309873514215
+    }
+  ],
+  "event_count": 8,
+  "distinct_seven_record_suites": 52,
+  "baseline_upper": {
+    "top": [
+      "EQ07",
+      "EQ03",
+      "EQ01",
+      "EQ05",
+      "EQ04",
+      "EQ06",
+      "EQ02"
+    ],
+    "max_T1": 0.3401173056158427
+  },
+  "expanded_upper": {
+    "top": [
+      "EMSC-20161030_0000029_SBT",
+      "EQ07",
+      "EQ03",
+      "EQ01",
+      "EQ05",
+      "EMSC-20161026_0000095_CSA",
+      "EQ04"
+    ],
+    "max_T1": 0.49904126574495844
+  },
+  "fits": [
+    {
+      "scenario": "I6F",
+      "target_T1": 0.054618181983811326,
+      "base_upper_ratio": 6.227181009368867,
+      "expanded_upper_ratio": 9.136907301178073,
+      "base_fit": {
+        "ids": [
+          "EQ01",
+          "EQ02",
+          "EQ03",
+          "EQ04",
+          "EQ05",
+          "EQ06",
+          "EQ07"
+        ],
+        "scales": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.7226567710990284
+        ],
+        "weighted_rms": 0.4163020497270496,
+        "unweighted_rms": 0.38514922317685873,
+        "max_abs_relative_error": 0.7627684937081481,
+        "T1_ratio": 0.7157246718077328,
+        "within_20pct_all_points": false,
+        "iterations": 2
+      },
+      "expanded_best_weighted_ls": {
+        "ids": [
+          "EQ01",
+          "EQ02",
+          "EQ03",
+          "EQ04",
+          "EQ06",
+          "EQ07",
+          "EMSC-20161030_0000029_SBT"
+        ],
+        "scales": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5683942660526489,
+          0.5
+        ],
+        "weighted_rms": 0.2159221663560134,
+        "unweighted_rms": 0.1932667807004804,
+        "max_abs_relative_error": 0.45941375663423495,
+        "T1_ratio": 0.8231342732242023,
+        "within_20pct_all_points": false,
+        "iterations": 2
+      },
+      "period_points": 81
+    },
+    {
+      "scenario": "I6D",
+      "target_T1": 0.16385454595143395,
+      "base_upper_ratio": 2.075727003122956,
+      "expanded_upper_ratio": 3.0456357670593586,
+      "base_fit": {
+        "ids": [
+          "EQ01",
+          "EQ02",
+          "EQ03",
+          "EQ04",
+          "EQ05",
+          "EQ06",
+          "EQ07"
+        ],
+        "scales": [
+          0.5,
+          0.5,
+          1.1662243949701352,
+          0.9353582818287969,
+          0.800984657872867,
+          0.5,
+          4.35265174518778
+        ],
+        "weighted_rms": 0.14774955018176444,
+        "unweighted_rms": 0.12694370705526092,
+        "max_abs_relative_error": 0.30522838072798786,
+        "T1_ratio": 0.842941510106294,
+        "within_20pct_all_points": false,
+        "iterations": 387
+      },
+      "expanded_best_weighted_ls": {
+        "ids": [
+          "EQ02",
+          "EQ03",
+          "EQ04",
+          "EQ05",
+          "EQ06",
+          "EQ07",
+          "EMSC-20161030_0000029_SBT"
+        ],
+        "scales": [
+          0.5,
+          0.5,
+          1.0990277251267493,
+          0.5,
+          0.5,
+          3.2687712906891986,
+          1.7677229529479195
+        ],
+        "weighted_rms": 0.12084683200355999,
+        "unweighted_rms": 0.10586781980868873,
+        "max_abs_relative_error": 0.2337254788723156,
+        "T1_ratio": 0.8772291836266062,
+        "within_20pct_all_points": false,
+        "iterations": 397
+      },
+      "period_points": 81
+    },
+    {
+      "scenario": "I6R",
+      "target_T1": 0.3950779946832917,
+      "base_upper_ratio": 0.8608864836637955,
+      "expanded_upper_ratio": 1.263146195082334,
+      "base_fit": {
+        "ids": [
+          "EQ01",
+          "EQ02",
+          "EQ03",
+          "EQ04",
+          "EQ05",
+          "EQ06",
+          "EQ07"
+        ],
+        "scales": [
+          5,
+          0.5,
+          5,
+          3.8741579365605165,
+          1.0243809864796503,
+          3.2704369043687604,
+          5
+        ],
+        "weighted_rms": 0.2156947328107841,
+        "unweighted_rms": 0.1575258559788597,
+        "max_abs_relative_error": 0.2869195388394761,
+        "T1_ratio": 0.7339075970364655,
+        "within_20pct_all_points": false,
+        "iterations": 399
+      },
+      "expanded_best_weighted_ls": {
+        "ids": [
+          "EQ01",
+          "EQ02",
+          "EQ03",
+          "EQ04",
+          "EQ06",
+          "EQ07",
+          "EMSC-20161030_0000029_SBT"
+        ],
+        "scales": [
+          1.1244884166050493,
+          0.5,
+          3.61747247924442,
+          4.791116007109298,
+          0.5,
+          5,
+          5
+        ],
+        "weighted_rms": 0.12110081112265565,
+        "unweighted_rms": 0.1073597929841027,
+        "max_abs_relative_error": 0.2405284264747436,
+        "T1_ratio": 0.8896209336957611,
+        "within_20pct_all_points": false,
+        "iterations": 98
+      },
+      "period_points": 81
+    },
+    {
+      "scenario": "I7F",
+      "target_T1": 0.10923636396762265,
+      "base_upper_ratio": 3.1135905046844337,
+      "expanded_upper_ratio": 4.568453650589037,
+      "base_fit": {
+        "ids": [
+          "EQ01",
+          "EQ02",
+          "EQ03",
+          "EQ04",
+          "EQ05",
+          "EQ06",
+          "EQ07"
+        ],
+        "scales": [
+          0.5,
+          0.5,
+          0.579046811386991,
+          0.5,
+          0.5474704056676963,
+          0.5,
+          2.911184111249826
+        ],
+        "weighted_rms": 0.16032845379737062,
+        "unweighted_rms": 0.13801336687027607,
+        "max_abs_relative_error": 0.32279768085312305,
+        "T1_ratio": 0.8310348041884155,
+        "within_20pct_all_points": false,
+        "iterations": 263
+      },
+      "expanded_best_weighted_ls": {
+        "ids": [
+          "EQ02",
+          "EQ03",
+          "EQ04",
+          "EQ05",
+          "EQ06",
+          "EQ07",
+          "EMSC-20161030_0000029_SBT"
+        ],
+        "scales": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          2.3773181451125276,
+          0.8085595141681093
+        ],
+        "weighted_rms": 0.13255033574633077,
+        "unweighted_rms": 0.11476592465444845,
+        "max_abs_relative_error": 0.2641818889980216,
+        "T1_ratio": 0.8598143087975175,
+        "within_20pct_all_points": false,
+        "iterations": 180
+      },
+      "period_points": 81
+    },
+    {
+      "scenario": "I7D",
+      "target_T1": 0.31405454640691516,
+      "base_upper_ratio": 1.082988001629368,
+      "expanded_upper_ratio": 1.5890273567266213,
+      "base_fit": {
+        "ids": [
+          "EQ01",
+          "EQ02",
+          "EQ03",
+          "EQ04",
+          "EQ05",
+          "EQ06",
+          "EQ07"
+        ],
+        "scales": [
+          1.9174768973432978,
+          0.5,
+          5,
+          2.5975542622925953,
+          1.2163442945470553,
+          0.5,
+          5
+        ],
+        "weighted_rms": 0.18035678133966002,
+        "unweighted_rms": 0.13832443627334148,
+        "max_abs_relative_error": 0.29837824160013504,
+        "T1_ratio": 0.7797708759777183,
+        "within_20pct_all_points": false,
+        "iterations": 561
+      },
+      "expanded_best_weighted_ls": {
+        "ids": [
+          "EQ01",
+          "EQ03",
+          "EQ04",
+          "EQ05",
+          "EQ06",
+          "EQ07",
+          "EMSC-20161030_0000029_SBT"
+        ],
+        "scales": [
+          0.5,
+          0.5182232738542706,
+          2.719785405590731,
+          0.5,
+          0.5,
+          5,
+          4.788430818142171
+        ],
+        "weighted_rms": 0.11529324016659741,
+        "unweighted_rms": 0.10229140713395907,
+        "max_abs_relative_error": 0.22401312582420516,
+        "T1_ratio": 0.8904208640326825,
+        "within_20pct_all_points": false,
+        "iterations": 422
+      },
+      "period_points": 81
+    },
+    {
+      "scenario": "I7R",
+      "target_T1": 0.7054964190773065,
+      "base_upper_ratio": 0.48209643085172554,
+      "expanded_upper_ratio": 0.707361869246107,
+      "base_fit": {
+        "ids": [
+          "EQ01",
+          "EQ02",
+          "EQ03",
+          "EQ04",
+          "EQ05",
+          "EQ06",
+          "EQ07"
+        ],
+        "scales": [
+          5,
+          5,
+          5,
+          5,
+          4.702784299805305,
+          5,
+          5
+        ],
+        "weighted_rms": 0.4241099012164919,
+        "unweighted_rms": 0.29269901660379494,
+        "max_abs_relative_error": 0.5314727908936943,
+        "T1_ratio": 0.47842711462952386,
+        "within_20pct_all_points": false,
+        "iterations": 2
+      },
+      "expanded_best_weighted_ls": {
+        "ids": [
+          "EQ01",
+          "EQ03",
+          "EQ04",
+          "EQ05",
+          "EMSC-20161026_0000095_CSA",
+          "EQ07",
+          "EMSC-20161030_0000029_SBT"
+        ],
+        "scales": [
+          5,
+          5,
+          5,
+          1.9541389125014712,
+          5,
+          5,
+          5
+        ],
+        "weighted_rms": 0.25813405999852007,
+        "unweighted_rms": 0.17157093319033265,
+        "max_abs_relative_error": 0.3583710549371766,
+        "T1_ratio": 0.6697587833673663,
+        "within_20pct_all_points": false,
+        "iterations": 15
+      },
+      "period_points": 81
+    },
+    {
+      "scenario": "I8F",
+      "target_T1": 0.2184727279352453,
+      "base_upper_ratio": 1.5567952523422168,
+      "expanded_upper_ratio": 2.2842268252945184,
+      "base_fit": {
+        "ids": [
+          "EQ01",
+          "EQ02",
+          "EQ03",
+          "EQ04",
+          "EQ05",
+          "EQ06",
+          "EQ07"
+        ],
+        "scales": [
+          0.5,
+          0.5,
+          2.76190745636666,
+          1.6248704675891599,
+          0.9120257945889708,
+          0.5,
+          5
+        ],
+        "weighted_rms": 0.14452334161463604,
+        "unweighted_rms": 0.12472961060677222,
+        "max_abs_relative_error": 0.3196490806668336,
+        "T1_ratio": 0.8448014862040689,
+        "within_20pct_all_points": false,
+        "iterations": 379
+      },
+      "expanded_best_weighted_ls": {
+        "ids": [
+          "EQ02",
+          "EQ03",
+          "EQ04",
+          "EQ05",
+          "EQ06",
+          "EQ07",
+          "EMSC-20161030_0000029_SBT"
+        ],
+        "scales": [
+          0.5,
+          0.5,
+          1.838156414174873,
+          0.5,
+          0.5,
+          4.328978014338253,
+          2.527589297679895
+        ],
+        "weighted_rms": 0.11644039144373548,
+        "unweighted_rms": 0.10184492542067392,
+        "max_abs_relative_error": 0.21858887830773638,
+        "T1_ratio": 0.8818267338122902,
+        "within_20pct_all_points": false,
+        "iterations": 397
+      },
+      "period_points": 81
+    },
+    {
+      "scenario": "I8D",
+      "target_T1": 0.6144545473178774,
+      "base_upper_ratio": 0.5535272008327882,
+      "expanded_upper_ratio": 0.8121695378824955,
+      "base_fit": {
+        "ids": [
+          "EQ01",
+          "EQ02",
+          "EQ03",
+          "EQ04",
+          "EQ05",
+          "EQ06",
+          "EQ07"
+        ],
+        "scales": [
+          5,
+          5,
+          5,
+          5,
+          3.2178405253482327,
+          5,
+          5
+        ],
+        "weighted_rms": 0.3725627552403248,
+        "unweighted_rms": 0.2506517656451098,
+        "max_abs_relative_error": 0.4823175921028642,
+        "T1_ratio": 0.5282653591595112,
+        "within_20pct_all_points": false,
+        "iterations": 8
+      },
+      "expanded_best_weighted_ls": {
+        "ids": [
+          "EQ01",
+          "EQ03",
+          "EQ04",
+          "EQ05",
+          "EQ06",
+          "EQ07",
+          "EMSC-20161030_0000029_SBT"
+        ],
+        "scales": [
+          5,
+          5,
+          5,
+          1.8155772726564932,
+          5,
+          5,
+          5
+        ],
+        "weighted_rms": 0.22194652478199522,
+        "unweighted_rms": 0.15417953845326604,
+        "max_abs_relative_error": 0.2897780142660562,
+        "T1_ratio": 0.7239941045794006,
+        "within_20pct_all_points": false,
+        "iterations": 31
+      },
+      "period_points": 81
+    },
+    {
+      "scenario": "I8R",
+      "target_T1": 1.2698935543391516,
+      "base_upper_ratio": 0.2678313504731809,
+      "expanded_upper_ratio": 0.39297881624783726,
+      "base_fit": {
+        "ids": [
+          "EQ01",
+          "EQ02",
+          "EQ03",
+          "EQ04",
+          "EQ05",
+          "EQ06",
+          "EQ07"
+        ],
+        "scales": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "weighted_rms": 0.6933603720339219,
+        "unweighted_rms": 0.5392730890134706,
+        "max_abs_relative_error": 0.7377445047231459,
+        "T1_ratio": 0.2678313504731809,
+        "within_20pct_all_points": false,
+        "iterations": 1
+      },
+      "expanded_best_weighted_ls": {
+        "ids": [
+          "EQ01",
+          "EMSC-20160824_0000006_CADA",
+          "EQ04",
+          "EQ05",
+          "EMSC-20161026_0000095_CSA",
+          "EQ07",
+          "EMSC-20161030_0000029_SBT"
+        ],
+        "scales": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "weighted_rms": 0.5313846789896723,
+        "unweighted_rms": 0.3845222892280714,
+        "max_abs_relative_error": 0.6361753947670314,
+        "T1_ratio": 0.37735155214421223,
+        "within_20pct_all_points": false,
+        "iterations": 1
+      },
+      "period_points": 81
+    }
+  ]
+}

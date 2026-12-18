@@ -1,0 +1,20 @@
+{
+  "input_sha256": "5c4d786fac3875389e7f83a1847547fcf5758f3b4eac80938cd55efcea9cb6a4",
+  "duration": 110,
+  "dt": 0.005,
+  "archive": "e386c31acaa5c29b0be331b58582f8ed6f3ee6cbac4f41fd17bce3dbdd6d70cc",
+  "base": "66eef2b542e745ea593fbe7d6771911d60f62ebde5a34e42a4c4f09675f48bbb",
+  "ref_m": [
+    0,
+    160,
+    0
+  ],
+  "errors_N_Nm": [
+    1.3096723705530167e-10,
+    9.313225746154785e-09,
+    2.3283064365386963e-10,
+    2.9802322387695312e-08
+  ],
+  "full_samples": 12001,
+  "loads": "NTM22 external aero only; 144 native ring CLOAD + 6 at RP, fixed RNA, no reaction, no aero feedback"
+}

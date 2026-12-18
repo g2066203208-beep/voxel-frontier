@@ -1,0 +1,31 @@
+{
+  "archive_and_input_sha256": {
+    "archive": "506359994e97fa3615a6e7d6883396d136fc3076f6a68314f6be4f9c2051a6a6",
+    "participation.txt": "5d37d5e33b673da108c923e5ce95264e6d3e4c72910bbfb815b3f1c2d9560913",
+    "simple_modes.npz": "28606531f7d696a1f1f48c19211c3f882746565ce1de49b23f0fbd3343d96873",
+    "section_modes.npz": "575cb76aa2056db417721bb6932afb899d52a2428881836db8098ee1fc6bb84b",
+    "seismic-inp/receipt.json": "e3751d6278318022abb50ca93f4c4aebe9cc231fec7b1189353f1387beded02e",
+    "seismic-fit/fit_cases.csv": "b112ebc80566eabc89b4765261a826617e6994f5b9a0ea124d5a800ca71cf0cf",
+    "time-domain/combined_cases.csv": "084193f9f5791bafec32bde0902d6cfbab2f94509950bd65539afa608b9e359f",
+    "time-domain/verification.json": "b53fc9da7a0ae6db926147558d819f7da38e29b976e65cdd22b907078a49c1e3",
+    "../histories.npz": "c84893421e1b77a65662c7be446a3c449ccff2dc9ca131e7acbb1bb2622075ce",
+    "../site.csv": "0ff4be380cda2181a1df1859ee41d392772169b166dc5fe41e3e6936fa2e8bce",
+    "../anchors.csv": "a07e94a666aacc1d6f2f01183360d79f5d59b3fd6294344a0fac8470d89a3d28",
+    "../raw_spectra.csv": "1e6430d881af3ebbd188dbb7173d03dfc09d9cba6fe00069f1966ae5d94a263e",
+    "../targets.csv": "390211cd0dfea5bba38db3d7eb680ac61bb04482837c6597f9d0d65f0c585ea3",
+    "../combined.csv": "44434e2f331945c4f87e87cd2129ff0bcf14b19aa5bb1703abf3b05596089c6a",
+    "../verification.json": "c1134b90c908672af7364e3ec61e0dd84edca3b22aaa5c601935e727eceb0017"
+  },
+  "step_s": 0.005,
+  "xi": 0.01,
+  "modes": 30,
+  "wind": "1ETM 11.4 m/s",
+  "eq": "EQ07 NNZ",
+  "new_cases": 6,
+  "basis_wind_displacement_max_diff_m": 4.440892098500626e-16,
+  "basis_eq_displacement_max_diff_m": 2.409072941134127e-12,
+  "I7R_CD_envelope_max_diff_MPa": 4.163069888818427e-11,
+  "I7R_CV_envelope_max_diff_MPa": 4.352429527898494e-11,
+  "abaqus_invoked": false,
+  "script_sha256": "844923b1aca24eb4428841f0f51bbb06c2b5d43a348345ea9bed841ed72edaf3"
+}

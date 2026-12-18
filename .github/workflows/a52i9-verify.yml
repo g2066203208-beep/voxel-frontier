@@ -1,0 +1,31 @@
+name: A52i9 verify five native archives
+on:
+  push:
+    branches: [research/advisor-native-i9-20261218]
+    paths: ['.github/workflows/a52i9-verify.yml']
+permissions:
+  contents: write  # draft release download, same as inner-ring handoff
+jobs:
+  readback:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Verify release bytes and all ZIP members
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import hashlib,subprocess,zipfile,pathlib,json
+          for i,name,size,digest in [[900500697, "A52i9_C_20261218.zip", 525130414, "48ed2d7be7b242aa83bbd34ffe9542fc92463c60788e39934f05a252a40c65ae"], [900565988, "A52i9_H22_20261218.zip", 525543985, "ac002562ae5d491e1e87483fe369b4e5cb8bc8b00f6e045ad7928b1073f136c5"], [900577273, "A52i9_K03_20261218.zip", 813473269, "18fcd515d5c74752ab57429e757df1d63d661a1bbb317bc08a1ffcacd7356a0d"], [900556774, "A52i9_K05_20261218.zip", 361902812, "6ddc96145e06f6e41a4a62e1449f1e252a9a201a2adcfe9df871f076cb62e8dd"], [900490321, "A52i9_W_20261218.zip", 524715533, "2ff83c29e31751d596dd702b1b51d2f70a5fdd4ded1c67d1024b5fc22a75c4ce"]]:
+              p=pathlib.Path(name)
+              with p.open('wb') as f:subprocess.run(['gh','api','repos/g2066203208-beep/voxel-frontier/releases/assets/'+str(i),'-H','Accept: application/octet-stream'],stdout=f,check=True)
+              assert p.stat().st_size==size and hashlib.sha256(p.read_bytes()).hexdigest()==digest
+              with zipfile.ZipFile(p) as z:
+                  assert z.testzip() is None
+                  members=z.read('SHA256.txt').decode().splitlines()
+                  assert len(members)+1==len(z.namelist())
+                  for line in members:
+                      h,n=line.split('  ',1)
+                      assert hashlib.sha256(z.read(n)).hexdigest()==h,n
+                  print('VERIFIED',name,i,size,digest,len(members))
+          PY

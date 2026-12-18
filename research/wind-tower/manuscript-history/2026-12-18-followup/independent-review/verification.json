@@ -1,0 +1,94 @@
+{
+  "suite_count": 52,
+  "records": 11,
+  "T1_s": 6.227050730952412,
+  "upper_T1_m_s2": 0.4990412657449584,
+  "native": {
+    "Flat": {
+      "pt_end": 1.0,
+      "bottom_reaction_MN": 54.7860388125,
+      "net_reaction_MN": -3.5937499376359483e-07
+    },
+    "Fine": {
+      "pt_end": 1.0,
+      "bottom_reaction_MN": 45.80091165625,
+      "net_reaction_MN": 0.00019700000000000273
+    },
+    "Both": {
+      "pt_end": 1.0,
+      "bottom_reaction_MN": 52.16382528125,
+      "net_reaction_MN": 0.001746875000002035
+    },
+    "Cut": {
+      "pt_end": 1.0,
+      "bottom_reaction_MN": 48.626851125,
+      "net_reaction_MN": 1.2312500004441063e-05
+    },
+    "N100": {
+      "PEEQ": 0.0009572668350301683,
+      "drop_pct": 37.07877622365048,
+      "anchor_points": 288,
+      "all_points": 2680,
+      "preload_net_reaction_N": 0.31249999921101335,
+      "gravity_reaction_MN": 24.381350406249993
+    },
+    "N120": {
+      "PEEQ": 0.0005371204460971057,
+      "drop_pct": 45.26405021372604,
+      "anchor_points": 288,
+      "all_points": 288,
+      "preload_net_reaction_N": -0.8124999979486347,
+      "gravity_reaction_MN": 24.393423343749994
+    },
+    "Bridge": {
+      "pt_end": 0.3127112090587616,
+      "COPEN_mm": 0.1278123672818765,
+      "DAMAGET": 0.9250472187995911,
+      "completed": false
+    }
+  },
+  "documents": {
+    "manuscript-advisor-v31.json": {
+      "actual_sha256": "f8dab99abbdbe2ba6b97a4ce32c11ea54da4bbaca03e91eb08ae4cba883e1c40",
+      "actual_bytes": 536813,
+      "byte_match": true,
+      "blocks": 997
+    },
+    "Thesis.docx": {
+      "actual_sha256": "f2aed96d7dd77b6fa909afca5eb93912f186d33aa63d1ade98c3a3c838273519",
+      "actual_bytes": 30211193,
+      "byte_match": true,
+      "oMath": 66,
+      "drawing": 77,
+      "tbl": 73
+    },
+    "Thesis.pdf": {
+      "actual_sha256": "1490e5430635bb243bbe0e4bb60d86e2c5e9db343c0e7852fea83d56ca7d58e7",
+      "actual_bytes": 16112789,
+      "byte_match": true,
+      "pages": 114
+    },
+    "Advisor.docx": {
+      "actual_sha256": "dbfc2596a38ef9389c34e4dbb7ce5ec6bd055b74f8fa993437663bc9364742ce",
+      "actual_bytes": 883438,
+      "byte_match": true,
+      "oMath": 0,
+      "drawing": 6,
+      "tbl": 8
+    },
+    "Advisor.pdf": {
+      "actual_sha256": "fb616558de5f8270b1fcdab654c4f536bcbf2a88fd99eb55ed7d68e16de71305",
+      "actual_bytes": 1291226,
+      "byte_match": true,
+      "pages": 8
+    },
+    "Advisor.pptx": {
+      "actual_sha256": "53b8faac7b4ea3b9ce7fdf1f195eb68d77120da13753aafdcce44f4bbce87f2e",
+      "actual_bytes": 1150766,
+      "byte_match": true,
+      "slides": 11,
+      "speaker_notes": 11
+    }
+  },
+  "scope": "Independent archived-spectrum LP and CSV / delivery-byte checks; no new waveforms, no ODB open, no Abaqus, no visual or Office review."
+}

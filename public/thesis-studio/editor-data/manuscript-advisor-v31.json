@@ -67,7 +67,7 @@
           "id": "b0139",
           "kind": "text",
           "style": "Normal",
-          "text": "以10 MW参考风力机与158 m钢—预应力混凝土混合塔筒组成的研究模型为对象，研究风荷载、地震作用及组合作用下的整体动力响应与过渡连接区受力。建立有限元模型，采用随机风场、整机气动计算和双水平地震动构建动力输入。30阶降阶计算包含两项风荷载工况、七项地震工况及十四项组合作用工况。相同评价时窗内，极端湍流风叠加CACS地震动后塔顶水平相对位移峰值由1.8267 m增至1.9180 m；叠加PFAS地震动后水平绝对加速度峰值由0.9325 m/s²增至1.0448 m/s²。过渡法兰纯震与风震组合工况的线性重建总应力峰值分别为318.469 MPa和343.466 MPa，控制位置位于内侧承压带。板厚分解揭示预应力及重力平衡态形成的内环径向弯曲需求。对比内环局部加厚至120 mm、140 mm的构造，在相同纯震输入下原控制点应力分别降低25.39%和41.71%，全法兰保存帧峰值分别降低7.72%和7.64%，控制位置转移至锚固圈。结合增重和外缘应力变化，优先选择120 mm作为后续构造复核方案。",
+          "text": "以10 MW参考风力机与158 m钢—预应力混凝土混合塔筒为对象，采用随机风场、整机气动荷载及双水平地震动，研究动力响应与过渡法兰局部受力。基准30阶降阶模型中，极端湍流叠加CACS地震动使同窗水平相对位移峰值由1.8267 m增至1.9180 m，叠加PFAS地震动使绝对加速度峰值由0.9325 m/s²增至1.0448 m/s²。原构造前110 s内，22 m/s正常湍流样本较11.4 m/s样本的参考点位移峰值低22.34%，绝对加速度峰值高29.38%，两者的荷载映射与时序不同。内环由100 mm加厚至120 mm后，单风、纯震及组合工况的全法兰重建应力峰值分别降低6.85%、7.72%和6.74%，热点转移至锚固圈。考虑毛坯厚度对应的名义屈服强度后，单风及组合的峰值应力比仅降低0.535%和0.417%。按既有需求筛查，100 mm与120 mm毛坯的Q420N组合应力比分别为0.9541和0.9421。两方案分别建立预压及重力平衡时，法兰最大等效塑性应变较同构造Q355分别低37.08%和45.26%，锚固带仍有塑性。局部接缝模型在预压步已出现拉伸损伤，端面约束及网格分层均影响损伤峰值。在代表场地6、7、8度的设防地震水准下，以首阶匹配记录与极端湍流组合，位移峰值分别为1.8267、1.8565和2.0483 m。该记录未满足全频段匹配。锚固区的动力塑性演化仍待验证。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 139
@@ -94,7 +94,7 @@
           "id": "b0142",
           "kind": "text",
           "style": "Normal",
-          "text": "A 10 MW reference wind turbine with a 158 m steel–prestressed concrete hybrid tower is investigated under wind, earthquake and combined actions. Turbulent inflow, turbine aerodynamic calculations and paired horizontal ground motions provide dynamic inputs to finite element models. The 30-mode reduced-order analyses comprise two wind-only, seven earthquake-only and fourteen combined cases. Within matched evaluation windows, the CACS record superposed on extreme turbulent wind increases peak horizontal relative displacement from 1.8267 to 1.9180 m; the PFAS record increases peak horizontal absolute acceleration from 0.9325 to 1.0448 m/s². The linearly reconstructed total von Mises stress peaks in the transition flange under earthquake-only and combined actions are 318.469 and 343.466 MPa, respectively, with the controlling points in the inner bearing region. Through-thickness decomposition identifies radial bending predominantly established in the prestress and gravity equilibrium state. Under the same earthquake input, increasing the inner-ring thickness to 120 and 140 mm reduces stress at the original controlling point by 25.39% and 41.71%, respectively. The corresponding saved-frame peaks over the flange decrease by 7.72% and 7.64%, with the controlling points shifting toward the anchorage ring. The 120 mm configuration is preferred for further structural assessment considering stress redistribution and added mass.",
+          "text": "This study examines the response of a 10 MW reference turbine on a 158 m hybrid steel and prestressed concrete tower under wind and earthquake loading. In the baseline 30-mode analysis, adding the CACS record to extreme turbulence increased peak horizontal relative displacement from 1.8267 to 1.9180 m. The PFAS record increased peak absolute acceleration from 0.9325 to 1.0448 m/s². Over the first 110 s, the 22 m/s normal-turbulence case had 22.34% lower peak displacement and 29.38% higher peak absolute acceleration at the reference point than the 11.4 m/s case. The two load histories and their spatial mappings differed. Thickening the inner flange ring from 100 to 120 mm reduced the sampled peak stresses across the flange by 6.85% under wind, 7.72% under earthquake loading and 6.74% under combined loading. The critical location shifted to the anchorage ring. With thickness-dependent nominal yield strengths, the stress ratios fell by only 0.535% under wind and 0.417% under combined loading. At fixed demand, Q420N plate gave combined ratios of 0.9541 and 0.9421 for nominal stock thicknesses of 100 and 120 mm. Independent prestress and gravity analyses reduced peak equivalent plastic strain by 37.08% and 45.26% relative to Q355 at the same geometries. Both anchorage zones still accumulated plastic strain. Tensile damage appeared during prestressing in the local joint models, before the earthquake displacements were applied. Boundary conditions and mesh refinement affected its peak value. For a representative site at seismic intensities 6, 7 and 8, combining a first-mode-matched record with extreme turbulence at the design earthquake level gave peak displacements of 1.8267, 1.8565 and 2.0483 m. The record did not match the full target spectra. Dynamic plastic strain accumulation remains unverified.",
           "has_media": false,
           "has_math": false,
           "word_body_index": 142
@@ -694,6 +694,14 @@
           "has_media": false
         },
         {
+          "id": "toc-r52-h4",
+          "kind": "text",
+          "style": "Normal",
+          "text": "　　4.6.5 代表场地长周期地震动与风荷载组合",
+          "has_media": false,
+          "has_math": false
+        },
+        {
           "id": "toc-v25-ch4-summary-title",
           "kind": "text",
           "style": "Normal",
@@ -801,7 +809,7 @@
           "id": "toc-ret17-heading",
           "kind": "text",
           "style": "Normal",
-          "text": "　　5.3.4 原生材料点与板厚分量结果",
+          "text": "　　5.3.4 控制材料点与板厚方向应力分量",
           "has_math": false,
           "has_media": false
         },
@@ -844,6 +852,38 @@
           "text": "　　5.4.4 塑性增量与方案选择",
           "has_math": false,
           "has_media": false
+        },
+        {
+          "id": "toc-r52-h51",
+          "kind": "text",
+          "style": "Normal",
+          "text": "　　5.4.5 风与地震组合作用下的锚固圈应力",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "toc-r52-h52",
+          "kind": "text",
+          "style": "Normal",
+          "text": "　　5.4.6 钢板材料与毛坯厚度筛选",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "toc-r52-h53",
+          "kind": "text",
+          "style": "Normal",
+          "text": "　　5.4.7 干接缝初始损伤与边界敏感性",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "toc-r52-h54",
+          "kind": "text",
+          "style": "Normal",
+          "text": "　　5.4.8 法兰换材后的预压塑性",
+          "has_media": false,
+          "has_math": false
         },
         {
           "id": "toc-adv31-ch5-5",
@@ -1233,7 +1273,7 @@
           "id": "adv31-ch1-q1",
           "kind": "text",
           "style": "Normal",
-          "text": "（1）建立钢—混凝土混合塔筒结构模型，明确材料、配筋、预应力、连接及RNA等效方式，结合已有静力与动力结果评价模型适用范围。",
+          "text": "（1）根据塔筒几何、配筋和预应力布置，建立混合塔筒有限元模型。通过静力柔度、固有频率、振型与部件参与程度对照，区分塔筒弯曲与叶片主导的耦合模态。",
           "has_media": false,
           "has_math": false
         },
@@ -1241,7 +1281,7 @@
           "id": "adv31-ch1-q2",
           "kind": "text",
           "style": "Normal",
-          "text": "（2）建立风荷载及地震荷载模型，区分运行与停机状态、场址背景与扩展研究情景，分析风与地震组合作用的输入条件和概率依据。",
+          "text": "（2）结合区域风速统计与机组运行状态建立风荷载。区分设防烈度和地震水准，考察长周期谱形与选波对输入的影响，确定风与地震组合作用的同步加载方式。",
           "has_media": false,
           "has_math": false
         },
@@ -1257,7 +1297,7 @@
           "id": "adv31-ch1-q4",
           "kind": "text",
           "style": "Normal",
-          "text": "（4）结合过渡连接区构造与整体动力响应，研究其内力传递和应力分布，明确局部性能评价指标，并在获得薄弱部位及其形成机制的基础上开展针对性结构改进研究。",
+          "text": "（4）研究钢—混凝土结合部的传力路径。由预压及重力平衡状态出发，对法兰板厚方向的应力分量和锚固圈局部需求进行比较，考察内环加厚、钢板材料选择及局部端面约束的影响。",
           "has_media": false,
           "has_math": false
         },
@@ -1273,7 +1313,7 @@
           "id": "adv31-ch1-route-text",
           "kind": "text",
           "style": "Normal",
-          "text": "本文按照结构建模与验证、荷载模型、整体动力响应、过渡连接区受力评价及结构改进研究的顺序展开，技术路线见图1-4。",
+          "text": "图1-4给出本文技术路线。首先用静力和模态结果检验塔筒模型，再将风荷载与双水平地震动按统一时标输入。采用降阶模型筛选控制记录，采用整塔模型提取内力和材料点应力。最后对比钢—混凝土结合部的应力分布、名义屈服强度及局部初始损伤，评价构造改进的作用和限制。",
           "has_media": false,
           "has_math": false
         },
@@ -2402,7 +2442,7 @@
             ],
             [
               "整体模态",
-              "一阶0.13718 Hz，文献[9]0.1361 Hz；30阶质量参与率约94.83%",
+              "一阶0.1372 Hz，文献[9]0.1361 Hz；30阶质量参与率约94.83%",
               "原型复现模型一阶频率相近"
             ],
             [
@@ -2481,7 +2521,7 @@
           "id": "b0286",
           "kind": "text",
           "style": "Normal",
-          "text": "以BF1接触模型的第一、第四阶水平弯曲频率f₁=0.13883184 Hz、f₄=0.74848855 Hz为控制频率，并设两阶阻尼比均为1.0%，按瑞利阻尼两点拟合关系求得α=0.0147164697 s⁻¹、β=0.00358731628 s。该组系数对应BF1模型，不能直接作为详细整塔模型各阶阻尼比的实测值。另设0.80%、1.25%、1.50%和2.00%阻尼比，用于评价响应对阻尼取值的敏感性。",
+          "text": "以BF1接触模型的第一、第四阶水平弯曲频率f₁=0.1388 Hz、f₄=0.7485 Hz为控制频率，并设两阶阻尼比均为1.0%，按瑞利阻尼两点拟合关系求得α=0.0147164697 s⁻¹、β=0.00358731628 s。该组系数对应BF1模型，不能直接作为详细整塔模型各阶阻尼比的实测值。另设0.80%、1.25%、1.50%和2.00%阻尼比，用于评价响应对阻尼取值的敏感性。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 297
@@ -2507,7 +2547,7 @@
           "id": "b0233",
           "kind": "text",
           "style": "Normal",
-          "text": "在重力及预应力平衡状态下，采用Lanczos法提取前30阶无阻尼模态。原型复现算例的一阶水平弯曲频率为0.13718 Hz，与文献[9]所给Abaqus结果0.1361 Hz相比，相对偏差为0.79%。模态频率对比见图2-6，相关质量与模态参数列于表2-8。",
+          "text": "在重力及预应力平衡状态下，采用Lanczos法提取前30阶无阻尼模态。原型复现算例的一阶水平弯曲频率为0.1372 Hz，与文献[9]所给Abaqus结果0.1361 Hz相比，相对偏差为0.79%。模态频率对比见图2-6，相关质量与模态参数列于表2-8。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 244
@@ -2546,7 +2586,7 @@
             [
               "第一对水平弯曲频率",
               "何泽瑜Abaqus一阶0.1361 Hz",
-              "0.13718 Hz（近简并水平弯曲对）",
+              "0.1372 Hz（近简并水平弯曲对）",
               "相对偏差约0.79%"
             ],
             [
@@ -2572,7 +2612,7 @@
           "has_media": false,
           "has_math": false,
           "word_body_index": 249,
-          "figure_asset": "./thesis-figures/图2-9 一阶水平弯曲频率对比.png",
+          "figure_asset": "./thesis-figures/V31-R52-Frequency.png",
           "figure_caption_match": "图2-6　一阶水平弯曲频率对比"
         },
         {
@@ -2608,7 +2648,7 @@
           "id": "b0243",
           "kind": "text",
           "style": "Normal",
-          "text": "BF1接触模型释放临时约束后的前四阶水平弯曲频率分别为0.13883、0.13941、0.71254和0.74849 Hz。接触模型与等效连接模型对应振型的MAC为0.99994～0.999998，整体振型较为接近。",
+          "text": "BF1接触模型释放临时约束后的前四阶水平弯曲频率分别为0.1388、0.1394、0.7125和0.7485 Hz。接触模型与等效连接模型对应振型的MAC为0.99994～0.999998，整体振型较为接近。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 256
@@ -2628,7 +2668,7 @@
           "has_media": false,
           "has_math": false,
           "id": "v32b-native-modal",
-          "text": "低预应力详细整塔模型的前两阶频率为0.15404 Hz和0.15457 Hz。以35个塔段顶环的第一阶水平振型归一化比较，模态置信准则（MAC）[42]为0.99969，最大归一化点差约0.0097；一阶频率较文献值0.1361 Hz高13.18%。MAC衡量振型相关性，不能替代频率一致性验证。结合静力柔度对照可见模型间存在响应差异，但频率差不能仅归于刚度，仍须在相同质量分布、边界和预应力条件下分离各因素影响。"
+          "text": "低预应力详细整塔模型的前两阶频率为0.1540 Hz和0.1546 Hz。以35个塔段顶环的第一阶水平振型归一化比较，模态置信准则（MAC）[42]为0.99969，最大归一化点差约0.0097。一阶频率较文献值0.1361 Hz高13.18%。MAC衡量振型相关性，不能替代频率一致性验证。结合静力柔度对照可见模型间存在响应差异，但频率差不能仅归于刚度，仍须在相同质量分布、边界和预应力条件下分离各因素影响。"
         },
         {
           "id": "adv31-modal-p1",
@@ -2689,7 +2729,7 @@
         {
           "id": "adv31-modal-p2",
           "kind": "text",
-          "text": "表2-9的相对差异按归档频率原值计算。何文[9]表3-4各列对应不同模型的一阶塔体频率，而非同一模型的前四阶；其式（3.24）给出两水平向共用的第一弯曲形状。下文利用原生位移向量辨识前四阶振型。文献频率保留原表写法，Abaqus参考值为0.1361 Hz。表2-9与表2-10统一显示至小数点后4位，原始输出0.15404、0.15457、0.52687、0.57229 Hz留存于计算数据中，误差仍由未舍入数值计算。显示位数不代表有限元结果具有相应实测精度。",
+          "text": "何文[9]表3-4各列给出不同模型的塔体一阶频率，不能据其列序推算同一模型的第二至第四阶频率。本文统一将计算模态频率显示至小数点后四位。偏差、周期、阻尼系数及交会转速均采用未舍入的归档值计算。显示位数不代表实测精度。下文依据原生位移向量及部件运动特征辨识前四阶振型。",
           "style": "Normal",
           "has_media": false,
           "has_math": false
@@ -2864,7 +2904,7 @@
           "id": "ml18-pairing-result",
           "kind": "text",
           "style": "Normal",
-          "text": "对已归档140单元Euler–Bernoulli梁的质量、刚度矩阵重新提取前四阶弯曲模态，频率为0.17121、0.93541、2.78361和5.97992 Hz。该梁采用塔顶集中质量、不含柔性叶片。仅在35个塔筒观测点计算时，详细模型第四阶与该梁第二弯曲模态的MAC仍可达到0.9235，但其RNA运动以叶片为主。由此采用频率、塔筒方向和RNA部件参与的联合辨识方法，不单凭塔筒观测点的高MAC或全局阶号确定模态对应关系。",
+          "text": "对已归档140单元Euler–Bernoulli梁的质量、刚度矩阵重新提取前四阶弯曲模态，频率为0.1712、0.9354、2.7836和5.9799 Hz。该梁采用塔顶集中质量、不含柔性叶片。仅在35个塔筒观测点计算时，详细模型第四阶与该梁第二弯曲模态的MAC仍可达到0.9235，但其RNA运动以叶片为主。由此采用频率、塔筒方向和RNA部件参与的联合辨识方法，不单凭塔筒观测点的高MAC或全局阶号确定模态对应关系。",
           "has_math": false,
           "has_media": false
         },
@@ -2880,14 +2920,14 @@
           "id": "s2-rotor",
           "kind": "text",
           "style": "Normal",
-          "text": "依据DTU参考机组设计参数[10]，6～9.6 r/min的转速区间对应1P频带0.100～0.160 Hz及3P频带0.300～0.480 Hz。详细整塔第一阶频率0.15404 Hz位于1P频带内，等效交会转速为9.242 r/min。第三、第四阶频率高于该名义3P频带上限。该比较仅用于初步频率间隔筛查，实际共振响应取决于运行状态下的模态频率、激励幅值、振型及气动阻尼，不能据此判定发生共振。",
+          "text": "依据DTU参考机组设计参数[10]，6～9.6 r/min的转速区间对应1P频带0.100～0.160 Hz及3P频带0.300～0.480 Hz。详细整塔第一阶频率0.1540 Hz位于1P频带内，等效交会转速为9.242 r/min。第三、第四阶频率高于该名义3P频带上限。该比较仅用于初步频率间隔筛查，实际共振响应取决于运行状态下的模态频率、激励幅值、振型及气动阻尼，不能据此判定发生共振。",
           "has_math": false,
           "has_media": false
         },
         {
           "id": "s3-beam-evidence",
           "kind": "text",
-          "text": "为进一步区分质量、重力几何刚度与节间柔度的影响，采用已有的独立Euler–Bernoulli梁模型对照。该模型由140个梁单元组成，以文献[9]的塔段几何及配筋换算截面建立。在连续刚接假定下，不计重力与计入重力几何刚度的一阶频率分别为0.17121 Hz和0.16431 Hz，侧向刚度分别为990.5 kN/m和911.3 kN/m。计入重力后侧向刚度降低7.99%，频率降低4.03%。",
+          "text": "为进一步区分质量、重力几何刚度与节间柔度的影响，采用已有的独立Euler–Bernoulli梁模型对照。该模型由140个梁单元组成，以文献[9]的塔段几何及配筋换算截面建立。在连续刚接假定下，不计重力与计入重力几何刚度的一阶频率分别为0.1712 Hz和0.1643 Hz，侧向刚度分别为990.5 kN/m和911.3 kN/m。计入重力后侧向刚度降低7.99%，频率降低4.03%。",
           "style": "Normal",
           "has_math": false,
           "has_media": false
@@ -2895,7 +2935,7 @@
         {
           "id": "s3-beam-fit",
           "kind": "text",
-          "text": "以文献推覆曲线0～0.50 m区间辨识的侧向刚度634.28 kN/m为目标，采用相同节间转动刚度的模型与连续截面统一刚度折减模型，分别得到一阶频率0.135709 Hz及0.137102 Hz。两种方法均可解释整体侧向柔度，不能仅依据频率与推覆斜率唯一确定局部接触刚度。上述结果属于已有静力标定的梁模型交叉对照，不属于详细整塔模型的独立实测验证。",
+          "text": "以文献推覆曲线0～0.50 m区间辨识的侧向刚度634.28 kN/m为目标，采用相同节间转动刚度的模型与连续截面统一刚度折减模型，分别得到一阶频率0.1357 Hz及0.1371 Hz。两种方法均可解释整体侧向柔度，不能仅依据频率与推覆斜率唯一确定局部接触刚度。上述结果属于已有静力标定的梁模型交叉对照，不属于详细整塔模型的独立实测验证。",
           "style": "Normal",
           "has_math": false,
           "has_media": false
@@ -2949,6 +2989,14 @@
           "text": "详细整塔模型的短时风致动力分析中，两种冲击事件算法在共同4.96031 s内的塔顶两水平位移峰值相对差为+0.0028%和−0.0031%，基底两弯矩峰值差为−0.163%和+3.539%，基底一向剪力峰值差为+13.628%。以本文采用的整体峰值相对差5%为比较准则，基底剪力对算法选择较敏感。该对照属于求解控制参数敏感性分析，尚不能证明整塔网格与时间步长收敛。"
         },
         {
+          "id": "native18-0",
+          "kind": "text",
+          "style": "Normal",
+          "text": "原型频率和详细模型的前四阶频率统一保留四位小数，便于与文献的报告精度比较。第三、四阶以叶片响应为主，缺少同构型独立振型数据，其频率仅用于说明模型的模态组成。",
+          "has_media": false,
+          "has_math": false
+        },
+        {
           "id": "b0309",
           "kind": "h2",
           "style": "论文一级标题",
@@ -2961,7 +3009,7 @@
           "id": "b0310",
           "kind": "text",
           "style": "Normal",
-          "text": "本章建立158 m混合塔筒有限元模型，完成初始平衡、静力柔度及模态特性的比较。原型复现模型一阶水平频率为0.13718 Hz，较文献数值0.1361 Hz偏差0.79%；低预压详细模型首频为0.15404 Hz，偏差13.18%。详细模型第一、第二阶分别以X、Z向整体弯曲为主，与文献第一弯曲形状的MAC均约0.9997；第三、第四阶为叶片位移主导的整机耦合模态。频率、振型方向及部件参与应结合使用，以区分模型质量表示、结构刚度及RNA柔性自由度的影响。",
+          "text": "本章建立158 m混合塔筒有限元模型，完成初始平衡、静力柔度及模态特性的比较。原型复现模型一阶水平频率为0.1372 Hz，较文献数值0.1361 Hz偏差0.79%。低预压详细模型首频为0.1540 Hz，偏差13.18%。详细模型第一、第二阶分别以X、Z向整体弯曲为主，与文献第一弯曲形状的MAC均约0.9997。第三、第四阶为叶片位移主导的整机耦合模态。频率、振型方向及部件参与应结合使用，以区分模型质量表示、结构刚度及RNA柔性自由度的影响。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 320
@@ -5861,7 +5909,7 @@
               "低阶振型",
               "ODB截面化识别FA1、SS1、FA2、SS2",
               "TwFAM* / TwSSM* 系数",
-              "先期结构降阶实算ODB：SS1/FA1/SS2/FA2=0.13513/0.13568/0.70700/0.74218 Hz"
+              "先期结构降阶实算ODB：SS1/FA1/SS2/FA2=0.1351/0.1357/0.7070/0.7422 Hz"
             ],
             [
               "RNA",
@@ -6193,7 +6241,7 @@
           "id": "eq-r10-015",
           "kind": "text",
           "style": "Normal",
-          "text": "对七条调幅记录的5%阻尼RotD50谱取算术平均。相对偏差为平均谱与目标谱之差除以目标谱。分别以历史模型的一阶周期7.3937 s及设计配置一阶频率0.16059 Hz对应的周期6.2270 s评价同一波组。表3-17中，非采样周期的谱值按相邻周期点线性插值；频带最大值在0.2倍相应一阶周期至10 s的原始离散点上统计。",
+          "text": "对七条调幅记录的5%阻尼RotD50谱取算术平均。相对偏差为平均谱与目标谱之差除以目标谱。分别以历史模型的一阶周期7.3937 s及设计配置一阶频率0.1606 Hz对应的周期6.2271 s评价同一波组。表3-17中，非采样周期的谱值按相邻周期点线性插值；频带最大值在0.2倍相应一阶周期至10 s的原始离散点上统计。",
           "has_media": false,
           "has_math": false,
           "online_only": true
@@ -7756,6 +7804,84 @@
           "has_media": false
         },
         {
+          "id": "native18-1",
+          "kind": "text",
+          "style": "Normal",
+          "text": "高风速工况选取22 m/s正常湍流运行状态，与额定附近正常湍流工况比较。以塔底为原点，Y轴向上。将叶轮各气动节点的荷载归并为合力F和对塔底的合力矩M₀，参考点位置为r＝(0,160,0) m，施加力矩为M₀－r×F。塔身风阻按36段上下节点环分别加载。对全部12 001个采样时刻逐一回算，关于塔底的合力矩分量最大绝对差为2.98×10⁻⁸ N·m。此校核针对外力传递，未计入结构运动对气动力的反馈。",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "r52-site",
+          "kind": "text",
+          "style": "Normal",
+          "text": "参照GB 55002—2021表4.2.2[65]与GB/T 50011—2010（2024年版）第5.1.4、5.1.5条[63]，假定Ⅱ类场地、设计地震第一组，并分别选取6、7、8度的一档设计基本地震加速度。表3-34按行区分设防烈度，按列区分多遇、设防、罕遇水准。目标谱阻尼比取5%，多遇及设防的特征周期取0.35 s，罕遇取0.40 s。该参数组用于代表场地研究，嘉鱼工程场址及风机专用设计条件尚待核实。",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "r52-site-cap",
+          "kind": "caption",
+          "style": "Normal",
+          "text": "表3-34　代表场地不同烈度与水准的水平地震影响系数最大值",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "r52-site-tab",
+          "kind": "table",
+          "style": "Normal",
+          "text": "",
+          "has_math": false,
+          "has_media": false,
+          "rows": [
+            [
+              "设防烈度",
+              "设计基本加速度",
+              "多遇",
+              "设防",
+              "罕遇"
+            ],
+            [
+              "6度",
+              "0.05g",
+              "0.04",
+              "0.12",
+              "0.28"
+            ],
+            [
+              "7度",
+              "0.10g",
+              "0.08",
+              "0.23",
+              "0.50"
+            ],
+            [
+              "8度",
+              "0.20g",
+              "0.16",
+              "0.45",
+              "0.90"
+            ]
+          ]
+        },
+        {
+          "id": "r52-period",
+          "kind": "text",
+          "style": "Normal",
+          "text": "设计预压降阶模型BF8的首阶周期为6.2271 s，超出常规谱的6 s范围。仅为研究长周期假设的影响，取6 s处谱加速度乘以(6 s/T)²或6 s/T，分别按等位移或等速度延拓至长周期。7度罕遇条件下，两条目标谱在首阶周期的谱加速度为0.70550和0.73219 m/s²。将七条原记录均调至研究上限5倍，首阶平均谱值仅达等位移目标的48.21%。",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "r52-record",
+          "kind": "text",
+          "style": "Normal",
+          "text": "选取双水平记录EQ07，按原始记录的4.41755及4.58472倍分别匹配上述首阶谱值。特征周期处仅达相应目标的40.38%和41.90%，故该记录用于首阶敏感性分析。与11.4 m/s极端湍流（1ETM）组合时，保持风荷载前史并于第30 s起震，取30～278.995 s同步合成响应。结构模态阻尼比取1%及2%，与输入谱的5%阻尼比分别处理。",
+          "has_math": false,
+          "has_media": false
+        },
+        {
           "id": "b0642",
           "kind": "h2",
           "style": "论文一级标题",
@@ -7769,7 +7895,7 @@
           "id": "v8r5-summary-1",
           "kind": "text",
           "style": "Normal",
-          "text": "本章给出随机风场、风轮气动力、塔身准定常风阻及七组双水平地震动的计算与处理方法。既有36组OpenFAST算例用于运行和截面响应统计；新增较高风速、理想停机及规定脱网顺桨算例用于代表性运行状态研究。22 m/s两种湍流的叶片运动气动力与塔身荷载已形成同步候选幅值，并通过数据及力系核查；该核查不等同于实际旋转有限元模型验证。较高研究目标谱拟合及18份地震候选输入属于扩展工况准备，不等同于7度、8度正式设计波组。隔离RNA运动学与重力核对、同升速时间步比较属于分层诊断；新增全塔响应、局部损伤及结构改进效果尚不在已验证结果范围内。",
+          "text": "本章给出随机风场、风轮气动力、塔身准定常风阻及七组双水平地震动的计算与处理方法。既有36组OpenFAST算例用于运行和截面响应统计；新增较高风速、理想停机及规定脱网顺桨算例用于代表性运行状态研究。22 m/s两种湍流的叶片运动气动力与塔身荷载已形成同步候选幅值，并通过数据及力系核查；该核查不等同于实际旋转有限元模型验证。较高研究目标谱拟合及18份地震候选输入属于扩展工况准备，不等同于7度、8度正式设计波组。代表场地九组参数明确区分烈度和地震水准。第4章分别讨论研究谱、单周期匹配记录以及22 m/s样本的结构响应。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 786
@@ -7802,7 +7928,7 @@
           "id": "v33-ch4-intro-body",
           "kind": "text",
           "style": "论文正文",
-          "text": "本章分析风荷载、地震作用及组合作用下的混合塔筒动力响应，并考察预应力、阻尼和起震时刻的影响。采用第3.6.3节统一的模型、输入和评价时窗口径；表4-1对应已有两项单风、七项单震及十四项组合响应，高风速气动力和停机瞬态在第三章按其整机模型单独讨论。",
+          "text": "本章分析风与地震单独及组合作用下混合塔筒的动力响应，考察预应力、阻尼、起震时刻与输入强度的影响。表4-1给出30阶降阶模型的两项单风、七项纯震及十四项组合结果。第4.6节将长周期代表情景的降阶组合与整塔模态结果分别讨论。机组脱网顺桨等瞬态工况仅用于第3章的外荷载研究。",
           "has_media": false,
           "has_math": false
         },
@@ -8159,7 +8285,7 @@
           "has_media": false,
           "has_math": false,
           "id": "v32-speed-effect",
-          "text": "三个平均风速下的整机响应特征见第3.4.4节。本章结构动力响应分析采用额定风速11.4 m/s。"
+          "text": "三种平均风速下的整机响应特征见第3.4.4节。表4-1所用风速为11.4 m/s。另以原构造整塔模型考察22 m/s高风速运行样本。"
         },
         {
           "kind": "text",
@@ -8176,6 +8302,22 @@
           "has_math": false,
           "id": "v32-seed-effect",
           "text": "六随机种子整机响应的离散性见第3.4.4节。"
+        },
+        {
+          "id": "native18-3",
+          "kind": "text",
+          "style": "Normal",
+          "text": "原构造的两个正常湍流样本均取0～110 s。按0.005 s间隔计算160 m参考点水平合量，11.4 m/s和22 m/s下的位移峰值分别为1.9757和1.5343 m，绝对加速度峰值分别为0.6883和0.8906 m/s²。高风速样本位移峰值低22.34%，绝对加速度峰值高29.38%，两项峰值分别出现于61.430和108.350 s。该样本的基底水平剪力及倾覆弯矩峰值分别为1.926 MN和211.748 MN·m。",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "r52-wind",
+          "kind": "text",
+          "style": "Normal",
+          "text": "另按约1 s间隔的保存帧，对158 m塔顶环各节点位移分量先平均再合成，两个样本的峰值依次为1.8997和1.4643 m。顶环与参考点的高程和采样间隔均有差异。两个样本的气动荷载来源、映射方式及时序不同，比较结果不能单独归因于风速。",
+          "has_math": false,
+          "has_media": false
         },
         {
           "id": "v31-ch4-43",
@@ -9122,6 +9264,163 @@
           "has_media": false
         },
         {
+          "id": "native18-2",
+          "kind": "text",
+          "style": "Normal",
+          "text": "为核对较强输入下不同响应指标的控制记录，选取K4研究谱的EQ03与EQ05，分别完成189.315 s和84.995 s的整塔模态分析。两条记录采用相同的原构造和预压初态。按0.005 s间隔，先将X、Z方向的相对加速度分别与对应地面加速度相加，再求水平合量。160 m参考点的相对位移峰值分别为1.2210 m和0.4341 m，绝对加速度峰值分别为1.6184 m/s²和2.1173 m/s²。EQ03控制两条记录中的位移，EQ05控制加速度。该比较不涉及设防烈度认定。",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "r52-h4",
+          "kind": "h3",
+          "style": "论文二级标题",
+          "text": "4.6.5 代表场地长周期地震动与风荷载组合",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "r52-combined",
+          "kind": "text",
+          "style": "Normal",
+          "text": "在表3-34的7度罕遇参数下，BF8模型采用30阶线性叠加，计算EQ07与1ETM的同步响应。结构阻尼比为1%时，等位移延拓对应的同窗单风及纯震水平相对位移峰值为1.8553和1.5683 m，绝对加速度峰值为0.9325和2.0060 m/s²。表4-11中组合峰值取自同一时刻的合成响应，未直接叠加单项峰值。",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "r52-combined-cap",
+          "kind": "caption",
+          "style": "Normal",
+          "text": "表4-11　EQ07首阶匹配与极端湍流组合的降阶响应（30～278.995 s）",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "r52-combined-tab",
+          "kind": "table",
+          "style": "Normal",
+          "text": "",
+          "has_math": false,
+          "has_media": false,
+          "rows": [
+            [
+              "延拓假设",
+              "结构阻尼",
+              "位移/m",
+              "绝对加速度/(m·s⁻²)",
+              "筋束拉应力增量/MPa"
+            ],
+            [
+              "等位移",
+              "1%",
+              "2.1349",
+              "2.1997",
+              "55.780"
+            ],
+            [
+              "等速度",
+              "1%",
+              "2.1667",
+              "2.2720",
+              "56.608"
+            ],
+            [
+              "等位移",
+              "2%",
+              "2.0323",
+              "1.7699",
+              "53.049"
+            ],
+            [
+              "等速度",
+              "2%",
+              "2.0621",
+              "1.8276",
+              "53.832"
+            ]
+          ]
+        },
+        {
+          "id": "r52-spectrum",
+          "kind": "figure",
+          "style": "Normal",
+          "text": "图4-13　代表场地目标谱、EQ07首阶匹配与风震组合响应",
+          "has_math": false,
+          "has_media": false,
+          "figure_asset": "./thesis-figures/V31-R52-EQ07.png",
+          "figure_caption_match": "图4-13　代表场地目标谱、EQ07首阶匹配与风震组合响应"
+        },
+        {
+          "id": "r52-levels",
+          "kind": "text",
+          "style": "Normal",
+          "text": "为分离烈度与地震水准的影响，固定设防地震水准、1%结构阻尼及等位移延拓，分别匹配6、7、8度情景的首阶谱值。其余输入和评价窗与表4-11一致。三档记录在0.35 s处均仅达目标谱的36.47%。表4-12的对照仅反映给定记录及首阶匹配条件下的强度效应。",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "r52-levels-cap",
+          "kind": "caption",
+          "style": "Normal",
+          "text": "表4-12　同一设防地震水准下纯震及风震组合的降阶响应",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "r52-levels-tab",
+          "kind": "table",
+          "style": "Normal",
+          "text": "",
+          "has_math": false,
+          "has_media": false,
+          "rows": [
+            [
+              "烈度",
+              "EQ07倍率",
+              "纯震位移/m",
+              "组合位移/m",
+              "纯震加速度/(m·s⁻²)",
+              "组合加速度/(m·s⁻²)",
+              "组合筋束增量/MPa"
+            ],
+            [
+              "6度",
+              "1.025996",
+              "0.3642",
+              "1.8267",
+              "0.4659",
+              "0.9325",
+              "48.368"
+            ],
+            [
+              "7度",
+              "1.966492",
+              "0.6981",
+              "1.8565",
+              "0.8930",
+              "1.1527",
+              "48.496"
+            ],
+            [
+              "8度",
+              "3.847483",
+              "1.3659",
+              "2.0483",
+              "1.7472",
+              "1.9531",
+              "53.383"
+            ]
+          ]
+        },
+        {
+          "id": "r52-timing",
+          "kind": "text",
+          "style": "Normal",
+          "text": "三档组合位移峰值依次出现于61.145、228.850和234.685 s，控制拉应力正增量的筋束依次为第32、4和33束。6度组合位移峰值小于同窗单风的1.8553 m，说明同步分量的方向及峰时对组合结果有直接影响。",
+          "has_math": false,
+          "has_media": false
+        },
+        {
           "id": "v25-ch4-summary-title",
           "kind": "h2",
           "text": "4.7 本章小结",
@@ -9130,7 +9429,7 @@
         {
           "id": "v25-ch4-summary",
           "kind": "text",
-          "text": "（1）风荷载、地震作用及其组合作用的控制工况随响应指标变化。基准降阶模型中，叠加CACS地震动增加同窗位移及筋束应力峰值，叠加PFAS地震动增加同窗绝对加速度峰值。\n（2）加速度对高阶模态较位移更敏感；筋束配置的响应排序受地震记录、阻尼和输入时刻影响。\n（3）三项代表工况的已保存场帧显示，组合作用下法兰动态Mises应力峰值较单独风荷载增加3.16%，同一地震相位的场极值增加4.43%。该结果为过渡连接区局部分析提供候选位置与工况，不能作为总应力超限或破坏判据。\n（4）代表性9.344 m/s极端湍流整机荷载的31段毛截面分析表明，约60 m处名义弯曲需求最大；该沿高筛查结果反映截面几何影响，不作为局部损伤判据。\n（5）较强研究谱的同步时程对照表明，1%阻尼、30 s起震时K4位移、绝对加速度和筋束拉应力增量包络分别较基准增加17.87%、191.58%及17.23%，加速度控制组合由1ETM+EQ04转为NTM+EQ05。研究谱及固定线性模型结果用于代表工况筛选，不作为材料破坏或正式设计验算证据。"
+          "text": "（1）风荷载、地震作用及其组合作用的控制工况随响应指标变化。基准降阶模型中，叠加CACS地震动增加同窗位移及筋束应力峰值，叠加PFAS地震动增加同窗绝对加速度峰值。\n（2）加速度对高阶模态较位移更敏感；筋束配置的响应排序受地震记录、阻尼和输入时刻影响。\n（3）三项代表工况的已保存场帧显示，组合作用下法兰动态Mises应力峰值较单独风荷载增加3.16%，同一地震相位的场极值增加4.43%。该结果为过渡连接区局部分析提供候选位置与工况，不能作为总应力超限或破坏判据。\n（4）代表性9.344 m/s极端湍流整机荷载的31段毛截面分析表明，约60 m处名义弯曲需求最大；该沿高筛查结果反映截面几何影响，不作为局部损伤判据。\n（5）较强研究谱的同步时程对照表明，1%阻尼、30 s起震时K4位移、绝对加速度和筋束拉应力增量包络分别较基准增加17.87%、191.58%及17.23%，加速度控制组合由1ETM+EQ04转为NTM+EQ05。研究谱及固定线性模型结果用于代表工况筛选，不作为材料破坏或正式设计验算证据。\n（6）正常湍流前110 s内，高风速样本的参考点位移峰值低22.34%，绝对加速度峰值高29.38%。代表场地的首阶匹配组合表明，长周期延拓及结构阻尼均影响响应。现有记录在特征周期处仍有明显缺口。"
         }
       ]
     },
@@ -9166,7 +9465,7 @@
           "id": "adv31-ch5-11a",
           "kind": "text",
           "style": "Normal",
-          "text": "研究区域位于112 m混凝土塔段与上部钢塔段的转换位置。根据第二章结构模型，过渡法兰及与其相邻的钢塔筒壁、混凝土顶节和预应力锚固区域构成局部传力体系。过渡连接区与混凝土塔节之间的环向接缝属于不同构造部位，不将两者的局部受力指标直接等同。",
+          "text": "研究区域位于高程112 m处的钢—混凝土结合部。钢塔壁将截面轴力、剪力及弯矩传至过渡法兰。法兰通过承压区向混凝土顶节传力，预应力筋经锚固位置形成局部集中力。法兰内环弯曲、锚固圈受力与钢塔壁下方的外缘应力需分别评价。高程109.20 m的第30道混凝土干接缝位于结合部下方，接缝压力不能直接代替法兰承压。",
           "has_media": false,
           "has_math": false
         },
@@ -9757,13 +10056,13 @@
           "id": "ret17-heading",
           "kind": "h3",
           "style": "标题3",
-          "text": "5.3.4 原生材料点与板厚分量结果"
+          "text": "5.3.4 控制材料点与板厚方向应力分量"
         },
         {
           "id": "ret17-case-definition",
           "kind": "text",
           "style": "Normal",
-          "text": "本节读取三份已经完成的结果文件。单风20 s试算为直接非线性动力结果，3481个场帧中11帧保存S；纯震及600 s风震组合作用采用相同Gravity基态与模态动力扰动，分别具有81和601个应力帧。前者作为已有非线性材料状态算例，后两者作为线性化组合需求分析，三者不混作同一线性体系下的三工况增量比较。",
+          "text": "单风20 s试算采用直接非线性动力分析，3 481个场帧中有11帧保存应力。纯震及600 s风震组合采用相同的重力平衡态与模态动力扰动，分别具有81和601个应力帧。前者用于考察非线性材料状态，后两者用于评价线性化需求，三者不能作为同一线性体系的荷载增量对照。",
           "has_math": false,
           "has_media": false
         },
@@ -9771,7 +10070,7 @@
           "id": "ret17-case-cap",
           "kind": "caption",
           "style": "表题",
-          "text": "表5-5　三份已有ODB的应力输出及全法兰控制材料点",
+          "text": "表5-5　三类动力分析的应力输出及全法兰控制材料点",
           "has_math": false,
           "has_media": false
         },
@@ -10441,7 +10740,7 @@
           "id": "ir17-modal-result",
           "kind": "text",
           "style": "Normal",
-          "text": "原结构、120 mm和140 mm方案平衡后前四阶频率分别为0.14917、0.14969、0.52572、0.57454；0.14916、0.14967、0.52572、0.57451；0.14914、0.14965、0.52572、0.57448 Hz。相对原结构，两种加厚方案的前四阶排序频率最大相对变化分别为0.013%和0.027%，表明本组模型中局部加厚对低阶频率的影响较小。",
+          "text": "平衡后，原构造的前四阶频率依次为0.1492、0.1497、0.5257和0.5745 Hz。IR120在四位小数下与原构造相同，IR140依次为0.1491、0.1497、0.5257和0.5745 Hz。按归档原值逐阶比较，两种方案的最大相对变化分别为0.013%和0.027%。局部加厚对低阶频率影响较小。",
           "has_math": false,
           "has_media": false
         },
@@ -10450,6 +10749,405 @@
           "kind": "text",
           "style": "Normal",
           "text": "以降低原控制区应力、兼顾全法兰峰值与附加质量为目标，优先选取IR120作为后续构造复核方案。IR140对降低原控制区应力和重力平衡态塑性应变更有利，但相对IR120另增加约1.23 t，且未进一步减小纯震全法兰峰值。两种构造均应重点核查锚固圈的局部传力和钢壁下方的外缘响应。",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "r52-h51",
+          "kind": "h3",
+          "style": "论文二级标题",
+          "text": "5.4.5 风与地震组合作用下的锚固圈应力",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "native18-4",
+          "kind": "text",
+          "style": "Normal",
+          "text": "为比较同一外载历程下的局部需求，原构造与IR120分别建立预压及重力平衡态，36束筋的轴向拉力之和为48.901 MN和49.008 MN。单风和风震组合均取0～110 s，组合于30 s输入EQ04双水平地震动。在同一积分点叠加初态和模态扰动应力张量后计算等效应力。原构造单风和组合的保存帧峰值为342.044 MPa和343.466 MPa，IR120为318.613 MPa和320.318 MPa，分别降低6.85%和6.74%。两种荷载下，控制点均由半径2.121 m处向半径1.728 m的锚固圈转移。",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "native18-5",
+          "kind": "text",
+          "style": "Normal",
+          "text": "在半径不小于2.35 m的外缘区域，单风峰值由157.626增至166.911 MPa，组合峰值由162.521增至171.735 MPa，分别提高5.89%和5.67%。158 m顶环位移峰值仅下降0.015%和0.018%。图5-9显示IR120组合控制时刻的重建应力分布。",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "native18-6",
+          "kind": "figure",
+          "style": "Normal",
+          "text": "图5-9　IR120风震组合57 s时的法兰重建等效应力分布（Pa，未变形构形，节点平均阈值75%）",
+          "has_media": false,
+          "has_math": false,
+          "figure_asset": "./thesis-figures/V31-IR120-C57.png",
+          "figure_caption_match": "图5-9　IR120风震组合57 s时的法兰重建等效应力分布（Pa，未变形构形，节点平均阈值75%）"
+        },
+        {
+          "id": "r52-norm",
+          "kind": "text",
+          "style": "Normal",
+          "text": "以全法兰保存帧最大等效应力除以毛坯对应的名义屈服强度，定义应力比。单风与组合下，原构造的控制点均为6114号单元第5积分点，IR120均转至4992号单元第8积分点。半径1.70～1.80 m的锚固带控制帧数，单风由7帧增至110帧，组合由6帧增至110帧，各工况均有111个保存帧。组合57 s时，两构造各自控制点的板面切应力合量由10.46增至94.72 MPa。该数值为不同点的分量对照，不能视作同一材料点的变化。",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "r52-norm-cap",
+          "kind": "caption",
+          "style": "Normal",
+          "text": "表5-13　毛坯厚度对全法兰峰值应力比的影响",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "r52-norm-tab",
+          "kind": "table",
+          "style": "Normal",
+          "text": "",
+          "has_math": false,
+          "has_media": false,
+          "rows": [
+            [
+              "工况",
+              "原构造（315 MPa）",
+              "IR120（295 MPa）",
+              "应力比相对降幅"
+            ],
+            [
+              "单风",
+              "1.0859",
+              "1.0800",
+              "0.535%"
+            ],
+            [
+              "EQ04",
+              "1.0110",
+              "0.9962",
+              "1.461%"
+            ],
+            [
+              "风与EQ04",
+              "1.0904",
+              "1.0858",
+              "0.417%"
+            ]
+          ]
+        },
+        {
+          "id": "r52-risk",
+          "kind": "text",
+          "style": "Normal",
+          "text": "应力比降幅按未舍入值计算。IR120单风和组合各有104帧超过295 MPa，帧数反映抽样结果，不能换算成连续超限时长或屈服概率。原构造与IR120在重力平衡末态均已有等效塑性应变。线性模态扰动不更新塑性状态，判断锚固圈能否继续累积塑性应变，需保留初态并按相同外载历程直接积分。",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "r52-anchor",
+          "kind": "figure",
+          "style": "Normal",
+          "text": "图5-10　组合57 s时法兰控制积分点与第4束锚固方程节点的空间关系",
+          "has_math": false,
+          "has_media": false,
+          "figure_asset": "./thesis-figures/V31-R52-Anchor.png",
+          "figure_caption_match": "图5-10　组合57 s时法兰控制积分点与第4束锚固方程节点的空间关系"
+        },
+        {
+          "id": "r52-anchor-p",
+          "kind": "text",
+          "style": "Normal",
+          "text": "以正X轴向正Z轴为方位角正向，图5-10中两处控制点的方位角为109.61°和279.90°，相差约170.28°。IR120的4992号单元包含第4束锚固方程节点8376，积分点8与该节点并不重合。第4束轴力为1 398.190 kN，按节点权重0.248928分配的分力为348.049 kN。此值表征离散模型传力，实际锚具承压分布尚待核实。",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "native18-7",
+          "kind": "text",
+          "style": "Normal",
+          "text": "对原构造施加K4研究谱地震动后，EQ03与EQ05的法兰保存帧峰值分别为338.184 MPa和323.775 MPa，位置分别在锚固圈和内侧承压带。上述扰动分析固定接缝相对运动，不能反映接缝张开、摩擦滑移及混凝土损伤演化。超过名义屈服强度的区域应作为弹塑性复核对象。",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "r52-h52",
+          "kind": "h3",
+          "style": "论文二级标题",
+          "text": "5.4.6 钢板材料与毛坯厚度筛选",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "r52-material",
+          "kind": "text",
+          "style": "Normal",
+          "text": "按GB/T 1591—2018[69]表7脚注c，热轧Q420、Q460所列强度限于型钢与棒材。钢板候选采用表9规定的正火或正火轧制Q420N。固定既有组合应力需求，分别考察100 mm毛坯材料替换及120 mm毛坯材料与几何同步调整，结果列于表5-14。",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "r52-material-cap",
+          "kind": "caption",
+          "style": "Normal",
+          "text": "表5-14　固定组合需求下钢板候选的名义应力比",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "r52-material-tab",
+          "kind": "table",
+          "style": "Normal",
+          "text": "",
+          "has_math": false,
+          "has_media": false,
+          "rows": [
+            [
+              "几何方案",
+              "毛坯公称厚度/mm",
+              "组合需求/MPa",
+              "热轧Q390",
+              "Q420N",
+              "Q420N名义屈服强度/MPa"
+            ],
+            [
+              "原构造",
+              "100",
+              "343.466",
+              "1.0102",
+              "0.9541",
+              "360"
+            ],
+            [
+              "原构造",
+              "＞100且≤150",
+              "343.466",
+              "1.0733",
+              "1.0102",
+              "340"
+            ],
+            [
+              "IR120",
+              "120",
+              "320.318",
+              "1.0010",
+              "0.9421",
+              "340"
+            ]
+          ]
+        },
+        {
+          "id": "r52-stock",
+          "kind": "text",
+          "style": "Normal",
+          "text": "若100 mm成品需留加工余量而采用公称厚度超过100 mm的毛坯，Q420N按340 MPa计算的组合应力比将超过1。法兰外径4.970 m，整板下料还需核查板幅及加工余量。优先核查原构造换材与IR120换材两案的实际订货尺寸、质量等级、低温冲击韧性、厚度方向性能、焊接接头及循环本构。表中比值仅用于筛查，新材料的预压、重力平衡及弹塑性响应需分别求解。",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "r52-h53",
+          "kind": "h3",
+          "style": "论文二级标题",
+          "text": "5.4.7 干接缝初始损伤与边界敏感性",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "joint18-0",
+          "kind": "text",
+          "style": "Normal",
+          "has_math": false,
+          "has_media": false,
+          "text": "取高程105.56～112.00 m的第30和31节混凝土塔段，保留中间高程109.20 m处干接缝，采用C65混凝土损伤塑性模型和摩擦系数0.50的硬接触。两端各144个节点依次施加预压、重力及法兰控制帧所对应的整塔位移，重力步计入截取段自重。选取EQ03的72 s与EQ05的20 s进行准静力复核。"
+        },
+        {
+          "id": "joint18-1",
+          "kind": "text",
+          "style": "Normal",
+          "has_math": false,
+          "has_media": false,
+          "text": "两种加载路径下的最大接触压力分别为17.41 MPa和13.39 MPa，所选帧均未出现正开口。相对于重力末态，逐积分点计算的最大拉伸损伤增量分别为0.1465和0.0584，最大压缩损伤增量分别为0.0602和0.0245。"
+        },
+        {
+          "id": "joint18-2",
+          "kind": "text",
+          "style": "Normal",
+          "has_math": false,
+          "has_media": false,
+          "text": "两条路径在预压步（PT）末态的最大拉伸损伤变量DAMAGET已达0.74892348，均位于顶节108号单元第1积分点。重力末态的最大值未增加。每例4条负特征值警告均出现于预压步。初始损伤早于地震位移施加，热点又邻近端面，需区分位移约束和锚固传力的影响。两条路径均未计入中间循环及局部惯性，两个末态无正开口不足以说明接缝全程闭合。"
+        },
+        {
+          "id": "r52-damage",
+          "kind": "text",
+          "style": "Normal",
+          "text": "EQ03和EQ05对应末态的最大拉伸损伤分别为0.895178和0.805326。EQ05的空间最大值之差约0.0564，小于逐积分点作差后取最大值所得的0.0584。评价局部损伤演化应在同一积分点跟踪，并保留预压形成的损伤。",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "r52-boundary",
+          "kind": "text",
+          "style": "Normal",
+          "text": "预压阶段两端面平均缩短量为1.48982 mm，上端面竖向位移极差为1.42343 mm。保持上端面竖向位移均值不变，将其空间分布改为均匀分布，并将两节各自的轴向分层数由4层增至8层。表5-15将反力和损伤同时列出，以判断端面位移调整能否保持相同传力。",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "r52-boundary-cap",
+          "kind": "caption",
+          "style": "Normal",
+          "text": "表5-15　局部预压步对上端面竖向位移与轴向网格的敏感性",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "r52-boundary-tab",
+          "kind": "table",
+          "style": "Normal",
+          "text": "",
+          "has_math": false,
+          "has_media": false,
+          "rows": [
+            [
+              "每节轴向层数",
+              "上端面竖向位移",
+              "底端反力/MN",
+              "最大拉伸损伤",
+              "负特征值警告数"
+            ],
+            [
+              "4",
+              "原分布",
+              "48.232",
+              "0.748923",
+              "4"
+            ],
+            [
+              "4",
+              "均匀",
+              "54.786",
+              "0.022699",
+              "0"
+            ],
+            [
+              "8",
+              "原分布",
+              "45.801",
+              "0.775554",
+              "20"
+            ],
+            [
+              "8",
+              "均匀",
+              "52.164",
+              "0.652485",
+              "0"
+            ]
+          ]
+        },
+        {
+          "id": "r52-interpret",
+          "kind": "text",
+          "style": "Normal",
+          "text": "均匀位移边界下底端反力增大，说明平均缩短量相同并不足以保证预压力相同。该边界下两种网格均无负特征值警告，最大拉伸损伤却由0.022699增至0.652485。以上结果尚未显示网格收敛，不能因某一粗网格得到较低损伤就将其选为实际初态。",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "r52-cut",
+          "kind": "text",
+          "style": "Normal",
+          "text": "将下切面从105.56 m下移至101.92 m，纳入第29节并将其与第30节绑定。保持112 m上端与第30道干接缝不变，采用EQ05对应整塔预压步的切面位移。底端反力由48.232增至48.627 MN，最大拉伸损伤由0.748923变为0.749904，仍位于第31节108号单元，单元中心高程为111.65 m。下切面移动一节未消除上端热点，仍需核查上部锚固传力。",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "r52-embedded",
+          "kind": "text",
+          "style": "Normal",
+          "text": "为排查指定位移的影响，另在100 mm原构造整塔中保留实体法兰与36束预应力筋，取消局部两端的位移边界。仅第30、31节采用混凝土损伤塑性本构，第30道接缝采用硬接触及0.50摩擦系数，其余29道保持绑定。预压反复回退后外部终止。最后收敛的第52增量对应预压伪时间0.312711，混凝土基底反力为15.275 MN，第31节9号单元第1积分点的拉伸损伤为0.9250，最大接缝正开口为0.1278 mm，法兰最大等效塑性应变为零。取消端面指定位移后仍出现局部损伤与开口信号，但该增量未完成预压平衡，不能与上述末态直接比较，也不足以判定物理破坏或地震致损。",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "r52-h54",
+          "kind": "h3",
+          "style": "论文二级标题",
+          "text": "5.4.8 法兰换材后的预压塑性",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "r52-qmodel",
+          "kind": "text",
+          "style": "Normal",
+          "text": "进一步采用原构造和IR120两种整塔模型，对过渡法兰单独改用理想弹塑性Q420N。弹性模量、泊松比及密度仍取206 GPa、0.30和7 850 kg/m³，屈服应力按毛坯厚度分别设为360和340 MPa。混凝土取弹性，30道接缝采用绑定约束。36束预应力筋取1 280 MPa初应力，锚固端由四节点加权传力。每个方案独立施加预压和重力，各经44个增量完成平衡。",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "r52-qstate-cap",
+          "kind": "caption",
+          "style": "Normal",
+          "text": "表5-16　法兰换材前后的整塔重力平衡末态对比",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "r52-qstate-tab",
+          "kind": "table",
+          "style": "Normal",
+          "text": "",
+          "has_math": false,
+          "has_media": false,
+          "rows": [
+            [
+              "几何方案",
+              "Q355最大等效塑性应变",
+              "Q420N最大等效塑性应变",
+              "降幅",
+              "Q420N最大等效应力/MPa",
+              "Q420N方案筋力合计/MN"
+            ],
+            [
+              "原构造",
+              "0.00152137",
+              "0.00095727",
+              "37.08%",
+              "359.983",
+              "48.919"
+            ],
+            [
+              "IR120",
+              "0.00098129",
+              "0.00053712",
+              "45.26%",
+              "336.920",
+              "49.008"
+            ]
+          ]
+        },
+        {
+          "id": "r52-qinterpret",
+          "kind": "text",
+          "style": "Normal",
+          "text": "两种Q420N方案的最大等效塑性应变均在预压步形成于锚固带4849号单元第7积分点，并保留至重力末态。在IR120原钢级组合控制位置4992号单元第8积分点，两种换材方案重力末态的等效塑性应变分别为0.000951和0.000533。卸载后等效应力可以低于屈服应力，表5-14中低于1的比值也不能据以排除既往塑性。",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "r52-ip",
+          "kind": "text",
+          "style": "Normal",
+          "text": "在半径1.70～1.80 m的锚固带内，以等效塑性应变超过10⁻⁸作为积分点计数条件。在预压及重力步末态，100 mm原钢级模型均有504个积分点满足条件，每束14个。两种Q420N方案均有288个积分点满足条件，每束8个。这些积分点均位于包含锚固方程节点的单元中。换材并加厚虽进一步降低峰值，但在36处锚固位置均保留局部塑性。网格布置及传力离散方式影响计数，不能直接按点数估计塑性区体积。",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "r52-qscope",
+          "kind": "text",
+          "style": "Normal",
+          "text": "仅换材方案保留原几何，便于区分材料贡献。IR120与Q420N组合方案的预压塑性峰值较低，但两者均未消除锚固带塑性。四节点加权传力不能完整表征实际锚板接触压力。上述比较用于评价理想本构下的预压效应，尚未验证实际厚板和接头的循环塑性或风震动力响应。",
           "has_math": false,
           "has_media": false
         },
@@ -10465,7 +11163,7 @@
           "id": "adv31-ch5-5a",
           "kind": "text",
           "style": "Normal",
-          "text": "过渡法兰的扰动应力和重建总应力分别由外缘与内侧区域控制。内侧路径径向弯曲主要来自预应力及重力平衡态；外缘路径竖向压应力和径向—竖向剪应力的厚度变化明显。20 s直接动力试算在已选材料点显示塑性发展。纯震对照中，120 mm与140 mm内环加厚使原控制点应力分别降低25.39%和41.71%，全法兰重建峰值分别降低7.72%和7.64%，控制点移至锚固圈。120 mm方案附加质量较少，140 mm未进一步降低全法兰峰值，因而优先选择120 mm开展后续构造复核。",
+          "text": "过渡法兰的扰动应力和重建总应力分别由外缘与内侧区域控制。内侧路径径向弯曲主要来自预应力及重力平衡态；外缘路径竖向压应力和径向—竖向剪应力的厚度变化明显。20 s直接动力试算在已选材料点显示塑性发展。纯震对照中，120 mm与140 mm内环加厚使原控制点应力分别降低25.39%和41.71%，全法兰重建峰值分别降低7.72%和7.64%，控制点移至锚固圈。120 mm方案附加质量较少，140 mm未进一步降低全法兰峰值，因而优先选择120 mm开展后续构造复核。单风与组合下，IR120的名义应力比改善均不足0.6%，锚固圈及外缘仍需复核。Q420N候选对毛坯厚度敏感。局部接缝的初始拉伸损伤出现在预压阶段。在理想弹塑性假设下，Q420N降低了两种构造的初始塑性应变峰值，但均未消除锚固带塑性。",
           "has_media": false,
           "has_math": false
         }
@@ -10506,7 +11204,7 @@
           "id": "b0795",
           "kind": "text",
           "style": "Normal",
-          "text": "（1）原型复现模型一阶水平弯曲频率与文献数值相差0.79%。低预压详细模型前两阶为X、Z向整体弯曲，频率分别为0.15404 Hz和0.15457 Hz，两阶主方向振型与文献第一弯曲形状的MAC均约0.9997；首频较文献值高13.18%。第三、第四阶的叶片占RNA平动惯性二次型比例分别为98.71%和99.74%，属于叶片位移主导的耦合模态。完整机组与简化塔架的比较须按振型组成配对，不能仅按全局阶号对应。",
+          "text": "（1）原型复现模型一阶水平弯曲频率与文献数值相差0.79%。低预压详细模型前两阶为X、Z向整体弯曲，频率分别为0.1540 Hz和0.1546 Hz，两阶主方向振型与文献第一弯曲形状的MAC均约0.9997。首频较文献值高13.18%。第三、第四阶的叶片占RNA平动惯性二次型比例分别为98.71%和99.74%，属于叶片位移主导的耦合模态。完整机组与简化塔架的比较须按振型组成配对，不能仅按全局阶号对应。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 940,
@@ -10554,6 +11252,38 @@
           "has_media": false
         },
         {
+          "id": "native18-8",
+          "kind": "text",
+          "style": "Normal",
+          "text": "（6）单风与组合前110 s内，IR120使全法兰重建应力峰值分别下降6.85%和6.74%，但名义应力比只降低0.535%和0.417%。外缘峰值提高5.89%和5.67%，热点转移至锚固圈。保持组合需求不变，100 mm与120 mm毛坯的Q420N候选应力比为0.9541和0.9421。若100 mm成品的毛坯公称厚度超过100 mm且不大于150 mm，前者升至1.0102。",
+          "has_media": false,
+          "has_math": false
+        },
+        {
+          "id": "r52-wind-con",
+          "kind": "text",
+          "style": "Normal",
+          "text": "（7）在前110 s内，22 m/s正常湍流样本比11.4 m/s样本的参考点位移峰值低22.34%，绝对加速度峰值高29.38%。两样本的荷载映射和时序不同。7度罕遇代表参数下，等位移延拓的首阶匹配记录与极端湍流组合，在1%结构阻尼下的位移和绝对加速度峰值为2.1349 m和2.1997 m/s²。特征周期处输入谱明显偏低，结果仅用于长周期敏感性研究。在相同设防地震水准下，6、7、8度组合位移峰值依次为1.8267、1.8565和2.0483 m，控制筋束随输入强度变化。",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "r52-damage-con",
+          "kind": "text",
+          "style": "Normal",
+          "text": "（8）第30道干接缝局部模型在预压步末态已出现0.74892348的最大拉伸损伤，重力末态未进一步提高该最大值。两条准静力路径的末态接缝均未出现正开口。损伤起因和完整地震历程中的开闭状态仍需独立验证。均匀化上端面竖向位移改变了反力，且网格加密后损伤明显增加。判断初态可信度还需核对锚固传力和边界等效性。",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "r52-qcon",
+          "kind": "text",
+          "style": "Normal",
+          "text": "（9）以同构造Q355为基准，100 mm及120 mm毛坯的Q420N法兰在重力平衡末态的最大等效塑性应变分别降低37.08%和45.26%。两案在预压步均已出现锚固带塑性。单独换材保留原几何，换材并加厚的初始塑性峰值更低，两案的动力塑性演化尚待验证。",
+          "has_math": false,
+          "has_media": false
+        },
+        {
           "id": "b0798",
           "kind": "h2",
           "style": "论文一级标题",
@@ -10566,7 +11296,7 @@
           "id": "b0799",
           "kind": "text",
           "style": "Normal",
-          "text": "后续研究可进一步建立与正式工程场地相对应的长周期地震情景，完善多阶模态与运行状态验证，并在实际连接构造及材料非线性条件下研究锚固圈、钢壁传力区和混凝土顶节的协同受力。已有内环加厚对照采用小变形模态动力及独立附加静力分析；进一步开展代表性风震组合作用下的非线性验证，可完善对加厚构造适用范围的认识。",
+          "text": "后续研究应以工程供货文件和材料试验确定厚板及接头本构，依据实际锚具与预应力传力构造核对局部端面约束、反力及网格敏感性。在各方案建立可信初态后，以相同的单风和风震组合历程复核锚固圈塑性应变、接缝开闭及混凝土损伤。同时需补充同构型独立振型资料、场址勘察及长周期危险性依据，并采用覆盖关键频带的地震记录。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 944
@@ -11708,6 +12438,246 @@
       },
       "changes_file": "research/wind-tower/manuscript-history/2026-12-18-original-advisor-response/manuscript-changes.json",
       "scope": "Modal display precision, return period and conditional scenario probability; new verified linear time-domain response, not new Abaqus nonlinear results; official Word/PDF/PPT remain unsynchronized."
+    },
+    "review52_04": {
+      "version": "V31-R52-04",
+      "base_commit": "37da31b00fa698e72c503ebfe279649fd5b1db9b",
+      "comment": 7839370864,
+      "source_sha256": "57ace72e454727e6c05ac0ddfd6aca0429cdc8ace23b14102db2b0fdb5af7a7a",
+      "modal_frequency_raw": {
+        "b0228": {
+          "source": [
+            [
+              "计算项目",
+              "结果",
+              "分析"
+            ],
+            [
+              "材料数值试件",
+              "C65/C70单轴拉压计算完成",
+              "完成单轴加载路径"
+            ],
+            [
+              "初始平衡（BF1）",
+              "质量约2.6307×10⁶ kg；竖向反力合计25.8068 MN",
+              "竖向反力与自重平衡"
+            ],
+            [
+              "整塔推覆",
+              "基准0.901126 m；复核0.928000 m",
+              "低位移区间反力曲线一致"
+            ],
+            [
+              "整体模态",
+              "一阶0.13718 Hz，文献[9]0.1361 Hz；30阶质量参与率约94.83%",
+              "原型复现模型一阶频率相近"
+            ],
+            [
+              "跨模型与应力场",
+              "文献[9]有OpenSees/Abaqus的4 m推覆及应力对照",
+              "本章未开展跨软件应力场对照"
+            ],
+            [
+              "局部损伤与网格",
+              "缺可复现的粗、细网格对照",
+              "后峰和局部损伤有待网格敏感性计算"
+            ],
+            [
+              "T057候选模型",
+              "与BF1的配筋、预应力和连接配置不同",
+              "该候选模型需采用自身参数重新计算"
+            ]
+          ],
+          "Hz": {
+            "0.13718": "0.1372"
+          }
+        },
+        "b0233": {
+          "source": "在重力及预应力平衡状态下，采用Lanczos法提取前30阶无阻尼模态。原型复现算例的一阶水平弯曲频率为0.13718 Hz，与文献[9]所给Abaqus结果0.1361 Hz相比，相对偏差为0.79%。模态频率对比见图2-6，相关质量与模态参数列于表2-8。",
+          "Hz": {
+            "0.13718": "0.1372"
+          }
+        },
+        "b0235": {
+          "source": [
+            [
+              "校核量",
+              "参考值/数据",
+              "本模型结果",
+              "相对差异/说明"
+            ],
+            [
+              "HE复现RNA质量",
+              "何泽瑜表3-1：676604.565 kg",
+              "676604.565 kg",
+              "RNA质量一致"
+            ],
+            [
+              "HE复现总质量",
+              "HE_R1/收敛控制复核模型求解器记录",
+              "约2.60027×10⁶ kg",
+              "与复现RNA身份配套"
+            ],
+            [
+              "第一对水平弯曲频率",
+              "何泽瑜Abaqus一阶0.1361 Hz",
+              "0.13718 Hz（近简并水平弯曲对）",
+              "相对偏差约0.79%"
+            ],
+            [
+              "30阶X向累计有效质量",
+              "Abaqus ODB EM历史",
+              "94.8322%",
+              "累计质量参与率"
+            ],
+            [
+              "30阶Z向累计有效质量",
+              "Abaqus ODB EM历史",
+              "94.8341%",
+              "累计质量参与率"
+            ]
+          ],
+          "Hz": {
+            "0.13718": "0.1372"
+          }
+        },
+        "b0286": {
+          "source": "以BF1接触模型的第一、第四阶水平弯曲频率f₁=0.13883184 Hz、f₄=0.74848855 Hz为控制频率，并设两阶阻尼比均为1.0%，按瑞利阻尼两点拟合关系求得α=0.0147164697 s⁻¹、β=0.00358731628 s。该组系数对应BF1模型，不能直接作为详细整塔模型各阶阻尼比的实测值。另设0.80%、1.25%、1.50%和2.00%阻尼比，用于评价响应对阻尼取值的敏感性。",
+          "Hz": {
+            "0.13883184": "0.1388",
+            "0.74848855": "0.7485"
+          }
+        },
+        "b0243": {
+          "source": "BF1接触模型释放临时约束后的前四阶水平弯曲频率分别为0.13883、0.13941、0.71254和0.74849 Hz。接触模型与等效连接模型对应振型的MAC为0.99994～0.999998，整体振型较为接近。",
+          "Hz": {
+            "0.13883": "0.1388",
+            "0.13941": "0.1394",
+            "0.71254": "0.7125",
+            "0.74849": "0.7485"
+          }
+        },
+        "v32b-native-modal": {
+          "source": "低预应力详细整塔模型的前两阶频率为0.15404 Hz和0.15457 Hz。以35个塔段顶环的第一阶水平振型归一化比较，模态置信准则（MAC）[42]为0.99969，最大归一化点差约0.0097；一阶频率较文献值0.1361 Hz高13.18%。MAC衡量振型相关性，不能替代频率一致性验证。结合静力柔度对照可见模型间存在响应差异，但频率差不能仅归于刚度，仍须在相同质量分布、边界和预应力条件下分离各因素影响。",
+          "Hz": {
+            "0.15404": "0.1540",
+            "0.15457": "0.1546"
+          }
+        },
+        "b0795": {
+          "source": "（1）原型复现模型一阶水平弯曲频率与文献数值相差0.79%。低预压详细模型前两阶为X、Z向整体弯曲，频率分别为0.15404 Hz和0.15457 Hz，两阶主方向振型与文献第一弯曲形状的MAC均约0.9997；首频较文献值高13.18%。第三、第四阶的叶片占RNA平动惯性二次型比例分别为98.71%和99.74%，属于叶片位移主导的耦合模态。完整机组与简化塔架的比较须按振型组成配对，不能仅按全局阶号对应。",
+          "Hz": {
+            "0.15404": "0.1540",
+            "0.15457": "0.1546"
+          }
+        },
+        "adv31-modal-p2": {
+          "source": "表2-9的相对差异按归档频率原值计算。何文[9]表3-4各列对应不同模型的一阶塔体频率，而非同一模型的前四阶；其式（3.24）给出两水平向共用的第一弯曲形状。下文利用原生位移向量辨识前四阶振型。文献频率保留原表写法，Abaqus参考值为0.1361 Hz。表2-9与表2-10统一显示至小数点后4位，原始输出0.15404、0.15457、0.52687、0.57229 Hz留存于计算数据中，误差仍由未舍入数值计算。显示位数不代表有限元结果具有相应实测精度。",
+          "Hz": {
+            "0.15404": "0.1540",
+            "0.15457": "0.1546",
+            "0.52687": "0.5269",
+            "0.57229": "0.5723"
+          }
+        },
+        "ml18-pairing-result": {
+          "source": "对已归档140单元Euler–Bernoulli梁的质量、刚度矩阵重新提取前四阶弯曲模态，频率为0.17121、0.93541、2.78361和5.97992 Hz。该梁采用塔顶集中质量、不含柔性叶片。仅在35个塔筒观测点计算时，详细模型第四阶与该梁第二弯曲模态的MAC仍可达到0.9235，但其RNA运动以叶片为主。由此采用频率、塔筒方向和RNA部件参与的联合辨识方法，不单凭塔筒观测点的高MAC或全局阶号确定模态对应关系。",
+          "Hz": {
+            "0.17121": "0.1712",
+            "0.93541": "0.9354",
+            "2.78361": "2.7836",
+            "5.97992": "5.9799"
+          }
+        },
+        "s2-rotor": {
+          "source": "依据DTU参考机组设计参数[10]，6～9.6 r/min的转速区间对应1P频带0.100～0.160 Hz及3P频带0.300～0.480 Hz。详细整塔第一阶频率0.15404 Hz位于1P频带内，等效交会转速为9.242 r/min。第三、第四阶频率高于该名义3P频带上限。该比较仅用于初步频率间隔筛查，实际共振响应取决于运行状态下的模态频率、激励幅值、振型及气动阻尼，不能据此判定发生共振。",
+          "Hz": {
+            "0.15404": "0.1540"
+          }
+        },
+        "s3-beam-evidence": {
+          "source": "为进一步区分质量、重力几何刚度与节间柔度的影响，采用已有的独立Euler–Bernoulli梁模型对照。该模型由140个梁单元组成，以文献[9]的塔段几何及配筋换算截面建立。在连续刚接假定下，不计重力与计入重力几何刚度的一阶频率分别为0.17121 Hz和0.16431 Hz，侧向刚度分别为990.5 kN/m和911.3 kN/m。计入重力后侧向刚度降低7.99%，频率降低4.03%。",
+          "Hz": {
+            "0.17121": "0.1712",
+            "0.16431": "0.1643"
+          }
+        },
+        "s3-beam-fit": {
+          "source": "以文献推覆曲线0～0.50 m区间辨识的侧向刚度634.28 kN/m为目标，采用相同节间转动刚度的模型与连续截面统一刚度折减模型，分别得到一阶频率0.135709 Hz及0.137102 Hz。两种方法均可解释整体侧向柔度，不能仅依据频率与推覆斜率唯一确定局部接触刚度。上述结果属于已有静力标定的梁模型交叉对照，不属于详细整塔模型的独立实测验证。",
+          "Hz": {
+            "0.135709": "0.1357",
+            "0.137102": "0.1371"
+          }
+        },
+        "b0310": {
+          "source": "本章建立158 m混合塔筒有限元模型，完成初始平衡、静力柔度及模态特性的比较。原型复现模型一阶水平频率为0.13718 Hz，较文献数值0.1361 Hz偏差0.79%；低预压详细模型首频为0.15404 Hz，偏差13.18%。详细模型第一、第二阶分别以X、Z向整体弯曲为主，与文献第一弯曲形状的MAC均约0.9997；第三、第四阶为叶片位移主导的整机耦合模态。频率、振型方向及部件参与应结合使用，以区分模型质量表示、结构刚度及RNA柔性自由度的影响。",
+          "Hz": {
+            "0.13718": "0.1372",
+            "0.15404": "0.1540"
+          }
+        },
+        "b0451": {
+          "source": [
+            [
+              "信息",
+              "Abaqus结构基准",
+              "OpenFAST/ElastoDyn表示",
+              "本文结果/说明"
+            ],
+            [
+              "沿高质量",
+              "按塔段/材料分区形成塔架本体质量账本",
+              "TMassDen",
+              "先期结构降阶实算：塔架本体1,923,663.611 kg；Abaqus反算目标1,923,664 kg，差-0.389 kg"
+            ],
+            [
+              "弯曲刚度",
+              "截面物理刚度基线并由详细模态反证",
+              "TwFAStif / TwSSStif",
+              "先期结构降阶实算形成TwFAStif/TwSSStif候选；后续同状态动力复核确认RNA专用假定模态基函数与原候选的TMassDen、TwFAStif、TwSSStif逐站一致，未通过调整EI追求目标频率。"
+            ],
+            [
+              "低阶振型",
+              "ODB截面化识别FA1、SS1、FA2、SS2",
+              "TwFAM* / TwSSM* 系数",
+              "先期结构降阶实算ODB：SS1/FA1/SS2/FA2=0.13513/0.13568/0.70700/0.74218 Hz"
+            ],
+            [
+              "RNA",
+              "当前Abaqus空间等效RNA（分布式B31质量骨架）",
+              "Hub/Nacelle/YawBr等独立质量惯量项",
+              "Abaqus RNA=676723.996 kg；OpenFAST由6×6空间质量矩阵恢复RNA=676753.238 kg，质量差约0.004321%。统一到SSEG_04真实tower-top、右手坐标并完成惯量换点后，公共参考点CG差0.535907 m、J_G差约3.488%、J_T差约2.973%、完整M6差约2.993%，均显式保留为模型表示差异。"
+            ]
+          ],
+          "Hz": {
+            "0.13513": "0.1351",
+            "0.13568": "0.1357",
+            "0.70700": "0.7070",
+            "0.74218": "0.7422"
+          }
+        },
+        "eq-r10-015": {
+          "source": "对七条调幅记录的5%阻尼RotD50谱取算术平均。相对偏差为平均谱与目标谱之差除以目标谱。分别以历史模型的一阶周期7.3937 s及设计配置一阶频率0.16059 Hz对应的周期6.2270 s评价同一波组。表3-17中，非采样周期的谱值按相邻周期点线性插值；频带最大值在0.2倍相应一阶周期至10 s的原始离散点上统计。",
+          "Hz": {
+            "0.16059": "0.1606"
+          }
+        },
+        "ir17-modal-result": {
+          "source": "原结构、120 mm和140 mm方案平衡后前四阶频率分别为0.14917、0.14969、0.52572、0.57454；0.14916、0.14967、0.52572、0.57451；0.14914、0.14965、0.52572、0.57448 Hz。相对原结构，两种加厚方案的前四阶排序频率最大相对变化分别为0.013%和0.027%，表明本组模型中局部加厚对低阶频率的影响较小。",
+          "Hz": {
+            "0.14917": "0.1492",
+            "0.14969": "0.1497",
+            "0.52572": "0.5257",
+            "0.57454": "0.5745",
+            "0.14916": "0.1492",
+            "0.14967": "0.1497",
+            "0.57451": "0.5745",
+            "0.14914": "0.1491",
+            "0.14965": "0.1497",
+            "0.57448": "0.5745"
+          }
+        }
+      }
     }
   },
   "publication_state": {
@@ -11720,6 +12690,6 @@
       "nonlinear assessment and representative combined-action comparison of selected improved configuration",
       "formal current Word/PDF edition"
     ],
-    "label_zh": "当前在线稿：已纳入内环改进地震与附加静力对照；历史Word/PDF为旧版。"
+    "label_zh": "研究稿 V31-R52-04。代表场地与材料筛查仅供研究，历史下载版不对应本稿。"
   }
 }
