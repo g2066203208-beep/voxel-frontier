@@ -20,7 +20,7 @@ def mises(s):
 def read(k):
  d=P(k);p=d/'run.odb';o=openOdb(path=str(p.resolve()),readOnly=True);ins=o.rootAssembly.instances
  F=ins['FLANGE_SOLID-1'];B=ins['PT_36X15P2-1'];base=ins['CSEG_01-1'].nodeSets['FACE_BOTTOM'];xyz=flange_coord(F);r=np.hypot(xyz[:,0],xyz[:,2]);rows=[];hot=[];prev=np.zeros(len(xyz))
- for step in [o.steps['PT_BALANCE'],o.steps['Gravity']]:
+ for step in [o.steps['PT_BALANCE']] if k=='Bridge' else [o.steps['PT_BALANCE'],o.steps['Gravity']]:
   for f in list(step.frames)[1:]:
    s,e,i=field(f,F);s*=1e-6;v=mises(s)
    assert np.array_equal(e,np.repeat(np.arange(1,6913),8)) and np.array_equal(i,np.tile(np.arange(1,9),6912))
@@ -50,4 +50,5 @@ def read(k):
  json.dump(dict(inp=sha(d/'run.inp'),odb=sha(p),sta=sha(d/'run.sta'),msg=sha(d/'run.msg'),sta_complete='COMPLETED SUCCESSFULLY' in (d/'run.sta').read_text()),open('results/'+k+'_native.json','w'),indent=2)
 if __name__=='__main__':
  for k in sys.argv[1:]:read(k)
+
 

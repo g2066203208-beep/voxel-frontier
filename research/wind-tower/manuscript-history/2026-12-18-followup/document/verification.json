@@ -1,0 +1,78 @@
+{
+  "version": "V31-R52-04",
+  "issue_comment": 7839370864,
+  "base": "37da31b00fa698e72c503ebfe279649fd5b1db9b",
+  "input_sha256": "57ace72e454727e6c05ac0ddfd6aca0429cdc8ace23b14102db2b0fdb5af7a7a",
+  "blocks": 997,
+  "by_chapter": {
+    "扉页、目录与前置内容": 113,
+    "第一章 绪论": 50,
+    "第二章 混合塔筒有限元模型建立与验证": 124,
+    "第三章 风与地震荷载模型": 356,
+    "第四章 风与地震荷载作用下混合塔筒动力响应": 126,
+    "第五章 钢—混凝土过渡连接区受力性能及结构改进": 141,
+    "第六章 结论与展望": 87
+  },
+  "freq_checked": [
+    "b0228",
+    "b0233",
+    "b0235",
+    "b0286",
+    "b0243",
+    "v32b-native-modal",
+    "b0795",
+    "adv31-modal-p2",
+    "ml18-pairing-result",
+    "s2-rotor",
+    "s3-beam-evidence",
+    "s3-beam-fit",
+    "b0310",
+    "b0451",
+    "eq-r10-015",
+    "ir17-modal-result"
+  ],
+  "files": {
+    "manuscript-advisor-v31.json": {
+      "sha256": "f8dab99abbdbe2ba6b97a4ce32c11ea54da4bbaca03e91eb08ae4cba883e1c40",
+      "size": 536813,
+      "missing_display_values": []
+    },
+    "Thesis.docx": {
+      "sha256": "f2aed96d7dd77b6fa909afca5eb93912f186d33aa63d1ade98c3a3c838273519",
+      "size": 30211193,
+      "oMath": 66,
+      "drawing": 77,
+      "tbl": 73,
+      "bookmarkStart": 104,
+      "missing_display_values": []
+    },
+    "Thesis.pdf": {
+      "sha256": "1490e5430635bb243bbe0e4bb60d86e2c5e9db343c0e7852fea83d56ca7d58e7",
+      "size": 16112789,
+      "pages": 114,
+      "missing_display_values": []
+    },
+    "Advisor.docx": {
+      "sha256": "dbfc2596a38ef9389c34e4dbb7ce5ec6bd055b74f8fa993437663bc9364742ce",
+      "size": 883438,
+      "oMath": 0,
+      "drawing": 6,
+      "tbl": 8,
+      "bookmarkStart": 0,
+      "missing_display_values": []
+    },
+    "Advisor.pdf": {
+      "sha256": "fb616558de5f8270b1fcdab654c4f536bcbf2a88fd99eb55ed7d68e16de71305",
+      "size": 1291226,
+      "pages": 8,
+      "missing_display_values": []
+    },
+    "Advisor.pptx": {
+      "sha256": "53b8faac7b4ea3b9ce7fdf1f195eb68d77120da13753aafdcce44f4bbce87f2e",
+      "size": 1150766,
+      "slides": 11,
+      "speaker_notes": 11,
+      "missing_display_values": []
+    }
+  }
+}

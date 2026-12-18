@@ -14,7 +14,7 @@ def face(f,a,name):
  return dict(mean_mm=u[:,1].mean(),warp_mm=np.ptp(u[:,1]),R_MN=rf[:,1].sum()/1.e6,lo_kN=rf[:,1].min()/1000,hi_kN=rf[:,1].max()/1000)
 def writecsv(p,rr):
  with open(p,'w',newline='') as f:
-  w=csv.DictWriter(f,fieldnames=list(rr[0]));w.writeheader();w.writerows(rr)
+  w=csv.DictWriter(f,fieldnames=list(dict.fromkeys(key for a in rr for key in a)));w.writeheader();w.writerows(rr)
 if __name__=='__main__':
  P('results').mkdir(exist_ok=True)
  for k in sys.argv[1:]:
@@ -41,5 +41,6 @@ if __name__=='__main__':
   writecsv('results/'+k+'.csv',r)
   a=(d/'run.msg').read_text(errors='replace')
   json.dump(dict(inp=sha(d/'run.inp'),odb=sha(p),warnings=int(re.search(r'(\d+)  ANALYSIS WARNINGS ARE NEGATIVE',a)[1]),cutbacks=int(re.search(r'(\d+)  CUTBACKS IN',a)[1]),first_positive=next((x['t'] for x in r if x['DAMAGET']>1e-8 and x['step']=='PT'),None)),open('results/'+k+'.json','w'),indent=2);o.close()
+
 
 
