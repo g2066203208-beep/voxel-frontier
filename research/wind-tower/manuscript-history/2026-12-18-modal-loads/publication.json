@@ -1,0 +1,52 @@
+{
+  "manuscript_sha256": "6562af6effd81b17605b32b8342ba17a6620f6e1e9da633161f0fdacb9905ecb",
+  "added_block_ids": [
+    "ml18-definition",
+    "ml18-equation",
+    "ml18-metric-scope",
+    "ml18-table-cap",
+    "ml18-table",
+    "ml18-first-pair",
+    "ml18-fig9",
+    "ml18-blade-modes",
+    "ml18-fig10",
+    "ml18-pairing-result",
+    "ml18-combination-head",
+    "ml18-combination-method",
+    "ml18-load-cap",
+    "ml18-load-table",
+    "ml18-strong-seismic",
+    "ml18-load-statistics",
+    "ml18-improvement-window",
+    "toc-ml18-combination-head",
+    "ml18-ref70",
+    "ml18-ref71"
+  ],
+  "changed_text_ids": [
+    "adv31-modal-p2",
+    "b0310",
+    "a18-iec-base",
+    "v33-ch4-intro-body",
+    "s2-modal-spectrum",
+    "b0795"
+  ],
+  "source_commit": "57a6493e0b725dc48fffce71a6314852edb92057",
+  "figures": [
+    {
+      "path": "public/thesis-studio/thesis-figures/modal-loads-20261218/RNA_partition_first4.svg",
+      "sha256": "dcecbe6f4dd8cd569bad1ed4256f365dabae28c55d24152b273e459c9e925587"
+    },
+    {
+      "path": "public/thesis-studio/thesis-figures/modal-loads-20261218/RNA_partition_first4.png",
+      "sha256": "07dedb1b122b2b1b1d9756f420128ed809535cebbf6af4b93ae93689401f86a4"
+    },
+    {
+      "path": "public/thesis-studio/thesis-figures/modal-loads-20261218/tower_first_pair.svg",
+      "sha256": "1fe5881db8955e1b82e9f47c41483ca86f63a2784cf337763d3436ae30580870"
+    },
+    {
+      "path": "public/thesis-studio/thesis-figures/modal-loads-20261218/tower_first_pair.png",
+      "sha256": "336d42365c5203a89a1cb123435ebf7109d8c4a31e1e80df4ccfc0e6c4957a9b"
+    }
+  ]
+}

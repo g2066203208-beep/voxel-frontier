@@ -534,6 +534,14 @@
           "has_math": false
         },
         {
+          "id": "toc-ml18-combination-head",
+          "kind": "text",
+          "style": "Normal",
+          "text": "　　3.6.3 代表工况矩阵与响应比较口径",
+          "has_math": false,
+          "has_media": false
+        },
+        {
           "id": "toc-b0642",
           "kind": "text",
           "style": "Normal",
@@ -2673,10 +2681,158 @@
         {
           "id": "adv31-modal-p2",
           "kind": "text",
-          "text": "表中相对差异按原始频率计算。“—”表示文献未列相应阶次。由于详细模型包含RNA梁骨架及惯性自由度，第三、第四阶的频率顺序不一定对应塔筒高阶弯曲振型。多阶频率对照应结合振型匹配，而非仅按频率顺序配对。",
+          "text": "表2-9相对差异按原始频率计算。何文[9]表3-4的各列对应不同模型的一阶塔体频率，而非同一模型的前四阶；其式（3.24）给出两水平向共用的第一弯曲形状。下文基于原生位移向量进一步辨识本模型前四阶的振型组成。",
           "style": "Normal",
           "has_media": false,
           "has_math": false
+        },
+        {
+          "id": "ml18-definition",
+          "kind": "text",
+          "style": "Normal",
+          "text": "为识别完整机组模型前四阶振型，读取同一模态作业中35个塔段顶环的平均水平位移，以及153个叶片质量节点、轮毂和机舱质量节点的三分量位移。先按塔筒水平位移方向比较振型，再用RNA内部平移惯性分布区分塔筒整体弯曲与叶片位移占优的模态。设B为叶片质量节点集合、R为全部RNA质量节点集合，则",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "ml18-equation",
+          "kind": "text",
+          "style": "Normal",
+          "text": "（2-7）",
+          "has_math": true,
+          "has_media": false,
+          "equation_latex": "\\eta_{B,j}=\\frac{\\sum_{i\\in B}m_i\\lVert\\boldsymbol\\phi_{i,j}\\rVert^2}{\\sum_{i\\in R}m_i\\lVert\\boldsymbol\\phi_{i,j}\\rVert^2},\\qquad A_{B/T,j}=\\frac{\\sqrt{\\sum_{i\\in B}m_i\\lVert\\boldsymbol\\phi_{i,j}\\rVert^2/\\sum_{i\\in B}m_i}}{\\lVert\\overline{\\boldsymbol\\phi}_{T,j}\\rVert}",
+          "equation_label": "2-7"
+        },
+        {
+          "id": "ml18-metric-scope",
+          "kind": "text",
+          "style": "Normal",
+          "text": "式中，φ为原生模态位移，顶环向量取158 m处48个节点的平均值。η为RNA内平动质量二次型的叶片占比，A为叶片质量加权均方根振幅与顶环振幅之比，两者均不受单阶模态整体缩放影响。该占比只用于RNA平动分布辨识，与包含全结构质量矩阵及激励方向的有效模态质量[71]分别报告。",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "ml18-table-cap",
+          "kind": "caption",
+          "style": "Normal",
+          "text": "表2-10　原生前四阶振型的方向与RNA平动分布",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "ml18-table",
+          "kind": "table",
+          "style": "Normal",
+          "text": "",
+          "has_math": false,
+          "has_media": false,
+          "rows": [
+            [
+              "全局阶次",
+              "频率/Hz",
+              "塔筒水平主方向",
+              "叶片占RNA平动二次型/%",
+              "叶片RMS/顶环振幅",
+              "振型特征"
+            ],
+            [
+              "1",
+              "0.15404",
+              "X",
+              "21.72",
+              "1.14",
+              "整体水平弯曲"
+            ],
+            [
+              "2",
+              "0.15457",
+              "Z",
+              "20.94",
+              "1.12",
+              "整体水平弯曲"
+            ],
+            [
+              "3",
+              "0.52687",
+              "X",
+              "98.71",
+              "71.59",
+              "叶片位移主导的耦合振型"
+            ],
+            [
+              "4",
+              "0.57229",
+              "Z",
+              "99.74",
+              "47.09",
+              "叶片位移主导的耦合振型"
+            ]
+          ]
+        },
+        {
+          "id": "ml18-first-pair",
+          "kind": "text",
+          "style": "Normal",
+          "text": "第一、第二阶塔筒水平位移平方和分别有99.82%沿X向、99.81%沿Z向，构成一对近频水平弯曲振型。何文[9]式（3.24）对两个水平向使用同一塔筒形状函数。采用相同35个高度位置比较，两阶主方向振型与该函数的MAC分别为0.999690和0.999676，最大归一化点差分别为0.00969和0.00951。",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "ml18-fig9",
+          "kind": "figure",
+          "style": "Normal",
+          "text": "图2-9　原生第一对水平弯曲振型与文献形状函数对比",
+          "has_math": false,
+          "has_media": false,
+          "figure_asset": "./thesis-figures/modal-loads-20261218/tower_first_pair.png",
+          "online_only": true,
+          "evidence_scope": {
+            "source_commit": "57a6493e0b725dc48fffce71a6314852edb92057",
+            "source_files": [
+              "research/wind-tower/he-response-reproduction/r57-native/modal_sections.csv",
+              "research/wind-tower/he-response-reproduction/r57-native/modal_inputs.csv",
+              "research/wind-tower/he-response-reproduction/r57-native/mode-shape.csv",
+              "research/wind-tower/he-response-reproduction/mass-and-stiffness/native_translation.npz"
+            ],
+            "kind": "plot of original ODB-exported vectors, not an Abaqus contour"
+          }
+        },
+        {
+          "id": "ml18-blade-modes",
+          "kind": "text",
+          "style": "Normal",
+          "text": "第三、第四阶的叶片质量加权振幅分别达到顶环的71.59倍和47.09倍，叶片占RNA平动二次型的比例为98.71%和99.74%。两阶塔顶环运动较小而叶片响应突出，因此属于叶片位移主导的整机耦合模态，不对应无柔性叶片塔架的第二对水平弯曲模态。",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "ml18-fig10",
+          "kind": "figure",
+          "style": "Normal",
+          "text": "图2-10　前四阶振型中RNA各部件的平动惯性分布",
+          "has_math": false,
+          "has_media": false,
+          "figure_asset": "./thesis-figures/modal-loads-20261218/RNA_partition_first4.png",
+          "online_only": true,
+          "evidence_scope": {
+            "source_commit": "57a6493e0b725dc48fffce71a6314852edb92057",
+            "source_files": [
+              "research/wind-tower/he-response-reproduction/r57-native/modal_sections.csv",
+              "research/wind-tower/he-response-reproduction/r57-native/modal_inputs.csv",
+              "research/wind-tower/he-response-reproduction/r57-native/mode-shape.csv",
+              "research/wind-tower/he-response-reproduction/mass-and-stiffness/native_translation.npz"
+            ],
+            "kind": "plot of original ODB-exported vectors, not an Abaqus contour"
+          }
+        },
+        {
+          "id": "ml18-pairing-result",
+          "kind": "text",
+          "style": "Normal",
+          "text": "对已归档140单元Euler–Bernoulli梁的质量、刚度矩阵重新提取前四阶弯曲模态，频率为0.17121、0.93541、2.78361和5.97992 Hz。该梁采用塔顶集中质量、不含柔性叶片。仅在35个塔筒观测点计算时，详细模型第四阶与该梁第二弯曲模态的MAC仍可达到0.9235，但其RNA运动以叶片为主。由此采用频率、塔筒方向和RNA部件参与的联合辨识方法，不单凭塔筒观测点的高MAC或全局阶号确定模态对应关系。",
+          "has_math": false,
+          "has_media": false
         },
         {
           "id": "s2-modal-rayleigh",
@@ -2797,7 +2953,7 @@
           "id": "b0310",
           "kind": "text",
           "style": "Normal",
-          "text": "本章建立了158 m混合塔筒有限元模型。低预压接触模型的竖向反力与自重平衡，30道干接缝在初始静力状态下保持压紧；BF1两组推覆结果在共同收敛区间内基本一致。原型复现模型一阶水平频率为0.13718 Hz，较文献模型0.1361 Hz偏差0.79%；详细整塔模型第一阶振型MAC为0.99969，但一阶频率较文献值高13.18%。上述校核支持初始平衡和整体振型的比较，详细整塔模型的整体刚度差异及离散收敛性仍需进一步核查。",
+          "text": "本章建立158 m混合塔筒有限元模型，完成初始平衡、静力柔度及模态特性的比较。原型复现模型一阶水平频率为0.13718 Hz，较文献数值0.1361 Hz偏差0.79%；低预压详细模型首频为0.15404 Hz，偏差13.18%。详细模型第一、第二阶分别以X、Z向整体弯曲为主，与文献第一弯曲形状的MAC均约0.9997；第三、第四阶为叶片位移主导的整机耦合模态。频率、振型方向及部件参与应结合使用，以区分模型质量表示、结构刚度及RNA柔性自由度的影响。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 320
@@ -6466,7 +6622,7 @@
         {
           "id": "a18-iec-base",
           "kind": "text",
-          "text": "IEC 61400-1:2019基础版第11.6节的地震条件评价采用475 a重现期地震动，并要求比较额定风速发电平均荷载、额定风速紧急停机荷载以及无风和切出风速下空转或停机荷载，再确定与地震作用组合的运行荷载。该条文规定的组合评价与本文随机风时程的确定性同时作用不完全相同；2025修订版对应条款尚未完整核实，本文不据此宣称已完成规范设计组合。",
+          "text": "IEC 61400-1:2019基础版第11.6节[70]提出地震与运行荷载的组合评价，包括额定风速发电平均荷载、额定风速紧急停机荷载，以及无风和切出风速下空转或停机荷载。本文将该基础版框架与Ishihara等[32]的运行状态分析相对应，用于区分代表情景；本研究的确定性同时作用及扩展工况按表3-33单独定义。",
           "style": "Normal",
           "has_math": false,
           "has_media": false
@@ -6648,7 +6804,7 @@
           "id": "s2-modal-spectrum",
           "kind": "text",
           "style": "Normal",
-          "text": "基于七波组既有5%阻尼RotD50平均谱，对详细整塔前四阶周期按相邻谱周期点线性插值。表3-22列出基准平均谱及2倍、4倍强度下的谱加速度。由表可见，较短周期的第三、第四阶对应谱加速度明显高于第一、第二阶。由于各阶模态有效质量、输出位置和振型不同，该结果仅反映输入频带需求，不能直接等同于结构高阶模态贡献。",
+          "text": "基于七波组既有5%阻尼RotD50平均谱，对详细整塔前四阶周期按相邻谱点线性插值，见表3-22。第3、4阶频段谱加速度高于第1、2阶，但其位移主要集中于叶片。评价塔筒或局部材料响应时，应同时采用相应激励参与因子与测点模态系数，谱加速度大小本身不等于该阶对塔筒响应的贡献。",
           "has_math": false,
           "has_media": false
         },
@@ -7466,6 +7622,118 @@
           }
         },
         {
+          "id": "ml18-combination-head",
+          "kind": "h3",
+          "style": "Normal",
+          "text": "3.6.3 代表工况矩阵与响应比较口径",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "ml18-combination-method",
+          "kind": "text",
+          "style": "Normal",
+          "text": "参照Ishihara等[32]对正常运行、停机过程和停驻状态的分别研究，本文将荷载强度与机组状态作为两个独立工况维度。IEC 61400-1:2019基础版第11.6节[70]的地震组合框架用于说明运行状态选择；既有确定性时程研究则保留风速、地震记录、起震时刻和方向的具体取值。表3-33统一各组研究的比较对象，不将额定以上风速、脱网过程和停机极端风视为同一载荷状态。",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "ml18-load-cap",
+          "kind": "caption",
+          "style": "Normal",
+          "text": "表3-33　风、地震及结构改进的代表工况组织",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "ml18-load-table",
+          "kind": "table",
+          "style": "Normal",
+          "text": "",
+          "has_math": false,
+          "has_media": false,
+          "rows": [
+            [
+              "情景",
+              "风与运行状态",
+              "地震输入",
+              "比较目的"
+            ],
+            [
+              "W-RATED",
+              "11.4 m/s，NTM/1ETM；正常发电参考状态",
+              "无",
+              "基准风致响应"
+            ],
+            [
+              "E-BASE",
+              "无风荷载；相应平衡构形",
+              "七组基准双水平记录",
+              "纯地震基准响应"
+            ],
+            [
+              "WE-BASE",
+              "与W-RATED逐样本一致；与单风对照一致",
+              "与E-BASE逐分量一致",
+              "风与地震共同作用的增量"
+            ],
+            [
+              "W-HIGH",
+              "22 m/s NTM/1ETM；24 m/s均匀风；额定以上变桨运行",
+              "无",
+              "高风速与湍流影响"
+            ],
+            [
+              "E-STRONG",
+              "无风荷载或与指定单风配对；保持对应对照状态",
+              "较高目标谱；7/8度情景另由场地参数定义",
+              "强度敏感性与薄弱部位变化"
+            ],
+            [
+              "STOP",
+              "11.4、22 m/s均匀风；120 s定时脱网、2°/s顺桨",
+              "现有单独瞬态不含地震",
+              "运行状态变化的瞬态需求"
+            ],
+            [
+              "PARK",
+              "0或25 m/s与地震的状态比较；50 m/s单独极端风研究；空转/停机，明确桨距及制动",
+              "采用指定地震记录，而非叠加两个独立极值",
+              "停机状态与正常运行区分"
+            ],
+            [
+              "IR120-COMP",
+              "采用选定代表组合原风时程；原构造与120 mm构造各自平衡",
+              "同记录、同方向、同起震时刻",
+              "验证改进后的控制点迁移"
+            ]
+          ]
+        },
+        {
+          "id": "ml18-strong-seismic",
+          "kind": "text",
+          "style": "Normal",
+          "text": "较强地震情景同时规定设计基本地震加速度、设防水准、场地类别、设计地震分组、阻尼比和目标谱有效周期范围。既有K2、K4表示原研究目标谱的倍率，其记录PGA由实际调幅结果确定；这两个倍率不直接替代7度、8度情景的完整地震参数。保持双水平分量的时标、相对幅值与相位关系，可在明确目标谱之后比较强度提高对整体和局部需求的影响。",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "ml18-load-statistics",
+          "kind": "text",
+          "style": "Normal",
+          "text": "正常运行统计分别采用平均载荷、波动和峰值；脱网顺桨统计还记录控制事件时刻。结构对照在相同评价窗内先计算同步分量合量再取峰值，风、震独立峰值不直接相加。额定以上变桨能够降低平均推力，但不能据此排除湍流和停机瞬态的控制作用；停机工况还需明确桨距、制动与转速状态。",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "ml18-improvement-window",
+          "kind": "text",
+          "style": "Normal",
+          "text": "原构造与改进构造采用相同外部输入，各自建立预应力和重力平衡态。组合分析从完整既有加载历程延续，或从包含位移、速度及材料状态的有效重启动状态继续；单独截取峰值附近荷载并令结构从静止起算，不作为同条件响应对照。法兰与相邻部件在共同时间和空间定义下比较，并同时保留各构造的全区域控制点。",
+          "has_math": false,
+          "has_media": false
+        },
+        {
           "id": "b0642",
           "kind": "h2",
           "style": "论文一级标题",
@@ -7512,7 +7780,7 @@
           "id": "v33-ch4-intro-body",
           "kind": "text",
           "style": "论文正文",
-          "text": "本章分析混合塔筒在风荷载、地震作用及风与地震荷载组合作用下的动力响应，并考察预应力、阻尼及地震动输入时刻对结构响应的影响。",
+          "text": "本章分析风荷载、地震作用及组合作用下的混合塔筒动力响应，并考察预应力、阻尼和起震时刻的影响。采用第3.6.3节统一的模型、输入和评价时窗口径；表4-1对应已有两项单风、七项单震及十四项组合响应，高风速气动力和停机瞬态在第三章按其整机模型单独讨论。",
           "has_media": false,
           "has_math": false
         },
@@ -10104,7 +10372,7 @@
           "id": "b0795",
           "kind": "text",
           "style": "Normal",
-          "text": "（1）原型复现模型一阶水平弯曲频率与文献数值模型相差0.79%。低预应力详细整塔模型的一阶振型MAC为0.99969，一阶频率却高13.18%。两项结果分别属于不同模型，不能相互替代。振型相关性接近并不证明频率一致；结合静力柔度差异，需进一步在统一质量、边界、预应力及截面刚度条件下解释差异，前四阶同类振型验证尚不完整。",
+          "text": "（1）原型复现模型一阶水平弯曲频率与文献数值相差0.79%。低预压详细模型前两阶为X、Z向整体弯曲，频率分别为0.15404 Hz和0.15457 Hz，两阶主方向振型与文献第一弯曲形状的MAC均约0.9997；首频较文献值高13.18%。第三、第四阶的叶片占RNA平动惯性二次型比例分别为98.71%和99.74%，属于叶片位移主导的耦合模态。完整机组与简化塔架的比较须按振型组成配对，不能仅按全局阶号对应。",
           "has_media": false,
           "has_math": false,
           "word_body_index": 940,
@@ -10764,6 +11032,28 @@
           ]
         },
         {
+          "id": "ml18-ref70",
+          "kind": "text",
+          "style": "Normal",
+          "text": "[70] International Electrotechnical Commission. Wind energy generation systems—Part 1: Design requirements: IEC 61400-1:2019[S]. Geneva: IEC, 2019.",
+          "has_math": false,
+          "has_media": false,
+          "source_urls": [
+            "https://webstore.iec.ch/en/publication/26423"
+          ]
+        },
+        {
+          "id": "ml18-ref71",
+          "kind": "text",
+          "style": "Normal",
+          "text": "[71] DASSAULT SYSTÈMES. Abaqus 2025 Documentation: Variables associated with the natural modes of a model[EB/OL]. 2025[2026-12-18].",
+          "has_math": false,
+          "has_media": false,
+          "source_urls": [
+            "https://docs.software.vt.edu/abaqusv2025/English/SIMACAETHERefMap/simathe-c-modalvars.htm"
+          ]
+        },
+        {
           "id": "v32-acknowledgments",
           "kind": "h1",
           "style": "论文章标题",
@@ -10776,7 +11066,7 @@
   ],
   "online_revision": {
     "version": "V31-EVIDENCE-REPAIR-20261217",
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "base_blob": "790ea9b92e417bf89d4a831c9577da58a3126eda",
     "scope": "导师方向修订：改封面、摘要、绪论、荷载组合作用方法、第四章术语、第五章局部受力初稿及结论；保留旧版完整母本及图件。新增数值为既有表4-9的复算；不宣称新增求解、破坏验证或正式Word/PDF。",
     "historical": "./editor-data/manuscript-v8-bem.json",
@@ -11207,6 +11497,43 @@
       ],
       "solver_invoked": false,
       "scope": "R4 same-condition earthquake and independent static comparisons"
+    },
+    "modal_loads_20261218": {
+      "parent_commit": "57a6493e0b725dc48fffce71a6314852edb92057",
+      "parent_manuscript_sha256": "82ea9aa2e937d917fb10feb889ec42c529cc655b71c565d6acfe91ba92aad69d",
+      "added_block_ids": [
+        "ml18-definition",
+        "ml18-equation",
+        "ml18-metric-scope",
+        "ml18-table-cap",
+        "ml18-table",
+        "ml18-first-pair",
+        "ml18-fig9",
+        "ml18-blade-modes",
+        "ml18-fig10",
+        "ml18-pairing-result",
+        "ml18-combination-head",
+        "ml18-combination-method",
+        "ml18-load-cap",
+        "ml18-load-table",
+        "ml18-strong-seismic",
+        "ml18-load-statistics",
+        "ml18-improvement-window",
+        "toc-ml18-combination-head",
+        "ml18-ref70",
+        "ml18-ref71"
+      ],
+      "changed_text_ids": [
+        "adv31-modal-p2",
+        "b0310",
+        "a18-iec-base",
+        "v33-ch4-intro-body",
+        "s2-modal-spectrum",
+        "b0795"
+      ],
+      "receipt": "research/wind-tower/manuscript-history/2026-12-18-modal-loads/receipt.json",
+      "solver_invoked": false,
+      "scope": "Native first-four mode identification and direction/observation-aware comparisons; research case matrix; existing results reused"
     }
   },
   "publication_state": {

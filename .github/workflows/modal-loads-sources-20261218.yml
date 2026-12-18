@@ -1,0 +1,49 @@
+name: Recover existing modal and load research sources
+on:
+  push:
+    branches: [research/modal-loads-integration-20261218]
+    paths: ['.github/workflows/modal-loads-sources-20261218.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  sources:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 57a6493e0b725dc48fffce71a6314852edb92057
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /research/wind-tower/he-response-reproduction/
+            /research/wind-tower/governance/V31_MODAL_EVIDENCE_20261215.md
+            /research/wind-tower/governance/ADVISOR_18_REQUIREMENTS_20261215.md
+            /research/wind-tower/manuscript-history/2026-12-16-shutdown-transient/
+            /research/wind-tower/experiments/ADVISOR_RECOVERY_20261216/evidence/
+            /public/thesis-studio/editor-data/manuscript-advisor-v31.json
+            /public/thesis-studio/he-thesis-comparison/page_index.json
+            /public/thesis-studio/documents/He_Zeyu_2024_hybrid_tower_thesis.pdf
+            /scripts/check-issue52-evidence-repair.cjs
+            /scripts/check-current-reader-browser.cjs
+            /public/thesis-studio/primary-data/wind-36-envelopes.csv
+            /public/thesis-studio/seismic-archive/v7/manifest.json
+      - name: Preserve exact selected source bytes and hashes
+        run: |
+          python - <<'PY'
+          import pathlib,hashlib,json
+          paths=[p for top in ('research','public','scripts') for p in pathlib.Path(top).rglob('*') if p.is_file()]
+          record={'source_commit':'57a6493e0b725dc48fffce71a6314852edb92057','solver_invoked':False,'files':{str(p):{'bytes':p.stat().st_size,'sha256':hashlib.sha256(p.read_bytes()).hexdigest()} for p in paths}}
+          pathlib.Path('source-receipt.json').write_text(json.dumps(record,ensure_ascii=False,indent=2))
+          print('EXISTING_SOURCE_FILES',len(paths),sum(p.stat().st_size for p in paths))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: existing-modal-loads-sources
+          path: |
+            research/
+            public/
+            scripts/
+            source-receipt.json
+          retention-days: 90
+          if-no-files-found: error

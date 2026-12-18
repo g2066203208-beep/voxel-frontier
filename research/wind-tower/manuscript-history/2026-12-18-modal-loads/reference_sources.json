@@ -1,0 +1,58 @@
+[
+  {
+    "id": "He2024",
+    "kind": "user-provided thesis",
+    "path": "public/thesis-studio/documents/He_Zeyu_2024_hybrid_tower_thesis.pdf",
+    "pages_pdf": [
+      33,
+      35,
+      36,
+      47
+    ],
+    "pages_printed": [
+      22,
+      24,
+      25,
+      36
+    ],
+    "uses": "Equation 3.24, same first shape in two directions; Table 3-4 lists different models, not four eigenmodes."
+  },
+  {
+    "id": "Ishihara2024",
+    "doi": "10.1016/j.istruc.2024.105886",
+    "url": "https://windeng.t.u-tokyo.ac.jp/ishihara/paper/2024-1.pdf",
+    "pages": [
+      1,
+      3,
+      4,
+      9
+    ],
+    "uses": "Compare modal direction, shape and frequency; distinguish normal operation, stop and parked states; parameters not copied to 10 MW tower."
+  },
+  {
+    "id": "Abaqus2025",
+    "url": "https://docs.software.vt.edu/abaqusv2025/English/SIMACAETHERefMap/simathe-c-modalvars.htm",
+    "uses": "Generalized mass and directional effective mass definitions; RNA partition used here is not full-model effective mass."
+  },
+  {
+    "id": "IEC2019",
+    "url": "https://webstore.iec.ch/en/publication/26423",
+    "clause": "11.6",
+    "uses": "Explicit 2019 baseline interpretation alongside published research."
+  },
+  {
+    "id": "IEC_current",
+    "url": "https://webstore.iec.ch/en/publication/111042",
+    "edition": "4.1; consolidated 2019+AMD1:2025, corrected version 2026-11",
+    "uses": "Edition identity checked; do not present an FDIS table as final published clause text."
+  },
+  {
+    "id": "IEC_FDIS",
+    "url": "https://www.aresca.us/wp-content/uploads/2025/08/88_1109e_FDIS.pdf",
+    "pages": [
+      13,
+      14
+    ],
+    "uses": "Research note only: draft lists 1.8/6.7 earthquake plus grid loss. Not used to relabel completed research as certified DLCs."
+  }
+]
