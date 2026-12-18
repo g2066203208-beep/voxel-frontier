@@ -4,6 +4,7 @@ on:
     branches: [research/advisor-page-review-20261218]
     paths:
       - '.github/workflows/advisor-page-review-20261218.yml'
+      - 'research/wind-tower/manuscript-history/2026-12-18-followup/independent-review/read_actual_pages.py'
 permissions:
   contents: write
 jobs:
