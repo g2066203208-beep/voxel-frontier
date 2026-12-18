@@ -1,6 +1,6 @@
 """Independent review of actual V31-R52-04 PDF and Word. No source modification."""
 from pathlib import Path
-import fitz, hashlib, json, re, csv, zipfile, collections
+import pymupdf as fitz, hashlib, json, re, csv, zipfile, collections
 from PIL import Image, ImageOps, ImageDraw
 from lxml import etree
 ROOT=Path("research/wind-tower/manuscript-history/2026-12-18-followup")
@@ -14,12 +14,12 @@ for path in (pdf,docx):
 d=fitz.open(pdf); assert len(d)==114
 meta=[]; texts=[]; thumbs=[]
 for i,page in enumerate(d,1):
-    text=page.get_text(sort=True)
+    text=page.get_text(sort=True).encode("utf-16","surrogatepass").decode("utf-16","replace")
     texts.append(text)
     blocks=page.get_text("dict")["blocks"]
     spans=[s for b in blocks if b["type"]==0 for l in b["lines"] for s in l["spans"] if s["text"].strip()]
     rect=page.rect
-    overflow=[s["text"][:100] for s in spans if not rect.contains(fitz.Rect(s["bbox"]))]
+    overflow=[s["text"][:100].encode("utf-16","surrogatepass").decode("utf-16","replace") for s in spans if not rect.contains(fitz.Rect(s["bbox"]))]
     images=page.get_image_info()
     captions=re.findall(r"(?m)^\s*([图表]\s*\d+[-－—]\d+[^\n]*)",text)
     headings=re.findall(r"(?m)^\s*((?:第[一二三四五六]章[^\n]*|[1-6]\.\d+(?:\.\d+)?\s+[^\n]*))",text)
