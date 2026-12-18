@@ -50,7 +50,7 @@ for(let i=0;i<manuscript.chapters.length;i++){
  const c=manuscript.chapters[i],old=before.chapters[i];const oldById=new Map(old.blocks.map(b=>[b.id,b]));assert.equal(c.blocks.length,old.blocks.length+c.blocks.filter(b=>approvedAdded.has(b.id)).length);
  for(let n=0;n<c.blocks.length;n++){
   const b=c.blocks[n],o=oldById.get(b.id);assert.ok(o||approvedAdded.has(b.id),"only source-indexed additions");assert.ok(b.id&&!ids.has(b.id),"unique block IDs");ids.add(b.id);blocks++;
-  if(o){for(const key of ["rows","equation_latex","equation_label","figure_asset"])assert.deepEqual(b[key],o[key],b.id+" "+key+" unchanged");}
+  if(o){for(const key of ["rows","equation_latex","equation_label","figure_asset"]){let expected=o[key];if(key==="rows"&&b.id==="b0228"&&manuscript.online_revision.december_advisor_review_20261218){expected=JSON.parse(JSON.stringify(expected));assert.equal(expected[4][2],"一阶整体刚度吻合较好");expected[4][2]="原型复现模型一阶频率相近";}assert.deepEqual(b[key],expected,b.id+" "+key+" unchanged except documented wording");}}
   else if(b.figure_asset){if(modalLoads?.added_block_ids.includes(b.id)){assert.equal(b.evidence_scope.source_commit,modalLoads.parent_commit);}else if(inner?.added_block_ids.includes(b.id)){assert.equal(b.evidence_scope.source_commit,inner.source_commit);}else if(returned?.added_block_ids.includes(b.id)){assert.equal(b.evidence_scope.source_archive_sha256,returned.source_archive_sha256);}else{assert.equal(b.evidence_scope.source_sha256,extension.source_pdf_sha256);assert.ok(extension.source_pages.includes(b.evidence_scope.source_page));}}
   if(b.figure_asset){
    figures++;

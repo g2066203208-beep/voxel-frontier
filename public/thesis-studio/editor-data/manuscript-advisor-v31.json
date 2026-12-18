@@ -2395,7 +2395,7 @@
             [
               "整体模态",
               "一阶0.13718 Hz，文献[9]0.1361 Hz；30阶质量参与率约94.83%",
-              "一阶整体刚度吻合较好"
+              "原型复现模型一阶频率相近"
             ],
             [
               "跨模型与应力场",
@@ -2681,10 +2681,36 @@
         {
           "id": "adv31-modal-p2",
           "kind": "text",
-          "text": "表2-9相对差异按原始频率计算。何文[9]表3-4的各列对应不同模型的一阶塔体频率，而非同一模型的前四阶；其式（3.24）给出两水平向共用的第一弯曲形状。下文基于原生位移向量进一步辨识本模型前四阶的振型组成。",
+          "text": "表2-9相对差异按原始频率计算。何文[9]表3-4的各列对应不同模型的一阶塔体频率，而非同一模型的前四阶；其式（3.24）给出两水平向共用的第一弯曲形状。下文基于原生位移向量进一步辨识本模型前四阶的振型组成。 文献频率保留原表的小数写法，Abaqus参考值为0.1361 Hz。表2-9将本模型频率显示至小数点后4位，表2-10保留归档输出的5位小数；相对差异由归档数值计算，不先对频率舍入。两表的显示位数不同不代表计算精度不同。",
           "style": "Normal",
           "has_media": false,
           "has_math": false
+        },
+        {
+          "id": "s2-modal-rayleigh",
+          "kind": "text",
+          "style": "Normal",
+          "text": "为区分频率差异与振型相似性的含义，对无阻尼线性化体系，设φ为模态向量，Kₜ为初始平衡构形的切线刚度矩阵，M为质量矩阵，则频率满足Rayleigh商[29]：",
+          "has_math": false,
+          "has_media": false
+        },
+        {
+          "id": "s2-rayleigh",
+          "kind": "text",
+          "style": "Normal",
+          "text": "（2-6）",
+          "has_math": true,
+          "has_media": false,
+          "equation_label": "2-6",
+          "equation_latex": "(2\\pi f)^2=\\frac{\\boldsymbol\\phi^{\\mathrm T}\\mathbf K_t\\boldsymbol\\phi}{\\boldsymbol\\phi^{\\mathrm T}\\mathbf M\\boldsymbol\\phi}"
+        },
+        {
+          "id": "s2-modal-diagnostic",
+          "kind": "text",
+          "style": "Normal",
+          "text": "详细整塔模型与文献一阶频率的平方比为1.2810，原型复现模型与文献对应比值为1.0159。前者的模态刚度与模态质量之比高28.10%，而后者仅高1.59%。该诊断不能单独识别刚度误差；仅在对应模态质量一致时，频率平方比才等于模态刚度比。",
+          "has_math": false,
+          "has_media": false
         },
         {
           "id": "ml18-definition",
@@ -2782,7 +2808,7 @@
           "id": "ml18-fig9",
           "kind": "figure",
           "style": "Normal",
-          "text": "图2-9　原生第一对水平弯曲振型与文献形状函数对比",
+          "text": "图2-8　原生第一对水平弯曲振型与文献形状函数对比",
           "has_math": false,
           "has_media": false,
           "figure_asset": "./thesis-figures/modal-loads-20261218/tower_first_pair.png",
@@ -2810,7 +2836,7 @@
           "id": "ml18-fig10",
           "kind": "figure",
           "style": "Normal",
-          "text": "图2-10　前四阶振型中RNA各部件的平动惯性分布",
+          "text": "图2-9　前四阶振型中RNA各部件的平动惯性分布",
           "has_math": false,
           "has_media": false,
           "figure_asset": "./thesis-figures/modal-loads-20261218/RNA_partition_first4.png",
@@ -2831,32 +2857,6 @@
           "kind": "text",
           "style": "Normal",
           "text": "对已归档140单元Euler–Bernoulli梁的质量、刚度矩阵重新提取前四阶弯曲模态，频率为0.17121、0.93541、2.78361和5.97992 Hz。该梁采用塔顶集中质量、不含柔性叶片。仅在35个塔筒观测点计算时，详细模型第四阶与该梁第二弯曲模态的MAC仍可达到0.9235，但其RNA运动以叶片为主。由此采用频率、塔筒方向和RNA部件参与的联合辨识方法，不单凭塔筒观测点的高MAC或全局阶号确定模态对应关系。",
-          "has_math": false,
-          "has_media": false
-        },
-        {
-          "id": "s2-modal-rayleigh",
-          "kind": "text",
-          "style": "Normal",
-          "text": "为区分频率差异与振型相似性的含义，对无阻尼线性化体系，设φ为模态向量，Kₜ为初始平衡构形的切线刚度矩阵，M为质量矩阵，则频率满足Rayleigh商[29]：",
-          "has_math": false,
-          "has_media": false
-        },
-        {
-          "id": "s2-rayleigh",
-          "kind": "text",
-          "style": "Normal",
-          "text": "（2-6）",
-          "has_math": true,
-          "has_media": false,
-          "equation_label": "2-6",
-          "equation_latex": "(2\\pi f)^2=\\frac{\\boldsymbol\\phi^{\\mathrm T}\\mathbf K_t\\boldsymbol\\phi}{\\boldsymbol\\phi^{\\mathrm T}\\mathbf M\\boldsymbol\\phi}"
-        },
-        {
-          "id": "s2-modal-diagnostic",
-          "kind": "text",
-          "style": "Normal",
-          "text": "详细整塔模型与文献一阶频率的平方比为1.2810，原型复现模型与文献对应比值为1.0159。前者的模态刚度与模态质量之比高28.10%，而后者仅高1.59%。该诊断不能单独识别刚度误差；仅在对应模态质量一致时，频率平方比才等于模态刚度比。",
           "has_math": false,
           "has_media": false
         },
@@ -2911,7 +2911,7 @@
         {
           "id": "a18-modal-fig",
           "kind": "figure",
-          "text": "图2-8　独立连续梁模型累计有效质量随单向模态阶数的变化",
+          "text": "图2-10　独立连续梁模型累计有效质量随单向模态阶数的变化",
           "figure_asset": "./thesis-figures/V31-advisor18-modal-mass.svg",
           "figure_caption_match": "图2-8　独立连续梁模型累计有效质量随单向模态阶数的变化"
         },
@@ -7326,7 +7326,7 @@
           "id": "v33-seismic-input",
           "kind": "text",
           "style": "Normal",
-          "text": "选取2倍目标谱/上限3和4倍目标谱/上限5两组候选，分别生成七份纯地震及两份既有基准风震联合输入，共18份独立INP。仅替换双水平地震幅值，联合工况保留原有30 s起震平移与基准风荷载；原始波形方位、时标及幅值经数值核查。两组候选不得直接称为7度、8度正式设计波组；场址长周期设计谱与规范依据、结构响应仍需另行验证。",
+          "text": "选取2倍目标谱/上限3和4倍目标谱/上限5两组候选，分别生成七份纯地震及两份既有基准风震组合作用输入，共18份独立INP。仅替换双水平地震幅值，组合作用工况保留原有30 s起震平移与基准风荷载；原始波形方位、时标及幅值经数值核查。两组候选不得直接称为7度、8度正式设计波组；场址长周期设计谱与规范依据、结构响应仍需另行验证。",
           "has_media": false,
           "has_math": false,
           "evidence_scope": {
@@ -8488,7 +8488,7 @@
           "id": "v335-dyn-analysis",
           "kind": "text",
           "style": "Normal",
-          "text": "风与地震荷载组合工况的塔身节点峰值位移较单独风荷载增加0.065%，钢塔段与法兰动态应力Mises峰值分别增加2.93%及3.16%。单独风荷载与联合的钢塔段控制积分点均为SSEG_01-1单元69积分点2，法兰控制积分点均为FLANGE_SOLID-1单元6756积分点6。法兰联合控制帧出现在57 s，单独风荷载控制帧为343 s；在相同风历时57 s及地震相位27 s对齐后，法兰Mises极值分别为137.03、6.97和143.10 MPa，联合相对单独风荷载同帧增加4.43%。混凝土与筋束应力增量须在对应位置与平衡态应力张量组合后评价。该对照不构成设计预压整塔非线性动力验证。",
+          "text": "风与地震荷载组合工况的塔身节点峰值位移较单独风荷载增加0.065%，钢塔段与法兰动态应力Mises峰值分别增加2.93%及3.16%。单独风荷载与组合作用的钢塔段控制积分点均为SSEG_01-1单元69积分点2，法兰控制积分点均为FLANGE_SOLID-1单元6756积分点6。法兰组合作用控制帧出现在57 s，单独风荷载控制帧为343 s；在相同风历时57 s及地震相位27 s对齐后，法兰Mises极值分别为137.03、6.97和143.10 MPa，组合作用相对单独风荷载同帧增加4.43%。混凝土与筋束应力增量须在对应位置与平衡态应力张量组合后评价。该对照不构成设计预压整塔非线性动力验证。",
           "has_media": false,
           "has_math": false
         },
@@ -8633,7 +8633,7 @@
         {
           "id": "ed10-fig-5-1",
           "kind": "figure",
-          "text": "图4-7　阻尼及起震时刻对三项联合响应包络变化率的影响",
+          "text": "图4-7　阻尼及起震时刻对三项组合作用响应包络变化率的影响",
           "style": "Normal",
           "has_media": false,
           "has_math": false,
@@ -8658,7 +8658,7 @@
         },
         {
           "id": "v20-damp",
-          "text": "在极端湍流风与库克海峡地震动（PFAS台站记录）联合、30 s起震的对照中，将正式输入中七种材料所用的瑞利系数α=0.014523 s⁻¹、β=0.00342442 s投影为全体系比例阻尼的对照假设，各阶取ξᵢ=(α/ωᵢ+βωᵢ)/2。八股方案的塔顶绝对加速度由统一1%阻尼下的1.0448 m/s²变为0.9838 m/s²。两种阻尼假设均给出八股、九股、十股依次降低的次序。正式模型材料阻尼的分区赋值、集中质量和接触随动效应，使全体系比例阻尼近似与详细模型存在差异。",
+          "text": "在极端湍流风与库克海峡地震动（PFAS台站记录）组合作用、30 s起震的对照中，将正式输入中七种材料所用的瑞利系数α=0.014523 s⁻¹、β=0.00342442 s投影为全体系比例阻尼的对照假设，各阶取ξᵢ=(α/ωᵢ+βωᵢ)/2。八股方案的塔顶绝对加速度由统一1%阻尼下的1.0448 m/s²变为0.9838 m/s²。两种阻尼假设均给出八股、九股、十股依次降低的次序。正式模型材料阻尼的分区赋值、集中质量和接触随动效应，使全体系比例阻尼近似与详细模型存在差异。",
           "kind": "text"
         },
         {
@@ -10315,7 +10315,7 @@
           "id": "ir17-para-25",
           "kind": "text",
           "style": "Normal",
-          "text": "以减小原控制区弯曲需求、限制全法兰峰值与附加质量为目标，优先选取IR120作为后续构造复核方案。IR140对降低原控制区应力和重力平衡态塑性应变更有利，但相对IR120另增加约1.23 t，且未进一步减小纯震全法兰峰值。两种构造均应重点核查锚固圈的局部传力和钢壁下方的外缘响应。",
+          "text": "以降低原控制区应力、兼顾全法兰峰值与附加质量为目标，优先选取IR120作为后续构造复核方案。IR140对降低原控制区应力和重力平衡态塑性应变更有利，但相对IR120另增加约1.23 t，且未进一步减小纯震全法兰峰值。两种构造均应重点核查锚固圈的局部传力和钢壁下方的外缘响应。",
           "has_math": false,
           "has_media": false
         },
@@ -11534,6 +11534,14 @@
       "receipt": "research/wind-tower/manuscript-history/2026-12-18-modal-loads/receipt.json",
       "solver_invoked": false,
       "scope": "Native first-four mode identification and direction/observation-aware comparisons; research case matrix; existing results reused"
+    },
+    "december_advisor_review_20261218": {
+      "source_commit": "6a308144762e1c2d184f48c79b7911361fdbdf38",
+      "before_blob": "78a86b0c6b9d6a8c1d6537bc266dba268a9c22b4",
+      "scope": "31-item December advisor review; exported-frequency checks and bounded presentation corrections",
+      "changes_file": "research/wind-tower/manuscript-history/2026-12-18-advisor-full-review/changes.json",
+      "solver_invoked": false,
+      "native_result_values_modified": false
     }
   },
   "publication_state": {

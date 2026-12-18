@@ -1,0 +1,113 @@
+{
+  "source_commit": "6a308144762e1c2d184f48c79b7911361fdbdf38",
+  "before_blob": "78a86b0c6b9d6a8c1d6537bc266dba268a9c22b4",
+  "before_sha256": "6562af6effd81b17605b32b8342ba17a6620f6e1e9da633161f0fdacb9905ecb",
+  "after_sha256": "89788cfdda68e1a4fa56169b41e5bbad1b6e4b6eb873afdf9c4e59cdc720a0bf",
+  "after_blob": "4e972e81c755264741ee5b1bc1894c6d5482cbfe",
+  "native_modal_csv_sha256": "665358cb92e5cd79bc12c22368a604d07afaccd2e50ce251c17fa945819f2eab",
+  "native_first_four": [
+    {
+      "model": "详细整塔低预压",
+      "mode": 1,
+      "native_csv": "0.15404",
+      "table_2_9": "0.1540",
+      "table_2_10": "0.15404",
+      "result": "rounding consistent; no decimal-place shift"
+    },
+    {
+      "model": "详细整塔低预压",
+      "mode": 2,
+      "native_csv": "0.15457",
+      "table_2_9": "0.1546",
+      "table_2_10": "0.15457",
+      "result": "rounding consistent; no decimal-place shift"
+    },
+    {
+      "model": "详细整塔低预压",
+      "mode": 3,
+      "native_csv": "0.52687",
+      "table_2_9": "0.5269",
+      "table_2_10": "0.52687",
+      "result": "rounding consistent; no decimal-place shift"
+    },
+    {
+      "model": "详细整塔低预压",
+      "mode": 4,
+      "native_csv": "0.57229",
+      "table_2_9": "0.5723",
+      "table_2_10": "0.57229",
+      "result": "rounding consistent; no decimal-place shift"
+    }
+  ],
+  "He_table_3_4_original": [
+    [
+      "8-DOF",
+      "自由衰减",
+      "0.139"
+    ],
+    [
+      "8-DOF",
+      "运行",
+      "0.1395"
+    ],
+    [
+      "OpenFAST",
+      "自由衰减",
+      "0.1289"
+    ],
+    [
+      "OpenFAST",
+      "运行",
+      "0.131"
+    ],
+    [
+      "Abaqus",
+      "自由衰减",
+      "0.1361"
+    ],
+    [
+      "混合非线性模型",
+      "自由衰减",
+      "0.1349"
+    ],
+    [
+      "混合非线性模型",
+      "运行",
+      "0.1213"
+    ]
+  ],
+  "He_pdf36_printed25_sha256": "85fb7d2e35a039e38e4b442deadab6ce7ddbf8bf0e57885de0238d92113f511c",
+  "He_original_page_review": "Rendered and visually read in local review; workflow checks existing recorded values, not an OCR step",
+  "raw_24_page_advisor_transcript_recovered": false,
+  "decimal_scope": "Original He table; four native exported rows; two current tables; two relative errors. Not all historical graphics or full ODB precision.",
+  "current_text_has_appended_reference_zero": false,
+  "raw_frequency_difference_percent": "13.18148420279206465833945630",
+  "reproduction_difference_percent": "0.793534166054371785451873600",
+  "chapter2_figure_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "chapter2_equation_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "blocks": 925,
+  "figures": 73,
+  "equations": 66,
+  "changes": 11,
+  "solver_invoked": false,
+  "scientific_numeric_cells_changed": false
+}
