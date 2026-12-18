@@ -27,7 +27,7 @@ def write(name,rows):
         w=csv.DictWriter(f,fieldnames=list(rows[0]),lineterminator="\n")
         w.writeheader();w.writerows(rows)
 assert sha(ARCH)=="a03d6674c3ec162123d2f1e7fe6e93d0583109658e09edd310a6f1e418d6f732"
-checksums={line.split(maxsplit=1)[1].strip():line.split()[0] for line in (ROM/"SHA256SUMS.txt").read_text().splitlines() if line.strip()}
+checksums={line.split(maxsplit=1)[1].strip():line.split()[0] for line in (ROM/"SHA256SUMS.txt").read_bytes().decode("latin-1").splitlines() if line.strip()}
 for file in ["inputs/study.py","inputs/simple_modes.npz","inputs/section_modes.npz","inputs/participation.txt","cases.csv"]:
     assert sha(ROM/file)==checksums[file],file
 sys.argv=[str(IN/"study.py"),str(ARCH)]
