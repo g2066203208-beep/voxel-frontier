@@ -1,0 +1,355 @@
+{
+  "reviewed_commit": "7168f50efa619a6220273e092581782ebc50dd3f",
+  "source_blob_sha": {
+    "research/wind-tower/manuscript-history/2026-12-18-native-i9/data/W100.csv": "29980e3cc1e5de1d23fa4e7a579566ffaae240a4",
+    "research/wind-tower/manuscript-history/2026-12-18-native-i9/data/W.csv": "138c31901470a9454d09afbe3951b763e17e8bac",
+    "research/wind-tower/manuscript-history/2026-12-18-native-i9/data/C100.csv": "337e0b6867f4fc46d376b2ee76448690bc1fbd31",
+    "research/wind-tower/manuscript-history/2026-12-18-native-i9/data/C.csv": "ca44a1fbe35de1c4cd62da019f755a30c6ae1323",
+    "research/wind-tower/manuscript-history/2026-12-18-native-i9/data/K03.csv": "f7a469bde2967dbd05f8642d1cd31b33282cd1ef",
+    "research/wind-tower/manuscript-history/2026-12-18-native-i9/data/K05.csv": "d5c22382523ec8921af350de7f4cf8a72555bc26",
+    "research/wind-tower/manuscript-history/2026-12-18-native-i9/data/H22.csv": "30b76659b013e1b8a22730a2a495502a28e81cbb",
+    "research/wind-tower/manuscript-history/2026-12-17-inner-ring-study/EQ04_native/100_response.csv": "dd8582100bbbf0960e8627d2f4fabff92b20babc",
+    "research/wind-tower/manuscript-history/2026-12-17-inner-ring-study/EQ04_native/120_response.csv": "a3ee32f84c02a7fd11500b63832d490059e082a5",
+    "research/wind-tower/manuscript-history/2026-12-18-native-i9/data/recheck.json": "b8bbe38e84d9f7d49d8b7040970926b465c91f34",
+    "research/wind-tower/manuscript-history/2026-12-18-native-i9/data/J03.csv": "214cc4e2c1b101719ad5bc3a5d746fa1badcfa46",
+    "research/wind-tower/manuscript-history/2026-12-18-native-i9/data/J05.csv": "4c3b6dcd862f685391e3ce244c73b6ee159d7282"
+  },
+  "saved_frame_winner_tensors_checked": 832,
+  "details": [
+    {
+      "case": "W100",
+      "frames": 111,
+      "start_s": 0,
+      "end_s": 110,
+      "peak_MPa": 342.0437735894197,
+      "peak_time_s": 56,
+      "element": 6114,
+      "ip": 5,
+      "radius_m": 2.121048846540878,
+      "fy_MPa": 315,
+      "peak_over_fy": 1.0858532494902213,
+      "frames_above_fy": 111,
+      "max_recomputed_mises_diff_MPa": 0
+    },
+    {
+      "case": "W",
+      "frames": 111,
+      "start_s": 0,
+      "end_s": 110,
+      "peak_MPa": 318.61316452005286,
+      "peak_time_s": 57,
+      "element": 4992,
+      "ip": 8,
+      "radius_m": 1.7275930433759923,
+      "fy_MPa": 295,
+      "peak_over_fy": 1.0800446254917047,
+      "frames_above_fy": 104,
+      "max_recomputed_mises_diff_MPa": 0
+    },
+    {
+      "case": "C100",
+      "frames": 111,
+      "start_s": 0,
+      "end_s": 110,
+      "peak_MPa": 343.46558327077867,
+      "peak_time_s": 57,
+      "element": 6114,
+      "ip": 5,
+      "radius_m": 2.121048846540878,
+      "fy_MPa": 315,
+      "peak_over_fy": 1.090366931018345,
+      "frames_above_fy": 111,
+      "max_recomputed_mises_diff_MPa": 0
+    },
+    {
+      "case": "C",
+      "frames": 111,
+      "start_s": 0,
+      "end_s": 110,
+      "peak_MPa": 320.31767750864316,
+      "peak_time_s": 57,
+      "element": 4992,
+      "ip": 8,
+      "radius_m": 1.7275930433759923,
+      "fy_MPa": 295,
+      "peak_over_fy": 1.0858226356225191,
+      "frames_above_fy": 104,
+      "max_recomputed_mises_diff_MPa": 0
+    },
+    {
+      "case": "K03",
+      "frames": 191,
+      "start_s": 0,
+      "end_s": 189.31500244140625,
+      "peak_MPa": 338.18384443458916,
+      "peak_time_s": 72,
+      "element": 4825,
+      "ip": 7,
+      "radius_m": 1.72759306419532,
+      "fy_MPa": 315,
+      "peak_over_fy": 1.0735995061415529,
+      "frames_above_fy": 191,
+      "max_recomputed_mises_diff_MPa": 0
+    },
+    {
+      "case": "K05",
+      "frames": 86,
+      "start_s": 0,
+      "end_s": 84.99500274658203,
+      "peak_MPa": 323.77493586332724,
+      "peak_time_s": 20,
+      "element": 6230,
+      "ip": 5,
+      "radius_m": 2.1234069806399023,
+      "fy_MPa": 315,
+      "peak_over_fy": 1.0278569392486578,
+      "frames_above_fy": 86,
+      "max_recomputed_mises_diff_MPa": 0
+    },
+    {
+      "case": "H22",
+      "frames": 111,
+      "start_s": 0,
+      "end_s": 110,
+      "peak_MPa": 337.57980550232475,
+      "peak_time_s": 77,
+      "element": 6123,
+      "ip": 5,
+      "radius_m": 2.1209767346237136,
+      "fy_MPa": 315,
+      "peak_over_fy": 1.0716819222296023,
+      "frames_above_fy": 111,
+      "max_recomputed_mises_diff_MPa": 0
+    }
+  ],
+  "pairs": [
+    {
+      "original": "W100",
+      "IR120": "W",
+      "frames": 111,
+      "stress_reduction_pct": 6.850178508874805,
+      "normalized_reduction_pct": 0.5349363738832769,
+      "frames_stress_reduced": 111,
+      "frames_normalized_reduced": 105,
+      "peak_changes": {
+        "flange": {
+          "before": 342.0437735894197,
+          "after": 318.61316452005286,
+          "change_pct": -6.850178508874805
+        },
+        "anchor": {
+          "before": 339.68006432700787,
+          "after": 318.61316452005286,
+          "change_pct": -6.201982989108846
+        },
+        "outer": {
+          "before": 157.62587808019967,
+          "after": 166.9113329205854,
+          "change_pct": 5.890818787801666
+        },
+        "steel": {
+          "before": 135.23542379536795,
+          "after": 134.23175080131776,
+          "change_pct": -0.742167226516699
+        },
+        "P1": {
+          "before": 20.866034610396497,
+          "after": 20.259902723734868,
+          "change_pct": -2.9048733886390843
+        },
+        "minusP3": {
+          "before": 29.366256433642175,
+          "after": 28.211439008745575,
+          "change_pct": -3.932463872288583
+        },
+        "PT": {
+          "before": 1248.4011119999998,
+          "after": 1251.0742919999998,
+          "change_pct": 0.21412829372744469
+        },
+        "deltaPT": {
+          "before": 37.80360799999994,
+          "after": 37.815411999999924,
+          "change_pct": 0.031224532854068343
+        },
+        "U13": {
+          "before": 1.8996656,
+          "after": 1.8993795,
+          "change_pct": -0.01506054539283097
+        }
+      }
+    },
+    {
+      "original": "C100",
+      "IR120": "C",
+      "frames": 111,
+      "stress_reduction_pct": 6.739512454698071,
+      "normalized_reduction_pct": 0.41676753637253094,
+      "frames_stress_reduced": 111,
+      "frames_normalized_reduced": 106,
+      "peak_changes": {
+        "flange": {
+          "before": 343.46558327077867,
+          "after": 320.31767750864316,
+          "change_pct": -6.739512454698071
+        },
+        "anchor": {
+          "before": 341.40253435974336,
+          "after": 320.31767750864316,
+          "change_pct": -6.175952059243539
+        },
+        "outer": {
+          "before": 162.5206744878166,
+          "after": 171.73542137578985,
+          "change_pct": 5.669892102659246
+        },
+        "steel": {
+          "before": 140.53368813196897,
+          "after": 139.50257574529792,
+          "change_pct": -0.7337118952594368
+        },
+        "P1": {
+          "before": 21.774226162151308,
+          "after": 21.1571961905356,
+          "change_pct": -2.833763032590564
+        },
+        "minusP3": {
+          "before": 29.386138168929577,
+          "after": 28.222251348590987,
+          "change_pct": -3.960666126484036
+        },
+        "PT": {
+          "before": 1247.7666399999998,
+          "after": 1250.432372,
+          "change_pct": 0.21364026850405615
+        },
+        "deltaPT": {
+          "before": 37.15298000000007,
+          "after": 37.15694800000006,
+          "change_pct": 0.010680166166987526
+        },
+        "U13": {
+          "before": 1.8736957,
+          "after": 1.8733674,
+          "change_pct": -0.017521521771124426
+        }
+      }
+    }
+  ],
+  "earthquake": {
+    "original_peak_MPa": 318.468604674329,
+    "IR120_peak_MPa": 293.8910790014633,
+    "stress_reduction_pct": 7.7174092868586115
+  },
+  "material_screen": [
+    {
+      "grade": "Q355 (热轧)",
+      "blank_mm": 100,
+      "fy_MPa": 315,
+      "wind_ratio": 1.0858532494902213,
+      "earthquake_ratio": 1.0110114434105684,
+      "combined_ratio": 1.090366931018345
+    },
+    {
+      "grade": "Q355 (热轧)",
+      "blank_mm": 120,
+      "fy_MPa": 295,
+      "wind_ratio": 1.0800446254917047,
+      "earthquake_ratio": 0.9962409457676722,
+      "combined_ratio": 1.0858226356225191
+    },
+    {
+      "grade": "Q390 (热轧)",
+      "blank_mm": 100,
+      "fy_MPa": 340,
+      "wind_ratio": 1.006011098792411,
+      "earthquake_ratio": 0.936672366689203,
+      "combined_ratio": 1.0101928919728784
+    },
+    {
+      "grade": "Q390 (热轧)",
+      "blank_mm": 120,
+      "fy_MPa": 320,
+      "wind_ratio": 0.9956661391251652,
+      "earthquake_ratio": 0.9184096218795729,
+      "combined_ratio": 1.00099274221451
+    },
+    {
+      "grade": "Q420N (正火/正火轧制)",
+      "blank_mm": 100,
+      "fy_MPa": 360,
+      "wind_ratio": 0.9501215933039435,
+      "earthquake_ratio": 0.8846350129842473,
+      "combined_ratio": 0.9540710646410518
+    },
+    {
+      "grade": "Q420N (正火/正火轧制)",
+      "blank_mm": 120,
+      "fy_MPa": 340,
+      "wind_ratio": 0.9370975427060378,
+      "earthquake_ratio": 0.8643855264748921,
+      "combined_ratio": 0.9421108162018916
+    },
+    {
+      "grade": "Q460N (正火/正火轧制)",
+      "blank_mm": 100,
+      "fy_MPa": 400,
+      "wind_ratio": 0.8551094339735492,
+      "earthquake_ratio": 0.7961715116858226,
+      "combined_ratio": 0.8586639581769466
+    },
+    {
+      "grade": "Q460N (正火/正火轧制)",
+      "blank_mm": 120,
+      "fy_MPa": 380,
+      "wind_ratio": 0.8384556961054023,
+      "earthquake_ratio": 0.7733975763196403,
+      "combined_ratio": 0.8429412566016925
+    }
+  ],
+  "highwind": {
+    "rp_U_m": {
+      "before": 1.9756944976462885,
+      "after": 1.5343250913109292,
+      "change_pct": -22.339962320145023
+    },
+    "rp_Aabs_ms2": {
+      "before": 0.6883462096358051,
+      "after": 0.8905815975382297,
+      "change_pct": 29.37989416828848
+    },
+    "base_RF_N": {
+      "before": 2678453.411612815,
+      "after": 1925593.4455624113,
+      "change_pct": -28.10801049539531
+    },
+    "base_RM_Nm": {
+      "before": 301484699.25548136,
+      "after": 211747895.27989388,
+      "change_pct": -29.764961272393975
+    }
+  },
+  "joint": {
+    "J03": {
+      "PT_DAMAGET": 0.7489234805107117,
+      "Gravity_DAMAGET": 0.7489234805107117,
+      "Peak_DAMAGET": 0.8951775431632996,
+      "same_ip_tension_increment": 0.14645427465438843,
+      "same_ip_compression_increment": 0.060208193957805634,
+      "max_COPEN_m": -0.000006269946425163653,
+      "CPRESS_MPa": 17.41411,
+      "CAREA_m2": 6.53147554397583
+    },
+    "J05": {
+      "PT_DAMAGET": 0.7489234805107117,
+      "Gravity_DAMAGET": 0.7489234805107117,
+      "Peak_DAMAGET": 0.8053264021873474,
+      "same_ip_tension_increment": 0.058370113372802734,
+      "same_ip_compression_increment": 0.024545297026634216,
+      "max_COPEN_m": -0.000014863495380268432,
+      "CPRESS_MPa": 13.391343,
+      "CAREA_m2": 6.530618667602539
+    }
+  },
+  "scope": "Independent arithmetic from archived CSV exports, not ODB full-field rescan; material comparisons keep existing stress fields fixed and are not new simulations or design checks."
+}
