@@ -1,0 +1,120 @@
+{
+  "source_commit": "57a6493e0b725dc48fffce71a6314852edb92057",
+  "files": [
+    {
+      "path": "research/wind-tower/he-response-reproduction/r57-native/modal_sections.csv",
+      "sha256": "a530b2033ce1989e45c6775cb5c0d680def3805465e950cf42bea3a786a0c33d",
+      "bytes": 90985
+    },
+    {
+      "path": "research/wind-tower/he-response-reproduction/r57-native/modal_inputs.csv",
+      "sha256": "665358cb92e5cd79bc12c22368a604d07afaccd2e50ce251c17fa945819f2eab",
+      "bytes": 2914
+    },
+    {
+      "path": "research/wind-tower/he-response-reproduction/r57-native/mode-shape.csv",
+      "sha256": "2ce1f4d5f6c7f8a908d883aa610904833e86fb4744d6631398f0fed51e1eac66",
+      "bytes": 4368
+    },
+    {
+      "path": "research/wind-tower/he-response-reproduction/mass-and-stiffness/native_translation.npz",
+      "sha256": "2c110470eaa96789ca3e5a42e07ab9715f1f0612831e7048eef5eecee8f01f60",
+      "bytes": 55379
+    },
+    {
+      "path": "research/wind-tower/he-response-reproduction/static-dynamic/beam1.npz",
+      "sha256": "073802f1b0576c02f6fb88066ccb10bc35e7af9f759d2d67ba07f37567036165",
+      "bytes": 17165
+    },
+    {
+      "path": "research/wind-tower/he-response-reproduction/mass-and-stiffness/geometry.tsv",
+      "sha256": "cd52f53b778eccc15a9e7d00782363ead1b826f643176116f9e447bb052392ec",
+      "bytes": 3531
+    },
+    {
+      "path": "research/wind-tower/he-response-reproduction/mass-and-stiffness/extract_rna.py",
+      "sha256": "b5eb033ebe8f5c12361858aa90dca2073c6d86c7970e96e12d38d72a313912fb",
+      "bytes": 1062
+    },
+    {
+      "path": "public/thesis-studio/documents/He_Zeyu_2024_hybrid_tower_thesis.pdf",
+      "sha256": "85fb7d2e35a039e38e4b442deadab6ce7ddbf8bf0e57885de0238d92113f511c",
+      "bytes": 10193750
+    }
+  ],
+  "modes": 30,
+  "tower_rings_per_mode": 35,
+  "RNA_mass_points": 155,
+  "blade_mass_points": 153,
+  "physical_RNA_mass_kg": 676727.2338445096,
+  "first_four": [
+    {
+      "mode": 1,
+      "frequency_Hz": 0.15404,
+      "period_s": 6.491820306413918,
+      "tower_X_squared_amplitude_fraction": 0.9981727707723206,
+      "tower_dominant_direction": "X",
+      "blade_fraction_RNA_translational": 0.21719925108756,
+      "hub_fraction_RNA_translational": 0.15295604210134262,
+      "nacelle_fraction_RNA_translational": 0.6298447068110973,
+      "blade_massweighted_RMS_over_top": 1.141376886305283,
+      "max_RNA_displacement_over_top": 2.2714397555969796,
+      "blade_root_relative_squared_norm_over_RNA": 0.029114559115865826,
+      "tower_shape_MAC_He_first": 0.9996895029307631,
+      "tower_shape_max_abs_diff_He": 0.009690452333671828,
+      "participation_X": -1154.4
+    },
+    {
+      "mode": 2,
+      "frequency_Hz": 0.15457,
+      "period_s": 6.469560716827327,
+      "tower_X_squared_amplitude_fraction": 0.0018525324093435678,
+      "tower_dominant_direction": "Z",
+      "blade_fraction_RNA_translational": 0.2094068796501896,
+      "hub_fraction_RNA_translational": 0.15463815473790093,
+      "nacelle_fraction_RNA_translational": 0.6359549656119096,
+      "blade_massweighted_RMS_over_top": 1.116391455492274,
+      "max_RNA_displacement_over_top": 2.4405829221580326,
+      "blade_root_relative_squared_norm_over_RNA": 0.01581620794707112,
+      "tower_shape_MAC_He_first": 0.9996755369583985,
+      "tower_shape_max_abs_diff_He": 0.009510948803951265,
+      "participation_X": -49.827
+    },
+    {
+      "mode": 3,
+      "frequency_Hz": 0.52687,
+      "period_s": 1.8980014045210396,
+      "tower_X_squared_amplitude_fraction": 0.9904597207474402,
+      "tower_dominant_direction": "X",
+      "blade_fraction_RNA_translational": 0.9870727925153454,
+      "hub_fraction_RNA_translational": 0.004813506004743456,
+      "nacelle_fraction_RNA_translational": 0.008113701479911079,
+      "blade_massweighted_RMS_over_top": 71.58543897754396,
+      "max_RNA_displacement_over_top": 402.02142885949155,
+      "blade_root_relative_squared_norm_over_RNA": 0.9439386645824149,
+      "tower_shape_MAC_He_first": 0.9214103879018756,
+      "tower_shape_max_abs_diff_He": 0.3558446674502004,
+      "participation_X": -23.602
+    },
+    {
+      "mode": 4,
+      "frequency_Hz": 0.57229,
+      "period_s": 1.7473658459871744,
+      "tower_X_squared_amplitude_fraction": 0.006472042516291041,
+      "tower_dominant_direction": "Z",
+      "blade_fraction_RNA_translational": 0.9974041175600944,
+      "hub_fraction_RNA_translational": 0.0014778484752802328,
+      "nacelle_fraction_RNA_translational": 0.0011180339646253397,
+      "blade_massweighted_RMS_over_top": 47.09173282597547,
+      "max_RNA_displacement_over_top": 351.16191164040964,
+      "blade_root_relative_squared_norm_over_RNA": 0.9808208276191747,
+      "tower_shape_MAC_He_first": 0.6484492391026476,
+      "tower_shape_max_abs_diff_He": 6.208136639977806,
+      "participation_X": 22.77
+    }
+  ],
+  "beam_eigen_residual": 7.790949581496438e-15,
+  "metric_definition": "RNA translational nodal-mass quadratic partition and mass-weighted blade RMS / tower-top vector magnitude; no rotary inertia and no full-structure kinetic-energy claim",
+  "solver_invoked": false,
+  "ODB_reopened": false
+}
