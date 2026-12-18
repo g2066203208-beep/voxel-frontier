@@ -1,0 +1,58 @@
+name: Advisor stronger earthquake synchronized replay
+on:
+  push:
+    branches: [research/advisor-original-response-20261218]
+    paths:
+      - '.github/workflows/advisor-combined-replay-20261218.yml'
+      - 'research/wind-tower/manuscript-history/2026-12-18-original-advisor-response/combined_replay.py'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/advisor-original-response-20261218
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /research/wind-tower/manuscript-history/2026-12-18-original-advisor-response/
+            /research/wind-tower/simplified-study/2026-12-03/inputs/
+            /research/wind-tower/simplified-study/2026-12-03/SHA256SUMS.txt
+            /research/wind-tower/simplified-study/2026-12-03/cases.csv
+            /public/thesis-studio/inp-archive/R56_SEVEN_EQ_DELIVERY/R56_ALL_CASES_DELIVERY.zip
+            /research/wind-tower/manuscript-history/2026-12-16-advisor-preparation/seismic-inp/receipt.json
+            /public/thesis-studio/figure-audit/R53/annual_maxima.csv
+            /public/thesis-studio/primary-data/era5-wind-bins.csv
+            /public/thesis-studio/editor-data/manuscript-advisor-v31.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install --disable-pip-version-check numpy scipy
+      - name: Reproduce probability statistics and actual modal time histories
+        run: |
+          set -euo pipefail
+          python research/wind-tower/manuscript-history/2026-12-18-original-advisor-response/reproduce.py
+          python research/wind-tower/manuscript-history/2026-12-18-original-advisor-response/combined_replay.py
+      - name: Preserve verified outputs
+        run: |
+          set -euo pipefail
+          git config user.name 'CAE research'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f --sparse research/wind-tower/manuscript-history/2026-12-18-original-advisor-response/return_levels.csv research/wind-tower/manuscript-history/2026-12-18-original-advisor-response/conditional_probabilities.csv research/wind-tower/manuscript-history/2026-12-18-original-advisor-response/linear_seismic_screen.csv research/wind-tower/manuscript-history/2026-12-18-original-advisor-response/time-domain/*.csv research/wind-tower/manuscript-history/2026-12-18-original-advisor-response/time-domain/verification.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'research: archive verified stronger-earthquake synchronized modal response replay'
+            git push origin HEAD:research/advisor-original-response-20261218
+          fi
+          git rev-parse HEAD > replay-commit.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: advisor-combined-replay-evidence
+          path: |
+            research/wind-tower/manuscript-history/2026-12-18-original-advisor-response/
+            replay-commit.txt
+          retention-days: 90
