@@ -1,0 +1,70 @@
+name: Verify December advisor requirement review
+on:
+  push:
+    branches: [research/december-advisor-review-20261218]
+    paths:
+      - '.github/workflows/december-advisor-review-20261218.yml'
+      - 'scripts/review-december-advisor-20261218.py'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  review:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/december-advisor-review-20261218
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /scripts/review-december-advisor-20261218.py
+            /scripts/check-issue52-evidence-repair.cjs
+            /public/thesis-studio/editor-data/manuscript-advisor-v31.json
+            /research/wind-tower/governance/ADVISOR_18_REQUIREMENTS_20261215.md
+            /research/wind-tower/he-response-reproduction/r57-native/modal_inputs.csv
+            /research/wind-tower/manuscript-history/2026-12-18-advisor-full-review/
+      - name: Verify source values and apply reviewed wording and ordering corrections
+        run: |
+          set -euo pipefail
+          python scripts/review-december-advisor-20261218.py
+          node --check scripts/check-issue52-evidence-repair.cjs
+          python - <<'PY'
+          import json,pathlib,re
+          root=pathlib.Path('research/wind-tower/manuscript-history/2026-12-18-advisor-full-review')
+          j=json.loads((root/'verification.json').read_text())
+          assert j['blocks']==925 and j['changes']==11
+          assert not j['solver_invoked'] and not j['scientific_numeric_cells_changed']
+          assert j['chapter2_equation_numbers']==list(range(1,8))
+          assert j['chapter2_figure_numbers']==list(range(1,11))
+          report=(root/'REVIEW.md').read_text()
+          numbers=[int(n) for n in re.findall(r'^\|(\d+)\|',report,re.M)]
+          assert set(range(1,32)).issubset(numbers)
+          print('ALL_31_REQUIREMENTS_INDEXED; ORIGINAL_NUMERICAL_TABLES_AND_FORMULAS_PRESERVED')
+          PY
+      - name: Commit actual corrections and receipts on review branch
+        run: |
+          set -euo pipefail
+          git config user.name 'CAE thesis review'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f --sparse public/thesis-studio/editor-data/manuscript-advisor-v31.json scripts/check-issue52-evidence-repair.cjs research/wind-tower/governance/ADVISOR_18_REQUIREMENTS_20261215.md research/wind-tower/manuscript-history/2026-12-18-advisor-full-review
+          if ! git diff --cached --quiet; then
+            git commit -m 'fix: explain modal rounding, correct figure/equation order and distinguish bending stress from moment demand'
+            for attempt in 1 2 3; do
+              git fetch --depth=20 origin research/december-advisor-review-20261218
+              git rebase FETCH_HEAD
+              if git push origin HEAD:research/december-advisor-review-20261218; then break; fi
+              test "$attempt" != 3
+            done
+          fi
+          git rev-parse HEAD > reviewed-commit.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: december-advisor-review-evidence
+          path: |
+            research/wind-tower/manuscript-history/2026-12-18-advisor-full-review/
+            reviewed-commit.txt
+          retention-days: 90
+          if-no-files-found: error
