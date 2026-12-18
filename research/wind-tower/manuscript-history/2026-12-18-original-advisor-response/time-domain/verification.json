@@ -1,0 +1,24 @@
+{
+  "model": "BF8 30-mode fixed linear projected prestress update",
+  "source_archive_sha256": "a03d6674c3ec162123d2f1e7fe6e93d0583109658e09edd310a6f1e418d6f732",
+  "rom_input_sha256": {
+    "inputs/study.py": "0bb376a033ad1094d837f131b3dfa8112e07246bf04092c2e1bed751fb34c267",
+    "inputs/simple_modes.npz": "28606531f7d696a1f1f48c19211c3f882746565ce1de49b23f0fbd3343d96873",
+    "inputs/section_modes.npz": "575cb76aa2056db417721bb6932afb899d52a2428881836db8098ee1fc6bb84b",
+    "inputs/participation.txt": "5d37d5e33b673da108c923e5ce95264e6d3e4c72910bbfb815b3f1c2d9560913",
+    "cases.csv": "e52556bd62f8f65791a88c963005d7c812e33305b2c55cf8de55cfbe6c2f3bdf"
+  },
+  "baseline_case_count": 23,
+  "baseline_max_relative_error": 4.390847200347067e-12,
+  "candidate_input_sha256": "e3751d6278318022abb50ca93f4c4aebe9cc231fec7b1189353f1387beded02e",
+  "combined_case_count": 252,
+  "pure_case_count": 42,
+  "independent_direct_count": 4,
+  "independent_direct_max_relative_error": 3.879573404730599e-11,
+  "first_frequency_Hz": 0.1605896664739477,
+  "step_s": 0.005,
+  "wind_speed_m_s": 11.4,
+  "solver": "archived linear state-space plus SciPy lsim cross-check",
+  "abaqus_invoked": false,
+  "scope": "research spectra K2/K4; no nonlinear damage, high-wind or design certification"
+}
