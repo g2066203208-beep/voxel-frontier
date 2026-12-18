@@ -1,0 +1,22 @@
+{
+  "histories_sha256": "c84893421e1b77a65662c7be446a3c449ccff2dc9ca131e7acbb1bb2622075ce",
+  "check_RotD50_direct_180_angles": [
+    {
+      "period": 0,
+      "RotD50_ms2": 0.9155231324515734,
+      "rel_err": 0.0
+    },
+    {
+      "period": 0.4,
+      "RotD50_ms2": 1.9804892913260985,
+      "rel_err": 1.554312234475219e-14
+    },
+    {
+      "period": 6.227050730952412,
+      "RotD50_ms2": 0.7054964190763695,
+      "rel_err": 1.3281598043590748e-12
+    }
+  ],
+  "site_rows_checked": 9,
+  "history_cases_checked": 2
+}
