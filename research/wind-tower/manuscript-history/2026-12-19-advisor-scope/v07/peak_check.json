@@ -1,0 +1,17 @@
+{
+  "source": "global/data/peak_decomposition.csv",
+  "row": {
+    "metric": "Aabs_ms2",
+    "wind_peak": "0.6811561079735794",
+    "quake_peak": "0.3963809622463399",
+    "comb_peak": "0.796473490937916",
+    "change_from_wind_percent": "16.929655568589496",
+    "phase_s": "28.74",
+    "wind_at_comb_peak": "0.5389697375021067",
+    "quake_at_comb_peak": "0.31786174659378436",
+    "cosine": "0.7087572497813305",
+    "linear_error_max_over_comb_peak": "9.354460737123115e-08"
+  },
+  "independent_sum": 1.0775370702199192,
+  "overestimate_relative_to_combination_pct": 35.28850394644356
+}
