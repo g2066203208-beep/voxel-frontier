@@ -126,7 +126,7 @@
    const url=new URL(local?"./thesis-figures/V31-R52-06/"+local:b.figure_asset,location.href);
    if(!["http:","https:"].includes(url.protocol))throw Error("Unsafe figure source: "+b.id);
    if(aspect[b.id])img.style.aspectRatio=String(aspect[b.id]);
-   img.src=url.href;img.alt=b.figure_caption_match||b.text||b.id;img.loading="lazy";img.decoding="async";
+   img.src=url.href;img.alt=b.text||b.figure_caption_match||b.id;img.loading="lazy";img.decoding="async";
    img.addEventListener("error",()=>{wrap.dataset.figureStatus="failed";caption.append(document.createTextNode("［原图加载失败，未使用替代图］"));});
    img.addEventListener("load",()=>{wrap.dataset.figureStatus="loaded";});
    const link=E("a","original-figure");
@@ -157,7 +157,7 @@
   if(chapters.map(c=>c.id).join(",")!==chapterIds.join(","))throw Error("当前六章目录不完整");
   const digest=crypto.subtle?Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256",bytes)),x=>x.toString(16).padStart(2,"0")).join(""):null;
   const version=doc.online_revision?.version||"当前在线稿";
-  if(version!=="V31-R52-06")throw Error("发布正在切换，请刷新后再读");
+  if(version!=="V31-R52-07")throw Error("发布正在切换，请刷新后再读");
 
   const front=doc.chapters.find(c=>c.id==="front").blocks;
   const headings=chapters.flatMap(c=>c.blocks.filter(b=>["h1","h2","h3"].includes(b.kind)));
