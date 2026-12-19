@@ -6,6 +6,7 @@
 (()=>{
 const $=id=>document.getElementById(id);
 const LEGACY=new URLSearchParams(location.search).get('version')==='legacy';
+const titleParts=['风与地震荷载作用下','钢—混凝土混合式风力机塔筒','动力响应及结构性能研究'];
 const RELEASE='V31-R52-06';
 const sourceIsCurrent=()=>!LEGACY&&paperVersion()===RELEASE;
 const draftKey=()=>'draft:'+state.baseSha;
@@ -81,7 +82,8 @@ function blockNode(b){const value=valueFor(b),changed=!!state.patches[b.id];if(b
   img.onerror=()=>fig.append(E('div','media-note','图件暂未加载，请检查网络或打开同版 PDF。'));
  }
  if(/^\[\d+\]/.test(String(value)))wrap.classList.add('reference');
- const edit=makeEditable(b,value,'editable',next=>{changeBlock(b.id,next);wrap.classList.toggle('edited',!!state.patches[b.id]);});wrap.append(edit);
+ const edit=makeEditable(b,value,'editable',next=>{changeBlock(b.id,next);wrap.classList.toggle('edited',!!state.patches[b.id]);});if(b.id==='b0002'&&value===titleParts.join(''))edit.replaceChildren(...titleParts.map(t=>E('span','',t)));
+ wrap.append(edit);
  if((b.has_math||b.has_media)&&!b.figure_asset)wrap.append(E('div','media-note','本段含图件或公式，请与历史原稿核对。'));
  return wrap;
 }
@@ -90,8 +92,7 @@ function navigate(id,focus=null){const c=getChapter(id);if(!c)return;state.chapt
  const host=$('document-body'),frag=document.createDocumentFragment();for(const b of c.blocks){if(headBlock&&b.id===headBlock.id)continue;frag.append(blockNode(b));if(c.id==='front'&&b.id==='b0010'){appendLiveTOC(frag);break;}}host.replaceChildren(frag);renderNav();$('editing-scroll').scrollTop=0;
  history.replaceState(null,'',location.pathname+location.search+(id==='front'?'#front':'#chapter-'+id));
  if(focus){requestAnimationFrame(()=>{const target=Array.from(host.querySelectorAll('[data-block]')).find(el=>el.dataset.block===focus);if(target){target.scrollIntoView({behavior:'smooth',block:'center'});target.classList.add('selected-search');setTimeout(()=>target.classList.remove('selected-search'),2400);}});}
- scheduleChapterOnly();updatePreview(focus||(id==='front'?'front':'chapter-'+id));}
-function scheduleChapterOnly(){const last=state.lastSaved;if(last&&!state.dirty){clearTimeout(saveTimer);saveTimer=setTimeout(persist,1000);}}
+ updatePreview(focus||(id==='front'?'front':'chapter-'+id));}
 function fullText(b){const v=valueFor(b);return b.kind==='table'?v.flat().join(' '):String(v);}
 function search(query){const q=query.trim().toLowerCase(),wrap=$('results-wrap'),out=$('search-results');out.replaceChildren();wrap.hidden=!q;if(!q)return;const matches=[];for(const ch of state.source.chapters){for(const b of ch.blocks){if(b.id.startsWith('toc-'))continue;const text=fullText(b);if(text.toLowerCase().includes(q))matches.push({ch,b,text});}}$('search-count').textContent=matches.length+'处';matches.slice(0,80).forEach(({ch,b,text})=>{const btn=E('button','result');const where=E('b','',ch.id==='front'?'前置内容':ch.id+'章');const excerpt=E('small','',text.length>96?text.slice(0,96)+'…':text);btn.append(where,excerpt);btn.onclick=()=>navigate(ch.id,b.id);out.append(btn);});if(matches.length>80)out.append(E('p','foot-title','仅显示前80项结果'));}
 function modal(title){$('modal-title').textContent=title;$('modal-body').replaceChildren();$('modal').hidden=false;return $('modal-body');}
@@ -122,14 +123,14 @@ figure .dong-crop img{position:absolute;top:-73.913%;left:-12.987%;width:129.870
 .equation-math .katex-display{width:max-content;margin:auto}
 .ref{line-height:17pt;text-indent:-17.45pt;padding-left:17.45pt;margin-top:3pt;break-inside:avoid}
 .cover .school{font-size:14pt;font-weight:400}.cover .degree{font-size:17pt}
-.cover .paper-title{text-wrap:balance}
+.cover .paper-title{text-wrap:balance;width:min(100%,15em);margin-inline:auto}.cover .paper-title span{white-space:nowrap}
 @media screen{
  .table-wrap{overflow-x:auto}.table-wrap table{min-width:calc(var(--columns)*6em)}
  .equation-math{padding-block:7px}
  .toc-entry:hover{background:#edf4f3}
 }
 @media screen and (max-width:500px){
- .cover .school{font-size:12pt}.cover .degree{font-size:15pt}.cover .paper-title{font-size:17pt}
+ .cover .school{font-size:12pt}.cover .degree{font-size:15pt}.cover .paper-title{font-size:clamp(14px,6.45vw,17pt)}
  .ref{font-size:10pt}.equation-number{font-size:10pt}.equation-math{font-size:9.5pt}
 }
 @media print{html,body{background:white}body{width:auto;max-width:none;padding:0;margin:0;font-size:12pt;line-height:20pt;box-shadow:none}.paper-unit,.front-part{break-before:page;page-break-before:always;margin:0}.paper-unit:first-child,.cover:first-child{break-before:auto;page-break-before:auto}.cover{min-height:205mm;break-after:auto}.equation-math{overflow:visible}h1{margin-top:0}.table-wrap{overflow:visible}.note{display:none}}`;
@@ -156,7 +157,7 @@ figure .dong-crop img{position:absolute;top:-73.913%;left:-12.987%;width:129.870
   const coverClass={b0000:"school",b0001:"degree",b0002:"paper-title",b0008:"date"};
   let inCover=true;
   for(const b of c.blocks){
-   if(inCover&&coverClass[b.id]){out+='<p'+attr(b)+' class="'+coverClass[b.id]+'">'+txt(val(b))+'</p>';continue;}
+   if(inCover&&coverClass[b.id]){out+='<p'+attr(b)+' class="'+coverClass[b.id]+'">'+(b.id==='b0002'&&val(b)===titleParts.join('')?titleParts.map(t=>'<span>'+txt(t)+'</span>').join(''):txt(val(b)))+'</p>';continue;}
    if(inCover){out+='</section>';inCover=false;}
    if(b.id==="b0010"){
     out+='</section><section class="front-part">'+block(b);
@@ -477,7 +478,7 @@ $('focus-button').addEventListener('click',()=>{document.body.classList.toggle('
 $('word-file').addEventListener('change',e=>exportDOCX(e.target.files[0]));
 $('modal-close').addEventListener('click',closeModal);
 $('modal').addEventListener('click',e=>{if(e.target===$('modal'))closeModal();});
-document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeModal();return;}if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='s'){e.preventDefault();persist();toast('草稿已保存在当前浏览器');}else if(e.key==='/'&&!['INPUT','TEXTAREA'].includes(document.activeElement.tagName)&&!document.activeElement.isContentEditable){e.preventDefault();setSearchPanel(true);}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeModal();setSearchPanel(false);return;}if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='s'){e.preventDefault();persist();toast('草稿已保存在当前浏览器');}else if(e.key==='/'&&!['INPUT','TEXTAREA'].includes(document.activeElement.tagName)&&!document.activeElement.isContentEditable){e.preventDefault();setSearchPanel(true);}});
 window.addEventListener('beforeunload',()=>{if(state.dirty){try{localStorage.setItem(STORE_KEY+':'+draftKey(),JSON.stringify({schema:1,base_sha256:state.baseSha,patches:state.patches,chapter:state.chapter,saved_at:Date.now()}));}catch{}}});
 init();
 })();

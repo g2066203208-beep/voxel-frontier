@@ -8,7 +8,7 @@
 }
 * {box-sizing:border-box}
 html,body {margin:0;height:100%;font-family:var(--sans);color:var(--ink);font-size:14px}
-body {display:flex;flex-direction:column}
+@media screen {html,body {overflow:hidden;height:100dvh}body {display:flex;flex-direction:column}}
 a {color:inherit;text-decoration:none}
 button,input {font:inherit;color:inherit}
 button,summary {cursor:pointer}
@@ -95,6 +95,8 @@ button:disabled {opacity:.6;cursor:wait}
 .paper-block.reference .editable {text-indent:-2em;padding-left:2em;font-size:14px;line-height:1.65}
 .paper-block:is([data-block=b0000],[data-block=b0001],[data-block=b0002],[data-block=b0008]) .editable {text-align:center;font-family:var(--sans)}
 .paper-block[data-block=b0002] .editable {font-size:clamp(21px,1.6vw,26px);line-height:1.65;font-weight:700;text-wrap:balance;margin:24px auto}
+.paper-block[data-block=b0002] .editable {max-width:15em;font-size:clamp(18px,5.5vw,24px)}
+.paper-block[data-block=b0002] .editable span {white-space:nowrap}
 .paper-block[data-block=b0008] .editable {margin-bottom:20px}
 .live-toc {padding-bottom:18px}
 .toc-line {display:block;width:100%;border:0;text-align:left;font:15px/1.7 var(--serif);padding:4px 5px;white-space:normal;overflow-wrap:anywhere}
@@ -180,7 +182,7 @@ body.focus .app {grid-template-columns:minmax(0,1fr)}
  .save-state {min-width:0;white-space:normal;font-size:10px;line-height:1.4;gap:3px}
  .save-dot {flex-shrink:0}
  .app {display:flex;flex-direction:column}
- .left {flex:0 0 auto;max-height:54dvh;border-right:0;border-bottom:1px solid var(--line)}
+ .left {flex:0 1 auto;max-height:54dvh;border-right:0;border-bottom:1px solid var(--line)}
  .left-top {display:flex;align-items:center;gap:6px;padding:8px 10px}
  .eyebrow {font-size:11px;flex:1;letter-spacing:0;white-space:nowrap}
  .release-files {gap:5px}
@@ -204,10 +206,12 @@ body.focus .app {grid-template-columns:minmax(0,1fr)}
  .document-header,.document-body,.document-footer {padding-inline:16px}
  .document-header {padding-block:17px 8px}
  .document-header h2 {font-size:18px}
+ .paper-block[data-block=b0002] .editable {font-size:clamp(16px,5.4vw,21px)}
  .paper-block .editable {line-height:1.85}
  .v7-formula,.v7-equation-number {font-size:13px}
  .edit-status-line {padding:6px 10px 6px;font-size:10px}
 }
+@media(max-width:303px){.paper-block[data-block=b0002] .editable span {white-space:normal}}
 @media(max-width:355px){
  .release-files a,.phone-search,.tiny,.top-primary {padding-inline:4px;font-size:10px}
  .topbar {gap:4px}
