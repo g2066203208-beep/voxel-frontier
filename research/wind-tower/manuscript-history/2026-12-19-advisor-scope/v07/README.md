@@ -6,6 +6,8 @@ V31-R52-07　2026 年 12 月 19 日　专业硕士论文匿名审阅稿
 
 [本轮执行提示词](EXECUTION_PROMPT.md)　[六章逐节索引](SECTION_RESULTS.md)　[导师台账](ADVISOR_REQUIREMENTS_MASTER.csv)　[前后逐段差异](changes.json)　[工作室正文源](manuscript-advisor-v31.json)　[交流入口 #52](https://github.com/g2066203208-beep/voxel-frontier/issues/52)
 
+[工作室上线与回读](online/README.md)　[新版会前材料、进度及逐项答复合订本](meeting/Briefing.pdf)　[会前材料 Word](meeting/Meeting.docx?raw=true)
+
 ## 本次处理的科学问题
 
 沿用[上一版](../README.md)的原始结果。A10、A11、A24–27、A36–38 要求解释组合作用、薄弱位置和改进效果。原稿比较各自峰值，无法排除峰时不同造成的影响，也没有回答降低最大应力是否同时降低每个时刻的应力比。最小补充为读取现有 31 个混凝土截面与 80 个时刻的弯矩分量，复核同窗时程及三类荷载下的 303 对法兰保存帧。没有重跑求解器，也未引入其他独立课题。
