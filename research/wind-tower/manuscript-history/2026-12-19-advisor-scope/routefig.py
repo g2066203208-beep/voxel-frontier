@@ -29,6 +29,7 @@ for i,(tag,b,c) in enumerate(items):
  if i in [2,4]:
   for q in (465,1046):line(q,y+104,q,y+136,3)
   line(465,y+136,1046,y+136,3);arrow(756,y+136,y+170)
+Path('figs').mkdir(exist_ok=True)
 a.save('figs/route.png')
 a.thumbnail((680,510));a.save('chartcheck.png')
 

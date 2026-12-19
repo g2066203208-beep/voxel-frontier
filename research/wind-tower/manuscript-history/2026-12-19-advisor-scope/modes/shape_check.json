@@ -1,0 +1,58 @@
+{
+  "sha256": "386b5bd21b513a946e0782cf53eace23275e4cf377edc712c07d835a4430af55",
+  "power_2_through_6": {
+    "He2024_eq3.24": [
+      0.17888,
+      3.08299,
+      -4.57971,
+      3.31473,
+      -0.99689
+    ],
+    "Xu2025_author_ms_eq3": [
+      1.59106,
+      -1.87776,
+      3.47648,
+      -2.55828,
+      0.3685
+    ]
+  },
+  "height_ratio": "y_m / 158.0",
+  "comparison": [
+    {
+      "mode": 1,
+      "axis": "Ux",
+      "n": 35,
+      "source": "He2024_eq3.24",
+      "mac": 0.999689502930763,
+      "max_abs_difference": 0.009690452333671606,
+      "level_m": 123.5
+    },
+    {
+      "mode": 1,
+      "axis": "Ux",
+      "n": 35,
+      "source": "Xu2025_author_ms_eq3",
+      "mac": 0.9913385273477623,
+      "max_abs_difference": 0.10846804219834139,
+      "level_m": 123.5
+    },
+    {
+      "mode": 2,
+      "axis": "Uz",
+      "n": 35,
+      "source": "He2024_eq3.24",
+      "mac": 0.9996755369583985,
+      "max_abs_difference": 0.009510948803951286,
+      "level_m": 43.68000030517578
+    },
+    {
+      "mode": 2,
+      "axis": "Uz",
+      "n": 35,
+      "source": "Xu2025_author_ms_eq3",
+      "mac": 0.991550961114849,
+      "max_abs_difference": 0.10727018376333997,
+      "level_m": 123.5
+    }
+  ]
+}
