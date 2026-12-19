@@ -1,0 +1,114 @@
+{
+  "finalSha256": "47e3a918b02862cf7bb2112959cbd0a4f46b917032b8a0df7c1fbbdff057894c",
+  "byteCount": 4546448,
+  "packageIntegrity": {
+    "chart_count": 0,
+    "claim_boundary": "Structural package checks only; no slide text, notes, formulas, chart values, or native PowerPoint execution were inspected.",
+    "finding_count": 0,
+    "findings": [],
+    "notes_parts_skipped": 15,
+    "relationship_part_count": 40,
+    "slide_count": 15,
+    "status": "pass",
+    "exitCode": 0,
+    "findingCount": 0,
+    "warnings": []
+  },
+  "presentationLayout": {
+    "finding_count": 0,
+    "findings": [],
+    "font_policy": {
+      "chart_workbook_text_uses": {},
+      "checked_text_script_count": 217,
+      "native_font_rendering_verified": false,
+      "observed_font_families": [
+        "Microsoft YaHei"
+      ],
+      "observed_font_use_counts": {
+        "Microsoft YaHei": 217
+      },
+      "passed": true,
+      "performed": true,
+      "primary_font_families": [
+        "Microsoft YaHei"
+      ],
+      "size_grid": {
+        "increment_pt": 0.5,
+        "nonconforming_uses": 0,
+        "passed": true,
+        "preserved_source_uses": 0
+      }
+    },
+    "semantic_headings_checked_by_slide": {
+      "1": 2,
+      "2": 2,
+      "3": 2,
+      "4": 2,
+      "5": 2,
+      "6": 2,
+      "7": 2,
+      "8": 2,
+      "9": 2,
+      "10": 2,
+      "11": 2,
+      "12": 2,
+      "13": 2,
+      "14": 2,
+      "15": 2
+    },
+    "slide_count": 15,
+    "slide_size_in": [
+      13.3333,
+      7.5
+    ],
+    "speaker_notes_slides_checked": 15,
+    "subtitle_rules": {
+      "checked_slides": 15,
+      "matched_rules": [],
+      "passed": true,
+      "performed": true,
+      "template_sha256": null
+    },
+    "warning_count": 0,
+    "warnings": [],
+    "exitCode": 0,
+    "findingCount": 0,
+    "fontPolicy": {
+      "chart_workbook_text_uses": {},
+      "checked_text_script_count": 217,
+      "native_font_rendering_verified": false,
+      "observed_font_families": [
+        "Microsoft YaHei"
+      ],
+      "observed_font_use_counts": {
+        "Microsoft YaHei": 217
+      },
+      "passed": true,
+      "performed": true,
+      "primary_font_families": [
+        "Microsoft YaHei"
+      ],
+      "size_grid": {
+        "increment_pt": 0.5,
+        "nonconforming_uses": 0,
+        "passed": true,
+        "preserved_source_uses": 0
+      }
+    }
+  },
+  "changedSlides": [
+    1,
+    4,
+    10,
+    11,
+    14
+  ],
+  "newSpeakerNotes": [
+    10,
+    11,
+    14
+  ],
+  "same11FigureBytes": true,
+  "refSHA256": "f4fb0d6318dc95a55607aab389ed2690bedcf22fb888fcded03f653136de4217",
+  "previewPages": 15
+}

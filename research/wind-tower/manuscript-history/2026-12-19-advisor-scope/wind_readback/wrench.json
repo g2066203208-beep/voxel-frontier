@@ -1,0 +1,98 @@
+{
+  "base": "g2066203208-beep/voxel-frontier/255a8f9c5ab4187ac61144dfd511aadcf413a33a/public/thesis-studio/inp-archive/",
+  "P": [
+    0.0,
+    161.36880577351,
+    -7.0729823564514
+  ],
+  "Q": [
+    0.0,
+    160.0,
+    0.0
+  ],
+  "N": 12000,
+  "cases": [
+    {
+      "case": "NTM",
+      "source_sha256": "0361388e12db5e354397b9e01410b6da6df1adad5cfeb60b3a6b19a2bbf60298",
+      "archive": "R55_FULL_WIND_EQ_DIAGNOSTIC/R55_NTM_WIND_EQ_DIAGNOSTIC.zip",
+      "archive_sha256": "461569d8f38f98d66efcd30020b6eae7eaadb519bf0f6457461cfefaf22fc459",
+      "amplitudes_sha256": "c2d6de40b729f8595933ab6bcb36dafd39572857aeb94e791e9415b6228ae39a",
+      "cload_sha256": "cee535750e95ea4612e5971433715ac5a6e3718df3206ba7a1a60f3f20e2f26a",
+      "table_3_11_kN_MNm": [
+        109.847,
+        230.128,
+        1729.85,
+        17.924,
+        12.83,
+        15.885
+      ],
+      "t_peak_s": [
+        410.5,
+        16.450000000000003,
+        512.55,
+        416.0,
+        313.95,
+        512.55
+      ],
+      "table_post_ramp_kN_MNm": [
+        109.847,
+        230.128,
+        1729.85,
+        17.924,
+        12.83,
+        15.885
+      ],
+      "peak_origin_moment_error_Nm": 5.960464477539063e-08,
+      "amplitude_max_abs_difference_N_Nm": [
+        7.275957614183426e-12,
+        8.731149137020111e-11,
+        6.984919309616089e-10,
+        7.450580596923828e-09,
+        5.587935447692871e-09,
+        9.313225746154785e-09
+      ]
+    },
+    {
+      "case": "1ETM",
+      "source_sha256": "4415effc84305a2f7512c633abddbc93c38e0a0a0fc5c182d8ac0f0f762734b5",
+      "archive": "R55_FULL_WIND_EQ_DIAGNOSTIC/R55_1ETM_WIND_EQ_DIAGNOSTIC.zip",
+      "archive_sha256": "f074d5dd48b3585910796fca57d7828076668504cc857f3b798f422bc6bb2ede",
+      "amplitudes_sha256": "bfa7c4dd0b9862162243cfd1847c791f1e5e2adfb82fbe78492e8d9f0baa634a",
+      "cload_sha256": "cee535750e95ea4612e5971433715ac5a6e3718df3206ba7a1a60f3f20e2f26a",
+      "table_3_11_kN_MNm": [
+        153.205,
+        269.856,
+        1945.307,
+        24.938,
+        19.083,
+        18.474
+      ],
+      "t_peak_s": [
+        409.9,
+        59.75,
+        511.85,
+        410.1,
+        313.35,
+        511.85
+      ],
+      "table_post_ramp_kN_MNm": [
+        153.205,
+        269.856,
+        1945.307,
+        24.938,
+        19.083,
+        18.474
+      ],
+      "peak_origin_moment_error_Nm": 5.960464477539063e-08,
+      "amplitude_max_abs_difference_N_Nm": [
+        1.0913936421275139e-11,
+        8.731149137020111e-11,
+        5.820766091346741e-10,
+        7.450580596923828e-09,
+        7.450580596923828e-09,
+        5.587935447692871e-09
+      ]
+    }
+  ]
+}
