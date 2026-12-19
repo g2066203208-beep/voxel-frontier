@@ -11,7 +11,7 @@
     const res = await fetch("./review-status.json", {cache:"no-store"});
     if (!res.ok) throw Error("HTTP " + res.status);
     const data = await res.json();
-    if (data.revision !== "V31-R52-07" || !data.current_docx_pdf_verified || data.downloads?.length !== 5)
+    if (data.revision !== "V31-R52-08" || !data.current_docx_pdf_verified || data.downloads?.length !== 5)
       throw Error("Version mismatch");
     box.dataset.revision = data.revision;
     const nav = el("nav");
