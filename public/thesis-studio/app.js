@@ -40,7 +40,7 @@ window.scrollTo({top:0,behavior:"auto"});
 function closeSidebar(){const sb=$("#sidebar");sb.classList.remove("open");$("#overlay").hidden=true;$("#menu-toggle").setAttribute("aria-expanded","false");}
 function renderNav(){const nav=$("#nav");clear(nav);const groups=["总控","研究准备","荷载环境","结构与耦合","学术成果"];for(const g of groups){const sec=E("div","nav-group");sec.append(E("div","nav-heading",g));for(const m of state.catalog.modules.filter(x=>x.group===g)){const b=E("button","nav-link");b.type="button";b.dataset.view=m.id;b.append(E("span","nav-number",m.short),E("span","",m.title));b.addEventListener("click",()=>go(m.id));sec.append(b);}nav.append(sec);}
 const tools=E("div","nav-group");tools.append(E("div","nav-heading","资料与写作"));
-for(const [id,no,title] of [["evidence","16","ERA5 · 地震 · 原始数据"],["thesis","17","六章论文 · 完整原文"],["figures","18","科研原图 · 图集"],["library","19","文件资料 · 研究档案"],["notes","20","论文写作 · 科研记录"]]){
+for(const [id,no,title] of [["evidence","16","ERA5 · 地震 · 原始数据"],["thesis","17","学位论文 · 当前审阅稿"],["figures","18","科研原图 · 图集"],["library","19","文件资料 · 研究档案"],["notes","20","论文写作 · 科研记录"]]){
  const button=E("button","nav-link");button.type="button";button.dataset.view=id;
  button.append(E("span","nav-number",no),E("span","",title));
  button.addEventListener("click",()=>go(id));tools.append(button);
@@ -101,5 +101,5 @@ document.querySelectorAll("[data-notes-section]").forEach(b=>b.addEventListener(
  const frame=$("#notes-frame");frame.src="../research-notes.html#"+page;
 }));
 window.addEventListener("hashchange",()=>{const id=decodeURIComponent(location.hash.slice(1)||"overview");if(state.catalog&&id!==state.view)go(id);});}
-async function init(){bind();try{const res=await fetch("./data/catalog.json",{cache:"no-store"});if(!res.ok)throw Error("HTTP "+res.status);const c=await res.json();if(!c||!Array.isArray(c.modules)||!Array.isArray(c.datasets)||!Array.isArray(c.reports))throw Error("Invalid catalog");state.catalog=c;$("#command-link").href=c.meta.command;renderNav();renderCounters();renderFilters();renderCards();window.JYFigures?.overview();go(decodeURIComponent(location.hash.slice(1)||"overview"));}catch(err){const main=$("#overview-view");clear(main);const section=E("div","empty-results","资料目录加载失败。");main.append(section);console.error("Catalog unavailable",err);}}
+async function init(){bind();try{const res=await fetch("./data/catalog.json",{cache:"no-store"});if(!res.ok)throw Error("HTTP "+res.status);const c=await res.json();if(!c||!Array.isArray(c.modules)||!Array.isArray(c.datasets)||!Array.isArray(c.reports))throw Error("Invalid catalog");state.catalog=c;$("#command-link").href="https://github.com/g2066203208-beep/voxel-frontier/issues/52";renderNav();renderCounters();renderFilters();renderCards();window.JYFigures?.overview();go(decodeURIComponent(location.hash.slice(1)||"overview"));}catch(err){const main=$("#overview-view");clear(main);const section=E("div","empty-results","资料目录加载失败。");main.append(section);console.error("Catalog unavailable",err);}}
 init();
