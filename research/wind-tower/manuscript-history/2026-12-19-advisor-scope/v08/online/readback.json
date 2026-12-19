@@ -1,0 +1,1321 @@
+{
+  "ok": true,
+  "version": "V31-R52-08",
+  "reference_commit": "ccb72348544e2dd3bb34187df6e80ae150199cda",
+  "reference_counts": {
+    "git_figure_blobs": 85,
+    "print_mirror_digests": 2
+  },
+  "scope": "all_local",
+  "source": {
+    "path": "editor-data/manuscript-advisor-v31.json",
+    "kind": "source",
+    "attempts": 1,
+    "ok": true,
+    "http": 200,
+    "mime": "application/json",
+    "bytes": 531648,
+    "sha256": "cfa8a08c13ad154fb6b2f98ecfd06011abfb08ea17a242da072ff51bb1ad837a"
+  },
+  "editor": {
+    "counts": {
+      "blocks": 1050,
+      "figures": 87,
+      "tables": 78,
+      "equations": 66
+    },
+    "by_chapter": [
+      {
+        "chapter": "front",
+        "figures": 0,
+        "tables": 0,
+        "equations": 0
+      },
+      {
+        "chapter": "01",
+        "figures": 4,
+        "tables": 1,
+        "equations": 0
+      },
+      {
+        "chapter": "02",
+        "figures": 13,
+        "tables": 11,
+        "equations": 7
+      },
+      {
+        "chapter": "03",
+        "figures": 41,
+        "tables": 35,
+        "equations": 47
+      },
+      {
+        "chapter": "04",
+        "figures": 16,
+        "tables": 15,
+        "equations": 5
+      },
+      {
+        "chapter": "05",
+        "figures": 13,
+        "tables": 16,
+        "equations": 7
+      },
+      {
+        "chapter": "06",
+        "figures": 0,
+        "tables": 0,
+        "equations": 0
+      }
+    ],
+    "checks": {
+      "revision": true,
+      "current_source": true,
+      "chapter_order": true,
+      "figure_numbers": true,
+      "table_numbers": true,
+      "equation_numbers": true,
+      "table_rows": true,
+      "equation_content": true,
+      "counts": true,
+      "unique_local_figures": true,
+      "all_figure_paths_and_ids": true,
+      "mirror_ids": true
+    },
+    "local_figures": 87,
+    "mirror_paths": {
+      "1-2": "thesis-figures/V31-R52-06/dong-fig2.jpg",
+      "1-3": "thesis-figures/V31-R52-06/xing-fig9.png"
+    }
+  },
+  "resources": [
+    {
+      "path": "thesis-figures/V31-R52-06/capacity.png",
+      "kind": "new_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/png",
+      "bytes": 172641,
+      "sha256": "04a3495eacd2749c0d316d7020976c1edbf35b9b719749d89f03e64d2c0a6e0e",
+      "format": "PNG",
+      "size_px": [
+        2200,
+        1144
+      ]
+    },
+    {
+      "path": "thesis-figures/V31-R52-06/dong-fig2.jpg",
+      "kind": "mirror_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/jpeg",
+      "bytes": 189908,
+      "sha256": "f22801c81ace8dff546f0267f270e5ed7b5d6a36fdeedf0fc06902c547088348",
+      "format": "JPEG",
+      "size_px": [
+        1034,
+        1462
+      ]
+    },
+    {
+      "path": "thesis-figures/V31-R52-06/xing-fig9.png",
+      "kind": "mirror_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/png",
+      "bytes": 509863,
+      "sha256": "6ed90f0880df1a46a41ca1d12bad82cd26392f146d798b46a4e5465938b8fa89",
+      "format": "PNG",
+      "size_px": [
+        1351,
+        1178
+      ]
+    },
+    {
+      "path": "thesis-figures/V31-R52-06/route.png",
+      "kind": "new_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/png",
+      "bytes": 344434,
+      "sha256": "58264c16153a6ef29a061f785e81b6af82673e12e95ec3206dcc98cde3628ff4",
+      "format": "PNG",
+      "size_px": [
+        2680,
+        2000
+      ]
+    },
+    {
+      "path": "thesis-figures/V31-R52-07/R57_model_plate.png",
+      "kind": "new_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/png",
+      "bytes": 847793,
+      "sha256": "6c4d8019d527ebce1a386cbbf1922e3dd0220bd9c929022eafa40874e8dc0606",
+      "format": "PNG",
+      "size_px": [
+        2880,
+        1860
+      ]
+    },
+    {
+      "path": "thesis-figures/V31-R52-06/R57_observations.png",
+      "kind": "new_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/png",
+      "bytes": 242880,
+      "sha256": "23f51bcc3de9fb58115f324ba7c99a0e59315b7ba2547db9b91bc772ed0d54c0",
+      "format": "PNG",
+      "size_px": [
+        2104,
+        2878
+      ]
+    },
+    {
+      "path": "thesis-figures/V31-R52-06/R4_modes.png",
+      "kind": "new_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/png",
+      "bytes": 105736,
+      "sha256": "8f7b1cd7ab416b05fa0ceb14b218ad031827d19fe72f9bff1acee8bf68cf67a5",
+      "format": "PNG",
+      "size_px": [
+        2340,
+        3210
+      ]
+    },
+    {
+      "path": "thesis-figures/V31-R52-06/blade.png",
+      "kind": "new_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/png",
+      "bytes": 123195,
+      "sha256": "b254bbc3ff4126f99bf38a137b445c92894df28889fe762c090175b05262c04d",
+      "format": "PNG",
+      "size_px": [
+        2200,
+        821
+      ]
+    },
+    {
+      "path": "thesis-figures/V31-R52-06/pulse_velocity.png",
+      "kind": "new_figure",
+      "attempts": 2,
+      "ok": true,
+      "http": 200,
+      "mime": "image/png",
+      "bytes": 307903,
+      "sha256": "766c04ded598ed27bc76671cd0636bc5923d403b95234dca71195b3c4a63cd8f",
+      "format": "PNG",
+      "size_px": [
+        2386,
+        1497
+      ]
+    },
+    {
+      "path": "thesis-figures/V31-R52-06/ir120_height.png",
+      "kind": "new_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/png",
+      "bytes": 352127,
+      "sha256": "17dff8dd40e0ec2eaf52895f7e4b56ef120cee2e72b710b7788fdeaae5fd170a",
+      "format": "PNG",
+      "size_px": [
+        2528,
+        2103
+      ]
+    },
+    {
+      "path": "downloads/V31-R52-08/Thesis.docx",
+      "kind": "download",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "bytes": 34066294,
+      "sha256": "7acc568473d17443f36c1da80b497d1c6fe3bd3eeafa68f9830ab732611bbc0d"
+    },
+    {
+      "path": "downloads/V31-R52-08/Thesis.pdf",
+      "kind": "download",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "application/pdf",
+      "bytes": 19016239,
+      "sha256": "2128b226ed5ac1db08154eee7208ff3a23b787619a45c9cb7595bbc6e20f9ba6"
+    },
+    {
+      "path": "downloads/V31-R52-08/Advisor.docx",
+      "kind": "download",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "bytes": 47750,
+      "sha256": "bf1106ffa6ad6214e0689c7cc948ebaf91dc569ddf06414ee8afdaf6e4226db5"
+    },
+    {
+      "path": "downloads/V31-R52-08/Advisor.pdf",
+      "kind": "download",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "application/pdf",
+      "bytes": 298904,
+      "sha256": "04483966ac75810152ded43a446b34f297e265423ba6976de6dfb077e7420897"
+    },
+    {
+      "path": "downloads/V31-R52-08/Advisor.pptx",
+      "kind": "download",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "bytes": 4548588,
+      "sha256": "2bf8ae3bb748d68fee42eda8d849be453f8a139e6d9d08f7f01ccd497b8039a0"
+    },
+    {
+      "path": "thesis-figures/R57_front_elevation_annotated.jpg",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/jpeg",
+      "bytes": 682377,
+      "sha256": "ad28c3f4e20bd66aaf5de46fdedfdbdcf40540dc365576172e39f6043f0c63b5",
+      "format": "JPEG",
+      "size_px": [
+        2240,
+        5580
+      ]
+    },
+    {
+      "path": "thesis-figures/图2-2 C65与C70混凝土应力—应变及损伤因子—应变曲线.svg",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/svg+xml",
+      "bytes": 20358,
+      "sha256": "b06601603c9191d844d102297662f6c85b5567a57ef14afe2f498ddf69ace2ad",
+      "format": "SVG"
+    },
+    {
+      "path": "thesis-figures/R57_prestress_anchorage_detail.jpg",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/jpeg",
+      "bytes": 902793,
+      "sha256": "e3eed60c2d5f7d54848f0deed35cc5e4bbc5184c55855528acc54c07d6d68238",
+      "format": "JPEG",
+      "size_px": [
+        5420,
+        3020
+      ]
+    },
+    {
+      "path": "thesis-figures/图2-7 两组历史推覆算例塔顶反力—位移曲线（归档图数字化重绘）.png",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/png",
+      "bytes": 78875,
+      "sha256": "e0ed3354a7c260c24039a0cac6810a1e1ac9ec46229be27e3969967ede144fde",
+      "format": "PNG",
+      "size_px": [
+        1654,
+        1028
+      ]
+    },
+    {
+      "path": "thesis-figures/V31-R52-Frequency.png",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/png",
+      "bytes": 48557,
+      "sha256": "e4262086b0b6b3dc1c7b253be2bf66b2bb3534ad5c776c2e2cb04c2f514915d4",
+      "format": "PNG",
+      "size_px": [
+        1628,
+        616
+      ]
+    },
+    {
+      "path": "thesis-figures/图2-10 前30阶模态累计有效质量参与率.png",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/png",
+      "bytes": 49695,
+      "sha256": "ba9594ce6b8beb5071d392f4e7ec9ac5d52d60f0c7cffc8cc83f794b37b013e8",
+      "format": "PNG",
+      "size_px": [
+        1654,
+        1108
+      ]
+    },
+    {
+      "path": "thesis-figures/modal-loads-20261218/tower_first_pair.png",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/png",
+      "bytes": 82247,
+      "sha256": "336d42365c5203a89a1cb123435ebf7109d8c4a31e1e80df4ccfc0e6c4957a9b",
+      "format": "PNG",
+      "size_px": [
+        1235,
+        1178
+      ]
+    },
+    {
+      "path": "thesis-figures/V31-R52-05/modal_partition.png",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/png",
+      "bytes": 77726,
+      "sha256": "4917ad522c6e5bfc7dd0ca30a7167a6b265f3b229c466cfa785b0b6e49a67faf",
+      "format": "PNG",
+      "size_px": [
+        1807,
+        855
+      ]
+    },
+    {
+      "path": "thesis-figures/V31-advisor18-modal-mass.svg",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/svg+xml",
+      "bytes": 3296,
+      "sha256": "c9ebc891e731291a871b41d8a48a4649f1399ab9bdc65aa67da0acab0d0008e6",
+      "format": "SVG"
+    },
+    {
+      "path": "thesis-figures/V31-R52-05/modal_profiles.png",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/png",
+      "bytes": 141664,
+      "sha256": "22827d92357ab4a416f7a2908d7fd907c977df8cef7c3984c0faca8419929735",
+      "format": "PNG",
+      "size_px": [
+        1947,
+        911
+      ]
+    },
+    {
+      "path": "thesis-figures/图3-1 2005—2025年ERA5年平均风速变化.svg",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/svg+xml",
+      "bytes": 14899,
+      "sha256": "4044d754dadff6c7de3bcefcf48f6bbd83d70478f5548aa0d8ed1814752386fc",
+      "format": "SVG"
+    },
+    {
+      "path": "thesis-figures/图3-2 2005—2025年ERA5 100 m逐小时风速经验超越曲线.svg",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/svg+xml",
+      "bytes": 31685,
+      "sha256": "5dbb8232cdbc549b0c8e998b851549e4700d8481bea894803bc26582d265d6f4",
+      "format": "SVG"
+    },
+    {
+      "path": "thesis-figures/图3-3 2005—2025年ERA5月平均风速气候态.svg",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/svg+xml",
+      "bytes": 15624,
+      "sha256": "d0a5f214972d59e5e02dd1ebe354b84fc7df5ec6026098ace5714f0ca6cced1b",
+      "format": "SVG"
+    },
+    {
+      "path": "thesis-figures/图3-4 2005—2025年ERA5 100 m风速—风向联合频率玫瑰图.svg",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/svg+xml",
+      "bytes": 68700,
+      "sha256": "a824210adccd3317132e37380362d3254b32a93509411e0046ddb2e38cac9c30",
+      "format": "SVG"
+    },
+    {
+      "path": "thesis-figures/图3-5 ERA5高风样本（V100≥P95=8.385 m-s）方向玫瑰图.svg",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/svg+xml",
+      "bytes": 27634,
+      "sha256": "6efddd4b120e8c4767a3adb9b0bd24914a0a4214bf50c71ab3faf1d541a0477d",
+      "format": "SVG"
+    },
+    {
+      "path": "thesis-figures/图3-6 ERA5 10—100 m逐时风切变指数分布.svg",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/svg+xml",
+      "bytes": 24547,
+      "sha256": "c5aa8340ec1f4fad5983b9d4b2470d6333bcb4b34ec853782fba14ea090943eb",
+      "format": "SVG"
+    },
+    {
+      "path": "thesis-figures/图3-7 160 m风速外推与项目公开值交叉核查.svg",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/svg+xml",
+      "bytes": 9835,
+      "sha256": "a91173096d7a3a8f6f06f6fc4869059968b0deaf9240555f09599efbb433ccf4",
+      "format": "SVG"
+    },
+    {
+      "path": "thesis-figures/图3-8 ERA5年最大风速GEV返回水平敏感性.svg",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/svg+xml",
+      "bytes": 16271,
+      "sha256": "881182a8e4bc3a84586ae99aaadbb50ff88108bfb3efb029efab5175bd410091",
+      "format": "SVG"
+    },
+    {
+      "path": "wind-figures/wind36-review/era5-coverage.svg",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/svg+xml",
+      "bytes": 5321,
+      "sha256": "bd5dfe2c40382fba21d3b03a8aa33ca7ba8793695d8ed5baaa6ac0a24fcbccd1",
+      "format": "SVG"
+    },
+    {
+      "path": "thesis-figures/图3-9 随机风场离散示意图.svg",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/svg+xml",
+      "bytes": 287355,
+      "sha256": "ed6fb5f9df43ffc3d8ccfa668268ab0e68bffd9fb885b77a632604714200dd95",
+      "format": "SVG"
+    },
+    {
+      "path": "thesis-figures/图3-10 轮毂中心纵向风速时程.png",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/png",
+      "bytes": 263097,
+      "sha256": "272dcc3206cbad30d26d698702a7cfe272e9cc62a0d5455667cb3bf6f7302740",
+      "format": "PNG",
+      "size_px": [
+        2146,
+        1170
+      ]
+    },
+    {
+      "path": "thesis-figures/图3-11 轮毂中心风速自谱与Kaimal目标谱对比.png",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/png",
+      "bytes": 147978,
+      "sha256": "0e7a6c9dd0ef79ec3b2567e243e21b2d25dae6c4fca11f56dfbf21664c2e7575",
+      "format": "PNG",
+      "size_px": [
+        2178,
+        850
+      ]
+    },
+    {
+      "path": "thesis-figures/图3-12 额定风速下两种湍流输入的平均纵向风速和湍流强度剖面.png",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/png",
+      "bytes": 126401,
+      "sha256": "40b5808fa4b8df6d2849bfcf510cda727444fa69c1d4f84481f06d003159f1a0",
+      "format": "PNG",
+      "size_px": [
+        2066,
+        978
+      ]
+    },
+    {
+      "path": "wind-figures/wind36-review/a/02-wind-time.webp",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/webp",
+      "bytes": 132814,
+      "sha256": "1692e1b33ec7f2fbb428928e15dd4df2a03b25a1abec1b156762c12b2fb3bf68",
+      "format": "WEBP",
+      "size_px": [
+        1400,
+        840
+      ]
+    },
+    {
+      "path": "wind-figures/wind36-review/a/03-kaimal.webp",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/webp",
+      "bytes": 47240,
+      "sha256": "639574ddef5a501c7adf041765df3636ea53b4c20f06288835b037f9642e5d95",
+      "format": "WEBP",
+      "size_px": [
+        1400,
+        560
+      ]
+    },
+    {
+      "path": "thesis-figures/图3-13 环形流管与叶片展向离散示意图.svg",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/svg+xml",
+      "bytes": 5579,
+      "sha256": "444ddebb2c779a3b578588c8fbf01608d1a353e5fef71308ba7afa318cd21604",
+      "format": "SVG"
+    },
+    {
+      "path": "thesis-figures/图3-15 额定风速下塔身纵向风阻线荷载沿高程分布.svg",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/svg+xml",
+      "bytes": 80782,
+      "sha256": "31391be0d3b88bf318c55d349600a0139aa5c4e49b80da33c30d82ab6dcbdd94",
+      "format": "SVG"
+    },
+    {
+      "path": "thesis-figures/图3-16 额定风速下塔身风阻合力及基底一阶矩时程.svg",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/svg+xml",
+      "bytes": 494170,
+      "sha256": "4ccac5a3817ca4cb39ff8dee78b72d189c2a5a1beee466d34f82e64f6b0b18d5",
+      "format": "SVG"
+    },
+    {
+      "path": "thesis-figures/图3-17 不同参考风速下塔身风阻峰值及阻力系数敏感性.svg",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/svg+xml",
+      "bytes": 7363,
+      "sha256": "bf0c0667bc1c2eb0f93381e892468e772f175d4668ccf030724f6b7e653dce23",
+      "format": "SVG"
+    },
+    {
+      "path": "thesis-figures/图3-21 三组参考风速下NTM与ETM整机峰值响应比较.svg",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/svg+xml",
+      "bytes": 8590,
+      "sha256": "f97e8b202b8e3b8d9d1ba16587a347a1425002bb0c0104eeb4a136738fae0681",
+      "format": "SVG"
+    },
+    {
+      "path": "wind-figures/wind36-review/a/05-response.webp",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/webp",
+      "bytes": 137958,
+      "sha256": "e953e6f09926fddfddb3c797dbf595c17a8a86c18ddd68cdf17200d993a2e8b9",
+      "format": "WEBP",
+      "size_px": [
+        1400,
+        952
+      ]
+    },
+    {
+      "path": "wind-figures/wind36-review/a/06-stat.webp",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/webp",
+      "bytes": 42628,
+      "sha256": "7648a27011a9ae09ede28939369cb66863360bd44fe7381230b81c283c69e2ac",
+      "format": "WEBP",
+      "size_px": [
+        1540,
+        532
+      ]
+    },
+    {
+      "path": "wind-figures/wind36-review/a/07-load-psd.webp",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/webp",
+      "bytes": 40616,
+      "sha256": "fdb686d8133678d88ec056b095f7ab6e1a8c390e79b00e20b52bcf85b1fbbee7",
+      "format": "WEBP",
+      "size_px": [
+        1320,
+        440
+      ]
+    },
+    {
+      "path": "thesis-figures/图3-18 额定风速下RNA参考点六分量等效气动荷载时程.svg",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/svg+xml",
+      "bytes": 1370878,
+      "sha256": "65ced815193651558a18b5283d4e20fe99b49be05008aeb418eff484181a8ff3",
+      "format": "SVG"
+    },
+    {
+      "path": "thesis-figures/V31-R52-05/modal_fit.png",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/png",
+      "bytes": 126318,
+      "sha256": "032ad2db9bc1f211eb4f821684f577ff6ed95d0ba806918286a0930a1c03bbce",
+      "format": "PNG",
+      "size_px": [
+        1807,
+        925
+      ]
+    },
+    {
+      "path": "thesis-figures/图3-33 低预压配置下纯风起始段的塔顶位移和加速度对照.png",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/png",
+      "bytes": 277509,
+      "sha256": "a8d9e44292779a786029aa7984005e6ceb64a92cc7873f166d39297081e091c4",
+      "format": "PNG",
+      "size_px": [
+        2210,
+        1426
+      ]
+    },
+    {
+      "path": "thesis-figures/V25-风荷载向塔架模型传递路径.svg",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/svg+xml",
+      "bytes": 5432,
+      "sha256": "0b110ba3bc22c465884cac6f4ba6140dd407fa2907309d81d328086e85e2ebc2",
+      "format": "SVG"
+    },
+    {
+      "path": "thesis-figures/图3-29 七组基准地震动双水平加速度时程.png",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/png",
+      "bytes": 1064648,
+      "sha256": "d423b73fd63caec86acbe797f03d8387a5743927b1a60a9be4475973929df81d",
+      "format": "PNG",
+      "size_px": [
+        4023,
+        4203
+      ]
+    },
+    {
+      "path": "thesis-figures/图3-30 七组基准地震动功率谱密度.png",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/png",
+      "bytes": 1169418,
+      "sha256": "d36e7209921f4cb3004eda20d7986ff4605d9500549614b9a760ed280da52038",
+      "format": "PNG",
+      "size_px": [
+        4023,
+        4203
+      ]
+    },
+    {
+      "path": "thesis-figures/图3-31 七组基准地震动反应谱及参数化研究目标谱.png",
+      "kind": "historical_figure",
+      "attempts": 2,
+      "ok": true,
+      "http": 200,
+      "mime": "image/png",
+      "bytes": 546467,
+      "sha256": "c8c91bc908f57c75dbe78f70e705652db356c93ee03925f13217f0b8cce2f305",
+      "format": "PNG",
+      "size_px": [
+        4023,
+        2283
+      ]
+    },
+    {
+      "path": "thesis-figures/V31-stage2-wind-thrust-moment.svg",
+      "kind": "historical_figure",
+      "attempts": 2,
+      "ok": true,
+      "http": 200,
+      "mime": "image/svg+xml",
+      "bytes": 5887,
+      "sha256": "2581db1614cab0f7380b466e7ceca54768452475e77af6242a9f5e735853eeaf",
+      "format": "SVG"
+    },
+    {
+      "path": "thesis-figures/V31-stage2-scaled-spectra.svg",
+      "kind": "historical_figure",
+      "attempts": 2,
+      "ok": true,
+      "http": 200,
+      "mime": "image/svg+xml",
+      "bytes": 13347,
+      "sha256": "4a073774a3b66cb463842a03876e680608ffd736aee08bc2e2aa1d146182a3ef",
+      "format": "SVG"
+    },
+    {
+      "path": "thesis-figures/V31-advisor18-operating-moment.svg",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/svg+xml",
+      "bytes": 4518,
+      "sha256": "71eb61ea7bd0091a0f9e5bb49a5f588861913e36aea6c91e5c94c8ba6f9a839f",
+      "format": "SVG"
+    },
+    {
+      "path": "thesis-figures/V32-highwind-native-comparison.svg",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/svg+xml",
+      "bytes": 4746,
+      "sha256": "d00dc1d49827906d2e6e2d35260fc8d85d8f7741a6d3151b272f29600632f30d",
+      "format": "SVG"
+    },
+    {
+      "path": "thesis-figures/V33-tower-profile.svg",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/svg+xml",
+      "bytes": 7656,
+      "sha256": "cefeddd6b23a506b194ac9e3335f915abea618e80ca8981b97aa1ffc109a2788",
+      "format": "SVG"
+    },
+    {
+      "path": "thesis-figures/V33-seismic-fit.svg",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/svg+xml",
+      "bytes": 12377,
+      "sha256": "dc7673757121c51d0c73f3771fc2baba41529fa7a22723e4488e7d38991821a1",
+      "format": "SVG"
+    },
+    {
+      "path": "thesis-figures/V34-rna-transfer-comparison.svg",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/svg+xml",
+      "bytes": 11602,
+      "sha256": "aa8d993a234a1835bca1277769af98b297f7f3292c4e451e59ba431e85243e59",
+      "format": "SVG"
+    },
+    {
+      "path": "thesis-figures/V35-external-moment-history-psd.svg",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/svg+xml",
+      "bytes": 209622,
+      "sha256": "505183a1e51a7fee0309eda917afe8eab2e99c2bb7b0f34cfd2787b4c0217536",
+      "format": "SVG"
+    },
+    {
+      "path": "thesis-figures/V31-R52-05/spectrum_minimax.png",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/png",
+      "bytes": 61237,
+      "sha256": "e482acd9248977a1fd5181715ad9b39dacefcef528483187b9b986b8eadf3ea2",
+      "format": "PNG",
+      "size_px": [
+        1891,
+        827
+      ]
+    },
+    {
+      "path": "thesis-figures/图4-1 两种风输入下七组地震对应的震后峰值.png",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/png",
+      "bytes": 117118,
+      "sha256": "941cbaf92320faa8031a1ede0342f2fab241336b3b3a1473cc43957495de7b0f",
+      "format": "PNG",
+      "size_px": [
+        1980,
+        684
+      ]
+    },
+    {
+      "path": "thesis-figures/图4-2 设计配置下14个联合工况在三项需求中的名次（1为最大）.png",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/png",
+      "bytes": 85721,
+      "sha256": "5fdd7009076c256d1066d8e41ba48ea2d864f664236aca4e6bbe2b3577865308",
+      "format": "PNG",
+      "size_px": [
+        1411,
+        1147
+      ]
+    },
+    {
+      "path": "thesis-figures/图4-3 极端湍流与EQ01～EQ04联合作用下两种预压配置的塔顶水平相对位移时程.png",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/png",
+      "bytes": 766488,
+      "sha256": "7037fa774e26e0f46f07fa299384fe169bc1fe4cfa3dd4d8b41403342d366923",
+      "format": "PNG",
+      "size_px": [
+        2194,
+        1947
+      ]
+    },
+    {
+      "path": "thesis-figures/图4-4 极端湍流与EQ05～EQ07联合作用下两种预压配置的塔顶水平相对位移时程.png",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/png",
+      "bytes": 604202,
+      "sha256": "be6bb72188584886bb561a151fd0d5ad50fe43ddbb2db2ff27591a2a86d01616",
+      "format": "PNG",
+      "size_px": [
+        2194,
+        1461
+      ]
+    },
+    {
+      "path": "thesis-figures/图4-5 极端湍流与EQ01～EQ04联合作用下两种预压配置的塔顶水平绝对加速度时程.png",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/png",
+      "bytes": 1235098,
+      "sha256": "21a249a4d731c260b904e303b2fa3073aef7db3b8ce58cf2329406708bd9904c",
+      "format": "PNG",
+      "size_px": [
+        2194,
+        1947
+      ]
+    },
+    {
+      "path": "thesis-figures/图4-6 极端湍流与EQ05～EQ07联合作用下两种预压配置的塔顶水平绝对加速度时程.png",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/png",
+      "bytes": 864634,
+      "sha256": "6183c6ef20497ad65bd9835f0dcfd63b5fd528dff22c890fd5331efda3a1d682",
+      "format": "PNG",
+      "size_px": [
+        2194,
+        1461
+      ]
+    },
+    {
+      "path": "thesis-figures/图5-1 阻尼及起震时刻对三项联合响应包络变化率的影响.png",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/png",
+      "bytes": 57733,
+      "sha256": "df1f00116397b6c3ae34575c822086dba3610183ffac5fb3f1db4bbea5f26aa7",
+      "format": "PNG",
+      "size_px": [
+        1599,
+        783
+      ]
+    },
+    {
+      "path": "thesis-figures/筋束配置与风震响应包络.png",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/png",
+      "bytes": 178774,
+      "sha256": "f401e17307f1b3d9dc52f06ddbf6044b79519093788ac397f3f54b839cba9524",
+      "format": "PNG",
+      "size_px": [
+        2250,
+        975
+      ]
+    },
+    {
+      "path": "thesis-figures/地震到时与筋束设计取舍.png",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/png",
+      "bytes": 287727,
+      "sha256": "bb20908f087467bd9f1133f39392c9d606aa0df07610c26238a167fcd4bf5d19",
+      "format": "PNG",
+      "size_px": [
+        2160,
+        1680
+      ]
+    },
+    {
+      "path": "thesis-figures/地震动幅值与控制台站.png",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/png",
+      "bytes": 106713,
+      "sha256": "0d29d658c4b3eb46c37ca4b2289dc1627b5ef33c2f819305100a431de7374504",
+      "format": "PNG",
+      "size_px": [
+        2400,
+        990
+      ]
+    },
+    {
+      "path": "thesis-figures/V31-stage3-height-section.svg",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/svg+xml",
+      "bytes": 16906,
+      "sha256": "3efc14cb79379f1eb9b1ad264a9435d69392596dae72b97781d80b4a4ca090e0",
+      "format": "SVG"
+    },
+    {
+      "path": "thesis-figures/V31-stronger-spectrum-response-20261218.svg",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/svg+xml",
+      "bytes": 14200,
+      "sha256": "52fbe259aba9d971bce99c613e37ed2389f94a665f0a1de0a317f3e09044f9d9",
+      "format": "SVG"
+    },
+    {
+      "path": "thesis-figures/V31-R52-EQ07.png",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/png",
+      "bytes": 301724,
+      "sha256": "b800dcb4038d623e3ae04a2fa286aaf6f018e301d9de15e773e17f9be05cbaec",
+      "format": "PNG",
+      "size_px": [
+        1769,
+        949
+      ]
+    },
+    {
+      "path": "thesis-figures/V31-R52-05/wind_native.png",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/png",
+      "bytes": 738923,
+      "sha256": "8abe6d9de4f9d1d5c532f0a9d5c4ab7aec12c53722ea1d89103fe13ecb217015",
+      "format": "PNG",
+      "size_px": [
+        2003,
+        1303
+      ]
+    },
+    {
+      "path": "thesis-figures/V31-R52-05/earthquake_native.png",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/png",
+      "bytes": 490809,
+      "sha256": "f371cd558006778cf5e0ecbdbe9f71ab0b117a214277deca7e27d2dd23d03264",
+      "format": "PNG",
+      "size_px": [
+        2003,
+        1303
+      ]
+    },
+    {
+      "path": "thesis-figures/native-flange-reuse-20261217/flange-full-ring.png",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/png",
+      "bytes": 203637,
+      "sha256": "d119b344d313e1234e2793b08bb9ff053d69deff520aa4bf6f8e9b938a1e6671",
+      "format": "PNG",
+      "size_px": [
+        2304,
+        940
+      ]
+    },
+    {
+      "path": "thesis-figures/native-flange-reuse-20261217/flange-critical-region.png",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/png",
+      "bytes": 207418,
+      "sha256": "22dd8afbcc91a5105cbb36e8bb0eafd94e1804674a65850d366ba4801de660e3",
+      "format": "PNG",
+      "size_px": [
+        2304,
+        940
+      ]
+    },
+    {
+      "path": "thesis-figures/native-flange-reuse-20261217/flange-same-phase.png",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/png",
+      "bytes": 202958,
+      "sha256": "367b0e99431aa354dc2cd1e82d33dc759bea62e8546fc3d26771eb197e70dd9c",
+      "format": "PNG",
+      "size_px": [
+        2304,
+        940
+      ]
+    },
+    {
+      "path": "thesis-figures/flange-return-20261217/combined-thickness-components.svg",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/svg+xml",
+      "bytes": 44857,
+      "sha256": "9493816f85a590883b236f52f6a365f52f41f6057ed24cbab9b4d4c6a3a6f663",
+      "format": "SVG"
+    },
+    {
+      "path": "thesis-figures/flange-return-20261217/pilot-peeq-history.svg",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/svg+xml",
+      "bytes": 48857,
+      "sha256": "c485a1e25c891a379e583dc0ae60bf6e17bc881e528690074ca3dda7c5fc6b96",
+      "format": "SVG"
+    },
+    {
+      "path": "thesis-figures/inner-ring-20261217/thickness.svg",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/svg+xml",
+      "bytes": 11234,
+      "sha256": "c9441287d3c670550a7db99a9c5582b221ab68f15226efd9b35b516c4f6dc516",
+      "format": "SVG"
+    },
+    {
+      "path": "thesis-figures/inner-ring-20261217/radial-stress.svg",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/svg+xml",
+      "bytes": 4597,
+      "sha256": "f2df144fb015d10721d2aba8ff80fc772d459804e5e46ee072e037dddeb80782",
+      "format": "SVG"
+    },
+    {
+      "path": "thesis-figures/inner-ring-20261217/peak-history.svg",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/svg+xml",
+      "bytes": 6733,
+      "sha256": "2501c7b989428350b503495d1af73a01ac52fc0e68c245e9e8ab527a7ff6c69c",
+      "format": "SVG"
+    },
+    {
+      "path": "thesis-figures/V31-R52-05/flange_viewer_pair.png",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/png",
+      "bytes": 912583,
+      "sha256": "0a3fd5b3f137b7e3ec99c85ca67aafa22e5f4aa2331c3bd35bfcd3880569616f",
+      "format": "PNG",
+      "size_px": [
+        2160,
+        1680
+      ]
+    },
+    {
+      "path": "thesis-figures/V31-R52-Anchor.png",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/png",
+      "bytes": 360449,
+      "sha256": "85620a99001db05f163191b5a31193506e2f3dda80c59529fa488e5fef10e072",
+      "format": "PNG",
+      "size_px": [
+        2790,
+        1620
+      ]
+    },
+    {
+      "path": "thesis-figures/V31-R52-05/flange_time.png",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/png",
+      "bytes": 264207,
+      "sha256": "e3ea9b40e6262a5429eb59ea30bbd4733da10309a800c4fa95127efb173b9cb8",
+      "format": "PNG",
+      "size_px": [
+        1891,
+        1191
+      ]
+    },
+    {
+      "path": "thesis-figures/V31-R52-05/joint_viewer.png",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/png",
+      "bytes": 353729,
+      "sha256": "510240e11236f8fc23b623808355927540aabc4e7a001a65404d154fed958d57",
+      "format": "PNG",
+      "size_px": [
+        2160,
+        1680
+      ]
+    },
+    {
+      "path": "thesis-figures/V31-R52-05/anchor_peeq_points.png",
+      "kind": "historical_figure",
+      "attempts": 1,
+      "ok": true,
+      "http": 200,
+      "mime": "image/png",
+      "bytes": 138429,
+      "sha256": "41998a3ddff71190e5a671e000e108d03e6e05e3d840ef39202b8b14b381bec5",
+      "format": "PNG",
+      "size_px": [
+        2027,
+        776
+      ]
+    }
+  ],
+  "summary": {
+    "http_attempts": 97,
+    "downloads_verified": 5,
+    "figures_verified": 87,
+    "mirrors_verified": 2,
+    "new_figures_verified": 8,
+    "historical_figures_verified": 77,
+    "historical_figures_not_fetched": 0
+  }
+}
