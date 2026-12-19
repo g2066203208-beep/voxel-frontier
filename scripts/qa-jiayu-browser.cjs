@@ -62,8 +62,8 @@ async function main(){
  await page.screenshot({path:path.join(out,"jiayu-real-esm-3component-original.png"),fullPage:false});
  await page.locator('button[data-view="thesis"]').click();
  await page.locator("#thesis-view").waitFor({state:"visible",timeout:15000});
- await page.locator('#publication-status-note[data-revision="V31-R52-07"]').waitFor({timeout:15000});
- assert.equal(await page.locator('#publication-status-note nav a[href^="./downloads/V31-R52-07/"]').count(),5);
+ await page.locator('#publication-status-note[data-revision="V31-R52-08"]').waitFor({timeout:15000});
+ assert.equal(await page.locator('#publication-status-note nav a[href^="./downloads/V31-R52-08/"]').count(),5);
  await page.locator('#publication-status-note summary').click();
  assert.ok((await page.locator("#publication-status-note").innerText()).includes("匿名审阅稿，待师生核定"),"current review state is visible and does not relabel historical downloads as current");
  await page.locator('#thesis-reader .current-thesis-content[data-render-state="complete"]').waitFor({timeout:30000});
@@ -85,7 +85,7 @@ async function main(){
  const rendered=page.locator(selector);
  assert.equal(await rendered.getAttribute("data-manuscript-version"),canonical.online_revision.version);
  assert.equal(await rendered.locator("[data-block-id]").count(),allBlocks.length);
- for(const [target,count] of [[".katex",66],["figure img",87],["table",77],[".reference-row",78],[".edition-toc-list button",108]]){
+ for(const [target,count] of [[".katex",66],["figure img",87],["table",78],[".reference-row",79],[".edition-toc-list button",108]]){
   assert.equal(await rendered.locator(target).count(),count,target);
  }
  const gradient=await rendered.locator('[data-block-id="r54-height-gradient"]').innerText();

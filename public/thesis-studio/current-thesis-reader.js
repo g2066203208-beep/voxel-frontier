@@ -157,7 +157,7 @@
   if(chapters.map(c=>c.id).join(",")!==chapterIds.join(","))throw Error("当前六章目录不完整");
   const digest=crypto.subtle?Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256",bytes)),x=>x.toString(16).padStart(2,"0")).join(""):null;
   const version=doc.online_revision?.version||"当前在线稿";
-  if(version!=="V31-R52-07")throw Error("发布正在切换，请刷新后再读");
+  if(version!=="V31-R52-08")throw Error("发布正在切换，请刷新后再读");
 
   const front=doc.chapters.find(c=>c.id==="front").blocks;
   const headings=chapters.flatMap(c=>c.blocks.filter(b=>["h1","h2","h3"].includes(b.kind)));
