@@ -1,0 +1,28 @@
+{
+  "input_sha256": {
+    "https://raw.githubusercontent.com/g2066203208-beep/voxel-frontier/ef91754b329de13b8899a74f62d65623f63bf9cd/research/wind-tower/experiments/T079/seismic-evidence-20261124/record-pool/geonet-dslc/682ed668_20100903_163541_DSLC_V2A.csv": "178b7b329e641188cb9758774a7bd57a7563a2ceab058d06d5e288272f01f463",
+    "https://raw.githubusercontent.com/ArtetaResearchGroup/RC-Fiap/f6b1593ddd95c4b19079d8ab90a5a5c7f207ceeb/CSS_Gmotions/Hazard_Level_1/gmotions/RSN1176_KOCAELI_YPT060.AT2": "7ce5a6e82993c454f267bc88e68283612163c6e6e75161e3785b85b310fa7996",
+    "https://raw.githubusercontent.com/ArtetaResearchGroup/RC-Fiap/f6b1593ddd95c4b19079d8ab90a5a5c7f207ceeb/CSS_Gmotions/Hazard_Level_1/gmotions/RSN1176_KOCAELI_YPT150.AT2": "78d35eb6b42a181cfd7cacf0f02559cfe8f1ff6d24edb31a6ae07d505f366704"
+  },
+  "order": [
+    "N63E",
+    "N27W",
+    "060",
+    "150"
+  ],
+  "PGA_ms2": [
+    2.3528000000000002,
+    2.4837,
+    2.22369515277,
+    3.1558280225849997
+  ],
+  "PGV_ms": [
+    0.65998,
+    0.39111,
+    0.6969348412916637,
+    0.7186461005416632
+  ],
+  "DSLC": "V2A provider velocities from mm/s; t0 shifted by +5 s",
+  "Yarimca": "AT2 acceleration * 9.80665, initial v=0, trapezoidal integration for comparison only",
+  "figure_sha256": "766c04ded598ed27bc76671cd0636bc5923d403b95234dca71195b3c4a63cd8f"
+}

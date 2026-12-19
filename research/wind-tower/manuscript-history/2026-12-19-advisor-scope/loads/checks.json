@@ -1,0 +1,48 @@
+{
+  "source_commit": "255a8f9c5ab4187ac61144dfd511aadcf413a33a",
+  "model": "BF8, 30 modes, 1%, EQ07, 11.4 m/s 1ETM, CD extension",
+  "direct_integration": false,
+  "abaqus_solver": false,
+  "samples": 49800,
+  "start_s": 30.0,
+  "end_s": 278.995,
+  "dt_s": 0.005,
+  "check_prior_peaks_max_abs_diff": 0.0,
+  "new_cases": [
+    "I7F EQ07",
+    "I7F 1ETM+EQ07"
+  ],
+  "phase_rule": "horizontal X,Z sums before norm and maximum; absolute acceleration contains ground motion once",
+  "scale_limit": [
+    0.5,
+    5
+  ],
+  "nested_rate_per_year": [
+    0.019993446816264124,
+    0.0021072103131565263,
+    0.000404054146350389
+  ],
+  "band_rate_per_year": [
+    0.017886236503107597,
+    0.0017031561668061374,
+    0.000404054146350389
+  ],
+  "sum_of_weighted_band_rates": 0.019993446816264124,
+  "conditional_weights_sum": 1.0,
+  "wind_probability_model": "random hourly background; independent of earthquake arrivals; no operating-state model",
+  "source_sha256": {
+    "2026-12-18-followup/spec/histories.npz": "c84893421e1b77a65662c7be446a3c449ccff2dc9ca131e7acbb1bb2622075ce",
+    "2026-12-18-followup/spec/site.csv": "0ff4be380cda2181a1df1859ee41d392772169b166dc5fe41e3e6936fa2e8bce",
+    "2026-12-18-followup/spec/anchors.csv": "a07e94a666aacc1d6f2f01183360d79f5d59b3fd6294344a0fac8470d89a3d28",
+    "2026-12-18-followup/spec/raw_spectra.csv": "1e6430d881af3ebbd188dbb7173d03dfc09d9cba6fe00069f1966ae5d94a263e",
+    "2026-12-18-followup/spec/levels/peaks.csv": "1c3cbe24878e5f3d3c6d155a3f6103cd239b00c7f1729b81f5937b945892e981",
+    "2026-12-18-followup/spec/targets.csv": "390211cd0dfea5bba38db3d7eb680ac61bb04482837c6597f9d0d65f0c585ea3",
+    "2026-12-18-original-advisor-response/conditional_probabilities.csv": "dd53876e0ff0b2b31a4939e8f67f031abc3bf1ab32e698cbc37466e49fb75bc3",
+    "2026-12-18-original-advisor-response/return_levels.csv": "2d5cdedfc3906e96d7b7e4032e2ee2f0f91bf5d013e22198aba3992a0b6b7811",
+    "2026-12-18-followup/independent-review/minimax_screen.csv": "ef4098bbfdac0a171d1c1fd7e8565b9890c7d7a600a2c353e0d2459a5e7a201e",
+    "2026-12-18-followup/independent-review/verification.json": "e92247e97ed1bd0effa7647e96a267338f94f02a43d088155bb854c046801611",
+    "2026-12-18-followup/independent-review/spectrum_screen.csv": "289ec69e4d20b28b3e74f36957d479f5ade6d3b4f2077e9a8efcbbf84daa9c40",
+    "2026-12-18-original-advisor-response/time-domain/combined_cases.csv": "084193f9f5791bafec32bde0902d6cfbab2f94509950bd65539afa608b9e359f",
+    "2026-12-18-original-advisor-response/time-domain/pure_earthquake_cases.csv": "3966b646abd0441407462892b041f6ae3eb26221ebd87e0fe0ae1d2b17900205"
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "commit": "255a8f9c5ab4187ac61144dfd511aadcf413a33a",
+  "entries": [
+    {
+      "path": "public/thesis-studio/wind-figures/wind36-review/openfast-36.csv",
+      "git_blob": "891e7b099b506822dcc3dbaaad07bf52e7fab159",
+      "bytes": 72869,
+      "sha256": "c95acf806c9fccd3f95ac58070886de0d941a80ac8f784ea697ec457bcaf2f8d"
+    },
+    {
+      "path": "public/thesis-studio/wind-figures/wind36-review/turbsim-36.csv",
+      "git_blob": "7e26fd9e1d526648043d92cb1c554c0ccb3d6cc2",
+      "bytes": 5337,
+      "sha256": "c0d72dd2dc1cf78f2dbe27c51557612e4a2679f2f65ee4318a4622b9177841e0"
+    },
+    {
+      "path": "public/thesis-studio/wind-figures/wind36-fe/receipt.json",
+      "git_blob": "9f3c73c0ff63ce3f3550e6f12d5b4cad5d0023ae",
+      "bytes": 351741,
+      "sha256": "b916929c3cf9c5cf277f0216247d7f74f18f5daa5342bfce1840e26de8914255"
+    },
+    {
+      "path": "public/thesis-studio/wind-figures/wind36-fe/status.csv",
+      "git_blob": "2710d27c8d3583a310006ad56e8c17417c86cca9",
+      "bytes": 2025,
+      "sha256": "58e14de4c3729d35071de096412f865a86de3372726b4a24b35ceaf80146e304"
+    },
+    {
+      "path": "research/wind-tower/manuscript-history/2026-12-15-advisor-stage3-response/README.md",
+      "git_blob": "8d9fe8dab3e6b65cc791596c781c78f7ae1e4586",
+      "bytes": 4630,
+      "sha256": "ec2f9f024279e75ac3a10e3c9e1b7583c01fb1186b294f9ef8fffb0412145f41"
+    },
+    {
+      "path": "research/wind-tower/manuscript-history/2026-12-15-advisor-stage3-response/results.json",
+      "git_blob": "b94bbbfa882404808038764e690ab90a3d3d5414",
+      "bytes": 58930,
+      "sha256": "ee0658481ac26cc3aa9093e11bdcdd2ef05a1c7f9db35f5272374ed0a061856e"
+    },
+    {
+      "path": "research/wind-tower/manuscript-history/2026-12-15-advisor-stage3-response/section-demand.csv",
+      "git_blob": "1ac32f1e9020c7c217e0845e1f06751f6ebcebc3",
+      "bytes": 7843,
+      "sha256": "9e6d4b2065f9df42defd3d97de3763855ec7745740d4ef92f8ce1ba1789835eb"
+    },
+    {
+      "path": "research/wind-tower/manuscript-history/2026-12-15-advisor-stage3-response/recompute.mjs",
+      "git_blob": "dcaa19100925f338f448acddf9d53a4225221848",
+      "bytes": 4337,
+      "sha256": "15052dd19a357d9f2fb711a711b45a9cebea74309c5fa12dbd598b5d573763fd"
+    },
+    {
+      "path": "research/wind-tower/manuscript-history/2026-12-17-inner-ring-study/EQ04_native/120_receipt.json",
+      "git_blob": "346bdeffaf59244c3f9e12b934195ba7c2dd7f65",
+      "bytes": 606,
+      "sha256": "10091398ab9ee53f83ed7614dbabe52c56fc214daac0c6770277a851f9901227"
+    },
+    {
+      "path": "research/wind-tower/manuscript-history/2026-12-17-inner-ring-study/EQ04_native/120_response.csv",
+      "git_blob": "a3ee32f84c02a7fd11500b63832d490059e082a5",
+      "bytes": 13570,
+      "sha256": "a453243763a9b25553293d5451df520c971d0f8b565d2f648daaba9720636104"
+    },
+    {
+      "path": "research/wind-tower/manuscript-history/2026-12-17-inner-ring-study/EQ04_native/100_receipt.json",
+      "git_blob": "3ea5829074aed9bc4862907ae9c669c658b16276",
+      "bytes": 613,
+      "sha256": "c0f358ab310b8bc89e6cf13a935ee2542f192f8be3095dc2d505df8208524fb1"
+    },
+    {
+      "path": "research/wind-tower/manuscript-history/2026-12-17-inner-ring-study/EQ04_native/100_response.csv",
+      "git_blob": "dd8582100bbbf0960e8627d2f4fabff92b20babc",
+      "bytes": 564,
+      "sha256": "fc3d7d85b326ddbd817c9cdc11a25682088c8405cc09ce153c1b86569e13c265"
+    },
+    {
+      "path": "research/wind-tower/simplified-study/2026-12-03/cases.csv",
+      "git_blob": "5189ae8c253ddfa62989b5cb51d20c48d463056f",
+      "bytes": 9650,
+      "sha256": "e52556bd62f8f65791a88c963005d7c812e33305b2c55cf8de55cfbe6c2f3bdf"
+    },
+    {
+      "path": "research/wind-tower/simplified-study/2026-12-03/checks.json",
+      "git_blob": "5df80cccca931b765c464b2909ebbe3ebb10ba1d",
+      "bytes": 1842,
+      "sha256": "f275a96be4503ca6c36795d6a9d922c713b5baec951677906ad1c55a01131731"
+    },
+    {
+      "path": "research/wind-tower/simplified-study/2026-12-03/SHA256SUMS.txt",
+      "git_blob": "202a4eac3806b1e04860c8ff6011b744f294370f",
+      "bytes": 2625,
+      "sha256": "515f74985cefe0aeae0240c44d28660d9ccde61d4b7e0aabeac6323768faecf6"
+    },
+    {
+      "path": "research/wind-tower/simplified-study/2026-12-03/inputs/study.py",
+      "git_blob": "3be549f4c87b4b3a0f216c2a5951c5853fe03f03",
+      "bytes": 10169,
+      "sha256": "0bb376a033ad1094d837f131b3dfa8112e07246bf04092c2e1bed751fb34c267"
+    },
+    {
+      "path": "research/wind-tower/simplified-study/2026-12-03/README.md",
+      "git_blob": "0805009d21b636081a74915bc47574820ad1b21d",
+      "bytes": 9806,
+      "sha256": "a3262466b7176d0d43bbac25acbb7833f99abe904f0c6fc7cc358876a8746fec"
+    },
+    {
+      "path": "research/wind-tower/manuscript-history/2026-12-18-original-advisor-response/time-domain/verification.json",
+      "git_blob": "e93ad001adcc896ba73ae3d17e76debb00306205",
+      "bytes": 1281,
+      "sha256": "b53fc9da7a0ae6db926147558d819f7da38e29b976e65cdd22b907078a49c1e3"
+    },
+    {
+      "path": "research/wind-tower/manuscript-history/2026-12-18-original-advisor-response/time-domain/combined_cases.csv",
+      "git_blob": "2e960bed2cc78a6b1125192ddaab3e36e70fc07f",
+      "bytes": 61356,
+      "sha256": "084193f9f5791bafec32bde0902d6cfbab2f94509950bd65539afa608b9e359f"
+    },
+    {
+      "path": "research/wind-tower/manuscript-history/2026-12-18-original-advisor-response/time-domain/pure_earthquake_cases.csv",
+      "git_blob": "b479cce5ffd6c139c4c5b9d8949ece6f87c6d73d",
+      "bytes": 3740,
+      "sha256": "3966b646abd0441407462892b041f6ae3eb26221ebd87e0fe0ae1d2b17900205"
+    },
+    {
+      "path": "research/wind-tower/manuscript-history/2026-12-18-original-advisor-response/time-domain/control_cases.csv",
+      "git_blob": "11c15009a4e9effdeb59bfc6749935728c1280e0",
+      "bytes": 2873,
+      "sha256": "29af394773a2cb0176f67f6365b2f5690737c7aa9ee972c59247edcb5ccca052"
+    },
+    {
+      "path": "research/wind-tower/manuscript-history/2026-12-18-original-advisor-response/time-domain/direct_check.csv",
+      "git_blob": "425f2d90290124077457c0d6737682112ca3a9ec",
+      "bytes": 202,
+      "sha256": "24738580f833491a6d7f02b987b1d851f1ddcd51d468e6b6155023068afbfbbf"
+    },
+    {
+      "path": "research/wind-tower/experiments/T072/T072_FORMAL_36CASE_BASE_ENVELOPE.csv",
+      "git_blob": "c4bfb8a8d3f7d0d6ca652e3cd17fde539b0c8f59",
+      "bytes": 6100,
+      "sha256": "b4e3151597a40b229272525b8b882f540bc23314d9c15db3ea0e0573e62ba2c8"
+    },
+    {
+      "path": "research/wind-tower/experiments/T072/T072_SELECTED_CONTROL_31SEG_ENVELOPE.csv",
+      "git_blob": "d75137b8b8420f5365164908842199788dbd0280",
+      "bytes": 4683,
+      "sha256": "bd20d25b49ee5c8e45f0c491b3bcc62ac8c7d67273120e00ca30bf9f97081c3f"
+    },
+    {
+      "path": "public/thesis-studio/wind-figures/historical-control/statistics.csv",
+      "git_blob": "acba3e31c175b750ea7b2067b183a2f64092e24f",
+      "bytes": 59343,
+      "sha256": "299c79352d1f034883ef0e71af8b5881f06edbc3374adc87990300ce0af8b445"
+    },
+    {
+      "path": "research/wind-tower/experiments/T071/T071_31SEG_GEOMETRY_REBAR_BASELINE.csv",
+      "git_blob": "dff6e86d822dd5cc7dac971bb093aa6d9b8352dd",
+      "bytes": 7017,
+      "sha256": "3fedc0a5627f996db1f49394fc09eda4b516c0cad8aa65d22a9b008178256980"
+    },
+    {
+      "path": "research/wind-tower/experiments/T072/T072_U09p343881_ETM_S06_31SEG_SAME_TIME_ACTIONS.csv",
+      "git_blob": "2f78ae6a2e99805297fecef85c119b8cbcbd910d",
+      "bytes": 12733,
+      "sha256": "b777485a36ccdafd259ddf356370a4f86d8258a6aa4b015288bec161045c4dc0"
+    },
+    {
+      "path": "research/wind-tower/experiments/ADVISOR_RECOVERY_20261216/evidence/summary.csv",
+      "git_blob": "5bb2502d45268c3046c11bdd118d4ee856114564",
+      "bytes": 12268,
+      "sha256": "55f25f01e5f96bf130a4cc2528d9a2a2d7260f166eab0720d310d0a85e92c524"
+    },
+    {
+      "path": "research/wind-tower/experiments/ADVISOR_RECOVERY_20261216/evidence/validation.json",
+      "git_blob": "448dd7eef5898242ca56229a92232bf78872d4ae",
+      "bytes": 181,
+      "sha256": "be9b4c4a2cfbbfe5805d83ef916c7aee4ca684db421e0f55c4d9aebccfa1f7a0"
+    },
+    {
+      "path": "research/wind-tower/experiments/ADVISOR_RECOVERY_20261216/evidence/original-archives.sha256",
+      "git_blob": "52f0245b85f3e8a03e0beb15a29181ee43796efd",
+      "bytes": 519,
+      "sha256": "b132d950e8fa8f138f6019b699929c45bf5f85d58234b985a54bce43fd7a6803"
+    },
+    {
+      "path": "research/wind-tower/experiments/ADVISOR_RECOVERY_20261216/evidence/uniform_11p4/receipt.json",
+      "git_blob": "9627f38fbf6ef970360368400c7efa192c9effb7",
+      "bytes": 10535,
+      "sha256": "99da9f980405c17d89b7829799a93f1341814668e2c4334a978ae309a35cb5e3"
+    },
+    {
+      "path": "research/wind-tower/experiments/ADVISOR_RECOVERY_20261216/evidence/uniform_22/receipt.json",
+      "git_blob": "6485f944f7a6c098ccf477af01804a506b85a566",
+      "bytes": 10531,
+      "sha256": "fb987773edd66cda19d471791fc21ce99dc245861002782bf64a3c5f665146ea"
+    },
+    {
+      "path": "research/wind-tower/experiments/ADVISOR_RECOVERY_20261216/evidence/uniform_24/receipt.json",
+      "git_blob": "596f19636c3e486f3c13edfde98a522b2fdc013e",
+      "bytes": 10531,
+      "sha256": "30e8350aeb3f657435d649a5758f441912a491c8d2d3203e4f080af4ccb8fe7a"
+    },
+    {
+      "path": "research/wind-tower/experiments/ADVISOR_RECOVERY_20261216/evidence/NTM_22/receipt.json",
+      "git_blob": "71d48ea40ef4af262be8387902b4d8e19082c2ed",
+      "bytes": 12599,
+      "sha256": "a4c4e8cf90d08bd856e41173f2d482aac9037e5680a25b80d92c04010b173cf6"
+    },
+    {
+      "path": "research/wind-tower/experiments/ADVISOR_RECOVERY_20261216/evidence/ETM_22/receipt.json",
+      "git_blob": "11d3410aa98495eb3e156cb8f7e36b42b19638cb",
+      "bytes": 12601,
+      "sha256": "1289f97b88f2fa26df6818cad72a6d355ce8932191ae10c51dcd22b968334275"
+    },
+    {
+      "path": "research/wind-tower/simplified-study/2026-12-03/inputs/simple_modes.npz",
+      "git_blob": "f172390b2fa9970db260861f07a6c22472bf89a2",
+      "bytes": 44544,
+      "sha256": "28606531f7d696a1f1f48c19211c3f882746565ce1de49b23f0fbd3343d96873"
+    },
+    {
+      "path": "research/wind-tower/simplified-study/2026-12-03/inputs/section_modes.npz",
+      "git_blob": "b1659d13b3869b050e813200514e473ee834f364",
+      "bytes": 27723,
+      "sha256": "575cb76aa2056db417721bb6932afb899d52a2428881836db8098ee1fc6bb84b"
+    },
+    {
+      "path": "research/wind-tower/simplified-study/2026-12-03/inputs/participation.txt",
+      "git_blob": "a586d7308a28fbf2c6ef461264f329a5ed1d0842",
+      "bytes": 4612,
+      "sha256": "5d37d5e33b673da108c923e5ce95264e6d3e4c72910bbfb815b3f1c2d9560913"
+    }
+  ]
+}

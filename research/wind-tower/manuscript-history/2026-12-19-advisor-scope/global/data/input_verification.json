@@ -1,0 +1,33 @@
+{
+  "inputs": {
+    "W": {
+      "main_digest": "04e8323c79bd6cf07f8f1d8a75bc0d464d6f338e27514f9395032eba7c26ea39",
+      "wind_tables": 150,
+      "activated_wind_terms": 150,
+      "activated_seismic_terms": 0,
+      "wind_cloads_digest": "6e8f2d29fc646c18bc9b0a7e1b1b610a84e9c06292605f34b5bab3d9c2f7e111"
+    },
+    "E": {
+      "main_digest": "04e8323c79bd6cf07f8f1d8a75bc0d464d6f338e27514f9395032eba7c26ea39",
+      "wind_tables": 150,
+      "activated_wind_terms": 0,
+      "activated_seismic_terms": 2,
+      "wind_cloads_digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "C": {
+      "main_digest": "04e8323c79bd6cf07f8f1d8a75bc0d464d6f338e27514f9395032eba7c26ea39",
+      "wind_tables": 150,
+      "activated_wind_terms": 150,
+      "activated_seismic_terms": 2,
+      "wind_cloads_digest": "6e8f2d29fc646c18bc9b0a7e1b1b610a84e9c06292605f34b5bab3d9c2f7e111"
+    }
+  },
+  "steps": "Independent PT, gravity, 30 modes and modal dynamics",
+  "same_30_frequencies": true,
+  "history_points_each": 16000,
+  "common_integer_seconds": 80,
+  "peak_relative_vector_error_max": 9.354460737123115e-08,
+  "checks_on_steel_01_and_concrete_31": 480,
+  "checks_on_top_displacement": 160,
+  "solver_invoked": false
+}
