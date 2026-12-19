@@ -35,7 +35,7 @@ async function run(){
     },id,{timeout:16000});
     await page.waitForTimeout(id==="figures"||id==="literature"?3000:id==="evidence"||id==="thesis"?5500:1700);
     if(id==="evidence")await page.waitForFunction(()=>document.querySelectorAll("#evidence-reader .evidence-source-group").length===4,null,{timeout:25000}).catch(()=>{});
-    if(id==="thesis")await page.waitForFunction(()=>document.querySelectorAll("#thesis-view .thesis-full-article[data-source=loaded]").length===6,null,{timeout:25000}).catch(()=>{});
+    if(id==="thesis")await page.waitForFunction(()=>document.querySelectorAll("#thesis-view .thesis-chapter-section .thesis-full-article[data-source=current], #thesis-view .thesis-chapter-section .thesis-full-article[data-source=loaded]").length===6,null,{timeout:25000}).catch(()=>{});
     record.title=await page.locator("#page-title").innerText().catch(()=>"(missing)");
     record.visibleHeadings=await page.locator("h1:visible,h2:visible").allTextContents();
     record.sourceItems=await page.locator("#module-view:not([hidden]) .source-item").count();
@@ -46,7 +46,7 @@ async function run(){
     record.originalDocuments=await page.locator(".record-document").count();
     record.scientificDatasetSections=await page.locator("#evidence-view .evidence-source-group").count();
     record.chapters=await page.locator("#thesis-view .thesis-chapter-section").count();
-    record.renderedChapters=await page.locator('#thesis-view .thesis-full-article[data-source="loaded"]').count();
+    record.renderedChapters=await page.locator('#thesis-view .thesis-chapter-section .thesis-full-article[data-source="current"], #thesis-view .thesis-chapter-section .thesis-full-article[data-source="loaded"]').count();
     record.inlineFailureCount=await page.locator("#module-body .record-failed,#module-body .evidence-error,#evidence-reader .evidence-error").count();
     if(id==="library"){
      const frame=page.frameLocator("#library-frame");

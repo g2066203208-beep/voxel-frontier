@@ -1,34 +1,43 @@
 "use strict";
-/* Evidence status is separate from academic body text and historical source lineage. */
-(function () {
-  async function showPublicationStatus() {
-    const host=document.getElementById("thesis-view");
-    if(!host||document.getElementById("publication-status-note"))return;
-    const box=document.createElement("aside");
-    box.id="publication-status-note";
-    box.setAttribute("aria-label","论文版本与验收范围");
-    box.style.cssText="margin:0 0 1rem;padding:.8rem 1rem;border:1px solid #b9c9c6;border-radius:.5rem;background:#f3f7f5;overflow-wrap:anywhere;font-size:.92rem;line-height:1.65";
-    host.prepend(box);
-    try {
-      const response=await fetch("./review-status.json",{cache:"no-store"});
-      if(!response.ok)throw Error("HTTP "+response.status);
-      const data=await response.json();
-      if(data.status!=="research_working_draft_not_submission_ready"||data.historical_downloads_are_current!==false)throw Error("Unrecognized publication status");
-      box.dataset.revision=data.revision;
-      const title=document.createElement("strong");
-      title.textContent="在线证据修订稿 · 尚非送审定稿";
-      const details=document.createElement("details");
-      const summary=document.createElement("summary");summary.textContent="版本与结果范围";
-      const text=document.createElement("p");text.textContent="本页正文为当前在线工作稿。原Word、PDF和分卷下载保留为历史版本，不包含本轮全部修正；尚未完成对应新版Word/PDF的逐页验收。第五章已纳入三种构造的纯震与附加静力对照；正式非线性及代表组合工况验证另按研究进度完善。";
-      text.style.margin=".4rem 0";
-      const link=document.createElement("a");link.href=data.issue;link.textContent="GitHub原始证据与整改记录";link.target="_blank";link.rel="noopener noreferrer";
-      details.append(summary,text,link);box.append(title,details);
-    } catch(error) {
-      box.dataset.status="unavailable";
-      box.textContent="论文版本状态未能读取；请勿默认历史Word/PDF与当前在线正文完全一致。";
-      console.error("PUBLICATION_STATUS_ERROR",error);
+(async function loadDownloads(){
+  const box = document.getElementById("publication-status-note");
+  if (!box) return;
+  const el = (tag, text) => {
+    const element = document.createElement(tag);
+    if (text) element.textContent = text;
+    return element;
+  };
+  try {
+    const res = await fetch("./review-status.json", {cache:"no-store"});
+    if (!res.ok) throw Error("HTTP " + res.status);
+    const data = await res.json();
+    if (data.revision !== "V31-R52-06" || !data.current_docx_pdf_verified || data.downloads?.length !== 5)
+      throw Error("Version mismatch");
+    box.dataset.revision = data.revision;
+    const nav = el("nav");
+    nav.setAttribute("aria-label","论文及汇报材料");
+    for (const file of data.downloads) {
+      if (!file.href.startsWith("./downloads/" + data.revision + "/")) throw Error("Path mismatch");
+      const a = el("a", file.label);
+      a.href = file.href;
+      a.title = file.detail + " · " + (file.bytes/1048576).toFixed(2) + " MB";
+      if (file.href.endsWith(".pdf")) {a.target="_blank";a.rel="noopener";}
+      else a.download = file.href.split("/").pop();
+      if (file.label === "论文 PDF") a.append(el("span", " · 151 页"));
+      nav.append(a);
     }
+    const detail = el("details");
+    detail.append(el("summary", "版本与核查记录"));
+    detail.append(el("p",data.revision+"　"+data.label_zh+" "+data.limitations.join("")));
+    for (const [href, title] of [[data.evidence,"导师意见落实及逐页检查"],[data.issue,"GitHub 讨论记录"]]) {
+      const a = el("a", title);
+      a.href=href;a.rel="noopener";a.target="_blank";detail.append(a);
+    }
+    box.replaceChildren(nav,detail);
+  } catch (err) {
+    box.dataset.status="unavailable";
+    const a=el("a","查看 GitHub 交付记录");
+    a.href="https://github.com/g2066203208-beep/voxel-frontier/issues/52#issuecomment-7858991292";
+    box.replaceChildren("版本信息暂未同步。",a);
   }
-  if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",showPublicationStatus,{once:true});
-  else showPublicationStatus();
 })();

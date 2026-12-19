@@ -1,15 +1,54 @@
 {
-  "schema": 1,
-  "revision": "V31-EVIDENCE-REPAIR-20261217",
-  "status": "research_working_draft_not_submission_ready",
+  "schema": 2,
+  "revision": "V31-R52-06",
+  "status": "anonymous_research_review",
   "current_text": "editor-data/manuscript-advisor-v31.json",
+  "source_sha256": "8186fe8fa24cd090156bcac51cc478a84f2fb7636a6ef547dd458749791e59c1",
   "historical_downloads_are_current": false,
-  "current_docx_pdf_verified": false,
-  "unresolved_required_research": [
-    "formal multi-mode model and representative extended loading scenarios",
-    "nonlinear assessment and representative combined-action comparison of selected improved configuration",
-    "formal current Word/PDF edition"
+  "current_docx_pdf_verified": true,
+  "issue": "https://github.com/g2066203208-beep/voxel-frontier/issues/52",
+  "evidence": "https://github.com/g2066203208-beep/voxel-frontier/blob/ba05000e6c95ca737f102a44d2768b73baaff923/research/wind-tower/manuscript-history/2026-12-19-advisor-scope/README.md",
+  "label_zh": "匿名审阅稿，待师生核定。",
+  "limitations": [
+    "同构型第二至第四阶外部基准仍缺。",
+    "代表地震输入没有完成实际场址全谱验收。",
+    "IR120 的三类作用对照限于计算模型及保存时刻。"
   ],
-  "label_zh": "当前在线稿：已纳入内环改进地震与附加静力对照；历史Word/PDF为旧版。",
-  "issue": "https://github.com/g2066203208-beep/voxel-frontier/issues/52"
+  "downloads": [
+    {
+      "href": "./downloads/V31-R52-06/Thesis.pdf",
+      "label": "论文 PDF",
+      "detail": "151 页",
+      "bytes": 18810998,
+      "sha256": "9d58be893f55d0be21dda4c2868503bfcf887c5ea724649e098a0604c3cc7654"
+    },
+    {
+      "href": "./downloads/V31-R52-06/Thesis.docx",
+      "label": "论文 Word",
+      "detail": "可编辑",
+      "bytes": 33664349,
+      "sha256": "2a92e1747527618abda1bf844b08e571db764fc5a56684ec88f288bf4a4743f9"
+    },
+    {
+      "href": "./downloads/V31-R52-06/Advisor.pptx",
+      "label": "汇报 PPT",
+      "detail": "15 页，含讲稿",
+      "bytes": 4545409,
+      "sha256": "f4fb0d6318dc95a55607aab389ed2690bedcf22fb888fcded03f653136de4217"
+    },
+    {
+      "href": "./downloads/V31-R52-06/Advisor.pdf",
+      "label": "导师回复 PDF",
+      "detail": "9 页",
+      "bytes": 299958,
+      "sha256": "356e13ecf7c7aac1e61754aad424461792328fc2e36fc0e8452c61c40d262d3b"
+    },
+    {
+      "href": "./downloads/V31-R52-06/Advisor.docx",
+      "label": "导师回复 Word",
+      "detail": "可编辑",
+      "bytes": 47772,
+      "sha256": "f2b579dc7822db071b5abf6aad1882b88c785b7fca1c6354c4e51bf4949a7f34"
+    }
+  ]
 }

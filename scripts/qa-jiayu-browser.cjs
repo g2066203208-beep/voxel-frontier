@@ -62,10 +62,12 @@ async function main(){
  await page.screenshot({path:path.join(out,"jiayu-real-esm-3component-original.png"),fullPage:false});
  await page.locator('button[data-view="thesis"]').click();
  await page.locator("#thesis-view").waitFor({state:"visible",timeout:15000});
- await page.locator('#publication-status-note[data-revision="V31-EVIDENCE-REPAIR-20261217"]').waitFor({timeout:15000});
- assert.ok((await page.locator("#publication-status-note").innerText()).includes("尚非送审定稿"),"current review state is visible and does not relabel historical downloads as current");
+ await page.locator('#publication-status-note[data-revision="V31-R52-06"]').waitFor({timeout:15000});
+ assert.equal(await page.locator('#publication-status-note nav a[href^="./downloads/V31-R52-06/"]').count(),5);
+ await page.locator('#publication-status-note summary').click();
+ assert.ok((await page.locator("#publication-status-note").innerText()).includes("匿名审阅稿，待师生核定"),"current review state is visible and does not relabel historical downloads as current");
  await page.locator('#thesis-reader .current-thesis-content[data-render-state="complete"]').waitFor({timeout:30000});
- assert.equal(await page.locator("#thesis-reader .thesis-chapter-tab[data-chapter]").count(),6,"six canonical current chapters");
+ assert.equal(await page.locator("#thesis-reader .thesis-chapter-section[data-chapter]").count(),6,"six canonical current chapters");
  const canonicalResponse=await page.request.get(new URL("./editor-data/manuscript-advisor-v31.json",URL_SITE).href);
  assert.ok(canonicalResponse.ok(),"canonical editor manuscript accessible");
  const canonicalBytes=await canonicalResponse.body();
@@ -73,18 +75,34 @@ async function main(){
  const canonicalHash=require("node:crypto").createHash("sha256").update(canonicalBytes).digest("hex");
  assert.equal(await page.locator("#thesis-reader .current-thesis-content").getAttribute("data-source-sha256"),canonicalHash,"homepage and editor read identical JSON bytes");
  const sixChapters=canonical.chapters.filter(c=>["01","02","03","04","05","06"].includes(c.id));
- assert.equal(await page.locator("#thesis-reader .current-manuscript-block").count(),sixChapters.reduce((n,c)=>n+c.blocks.length,0),"all canonical blocks rendered, not old markdown excerpts");
- await page.locator('#thesis-reader .thesis-chapter-tab[data-chapter="03"]').click();
+ assert.equal(await page.locator("#thesis-reader .thesis-all-chapters .current-manuscript-block").count(),sixChapters.reduce((n,c)=>n+c.blocks.length,0),"all canonical blocks rendered, not old markdown excerpts");
+ await page.locator('#thesis-reader .reader-jump select').selectOption(sixChapters[2].blocks[0].id);
+ assert.ok(Math.abs((await page.locator('#manuscript-chapter-03').boundingBox()).y)<170,"chapter 3 scroll target");
  const currentChapter3=page.locator('#manuscript-chapter-03 .thesis-full-article');
  assert.ok((await currentChapter3.innerText()).length>12000,"complete current chapter 3 shown");
- assert.ok((await page.locator('#thesis-reader [data-block-id="v36-shaft-limit"]').innerText()).includes("1.2552%"),"corrected same-ramp metric visible in current reader");
+ const allBlocks=canonical.chapters.flatMap(c=>c.blocks);
+ const selector="#thesis-reader .current-thesis-content";
+ const rendered=page.locator(selector);
+ assert.equal(await rendered.getAttribute("data-manuscript-version"),canonical.online_revision.version);
+ assert.equal(await rendered.locator("[data-block-id]").count(),allBlocks.length);
+ for(const [target,count] of [[".katex",66],["figure img",87],["table",77],[".reference-row",78],[".edition-toc-list button",108]]){
+  assert.equal(await rendered.locator(target).count(),count,target);
+ }
+ const gradient=await rendered.locator('[data-block-id="r54-height-gradient"]').innerText();
+ assert.ok(gradient.includes("109.55 m")&&gradient.includes("5.39%"),"matched height result");
+ assert.ok((await rendered.locator('[data-block-id="r54-height-phase"]').innerText()).includes("16.93%"),"matched acceleration change");
+ const blockTexts=await rendered.locator(".thesis-all-chapters .current-manuscript-block").evaluateAll(els=>Object.fromEntries(els.map(e=>[e.dataset.blockId,e.textContent.replace(/\s/g,"")])));
+ for(const b of sixChapters.flatMap(c=>c.blocks)){
+  if(!b.equation_latex&&b.kind!=="table"&&b.text)assert.ok(blockTexts[b.id].includes(b.text.replace(/\s/g,"")),"source text for "+b.id);
+ }
  assert.equal(await page.locator("#thesis-reader .equation-render-error").count(),0,"canonical equations render without suppressed errors");
  await page.locator('#thesis-reader [data-thesis-mode="historical"]').click();
  await page.locator('#thesis-reader .current-thesis-content[data-render-state="historical"]').waitFor({timeout:30000});
  assert.equal(await page.locator('#thesis-reader .thesis-full-article[data-source="loaded"]').count(),6,"all six original historical chapters remain separately readable");
  await page.locator('#thesis-reader [data-thesis-mode="current"]').click();
  await page.locator('#thesis-reader .current-thesis-content[data-render-state="complete"]').waitFor({timeout:30000});
- await page.locator('#thesis-reader .thesis-chapter-tab[data-chapter="03"]').click();
+ await page.locator('#thesis-reader .reader-jump select').selectOption(sixChapters[2].blocks[0].id);
+ assert.ok(Math.abs((await page.locator('#manuscript-chapter-03').boundingBox()).y)<170,"chapter 3 scroll target");
  await page.screenshot({path:path.join(out,"jiayu-six-chapter-thesis-inline.png"),fullPage:false});
  await page.locator('button[data-view="windResource"]').click();
  const catalogResponse=await page.request.get(new URL("./data/catalog.json",URL_SITE).href);
