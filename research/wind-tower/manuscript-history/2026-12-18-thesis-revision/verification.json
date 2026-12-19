@@ -1,0 +1,30 @@
+{
+  "version": "V31-R52-05",
+  "blocks": 1025,
+  "equations": 66,
+  "chapters": {
+    "front": 116,
+    "01": 50,
+    "02": 132,
+    "03": 362,
+    "04": 135,
+    "05": 147,
+    "06": 83
+  },
+  "figures_replaced_or_added": [
+    "public/thesis-studio/thesis-figures/V31-R52-05/modal_partition.png",
+    "public/thesis-studio/thesis-figures/V31-R52-05/modal_profiles.png",
+    "public/thesis-studio/thesis-figures/V31-R52-05/modal_fit.png",
+    "public/thesis-studio/thesis-figures/V31-R52-05/spectrum_minimax.png",
+    "public/thesis-studio/thesis-figures/V31-R52-05/wind_native.png",
+    "public/thesis-studio/thesis-figures/V31-R52-05/earthquake_native.png",
+    "public/thesis-studio/thesis-figures/V31-R52-05/flange_viewer_pair.png",
+    "public/thesis-studio/thesis-figures/V31-R52-05/flange_time.png",
+    "public/thesis-studio/thesis-figures/V31-R52-05/joint_viewer.png",
+    "public/thesis-studio/thesis-figures/V31-R52-05/anchor_peeq_points.png"
+  ],
+  "figure_count": 84,
+  "table_count": 76,
+  "source_sha256": "6cce780a2eb110bc20b646acfcdca20bfcb975edaf2694fdb42b140808bea654",
+  "scope": "structure, numbering, source and plot file checks only; no new Abaqus, no final Word/PDF/PPT rendering"
+}

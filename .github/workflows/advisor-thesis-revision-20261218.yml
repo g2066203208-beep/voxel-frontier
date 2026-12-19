@@ -1,0 +1,44 @@
+name: Verify V31-R52-05 thesis research revision
+on:
+  push:
+    branches: [research/advisor-thesis-revision-20261218]
+    paths:
+      - '.github/workflows/advisor-thesis-revision-20261218.yml'
+      - 'research/wind-tower/manuscript-history/2026-12-18-thesis-revision/make_figures.py'
+      - 'research/wind-tower/manuscript-history/2026-12-18-thesis-revision/verify_revision.py'
+permissions:
+  contents: write
+jobs:
+  figures:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/advisor-thesis-revision-20261218
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /public/thesis-studio/editor-data/manuscript-advisor-v31.json
+            /research/wind-tower/manuscript-history/2026-12-18-thesis-revision/
+            /research/wind-tower/manuscript-history/2026-12-03-figure-revision/modal-sections.csv
+            /research/wind-tower/manuscript-history/2026-12-18-modal-loads/modal_characteristics_30.csv
+            /research/wind-tower/manuscript-history/2026-12-18-modal-loads/tower_mode_profiles_first4.csv
+            /research/wind-tower/manuscript-history/2026-12-18-native-i9/data/
+            /research/wind-tower/manuscript-history/2026-12-18-native-i9/plates/
+            /research/wind-tower/manuscript-history/2026-12-18-followup/mat/peeq_map.csv
+            /research/wind-tower/manuscript-history/2026-12-18-followup/independent-review/minimax_screen.csv
+      - run: |
+          sudo apt-get -qq update
+          sudo apt-get -y -qq install fonts-noto-cjk
+          python -m pip install --quiet numpy pandas matplotlib pillow
+      - run: python research/wind-tower/manuscript-history/2026-12-18-thesis-revision/make_figures.py
+      - run: python research/wind-tower/manuscript-history/2026-12-18-thesis-revision/verify_revision.py
+      - name: Archive verified figures and manuscript audit
+        run: |
+          set -euo pipefail
+          git config user.name "CAE research"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f --sparse public/thesis-studio/thesis-figures/V31-R52-05/ research/wind-tower/manuscript-history/2026-12-18-thesis-revision/figure_receipt.json research/wind-tower/manuscript-history/2026-12-18-thesis-revision/verification.json research/wind-tower/manuscript-history/2026-12-18-thesis-revision/review_preview.jpg
+          git commit -m "research: archive verified V31-R52-05 figures and manuscript checks"
+          git push origin HEAD:research/advisor-thesis-revision-20261218

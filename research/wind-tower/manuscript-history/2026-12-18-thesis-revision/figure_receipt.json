@@ -1,0 +1,180 @@
+{
+  "source_files_sha256": {
+    "research/wind-tower/manuscript-history/2026-12-18-modal-loads/modal_characteristics_30.csv": "924bcb6467df5831343a7a0fee4f24a4120b986b013971205284c7169bc52959",
+    "research/wind-tower/manuscript-history/2026-12-03-figure-revision/modal-sections.csv": "524fcec165cc652969486fc92821e06dc231fa06b12842adf5cbca22005f8f1b",
+    "research/wind-tower/manuscript-history/2026-12-18-modal-loads/tower_mode_profiles_first4.csv": "e3d75ca2cbd9b1cabef15e4665b7e893fc582798c56d9534165f4e88e8e9282a",
+    "research/wind-tower/manuscript-history/2026-12-18-native-i9/data/recheck.json": "ad26c0eb7768167f8b05c2ea42e793b49a92b6c45be6ad34ac8d728555205cf5",
+    "research/wind-tower/manuscript-history/2026-12-18-native-i9/data/W100.csv.gz": "584c0c13bf507e9420edcf87c0afa2dc5fd910d0d3efefb0b7aa49ecd2e3fe67",
+    "research/wind-tower/manuscript-history/2026-12-18-native-i9/data/W.csv.gz": "c2f270fc59ea1d2dfbf590c3bd4f1f2c5ffdc69c9c539dacfcb2b429774f10b9",
+    "research/wind-tower/manuscript-history/2026-12-18-native-i9/data/C100.csv.gz": "736b75b55a212f89d5d63d08fb5f3d3325206da8e80d97d6d17b7962a74f47e9",
+    "research/wind-tower/manuscript-history/2026-12-18-native-i9/data/C.csv.gz": "d053983ceb1d95673b4a219a9ab55b10be446dc4492b780b4d94c908dcffbb84",
+    "research/wind-tower/manuscript-history/2026-12-18-native-i9/data/H22.csv.gz": "78a441f5b65b449a7341822646afd0541ecbc208a11a3d53e3ac7354fb10239f",
+    "research/wind-tower/manuscript-history/2026-12-18-native-i9/data/K03.csv.gz": "b2081e25244c342b26ff1d3861dcf8a852079294d727fab05e8bcd1fca0a38ea",
+    "research/wind-tower/manuscript-history/2026-12-18-native-i9/data/K05.csv.gz": "ea25a5d52ac437fa1803f45f6e9952812486fa26014bfb92de47bed18f9eef9a",
+    "research/wind-tower/manuscript-history/2026-12-18-native-i9/data/W100.csv": "3d664fffef8a632855106ed6c10921e9271f8f45bad3268aad62561d968efd86",
+    "research/wind-tower/manuscript-history/2026-12-18-native-i9/data/W.csv": "4162f7dc78bde2cea1b69af4e8a0c9a096a3d796e3439a754e30a4c545180902",
+    "research/wind-tower/manuscript-history/2026-12-18-native-i9/data/C100.csv": "b4674c50d212ed801ee8c33404c0c69f1d7fbdb3ca0a3e3d165640eb5d607e32",
+    "research/wind-tower/manuscript-history/2026-12-18-native-i9/data/C.csv": "286b29441d7f8a34a16d8328902f685206d8bd326c31e22a2cec32fc9433d76c",
+    "research/wind-tower/manuscript-history/2026-12-18-native-i9/plates/W100_flange.png": "c8f638fb2d31521f222822cc198f6ba3a4a096a4ac67b014cf649b86da8451c6",
+    "research/wind-tower/manuscript-history/2026-12-18-native-i9/plates/W_flange.png": "94a7694e57cee1d1c9ca149d14a3919d3a18c6be30c2e7390b970ffa3e2e7496",
+    "research/wind-tower/manuscript-history/2026-12-18-native-i9/plates/C100_flange.png": "eefedb0131b687f7f5a923067e440a7ced776a4427354d26b4168a2c33def190",
+    "research/wind-tower/manuscript-history/2026-12-18-native-i9/plates/C_flange.png": "dd0049914bfee97d98a460c41b73031b944e851e52d2e2e140315263445030bd",
+    "research/wind-tower/manuscript-history/2026-12-18-native-i9/plates/J03_DAMAGET1.png": "eb6b0a52129071017f27c6a8aaf93326772b925d23087e3558d336e509787004",
+    "research/wind-tower/manuscript-history/2026-12-18-native-i9/plates/J03_DAMAGET2.png": "b6a1c7a63f8f4480d1f45abc9c1fe699bfa0ca6ce916692ef6a94a724dfed3c7",
+    "research/wind-tower/manuscript-history/2026-12-18-native-i9/plates/J05_DAMAGET1.png": "eb6b0a52129071017f27c6a8aaf93326772b925d23087e3558d336e509787004",
+    "research/wind-tower/manuscript-history/2026-12-18-native-i9/plates/J05_DAMAGET2.png": "948743f113e8f44afcb85f71f14f145586a74ddf53132f112939c11c38951a8b",
+    "research/wind-tower/manuscript-history/2026-12-18-followup/mat/peeq_map.csv": "4076b70b8d760bcf53ba0bebf969864d47d3b4330e85a33225a7b4e22a43eb33",
+    "research/wind-tower/manuscript-history/2026-12-18-followup/independent-review/minimax_screen.csv": "ef4098bbfdac0a171d1c1fd7e8565b9890c7d7a600a2c353e0d2459a5e7a201e"
+  },
+  "outputs_sha256": {
+    "anchor_peeq_points.png": "41998a3ddff71190e5a671e000e108d03e6e05e3d840ef39202b8b14b381bec5",
+    "earthquake_native.png": "f371cd558006778cf5e0ecbdbe9f71ab0b117a214277deca7e27d2dd23d03264",
+    "flange_time.png": "e3ea9b40e6262a5429eb59ea30bbd4733da10309a800c4fa95127efb173b9cb8",
+    "flange_viewer_pair.png": "0a3fd5b3f137b7e3ec99c85ca67aafa22e5f4aa2331c3bd35bfcd3880569616f",
+    "joint_viewer.png": "510240e11236f8fc23b623808355927540aabc4e7a001a65404d154fed958d57",
+    "modal_fit.png": "032ad2db9bc1f211eb4f821684f577ff6ed95d0ba806918286a0930a1c03bbce",
+    "modal_partition.png": "4917ad522c6e5bfc7dd0ca30a7167a6b265f3b229c466cfa785b0b6e49a67faf",
+    "modal_profiles.png": "22827d92357ab4a416f7a2908d7fd907c977df8cef7c3984c0faca8419929735",
+    "spectrum_minimax.png": "e482acd9248977a1fd5181715ad9b39dacefcef528483187b9b986b8eadf3ea2",
+    "wind_native.png": "8abe6d9de4f9d1d5c532f0a9d5c4ab7aec12c53722ea1d89103fe13ecb217015"
+  },
+  "histories_peak_check": {
+    "W100": {
+      "rp_U_m": [
+        1.9756944976462882,
+        60.50500107
+      ],
+      "rp_Aabs_ms2": [
+        0.6883462096358051,
+        8.055000305
+      ],
+      "base_RF_N": [
+        2678453.411612815,
+        59.90000153
+      ],
+      "base_RM_Nm": [
+        301484699.25548136,
+        59.91999817
+      ]
+    },
+    "W": {
+      "rp_U_m": [
+        1.975740288858221,
+        60.50999832
+      ],
+      "rp_Aabs_ms2": [
+        0.6882466019337306,
+        8.055000305
+      ],
+      "base_RF_N": [
+        2674659.1000131425,
+        59.90499878
+      ],
+      "base_RM_Nm": [
+        301370857.51041216,
+        59.92499924
+      ]
+    },
+    "C100": {
+      "rp_U_m": [
+        1.950890463944494,
+        60.56000137
+      ],
+      "rp_Aabs_ms2": [
+        0.7965830430962856,
+        58.74000168
+      ],
+      "base_RF_N": [
+        2972770.236897323,
+        57.59999847
+      ],
+      "base_RM_Nm": [
+        294096215.6662972,
+        60.04999924
+      ]
+    },
+    "C": {
+      "rp_U_m": [
+        1.9510460140267034,
+        60.56000137
+      ],
+      "rp_Aabs_ms2": [
+        0.7964734909279161,
+        58.74000168
+      ],
+      "base_RF_N": [
+        2967594.0954289553,
+        57.59999847
+      ],
+      "base_RM_Nm": [
+        294468260.5927896,
+        60.04999924
+      ]
+    },
+    "H22": {
+      "rp_U_m": [
+        1.5343250913109292,
+        61.43000031
+      ],
+      "rp_Aabs_ms2": [
+        0.8905815975382297,
+        108.3499985
+      ],
+      "base_RF_N": [
+        1925593.4455624113,
+        27.15500069
+      ],
+      "base_RM_Nm": [
+        211747895.27989388,
+        62.02500153
+      ]
+    },
+    "K03": {
+      "rp_U_m": [
+        1.2209820762119166,
+        71.83999634
+      ],
+      "rp_Aabs_ms2": [
+        1.6184489192170388,
+        71.81500244
+      ],
+      "base_RF_N": [
+        2691985.933036079,
+        74.66000366
+      ],
+      "base_RM_Nm": [
+        208801706.05073446,
+        74.66999817
+      ]
+    },
+    "K05": {
+      "rp_U_m": [
+        0.43412858679413285,
+        35.35499954
+      ],
+      "rp_Aabs_ms2": [
+        2.117341978928839,
+        20.75
+      ],
+      "base_RF_N": [
+        3796077.5903550666,
+        20.44499969
+      ],
+      "base_RM_Nm": [
+        133781974.05130517,
+        29.01000023
+      ]
+    }
+  },
+  "frame_peaks_MPa": {
+    "W100": 342.0437735894197,
+    "W": 318.61316452005286,
+    "C100": 343.46558327077867,
+    "C": 320.31767750864316
+  },
+  "modal_fit_max_abs_residual": [
+    0.002081042750637696,
+    0.002066238776570306
+  ],
+  "scope": "Archived numerical plots and unchanged native Viewer panels; no new Abaqus calculation. Original Viewer units retained; point plot is not a full-field contour."
+}
