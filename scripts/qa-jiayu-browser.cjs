@@ -62,8 +62,8 @@ async function main(){
  await page.screenshot({path:path.join(out,"jiayu-real-esm-3component-original.png"),fullPage:false});
  await page.locator('button[data-view="thesis"]').click();
  await page.locator("#thesis-view").waitFor({state:"visible",timeout:15000});
- await page.locator('#publication-status-note[data-revision="V31-R52-06"]').waitFor({timeout:15000});
- assert.equal(await page.locator('#publication-status-note nav a[href^="./downloads/V31-R52-06/"]').count(),5);
+ await page.locator('#publication-status-note[data-revision="V31-R52-07"]').waitFor({timeout:15000});
+ assert.equal(await page.locator('#publication-status-note nav a[href^="./downloads/V31-R52-07/"]').count(),5);
  await page.locator('#publication-status-note summary').click();
  assert.ok((await page.locator("#publication-status-note").innerText()).includes("匿名审阅稿，待师生核定"),"current review state is visible and does not relabel historical downloads as current");
  await page.locator('#thesis-reader .current-thesis-content[data-render-state="complete"]').waitFor({timeout:30000});

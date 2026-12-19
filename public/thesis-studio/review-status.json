@@ -1,13 +1,13 @@
 {
   "schema": 2,
-  "revision": "V31-R52-06",
+  "revision": "V31-R52-07",
   "status": "anonymous_research_review",
   "current_text": "editor-data/manuscript-advisor-v31.json",
-  "source_sha256": "8186fe8fa24cd090156bcac51cc478a84f2fb7636a6ef547dd458749791e59c1",
+  "source_sha256": "16dee5b05d744707db1db5a338eb18cea3ae0bdb2aa5cbdcba2d66c50ce3f350",
   "historical_downloads_are_current": false,
   "current_docx_pdf_verified": true,
   "issue": "https://github.com/g2066203208-beep/voxel-frontier/issues/52",
-  "evidence": "https://github.com/g2066203208-beep/voxel-frontier/blob/ba05000e6c95ca737f102a44d2768b73baaff923/research/wind-tower/manuscript-history/2026-12-19-advisor-scope/README.md",
+  "evidence": "https://github.com/g2066203208-beep/voxel-frontier/blob/d177a25d4d23166433337313b53ec779eac86021/research/wind-tower/manuscript-history/2026-12-19-advisor-scope/v07/README.md",
   "label_zh": "匿名审阅稿，待师生核定。",
   "limitations": [
     "同构型第二至第四阶外部基准仍缺。",
@@ -16,39 +16,39 @@
   ],
   "downloads": [
     {
-      "href": "./downloads/V31-R52-06/Thesis.pdf",
+      "href": "./downloads/V31-R52-07/Thesis.pdf",
       "label": "论文 PDF",
-      "detail": "151 页",
-      "bytes": 18810998,
-      "sha256": "9d58be893f55d0be21dda4c2868503bfcf887c5ea724649e098a0604c3cc7654"
+      "detail": "152 页",
+      "bytes": 19007431,
+      "sha256": "5233e7e334d44fdca7856dd8f0b36e7c93987b4eedabbb331d8006b791bfa7c0"
     },
     {
-      "href": "./downloads/V31-R52-06/Thesis.docx",
+      "href": "./downloads/V31-R52-07/Thesis.docx",
       "label": "论文 Word",
       "detail": "可编辑",
-      "bytes": 33664349,
-      "sha256": "2a92e1747527618abda1bf844b08e571db764fc5a56684ec88f288bf4a4743f9"
+      "bytes": 34063153,
+      "sha256": "53cc3ead055e6be4ba60108e74eae394375db1912867f80a5baad4c51d214ac7"
     },
     {
-      "href": "./downloads/V31-R52-06/Advisor.pptx",
+      "href": "./downloads/V31-R52-07/Advisor.pptx",
       "label": "汇报 PPT",
       "detail": "15 页，含讲稿",
-      "bytes": 4545409,
-      "sha256": "f4fb0d6318dc95a55607aab389ed2690bedcf22fb888fcded03f653136de4217"
+      "bytes": 4546448,
+      "sha256": "47e3a918b02862cf7bb2112959cbd0a4f46b917032b8a0df7c1fbbdff057894c"
     },
     {
-      "href": "./downloads/V31-R52-06/Advisor.pdf",
+      "href": "./downloads/V31-R52-07/Advisor.pdf",
       "label": "导师回复 PDF",
       "detail": "9 页",
-      "bytes": 299958,
-      "sha256": "356e13ecf7c7aac1e61754aad424461792328fc2e36fc0e8452c61c40d262d3b"
+      "bytes": 301145,
+      "sha256": "46d3ef8683969fa4bfb452310cd3d2fe252dd9164cd36d16ecbeaaab5091569e"
     },
     {
-      "href": "./downloads/V31-R52-06/Advisor.docx",
+      "href": "./downloads/V31-R52-07/Advisor.docx",
       "label": "导师回复 Word",
       "detail": "可编辑",
-      "bytes": 47772,
-      "sha256": "f2b579dc7822db071b5abf6aad1882b88c785b7fca1c6354c4e51bf4949a7f34"
+      "bytes": 47777,
+      "sha256": "bc9d978fea78cdd99cdd6af49912c3096a5815bbc5d294cdb323727b365347e8"
     }
   ]
 }
