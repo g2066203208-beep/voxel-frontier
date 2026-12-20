@@ -1,0 +1,953 @@
+[
+  {
+    "id": "b0139",
+    "old": {
+      "id": "b0139",
+      "kind": "text",
+      "style": "Normal",
+      "text": "风轮推力主要从塔顶传入，地震惯性力则沿塔高分布。对于截面和材料随高度变化的混合塔筒，塔顶位移或塔底弯矩能否代表钢混结合部的受力需求，是评价过渡构造时需要回答的问题。本文以10 MW参考风力机和158 m混合塔筒为对象，研究风与地震作用下的整体动力响应、结合部传力及法兰内环加厚的效果。\n建立包含112 m预应力混凝土段、46 m钢段和风轮—机舱组件的有限元模型。原型复现模型和低预压详细整机的一阶频率较文献数值分别高0.79%和13.18%。低预压详细整机的前四阶频率为0.1540、0.1546、0.5269和0.5723 Hz，前两阶以塔筒水平弯曲为主，后两阶以叶片运动为主。根据风速统计和运行状态选择风荷载，分别考察设防烈度与地震水准。保留起震前风荷载及双向地震动相位，采用30阶降阶模型筛选工况，再用整塔模态动力分析比较代表工况。\n对于内环厚度为120 mm的构造，在额定风速正常湍流下加入EQ04地震动后，160 m参考点位移与塔底倾覆弯矩峰值较同窗单风分别降低1.25%和2.29%，绝对加速度与基底水平合反力峰值分别提高16.93%和10.95%。在风时程第57 s，风与地震引起的弯矩在近塔底处部分抵消，在结合部附近相互增强。按混凝土轴向应力积分估算，0.455 m和109.55 m截面的弯矩较同刻单风分别降低9.90%和提高5.39%。\n过渡法兰外缘的动力扰动较大，计入预压与重力初态后，原构造由内侧承压带的径向弯曲控制。内环由100 mm增至120 mm后，单风、单震及组合下全法兰重建等效应力的保存帧峰值分别降低6.85%、7.72%和6.74%，控制位置移至锚固带。考虑板厚对应的名义屈服强度后，组合峰值应力比仅降低0.417%，外缘应力峰值反增5.67%。因此，评价构造改进需同时检查初态、控制位置和相邻区域。上述结果限于给定输入与模型状态，线性模态扰动不能用于判定累积塑性或接缝破坏。",
+      "has_media": false,
+      "has_math": false,
+      "word_body_index": 139
+    },
+    "new": {
+      "id": "b0139",
+      "kind": "text",
+      "style": "Normal",
+      "text": "风轮推力主要从塔顶传入，地震惯性力则沿塔高分布。对于截面和材料随高度变化的混合塔筒，塔顶位移或塔底弯矩能否代表钢混结合部的受力需求，是评价过渡构造时需要回答的问题。本文以10 MW参考风力机和158 m混合塔筒为对象，研究风与地震作用下的整体动力响应、结合部传力及法兰内环加厚的效果。\n建立包含112 m预应力混凝土段、46 m钢段和风轮—机舱组件的有限元模型。原型复现模型和低预压详细整机的一阶频率较文献数值分别高0.79%和13.18%。低预压详细整机的前四阶频率为0.1540、0.1546、0.5269和0.5723 Hz，前两阶以塔筒水平弯曲为主，后两阶以叶片运动为主。根据风速统计和运行状态选择风荷载，分别考察设防烈度与地震水准。保留起震前风荷载及双向地震动相位，采用30阶降阶模型比较三档风速、两类湍流与七组地震动的42项组合。各风况取一条风时程。固定湍流类型与地震记录，比较起震后前80 s的响应。14组对照的位移和筋束拉应力增量均在额定风速下最大，其中12组的绝对加速度在19.202 m/s下最大。另以代表工况开展整塔模态动力分析，考察沿高响应及法兰受力。\n对于内环厚度为120 mm的构造，在额定风速正常湍流下加入EQ04地震动后，160 m参考点位移与塔底倾覆弯矩峰值较同窗单风分别降低1.25%和2.29%，绝对加速度与基底水平合反力峰值分别提高16.93%和10.95%。在风时程第57 s，风与地震引起的弯矩在近塔底处部分抵消，在结合部附近相互增强。按混凝土轴向应力积分估算，0.455 m和109.55 m截面的弯矩较同刻单风分别降低9.90%和提高5.39%。\n过渡法兰外缘的动力扰动较大，计入预压与重力初态后，原构造由内侧承压带的径向弯曲控制。内环由100 mm增至120 mm后，单风、单震及组合下全法兰重建等效应力的保存帧峰值分别降低6.85%、7.72%和6.74%，控制位置移至锚固带。考虑板厚对应的名义屈服强度后，组合峰值应力比仅降低0.417%，外缘应力峰值反增5.67%。因此，评价构造改进需同时检查初态、控制位置和相邻区域。上述结果限于给定输入与模型状态，线性模态扰动不能用于判定累积塑性或接缝破坏。",
+      "has_media": false,
+      "has_math": false,
+      "word_body_index": 139
+    }
+  },
+  {
+    "id": "b0142",
+    "old": {
+      "id": "b0142",
+      "kind": "text",
+      "style": "Normal",
+      "text": "Wind thrust enters a hybrid tower mainly at its top, whereas seismic inertia acts along its height. This study examines whether global response measures capture demand at the steel–concrete transition of a 158 m tower supporting a 10 MW reference turbine.\nThe model includes a 112 m prestressed concrete shaft, a 46 m steel section and a rotor–nacelle assembly. The fundamental frequencies of the reproduced prototype and the detailed model at low prestress exceed the published numerical value by 0.79% and 13.18%, respectively. The detailed model has frequencies of 0.1540, 0.1546, 0.5269 and 0.5723 Hz. Tower bending dominates the first two modes and blade motion the next two. Seismic intensity and hazard level are varied separately. A 30-mode model screens load cases. Full-tower modal analyses retain the wind history before shaking and both horizontal ground-motion components.\nFor a 120 mm inner ring, adding record EQ04 to normal turbulence at rated wind speed reduces peak displacement at 160 m and peak base overturning moment by 1.25% and 2.29% relative to wind alone over the same interval. Peak absolute acceleration and horizontal base reaction rise by 16.93% and 10.95%. At 57 s, wind and seismic bending moments partly cancel near the base but reinforce each other near the transition. Moments estimated from concrete stresses fall by 9.90% at 0.455 m and rise by 5.39% at 109.55 m relative to wind alone at that instant.\nIncluding gravity and prestress shifts the critical region from the outer rim to the inner bearing zone. Increasing the ring thickness from 100 to 120 mm shifts the critical point towards the anchors and reduces peak reconstructed equivalent flange stress in saved frames by 6.85%, 7.72% and 6.74% under wind, earthquake and combined loading. Under combined loading, the peak stress ratio falls by only 0.417% after accounting for thickness-dependent nominal yield strength, while outer rim stress rises by 5.67%. Linear perturbations cannot establish cumulative plastic strain or joint failure.",
+      "has_media": false,
+      "has_math": false,
+      "word_body_index": 142
+    },
+    "new": {
+      "id": "b0142",
+      "kind": "text",
+      "style": "Normal",
+      "text": "This study examines whether global response measures capture demand at the steel–concrete transition of a 158 m hybrid tower supporting a 10 MW wind turbine.\nThe tower comprises 112 m of prestressed concrete and 46 m of steel. The fundamental frequencies of the replicated and low-prestress detailed models exceed the published value by 0.79% and 13.18%. The first two modes involve tower bending (0.1540 and 0.1546 Hz) and the next two mainly blade motion (0.5269 and 0.5723 Hz).\nA 30-mode model combines six wind histories at three speeds and two turbulence levels with seven bidirectional ground motions. All 42 cases retain the wind history before shaking. Over the first 80 s of shaking, rated wind governs displacement and tendon stress increment in all 14 matched comparisons. Acceleration peaks at 19.202 m/s in 12 of them.\nFor a 120 mm inner ring under rated normal turbulence, adding EQ04 reduces peak displacement and base moment by 1.25% and 2.29%, but raises absolute acceleration and base shear by 16.93% and 10.95%. At 57 s, concrete bending moments fall by 9.90% at 0.455 m and rise by 5.39% at 109.55 m relative to wind alone.\nWith gravity and prestress included, increasing ring thickness from 100 to 120 mm shifts the critical point towards the anchors. Peak equivalent flange stresses in saved frames fall by 6.85%, 7.72% and 6.74% under wind, earthquake and combined loading. Under combined loading, the stress ratio based on thickness-dependent yield strength drops by only 0.417%, while outer rim stress rises by 5.67%. Linear perturbations cannot establish cumulative plasticity or joint failure.",
+      "has_media": false,
+      "has_math": false,
+      "word_body_index": 142
+    }
+  },
+  {
+    "id": "v7-0352-32",
+    "old": {
+      "id": "v7-0352-32",
+      "kind": "text",
+      "style": "Normal",
+      "text": "横向、竖向网格间距均为4 m。针对表3-5的三个参考风速，各设置两类湍流，每类6个随机实现。另以统一随机种子生成六组含塔身补充测点的完整风场。两批均舍去前100 s，统计时窗长600 s。",
+      "has_media": false,
+      "has_math": false,
+      "word_body_index": 400
+    },
+    "new": {
+      "id": "v7-0352-32",
+      "kind": "text",
+      "style": "Normal",
+      "text": "横向、竖向网格间距均为4 m。针对表3-5的三个参考风速，各设置两类湍流，每类6个随机实现。另按表3-6设置六种含塔身补充测点的风况，每种风况的随机种子均取20261124。两批均舍去前100 s，统计时窗长600 s。",
+      "has_media": false,
+      "has_math": false,
+      "word_body_index": 400
+    }
+  },
+  {
+    "id": "r55-rna-001",
+    "old": {
+      "id": "r55-rna-001",
+      "kind": "text",
+      "style": "正文",
+      "text": "采用OpenFAST v3.5.3计算惯性坐标系下的叶轮气动合力与力矩。两组700 s计算保留100～700 s共12001个采样点，间隔0.05 s。惯性坐标与轮毂坐标下力及力矩的模长差处于二进制输出量化误差范围内，与塔身风阻时程的共同区间为100～699.95 s。气动力六分量为叶轮外部气动力，不含机舱表面气动阻力。",
+      "has_media": false,
+      "has_math": false,
+      "online_only": true
+    },
+    "new": {
+      "id": "r55-rna-001",
+      "kind": "text",
+      "style": "正文",
+      "text": "采用OpenFAST v3.5.3计算惯性坐标系下的叶轮气动合力与力矩。额定风速下的两组700 s计算保留100～700 s共12001个采样点，间隔0.05 s。惯性坐标与轮毂坐标下力及力矩的模长差处于二进制输出量化误差范围内，与塔身风阻时程的共同区间为100～699.95 s。气动力六分量为叶轮外部气动力，不含机舱表面气动阻力。",
+      "has_media": false,
+      "has_math": false,
+      "online_only": true
+    }
+  },
+  {
+    "id": "wind-r14-008",
+    "old": {
+      "id": "wind-r14-008",
+      "kind": "text",
+      "style": "Normal",
+      "text": "由图3-20可见，三组参考风速中19.202 m/s的塔身纵向风阻峰值最大，NTM和ETM分别为125.667和148.033 kN，相应基底弯矩峰值分别为10.353和12.068 MN·m。在固定入流及几何条件下，阻力系数由0.5增至0.7，准定常风阻及其一阶矩均增加40%。",
+      "has_media": false,
+      "has_math": false,
+      "online_only": true
+    },
+    "new": {
+      "id": "wind-r14-008",
+      "kind": "text",
+      "style": "Normal",
+      "text": "图3-20采用原风场的塔身风阻结果。在三档参考风速中，19.202 m/s的塔身纵向风阻峰值最大，NTM和ETM分别为125.667和148.033 kN，相应基底弯矩峰值分别为10.353和12.068 MN·m。在固定入流及几何条件下，阻力系数由0.5增至0.7，准定常风阻及其一阶矩均增加40%。",
+      "has_media": false,
+      "has_math": false,
+      "online_only": true
+    }
+  },
+  {
+    "id": "wind-r14-010",
+    "old": {
+      "id": "wind-r14-010",
+      "kind": "text",
+      "style": "Normal",
+      "text": "六组风场的塔身风阻采用静止塔筒准定常模型计算。额定风速NTM与1ETM采用相同BTS入流分别计算塔身风阻与叶片气动力，并通过节点荷载映射建立整塔有限元模型的风荷载输入。",
+      "has_media": false,
+      "has_math": false,
+      "online_only": true
+    },
+    "new": {
+      "id": "wind-r14-010",
+      "kind": "text",
+      "style": "Normal",
+      "text": "BF8降阶分析沿用11.4 m/s下两组原始风荷载。9.344和19.202 m/s下的四组全场风速文件（BTS）采用归档输入、原随机种子和同版本TurbSim重新生成。\n按式（3-40）重新积分各重建样本的塔身风阻，将36段风阻按合力和一阶矩等效分配至各段两端，两个水平方向共得到144条荷载时程。风轮气动合力与力矩的六个分量由OpenFAST v3.5.3计算。逐工况核对SHA-256校验值，确保塔身与风轮计算使用同一份BTS文件，共取100.00～699.95 s的12 000个采样点。\n按原描述字段复核后，四份重建文件的校验值仍与原记录不同。与原记录逐点对照，轮毂三个风速分量的最大绝对差为0.000780 m/s，576条塔身端点力时程的最大绝对差为0.292 N。端点力逐通道最大绝对差与原通道绝对峰值之比最高为0.00981%。这些差值不能用作风轮气动力或结构响应的误差界限。",
+      "has_media": false,
+      "has_math": false,
+      "online_only": true
+    }
+  },
+  {
+    "id": "v30-wind36-original-channel-audit",
+    "old": {
+      "id": "v30-wind36-original-channel-audit",
+      "kind": "text",
+      "style": "Normal",
+      "has_media": false,
+      "has_math": false,
+      "text": "上述风场的网格下缘高程约61.37 m，未输出额外塔身风速测点。36组整机输出不含完整的风轮气动力六分量，故仅用于运行和截面响应统计。结构动力分析另由表3-6的完整风场提取额定风速下的NTM和1ETM记录，两条记录采用相同种子。"
+    },
+    "new": {
+      "id": "v30-wind36-original-channel-audit",
+      "kind": "text",
+      "style": "Normal",
+      "has_media": false,
+      "has_math": false,
+      "text": "上述风场的网格下缘高程约61.37 m，未输出额外塔身风速测点。36组整机输出不含完整的风轮气动力六分量，故仅用于运行和截面响应统计。第4章BF8分析使用第3.4.3节所述六组风荷载，各风速下的NTM和1ETM各取一条时程。"
+    }
+  },
+  {
+    "id": "r55-rna-004",
+    "old": {
+      "id": "r55-rna-004",
+      "kind": "text",
+      "style": "正文",
+      "text": "式（3-43）采用RNA初始几何进行力矩移置，两组时程关于统一坐标原点的力矩最大平衡残差均为5.96×10⁻⁸ N·m。表3-11列出移置后各分量独立绝对峰值。",
+      "has_media": false,
+      "has_math": false,
+      "online_only": true
+    },
+    "new": {
+      "id": "r55-rna-004",
+      "kind": "text",
+      "style": "正文",
+      "text": "式（3-43）采用RNA初始几何进行力矩移置，额定风速两组时程关于统一坐标原点的力矩最大平衡残差均为5.96×10⁻⁸ N·m。表3-11列出移置后各分量独立绝对峰值。",
+      "has_media": false,
+      "has_math": false,
+      "online_only": true
+    }
+  },
+  {
+    "id": "r55-rna-008",
+    "old": {
+      "id": "r55-rna-008",
+      "kind": "text",
+      "style": "正文",
+      "text": "图3-25给出两工况参考点六分量气动荷载时程，与塔身节点风载采用相同采样轴。风荷载在前10 s按三次函数平滑增长，随后保留原始幅值。每组风荷载包含150个独立幅值，其中塔身144个、RNA参考点6个。组合工况中七组地震动分别于风载时间30 s输入，保留原双水平分量。",
+      "has_media": false,
+      "has_math": false,
+      "online_only": true
+    },
+    "new": {
+      "id": "r55-rna-008",
+      "kind": "text",
+      "style": "正文",
+      "text": "图3-25给出额定风速下两工况参考点六分量气动荷载时程，与塔身节点风载采用相同采样轴。风荷载在前10 s按三次函数平滑增长，随后保留原始幅值。每组风荷载包含150个独立幅值，其中塔身144个、RNA参考点6个。组合工况中七组地震动分别于风载时间30 s输入，保留原双水平分量。",
+      "has_media": false,
+      "has_math": false,
+      "online_only": true
+    }
+  },
+  {
+    "id": "r55-rna-007",
+    "old": {
+      "id": "r55-rna-007",
+      "kind": "text",
+      "style": "正文",
+      "text": "现有两组风荷载输入保留RNA结构质量和转动惯量，但叶片气动力仅以参考点六分量等效施加，不含塔顶接口反力、RNA自重及惯性反力，以避免重复计入。该固定名义几何的单向传递方法不能直接激发叶片展向荷载引起的局部弯曲响应，也不考虑叶片旋转姿态变化及结构运动的气动反馈。",
+      "has_media": false,
+      "has_math": false,
+      "online_only": true
+    },
+    "new": {
+      "id": "r55-rna-007",
+      "kind": "text",
+      "style": "正文",
+      "text": "BF8模型保留RNA结构质量和转动惯量，但叶片气动力仅以参考点六分量等效施加，不含塔顶接口反力、RNA自重及惯性反力，以避免重复计入。该固定名义几何的单向传递方法不能直接激发叶片展向荷载引起的局部弯曲响应，也不考虑叶片旋转姿态变化及结构运动的气动反馈。",
+      "has_media": false,
+      "has_math": false,
+      "online_only": true
+    }
+  },
+  {
+    "id": "r52-06-load-weights",
+    "old": {
+      "id": "r52-06-load-weights",
+      "kind": "text",
+      "style": "Normal",
+      "text": "以9～12 m/s且达到设防、低于罕遇的事件为例，抽样权重为0.4772%，20年内至少一次发生的概率为0.1906%。表3-24同一风速档的设防超越概率为0.2358%，其中包括罕遇事件。4～9 m/s出现频率虽高，额定附近的平均推力与峰值弯矩更大，故组合分析选取后者考察较高结构需求，不以该结果代表长期平均风险。20 m/s以上无样本，不能据此排除高风响应。",
+      "has_media": false,
+      "has_math": false
+    },
+    "new": {
+      "id": "r52-06-load-weights",
+      "kind": "text",
+      "style": "Normal",
+      "text": "以9～12 m/s且达到设防、低于罕遇的事件为例，抽样权重为0.4772%，20年内至少一次发生的概率为0.1906%。表3-24同一风速档的设防超越概率为0.2358%，其中包括罕遇事件。4～9 m/s出现频率虽高，额定附近的平均推力与峰值弯矩更大，故以额定风速为基准，再比较额定以下及以上的运行样本。第3.6.5节的六种风况用于比较结构响应，不按选取次数估计风速概率或长期风险。20 m/s以上无样本，不能据此排除高风响应。",
+      "has_media": false,
+      "has_math": false
+    }
+  },
+  {
+    "id": "ml18-combination-method",
+    "old": {
+      "id": "ml18-combination-method",
+      "kind": "text",
+      "style": "Normal",
+      "text": "工况选择同时考虑出现频率和结构响应。优先研究额定风速附近塔底弯矩组均值较大的运行状态，以两类湍流和七条地震记录配对检验控制指标。高风速和脱网顺桨另作状态对照[32]。表3-33按实际采用的输入及模型划分范围。",
+      "has_math": false,
+      "has_media": false
+    },
+    "new": {
+      "id": "ml18-combination-method",
+      "kind": "text",
+      "style": "Normal",
+      "text": "额定风速下塔底合弯矩峰值的组均值较大，但单次最大值出现在额定以下。为检验仅取额定风速能否覆盖组合响应，将第3.4.3节所述六组风荷载分别与七组双水平地震动配对。额定风速下沿用14项基准组合，9.344和19.202 m/s下采用重建风场，新增28项组合。各风况按式（3-43）换算参考点力矩，组合时保留起震前的风振状态，不按出现概率折减荷载幅值。22 m/s单风和脱网顺桨另作运行状态对照[32]。各项比较的输入和模型见表3-33。",
+      "has_math": false,
+      "has_media": false
+    }
+  },
+  {
+    "id": "ml18-load-table",
+    "old": {
+      "id": "ml18-load-table",
+      "kind": "table",
+      "style": "Normal",
+      "text": "",
+      "has_math": false,
+      "has_media": false,
+      "rows": [
+        [
+          "分析对象",
+          "风速与运行状态",
+          "地震输入",
+          "比较目的"
+        ],
+        [
+          "BF8基准",
+          "11.4 m/s，NTM或1ETM",
+          "无震、七组纯震及相应组合",
+          "三类作用，统一震时窗"
+        ],
+        [
+          "BF8敏感性",
+          "同基准，保留风前史",
+          "基准、K2及K4",
+          "强度、阻尼与起震时刻"
+        ],
+        [
+          "BF8代表场地",
+          "11.4 m/s，1ETM或无风",
+          "EQ07首阶匹配",
+          "同水准三烈度，同烈度三水准"
+        ],
+        [
+          "R4高风",
+          "11.4、22 m/s，NTM",
+          "无震",
+          "同为110 s，输入实现不同"
+        ],
+        [
+          "R4较强地震",
+          "无风",
+          "K4的EQ03、EQ05",
+          "整塔变形与惯性需求"
+        ],
+        [
+          "整机运行状态",
+          "均匀风、湍流或定时脱网顺桨",
+          "无震",
+          "控制作用与瞬态变化"
+        ],
+        [
+          "原构造及IR120",
+          "单风和组合取11.4 m/s正常湍流",
+          "纯震及组合取EQ04",
+          "相同输入下的法兰热点转移"
+        ]
+      ]
+    },
+    "new": {
+      "id": "ml18-load-table",
+      "kind": "table",
+      "style": "Normal",
+      "text": "",
+      "has_math": false,
+      "has_media": false,
+      "rows": [
+        [
+          "分析对象",
+          "风速与运行状态",
+          "地震输入",
+          "比较目的"
+        ],
+        [
+          "BF8基准",
+          "11.4 m/s，NTM或1ETM",
+          "无震、七组纯震及相应组合",
+          "三类作用，统一震时窗"
+        ],
+        [
+          "BF8风速对照",
+          "9.344、11.400、19.202 m/s，各取NTM和1ETM",
+          "同七组基准记录",
+          "比较42项组合，含额定14项"
+        ],
+        [
+          "BF8敏感性",
+          "11.4 m/s，保留风前史",
+          "基准、K2及K4",
+          "强度、阻尼与起震时刻"
+        ],
+        [
+          "BF8代表场地",
+          "11.4 m/s，1ETM或无风",
+          "EQ07首阶匹配",
+          "同水准三烈度，同烈度三水准"
+        ],
+        [
+          "R4高风",
+          "11.4、22 m/s，NTM",
+          "无震",
+          "同为110 s，输入实现不同"
+        ],
+        [
+          "R4较强地震",
+          "无风",
+          "K4的EQ03、EQ05",
+          "整塔变形与惯性需求"
+        ],
+        [
+          "整机运行状态",
+          "均匀风、湍流或定时脱网顺桨",
+          "无震",
+          "控制作用与瞬态变化"
+        ],
+        [
+          "原构造及IR120",
+          "单风和组合取11.4 m/s正常湍流",
+          "纯震及组合取EQ04",
+          "相同输入下的法兰热点转移"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "native18-1",
+    "old": {
+      "id": "native18-1",
+      "kind": "text",
+      "style": "Normal",
+      "text": "高风速工况选取22 m/s正常湍流运行状态，与额定附近正常湍流工况比较。以塔底为原点，Y轴向上。将叶轮各气动节点的荷载归并为合力F和对塔底的合力矩M₀，参考点位置为r＝(0,160,0) m，施加力矩为M₀－r×F。塔身风阻按36段上下节点环分别加载。对全部12 001个采样时刻逐一回算，关于塔底的合力矩分量最大绝对差为2.98×10⁻⁸ N·m。此校核针对外力传递，未计入结构运动对气动力的反馈。",
+      "has_media": false,
+      "has_math": false
+    },
+    "new": {
+      "id": "native18-1",
+      "kind": "text",
+      "style": "Normal",
+      "text": "原构造整塔单风对照选取22 m/s正常湍流运行状态，与额定附近正常湍流工况比较。以塔底为原点，Y轴向上。将叶轮各气动节点的荷载归并为合力F和对塔底的合力矩M₀，参考点位置为r＝(0,160,0) m，施加力矩为M₀－r×F。塔身风阻按36段上下节点环分别加载。对全部12 001个采样时刻逐一回算，关于塔底的合力矩分量最大绝对差为2.98×10⁻⁸ N·m。此校核针对外力传递，未计入结构运动对气动力的反馈。",
+      "has_media": false,
+      "has_math": false
+    }
+  },
+  {
+    "id": "v8r5-summary-1",
+    "old": {
+      "id": "v8r5-summary-1",
+      "kind": "text",
+      "style": "Normal",
+      "text": "额定风速下塔底峰值弯矩的组均值最高，单次最大值出现在9.344 m/s极端湍流样本。本文选额定风速开展主要组合分析，高风速另作对照。概率权重描述情景频度，时程幅值由风况和目标谱确定。强震情景的长短周期谱值难以同时匹配，第四章据此限定单记录分析的适用范围。",
+      "has_media": false,
+      "has_math": false,
+      "word_body_index": 786
+    },
+    "new": {
+      "id": "v8r5-summary-1",
+      "kind": "text",
+      "style": "Normal",
+      "text": "额定风速下塔底峰值弯矩的组均值最高，单次最大值出现在9.344 m/s极端湍流样本。据此在三档参考风速下比较风与地震的组合效应，另用22 m/s单风考察原构造整塔响应。情景频度由风速分布与地震超越概率估算，时程幅值由风况和目标谱确定。强震情景的长短周期谱值难以同时匹配，第四章据此限定单记录分析的适用范围。",
+      "has_media": false,
+      "has_math": false,
+      "word_body_index": 786
+    }
+  },
+  {
+    "id": "v33-ch4-intro-body",
+    "old": {
+      "id": "v33-ch4-intro-body",
+      "kind": "text",
+      "style": "论文正文",
+      "text": "高耸混合塔筒的位移、惯性力和局部应力能否由同一工况控制，直接关系到过渡连接区的选载。本文先在同一降阶模型中比较两条风时程、七组地震动及其十四项组合，再用整塔原生模态动力结果比较塔底、钢混过渡处与塔顶的响应，分析风速、地震输入强度和起震时刻对控制指标的影响。",
+      "has_media": false,
+      "has_math": false
+    },
+    "new": {
+      "id": "v33-ch4-intro-body",
+      "kind": "text",
+      "style": "论文正文",
+      "text": "高耸混合塔筒的位移、惯性力和局部应力能否由同一工况控制，直接关系到过渡连接区的选载。本文先在同一降阶模型中比较六条风时程、七组地震动及其42项组合，再用整塔原生模态动力结果比较塔底、钢混过渡处与塔顶的响应，分析风速、地震输入强度和起震时刻对控制指标的影响。",
+      "has_media": false,
+      "has_math": false
+    }
+  },
+  {
+    "id": "v32-wind-cases",
+    "old": {
+      "kind": "text",
+      "style": "Normal",
+      "has_media": false,
+      "has_math": false,
+      "id": "v32-wind-cases",
+      "text": "基准风荷载取11.4 m/s下正常湍流（NTM）与极端湍流（1ETM）各一条。BF8将每条12000点的风荷载按时间线性插值至0.005 s间隔，分析区间为0～599.950 s。"
+    },
+    "new": {
+      "kind": "text",
+      "style": "Normal",
+      "has_media": false,
+      "has_math": false,
+      "id": "v32-wind-cases",
+      "text": "基准风荷载取11.4 m/s下正常湍流（NTM）与极端湍流（1ETM）各一条。风速对照另取9.344和19.202 m/s下两类湍流各一条。BF8将每条12000点的风荷载按时间线性插值至0.005 s间隔，分析区间为0～599.950 s。"
+    }
+  },
+  {
+    "id": "deg26-6",
+    "old": {
+      "id": "deg26-6",
+      "kind": "text",
+      "text": "表4-1列出BF8的23项基准响应。两项20 s短时单风试算不列入该表。组合工况的峰值与全时段单风峰值可能出现在不同时间范围内，地震引起的变化按第4.5节相同风时段的对照计算。",
+      "style": "Normal",
+      "has_media": false,
+      "has_math": false
+    },
+    "new": {
+      "id": "deg26-6",
+      "kind": "text",
+      "text": "表4-1列出BF8的23项基准响应，含两项额定风速单风、七项纯震及14项额定风速组合。两项20 s短时单风试算不列入该表。组合工况的峰值与全时段单风峰值可能出现在不同时间范围内，地震引起的变化按第4.5节相同风时段的对照计算。",
+      "style": "Normal",
+      "has_media": false,
+      "has_math": false
+    }
+  },
+  {
+    "id": "s2-wind-mech",
+    "old": {
+      "id": "s2-wind-mech",
+      "kind": "text",
+      "style": "Normal",
+      "text": "BF8两项单风仅改变湍流输入，不能据此判断额定以上风速的响应。不同风速的变化分别通过第3章的36组整机计算和第4.6.6节的两项原构造整塔样本考察。",
+      "has_math": false,
+      "has_media": false
+    },
+    "new": {
+      "id": "s2-wind-mech",
+      "kind": "text",
+      "style": "Normal",
+      "text": "表4-1的两项单风均取额定风速。第4.5.2节在同一BF8模型内比较三档风速与地震动的组合作用。第4.6.6节以原构造整塔比较11.4和22 m/s两项单风，荷载传递方法见第3.6.5节。",
+      "has_math": false,
+      "has_media": false
+    }
+  },
+  {
+    "id": "v32-wind-stress",
+    "old": {
+      "kind": "text",
+      "style": "Normal",
+      "has_media": false,
+      "has_math": false,
+      "id": "v32-wind-stress",
+      "text": "按单束面积1120 mm²计算，NTM和1ETM下47.5433 MPa及51.7261 MPa的最大拉应力增量分别对应约53.25和57.93 kN的单束轴力增量。弯曲使截面两侧的筋束伸长不同，不能将单束最大增量乘以36作为整体轴力增量。"
+    },
+    "new": {
+      "kind": "text",
+      "style": "Normal",
+      "has_media": false,
+      "has_math": false,
+      "id": "v32-wind-stress",
+      "text": "按单束面积1120 mm²计算，额定风速NTM和1ETM下47.5433 MPa及51.7261 MPa的最大拉应力增量分别对应约53.25和57.93 kN的单束轴力增量。弯曲使截面两侧的筋束伸长不同，不能将单束最大增量乘以36作为整体轴力增量。"
+    }
+  },
+  {
+    "id": "pairwind-wind-full",
+    "old": null,
+    "new": {
+      "id": "pairwind-wind-full",
+      "kind": "text",
+      "text": "在BF8模型中，按9.344、11.400和19.202 m/s的顺序比较0～599.950 s的单风响应。NTM下塔顶水平位移峰值依次为1.6939、1.8184、1.5613 m，绝对加速度峰值依次为0.4932、0.6126、0.8652 m/s²。1ETM下塔顶水平位移峰值依次为1.9512、1.9712、1.6151 m，绝对加速度峰值依次为0.8379、1.0070、1.0714 m/s²。各风况只取一条风时程。全时段单风峰值用于风况间比较，地震引起的变化另以相同震时段的单风响应为基准。",
+      "style": "Normal",
+      "has_math": false,
+      "has_media": false
+    }
+  },
+  {
+    "id": "v32-turbulence-effect",
+    "old": {
+      "kind": "text",
+      "style": "Normal",
+      "has_media": false,
+      "has_math": false,
+      "id": "v32-turbulence-effect",
+      "text": "在同一BF8配置下，与NTM相比，1ETM的塔顶水平位移、绝对加速度和筋束最大拉应力增量分别增大8.40%、64.40%及8.80%。这一对额定风速样本中，加速度相对增幅最大。"
+    },
+    "new": {
+      "kind": "text",
+      "style": "Normal",
+      "has_media": false,
+      "has_math": false,
+      "id": "v32-turbulence-effect",
+      "text": "在额定风速下，与NTM相比，1ETM的塔顶水平位移、绝对加速度和筋束最大拉应力增量分别增大8.40%、64.40%及8.80%。这一对额定风速样本中，加速度相对增幅最大。"
+    }
+  },
+  {
+    "id": "v31-ch4-combined",
+    "old": {
+      "id": "v31-ch4-combined",
+      "kind": "text",
+      "style": "Normal",
+      "text": "十四项组合工况中，极端湍流风与CACS台站记录组合作用下的位移及筋束应力增量达到最大值，分别为1.9180 m和50.315 MPa；极端湍流风与PFAS台站记录组合作用下的绝对加速度最大，为1.0448 m/s²。",
+      "has_media": false,
+      "has_math": false
+    },
+    "new": {
+      "id": "v31-ch4-combined",
+      "kind": "text",
+      "style": "Normal",
+      "text": "额定风速下14项基准组合的峰值按各地震记录全长统计。极端湍流风与CACS台站记录组合作用下的位移及筋束应力增量达到最大值，分别为1.9180 m和50.315 MPa；极端湍流风与PFAS台站记录组合作用下的绝对加速度最大，为1.0448 m/s²。",
+      "has_media": false,
+      "has_math": false
+    }
+  },
+  {
+    "id": "v26-ch4-matched-window-proof",
+    "old": {
+      "id": "v26-ch4-matched-window-proof",
+      "kind": "text",
+      "style": "Normal",
+      "has_media": false,
+      "has_math": false,
+      "text": "将组合与相同风记录按起震时刻和记录终点对齐。1ETM与EQ05组合的30.000～114.995 s内，塔顶位移峰值由同窗单风的1.8267 m增至1.9180 m，筋束拉应力增量由48.368 MPa增至50.315 MPa，分别增加5.00%和4.02%。两项组合峰值分别发生于61.215和61.015 s。1ETM与EQ04组合的30.000～109.995 s内，绝对加速度峰值由0.9325增至1.0448 m/s²，增幅12.05%，组合峰值发生于69.085 s。若使用全时段单风位移峰值1.9712 m作分母，则会把EQ05所在窗口的位移增大误判为减小。两种风输入下的七组记录对照见图4-1。"
+    },
+    "new": {
+      "id": "v26-ch4-matched-window-proof",
+      "kind": "text",
+      "style": "Normal",
+      "has_media": false,
+      "has_math": false,
+      "text": "将组合与相同风记录按起震时刻和记录终点对齐。1ETM与EQ05组合的30.000～114.995 s内，塔顶位移峰值由同窗单风的1.8267 m增至1.9180 m，筋束拉应力增量由48.368 MPa增至50.315 MPa，分别增加5.00%和4.02%。两项组合峰值分别发生于61.215和61.015 s。1ETM与EQ04组合的30.000～109.995 s内，绝对加速度峰值由0.9325增至1.0448 m/s²，增幅12.05%，组合峰值发生于69.085 s。若使用全时段单风位移峰值1.9712 m作分母，则会把EQ05所在窗口的位移增大误判为减小。额定风速两种风输入下的七组记录对照见图4-1。"
+    }
+  },
+  {
+    "id": "deg26-13",
+    "old": {
+      "id": "deg26-13",
+      "kind": "text",
+      "text": "选取模态阻尼比为1%、地震动在30 s输入的计算结果，绘制极端湍流风与七组地震动组合作用下的响应时程（图4-3至图4-6）。各图采用一致的坐标方向与统计定义。塔顶位移、塔顶绝对加速度及筋束应力增量的控制地震动分别按各指标判定。14个组合工况由两条风时程与七组地震动组合而成，不视为相互独立的随机样本。",
+      "style": "Normal",
+      "has_media": false,
+      "has_math": false
+    },
+    "new": {
+      "id": "deg26-13",
+      "kind": "text",
+      "text": "选取模态阻尼比为1%、地震动在30 s输入的计算结果，绘制极端湍流风与七组地震动组合作用下的响应时程（图4-3至图4-6）。各图采用一致的坐标方向与统计定义。塔顶位移、塔顶绝对加速度及筋束应力增量的控制地震动分别按各指标判定。上述14个额定风速组合工况由两条风时程与七组地震动组合而成，不视为相互独立的随机样本。",
+      "style": "Normal",
+      "has_media": false,
+      "has_math": false
+    }
+  },
+  {
+    "id": "ed10-margin",
+    "old": {
+      "id": "ed10-margin",
+      "kind": "text",
+      "text": "式中，R₍₁₎、R₍₂₎依次为同一指标在14个组合输入中的最大值与次大值。表4-2给出的位移间距为3.24%，绝对加速度间距为6.79%。图4-2中各项需求的排序并不一致，因而还需检查按位移选出的工况能否覆盖加速度峰值。",
+      "style": "Normal",
+      "has_media": false,
+      "has_math": false
+    },
+    "new": {
+      "id": "ed10-margin",
+      "kind": "text",
+      "text": "式中，R₍₁₎、R₍₂₎依次为同一指标在14个额定风速组合输入中的最大值与次大值。表4-2给出的位移间距为3.24%，绝对加速度间距为6.79%。图4-2中各项需求的排序并不一致，因而还需检查按位移选出的工况能否覆盖加速度峰值。",
+      "style": "Normal",
+      "has_media": false,
+      "has_math": false
+    }
+  },
+  {
+    "id": "results-ranks",
+    "old": {
+      "id": "results-ranks",
+      "kind": "text",
+      "text": "表4-3给出14项组合输入中按位移峰值筛选工况的结果。采用位移峰值最大的工况时，绝对加速度包络低估9.19%；采用位移前两位工况时，覆盖本组位移及加速度的控制记录。模态阶数、阻尼及起震时刻的影响见第4.6节。"
+    },
+    "new": {
+      "id": "results-ranks",
+      "kind": "text",
+      "text": "表4-3给出14项额定风速组合输入中按位移峰值筛选工况的结果。采用位移峰值最大的工况时，绝对加速度包络低估9.19%；采用位移前两位工况时，覆盖本组位移及加速度的控制记录。模态阶数、阻尼及起震时刻的影响见第4.6节。"
+    }
+  },
+  {
+    "id": "v11-history-note",
+    "old": {
+      "id": "v11-history-note",
+      "kind": "text",
+      "text": "图4-3至图4-6均采用极端湍流风时程，竖向虚线表示30 s起震时刻。每行对应一组地震记录，左、右列分别给出塔架X向和Z向响应。各行保留本条地震记录的持续时间；位移及加速度包络由原始0.005 s步长的同步分量计算。"
+    },
+    "new": {
+      "id": "v11-history-note",
+      "kind": "text",
+      "text": "图4-3至图4-6均采用额定风速下的极端湍流风时程，竖向虚线表示30 s起震时刻。每行对应一组地震记录，左、右列分别给出塔架X向和Z向响应。各行保留本条地震记录的持续时间；位移及加速度包络由原始0.005 s步长的同步分量计算。"
+    }
+  },
+  {
+    "id": "pairwind-method",
+    "old": null,
+    "new": {
+      "id": "pairwind-method",
+      "kind": "text",
+      "text": "为区分风速变化与记录持时差异，42项组合均取风时程30.000～109.995 s的16 000个采样点，即最短记录EQ04的全部震时段。保持BF8模型、1%模态阻尼比及30 s起震时刻不变，在同一时刻按分量叠加风与震引起的有符号响应，地面加速度仅计入一次。塔顶位移与绝对加速度按两个水平分量的合量取峰值，筋束应力增量按同一束、同一时刻叠加后在36束中取最大拉应力增量。另在同一降阶方程中同步加载并积分。两种算法各通道的最大绝对差均小于对应组合响应绝对峰值的百万分之一。",
+      "style": "Normal",
+      "has_math": false,
+      "has_media": false
+    }
+  },
+  {
+    "id": "pairwind-example",
+    "old": null,
+    "new": {
+      "id": "pairwind-example",
+      "kind": "text",
+      "text": "以额定风速下控制绝对加速度的1ETM与EQ04组合为例。按9.344、11.400和19.202 m/s的顺序，同窗单风的绝对加速度峰值分别为0.7459、0.9325、1.0000 m/s²，加入同一地震记录后分别为0.8442、1.0448、1.0925 m/s²。表4-16按风况分别汇总七组地震记录的控制峰值。固定湍流类型与地震记录，比较起震后前80 s的响应。14组对照的位移和筋束拉应力增量均在额定风速下最大，其中12组的绝对加速度在19.202 m/s下最大。",
+      "style": "Normal",
+      "has_math": false,
+      "has_media": false
+    }
+  },
+  {
+    "id": "pairwind-duration",
+    "old": null,
+    "new": {
+      "id": "pairwind-duration",
+      "kind": "text",
+      "text": "若对每条地震动同时比较六种风况，七条记录的最大绝对加速度均出现在19.202 m/s下。按各地震记录的完整持时重新取峰值，42项组合的126个指标值中有35个高于共同震时段内的结果。绝对加速度的控制记录由EQ01转为EQ07，包络增至1.1377 m/s²，控制风况不变。两种统计共用42项组合。不同组合共用风或地震记录，上述次数仅反映所选样本的排序，不用于估计超越概率。",
+      "style": "Normal",
+      "has_math": false,
+      "has_media": false
+    }
+  },
+  {
+    "id": "v335-dyn-method",
+    "old": {
+      "id": "v335-dyn-method",
+      "kind": "text",
+      "style": "Normal",
+      "text": "选取正常湍流风（NTM）、EQ04地震动及NTM与EQ04组合作用三项代表工况。单独风荷载及组合工况历时600 s，单独地震作用历时79.995 s，组合工况于第30 s输入地震动。模态动力应力场约每1 s保存一次；各工况分别在已保存场帧中搜索控制值。位移采用塔身节点位移幅值，应力采用原始积分点值，混凝土主应力、钢塔与法兰Mises应力及预应力筋S11均为动力扰动应力指标，不是叠加静态基态后的总应力。三类工况的场输出极值见表4-4。",
+      "has_media": false,
+      "has_math": false
+    },
+    "new": {
+      "id": "v335-dyn-method",
+      "kind": "text",
+      "style": "Normal",
+      "text": "另在整塔有限元模型中选取额定风速下正常湍流风（NTM）、EQ04地震动及NTM与EQ04组合作用三项代表工况。单独风荷载及组合工况历时600 s，单独地震作用历时79.995 s，组合工况于第30 s输入地震动。模态动力应力场约每1 s保存一次；各工况分别在已保存场帧中搜索控制值。位移采用塔身节点位移幅值，应力采用原始积分点值，混凝土主应力、钢塔与法兰Mises应力及预应力筋S11均为动力扰动应力指标，不是叠加静态基态后的总应力。三类工况的场输出极值见表4-4。",
+      "has_media": false,
+      "has_math": false
+    }
+  },
+  {
+    "id": "v17-choice",
+    "old": {
+      "id": "v17-choice",
+      "kind": "text",
+      "text": "在张拉控制应力上限及既定损失假设下，每束六股和七股的配置均未达到目标有效预压力；满足该条件的三种配置中，八股配置的钢绞线质量最小。表4-7采用1%模态阻尼、30 s起震及14个组合工况的地震动输入时段。由八股增至十股时，筋材质量增加25%，位移包络由1.9180 m降至1.9157 m，绝对加速度包络由1.0448 m/s²降至1.0301 m/s²。图4-8以八股配置为基准。1%阻尼下，十股配置的绝对加速度包络在30 s起震时比八股低1.41%，在60 s起震时则高1.74%，表明筋束配置对加速度的影响随地震动输入时刻而变化。"
+    },
+    "new": {
+      "id": "v17-choice",
+      "kind": "text",
+      "text": "在张拉控制应力上限及既定损失假设下，每束六股和七股的配置均未达到目标有效预压力；满足该条件的三种配置中，八股配置的钢绞线质量最小。表4-7采用1%模态阻尼、30 s起震及14个额定风速组合工况的地震动输入时段。由八股增至十股时，筋材质量增加25%，位移包络由1.9180 m降至1.9157 m，绝对加速度包络由1.0448 m/s²降至1.0301 m/s²。图4-8以八股配置为基准。1%阻尼下，十股配置的绝对加速度包络在30 s起震时比八股低1.41%，在60 s起震时则高1.74%，表明筋束配置对加速度的影响随地震动输入时刻而变化。"
+    }
+  },
+  {
+    "id": "v18-prior",
+    "old": {
+      "id": "v18-prior",
+      "kind": "text",
+      "text": "Padrón等[77]在考虑土–结构相互作用的海上风机模型中考察了地震到达时刻和运行状态。本文固定陆上混塔有效预压力、阻尼比及候选束位，以加速度为比较指标，考察起震时刻不确定时，筋束配置的响应排序是否随评价指标而改变。起震时刻在15～75 s内每0.5 s取一点，每个时刻均比较两条风时程与七条地震记录的14个组合。"
+    },
+    "new": {
+      "id": "v18-prior",
+      "kind": "text",
+      "text": "Padrón等[77]在考虑土–结构相互作用的海上风机模型中考察了地震到达时刻和运行状态。本文固定陆上混塔有效预压力、阻尼比及候选束位，以加速度为比较指标，考察起震时刻不确定时，筋束配置的响应排序是否随评价指标而改变。起震时刻在15～75 s内每0.5 s取一点，每个时刻均比较额定风速下两条风时程与七条地震记录的14个组合。"
+    }
+  },
+  {
+    "id": "pairwind-title",
+    "old": null,
+    "new": {
+      "id": "pairwind-title",
+      "kind": "h3",
+      "text": "4.6.8 不同风速下的控制工况及其对地震输入的敏感性",
+      "style": "Heading 3",
+      "has_math": false,
+      "has_media": false
+    }
+  },
+  {
+    "id": "pairwind-intro",
+    "old": null,
+    "new": {
+      "id": "pairwind-intro",
+      "kind": "text",
+      "text": "表4-16汇总第4.5.2节的BF8组合结果，各风况按指标分别取七组地震动中的最大值。",
+      "style": "Normal",
+      "has_math": false,
+      "has_media": false
+    }
+  },
+  {
+    "id": "pairwind-caption",
+    "old": null,
+    "new": {
+      "id": "pairwind-caption",
+      "kind": "caption",
+      "text": "表4-16　不同风速与湍流条件下风震组合的同窗响应峰值及控制记录",
+      "style": "Normal",
+      "has_math": false,
+      "has_media": false
+    }
+  },
+  {
+    "id": "pairwind-main",
+    "old": null,
+    "new": {
+      "id": "pairwind-main",
+      "kind": "table",
+      "text": "",
+      "style": "Normal",
+      "has_math": false,
+      "has_media": false,
+      "rows": [
+        [
+          "风速/(m·s⁻¹)",
+          "湍流",
+          "位移/m",
+          "绝对加速度/(m·s⁻²)",
+          "拉应力增量/MPa"
+        ],
+        [
+          "9.344",
+          "NTM",
+          "1.7211（05）",
+          "0.7007（05）",
+          "45.028（04）"
+        ],
+        [
+          "9.344",
+          "1ETM",
+          "1.7926（05）",
+          "0.8442（04）",
+          "46.777（05）"
+        ],
+        [
+          "11.400",
+          "NTM",
+          "1.8251（05）",
+          "0.7893（04）",
+          "47.358（05）"
+        ],
+        [
+          "11.400",
+          "1ETM",
+          "1.9180（05）",
+          "1.0448（04）",
+          "50.315（05）"
+        ],
+        [
+          "19.202",
+          "NTM",
+          "1.3073（03）",
+          "0.9579（01）",
+          "34.151（03）"
+        ],
+        [
+          "19.202",
+          "1ETM",
+          "1.4410（03）",
+          "1.1138（01）",
+          "37.712（03）"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "pairwind-note",
+    "old": null,
+    "new": {
+      "id": "pairwind-note",
+      "kind": "text",
+      "text": "括号内为控制记录编号，01～07对应EQ01～EQ07。位移与加速度取塔顶水平合量，拉应力增量取36束中的最大值。",
+      "style": "Normal",
+      "has_math": false,
+      "has_media": false
+    }
+  },
+  {
+    "id": "pairwind-plot",
+    "old": null,
+    "new": {
+      "id": "pairwind-plot",
+      "kind": "figure",
+      "text": "图4-17　相对额定风速组合的同窗峰值变化率",
+      "style": "Normal",
+      "has_math": false,
+      "has_media": false,
+      "figure_asset": "./thesis-figures/V31-R52-09/paired.png",
+      "figure_caption_match": "图4-17　相对额定风速组合的同窗峰值变化率",
+      "evidence_scope": {
+        "kind": "BF8 matched common window, 42 signed pairs",
+        "source": "results/pairs.csv, fig/points.csv"
+      }
+    }
+  },
+  {
+    "id": "pairwind-pair-change",
+    "old": null,
+    "new": {
+      "id": "pairwind-pair-change",
+      "kind": "text",
+      "text": "图4-17以同一湍流类型、同一地震记录下的11.4 m/s组合峰值为基准，各柱表示另两档风速下组合峰值相对基准的变化率。横坐标为地震记录编号。先逐条计算变化率，再分别对NTM和1ETM的七条记录取中位数。9.344 m/s下，位移变化率中位数依次为-6.00%、-6.92%，绝对加速度为-16.73%、-19.20%。19.202 m/s下，两项指标的变化率中位数分别为-26.95%、-23.29%和+17.15%、+4.56%。",
+      "style": "Normal",
+      "has_math": false,
+      "has_media": false
+    }
+  },
+  {
+    "id": "pairwind-separation",
+    "old": null,
+    "new": {
+      "id": "pairwind-separation",
+      "kind": "text",
+      "text": "正常湍流下，EQ04和EQ05的绝对加速度仍由额定风速控制。逐条剔除一组地震动后，三项指标各自的控制风况均未改变。若仅验算位移最大的11.4 m/s、1ETM与EQ05组合，得到的加速度峰值为0.9488 m/s²，比42项组合的加速度包络低14.81%。因此，位移与加速度应分别选取控制工况。",
+      "style": "Normal",
+      "has_math": false,
+      "has_media": false
+    }
+  },
+  {
+    "id": "pairwind-operation",
+    "old": null,
+    "new": {
+      "id": "pairwind-operation",
+      "kind": "text",
+      "text": "以正常湍流为例，按9.344、11.400、19.202 m/s的顺序，共同震时段内三条入流的纵向风速均值为10.18、12.31、20.35 m/s，叶片1平均桨距角为0.13、4.29、17.07°，轮毂轴向气动力均值为1.128、1.160、0.618 MN。塔身风阻随局部流速变化，叶轮推力还受桨距和转速调节。同一地震记录对固定线性模型产生的响应增量时程相同，组合峰值还取决于峰时风振状态及两水平分量的方向。",
+      "style": "Normal",
+      "has_math": false,
+      "has_media": false
+    }
+  },
+  {
+    "id": "pairwind-sensitivity",
+    "old": null,
+    "new": {
+      "id": "pairwind-sensitivity",
+      "kind": "text",
+      "text": "为核对风况排序对地震输入的敏感性，将六种风况分别与基准、K2和K4研究谱下的七组双水平地震动配对，模态阻尼比取1%，起震时刻分别为15、30和60 s，各取起震后前80 s，共378项，包含前述42项。30 s起震时，三档谱下六种风况的位移包络依次为1.9180、2.0255、2.2608 m，绝对加速度包络为1.1138、1.6875、3.1574 m/s²。在三档谱与三个起震时刻构成的九种条件下，位移、绝对加速度及筋束拉应力增量分别有2、9、2种条件由非额定风速控制。其中，60 s起震时，K2和K4下的位移和筋束拉应力增量均由9.344 m/s的极端湍流与EQ03组合控制。各工况沿用第4.6.4节各记录的实际调幅比。研究谱等级不对应设防烈度，各条件的控制次数也不代表发生概率。",
+      "style": "Normal",
+      "has_math": false,
+      "has_media": false
+    }
+  },
+  {
+    "id": "v25-ch4-summary",
+    "old": {
+      "id": "v25-ch4-summary",
+      "kind": "text",
+      "text": "（1）三档参考风速中，11.4 m/s下的六种子塔底合弯矩峰值均值最大，单次最大值则出现在9.344 m/s极端湍流组。该样本的31段毛截面名义弯曲需求在约60 m处最大。原构造的22 m/s样本较11.4 m/s样本位移峰值低22.34%，绝对加速度峰值高29.38%，该对照同时受荷载来源及映射方式影响。\n（2）BF8基准纯震的位移和绝对加速度分别由EQ07和EQ05控制。14项组合中，位移和筋束应力增量由1ETM与EQ05组合控制，绝对加速度由1ETM与EQ04组合控制。若仅保留位移最大的组合，绝对加速度包络将低估9.19%。\n（3）在1%阻尼和30 s起震条件下，K4研究谱的位移、绝对加速度和筋束拉应力增量包络较基准谱分别增加17.87%、191.58%和17.23%。加速度对模态阶数、阻尼和输入相位较敏感。代表场地的首阶谱值匹配仅反映给定长周期输入的影响，特征周期附近仍存在谱值缺口。\n（4）IR120的NTM与EQ04组合相较于同窗单风，塔底倾覆弯矩峰值降低2.29%，绝对加速度峰值提高16.93%。在严格对齐的80个整秒场中，混凝土塔段109.55 m截面的弯矩峰值与钢塔首段的轴向扰动应力绝对峰值却分别提高5.39%和4.28%。逐一去掉单个整秒场后，上部14个混凝土截面相对单风的弯矩峰值均保持增大，近底部则出现反转。"
+    },
+    "new": {
+      "id": "v25-ch4-summary",
+      "kind": "text",
+      "text": "（1）三档参考风速中，11.4 m/s下的六种子塔底合弯矩峰值均值最大，单次最大值则出现在9.344 m/s极端湍流组。该样本的31段毛截面名义弯曲需求在约60 m处最大。原构造的22 m/s样本较11.4 m/s样本位移峰值低22.34%，绝对加速度峰值高29.38%，该对照同时受荷载来源及映射方式影响。\n（2）BF8基准纯震的位移和绝对加速度分别由EQ07和EQ05控制。额定风速的14项基准组合中，位移和筋束应力增量由1ETM与EQ05组合控制，绝对加速度由1ETM与EQ04组合控制。若仅保留位移最大的组合，绝对加速度包络将低估9.19%。扩展至三档风速后，按表4-16的共同震时段取峰值。位移、绝对加速度和筋束拉应力增量的控制工况依次为11.400 m/s下的1ETM与EQ05、19.202 m/s下的1ETM与EQ01、11.400 m/s下的1ETM与EQ05。\n（3）在1%阻尼和30 s起震条件下，K4研究谱的位移、绝对加速度和筋束拉应力增量包络较基准谱分别增加17.87%、191.58%和17.23%。加速度对模态阶数、阻尼和输入相位较敏感。代表场地的首阶谱值匹配仅反映给定长周期输入的影响，特征周期附近仍存在谱值缺口。\n（4）IR120的NTM与EQ04组合相较于同窗单风，塔底倾覆弯矩峰值降低2.29%，绝对加速度峰值提高16.93%。在严格对齐的80个整秒场中，混凝土塔段109.55 m截面的弯矩峰值与钢塔首段的轴向扰动应力绝对峰值却分别提高5.39%和4.28%。逐一去掉单个整秒场后，上部14个混凝土截面相对单风的弯矩峰值均保持增大，近底部则出现反转。"
+    }
+  },
+  {
+    "id": "pairwind-link-local",
+    "old": null,
+    "new": {
+      "id": "pairwind-link-local",
+      "kind": "text",
+      "text": "表4-16给出整体模型中的塔顶响应及筋束拉应力增量。两项塔顶指标均不能直接确定法兰的控制积分点，筋束拉应力增量也不能替代法兰板厚方向的应力。下文以荷载一致且初始状态可比的原构造及改进构造算例评价局部效果，结论限于已复核的单风、单震及组合工况。",
+      "style": "Normal",
+      "has_math": false,
+      "has_media": false
+    }
+  },
+  {
+    "id": "v31-con-fat-result",
+    "old": {
+      "id": "v31-con-fat-result",
+      "kind": "text",
+      "style": "Normal",
+      "text": "（2）组合效应取决于控制指标和输入相位。在14项基准组合中，极端湍流与EQ05组合控制位移及筋束拉应力增量，与EQ04组合控制绝对加速度。固定7度、Ⅱ类场地第一组及1%结构阻尼，对EQ07按首阶谱值匹配时，多遇、设防及罕遇三种情景的组合位移峰值依次为1.8267、1.8565和2.1349 m。重现期及考察期内超越概率用于描述代表工况，实际时程保留两方向的符号与相位。特征周期附近的谱值仍低于目标。对于8度设防情景，现有候选组在满足1 s均谱上限时，6 s均谱至多为目标的71.99%。此时需改变记录组成或调幅条件。",
+      "has_media": false,
+      "has_math": false,
+      "evidence_scope": {
+        "model": "design_prestress_30_mode_model",
+        "level": "existing_reduced_modal_result",
+        "not_validated_as": "new_rotating_full_tower"
+      }
+    },
+    "new": {
+      "id": "v31-con-fat-result",
+      "kind": "text",
+      "style": "Normal",
+      "text": "（2）组合效应取决于控制指标和输入相位。在14项额定风速基准组合中，极端湍流与EQ05组合控制位移及筋束拉应力增量，与EQ04组合控制绝对加速度。按共同震时段比较三档风速的42项组合，位移、绝对加速度和筋束拉应力增量的包络分别为1.9180 m、1.1138 m/s²、50.315 MPa，位移和筋束拉应力增量的包络未变，绝对加速度包络提高6.60%。每种风况仅有一个随机实现，控制工况的排序限于所选样本。固定7度、Ⅱ类场地第一组及1%结构阻尼，对EQ07按首阶谱值匹配时，多遇、设防及罕遇三种情景的组合位移峰值依次为1.8267、1.8565和2.1349 m。重现期及考察期内超越概率用于描述代表工况，实际时程保留两方向的符号与相位。特征周期附近的谱值仍低于目标。对于8度设防情景，现有候选组在满足1 s均谱上限时，6 s均谱至多为目标的71.99%。此时需改变记录组成或调幅条件。",
+      "has_media": false,
+      "has_math": false,
+      "evidence_scope": {
+        "model": "design_prestress_30_mode_model",
+        "level": "existing_reduced_modal_result",
+        "not_validated_as": "new_rotating_full_tower"
+      }
+    }
+  }
+]

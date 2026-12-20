@@ -1,0 +1,1023 @@
+{
+  "source_sha256": "ccc305e241eb47fa81cc80780559b105eb63e8f121a60364bf8c8a242064e693",
+  "template_sha256": "04833102cdca0bec2bd1c5e2f2b5be744580a74899927bc4c52e788b5974a9d0",
+  "blocks": 1065,
+  "figures": [
+    {
+      "id": "ch1-integrated-20261206-004",
+      "asset": "./thesis-figures/V31-R52-06/capacity.png",
+      "source": "V31-R52-08",
+      "sha256": "04a3495eacd2749c0d316d7020976c1edbf35b9b719749d89f03e64d2c0a6e0e",
+      "title": "图1-1　2015—2025年我国风电累计装机容量及增长率（数据来源：[1,2]；增长率及年末净增量由相邻年末累计值计算）"
+    },
+    {
+      "id": "ch1-integrated-20261206-012",
+      "asset": "https://mdpi-res.com/buildings/buildings-15-03786/article_deploy/html/images/buildings-15-03786-g002.png",
+      "source": "V31-R52-08",
+      "sha256": "f22801c81ace8dff546f0267f270e5ed7b5d6a36fdeedf0fc06902c547088348",
+      "title": "图1-2　预制节段式混塔及转换区构造（引自Dong等[5]图2，CC BY 4.0）"
+    },
+    {
+      "id": "ch1-integrated-20261206-018",
+      "asset": "https://www.frontiersin.org/files/Articles/1728006/xml-images/fbuil-11-1728006-g009.webp",
+      "source": "V31-R52-08",
+      "sha256": "6ed90f0880df1a46a41ca1d12bad82cd26392f146d798b46a4e5465938b8fa89",
+      "title": "图1-3　混塔精细有限元模型及主要构件（引自Xing等[15]图9，CC BY）"
+    },
+    {
+      "id": "adv31-ch1-route-fig",
+      "asset": "./thesis-figures/V31-R52-06/route.png",
+      "source": "V31-R52-08",
+      "sha256": "58264c16153a6ef29a061f785e81b6af82673e12e95ec3206dcc98cde3628ff4",
+      "title": "图1-4　本文研究技术路线"
+    },
+    {
+      "id": "r57-dimensioned-front-elevation",
+      "asset": "./thesis-figures/R57_front_elevation_annotated.jpg",
+      "source": "V31-R52-08",
+      "sha256": "b58628cc11fe877af0cafaee37b96c0a941dd6191fe55474eb2ab041274f0932",
+      "title": "图2-1　混合塔筒正立面及主要尺寸"
+    },
+    {
+      "id": "r16-cdp-figure",
+      "asset": "./thesis-figures/图2-2 C65与C70混凝土应力—应变及损伤因子—应变曲线.svg",
+      "source": "V31-R52-08",
+      "sha256": "25d403a20c08a5711b577881ba22a4040d9291ccdaeb1f04e560197a3505c953",
+      "title": "图2-2　C65与C70混凝土应力—应变及损伤因子—应变曲线"
+    },
+    {
+      "id": "r57-prestress-anchorage-detail",
+      "asset": "./thesis-figures/R57_prestress_anchorage_detail.jpg",
+      "source": "V31-R52-08",
+      "sha256": "3fa2f49cb3c9d4b54e59382d6436e2712f7ef5b4e5ee310f2427c37ba0b85e2e",
+      "title": "图2-3　预应力筋布置及夹片锚固构造示意（非实物锚具尺寸复原）"
+    },
+    {
+      "id": "v11-mesh",
+      "asset": "./thesis-figures/V31-R52-07/R57_model_plate.png",
+      "source": "V31-R52-08",
+      "sha256": "6c4d8019d527ebce1a386cbbf1922e3dd0220bd9c929022eafa40874e8dc0606",
+      "title": "图2-4　混合塔架有限元模型及局部网格"
+    },
+    {
+      "id": "b0219",
+      "asset": "./thesis-figures/图2-7 两组历史推覆算例塔顶反力—位移曲线（归档图数字化重绘）.png",
+      "source": "V31-R52-08",
+      "sha256": "aa85a46118350f8cb9e642cefbfa09779d9c2effc791ba4ae73a29e76597eae3",
+      "title": "图2-5　两组推覆算例塔顶反力—位移曲线（原曲线数字化）"
+    },
+    {
+      "id": "b0237",
+      "asset": "./thesis-figures/V31-R52-Frequency.png",
+      "source": "V31-R52-08",
+      "sha256": "e4262086b0b6b3dc1c7b253be2bf66b2bb3534ad5c776c2e2cb04c2f514915d4",
+      "title": "图2-6　一阶水平弯曲频率对比"
+    },
+    {
+      "id": "b0240",
+      "asset": "./thesis-figures/图2-10 前30阶模态累计有效质量参与率.png",
+      "source": "V31-R52-08",
+      "sha256": "95d59c789834b8383c4c504cfedd7324cbcd7284d453807f38fead94a898b8ba",
+      "title": "图2-7　前30阶模态累计有效质量参与率"
+    },
+    {
+      "id": "ml18-fig9",
+      "asset": "./thesis-figures/modal-loads-20261218/tower_first_pair.png",
+      "source": "V31-R52-08",
+      "sha256": "58db2ff01bc8c86b2762f6de45429749bd140f685e361ddc18081dc29af81ca2",
+      "title": "图2-8　原生第一对水平弯曲振型与文献形状函数对比"
+    },
+    {
+      "id": "ml18-fig10",
+      "asset": "./thesis-figures/V31-R52-05/modal_partition.png",
+      "source": "V31-R52-08",
+      "sha256": "4917ad522c6e5bfc7dd0ca30a7167a6b265f3b229c466cfa785b0b6e49a67faf",
+      "title": "图2-9　前四阶振型中RNA各部件的平动惯性分布"
+    },
+    {
+      "id": "a18-modal-fig",
+      "asset": "./thesis-figures/V31-advisor18-modal-mass.svg",
+      "source": "V31-R52-08",
+      "sha256": "9e5058d282b12710603dde797924dc10f0ed0b76e1ba792cc42ac9cce51619f0",
+      "title": "图2-10　独立连续梁模型累计有效质量随单向模态阶数的变化"
+    },
+    {
+      "id": "r53-mode-profile",
+      "asset": "./thesis-figures/V31-R52-05/modal_profiles.png",
+      "source": "V31-R52-08",
+      "sha256": "22827d92357ab4a416f7a2908d7fd907c977df8cef7c3984c0faca8419929735",
+      "title": "图2-11　详细整塔前四阶塔筒截面水平位移分量（原生模态截面导出值）"
+    },
+    {
+      "id": "reset-m-fit",
+      "asset": "./thesis-figures/V31-R52-06/R57_observations.png",
+      "source": "V31-R52-08",
+      "sha256": "23f51bcc3de9fb58115f324ba7c99a0e59315b7ba2547db9b91bc772ed0d54c0",
+      "title": "图2-12　R57整机前四阶振型的塔筒顶环及叶片质量点投影"
+    },
+    {
+      "id": "reset-m-odb",
+      "asset": "./thesis-figures/V31-R52-06/R4_modes.png",
+      "source": "V31-R52-08",
+      "sha256": "8f7b1cd7ab416b05fa0ceb14b218ad031827d19fe72f9bff1acee8bf68cf67a5",
+      "title": "图2-13　R4原构造前四阶整机振型（Abaqus/Viewer，模态位移模，分阶放大）"
+    },
+    {
+      "id": "b0332",
+      "asset": "./thesis-figures/图3-1 2005—2025年ERA5年平均风速变化.svg",
+      "source": "V31-R52-08",
+      "sha256": "5af3bff0a4794b0362c7d81814c35bc530b5590e740b26d2071b678ccb24c943",
+      "title": "图3-1　2005—2025年ERA5年平均风速变化"
+    },
+    {
+      "id": "b0335",
+      "asset": "./thesis-figures/图3-2 2005—2025年ERA5 100 m逐小时风速经验超越曲线.svg",
+      "source": "V31-R52-08",
+      "sha256": "2b732e645db4e10b73d73827de3339afa4e70534246754e326232860cff00a76",
+      "title": "图3-2　2005—2025年ERA5 100 m逐小时风速经验超越曲线"
+    },
+    {
+      "id": "b0341",
+      "asset": "./thesis-figures/图3-3 2005—2025年ERA5月平均风速气候态.svg",
+      "source": "V31-R52-08",
+      "sha256": "25a5312c6b18b983ba11e0dcfbdfe903e26ea06c58a0334c6afbc7abbea77353",
+      "title": "图3-3　2005—2025年ERA5月平均风速气候态"
+    },
+    {
+      "id": "b0344",
+      "asset": "./thesis-figures/图3-4 2005—2025年ERA5 100 m风速—风向联合频率玫瑰图.svg",
+      "source": "V31-R52-08",
+      "sha256": "8f7d82c71970466160250f1451a85be1a7c1eea13cdfe5578b7c11730bd9ace3",
+      "title": "图3-4　2005—2025年ERA5 100 m风速—风向联合频率玫瑰图"
+    },
+    {
+      "id": "b0346",
+      "asset": "./thesis-figures/图3-5 ERA5高风样本（V100≥P95=8.385 m-s）方向玫瑰图.svg",
+      "source": "V31-R52-08",
+      "sha256": "5365c2402a19e12b6b51e876bd93ab62f033292629fc690d3705c5a84cd6a2e7",
+      "title": "图3-5　ERA5高风样本（V100≥P95=8.385 m/s）方向玫瑰图"
+    },
+    {
+      "id": "b0349",
+      "asset": "./thesis-figures/图3-6 ERA5 10—100 m逐时风切变指数分布.svg",
+      "source": "V31-R52-08",
+      "sha256": "dec86df71611adb2c0d2b5d89881bb8f9bc03082d2d64fdd373cf7b1196a77aa",
+      "title": "图3-6　ERA5 10—100 m逐时风切变指数分布"
+    },
+    {
+      "id": "b0351",
+      "asset": "./thesis-figures/图3-7 160 m风速外推与项目公开值交叉核查.svg",
+      "source": "V31-R52-08",
+      "sha256": "350d2132253eaf6f7cefc7c8f3a3a3a557b96edeba576d3f8fb8727bb60a03a1",
+      "title": "图3-7　160 m高度风速外推结果与环评值对比"
+    },
+    {
+      "id": "b0354",
+      "asset": "./thesis-figures/图3-8 ERA5年最大风速GEV返回水平敏感性.svg",
+      "source": "V31-R52-08",
+      "sha256": "e989337bb4db4ee4ee0de970c443ea7a5f4f49f2ebe78c627f8e28112e2a27fb",
+      "title": "图3-8　ERA5年最大风速GEV返回水平敏感性"
+    },
+    {
+      "id": "wind36-v9-freq",
+      "asset": "./wind-figures/wind36-review/era5-coverage.svg",
+      "source": "V31-R52-08",
+      "sha256": "281eba52779037384a854630d9fdbb92ff67bf69a8e312bc02b9c2a0e897a4cc",
+      "title": "图3-9　嘉鱼轮毂高度风速频率与OpenFAST计算工况布置"
+    },
+    {
+      "id": "wind-r11-006",
+      "asset": "./thesis-figures/图3-9 随机风场离散示意图.svg",
+      "source": "V31-R52-08",
+      "sha256": "6ca1bfa47a8cc59b485139777c9cf9fa853fe2473e9436048fb059065c942e32",
+      "title": "图3-10　随机风场离散示意图"
+    },
+    {
+      "id": "wind-r11-002",
+      "asset": "./thesis-figures/图3-10 轮毂中心纵向风速时程.png",
+      "source": "V31-R52-08",
+      "sha256": "b7cda8254e951195f0d7782accfdf6d9caf200bc27f230f02042b44ab920a2e3",
+      "title": "图3-11　轮毂中心纵向风速时程"
+    },
+    {
+      "id": "wind-r11-004",
+      "asset": "./thesis-figures/图3-11 轮毂中心风速自谱与Kaimal目标谱对比.png",
+      "source": "V31-R52-08",
+      "sha256": "152bac09b50a738ac5920815e402127965b032cd6329d0b0dd3c18295b5d9e08",
+      "title": "图3-12　轮毂中心风速自谱与Kaimal目标谱对比"
+    },
+    {
+      "id": "wind-r21-fig6",
+      "asset": "./thesis-figures/图3-12 额定风速下两种湍流输入的平均纵向风速和湍流强度剖面.png",
+      "source": "V31-R52-08",
+      "sha256": "fc7118aae838e8ba6099ae02caa0f80535eea63ee3bf97d80d4933449418f23c",
+      "title": "图3-13　额定风速下两种湍流输入的平均纵向风速和湍流强度剖面"
+    },
+    {
+      "id": "wind36-v9-uvw",
+      "asset": "./wind-figures/wind36-review/a/02-wind-time.webp",
+      "source": "V31-R52-08",
+      "sha256": "12bf18f70f1c1998ade28794dcbcd39577d483cdbf5c4bdc84e4e2cc3d950583",
+      "title": "图3-14　额定风速下NTM与ETM轮毂三分量风速时程"
+    },
+    {
+      "id": "wind36-v9-kaimal",
+      "asset": "./wind-figures/wind36-review/a/03-kaimal.webp",
+      "source": "V31-R52-08",
+      "sha256": "1f5e03b6e19c846e747b2e3f4306d42c5e111befafe80e3b7c924f8361b5b822",
+      "title": "图3-15　额定风速下轮毂纵向风速谱与Kaimal参考谱"
+    },
+    {
+      "id": "v8-012",
+      "asset": "./thesis-figures/图3-13 环形流管与叶片展向离散示意图.svg",
+      "source": "V31-R52-08",
+      "sha256": "0d85b2545a4d54e7c931b431929f3e8c1641d2b1bc638acfc13bcb2ba98570c4",
+      "title": "图3-16　环形流管与叶片展向离散示意图"
+    },
+    {
+      "id": "v8-022",
+      "asset": "./thesis-figures/V31-R52-06/blade.png",
+      "source": "V31-R52-08",
+      "sha256": "b254bbc3ff4126f99bf38a137b445c92894df28889fe762c090175b05262c04d",
+      "title": "图3-17　叶素相对速度、攻角及气动力分解示意图"
+    },
+    {
+      "id": "wind-r14-005",
+      "asset": "./thesis-figures/图3-15 额定风速下塔身纵向风阻线荷载沿高程分布.svg",
+      "source": "V31-R52-08",
+      "sha256": "da11e619dbfcfd971d8c513ebdd7f8d0f5b5e2d02e2c6ae72334d98587acb495",
+      "title": "图3-18　额定风速下塔身纵向风阻线荷载沿高程分布"
+    },
+    {
+      "id": "wind-r14-007",
+      "asset": "./thesis-figures/图3-16 额定风速下塔身风阻合力及基底一阶矩时程.svg",
+      "source": "V31-R52-08",
+      "sha256": "a28f762a671d5963e6427f93247d0468d0ca32293398f82fe702f8cbcd056a8a",
+      "title": "图3-19　额定风速下塔身风阻合力及基底一阶矩时程"
+    },
+    {
+      "id": "wind-r14-009",
+      "asset": "./thesis-figures/图3-17 不同参考风速下塔身风阻峰值及阻力系数敏感性.svg",
+      "source": "V31-R52-08",
+      "sha256": "d88e07f4294b04d04299599e43ff9ea71a885a6b71b0ead5e3b115f4568c3623",
+      "title": "图3-20　不同参考风速下塔身风阻峰值及阻力系数敏感性"
+    },
+    {
+      "id": "wind-r11-008",
+      "asset": "./thesis-figures/图3-21 三组参考风速下NTM与ETM整机峰值响应比较.svg",
+      "source": "V31-R52-08",
+      "sha256": "91f1fe4e76024178134824dfdaf2f08102f5ab91ff12b7c075205a91bb458120",
+      "title": "图3-21　三组参考风速下NTM与ETM整机峰值响应比较"
+    },
+    {
+      "id": "wind36-v9-sync",
+      "asset": "./wind-figures/wind36-review/a/05-response.webp",
+      "source": "V31-R52-08",
+      "sha256": "b2e81c880194b98afe0e2266f2eea723515d3c9fb31f972da1c9007fdda60395",
+      "title": "图3-22　额定风速下轮毂风速、低速轴推力及塔筒响应时程"
+    },
+    {
+      "id": "wind36-v9-stat",
+      "asset": "./wind-figures/wind36-review/a/06-stat.webp",
+      "source": "V31-R52-08",
+      "sha256": "c15ae4088b173f297453d5f46c85fc7e3e3068977e65b2c5d4622e72e4923656",
+      "title": "图3-23　36组OpenFAST工况的响应分量绝对峰值与种子离散性"
+    },
+    {
+      "id": "wind36-v9-psd",
+      "asset": "./wind-figures/wind36-review/a/07-load-psd.webp",
+      "source": "V31-R52-08",
+      "sha256": "6272c2566fec0905fdeb4c84fc62da03024c6232ecb02f41eb69c31b86092ba6",
+      "title": "图3-24　不同风况下塔底前后向弯矩功率谱"
+    },
+    {
+      "id": "r55-rna-009",
+      "asset": "./thesis-figures/图3-18 额定风速下RNA参考点六分量等效气动荷载时程.svg",
+      "source": "V31-R52-08",
+      "sha256": "6d2c7ba0aef33d8b12736e544bc0dc8e2e431cdaf9ffc0ff0742aa46de7b8105",
+      "title": "图3-25　额定风速下RNA参考点六分量等效气动荷载时程"
+    },
+    {
+      "id": "b0384",
+      "asset": "./thesis-figures/V31-R52-05/modal_fit.png",
+      "source": "V31-R52-08",
+      "sha256": "032ad2db9bc1f211eb4f821684f577ff6ed95d0ba806918286a0930a1c03bbce",
+      "title": "图3-26　前两阶水平弯曲振型的截面平均值与多项式拟合"
+    },
+    {
+      "id": "v11-validation",
+      "asset": "./thesis-figures/图3-33 低预压配置下纯风起始段的塔顶位移和加速度对照.png",
+      "source": "V31-R52-08",
+      "sha256": "a44babe7da14ccdda5ae1aeab363126c47ce52859be7ecd33a67119563d9971e",
+      "title": "图3-27　低预压配置下单独风荷载起始段的塔顶位移和加速度对照"
+    },
+    {
+      "id": "v25-wind-load-interface",
+      "asset": "./thesis-figures/V25-风荷载向塔架模型传递路径.svg",
+      "source": "V31-R52-08",
+      "sha256": "7d44a2db380191b52b394a9d5184de96527e31d3f95f8c54174cf61d410a3ee2",
+      "title": "图3-28　风轮及塔身风荷载向塔架模型的传递路径"
+    },
+    {
+      "id": "eq-r10-010",
+      "asset": "./thesis-figures/图3-29 七组基准地震动双水平加速度时程.png",
+      "source": "V31-R52-08",
+      "sha256": "1436af495c88a361eed8993064f8ed959fcb09b26029c1ac6102e32962d0a601",
+      "title": "图3-29　七组基准地震动双水平加速度时程"
+    },
+    {
+      "id": "eq-r10-012",
+      "asset": "./thesis-figures/图3-30 七组基准地震动功率谱密度.png",
+      "source": "V31-R52-08",
+      "sha256": "2bb49d0cc3f04de2ac1f302c3cd47da133bd0ebb6b105be159f78aa8de534ccd",
+      "title": "图3-30　七组基准地震动功率谱密度"
+    },
+    {
+      "id": "eq-r10-016",
+      "asset": "./thesis-figures/图3-31 七组基准地震动反应谱及参数化研究目标谱.png",
+      "source": "V31-R52-08",
+      "sha256": "fa0aa2bb7c8976a05fc4542f388ea1291fe283a09aa93d278442f5a3979c2379",
+      "title": "图3-31　七组基准地震动反应谱及参数化研究目标谱"
+    },
+    {
+      "id": "eq-r10-024",
+      "asset": "./thesis-figures/V31-R52-06/pulse_velocity.png",
+      "source": "V31-R52-08",
+      "sha256": "766c04ded598ed27bc76671cd0636bc5923d403b95234dca71195b3c4a63cd8f",
+      "title": "图3-32　两组近断层脉冲地震动速度时程"
+    },
+    {
+      "id": "s2-wind-fig",
+      "asset": "./thesis-figures/V31-stage2-wind-thrust-moment.svg",
+      "source": "V31-R52-08",
+      "sha256": "d99be054b033894f49d69cdbb8efdb8c86d101f3f202ee2d22665f892e96a443",
+      "title": "图3-33　不同参考风速及湍流类型下的低速轴推力与塔底弯矩"
+    },
+    {
+      "id": "s2-seis-fig",
+      "asset": "./thesis-figures/V31-stage2-scaled-spectra.svg",
+      "source": "V31-R52-08",
+      "sha256": "39102a232128171fb8a7aa7264939c1cf1ad2d8e5290bfe50c6d2a87ca665fab",
+      "title": "图3-34　不同统一调幅倍数下七波平均反应谱及基准目标谱"
+    },
+    {
+      "id": "a18-moment-fig",
+      "asset": "./thesis-figures/V31-advisor18-operating-moment.svg",
+      "source": "V31-R52-08",
+      "sha256": "60498269402db821da26e16f3a4cc69e2b7db7e83b7dadc7492e4c3b0b041be5",
+      "title": "图3-35　不同运行风况的塔底平均弯矩矢量模与峰值合弯矩对照"
+    },
+    {
+      "id": "v32-highwind-fig",
+      "asset": "./thesis-figures/V32-highwind-native-comparison.svg",
+      "source": "V31-R52-08",
+      "sha256": "abc65f3d70f4b34efbda9a7d10d2f8e964a8ad48a32ab96aef15211e1ba76389",
+      "title": "图3-36　扩展风速下桨距角、风轮轴向气动力与塔底弯矩波动"
+    },
+    {
+      "id": "v33-tower-fig",
+      "asset": "./thesis-figures/V33-tower-profile.svg",
+      "source": "V31-R52-08",
+      "sha256": "ed38d2a88302affb38503028f58b114b2bd2c2417c1919e8a6e4f0247ddd6b2f",
+      "title": "图3-37　22 m/s全高塔身分布风阻均值与绝对峰值"
+    },
+    {
+      "id": "v33-seismic-fig",
+      "asset": "./thesis-figures/V33-seismic-fit.svg",
+      "source": "V31-R52-08",
+      "sha256": "52b6c0785cf15e0c68d4efce35e2791612871e6041cd75cc442b355480013be7",
+      "title": "图3-38　2倍与4倍研究目标谱及七波拟合平均谱"
+    },
+    {
+      "id": "v34-rna-map-fig",
+      "asset": "./thesis-figures/V34-rna-transfer-comparison.svg",
+      "source": "V31-R52-08",
+      "sha256": "503bc70a4cae9b4e57814303a08ad932fc9a04b339ca17606aaf7a53b0966540",
+      "title": "图3-39　固定与虚拟移动构形的荷载传递位置差及附加力矩时程"
+    },
+    {
+      "id": "v35-contribution-fig",
+      "asset": "./thesis-figures/V35-external-moment-history-psd.svg",
+      "source": "V31-R52-08",
+      "sha256": "3b68b1b36d26a832af2984e1b1274143f6941d398c593096f57cfcbb28e45223",
+      "title": "图3-40　同步气动外力矩时程与功率谱"
+    },
+    {
+      "id": "r53-spectrum-fig",
+      "asset": "./thesis-figures/V31-R52-05/spectrum_minimax.png",
+      "source": "V31-R52-08",
+      "sha256": "e482acd9248977a1fd5181715ad9b39dacefcef528483187b9b986b8eadf3ea2",
+      "title": "图3-41　不同代表场地情景的最小可达最大相对谱偏差"
+    },
+    {
+      "id": "deg26-8",
+      "asset": "./thesis-figures/图4-1 两种风输入下七组地震对应的震后峰值.png",
+      "source": "V31-R52-08",
+      "sha256": "fefddadafe8703ee5b74019fab814d5045037a0fb745bfa19e118525cc78adba",
+      "title": "图4-1　两种风输入下七组地震动作用期间的响应峰值"
+    },
+    {
+      "id": "results-4-2",
+      "asset": "./thesis-figures/图4-2 设计配置下14个联合工况在三项需求中的名次（1为最大）.png",
+      "source": "V31-R52-08",
+      "sha256": "09fe1aa82ec8d0aaea7dcfe819b78475a4b679219d460dc03cc74f44309551db",
+      "title": "图4-2　设计配置下14个组合工况在三项需求中的名次（1为最大）"
+    },
+    {
+      "id": "v11-displacement1",
+      "asset": "./thesis-figures/图4-3 极端湍流与EQ01～EQ04联合作用下两种预压配置的塔顶水平相对位移时程.png",
+      "source": "V31-R52-08",
+      "sha256": "f964a739c8ebab3d0894676e06ecf9eac02f6c59dd26fc44b843b1c9c12c8c0c",
+      "title": "图4-3　极端湍流与EQ01～EQ04组合作用下两种预压配置的塔顶水平相对位移时程"
+    },
+    {
+      "id": "v11-displacement2",
+      "asset": "./thesis-figures/图4-4 极端湍流与EQ05～EQ07联合作用下两种预压配置的塔顶水平相对位移时程.png",
+      "source": "V31-R52-08",
+      "sha256": "0aa8167c4565c783a6cb6cf222d6736da1022880caff7ebfc8622f7c273916d2",
+      "title": "图4-4　极端湍流与EQ05～EQ07组合作用下两种预压配置的塔顶水平相对位移时程"
+    },
+    {
+      "id": "v11-acceleration1",
+      "asset": "./thesis-figures/图4-5 极端湍流与EQ01～EQ04联合作用下两种预压配置的塔顶水平绝对加速度时程.png",
+      "source": "V31-R52-08",
+      "sha256": "25b6d81f0e3793c47b075830e85f2bbcfbc81215e09d72b977931f1d41813ff3",
+      "title": "图4-5　极端湍流与EQ01～EQ04组合作用下两种预压配置的塔顶水平绝对加速度时程"
+    },
+    {
+      "id": "v11-acceleration2",
+      "asset": "./thesis-figures/图4-6 极端湍流与EQ05～EQ07联合作用下两种预压配置的塔顶水平绝对加速度时程.png",
+      "source": "V31-R52-08",
+      "sha256": "f3562b5f4072a5cfc11268f32d0d403e024a5416033a243b323fd15af191dc51",
+      "title": "图4-6　极端湍流与EQ05～EQ07组合作用下两种预压配置的塔顶水平绝对加速度时程"
+    },
+    {
+      "id": "ed10-fig-5-1",
+      "asset": "./thesis-figures/图5-1 阻尼及起震时刻对三项联合响应包络变化率的影响.png",
+      "source": "V31-R52-08",
+      "sha256": "121351228ea762eecd3029e409e321f3ec2cadfba19b5c1d1b9d7208c0dcc158",
+      "title": "图4-7　阻尼及起震时刻对三项组合作用响应包络变化率的影响"
+    },
+    {
+      "id": "v17-designfig",
+      "asset": "./thesis-figures/筋束配置与风震响应包络.png",
+      "source": "V31-R52-08",
+      "sha256": "a076883d0f1454837b2d6df5ce4f6328166614885d8d0a4fbdf738829b1666c7",
+      "title": "图4-8　相同有效预压力下各配置相对八股基准的响应包络变化"
+    },
+    {
+      "id": "v18-phasefig",
+      "asset": "./thesis-figures/地震到时与筋束设计取舍.png",
+      "source": "V31-R52-08",
+      "sha256": "105e58c63e3c7478fdc41780866b37491ab45e24f5971b9f0f77862c0f628f93",
+      "title": "图4-9　起震时刻变化下的加速度排序与三种筋束配置的最大相对损失"
+    },
+    {
+      "id": "v20-intensity",
+      "asset": "./thesis-figures/地震动幅值与控制台站.png",
+      "source": "V31-R52-08",
+      "sha256": "a9c60b6d1bb73a6247cd0ffa8ba87ef5ac0ad31a99ea223be66c8b883ccdaf88",
+      "title": "图4-10　四条地震记录的幅值处理对控制台站与筋束加速度排序的影响（阻尼比2%）"
+    },
+    {
+      "id": "s3-height-fig",
+      "asset": "./thesis-figures/V31-stage3-height-section.svg",
+      "source": "V31-R52-08",
+      "sha256": "5c5a75d08fc4e4a15f65f422043cb3ba26f15a400bf4ab2b217d347e45cbf649",
+      "title": "图4-11　代表性极端湍流工况下混凝土塔段弯矩及名义弯曲需求沿高分布"
+    },
+    {
+      "id": "ar18-strength-fig",
+      "asset": "./thesis-figures/V31-stronger-spectrum-response-20261218.svg",
+      "source": "V31-R52-08",
+      "sha256": "ab67c77cde933150bd985544afccaabec6960295dd3d59c72811395c7a22c7c8",
+      "title": "图4-12　地震研究谱强度、模态阻尼及起震时刻对组合作用响应的影响"
+    },
+    {
+      "id": "r52-spectrum",
+      "asset": "./thesis-figures/V31-R52-EQ07.png",
+      "source": "V31-R52-08",
+      "sha256": "b800dcb4038d623e3ae04a2fa286aaf6f018e301d9de15e773e17f9be05cbaec",
+      "title": "图4-13　代表场地目标谱、EQ07首阶匹配与风震组合响应"
+    },
+    {
+      "id": "r53-wind-native",
+      "asset": "./thesis-figures/V31-R52-05/wind_native.png",
+      "source": "V31-R52-08",
+      "sha256": "8abe6d9de4f9d1d5c532f0a9d5c4ab7aec12c53722ea1d89103fe13ecb217015",
+      "title": "图4-14　两档正常湍流输入下参考点与塔底响应原生时程"
+    },
+    {
+      "id": "r53-eq-native",
+      "asset": "./thesis-figures/V31-R52-05/earthquake_native.png",
+      "source": "V31-R52-08",
+      "sha256": "f371cd558006778cf5e0ecbdbe9f71ab0b117a214277deca7e27d2dd23d03264",
+      "title": "图4-15　K4研究谱EQ03与EQ05输入下的原生动力响应时程"
+    },
+    {
+      "id": "r54-height-fig",
+      "asset": "./thesis-figures/V31-R52-06/ir120_height.png",
+      "source": "V31-R52-08",
+      "sha256": "17dff8dd40e0ec2eaf52895f7e4b56ef120cee2e72b710b7788fdeaae5fd170a",
+      "title": "图4-16　IR120三类作用下的分段位移、混凝土截面弯矩与轴向扰动应力包络"
+    },
+    {
+      "id": "pairwind-plot",
+      "asset": "./thesis-figures/V31-R52-09/paired.png",
+      "source": "./thesis-figures/V31-R52-09/paired.png",
+      "sha256": "c252f7912236ea0ece8e28c84f337b1455ed0a8dcd30facc7151bfee60167d79",
+      "title": "图4-17　相对额定风速组合的同窗峰值变化率"
+    },
+    {
+      "id": "reuse17-flange-fig1",
+      "asset": "./thesis-figures/native-flange-reuse-20261217/flange-full-ring.png",
+      "source": "V31-R52-08",
+      "sha256": "772186402197f4107280572ccb185aae35626714379c5066a13815507c7e37e3",
+      "title": "图5-1　三类荷载作用下过渡法兰动态Mises应力分布"
+    },
+    {
+      "id": "reuse17-flange-fig2",
+      "asset": "./thesis-figures/native-flange-reuse-20261217/flange-critical-region.png",
+      "source": "V31-R52-08",
+      "sha256": "e88810a1efcc10c1fe02959b2c4872afe6e22314df3a3272bf7aee8e66724dec",
+      "title": "图5-2　过渡法兰控制积分点邻域的动态应力分布"
+    },
+    {
+      "id": "reuse17-flange-fig3",
+      "asset": "./thesis-figures/native-flange-reuse-20261217/flange-same-phase.png",
+      "source": "V31-R52-08",
+      "sha256": "de52eeeefea1047cecbebd2949b8a8c30850734f3f092a930701db8b7917a08d",
+      "title": "图5-3　起震后27 s对应相位的过渡法兰动态应力对比"
+    },
+    {
+      "id": "ret17-profile-fig",
+      "asset": "./thesis-figures/flange-return-20261217/combined-thickness-components.svg",
+      "source": "V31-R52-08",
+      "sha256": "3d91e3dc9a36572ded1f5621dfcedb6452004af46917278397847a56a944829d",
+      "title": "图5-4　组合工况57 s时C6756_L2路径的实际应力分量"
+    },
+    {
+      "id": "ret17-plastic-fig",
+      "asset": "./thesis-figures/flange-return-20261217/pilot-peeq-history.svg",
+      "source": "V31-R52-08",
+      "sha256": "d018d40d71dc9e2339b304a7f725ab4bd66c1014c8957008f9c975a92aae61c3",
+      "title": "图5-5　20 s单风试算选定材料点的原生等效塑性应变历程"
+    },
+    {
+      "id": "ir17-fig6",
+      "asset": "./thesis-figures/inner-ring-20261217/thickness.svg",
+      "source": "V31-R52-08",
+      "sha256": "1c694eb8e0d59c34aafcf92baeabc80a1a4e3920d3348a985f02987499646e68",
+      "title": "图5-6　内环局部加厚及径向平滑过渡参数"
+    },
+    {
+      "id": "ir17-fig7",
+      "asset": "./thesis-figures/inner-ring-20261217/radial-stress.svg",
+      "source": "V31-R52-08",
+      "sha256": "73381cce833c4a697efc4be00959df0d4ec1f0981c1a425189167f3c626d84b0",
+      "title": "图5-7　地震作用28 s时原控制板厚路径径向应力分布"
+    },
+    {
+      "id": "ir17-fig8",
+      "asset": "./thesis-figures/inner-ring-20261217/peak-history.svg",
+      "source": "V31-R52-08",
+      "sha256": "969a73f93ccb61d737d10d29e007b63ff57d08b4efc34f9927236f657843b6de",
+      "title": "图5-8　三种法兰构造的纯震保存场帧应力包络历程"
+    },
+    {
+      "id": "native18-6",
+      "asset": "./thesis-figures/V31-R52-05/flange_viewer_pair.png",
+      "source": "V31-R52-08",
+      "sha256": "0a3fd5b3f137b7e3ec99c85ca67aafa22e5f4aa2331c3bd35bfcd3880569616f",
+      "title": "图5-9　原构造与IR120单风及组合控制帧的重建等效应力（Pa）"
+    },
+    {
+      "id": "r52-anchor",
+      "asset": "./thesis-figures/V31-R52-Anchor.png",
+      "source": "V31-R52-08",
+      "sha256": "85620a99001db05f163191b5a31193506e2f3dda80c59529fa488e5fef10e072",
+      "title": "图5-10　组合57 s时法兰控制积分点与第4束锚固方程节点的空间关系"
+    },
+    {
+      "id": "r53-flange-history",
+      "asset": "./thesis-figures/V31-R52-05/flange_time.png",
+      "source": "V31-R52-08",
+      "sha256": "e3ea9b40e6262a5429eb59ea30bbd4733da10309a800c4fa95127efb173b9cb8",
+      "title": "图5-11　原构造与IR120单风及组合作用的全法兰保存帧峰值历程"
+    },
+    {
+      "id": "r53-joint-native",
+      "asset": "./thesis-figures/V31-R52-05/joint_viewer.png",
+      "source": "V31-R52-08",
+      "sha256": "510240e11236f8fc23b623808355927540aabc4e7a001a65404d154fed958d57",
+      "title": "图5-12　两条局部准静力路径的重力末态与选帧位移末态拉伸损伤分布（原生Viewer）"
+    },
+    {
+      "id": "r53-anchor-peeq",
+      "asset": "./thesis-figures/V31-R52-05/anchor_peeq_points.png",
+      "source": "V31-R52-08",
+      "sha256": "41998a3ddff71190e5a671e000e108d03e6e05e3d840ef39202b8b14b381bec5",
+      "title": "图5-13　原构造与Q420N方案重力末锚固带塑性积分点的空间分布"
+    }
+  ],
+  "equations": [
+    {
+      "id": "b0193",
+      "number": "（2-1）",
+      "latex": "d=1-\\sqrt{\\frac{\\sigma}{E_0\\varepsilon}}",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "b0194",
+      "number": "（2-2）",
+      "latex": "\\varepsilon^{\\mathrm{in}}=\\varepsilon-\\frac{\\sigma}{E_0}",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "b0195",
+      "number": "（2-3）",
+      "latex": "\\varepsilon^{\\mathrm{pl}}=\\varepsilon^{\\mathrm{in}}-\\frac{d}{1-d}\\frac{\\sigma}{E_0}",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "v32a-rayleigh-matrix",
+      "number": "（2-4）",
+      "latex": "\\mathbf C=\\alpha_R\\mathbf M+\\beta_R\\mathbf K",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "v32a-rayleigh-modal",
+      "number": "（2-5）",
+      "latex": "\\xi_j=\\frac{\\alpha_R}{2\\omega_j}+\\frac{\\beta_R\\omega_j}{2}",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "s2-rayleigh",
+      "number": "（2-6）",
+      "latex": "(2\\pi f)^2=\\frac{\\boldsymbol\\phi^{\\mathrm T}\\mathbf K_t\\boldsymbol\\phi}{\\boldsymbol\\phi^{\\mathrm T}\\mathbf M\\boldsymbol\\phi}",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "ml18-equation",
+      "number": "（2-7）",
+      "latex": "\\eta_{B,j}=\\frac{\\sum_{i\\in B}m_i\\lVert\\boldsymbol\\phi_{i,j}\\rVert^2}{\\sum_{i\\in R}m_i\\lVert\\boldsymbol\\phi_{i,j}\\rVert^2},\\qquad A_{B/T,j}=\\frac{\\sqrt{\\sum_{i\\in B}m_i\\lVert\\boldsymbol\\phi_{i,j}\\rVert^2/\\sum_{i\\in B}m_i}}{\\lVert\\overline{\\boldsymbol\\phi}_{T,j}\\rVert}",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "v7-0317-01",
+      "number": "（3-1）",
+      "latex": "U_{10}(t)=\\sqrt{u_{10}^{2}(t)+v_{10}^{2}(t)}",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "v7-0317-02",
+      "number": "（3-2）",
+      "latex": "U_{100}(t)=\\sqrt{u_{100}^{2}(t)+v_{100}^{2}(t)}",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "v7-0317-03",
+      "number": "（3-3）",
+      "latex": "\\alpha(t)=\\frac{\\ln[U_{100}(t)/U_{10}(t)]}{\\ln(100/10)}",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "v7-0317-04",
+      "number": "（3-4）",
+      "latex": "U_{\\mathrm{hub}}(t)=U_{100}(t)\\left(\\frac{z_{\\mathrm{hub}}}{100\\,\\mathrm{m}}\\right)^{\\alpha(t)}",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "v7-0352-03",
+      "number": "（3-5）",
+      "latex": "\\mathbf V(y,z,t)=[\\overline U(z)+u',\\,v',\\,w']^{\\mathsf T}",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "v7-0352-05",
+      "number": "（3-6）",
+      "latex": "\\overline U(z)=U_{\\mathrm{ref}}\\left(\\frac{z}{z_{\\mathrm{hub}}}\\right)^{\\alpha_p}",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "v7-0352-09",
+      "number": "（3-7）",
+      "latex": "\\sigma_{u,\\mathrm{NTM}}=I_{\\mathrm{ref}}(0.75U_{\\mathrm{ref}}+5.6\\,\\mathrm{m/s})",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "v7-0352-10",
+      "number": "（3-8）",
+      "latex": "\\sigma_{u,\\mathrm{ETM}}=cI_{\\mathrm{ref}}\\left[0.072\\left(\\frac{V_{\\mathrm{ave}}}{c}+3\\right)\\left(\\frac{U_{\\mathrm{ref}}}{c}-4\\right)+10\\right]",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "v7-0352-14",
+      "number": "（3-9）",
+      "latex": "S_k(f)=\\frac{4\\sigma_k^2L_k/U_{\\mathrm{ref}}}{(1+6fL_k/U_{\\mathrm{ref}})^{5/3}},\\quad k=u,v,w",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "v7-0352-15",
+      "number": "（3-10）",
+      "latex": "\\sigma_k^2=\\int_0^\\infty S_k(f)\\,\\mathrm df",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "v7-0352-17",
+      "number": "（3-11）",
+      "latex": "\\Lambda_u=0.7\\min(z_{\\mathrm{hub}},60\\,\\mathrm m)",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "v7-0352-18",
+      "number": "（3-12）",
+      "latex": "(L_u,L_v,L_w)=(8.1,2.7,0.66)\\Lambda_u",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "v7-0352-19",
+      "number": "（3-13）",
+      "latex": "(\\sigma_v,\\sigma_w)=(0.8,0.5)\\sigma_u",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "v7-0352-22",
+      "number": "（3-14）",
+      "latex": "r_{ij}=\\sqrt{(y_i-y_j)^2+(z_i-z_j)^2}",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "v7-0352-24",
+      "number": "（3-15）",
+      "latex": "\\gamma_{ij}(f)=\\exp\\left[-12\\sqrt{(fr_{ij}/U_{\\mathrm{ref}})^2+(0.12r_{ij}/L_c)^2}\\right]",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "v7-0352-25",
+      "number": "（3-16）",
+      "latex": "S_{ij}(f)=\\gamma_{ij}(f)\\sqrt{S_{ii}(f)S_{jj}(f)}",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "v7-0352-29",
+      "number": "（3-17）",
+      "latex": "\\mathbf S(f_n)=\\mathbf H(f_n)\\mathbf H^{\\mathsf H}(f_n)",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "v7-0352-31",
+      "number": "（3-18）",
+      "latex": "\\Delta y=\\frac{W}{N_y-1},\\quad\\Delta z=\\frac{H}{N_z-1}",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "v8-005",
+      "number": "（3-19）",
+      "latex": "U_d=U_\\infty(1-a),\\quad U_w=U_\\infty(1-2a)",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "v8-015",
+      "number": "（3-20）",
+      "latex": "V_{n,b}=\\mathbf e_n^{\\mathsf T}(\\mathbf v_w-\\mathbf v_s),\\quad V_{t,b}=\\mathbf e_t^{\\mathsf T}(\\mathbf v_w-\\mathbf v_s)",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "v8-017",
+      "number": "（3-21）",
+      "latex": "W_n=V_n(1-a),\\quad W_t=V_t(1+a')",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "v8-018",
+      "number": "（3-22）",
+      "latex": "W=\\sqrt{W_n^2+W_t^2},\\quad \\phi=\\operatorname{atan2}(W_n,W_t)",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "v8-020",
+      "number": "（3-23）",
+      "latex": "\\alpha_b(r,t)=\\phi_b(r,t)-\\theta(r)-\\beta_b(t)-\\theta_{\\mathrm{el},b}(r,t)",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "v8-024",
+      "number": "（3-24）",
+      "latex": "q_L=\\frac{1}{2}\\rho W^2cC_L,\\quad q_D=\\frac{1}{2}\\rho W^2cC_D",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "v8-026",
+      "number": "（3-25）",
+      "latex": "C_n=C_L\\cos\\phi+C_D\\sin\\phi,\\quad C_\\tau=C_L\\sin\\phi-C_D\\cos\\phi",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "v8-028",
+      "number": "（3-26）",
+      "latex": "q_n=\\frac{1}{2}\\rho W^2cC_n,\\quad q_\\tau=\\frac{1}{2}\\rho W^2cC_\\tau",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "v8-029",
+      "number": "（3-27）",
+      "latex": "m_a=\\frac{1}{2}\\rho W^2c^2C_m",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "v8-031",
+      "number": "（3-28）",
+      "latex": "\\mathrm dT=Bq_n\\,\\mathrm dr,\\quad \\mathrm dQ=Brq_\\tau\\,\\mathrm dr",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "v8-034",
+      "number": "（3-29）",
+      "latex": "\\sigma_r=\\frac{Bc}{2\\pi r}",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "v8-036",
+      "number": "（3-30）",
+      "latex": "F_{\\mathrm{tip}}=\\frac{2}{\\pi}\\arccos\\!\\left[\\exp\\!\\left(-\\frac{B(R-r)}{2r|\\sin\\phi|}\\right)\\right]",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "v8-037",
+      "number": "（3-31）",
+      "latex": "F_{\\mathrm{hub}}=\\frac{2}{\\pi}\\arccos\\!\\left[\\exp\\!\\left(-\\frac{B(r-R_h)}{2R_h|\\sin\\phi|}\\right)\\right]",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "v8-038",
+      "number": "（3-32）",
+      "latex": "F=F_{\\mathrm{tip}}F_{\\mathrm{hub}}",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "v8-040",
+      "number": "（3-33）",
+      "latex": "a=\\frac{\\sigma_r C_n}{4F\\sin^2\\phi+\\sigma_r C_n}",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "v8-041",
+      "number": "（3-34）",
+      "latex": "a'=\\frac{\\sigma_r C_\\tau}{4F\\sin\\phi\\cos\\phi-\\sigma_r C_\\tau}",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "v8-043",
+      "number": "（3-35）",
+      "latex": "C_{T,r}=\\frac{\\mathrm dT}{\\frac12\\rho U_\\infty^2(2\\pi r\\,\\mathrm dr)}=\\frac{\\sigma_r C_n(1-a)^2}{\\sin^2\\phi}",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "v8-045",
+      "number": "（3-36）",
+      "latex": "C_{T,r}=\\begin{cases}4Fa(1-a),&0\\le a\\le0.4\\\\(\\frac{50}{9}-4F)a^2-(\\frac{40}{9}-4F)a+\\frac89,&0.4<a<1\\end{cases}",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "v8-049",
+      "number": "（3-37）",
+      "latex": "\\mathcal R(\\phi)=\\frac{\\sin\\phi}{1-a(\\phi)}-\\frac{\\cos\\phi}{\\lambda_r[1+a'(\\phi)]}=0",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "v8-058",
+      "number": "（3-38）",
+      "latex": "\\mathbf F_O=\\sum_{b=1}^{B}\\int\\mathbf\\Phi_b\\mathbf f_b\\,\\mathrm ds",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "v8-059",
+      "number": "（3-39）",
+      "latex": "\\mathbf M_O=\\sum_{b=1}^{B}\\int[(\\mathbf x_b-\\mathbf x_O)\\times(\\mathbf\\Phi_b\\mathbf f_b)+\\mathbf\\Phi_b\\mathbf m_b]\\,\\mathrm ds",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "v8-083",
+      "number": "（3-40）",
+      "latex": "\\mathbf p_{\\mathrm t}(z,t)=\\frac12\\rho C_{D,\\mathrm t}(z)D(z)\\left\\|\\mathbf v_{\\mathrm{rel},\\perp}(z,t)\\right\\|\\mathbf v_{\\mathrm{rel},\\perp}(z,t)",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "b0535",
+      "number": "（3-41）",
+      "latex": "\\mathrm{DEL}_m=\\left(\\frac{\\sum_i n_i R_i^m}{N_{\\rm eq}}\\right)^{1/m},\\qquad m=4,\\quad N_{\\rm eq}=10^5",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "v8-077",
+      "number": "（3-42）",
+      "latex": "\\mathbf F_T^{\\mathrm a}=\\mathbf F_O,\\qquad\\mathbf M_T^{\\mathrm a}=\\mathbf M_O+(\\mathbf x_O-\\mathbf x_T)\\times\\mathbf F_O",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "r55-rna-003",
+      "number": "（3-43）",
+      "latex": "\\mathbf M_Q=\\mathbf M_P+(\\mathbf r_{P0}-\\mathbf r_{Q0})\\times\\mathbf F",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "eq-r10-028",
+      "number": "（3-44）",
+      "latex": "\\mathbf M\\ddot{\\mathbf u}+\\mathbf C\\dot{\\mathbf u}+\\mathbf f_{\\mathrm{int}}(\\mathbf u;\\mathbf z)-\\mathbf f_{\\mathrm{int}}(\\mathbf 0;\\mathbf z_0)=-\\mathbf M(\\mathbf r_X a_X+\\mathbf r_Z a_Z)",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "v331-combined-equation",
+      "number": "（3-45）",
+      "latex": "\\mathbf M\\ddot{\\mathbf u}+\\mathbf C\\dot{\\mathbf u}+\\mathbf f_{\\mathrm{int}}(\\mathbf u;\\mathbf z)-\\mathbf f_{\\mathrm{int}}(\\mathbf 0;\\mathbf z_0)=\\mathbf F_w(t)-\\mathbf M(\\mathbf r_X a_X+\\mathbf r_Z a_Z)",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "acad31-prob1",
+      "number": "（3-46）",
+      "latex": "P_n=1-\\left(1-\\frac{1}{T}\\right)^n",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "acad31-prob3",
+      "number": "（3-47）",
+      "latex": "P_{WE}(t)=1-\\exp(-\\lambda q t)",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "ed10-eq-4-1",
+      "number": "（4-1）",
+      "latex": "U_c=\\max_{t\\in W_c}\\sqrt{u_x^2(t)+u_z^2(t)},\\qquad A_c=\\max_{t\\in W_c}\\sqrt{a_{x,\\rm abs}^2(t)+a_{z,\\rm abs}^2(t)}",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "ed10-eq-4-2",
+      "number": "（4-2）",
+      "latex": "S_c=\\max_{\\substack{1\\le j\\le36\\\\t\\in W_c}}\\Delta\\sigma_j(t)",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "ed10-eq-4-3",
+      "number": "（4-3）",
+      "latex": "g=100\\frac{R_{(1)}-R_{(2)}}{R_{(1)}}\\,\\%",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "s3-gross-formula",
+      "number": "（4-4）",
+      "latex": "A=\\frac{\\pi}{4}(D^2-d^2),\\qquad Z=\\frac{\\pi(D^4-d^4)}{32D}",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "s3-gross-stress",
+      "number": "（4-5）",
+      "latex": "\\sigma_b=\\frac{M}{Z},\\qquad\\sigma_n=\\frac{M}{Z}-\\frac{N}{A}",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "acad31-force",
+      "number": "（5-1）",
+      "latex": "\\mathbf F=\\int_A\\boldsymbol\\sigma\\,\\mathbf n\\,\\mathrm dA",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "acad31-moment",
+      "number": "（5-2）",
+      "latex": "\\mathbf M_O=\\int_A\\mathbf r\\times(\\boldsymbol\\sigma\\,\\mathbf n)\\,\\mathrm dA",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "acad31-stress",
+      "number": "（5-3）",
+      "latex": "\\boldsymbol\\sigma(t)=\\boldsymbol\\sigma_0+\\Delta\\boldsymbol\\sigma(t)",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "acad31-mises",
+      "number": "（5-4）",
+      "latex": "\\mathbf s=\\boldsymbol\\sigma-\\frac{\\operatorname{tr}(\\boldsymbol\\sigma)}{3}\\mathbf I,\\qquad\\sigma_{\\mathrm{v}}=\\sqrt{\\frac{3}{2}\\mathbf s:\\mathbf s}",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "s2-stress-bound",
+      "number": "（5-5）",
+      "latex": "|m_W-m_E|\\leq m_{WE}\\leq m_W+m_E",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "sec17-eq1",
+      "number": "（5-6）",
+      "latex": "\\sigma_{ij}^{\\mathrm m}=\\frac{1}{t}\\int_{-t/2}^{t/2}\\sigma_{ij}(\\zeta)\\,\\mathrm d\\zeta,\\qquad \\sigma_{ij}^{\\mathrm b,+}=\\frac{6}{t^2}\\int_{-t/2}^{t/2}\\sigma_{ij}(\\zeta)\\,\\zeta\\,\\mathrm d\\zeta",
+      "method": "PR64 native OMML"
+    },
+    {
+      "id": "sec17-eq2",
+      "number": "（5-7）",
+      "latex": "\\sigma_{ij}^{\\mathrm{lin}}(\\zeta)=\\sigma_{ij}^{\\mathrm m}+\\frac{2\\zeta}{t}\\sigma_{ij}^{\\mathrm b,+},\\qquad \\sigma_{ij}^{\\mathrm p}(\\zeta)=\\sigma_{ij}(\\zeta)-\\sigma_{ij}^{\\mathrm{lin}}(\\zeta)",
+      "method": "PR64 native OMML"
+    }
+  ],
+  "contents": 111,
+  "tables": 79
+}

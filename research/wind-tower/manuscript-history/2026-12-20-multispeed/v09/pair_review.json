@@ -1,0 +1,845 @@
+{
+  "input_sha256": {
+    "verification.json": "d9849cce7e4f380683f94d14293546fc32b3755714ee12378787c4047060e2fc",
+    "readback.json": "925cebb54c68638953768d88c042331329d0ab515dd1954f28ffd88fc0822bd4",
+    "wind_transfer.json": "993050d69ae2bd914e7f76cac7b77564890d6be445afdb0e943d49a93907c35f",
+    "rated_channel_checks.csv": "54b15cd9a5e2e61f3bb66616acc1126174b33ec800514a9bd3875686f72fd7d2",
+    "direct_checks.csv": "e93bb2c7666317035c9b258c1be554430889691df5c0c3d96e39d3eef9d2e389",
+    "wind_full.csv": "d49a82853dba90491ab64e1e0bd33533e41807a262cdb98bc322640bd3ed03b3",
+    "baseline23.csv": "98b16fa0f3b48f6d3dbb2c0a842cdce6777bdc4749f6f94cddb982c0644a769b",
+    "pairs.csv": "137ee5b5f28f82861bf2d173df70154510b1e00a66cfc5595aea2602bf2cfaf9",
+    "peak_components.csv": "69071b4ef0f95434e6773c1c46fe0b908f7afbbe17a8ed89689289c9525e1610",
+    "wind_groups.csv": "0cb8e3140960434e996ea3ed5451803778cabedc66120c42c4e827f6fda4d2d3",
+    "record_groups.csv": "6144670734ebb51742158323f66c515d2ed6b681356d53a3d00188e8ab10bde4"
+  },
+  "rebuilt_wind_digests": {
+    "9.343881-NTM": {
+      "bts_sha256": "61cda188390e308fa446bdcefc125e17018ac48531b1b16159cfc70683451ef2",
+      "archive_tower_sha256": "d3f72b6c1489efe424025c379f4c4f561bd0d998f48ef68d25c8d849b18d8962",
+      "tower_sha256": "67ca4748101a489ea53e0f119b9a8cb2a4dcee9cb0da0fd771394ac0ad794835",
+      "outb_sha256": "415ca0965872ac6dfe658eafe22b8c17671b73c9347812d7f90525c6c33952b8",
+      "npz_sha256": "14986b90a17487342ce274ecd0c26c3f69aa6e9dbeee9570422df3688f417653"
+    },
+    "9.343881-1ETM": {
+      "bts_sha256": "8daf39fbb0c7aa225f32032b5b66a63969077638aee8e95cb2629af63e66d4dc",
+      "archive_tower_sha256": "6ab0df9e985982d85d1cf9e7bbbb0bb41f3fb8b62f86176faeaafd415ec9d7eb",
+      "tower_sha256": "e8ad191c430d3992932b85080e2cf833d7d769233f7fed6dfdd7c3e0ee4efa24",
+      "outb_sha256": "90adf4168a7e685698e4d505debaff99ab3394e9a36f06575cddca907c435fb9",
+      "npz_sha256": "6c94d8a3dc1427f56a3be2072ae553fc2d9b4021b6e96a44ed22ce8a7e2051f1"
+    },
+    "19.20214-NTM": {
+      "bts_sha256": "4f350cc5093f27706aa3bda1dc849c7f59eaeab4833dbfcbb11f757567c9b67a",
+      "archive_tower_sha256": "6c6421d040cce6595e683cc032cee35f4bc3af4b405a7cdcf446f3eb84401439",
+      "tower_sha256": "00c0fdd48ece7152dc3a4d736bfd0a4008c33ed0cdd330523871ac0291102a2f",
+      "outb_sha256": "39d653f0a997cb3fdb2749180844054e77ba18fb7d16b8206fa4c17dbd6d6e72",
+      "npz_sha256": "2b7f7770622c01bd0537b22ee790f590927f0e666f324659a0985bc91f44a544"
+    },
+    "19.20214-1ETM": {
+      "bts_sha256": "c0f3c5c67eb2b3d13883f7e14af7f164c1e964ca14b6bc69ddec686001e11a3f",
+      "archive_tower_sha256": "74555de2b90c3fbb9f1fe0af445a44c00c312b0e61dbcc70d1736c26115e0a79",
+      "tower_sha256": "c44316a7827a14b3cb747f667f872b344e1b862a28b823a0adeac276787be398",
+      "outb_sha256": "b90ad50919884988b13bc549d71db085f6131e2e84cd1068cf3853d5c77510cb",
+      "npz_sha256": "9053f1aa62b0280b1be82a36500e85fd31586c9e835b7189f7cdc1c02a17936c"
+    }
+  },
+  "wind_archive_comparisons": {
+    "19.20214-1ETM": {
+      "wind_receipt_sha256": "a5ba1c627c8f7a2615e15d35aed218bf269385542057afc084a8bf457f038a85",
+      "tower_receipt_sha256": "99b1a053ae360418d6d978abf8708caa76abca6619376140f425d283d534d1f8",
+      "bts_sha256": "c0f3c5c67eb2b3d13883f7e14af7f164c1e964ca14b6bc69ddec686001e11a3f",
+      "tower_sha256": "c44316a7827a14b3cb747f667f872b344e1b862a28b823a0adeac276787be398",
+      "archive_tower_sha256": "74555de2b90c3fbb9f1fe0af445a44c00c312b0e61dbcc70d1736c26115e0a79",
+      "hub_abs_max_m_s": 0.0007796287536621094,
+      "endpoint_abs_max_N": 0.29211399260384496,
+      "endpoint_rel_max": 7.696216289818406e-05
+    },
+    "19.20214-NTM": {
+      "wind_receipt_sha256": "b34e88951c6cc2d223665e77e2b1df1eb78419a2dc9bf09061324bc8cf68c92d",
+      "tower_receipt_sha256": "a088302deb3d047323a054bb0333b386df62b2a7156c3d72d9249bcef0077568",
+      "bts_sha256": "4f350cc5093f27706aa3bda1dc849c7f59eaeab4833dbfcbb11f757567c9b67a",
+      "tower_sha256": "00c0fdd48ece7152dc3a4d736bfd0a4008c33ed0cdd330523871ac0291102a2f",
+      "archive_tower_sha256": "6c6421d040cce6595e683cc032cee35f4bc3af4b405a7cdcf446f3eb84401439",
+      "hub_abs_max_m_s": 0.0006313323974609375,
+      "endpoint_abs_max_N": 0.22667755978181958,
+      "endpoint_rel_max": 7.270576977708504e-05
+    },
+    "9.343881-1ETM": {
+      "wind_receipt_sha256": "eafc4c4bdead33d1ac4217feb449755adc74e29760fab9af4d98f73c994940e0",
+      "tower_receipt_sha256": "05f5305581b4abcf67eef855144f0e28f7182c7134cc1db4b4cdfd195df623b0",
+      "bts_sha256": "8daf39fbb0c7aa225f32032b5b66a63969077638aee8e95cb2629af63e66d4dc",
+      "tower_sha256": "e8ad191c430d3992932b85080e2cf833d7d769233f7fed6dfdd7c3e0ee4efa24",
+      "archive_tower_sha256": "6ab0df9e985982d85d1cf9e7bbbb0bb41f3fb8b62f86176faeaafd415ec9d7eb",
+      "hub_abs_max_m_s": 0.0004711151123046875,
+      "endpoint_abs_max_N": 0.108644828311526,
+      "endpoint_rel_max": 9.807343442033278e-05
+    },
+    "9.343881-NTM": {
+      "wind_receipt_sha256": "3f72d8137451b451a88ced4854fb64bfb879ec5a57a70b813517ae44e3652f1b",
+      "tower_receipt_sha256": "cc3b8dfa6aedc7a89ab5f5eaba1742cb3dfc1024d168da3e39c1a27b01b24e07",
+      "bts_sha256": "61cda188390e308fa446bdcefc125e17018ac48531b1b16159cfc70683451ef2",
+      "tower_sha256": "67ca4748101a489ea53e0f119b9a8cb2a4dcee9cb0da0fd771394ac0ad794835",
+      "archive_tower_sha256": "d3f72b6c1489efe424025c379f4c4f561bd0d998f48ef68d25c8d849b18d8962",
+      "hub_abs_max_m_s": 0.00040435791015625,
+      "endpoint_abs_max_N": 0.06197158159011451,
+      "endpoint_rel_max": 7.040004061078621e-05
+    }
+  },
+  "wind_full": {
+    "11.4-NTM": {
+      "U_m": 1.818427757893629,
+      "A_ms2": 0.6125529258288998,
+      "tendon_delta_MPa": 47.54331874657014
+    },
+    "11.4-1ETM": {
+      "U_m": 1.9712338067545376,
+      "A_ms2": 1.0070329569493068,
+      "tendon_delta_MPa": 51.726093255696206
+    },
+    "19.20214-1ETM": {
+      "U_m": 1.6151430712816208,
+      "A_ms2": 1.071394413711096,
+      "tendon_delta_MPa": 41.90883956685448
+    },
+    "19.20214-NTM": {
+      "U_m": 1.5612639981197023,
+      "A_ms2": 0.8652092417946005,
+      "tendon_delta_MPa": 40.42153950383344
+    },
+    "9.343881-1ETM": {
+      "U_m": 1.951196524389963,
+      "A_ms2": 0.8379488944647083,
+      "tendon_delta_MPa": 50.74470291980176
+    },
+    "9.343881-NTM": {
+      "U_m": 1.693877583987482,
+      "A_ms2": 0.49318671136206776,
+      "tendon_delta_MPa": 43.83914966756713
+    }
+  },
+  "simultaneous_max_rel_error": 4.424780627478571e-11,
+  "readback_max_abs_error": 4.440892098500626e-16,
+  "arch23_max_rel_error": 6.199818436414262e-12,
+  "version": "V31-R52-09",
+  "base_sha256": "cfa8a08c13ad154fb6b2f98ecfd06011abfb08ea17a242da072ff51bb1ad837a",
+  "base_commit": "ccb72348544e2dd3bb34187df6e80ae150199cda",
+  "generator_sha256": "adfd15a4f35ba7ee400dfa60233a27e6f73a410b196af696ed0f250a2c4fc5de",
+  "output_sha256": {
+    "manuscript-advisor-v31.json": "ccc305e241eb47fa81cc80780559b105eb63e8f121a60364bf8c8a242064e693",
+    "changes.json": "a3820a51f68a3b618fc5ec9176a7efb8a423032a6d63618f401ce12976e9897e"
+  },
+  "changed_or_added_blocks": 47,
+  "paired_combinations": 42,
+  "inherited_rated": 14,
+  "additional_pairs": 28,
+  "evaluation_windows_per_pair": 2,
+  "common_s": [
+    30,
+    109.995
+  ],
+  "event_window_definition": "30 s through last sample of each record",
+  "grouping": "one fixed turbulence and one fixed earthquake, compare three speeds (14 groups)",
+  "limits": "Single realization per speed and turbulence type. Same linear BF8 equations for both integration paths.",
+  "wind_origin": "Rated loads retained. Four non-rated fields regenerated with original inputs and seed. Each uses the same BTS for tower and rotor forces.",
+  "wind_comparison_note": "All four BTS hashes differ from the archive even with the original description. Hub and endpoint comparisons match the linked receipts.",
+  "common": {
+    "U_m": {
+      "off_rated_pooled_count": 0,
+      "speed_counts": {
+        "9.343881": 0,
+        "11.4": 14,
+        "19.20214": 0
+      },
+      "off_rated_count": 0,
+      "speed_mps": 11.4,
+      "turbulence": "1ETM",
+      "eq": "EQ05",
+      "time_s": 61.215,
+      "envelope": 1.917957659612253,
+      "wind": 1.8266782230119896,
+      "quake": 0.1064508532053761,
+      "change_pct": 4.99701783545401,
+      "rated_envelope": 1.917957659612253,
+      "above_rated_envelope_pct": 0.0,
+      "paired_controls": [
+        {
+          "eq": "EQ01",
+          "turbulence": "NTM",
+          "controlling_speed_mps": 11.4,
+          "peak": 1.7340422793712673
+        },
+        {
+          "eq": "EQ02",
+          "turbulence": "NTM",
+          "controlling_speed_mps": 11.4,
+          "peak": 1.7330487158138814
+        },
+        {
+          "eq": "EQ03",
+          "turbulence": "NTM",
+          "controlling_speed_mps": 11.4,
+          "peak": 1.733995481012753
+        },
+        {
+          "eq": "EQ04",
+          "turbulence": "NTM",
+          "controlling_speed_mps": 11.4,
+          "peak": 1.7758958559097113
+        },
+        {
+          "eq": "EQ05",
+          "turbulence": "NTM",
+          "controlling_speed_mps": 11.4,
+          "peak": 1.8251000162575475
+        },
+        {
+          "eq": "EQ06",
+          "turbulence": "NTM",
+          "controlling_speed_mps": 11.4,
+          "peak": 1.7165554596884085
+        },
+        {
+          "eq": "EQ07",
+          "turbulence": "NTM",
+          "controlling_speed_mps": 11.4,
+          "peak": 1.7340016457594225
+        },
+        {
+          "eq": "EQ01",
+          "turbulence": "1ETM",
+          "controlling_speed_mps": 11.4,
+          "peak": 1.8267129038530094
+        },
+        {
+          "eq": "EQ02",
+          "turbulence": "1ETM",
+          "controlling_speed_mps": 11.4,
+          "peak": 1.8261901554306281
+        },
+        {
+          "eq": "EQ03",
+          "turbulence": "1ETM",
+          "controlling_speed_mps": 11.4,
+          "peak": 1.8266742726831855
+        },
+        {
+          "eq": "EQ04",
+          "turbulence": "1ETM",
+          "controlling_speed_mps": 11.4,
+          "peak": 1.8558070964890134
+        },
+        {
+          "eq": "EQ05",
+          "turbulence": "1ETM",
+          "controlling_speed_mps": 11.4,
+          "peak": 1.917957659612253
+        },
+        {
+          "eq": "EQ06",
+          "turbulence": "1ETM",
+          "controlling_speed_mps": 11.4,
+          "peak": 1.8080805946957634
+        },
+        {
+          "eq": "EQ07",
+          "turbulence": "1ETM",
+          "controlling_speed_mps": 11.4,
+          "peak": 1.8266780714800985
+        }
+      ]
+    },
+    "A_ms2": {
+      "off_rated_pooled_count": 7,
+      "speed_counts": {
+        "9.343881": 0,
+        "11.4": 2,
+        "19.20214": 12
+      },
+      "off_rated_count": 12,
+      "speed_mps": 19.20214,
+      "turbulence": "1ETM",
+      "eq": "EQ01",
+      "time_s": 101.775,
+      "envelope": 1.1138349513421009,
+      "wind": 0.9999858737512998,
+      "quake": 0.3908092760637716,
+      "change_pct": 11.385068587390435,
+      "rated_envelope": 1.0448300144069689,
+      "above_rated_envelope_pct": 6.604417559185283,
+      "paired_controls": [
+        {
+          "eq": "EQ01",
+          "turbulence": "NTM",
+          "controlling_speed_mps": 19.20214,
+          "peak": 0.9578810649335924
+        },
+        {
+          "eq": "EQ02",
+          "turbulence": "NTM",
+          "controlling_speed_mps": 19.20214,
+          "peak": 0.7701545468692645
+        },
+        {
+          "eq": "EQ03",
+          "turbulence": "NTM",
+          "controlling_speed_mps": 19.20214,
+          "peak": 0.9004641289197812
+        },
+        {
+          "eq": "EQ04",
+          "turbulence": "NTM",
+          "controlling_speed_mps": 11.4,
+          "peak": 0.78933804581513
+        },
+        {
+          "eq": "EQ05",
+          "turbulence": "NTM",
+          "controlling_speed_mps": 11.4,
+          "peak": 0.7737430750456449
+        },
+        {
+          "eq": "EQ06",
+          "turbulence": "NTM",
+          "controlling_speed_mps": 19.20214,
+          "peak": 0.7850750563654182
+        },
+        {
+          "eq": "EQ07",
+          "turbulence": "NTM",
+          "controlling_speed_mps": 19.20214,
+          "peak": 0.7629368086656138
+        },
+        {
+          "eq": "EQ01",
+          "turbulence": "1ETM",
+          "controlling_speed_mps": 19.20214,
+          "peak": 1.1138349513421009
+        },
+        {
+          "eq": "EQ02",
+          "turbulence": "1ETM",
+          "controlling_speed_mps": 19.20214,
+          "peak": 0.9836978955952559
+        },
+        {
+          "eq": "EQ03",
+          "turbulence": "1ETM",
+          "controlling_speed_mps": 19.20214,
+          "peak": 1.091747252480218
+        },
+        {
+          "eq": "EQ04",
+          "turbulence": "1ETM",
+          "controlling_speed_mps": 19.20214,
+          "peak": 1.0924612185344027
+        },
+        {
+          "eq": "EQ05",
+          "turbulence": "1ETM",
+          "controlling_speed_mps": 19.20214,
+          "peak": 0.9799500311281093
+        },
+        {
+          "eq": "EQ06",
+          "turbulence": "1ETM",
+          "controlling_speed_mps": 19.20214,
+          "peak": 1.0009275375075546
+        },
+        {
+          "eq": "EQ07",
+          "turbulence": "1ETM",
+          "controlling_speed_mps": 19.20214,
+          "peak": 0.9406283137011837
+        }
+      ]
+    },
+    "tendon_delta_MPa": {
+      "off_rated_pooled_count": 0,
+      "speed_counts": {
+        "9.343881": 0,
+        "11.4": 14,
+        "19.20214": 0
+      },
+      "off_rated_count": 0,
+      "speed_mps": 11.4,
+      "turbulence": "1ETM",
+      "eq": "EQ05",
+      "time_s": 61.015,
+      "envelope": 50.31495083163712,
+      "wind": 48.36813801505389,
+      "quake": 2.849846373835748,
+      "change_pct": 4.024990203214585,
+      "rated_envelope": 50.31495083163712,
+      "above_rated_envelope_pct": 0.0,
+      "paired_controls": [
+        {
+          "eq": "EQ01",
+          "turbulence": "NTM",
+          "controlling_speed_mps": 11.4,
+          "peak": 45.223964468168354
+        },
+        {
+          "eq": "EQ02",
+          "turbulence": "NTM",
+          "controlling_speed_mps": 11.4,
+          "peak": 45.20219635487545
+        },
+        {
+          "eq": "EQ03",
+          "turbulence": "NTM",
+          "controlling_speed_mps": 11.4,
+          "peak": 45.22276495912092
+        },
+        {
+          "eq": "EQ04",
+          "turbulence": "NTM",
+          "controlling_speed_mps": 11.4,
+          "peak": 46.38990738033661
+        },
+        {
+          "eq": "EQ05",
+          "turbulence": "NTM",
+          "controlling_speed_mps": 11.4,
+          "peak": 47.35832556583402
+        },
+        {
+          "eq": "EQ06",
+          "turbulence": "NTM",
+          "controlling_speed_mps": 11.4,
+          "peak": 44.849881871842456
+        },
+        {
+          "eq": "EQ07",
+          "turbulence": "NTM",
+          "controlling_speed_mps": 11.4,
+          "peak": 45.22296041653623
+        },
+        {
+          "eq": "EQ01",
+          "turbulence": "1ETM",
+          "controlling_speed_mps": 11.4,
+          "peak": 48.369017130139994
+        },
+        {
+          "eq": "EQ02",
+          "turbulence": "1ETM",
+          "controlling_speed_mps": 11.4,
+          "peak": 48.29432469240076
+        },
+        {
+          "eq": "EQ03",
+          "turbulence": "1ETM",
+          "controlling_speed_mps": 11.4,
+          "peak": 48.36805836924275
+        },
+        {
+          "eq": "EQ04",
+          "turbulence": "1ETM",
+          "controlling_speed_mps": 11.4,
+          "peak": 48.426904931896395
+        },
+        {
+          "eq": "EQ05",
+          "turbulence": "1ETM",
+          "controlling_speed_mps": 11.4,
+          "peak": 50.31495083163712
+        },
+        {
+          "eq": "EQ06",
+          "turbulence": "1ETM",
+          "controlling_speed_mps": 11.4,
+          "peak": 47.752478500951064
+        },
+        {
+          "eq": "EQ07",
+          "turbulence": "1ETM",
+          "controlling_speed_mps": 11.4,
+          "peak": 48.3681687537173
+        }
+      ]
+    }
+  },
+  "event": {
+    "U_m": {
+      "off_rated_pooled_count": 1,
+      "speed_counts": {
+        "9.343881": 2,
+        "11.4": 12,
+        "19.20214": 0
+      },
+      "off_rated_count": 2,
+      "speed_mps": 11.4,
+      "turbulence": "1ETM",
+      "eq": "EQ05",
+      "time_s": 61.215,
+      "envelope": 1.917957659612253,
+      "wind": 1.8266782230119896,
+      "quake": 0.1064508532053761,
+      "change_pct": 4.99701783545401,
+      "rated_envelope": 1.917957659612253,
+      "above_rated_envelope_pct": 0.0,
+      "paired_controls": [
+        {
+          "eq": "EQ01",
+          "turbulence": "NTM",
+          "controlling_speed_mps": 11.4,
+          "peak": 1.7340422793712673
+        },
+        {
+          "eq": "EQ02",
+          "turbulence": "NTM",
+          "controlling_speed_mps": 11.4,
+          "peak": 1.7330487158138814
+        },
+        {
+          "eq": "EQ03",
+          "turbulence": "NTM",
+          "controlling_speed_mps": 11.4,
+          "peak": 1.733995481012753
+        },
+        {
+          "eq": "EQ04",
+          "turbulence": "NTM",
+          "controlling_speed_mps": 11.4,
+          "peak": 1.7758958559097113
+        },
+        {
+          "eq": "EQ05",
+          "turbulence": "NTM",
+          "controlling_speed_mps": 11.4,
+          "peak": 1.8251000162575475
+        },
+        {
+          "eq": "EQ06",
+          "turbulence": "NTM",
+          "controlling_speed_mps": 11.4,
+          "peak": 1.7165554596884085
+        },
+        {
+          "eq": "EQ07",
+          "turbulence": "NTM",
+          "controlling_speed_mps": 9.343881,
+          "peak": 1.7483058681676837
+        },
+        {
+          "eq": "EQ01",
+          "turbulence": "1ETM",
+          "controlling_speed_mps": 11.4,
+          "peak": 1.8267129038530094
+        },
+        {
+          "eq": "EQ02",
+          "turbulence": "1ETM",
+          "controlling_speed_mps": 11.4,
+          "peak": 1.8261901554306281
+        },
+        {
+          "eq": "EQ03",
+          "turbulence": "1ETM",
+          "controlling_speed_mps": 11.4,
+          "peak": 1.8266742726831855
+        },
+        {
+          "eq": "EQ04",
+          "turbulence": "1ETM",
+          "controlling_speed_mps": 11.4,
+          "peak": 1.8558070964890134
+        },
+        {
+          "eq": "EQ05",
+          "turbulence": "1ETM",
+          "controlling_speed_mps": 11.4,
+          "peak": 1.917957659612253
+        },
+        {
+          "eq": "EQ06",
+          "turbulence": "1ETM",
+          "controlling_speed_mps": 11.4,
+          "peak": 1.8080805946957634
+        },
+        {
+          "eq": "EQ07",
+          "turbulence": "1ETM",
+          "controlling_speed_mps": 9.343881,
+          "peak": 1.8451684788195408
+        }
+      ]
+    },
+    "A_ms2": {
+      "off_rated_pooled_count": 7,
+      "speed_counts": {
+        "9.343881": 0,
+        "11.4": 2,
+        "19.20214": 12
+      },
+      "off_rated_count": 12,
+      "speed_mps": 19.20214,
+      "turbulence": "1ETM",
+      "eq": "EQ07",
+      "time_s": 156.5,
+      "envelope": 1.1377496069289652,
+      "wind": 0.9999858737512998,
+      "quake": 0.5046928729716613,
+      "change_pct": 13.776567928991334,
+      "rated_envelope": 1.0448300144069689,
+      "above_rated_envelope_pct": 8.893273665643719,
+      "paired_controls": [
+        {
+          "eq": "EQ01",
+          "turbulence": "NTM",
+          "controlling_speed_mps": 19.20214,
+          "peak": 0.9578810649335924
+        },
+        {
+          "eq": "EQ02",
+          "turbulence": "NTM",
+          "controlling_speed_mps": 19.20214,
+          "peak": 0.7701545468692645
+        },
+        {
+          "eq": "EQ03",
+          "turbulence": "NTM",
+          "controlling_speed_mps": 19.20214,
+          "peak": 0.9004641289197812
+        },
+        {
+          "eq": "EQ04",
+          "turbulence": "NTM",
+          "controlling_speed_mps": 11.4,
+          "peak": 0.78933804581513
+        },
+        {
+          "eq": "EQ05",
+          "turbulence": "NTM",
+          "controlling_speed_mps": 11.4,
+          "peak": 0.7737430750456449
+        },
+        {
+          "eq": "EQ06",
+          "turbulence": "NTM",
+          "controlling_speed_mps": 19.20214,
+          "peak": 0.7850750563654182
+        },
+        {
+          "eq": "EQ07",
+          "turbulence": "NTM",
+          "controlling_speed_mps": 19.20214,
+          "peak": 0.9021757490111503
+        },
+        {
+          "eq": "EQ01",
+          "turbulence": "1ETM",
+          "controlling_speed_mps": 19.20214,
+          "peak": 1.1138349513421009
+        },
+        {
+          "eq": "EQ02",
+          "turbulence": "1ETM",
+          "controlling_speed_mps": 19.20214,
+          "peak": 0.9836978955952559
+        },
+        {
+          "eq": "EQ03",
+          "turbulence": "1ETM",
+          "controlling_speed_mps": 19.20214,
+          "peak": 1.091747252480218
+        },
+        {
+          "eq": "EQ04",
+          "turbulence": "1ETM",
+          "controlling_speed_mps": 19.20214,
+          "peak": 1.0924612185344027
+        },
+        {
+          "eq": "EQ05",
+          "turbulence": "1ETM",
+          "controlling_speed_mps": 19.20214,
+          "peak": 0.9799500311281093
+        },
+        {
+          "eq": "EQ06",
+          "turbulence": "1ETM",
+          "controlling_speed_mps": 19.20214,
+          "peak": 1.0009275375075546
+        },
+        {
+          "eq": "EQ07",
+          "turbulence": "1ETM",
+          "controlling_speed_mps": 19.20214,
+          "peak": 1.1377496069289652
+        }
+      ]
+    },
+    "tendon_delta_MPa": {
+      "off_rated_pooled_count": 0,
+      "speed_counts": {
+        "9.343881": 1,
+        "11.4": 13,
+        "19.20214": 0
+      },
+      "off_rated_count": 1,
+      "speed_mps": 11.4,
+      "turbulence": "1ETM",
+      "eq": "EQ05",
+      "time_s": 61.015,
+      "envelope": 50.31495083163712,
+      "wind": 48.36813801505389,
+      "quake": 2.849846373835748,
+      "change_pct": 4.024990203214585,
+      "rated_envelope": 50.31495083163712,
+      "above_rated_envelope_pct": 0.0,
+      "paired_controls": [
+        {
+          "eq": "EQ01",
+          "turbulence": "NTM",
+          "controlling_speed_mps": 11.4,
+          "peak": 45.223964468168354
+        },
+        {
+          "eq": "EQ02",
+          "turbulence": "NTM",
+          "controlling_speed_mps": 11.4,
+          "peak": 45.20219635487545
+        },
+        {
+          "eq": "EQ03",
+          "turbulence": "NTM",
+          "controlling_speed_mps": 11.4,
+          "peak": 45.22276495912092
+        },
+        {
+          "eq": "EQ04",
+          "turbulence": "NTM",
+          "controlling_speed_mps": 11.4,
+          "peak": 46.38990738033661
+        },
+        {
+          "eq": "EQ05",
+          "turbulence": "NTM",
+          "controlling_speed_mps": 11.4,
+          "peak": 47.35832556583402
+        },
+        {
+          "eq": "EQ06",
+          "turbulence": "NTM",
+          "controlling_speed_mps": 11.4,
+          "peak": 44.849881871842456
+        },
+        {
+          "eq": "EQ07",
+          "turbulence": "NTM",
+          "controlling_speed_mps": 9.343881,
+          "peak": 45.46271728680982
+        },
+        {
+          "eq": "EQ01",
+          "turbulence": "1ETM",
+          "controlling_speed_mps": 11.4,
+          "peak": 48.369017130139994
+        },
+        {
+          "eq": "EQ02",
+          "turbulence": "1ETM",
+          "controlling_speed_mps": 11.4,
+          "peak": 48.29432469240076
+        },
+        {
+          "eq": "EQ03",
+          "turbulence": "1ETM",
+          "controlling_speed_mps": 11.4,
+          "peak": 48.36805836924275
+        },
+        {
+          "eq": "EQ04",
+          "turbulence": "1ETM",
+          "controlling_speed_mps": 11.4,
+          "peak": 48.426904931896395
+        },
+        {
+          "eq": "EQ05",
+          "turbulence": "1ETM",
+          "controlling_speed_mps": 11.4,
+          "peak": 50.31495083163712
+        },
+        {
+          "eq": "EQ06",
+          "turbulence": "1ETM",
+          "controlling_speed_mps": 11.4,
+          "peak": 47.752478500951064
+        },
+        {
+          "eq": "EQ07",
+          "turbulence": "1ETM",
+          "controlling_speed_mps": 11.4,
+          "peak": 48.3681687537173
+        }
+      ]
+    }
+  },
+  "table4_16": [
+    [
+      "风速/(m·s⁻¹)",
+      "湍流",
+      "位移/m",
+      "绝对加速度/(m·s⁻²)",
+      "拉应力增量/MPa"
+    ],
+    [
+      "9.344",
+      "NTM",
+      "1.7211（05）",
+      "0.7007（05）",
+      "45.028（04）"
+    ],
+    [
+      "9.344",
+      "1ETM",
+      "1.7926（05）",
+      "0.8442（04）",
+      "46.777（05）"
+    ],
+    [
+      "11.400",
+      "NTM",
+      "1.8251（05）",
+      "0.7893（04）",
+      "47.358（05）"
+    ],
+    [
+      "11.400",
+      "1ETM",
+      "1.9180（05）",
+      "1.0448（04）",
+      "50.315（05）"
+    ],
+    [
+      "19.202",
+      "NTM",
+      "1.3073（03）",
+      "0.9579（01）",
+      "34.151（03）"
+    ],
+    [
+      "19.202",
+      "1ETM",
+      "1.4410（03）",
+      "1.1138（01）",
+      "37.712（03）"
+    ]
+  ],
+  "interpretation": {
+    "separation": "正常湍流下，EQ04和EQ05的绝对加速度仍由额定风速控制。逐条剔除一组地震动后，三项指标各自的控制风况均未改变。若仅验算位移最大的11.4 m/s、1ETM与EQ05组合，得到的加速度峰值为0.9488 m/s²，比42项组合的加速度包络低14.81%。因此，位移与加速度应分别选取控制工况。",
+    "operating": "以正常湍流为例，按9.344、11.400、19.202 m/s的顺序，共同震时段内三条入流的纵向风速均值为10.18、12.31、20.35 m/s，叶片1平均桨距角为0.13、4.29、17.07°，轮毂轴向气动力均值为1.128、1.160、0.618 MN。塔身风阻随局部流速变化，叶轮推力还受桨距和转速调节。同一地震记录对固定线性模型产生的响应增量时程相同，组合峰值还取决于峰时风振状态及两水平分量的方向。",
+    "paired": "图4-17以同一湍流类型、同一地震记录下的11.4 m/s组合峰值为基准，各柱表示另两档风速下组合峰值相对基准的变化率。横坐标为地震记录编号。先逐条计算变化率，再分别对NTM和1ETM的七条记录取中位数。9.344 m/s下，位移变化率中位数依次为-6.00%、-6.92%，绝对加速度为-16.73%、-19.20%。19.202 m/s下，两项指标的变化率中位数分别为-26.95%、-23.29%和+17.15%、+4.56%。",
+    "strength": "为核对风况排序对地震输入的敏感性，将六种风况分别与基准、K2和K4研究谱下的七组双水平地震动配对，模态阻尼比取1%，起震时刻分别为15、30和60 s，各取起震后前80 s，共378项，包含前述42项。30 s起震时，三档谱下六种风况的位移包络依次为1.9180、2.0255、2.2608 m，绝对加速度包络为1.1138、1.6875、3.1574 m/s²。在三档谱与三个起震时刻构成的九种条件下，位移、绝对加速度及筋束拉应力增量分别有2、9、2种条件由非额定风速控制。其中，60 s起震时，K2和K4下的位移和筋束拉应力增量均由9.344 m/s的极端湍流与EQ03组合控制。各工况沿用第4.6.4节各记录的实际调幅比。研究谱等级不对应设防烈度，各条件的控制次数也不代表发生概率。",
+    "boundary": "表4-16给出整体模型中的塔顶响应及筋束拉应力增量。两项塔顶指标均不能直接确定法兰的控制积分点，筋束拉应力增量也不能替代法兰板厚方向的应力。下文以荷载一致且初始状态可比的原构造及改进构造算例评价局部效果，结论限于已复核的单风、单震及组合工况。",
+    "digests": {
+      "mechanics/operating.csv": "c341ee6ab918509cd40b7dbde64b4232c68fea191138c1129b3d73d9c5efe1cb",
+      "sensitivity/sensitivity_pairs.csv": "f938978e0028891479f9293beefd76690383cd777b76a93266679987aec6c297",
+      "sensitivity/sensitivity_envelopes.csv": "4a74de4f93d95dd5663b5ea87648a9de52460fd917f7f835d4b156c549879a8d",
+      "fig/points.csv": "e7fcbb802ded5190f9971062c12fe8baad3fa8e83c9bdd858a6e36bb8b27ea23",
+      "qa/controls.csv": "3782db76f0977fa85df939a734bee7e5cedf55bcc6132d5ab6820122d8556cd5",
+      "qa/stability.csv": "69863e15adf9c098e599dd0a427a7d2c8cf0094e2d992a46c94f750c0d07be52",
+      "fig/paired.png": "c252f7912236ea0ece8e28c84f337b1455ed0a8dcd30facc7151bfee60167d79"
+    }
+  }
+}
