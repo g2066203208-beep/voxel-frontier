@@ -1,0 +1,244 @@
+{
+  "model": "BF8",
+  "modal_damping": 0.01,
+  "frequencies_Hz": [
+    0.1605896664739477,
+    0.16115935990352778,
+    0.5268780660665112,
+    0.5727688051366242,
+    0.6170462595239736,
+    0.6728634649527532,
+    0.8519063891255342,
+    0.9171705616659532,
+    0.9503051905216658,
+    1.0608674377938667,
+    1.294480129713136,
+    1.655220600852492,
+    1.77180020723149,
+    2.2488625227220584,
+    2.348505204021905,
+    2.404839282413469,
+    2.782974142579466,
+    2.8457988735348665,
+    2.903857641655884,
+    3.421380421932146,
+    3.595469606715054,
+    4.045605834284317,
+    4.604936203624784,
+    4.848825229624741,
+    5.485426938242115,
+    5.724761576213319,
+    5.837758164402635,
+    5.920371775655127,
+    6.0226832286861995,
+    6.081092277294269
+  ],
+  "onset_s": 30.0,
+  "dt_s": 0.005,
+  "archive_sha256": "506359994e97fa3615a6e7d6883396d136fc3076f6a68314f6be4f9c2051a6a6",
+  "rom_sha256": {
+    "cases.csv": "e52556bd62f8f65791a88c963005d7c812e33305b2c55cf8de55cfbe6c2f3bdf",
+    "inputs/participation.txt": "5d37d5e33b673da108c923e5ce95264e6d3e4c72910bbfb815b3f1c2d9560913",
+    "inputs/simple_modes.npz": "28606531f7d696a1f1f48c19211c3f882746565ce1de49b23f0fbd3343d96873",
+    "inputs/section_modes.npz": "575cb76aa2056db417721bb6932afb899d52a2428881836db8098ee1fc6bb84b"
+  },
+  "python": "3.13.3",
+  "numpy": "2.2.5",
+  "scipy": "1.15.3",
+  "source_script_sha256": "f3b16be037647b89a386a3f3649317dfd2a314511d306b5dcc39fd890446b2a9",
+  "wind_inputs": [
+    {
+      "speed_mps": 11.4,
+      "turbulence": "NTM",
+      "source": "NTM_EQ04",
+      "source_sha256": "f52424ed1f35336a8d8f5ae76c35ffca7ea48c3a0ed64cf41d47acb6d28cbcc1",
+      "canonical_150x12000_f64_sha256": "9dcbf567094c5482fb0eb3202c0816479b4d3d3fc2ff2a782af263d3c4ce1377"
+    },
+    {
+      "speed_mps": 11.4,
+      "turbulence": "1ETM",
+      "source": "1ETM_EQ04",
+      "source_sha256": "c14e9b3f431ecafdf5f7785cd8c69c2c06a4319ec9821c8c854cae4b0fcea8b4",
+      "canonical_150x12000_f64_sha256": "b27170188b24d0b658f7170aef3d7d8d9e6088a4444aab04447ca5c0ea628de1"
+    }
+  ],
+  "seismic_inputs": [
+    {
+      "eq": "EQ01",
+      "samples": 40000,
+      "deck_sha256": "b64d51c49a2ce59c9ea6f169092705ef31b07eca2c7e6169303e19a0e35fa1d8",
+      "divide_deck_by": 4.403798140725247,
+      "original_scale": 1.135383557607063
+    },
+    {
+      "eq": "EQ02",
+      "samples": 20600,
+      "deck_sha256": "3b5b303234d4dd3a786033ef83a4b51e4edc1725ce1e58cda7d6a9dbb8c92eca",
+      "divide_deck_by": 3.235005787231105,
+      "original_scale": 1.5455922891190816
+    },
+    {
+      "eq": "EQ03",
+      "samples": 37864,
+      "deck_sha256": "5bc664b56e47d6e3a6ad92bdc81d7b5b1ffc81baecade6baed0c736e2981e473",
+      "divide_deck_by": 7.756948793446168,
+      "original_scale": 0.6445833449647742
+    },
+    {
+      "eq": "EQ04",
+      "samples": 16000,
+      "deck_sha256": "a4eacf940a9f7f226ea3393f7ed0b523996e45dfcad5b8ad4672304cf42390b6",
+      "divide_deck_by": 3.3046986970846954,
+      "original_scale": 1.5129972376637082
+    },
+    {
+      "eq": "EQ05",
+      "samples": 17000,
+      "deck_sha256": "2db44549d01307c7d848d9002833f17e19669acafc87db19c27e27562cc8d680",
+      "divide_deck_by": 4.610641334324311,
+      "original_scale": 0.8382943720061922
+    },
+    {
+      "eq": "EQ06",
+      "samples": 36000,
+      "deck_sha256": "9721dcc4c7544334765e6f80cdf05b4c9ecfd11c65d1576cf5bc42d5a811cab9",
+      "divide_deck_by": 4.392767410423086,
+      "original_scale": 1.1382346327137838
+    },
+    {
+      "eq": "EQ07",
+      "samples": 49800,
+      "deck_sha256": "1b15f85cf33987037e32eab1e1433b986e0131c023cf5e231607cead2b08c5d4",
+      "divide_deck_by": 2.4319769480788485,
+      "original_scale": 1.1114079631824236
+    }
+  ],
+  "signed_histories": {
+    "EQ01.npy": {
+      "shape": [
+        40000,
+        40
+      ],
+      "sha256": "3ce53e137a3c084aec2f432720d4dcbaae05163d4671c47b9adaf354a5441351"
+    },
+    "EQ01_ground.npy": {
+      "shape": [
+        40000,
+        2
+      ],
+      "sha256": "3d98d6df50f733636a52ab354a69fa1e94f0936f7a8d4e013e6e4d5a8327e8e9"
+    },
+    "EQ02.npy": {
+      "shape": [
+        20600,
+        40
+      ],
+      "sha256": "81846d7df0c8fc6f74d90fe2bfc33f509786d5100afe5c934b263bda1edf17f7"
+    },
+    "EQ02_ground.npy": {
+      "shape": [
+        20600,
+        2
+      ],
+      "sha256": "9ca2acf1de835b5b4c3a5b9f47bceeb4566362ecede71425b4b670875ca05d70"
+    },
+    "EQ03.npy": {
+      "shape": [
+        37864,
+        40
+      ],
+      "sha256": "41b1eb2d46bd031d0b5a4709a145c97ff2995afd22fde8164dc148b52509c579"
+    },
+    "EQ03_ground.npy": {
+      "shape": [
+        37864,
+        2
+      ],
+      "sha256": "297ce6323ee02e09d7fb5ec7a4408cbf4d7db4e8d8b1f0fd0fdb69dbb2404635"
+    },
+    "EQ04.npy": {
+      "shape": [
+        16000,
+        40
+      ],
+      "sha256": "cd806f3e6f0b500ead0496ee5b2e3061bc4236330252f7d49698dad6219725c9"
+    },
+    "EQ04_ground.npy": {
+      "shape": [
+        16000,
+        2
+      ],
+      "sha256": "273f1da406a0a1dd31f1ed941d19cd0d1f2380bd2018537822dfa8b8caf59f1d"
+    },
+    "EQ05.npy": {
+      "shape": [
+        17000,
+        40
+      ],
+      "sha256": "b6756d584c51d71d76409bd1d246b1987385bd2356bd781fca6e63e39173b1ec"
+    },
+    "EQ05_ground.npy": {
+      "shape": [
+        17000,
+        2
+      ],
+      "sha256": "6566eda7ee30c9e70c78854688f7bc996be8e5fc0efe600ab097d76416e4fd34"
+    },
+    "EQ06.npy": {
+      "shape": [
+        36000,
+        40
+      ],
+      "sha256": "b2447b780e155043538cfce36eb7ea2d28146f81d0f25b14f7213b67a4f6eb17"
+    },
+    "EQ06_ground.npy": {
+      "shape": [
+        36000,
+        2
+      ],
+      "sha256": "8a6610b632813bf7f13c502e63195e6dd021437c8bcea6309423302e3c1de203"
+    },
+    "EQ07.npy": {
+      "shape": [
+        49800,
+        40
+      ],
+      "sha256": "88bb150c01b35313fbba58afd77ada511959ce41e580d1e58ebfce7a5624cfb3"
+    },
+    "EQ07_ground.npy": {
+      "shape": [
+        49800,
+        2
+      ],
+      "sha256": "7b9bc7e5c966e1a8fb761254b3276197b8d0729f45d91e8462eda23975ab13d1"
+    },
+    "W_11.4_NTM.npy": {
+      "shape": [
+        119991,
+        40
+      ],
+      "sha256": "c769431d5365a84badf1a937366281e637ca2c55486d05cb43787684c1641ae1"
+    },
+    "W_11.4_1ETM.npy": {
+      "shape": [
+        119991,
+        40
+      ],
+      "sha256": "6c9c000f827b48d54b2b271bf3fbcb30dc2836ce78be6b4c49ef667d83a9792b"
+    }
+  },
+  "new_abaqus_runs": 0,
+  "new_openfast_runs": 0,
+  "new_turbsim_runs": 0,
+  "archived_23_max_rel_error": 6.199818436414262e-12,
+  "archived_14_combined_max_rel_error": 5.0986992405910314e-12,
+  "direct_max_rel_channel_error": 4.326221011951756e-11,
+  "wind_count": 2,
+  "pairs": 14,
+  "additional_pairs": 0,
+  "common_s": [
+    30,
+    109.995
+  ],
+  "evaluation_windows_per_pair": 2
+}
