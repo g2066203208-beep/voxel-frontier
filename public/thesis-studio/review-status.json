@@ -1,54 +1,57 @@
 {
   "schema": 2,
-  "revision": "V31-R52-08",
+  "revision": "V31-R52-09",
   "status": "anonymous_research_review",
   "current_text": "editor-data/manuscript-advisor-v31.json",
-  "source_sha256": "cfa8a08c13ad154fb6b2f98ecfd06011abfb08ea17a242da072ff51bb1ad837a",
+  "source_sha256": "c095582e09daf116f99e8b5ebed8f60dcfe7893a3d9623e9a9d2da4362afd7be",
   "historical_downloads_are_current": false,
   "current_docx_pdf_verified": true,
   "issue": "https://github.com/g2066203208-beep/voxel-frontier/issues/52",
-  "evidence": "https://github.com/g2066203208-beep/voxel-frontier/blob/ccb72348544e2dd3bb34187df6e80ae150199cda/research/wind-tower/manuscript-history/2026-12-19-advisor-scope/v08/README.md",
+  "evidence": "https://github.com/g2066203208-beep/voxel-frontier/blob/b1c28eeb6231ff76bdcdf601f3a890237ffddb3b/research/wind-tower/manuscript-history/2026-12-20-multispeed/README.md",
   "label_zh": "匿名审阅稿，待师生核定。",
   "limitations": [
+    "三档风速与两类湍流构成六种风况，每种取一条风时程。42 项风震组合用于同窗比较。",
     "同构型第二至第四阶外部基准仍缺。",
     "代表地震输入没有完成实际场址全谱验收。",
     "IR120 的三类作用对照限于计算模型及保存时刻。"
   ],
   "downloads": [
     {
-      "href": "./downloads/V31-R52-08/Thesis.pdf",
+      "href": "./downloads/V31-R52-09/Thesis.pdf",
       "label": "论文 PDF",
-      "detail": "153 页",
-      "bytes": 19016239,
-      "sha256": "2128b226ed5ac1db08154eee7208ff3a23b787619a45c9cb7595bbc6e20f9ba6"
+      "detail": "157 页",
+      "bytes": 17213219,
+      "sha256": "88f7ac37c84664c10a1bd8ba3f0c1230a186d59f5917492e9eb17e21674b8693"
     },
     {
-      "href": "./downloads/V31-R52-08/Thesis.docx",
+      "href": "./downloads/V31-R52-09/Thesis.docx",
       "label": "论文 Word",
       "detail": "可编辑",
-      "bytes": 34066294,
-      "sha256": "7acc568473d17443f36c1da80b497d1c6fe3bd3eeafa68f9830ab732611bbc0d"
+      "bytes": 34210099,
+      "sha256": "8eb6ef9cb7c07409533fb217388a864bee8ff5ddd842d8aa04aee7215029aed3"
     },
     {
-      "href": "./downloads/V31-R52-08/Advisor.pptx",
+      "href": "./downloads/V31-R52-09/Advisor.pptx",
       "label": "汇报 PPT",
       "detail": "15 页，含讲稿",
-      "bytes": 4548588,
-      "sha256": "2bf8ae3bb748d68fee42eda8d849be453f8a139e6d9d08f7f01ccd497b8039a0"
+      "bytes": 4521453,
+      "sha256": "3794d091c347868ee039bd92ce9f052c1ca00b25bae23b94deeef99aaeba1fc2"
     },
     {
-      "href": "./downloads/V31-R52-08/Advisor.pdf",
+      "href": "./downloads/V31-R52-09/Advisor.pdf",
       "label": "导师回复 PDF",
-      "detail": "9 页",
-      "bytes": 298904,
-      "sha256": "04483966ac75810152ded43a446b34f297e265423ba6976de6dfb077e7420897"
+      "detail": "3 页，本次书面回复",
+      "bytes": 243960,
+      "sha256": "719548f1b7ec1cc78099dba4e6478cd3b9099f1428fc70facb556cf7189f40f4"
     },
     {
-      "href": "./downloads/V31-R52-08/Advisor.docx",
+      "href": "./downloads/V31-R52-09/Advisor.docx",
       "label": "导师回复 Word",
-      "detail": "可编辑",
-      "bytes": 47750,
-      "sha256": "bf1106ffa6ad6214e0689c7cc948ebaf91dc569ddf06414ee8afdaf6e4226db5"
+      "detail": "本次书面回复，可编辑",
+      "bytes": 45277,
+      "sha256": "0c6243bbc6eb20ab9fefa05844c3003c4aea640964401d315de356b81685e769"
     }
-  ]
+  ],
+  "previous_ledger": "https://github.com/g2066203208-beep/voxel-frontier/blob/ccb72348544e2dd3bb34187df6e80ae150199cda/research/wind-tower/manuscript-history/2026-12-19-advisor-scope/v08/ADVISOR_REQUIREMENTS_MASTER.csv",
+  "previous_pdf": "./downloads/V31-R52-08/Thesis.pdf"
 }
