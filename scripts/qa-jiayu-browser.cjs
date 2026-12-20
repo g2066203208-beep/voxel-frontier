@@ -62,8 +62,8 @@ async function main(){
  await page.screenshot({path:path.join(out,"jiayu-real-esm-3component-original.png"),fullPage:false});
  await page.locator('button[data-view="thesis"]').click();
  await page.locator("#thesis-view").waitFor({state:"visible",timeout:15000});
- await page.locator('#publication-status-note[data-revision="V31-R52-08"]').waitFor({timeout:15000});
- assert.equal(await page.locator('#publication-status-note nav a[href^="./downloads/V31-R52-08/"]').count(),5);
+ await page.locator('#publication-status-note[data-revision="V31-R52-09"]').waitFor({timeout:15000});
+ assert.equal(await page.locator('#publication-status-note nav a[href^="./downloads/V31-R52-09/"]').count(),5);
  await page.locator('#publication-status-note summary').click();
  assert.ok((await page.locator("#publication-status-note").innerText()).includes("匿名审阅稿，待师生核定"),"current review state is visible and does not relabel historical downloads as current");
  await page.locator('#thesis-reader .current-thesis-content[data-render-state="complete"]').waitFor({timeout:30000});
@@ -74,6 +74,14 @@ async function main(){
  const canonical=JSON.parse(canonicalBytes.toString("utf8"));
  const canonicalHash=require("node:crypto").createHash("sha256").update(canonicalBytes).digest("hex");
  assert.equal(await page.locator("#thesis-reader .current-thesis-content").getAttribute("data-source-sha256"),canonicalHash,"homepage and editor read identical JSON bytes");
+ const releaseResponse=await page.request.get(new URL("./review-status.json",URL_SITE).href);
+ assert.ok(releaseResponse.ok());
+ const release=await releaseResponse.json();
+ assert.equal(release.source_sha256,canonicalHash);
+ assert.equal(release.revision,canonical.online_revision.version);
+ assert.equal(release.downloads.find(x=>x.href.endsWith("/Thesis.pdf")).detail,"157 页");
+ assert.match(release.downloads.find(x=>x.href.endsWith("/Advisor.pdf")).detail,/^3 页/);
+ assert.equal(await page.locator('#publication-status-note details a[href$="ADVISOR_REQUIREMENTS_MASTER.csv"]').count(),1);
  const sixChapters=canonical.chapters.filter(c=>["01","02","03","04","05","06"].includes(c.id));
  assert.equal(await page.locator("#thesis-reader .thesis-all-chapters .current-manuscript-block").count(),sixChapters.reduce((n,c)=>n+c.blocks.length,0),"all canonical blocks rendered, not old markdown excerpts");
  await page.locator('#thesis-reader .reader-jump select').selectOption(sixChapters[2].blocks[0].id);
@@ -81,13 +89,28 @@ async function main(){
  const currentChapter3=page.locator('#manuscript-chapter-03 .thesis-full-article');
  assert.ok((await currentChapter3.innerText()).length>12000,"complete current chapter 3 shown");
  const allBlocks=canonical.chapters.flatMap(c=>c.blocks);
+ assert.equal(allBlocks.length,1066,"V31-R52-09 source block count");
+ const frontTOC=canonical.chapters.find(c=>c.id==="front").blocks.slice(11);
+ const headings=sixChapters.flatMap(c=>c.blocks.filter(b=>["h1","h2","h3"].includes(b.kind)));
+ assert.equal(headings.length,109);
+ assert.deepEqual(frontTOC.map(b=>b.text.trim()),headings.map(b=>b.text.trim()),"source TOC matches current headings");
  const selector="#thesis-reader .current-thesis-content";
  const rendered=page.locator(selector);
  assert.equal(await rendered.getAttribute("data-manuscript-version"),canonical.online_revision.version);
  assert.equal(await rendered.locator("[data-block-id]").count(),allBlocks.length);
- for(const [target,count] of [[".katex",66],["figure img",87],["table",78],[".reference-row",79],[".edition-toc-list button",108]]){
+ for(const [target,count] of [[".katex",66],["figure img",88],["table",79],[".reference-row",79],[".edition-toc-list button",109]]){
   assert.equal(await rendered.locator(target).count(),count,target);
  }
+ const pairedTable=rendered.locator('[data-block-id="pairwind-main"] tbody tr');
+ assert.equal(await pairedTable.count(),6,"six wind conditions");
+ assert.ok((await pairedTable.last().innerText()).includes("1.1138"),"19.202 m/s 1ETM acceleration");
+ const plot=rendered.locator('[data-block-id="pairwind-plot"] img');
+ const pairedURL=new URL("./thesis-figures/V31-R52-09/paired.png",URL_SITE).href;
+ assert.equal(await plot.getAttribute("src"),pairedURL);
+ const plotResponse=await page.request.get(pairedURL);
+ assert.ok(plotResponse.ok(),"paired plot exists");
+ assert.equal(require("node:crypto").createHash("sha256").update(await plotResponse.body()).digest("hex"),"c252f7912236ea0ece8e28c84f337b1455ed0a8dcd30facc7151bfee60167d79");
+ assert.equal(await rendered.locator(".edition-toc-list button").filter({hasText:"4.6.8 "}).count(),1);
  const gradient=await rendered.locator('[data-block-id="r54-height-gradient"]').innerText();
  assert.ok(gradient.includes("109.55 m")&&gradient.includes("5.39%"),"matched height result");
  assert.ok((await rendered.locator('[data-block-id="r54-height-phase"]').innerText()).includes("16.93%"),"matched acceleration change");

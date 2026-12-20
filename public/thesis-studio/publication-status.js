@@ -11,7 +11,7 @@
     const res = await fetch("./review-status.json", {cache:"no-store"});
     if (!res.ok) throw Error("HTTP " + res.status);
     const data = await res.json();
-    if (data.revision !== "V31-R52-08" || !data.current_docx_pdf_verified || data.downloads?.length !== 5)
+    if (data.revision !== "V31-R52-09" || !data.current_docx_pdf_verified || data.downloads?.length !== 5)
       throw Error("Version mismatch");
     box.dataset.revision = data.revision;
     const nav = el("nav");
@@ -29,7 +29,12 @@
     const detail = el("details");
     detail.append(el("summary", "版本与核查记录"));
     detail.append(el("p",data.revision+"　"+data.label_zh+" "+data.limitations.join("")));
-    for (const [href, title] of [[data.evidence,"导师意见落实及逐页检查"],[data.issue,"GitHub 讨论记录"]]) {
+    for (const [href, title] of [
+      [data.evidence,"本次研究与论文材料"],
+      [data.previous_ledger,"原导师意见台账（V31-R52-08，46 条）"],
+      [data.previous_pdf,"上版论文 PDF（V31-R52-08）"],
+      [data.issue,"GitHub 讨论记录"]
+    ]) {
       const a = el("a", title);
       a.href=href;a.rel="noopener";a.target="_blank";detail.append(a);
     }
@@ -37,7 +42,7 @@
   } catch (err) {
     box.dataset.status="unavailable";
     const a=el("a","查看 GitHub 交付记录");
-    a.href="https://github.com/g2066203208-beep/voxel-frontier/issues/52#issuecomment-7858991292";
+    a.href="https://github.com/g2066203208-beep/voxel-frontier/issues/52";
     box.replaceChildren("版本信息暂未同步。",a);
   }
 })();

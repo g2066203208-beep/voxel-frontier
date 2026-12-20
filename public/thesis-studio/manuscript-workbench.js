@@ -7,7 +7,7 @@
 const $=id=>document.getElementById(id);
 const LEGACY=new URLSearchParams(location.search).get('version')==='legacy';
 const titleParts=['风与地震荷载作用下','钢—混凝土混合式风力机塔筒','动力响应及结构性能研究'];
-const RELEASE='V31-R52-08';
+const RELEASE='V31-R52-09';
 const sourceIsCurrent=()=>!LEGACY&&paperVersion()===RELEASE;
 const draftKey=()=>'draft:'+state.baseSha;
 const dongID='ch1-integrated-20261206-012';
@@ -279,8 +279,8 @@ async function viewHistory(){
 function releaseLinks(body){
  if(!sourceIsCurrent())return;
  paragraph(body,'匿名审阅稿 '+RELEASE+' · 排印件不含本机修改。');
- link(body,'查看论文 PDF · 153 页','./downloads/V31-R52-08/Thesis.pdf');
- link(body,'下载论文 Word','./downloads/V31-R52-08/Thesis.docx',true);
+ link(body,'查看论文 PDF · 157 页','./downloads/V31-R52-09/Thesis.pdf');
+ link(body,'下载论文 Word','./downloads/V31-R52-09/Thesis.docx',true);
 }
 function viewExport(){
  const body=modal('导出与下载 · '+paperVersion());
@@ -456,7 +456,7 @@ async function init(){
   if(location.hash==='#front'||!getChapter(state.chapter))state.chapter='front';
   navigate(state.chapter);
   $('release-files').hidden=!sourceIsCurrent();
-  $('release-note').textContent=sourceIsCurrent()?'匿名审阅稿 · 153 页。下载文件不含本机修改。':'本机草稿独立保存。';
+  $('release-note').textContent=sourceIsCurrent()?'匿名审阅稿 · 157 页。下载文件不含本机修改。':'本机草稿独立保存。';
   $('source-status').textContent=paperVersion()+' · 正文指纹 '+state.baseSha.slice(0,16)+'… · '+state.source.chapters.length+' 部分';
   status(dirtyCount()?'已恢复本机草稿':'已载入 · 本机保存');
   $('autosave-time').textContent=state.lastSaved?'上次保存 '+fmt(state.lastSaved):'尚未修改';
