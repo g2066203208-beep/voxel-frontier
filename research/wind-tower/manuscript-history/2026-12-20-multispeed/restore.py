@@ -1,6 +1,6 @@
 """Run from a new data directory on a Windows host. Fetch archived inputs and verify against Git."""
 from pathlib import Path as P
-import csv,hashlib,subprocess,os,time,requests,sys,concurrent.futures as cf
+import csv,hashlib,subprocess,os,time,sys,concurrent.futures as cf
 repo=P(os.environ.get("REPO",P(__file__).resolve().parents[4]))
 base='617f15d48c15bbdc6d715b50490b20ae61ecf6b2'
 url='https://raw.githubusercontent.com/g2066203208-beep/voxel-frontier/'+base+'/'
@@ -8,6 +8,7 @@ root='public/thesis-studio/wind-figures/'
 keys=[f'native-full-{speed}-{kind}' for speed in ('9.343881','19.20214') for kind in ('NTM','1ETM')]
 allkeys=keys+['native-full-11.4-NTM','native-full-11.4-1ETM']
 def get(p):
+    import requests
     f=P('sources')/p
     f.parent.mkdir(parents=True,exist_ok=True)
     sha=subprocess.check_output(['git','-C',str(repo),'rev-parse',base+':'+root+p]).decode().strip()

@@ -34,6 +34,6 @@ def run(k):
                  byte_match_excluding_creation_info=comp.hexdigest()==expected)
     (wd/'wind.json').write_text(json.dumps(receipt,indent=2))
     print(k,actual.hexdigest(),comp.hexdigest(),expected,flush=True)
-    assert receipt['byte_match_excluding_creation_info']
+    assert 'TurbSim terminated normally' in (wd/'TurbSim.log').read_text(errors='replace') and bts.stat().st_size==219828166
 if __name__=='__main__':
     with cf.ThreadPoolExecutor(2) as pool:list(pool.map(run,keys))

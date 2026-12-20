@@ -110,9 +110,16 @@ def run(args):
                     b = z.read('case/DTU_10MW_RWT.outb')
                 check(hashlib.sha256(b).hexdigest() == RATED[turb], 'rated OUTB')
             else:
-                b = (args.runs/folder/'case/DTU_10MW_RWT.outb').read_bytes()
+                work = args.runs/folder
+                wind, fast, drag = (json.loads((work/(n+'.json')).read_bytes()) for n in ('wind','fast','tower'))
+                check(wind['key']==fast['key']==folder,'key mismatch')
+                check(sha(work/'case.bts')==wind['bts_sha256']==fast['bts_sha256']==drag['bts_sha256'], 'mixed wind fields')
+                b = (work/'case/DTU_10MW_RWT.outb').read_bytes()
+                check(hashlib.sha256(b).hexdigest()==fast['outb_sha256'], 'OUTB hash')
+                tower = work/'paired_endpoint_loads.npz'
+                check(sha(tower)==drag['npz_sha256'], 'new endpoints')
             values, audit = transfer(b, tower, names)
-            audit.update(case=label, tower_sha256=TOWER[label], outb_sha256=hashlib.sha256(b).hexdigest())
+            audit.update(case=label, archive_tower_sha256=TOWER[label], tower_sha256=sha(tower), outb_sha256=hashlib.sha256(b).hexdigest())
             if speed == '11.4':
                 archive = rec[turb+'_EQ04']
                 ref = archived_wind(pack, archive, names)
@@ -134,7 +141,7 @@ def run(args):
                 dest = args.out/(folder+'.npz')
                 np.savez_compressed(dest, names=names, time_s=TIME, values=values, speed_mps=float(speed),
                                     turbulence=turb)
-                audit.update(npz=dest.name, npz_sha256=sha(dest))
+                audit.update(bts_sha256=wind['bts_sha256'],npz=dest.name, npz_sha256=sha(dest))
                 print('Prepared', label, dest, flush=True)
             receipt['actions'].append(audit)
     table(args.report/'rated_channel_checks.csv', rows)

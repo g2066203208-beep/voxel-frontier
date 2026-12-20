@@ -3,7 +3,6 @@ Run in the same data directory as restore.py. No FE solver. Python 3.11+.
 """
 import json,re,subprocess,hashlib,shutil,os,sys,zipfile,struct
 from pathlib import Path as P
-import numpy as np
 from restore import keys
 from bts import hashfile
 
@@ -83,6 +82,7 @@ def prep(key):
     return log
 
 def audit(key):
+    import numpy as np
     w=P(key);outb=w/'case/DTU_10MW_RWT.outb'
     raw=outb.read_bytes()
     fid,width,n,nt,t0,dt=struct.unpack_from('<hhii dd',raw)
@@ -106,7 +106,7 @@ def audit(key):
         bound[a]=.5/np.abs(sc[q])
         assert np.all(np.isfinite(vals[a]))
     out=dict(key=key,solver='OpenFAST 3.5.3',duration_s=700,first_s=t0,dt_s=dt,samples=nt,channels=n,
-             outb_sha256=hashfile(outb),log_sha256=hashfile(w/'openfast.log'))
+             bts_sha256=hashfile(w/'case/new_wind.bts'),outb_sha256=hashfile(outb),log_sha256=hashfile(w/'openfast.log'))
     for tag,pick,margin in [('F_N',slice(0,3),2.),('M_Nm',slice(3,6),30.)]:
         err=np.max(abs(np.linalg.norm(vals['i'][:,pick],axis=1)-np.linalg.norm(vals['h'][:,pick],axis=1)))
         lim=sum(np.linalg.norm(bound[a][pick]) for a in 'hi')+margin
@@ -132,7 +132,10 @@ def run(key):
     assert key in keys
     w=P(key);case=w/'case'
     receipt=json.loads((w/'wind.json').read_bytes())
-    assert receipt['byte_match_excluding_creation_info'] and hashfile(w/'case.bts')==receipt['bts_sha256']
+    # Use the new realization for BOTH endpoints and rotor. Preserve archive differences.
+    assert receipt['key']==key and hashfile(w/'case.bts')==receipt['bts_sha256']
+    assert hashfile(w/'case.inp')==hashfile(P('sources/native')/key/'case.inp')==receipt['input_sha256']
+    assert 'TurbSim terminated normally' in (w/'TurbSim.log').read_text(errors='replace') and (w/'case.bts').stat().st_size==219828166
     exe=P('bin/alt_openfast_x64.exe').resolve()
     assert hashfile(exe)==binaries['openfast_x64.exe'][-1]
     if not (w/'openfast.log').is_file():
