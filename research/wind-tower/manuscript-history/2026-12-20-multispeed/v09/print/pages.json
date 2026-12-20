@@ -1,6 +1,6 @@
 {
   "version": "V31-R52-09",
-  "source_sha256": "ccc305e241eb47fa81cc80780559b105eb63e8f121a60364bf8c8a242064e693",
+  "source_sha256": "c095582e09daf116f99e8b5ebed8f60dcfe7893a3d9623e9a9d2da4362afd7be",
   "docx_sha256": "8eb6ef9cb7c07409533fb217388a864bee8ff5ddd842d8aa04aee7215029aed3",
   "pdf_sha256": "88f7ac37c84664c10a1bd8ba3f0c1230a186d59f5917492e9eb17e21674b8693",
   "word": {
@@ -1995,5 +1995,10 @@
         841.89
       ]
     }
-  ]
+  ],
+  "online_contents": {
+    "online_blocks": 1066,
+    "heading_rows_excluding_front": 109,
+    "verify_word_parts": "All members identical to printed source after adding structured contents row"
+  }
 }

@@ -505,6 +505,10 @@ def amend(original, p, a, full, opts, comparisons):
     for lang,needle in [('b0139','其中12组的绝对加速度在19.202 m/s下最大'),
                         ('b0142','at 19.202 m/s in 12 of them.')]:
         require(needle in blocks[lang]['text'] and '42' in blocks[lang]['text'],('abstract check',lang))
+    entry=deepcopy(blocks['toc-reset-079'])
+    entry.update(id='toc-pairwind-468',text='　　'+next(b['text'] for b in B[4] if b['id']=='pairwind-title'))
+    B[0].insert(B[0].index(blocks['toc-reset-080']),entry)
+    require([b['text'].strip() for b in B[0][11:]]==[b['text'].strip() for c in B[1:] for b in c if b['kind'] in ('h1','h2','h3')],'online TOC order')
     old, new = by_id(original), by_id(m)
     require(set(old)<=set(new) and [k for k in new if k in old]==list(old),'existing block order changed')
     require(all(new[k]==v for k,v in old.items() if v.get('kind') in ('h1','h2','h3','caption') or

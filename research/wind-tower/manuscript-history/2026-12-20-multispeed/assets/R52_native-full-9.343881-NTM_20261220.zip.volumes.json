@@ -1,0 +1,75 @@
+{
+  "filename": "R52_native-full-9.343881-NTM_20261220.zip",
+  "size": 254653864,
+  "sha256": "a400bb3a956327149ee930afe3c2e4960a5849b9aa137bc63c49974143aa9f7d",
+  "method": "concatenate volumes in order as binary bytes, check SHA-256 before extraction",
+  "verified_join": true,
+  "parts": [
+    {
+      "id": 909219540,
+      "name": "R52_native-full-9.343881-NTM_20261220.zip.001",
+      "size": 50331648,
+      "digest": "sha256:dcdeabd8c6a48dd56fc06bec405d1df570ac7769ab3e2cd1f55f8a5601c1f28c",
+      "url": "https://api.github.com/repos/g2066203208-beep/voxel-frontier/releases/assets/909219540",
+      "state": "uploaded",
+      "release_id": 484239687,
+      "draft": true,
+      "verified_server_digest": true
+    },
+    {
+      "id": 909222718,
+      "name": "R52_native-full-9.343881-NTM_20261220.zip.002",
+      "size": 50331648,
+      "digest": "sha256:b752e43f4d901f244b46565e28fdf521d53730c6e4d65dc94ee5cb33b01e277f",
+      "url": "https://api.github.com/repos/g2066203208-beep/voxel-frontier/releases/assets/909222718",
+      "state": "uploaded",
+      "release_id": 484239687,
+      "draft": true,
+      "verified_server_digest": true
+    },
+    {
+      "id": 909224889,
+      "name": "R52_native-full-9.343881-NTM_20261220.zip.003",
+      "size": 50331648,
+      "digest": "sha256:d81875602665fb3900a2a60feafd43f68fea574838895bc309fc8c730110ec87",
+      "url": "https://api.github.com/repos/g2066203208-beep/voxel-frontier/releases/assets/909224889",
+      "state": "uploaded",
+      "release_id": 484239687,
+      "draft": true,
+      "verified_server_digest": true
+    },
+    {
+      "id": 909229423,
+      "name": "R52_native-full-9.343881-NTM_20261220.zip.004",
+      "size": 50331648,
+      "digest": "sha256:3f655193189cf2bd8551e96e622fb5f9f0cdfe0569a8e0a1d96b8c0dc453b0ef",
+      "url": "https://api.github.com/repos/g2066203208-beep/voxel-frontier/releases/assets/909229423",
+      "state": "uploaded",
+      "release_id": 484239687,
+      "draft": true,
+      "verified_server_digest": true
+    },
+    {
+      "id": 909232553,
+      "name": "R52_native-full-9.343881-NTM_20261220.zip.005",
+      "size": 50331648,
+      "digest": "sha256:a170af7a4768884e80ccdd25ada5643362783cef3bba135f0b3cd2fcb7d63ace",
+      "url": "https://api.github.com/repos/g2066203208-beep/voxel-frontier/releases/assets/909232553",
+      "state": "uploaded",
+      "release_id": 484239687,
+      "draft": true,
+      "verified_server_digest": true
+    },
+    {
+      "id": 909234682,
+      "name": "R52_native-full-9.343881-NTM_20261220.zip.006",
+      "size": 2995624,
+      "digest": "sha256:07fe6a18527135a05a8c1d577c3bd466659c2b3ff2b164c6971ccc3f7174cf4b",
+      "url": "https://api.github.com/repos/g2066203208-beep/voxel-frontier/releases/assets/909234682",
+      "state": "uploaded",
+      "release_id": 484239687,
+      "draft": true,
+      "verified_server_digest": true
+    }
+  ]
+}

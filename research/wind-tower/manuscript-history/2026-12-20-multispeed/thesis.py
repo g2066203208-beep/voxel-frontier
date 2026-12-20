@@ -38,7 +38,9 @@ repo=P(os.getenv('REPO','../../repo'))
 oldbase=P(os.getenv('OLD',repo/'research/wind-tower/manuscript-history/2026-12-18-followup/deliver/Thesis.docx'))
 oldjson=P(os.getenv('OLD_JSON','../../docs/publish/manuscript-advisor-v31.json'))
 src=P(sys.argv[1]);out=P(sys.argv[2]);out.mkdir(exist_ok=True,parents=True)
-bs=blocks(src);bmap={b['id']:b for b in bs}
+source_blocks=blocks(src)
+# Printed contents come from headings. Keep the established bookmark numbers.
+bs=[b for b in source_blocks if b['id']!='toc-pairwind-468'];bmap={b['id']:b for b in bs}
 assert len(bmap)==len(bs)
 templ=P(os.getenv('TEMPLATE','template.docx'))
 assert digest(templ.read_bytes())=='04833102cdca0bec2bd1c5e2f2b5be744580a74899927bc4c52e788b5974a9d0'
@@ -251,6 +253,6 @@ with zipfile.ZipFile(buf)as z,zipfile.ZipFile(templ)as ref,zipfile.ZipFile(out/'
    for node in list(x):x.remove(node)
    payload=E.tostring(x,encoding='utf-8',xml_declaration=True)
   dest.writestr(name,payload)
-(out/'source_to_print.json').write_text(json.dumps(dict(source_sha256=digest(src.read_bytes()),template_sha256=digest(templ.read_bytes()),blocks=len(bs),figures=figures,equations=equations,contents=len(heads),tables=len(d.tables)-2),ensure_ascii=False,indent=2),'utf8')
+(out/'source_to_print.json').write_text(json.dumps(dict(source_sha256=digest(src.read_bytes()),template_sha256=digest(templ.read_bytes()),blocks=len(source_blocks),figures=figures,equations=equations,contents=len(heads),tables=len(d.tables)-2),ensure_ascii=False,indent=2),'utf8')
 print('Tables, pictures, headings, formulas',len(d.tables)-2,len(d.inline_shapes),len(heads),len(equations),flush=True)
 
