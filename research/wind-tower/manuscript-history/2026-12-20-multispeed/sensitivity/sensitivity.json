@@ -1,0 +1,29 @@
+{
+  "fixed_damping": 0.01,
+  "case_count_including_base": 378,
+  "rated_existing": 126,
+  "new_nonrated_30s_BASE": 28,
+  "other_nonrated_sensitivity_rows": 224,
+  "windows_per_pair": 2,
+  "reference_peaks_checked": 378,
+  "rated_max_relative_difference": 4.993339075554104e-12,
+  "source_sha256": "084193f9f5791bafec32bde0902d6cfbab2f94509950bd65539afa608b9e359f",
+  "input_wind": {
+    "W_11.4_1ETM.npy": "6c9c000f827b48d54b2b271bf3fbcb30dc2836ce78be6b4c49ef667d83a9792b",
+    "W_11.4_NTM.npy": "c769431d5365a84badf1a937366281e637ca2c55486d05cb43787684c1641ae1",
+    "W_19.20214_1ETM.npy": "d097d7f2369b6ce0099a6e91f5107ff85bff62485f0e12ccf479a51c6f7ef32c",
+    "W_19.20214_NTM.npy": "ef093e0dfdafda3d639804bc1a434c47e93f54675dced0095e9bba7628e61649",
+    "W_9.343881_1ETM.npy": "fcc446b6c31fe96a8edb28806a3db6cc8c681cfbf24ea438e6e592ecc752df7e",
+    "W_9.343881_NTM.npy": "bc2b3de47cbd513b69f76cae77f19c7145f29da5c07f8ca1be09d17c2f665d0d"
+  },
+  "input_E": {
+    "EQ01": "3ce53e137a3c084aec2f432720d4dcbaae05163d4671c47b9adaf354a5441351",
+    "EQ02": "81846d7df0c8fc6f74d90fe2bfc33f509786d5100afe5c934b263bda1edf17f7",
+    "EQ03": "41b1eb2d46bd031d0b5a4709a145c97ff2995afd22fde8164dc148b52509c579",
+    "EQ04": "cd806f3e6f0b500ead0496ee5b2e3061bc4236330252f7d49698dad6219725c9",
+    "EQ05": "b6756d584c51d71d76409bd1d246b1987385bd2356bd781fca6e63e39173b1ec",
+    "EQ06": "b2447b780e155043538cfce36eb7ea2d28146f81d0f25b14f7213b67a4f6eb17",
+    "EQ07": "88bb150c01b35313fbba58afd77ada511959ce41e580d1e58ebfce7a5624cfb3"
+  },
+  "native_solves": 0
+}
