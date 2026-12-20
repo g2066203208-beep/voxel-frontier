@@ -1,0 +1,41 @@
+{
+  "R4_history_sha256": {
+    "W100": "584c0c13bf507e9420edcf87c0afa2dc5fd910d0d3efefb0b7aa49ecd2e3fe67",
+    "C100": "736b75b55a212f89d5d63d08fb5f3d3325206da8e80d97d6d17b7962a74f47e9",
+    "H22": "78a441f5b65b449a7341822646afd0541ecbc208a11a3d53e3ac7354fb10239f"
+  },
+  "EQ04_ag_abs_diff_ms2": 1.9999280009841414e-13,
+  "R4_PT_MN": 48.900696821759986,
+  "R4_frequencies_matched": 30,
+  "R4_static_PEEQ": 0.0015213735168799758,
+  "independent_H22_EQ04": false,
+  "solver_invoked": false,
+  "prior_table_4_14": {
+    "W100_U_m": 0.0,
+    "C100_U_m": 0.0,
+    "W100_Aabs_ms2": 0.0,
+    "C100_Aabs_ms2": 0.0,
+    "W100_RF_MN": 0.0,
+    "C100_RF_MN": 0.0,
+    "W100_M_MNm": 0.0,
+    "C100_M_MNm": 0.0
+  },
+  "metrics": {
+    "U_m": {
+      "IR120_closure_over_C": 6.151590351676981e-08,
+      "R4_pre_event_over_inferred_E": 1.0144460181060081e-06
+    },
+    "Aabs_ms2": {
+      "IR120_closure_over_C": 9.354460738429918e-08,
+      "R4_pre_event_over_inferred_E": 1.5072942053853295e-07
+    },
+    "RF_MN": {
+      "IR120_closure_over_C": 2.8444601788575236e-08,
+      "R4_pre_event_over_inferred_E": 3.723688124820443e-08
+    },
+    "M_MNm": {
+      "IR120_closure_over_C": 1.2670124785005932e-08,
+      "R4_pre_event_over_inferred_E": 5.5131372128181633e-08
+    }
+  }
+}
