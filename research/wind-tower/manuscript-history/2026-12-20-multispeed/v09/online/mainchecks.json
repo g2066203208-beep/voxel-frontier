@@ -1,0 +1,58 @@
+[
+  {
+    "id": 50591334858,
+    "name": "Jiayu Academic UI Browser QA",
+    "path": ".github/workflows/jiayu-ui-browser-qa.yml",
+    "status": "completed",
+    "conclusion": "success",
+    "head": "6ec0844130715ab4b42d97f6236642701b8affde",
+    "url": "https://github.com/g2066203208-beep/voxel-frontier/actions/runs/50591334858",
+    "attempt": 2,
+    "note": "First attempt timed out at 100% loading of an external thesis. Passed on retry with unchanged code."
+  },
+  {
+    "id": 50590908816,
+    "name": "Verify Published Research Studio",
+    "path": ".github/workflows/check-live-studio.yml",
+    "status": "completed",
+    "conclusion": "success",
+    "head": "6ec0844130715ab4b42d97f6236642701b8affde",
+    "url": "https://github.com/g2066203208-beep/voxel-frontier/actions/runs/50590908816"
+  },
+  {
+    "id": 50590908812,
+    "name": "Paper Studio CI",
+    "path": ".github/workflows/ci.yml",
+    "status": "completed",
+    "conclusion": "success",
+    "head": "6ec0844130715ab4b42d97f6236642701b8affde",
+    "url": "https://github.com/g2066203208-beep/voxel-frontier/actions/runs/50590908812"
+  },
+  {
+    "id": 50590908843,
+    "name": "Deploy Paper Studio to Pages",
+    "path": ".github/workflows/pages.yml",
+    "status": "completed",
+    "conclusion": "success",
+    "head": "6ec0844130715ab4b42d97f6236642701b8affde",
+    "url": "https://github.com/g2066203208-beep/voxel-frontier/actions/runs/50590908843"
+  },
+  {
+    "id": 50590908753,
+    "name": "Jiayu Research Library QA",
+    "path": ".github/workflows/jiayu-library-qa.yml",
+    "status": "completed",
+    "conclusion": "success",
+    "head": "6ec0844130715ab4b42d97f6236642701b8affde",
+    "url": "https://github.com/g2066203208-beep/voxel-frontier/actions/runs/50590908753"
+  },
+  {
+    "id": 50590908789,
+    "name": "Verify live thesis editor",
+    "path": ".github/workflows/thesis-live-e2e.yml",
+    "status": "completed",
+    "conclusion": "success",
+    "head": "6ec0844130715ab4b42d97f6236642701b8affde",
+    "url": "https://github.com/g2066203208-beep/voxel-frontier/actions/runs/50590908789"
+  }
+]

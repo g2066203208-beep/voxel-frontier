@@ -1,0 +1,58 @@
+{
+  "data": {
+    "renderState": "complete",
+    "manuscriptSource": "./editor-data/manuscript-advisor-v31.json",
+    "manuscriptVersion": "V31-R52-09",
+    "sourceSha256": "c095582e09daf116f99e8b5ebed8f60dcfe7893a3d9623e9a9d2da4362afd7be",
+    "blockCount": "1066"
+  },
+  "chapters": 6,
+  "blocks": 1066,
+  "unique": 1066,
+  "images": 88,
+  "bad": [],
+  "tables": 79,
+  "formulas": 66,
+  "references": 79,
+  "mirrors": 2,
+  "rows": 109,
+  "downloads": 5,
+  "errors": [],
+  "toc": 111,
+  "alt_mismatches": 0,
+  "viewports": [
+    {
+      "width": 1440,
+      "outerOverflow": 0,
+      "blocksOverflow": [],
+      "formulaClip": 0,
+      "wideTables": 1,
+      "headingTop": 151.1875
+    },
+    {
+      "width": 390,
+      "outerOverflow": 0,
+      "blocksOverflow": [],
+      "formulaClip": 0,
+      "wideTables": 62,
+      "headingTop": 129.515625
+    },
+    {
+      "width": 320,
+      "outerOverflow": 0,
+      "blocksOverflow": [],
+      "formulaClip": 0,
+      "wideTables": 63
+    },
+    {
+      "width": 820,
+      "outerOverflow": 0,
+      "blocksOverflow": [],
+      "formulaClip": 0,
+      "wideTables": 79
+    }
+  ],
+  "errors_js": [],
+  "http_errors": [],
+  "ok": true
+}
