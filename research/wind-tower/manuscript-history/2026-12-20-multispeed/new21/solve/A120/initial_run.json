@@ -1,0 +1,9 @@
+{
+  "sha256_sta": "182d7f95d7562348a995fb6e8caec1ba62f3303cfe09406c869667151dc7b191",
+  "check_complete": true,
+  "check_input_warnings": 16,
+  "end_gravity": "2    24   1     0     1     1  2.00       1.00       0.008750",
+  "error": "Abaqus/Standard has exited because there is insufficient memory \n           available. A limit of   1500 MB was specified using the memory \n           parameter. The physical memory available on the machine is  16222 \n           MB. The user should consider either increasing the memory available \n           to Abaqus or switching to a machine with more memory.",
+  "abaqus": "2025",
+  "recovery": "oldjob=run, restart read step=2, same modal step and subsequent load history, memory 3600 MB"
+}

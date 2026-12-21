@@ -1,0 +1,63 @@
+{
+  "K05": "63d63135215bcc8bb46e1b7ce3c624b1a93aeccf95bbbeb552aa27bae0f87cf6",
+  "IR120geometry": "7369c839aaca556018afa3b206e9af87aeab349fd13432d3b30d4cb24be7ae10",
+  "thickness_mm": 120,
+  "structure": "20f223c95a3f1ca3d8086a81514171b4ad1b3398e6550ff6fb5a92edfc831ddb",
+  "old_ir120_with_wind_digest": "04e8323c79bd6cf07f8f1d8a75bc0d464d6f338e27514f9395032eba7c26ea39",
+  "cloads": "6e8f2d29fc646c18bc9b0a7e1b1b610a84e9c06292605f34b5bab3d9c2f7e111",
+  "dt_s": 0.005,
+  "field_dt_s": 1.0,
+  "local_history_dt_s": 0.05,
+  "wind": {
+    "V19": {
+      "source": "native-full-19.20214-NTM.npz",
+      "sha256": "2b7f7770622c01bd0537b22ee790f590927f0e666f324659a0985bc91f44a544",
+      "points": 5581,
+      "until": 279.0,
+      "speed": 19.20214
+    },
+    "V09": {
+      "source": "native-full-9.343881-NTM.npz",
+      "sha256": "14986b90a17487342ce274ecd0c26c3f69aa6e9dbeee9570422df3688f417653",
+      "points": 5581,
+      "until": 279.0,
+      "speed": 9.343881
+    }
+  },
+  "cases": [
+    {
+      "name": "E07",
+      "wind": null,
+      "eq": "PE",
+      "duration": 248.995
+    },
+    {
+      "name": "W19",
+      "wind": "V19",
+      "eq": null,
+      "duration": 278.995
+    },
+    {
+      "name": "C19",
+      "wind": "V19",
+      "eq": "CE",
+      "duration": 278.995
+    },
+    {
+      "name": "W09",
+      "wind": "V09",
+      "eq": null,
+      "duration": 278.995
+    },
+    {
+      "name": "C09",
+      "wind": "V09",
+      "eq": "CE",
+      "duration": 278.995
+    }
+  ],
+  "quake": "6d8b3f0637591b48818250d8aa94a313b8012c4c4ba1e7ed1612fbf8697d6eb4",
+  "record": "I7R_EQ07",
+  "earthquake_length_s": 248.995,
+  "sha256": "1487db866106b62d027538055bc8961c110e8c447276d5a35e5eda4d4684a2c0"
+}
