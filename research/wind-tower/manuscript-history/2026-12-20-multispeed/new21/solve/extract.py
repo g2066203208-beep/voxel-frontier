@@ -70,7 +70,7 @@ def histories(db,key,out,g,verify):
     assert all(np.max(abs(r[1][:,:,0]-ts))<1.e-6 for r in hist)
     ids=np.asarray([i for i,q in hist])
     np.savez_compressed(str(out/(key+'_hist.npz')),t=ts,ip_index=ids,s0=g[F][ids],ds=np.stack([z[:,:,1].T for i,z in hist])*1e-6)
-def report(wd,out,verify,onlyinitial):
+def report(wd,out,verify,onlyinitial,prior_step=None):
     out.mkdir(exist_ok=True,parents=True)
     base=openOdb(path=str(wd/'run.odb'),readOnly=True)
     g,xyz,info=initial(base)
@@ -94,8 +94,17 @@ def report(wd,out,verify,onlyinitial):
     masks={'plate':np.arange(len(r)),'bore':np.where(r<=2.15)[0],'anchor':np.where(abs(r-1.75)<=.05)[0],'outer':np.where(r>=2.35)[0]}
     probes=np.array([(k-1)*8+j for k in (4849,4992,6082,6114,6546,6756) for j in range(8)])
     pack={'g_C':g[C],'g_S':g[S],'g_T':g[T][:,:1]}
+    inherited=None
+    if prior_step is not None:
+        assert tags==['C11'] and prior_step==wd/'savedF'/'cont.odb'
+        inherited=openOdb(path=str(prior_step),readOnly=True)
+        assert np.max(abs(loc(inherited.rootAssembly.instances[F])-xyz))<1.e-6
+        freq=np.array([float(fr.frequency) for fr in list(inherited.steps['MODAL_30'].frames)[1:]])
+        assert len(freq)==30 and np.allclose(freq, info['modes_Hz'],atol=1.e-6,rtol=1.e-6)
+        tags=['F11']+tags
     for key in tags:
-        st=db.steps[key]; histories(db,key,out,g,verify)
+        active=inherited if key=='F11' and inherited is not None else db
+        st=active.steps[key]; histories(active,key,out,g,verify)
         rows=[];top=[];probed=[];section=[]
         for fr in st.frames:
             time_s=float(fr.frameValue);diff=fields(fr)
@@ -125,6 +134,7 @@ def report(wd,out,verify,onlyinitial):
         np.savez_compressed(str(out/(key+'_points.npz')),top=np.asarray(top),probes=probes,ds=np.stack(probed))
         print('step',key,len(rows),max(rows,key=lambda x:x['plate_MPa'])['plate_MPa'],flush=True)
         np.savez_compressed(str(out/'section_fields.npz'),**pack)
+    if inherited is not None:inherited.close()
     db.close()
 if __name__=='__main__':
     report(P(sys.argv[1]).resolve(),P(sys.argv[2]).resolve(),'--check' in sys.argv,'--initial' in sys.argv)

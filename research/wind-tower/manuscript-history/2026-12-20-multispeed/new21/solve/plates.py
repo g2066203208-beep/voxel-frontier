@@ -17,7 +17,8 @@ for tag in [group,group+'120']:
     wd=root/tag
     op=wd/'run.odb'
     a=session.openOdb(name=str(op.resolve()),readOnly=True)
-    o=session.openOdb(name=str((wd/'cont.odb').resolve()),readOnly=True)
+    source=wd/'savedF' if tag=='R' and os.environ['KEY21']=='F11' and (wd/'savedF').is_dir() else wd
+    o=session.openOdb(name=str((source/'cont.odb').resolve()),readOnly=True)
     v.setValues(displayedObject=o)
     v.odbDisplay.displayGroup.replace(leaf=dgo.LeafFromPartInstance(partInstanceName=(name,)))
     for key in [os.environ['KEY21']]:
