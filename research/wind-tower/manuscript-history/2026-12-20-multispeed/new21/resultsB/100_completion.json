@@ -1,0 +1,50 @@
+{
+  "solver": "Abaqus/Standard 2025",
+  "tag": "B",
+  "thickness_mm": 100,
+  "model_sha256": "c1b007e6a3d34e57b66ca26500878577513507bb0cccfa98c2a568e8562a0fc1",
+  "restart_input_sha256": "e6f9ea960ab088ecce76dc97850c35df06d5b689ee76c1be05bb9455692ae7b4",
+  "sta_sha256": "1920890a627680550f1598756f1c9fffc7fc3552d66a6a3c8d83f8c419a38f7b",
+  "msg_sha256": "0b8ab2f72838c7d4468b44bea61d707278c68bdd699b56aef7b5db9d6c3987f3",
+  "dat_sha256": "0ca07d8fe715060b42183c8f0c6d67252bb3a184d96cf563a422ba06df6d93f1",
+  "gravity_odb_sha256": "18b7ae4e181ff552b1970d38848c1a25d5c4ceafa2300d7ca80abf765faa0c13",
+  "dynamic_odb_sha256": "b916f03895ae6665474d02e53022447412183396c7ed721ce3f1ddd0ab138f7f",
+  "dynamic_odb_bytes": 1639345040,
+  "step_samples_including_zero": {
+    "4": 55800,
+    "5": 55800,
+    "6": 55800,
+    "7": 55800
+  },
+  "final_sta_lines": {
+    "4": "4 55799   1     0     0     0  2.00       279.       0.005000",
+    "5": "5 55799   1     0     0     0  2.00       279.       0.005000",
+    "6": "6 55799   1     0     0     0  2.00       279.       0.005000",
+    "7": "7 55799   1     0     0     0  2.00       279.       0.005000"
+  },
+  "sta_exit": " THE ANALYSIS HAS COMPLETED SUCCESSFULLY",
+  "completion": "Abaqus JOB cont COMPLETED",
+  "messages": [
+    "4  WARNING MESSAGES DURING USER INPUT PROCESSING",
+    "0  WARNING MESSAGES DURING ANALYSIS",
+    "0  ANALYSIS WARNINGS ARE NUMERICAL PROBLEM MESSAGES",
+    "0  ANALYSIS WARNINGS ARE NEGATIVE EIGENVALUE MESSAGES",
+    "0  ERROR MESSAGES"
+  ],
+  "history_sha256": {
+    "C15_hist.npz": "afdc53654a4961131afcda7abc96d2a5475e8150fe53fd4e716a107a03ed9e4e",
+    "C15_points.npz": "7b6643cf1a7a3ccddeb7b20ef7bc004898d9d010f0a114d4f4c6f5237addb7ee",
+    "C15_reference.npz": "945ce5c10dccb06a7a3a365b02ec2b6a1dad11b1deb6e21c2cbfd7df93bfac17",
+    "C24_hist.npz": "79047789f88dec7191b71e365bea60a211f2f772e3190b9bed4a1c7fa79cdbeb",
+    "C24_points.npz": "6488e6b36e1472a7647acee06fea1cd6feed59cb4ae3173474c208e25f99abc1",
+    "C24_reference.npz": "324f1b57727f21cbd195816c74f2515f8ce3bba7172508ececdb208c92ace5a2",
+    "gravity.npz": "3dcea0a110080648387442bdf4e31d15df8ad87cdc45110c4ae016fc032c433d",
+    "section_fields.npz": "bd003507c763807f4a9ffc704c6bf3cc89b16691b0fa428e3ea92c6c21c89514",
+    "W15_hist.npz": "a34b9764ff08832ed8e0afa21827454afbbf4c3800aeb1e5377102b9fe9663be",
+    "W15_points.npz": "3d05b3096f58a87d78571a31383074f32c615f4bb2225012a92881881467057f",
+    "W15_reference.npz": "4c534df4e7eac672142ccb5d81eea3113a041f898e395617aa93c8238befc7ef",
+    "W24_hist.npz": "b834a927db2c1760fa4c3764eb50cc07caeb1594080f15e650f73f7e08c659f1",
+    "W24_points.npz": "175c9b78f0f0eb92e9a4f9ae44222a93141aeafe673a9ede3184e2db5431a9fd",
+    "W24_reference.npz": "1dd638db31e96ad94995bb4d0fbd41de0c91e533ec616e94d53d20a5b0ae5dfd"
+  }
+}
