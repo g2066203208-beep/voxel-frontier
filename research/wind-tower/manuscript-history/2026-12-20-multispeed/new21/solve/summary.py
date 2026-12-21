@@ -24,12 +24,13 @@ def summary(a,group):
             w=ln.split()
             if not w or not w[0].isdigit() or len(w)<8:continue
             if int(w[0])<4:continue
+            assert int(w[1])==count.get(w[0],0)
             count[w[0]]=count.get(w[0],0)+1
             ends[w[0]]=ln.strip()
-        assert sum(count.values())==4*55799+(49799 if group=='A' else 0)
+        assert sum(count.values())==4*55800+(49800 if group=='A' else 0)
         proof=dict(solver='Abaqus/Standard 2025',tag=label,thickness_mm=int(thick),model_sha256=sha(wd/'run.inp'),restart_input_sha256=sha(wd/'cont.inp'),
             sta_sha256=sha(wd/'cont.sta'),msg_sha256=sha(wd/'cont.msg'),dat_sha256=sha(wd/'cont.dat'),gravity_odb_sha256=sha(wd/'run.odb'),
-            dynamic_odb_sha256=sha(wd/'cont.odb'),dynamic_odb_bytes=(wd/'cont.odb').stat().st_size,steps=count,final_sta_lines=ends,sta_exit=st[-1],
+            dynamic_odb_sha256=sha(wd/'cont.odb'),dynamic_odb_bytes=(wd/'cont.odb').stat().st_size,step_samples_including_zero=count,final_sta_lines=ends,sta_exit=st[-1],
             completion=(wd/'cont.log').read_text(errors='replace').strip().splitlines()[-1],messages=[s.strip() for s in t.splitlines()[-35:] if ('WARNING' in s or 'ERROR' in s)],history_sha256={f.name:sha(f)for f in sorted((wd/'post').glob('*.npz'))})
         assert 'COMPLETED' in proof['completion']
         dump(out/(thick+'_completion.json'),proof)
