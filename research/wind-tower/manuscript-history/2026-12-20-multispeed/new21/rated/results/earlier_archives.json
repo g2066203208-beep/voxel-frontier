@@ -1,0 +1,174 @@
+{
+  "zips": [
+    {
+      "name": "A52_followup_BridgePartial_20261218.zip",
+      "crc_ok": true,
+      "bytes": 32146198
+    },
+    {
+      "name": "A52_followup_Cut_20261218.zip",
+      "crc_ok": true,
+      "bytes": 856236
+    },
+    {
+      "name": "A52_followup_N_20261218.zip",
+      "crc_ok": true,
+      "bytes": 29204101
+    },
+    {
+      "name": "A52_followup_PT_20261218.zip",
+      "crc_ok": true,
+      "bytes": 2632757
+    },
+    {
+      "name": "A52i9_J03_20261218.zip",
+      "crc_ok": true,
+      "bytes": 2344045
+    },
+    {
+      "name": "A52i9_J05_20261218.zip",
+      "crc_ok": true,
+      "bytes": 2333367
+    },
+    {
+      "name": "A52i9_K05_20261218.zip",
+      "crc_ok": true,
+      "bytes": 361902812
+    },
+    {
+      "name": "IR52_CDP_CHECK_20261217.zip",
+      "crc_ok": true,
+      "bytes": 22122126
+    }
+  ],
+  "items": {
+    "Bridge": {
+      "archived_in": "A52_followup_BridgePartial_20261218.zip",
+      "odb_sha256": "b1f87976ae2d9cc3fe03200a754d682eb5adf66a98a18955dc4745c08ae15e5c",
+      "ODB_available_unpacked": false,
+      "success": false,
+      "extracted_csv": [
+        "Bridge_native.csv",
+        "Bridge_points.csv"
+      ],
+      "extracted_csv_sha256": {
+        "Bridge_native.csv": "ea6ee7b3ab34bb28a2b2c848bbd557c285a73572a2c7f9903461d16f07bd6139",
+        "Bridge_points.csv": "4e1bc6e8b9d935f8f9b9eb9cdde76044a90c9fc3bedec55a1b5a3b125b087c41"
+      }
+    },
+    "Cut": {
+      "archived_in": "A52_followup_Cut_20261218.zip",
+      "odb_sha256": "91370e9fc1acc6bb4a8aa3a33c46b95ad7f78048b0a13f9ce5fbe2d23437a159",
+      "ODB_available_unpacked": true,
+      "success": true,
+      "extracted_csv": [
+        "Cut.csv"
+      ],
+      "extracted_csv_sha256": {
+        "Cut.csv": "9b2c8a78b1271304ffb856165ae97a9abf9ff93e78d8d99d5ac7de234b0763e3"
+      }
+    },
+    "N100": {
+      "archived_in": "A52_followup_N_20261218.zip",
+      "odb_sha256": "898d5276e6a9c95e9f762964f35dc25166c65e475a2fb1c561fa09e6238b87b6",
+      "ODB_available_unpacked": true,
+      "success": true,
+      "extracted_csv": [
+        "N100_native.csv",
+        "N100_points.csv"
+      ],
+      "extracted_csv_sha256": {
+        "N100_native.csv": "b5dcb44f61f412140985395ea0316b0990e3f31700d20c9fa3a69f2eb7b9008f",
+        "N100_points.csv": "576286c9f69f74adab8a2328be1bc8b890b0986d392c8951f02cdc26c18b0124"
+      }
+    },
+    "N120": {
+      "archived_in": "A52_followup_N_20261218.zip",
+      "odb_sha256": "8c1f010645dea35b02f24898f54210910b225a8e393c06056b180421163a87c1",
+      "ODB_available_unpacked": true,
+      "success": true,
+      "extracted_csv": [
+        "N120_native.csv",
+        "N120_points.csv"
+      ],
+      "extracted_csv_sha256": {
+        "N120_native.csv": "18e21346eaf7101870aca163b5a8f749df99bd6db486973786ce5a55b09fe287",
+        "N120_points.csv": "50bb4ea3218b220e58434fd6d8636c3b28281ee02a2f7bd6507e11a41884dd8b"
+      }
+    },
+    "Both": {
+      "archived_in": "A52_followup_PT_20261218.zip",
+      "odb_sha256": "9bc14e6bffe25eb69291d716e162606fecf2b1942b33d900432c03d56a41a283",
+      "ODB_available_unpacked": true,
+      "success": true,
+      "extracted_csv": [
+        "Both.csv"
+      ],
+      "extracted_csv_sha256": {
+        "Both.csv": "0208b2415251acc88ed76b15ef6b63bddab7e49f13612aad8ec07a9086513e2b"
+      }
+    },
+    "Fine": {
+      "archived_in": "A52_followup_PT_20261218.zip",
+      "odb_sha256": "ea415be8d3124430277c2f642b826070601d927feb8b3806d6c5f93f5900c0bb",
+      "ODB_available_unpacked": true,
+      "success": true,
+      "extracted_csv": [
+        "Fine.csv"
+      ],
+      "extracted_csv_sha256": {
+        "Fine.csv": "958763eceb8a4c2cfc72223eaf2bda7a879a8bf5638dc19df0347f6d1f292f25"
+      }
+    },
+    "Flat": {
+      "archived_in": "A52_followup_PT_20261218.zip",
+      "odb_sha256": "db03fa98ddd85c579a89eb69ee1512f0e0c059ff9724d0307bd3cfd8f014a7fb",
+      "ODB_available_unpacked": true,
+      "success": true,
+      "extracted_csv": [
+        "Flat.csv"
+      ],
+      "extracted_csv_sha256": {
+        "Flat.csv": "e97fc477a9504bd2847ad542b521caf16dd53ff7bd1fc1036289b975890c0e8d"
+      }
+    },
+    "J03": {
+      "archived_in": "A52i9_J03_20261218.zip",
+      "odb_sha256": "fc177959b9ac9d2234e0667c3568b2b1c773a07dcfe5710b238fc28eada255f4",
+      "ODB_available_unpacked": true,
+      "success": true,
+      "extracted_csv": [
+        "J03.csv"
+      ],
+      "extracted_csv_sha256": {
+        "J03.csv": "6c32f8b4d5bf4e52d99cdeed150cb73511f56e9726e5f93ed23439a910eb1990"
+      }
+    },
+    "J05": {
+      "archived_in": "A52i9_J05_20261218.zip",
+      "odb_sha256": "ff5d8eabeed1536970d74b8882a83ad313e7f4b7fa7c2e6f547537487e72fcdc",
+      "ODB_available_unpacked": true,
+      "success": true,
+      "extracted_csv": [
+        "J05.csv"
+      ],
+      "extracted_csv_sha256": {
+        "J05.csv": "8d6ce18036e00bc43f9f3f11d79ffce2592dff76e944811d800031c41555bd01"
+      }
+    },
+    "K05": {
+      "archived_in": "A52i9_K05_20261218.zip",
+      "odb_sha256": "31cfd13512e0fccd3ca3745a7e07e045451ce9a044f4c54a067dda81095866b1",
+      "ODB_available_unpacked": true,
+      "success": true,
+      "extracted_csv": [
+        "K05_native.csv",
+        "K05_points.csv"
+      ],
+      "extracted_csv_sha256": {
+        "K05_native.csv": "04f632599e4d8455b40c31a373d2cfef293fe63fab0b3441defe44b85b8edbb2",
+        "K05_points.csv": "9fd74d10903b3e2480f444b8f3cdd31a51d8b20bfb773a88b9d7a1ff8986851a"
+      }
+    }
+  }
+}
