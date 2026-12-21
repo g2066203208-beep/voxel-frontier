@@ -208,7 +208,20 @@ def run():
     if args.self_test:
         test(data)
         return 0
-    diffs = compare(data["files"],scan(data))
+    current = scan(data)
+    delivered = ROOT / "defense15" / "baseline.json"
+    if delivered.exists():
+        edition = json.loads(delivered.read_bytes())
+        for path in edition["retired"]:
+            if path in data["files"] and not (ROOT/path).exists():
+                assert path.startswith("paper/v13/meeting/")
+                data["files"].pop(path)
+                current.pop(path)
+        if sha((ROOT/STATUS).read_bytes()) == edition["files"][STATUS]:
+            data["files"].pop(STATUS)
+            current.pop(STATUS)
+        print("另按 defense15 核对本次材料、历史导航及撤稿清单。")
+    diffs = compare(data["files"],current)
     if not diffs:
         print("已跟踪的",len(data["files"]),"份证据无变化。沿用现有记录，另核对新增资料与会务进展。")
         return 0
