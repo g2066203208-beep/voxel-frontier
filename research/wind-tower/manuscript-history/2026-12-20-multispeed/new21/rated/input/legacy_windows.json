@@ -1,0 +1,86 @@
+{
+  "W100": {
+    "step": "DYN_NTM_PILOT",
+    "end": 600.0,
+    "frames": 601,
+    "used": 111,
+    "inp": "66eef2b542e745ea593fbe7d6771911d60f62ebde5a34e42a4c4f09675f48bbb",
+    "odb": "4924f307a23679688077a51908574b3b0a7a492e0179706b757178d401bf7749",
+    "fields": [
+      "A",
+      "AR",
+      "E",
+      "RF",
+      "RM",
+      "S",
+      "U",
+      "UR",
+      "V",
+      "VR"
+    ],
+    "source": "2026-12-18-native-i9/data/W100.json"
+  },
+  "W": {
+    "step": "DYN_NTM_PILOT",
+    "end": 110.0,
+    "frames": 111,
+    "used": 111,
+    "inp": "c962e4b787bec7d4a3b0bfd87f1ba6bae009f7b8939bde80a1717b473515224b",
+    "odb": "c6c05ab71f9db60dd67dc04d295d0cae8b000d2fb160f88a3ab4e2599d083266",
+    "fields": [
+      "A",
+      "AR",
+      "E",
+      "RF",
+      "RM",
+      "S",
+      "U",
+      "UR",
+      "V",
+      "VR"
+    ],
+    "source": "2026-12-18-native-i9/data/W.json"
+  },
+  "C100": {
+    "step": "R4_WIND600_EQ04",
+    "end": 600.0,
+    "frames": 601,
+    "used": 111,
+    "inp": "4a245a569e89b03d46cf3e955baf9d8c37fdd43a83cbbcc78128b8a495b6b947",
+    "odb": "b516311c8929e65923f18535242f56ec16453eeff43e0d4c314fa7d6745046bf",
+    "fields": [
+      "A",
+      "AR",
+      "E",
+      "RF",
+      "RM",
+      "S",
+      "U",
+      "UR",
+      "V",
+      "VR"
+    ],
+    "source": "2026-12-18-native-i9/data/C100.json"
+  },
+  "C": {
+    "step": "R4_WIND600_EQ04",
+    "end": 110.0,
+    "frames": 111,
+    "used": 111,
+    "inp": "13e1e66803399617e7ba91c09c5719c16ebc1b889278ffb21126101938075841",
+    "odb": "966b35358c4be288c59f96c487bad300148c1f0b267109724c167a0426f123be",
+    "fields": [
+      "A",
+      "AR",
+      "E",
+      "RF",
+      "RM",
+      "S",
+      "U",
+      "UR",
+      "V",
+      "VR"
+    ],
+    "source": "2026-12-18-native-i9/data/C.json"
+  }
+}

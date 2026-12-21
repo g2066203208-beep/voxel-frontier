@@ -1,0 +1,41 @@
+{
+  "standalone_parent": "A120",
+  "standalone_parent_sha256": "1487db866106b62d027538055bc8961c110e8c447276d5a35e5eda4d4684a2c0",
+  "sha256": "d96f434b43ad39925df4ee07034faa0522db0642c921ac7e4163ae4c4d97c3ab",
+  "structure": "20f223c95a3f1ca3d8086a81514171b4ad1b3398e6550ff6fb5a92edfc831ddb",
+  "cloads": "6e8f2d29fc646c18bc9b0a7e1b1b610a84e9c06292605f34b5bab3d9c2f7e111",
+  "wind_sha256": "c62ab14d1ed31022b41d0e446fb10673bf5ccdc965813936fc6221f781080cb8",
+  "ratio": 0.15483617069309716,
+  "dt": 0.005,
+  "ring_dt": 0.025,
+  "rings": [
+    "R46_01_U",
+    "R46_08_U",
+    "R46_16_U",
+    "R46_24_U",
+    "R46_31_U",
+    "R46_33_U",
+    "R46_35_U",
+    "R46_36_U"
+  ],
+  "cases": [
+    {
+      "name": "F11",
+      "wind": 11.4,
+      "eq": "I7F"
+    },
+    {
+      "name": "C11",
+      "wind": 11.4,
+      "eq": "I7R"
+    }
+  ],
+  "source_files": {
+    "run.mdl": "7eae8dff1e6079c764c2f936274f9d1ec454edd2c671381f8b710db3cce29ce9",
+    "run.stt": "be20b09e321aa130f339c05418a6403d4f23504707e714a7959bb3a9e9ce9cae",
+    "run.res": "868eede4ad1ce703c826fc8c888babb27a6ce6d0888bcd4ac602aa818575eccc",
+    "run.prt": "60fed76f88c6ce64ea1a6f5c5a43ec9000a8dbe6d6d3a08d3f9a0a1444749863",
+    "run.sim": "6dc7324c4a99fa67f48d6157442b2d130ea8c9db8d98ffbbfe993fe0172bf4de",
+    "run.odb": "f3999836bca61a438afa98c547d6361937dabb140e01eef453a9179a525df0da"
+  }
+}
