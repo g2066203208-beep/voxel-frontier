@@ -1,0 +1,30 @@
+[
+  {
+    "mm": "100",
+    "direction": "C_to_F",
+    "node_count": 144,
+    "max_distance_mm": 4.999999703159119e-05,
+    "above_0p1_mm": 0
+  },
+  {
+    "mm": "100",
+    "direction": "F_to_C",
+    "node_count": 1296,
+    "max_distance_mm": 0.0002523885889890745,
+    "above_0p1_mm": 0
+  },
+  {
+    "mm": "120",
+    "direction": "C_to_F",
+    "node_count": 144,
+    "max_distance_mm": 4.999999703159119e-05,
+    "above_0p1_mm": 0
+  },
+  {
+    "mm": "120",
+    "direction": "F_to_C",
+    "node_count": 1296,
+    "max_distance_mm": 0.0002523885889890745,
+    "above_0p1_mm": 0
+  }
+]
