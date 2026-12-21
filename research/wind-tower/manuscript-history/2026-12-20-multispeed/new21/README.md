@@ -2,19 +2,25 @@
 
 **[10 页导师正式回复与后续工作记录](briefing13/README.md)** · [12 月意见对照](ADVISOR_STATUS.md) · [24 页组会版 PPT](paper/v13/meeting/Progress.pptx) · [组会版 PDF](paper/v13/meeting/Progress.pdf) · [逐页讲稿](paper/v13/meeting/Script.md) · [会议预告草稿](paper/v13/meeting/Brief.md)
 
-**V31-R52-13 匿名审阅稿**　2026 年 12 月 21 日　[Issue #52](https://github.com/g2066203208-beep/voxel-frontier/issues/52) · [原任务书](https://github.com/g2066203208-beep/voxel-frontier/blob/255a8f9c5ab4187ac61144dfd511aadcf413a33a/research/wind-tower/governance/ADVISOR_SCOPE_RESET_20261219.md) · [导师原台账](../../2026-12-19-advisor-scope/v08/ADVISOR_REQUIREMENTS_MASTER.csv) · [V12 版本和当时的说明](https://github.com/g2066203208-beep/voxel-frontier/blob/0d92f31740fd5d1b7e6c1ad018ed3178f67e7a67/research/wind-tower/manuscript-history/2026-12-20-multispeed/new21/README.md)
+**V31-R52-14 匿名审阅稿**　2026 年 12 月 21 日　[Issue #52](https://github.com/g2066203208-beep/voxel-frontier/issues/52) · [原任务书](https://github.com/g2066203208-beep/voxel-frontier/blob/255a8f9c5ab4187ac61144dfd511aadcf413a33a/research/wind-tower/governance/ADVISOR_SCOPE_RESET_20261219.md) · [导师原台账](../../2026-12-19-advisor-scope/v08/ADVISOR_REQUIREMENTS_MASTER.csv) · [V12 版本和当时的说明](https://github.com/g2066203208-beep/voxel-frontier/blob/0d92f31740fd5d1b7e6c1ad018ed3178f67e7a67/research/wind-tower/manuscript-history/2026-12-20-multispeed/new21/README.md)
 
 | 交付件 | 可编辑稿 | 预览 |
 |---|---|---|
-| 六章论文，170 页 | [Word](paper/v13/print/Thesis.docx) | [PDF](paper/v13/print/Thesis.pdf) |
+| 六章论文，171 页 | [Word](paper/v14/print/Thesis.docx) | [PDF](paper/v14/print/Thesis.pdf) |
 | 导师指导意见逐条回复及学位论文研究进展报告，10 页 | [Word](briefing13/Report.docx) | [PDF](briefing13/Report.pdf) |
 | 当前组会汇报，24 页 | [PPTX](paper/v13/meeting/Progress.pptx) | [PDF](paper/v13/meeting/Progress.pdf) |
 | 保留的原汇报，21 页 | [PPTX](paper/v13/meeting/Advisor.pptx) | [PDF](paper/v13/meeting/Advisor.pdf) |
 | 保留的原回复及发言附表，7 页 | [Word](paper/v13/meeting/Advisor-Reply.docx) | [PDF](paper/v13/meeting/Advisor-Reply.pdf) |
 
-[46 项意见核查](paper/v13/ITEMS.csv) · [六章 104 节研究问题、方法、结果及页码](paper/v13/SECTION_RESULTS.md) · [本版数据及生成过程](paper/v13/README.md)
+[46 项意见核查](paper/v14/ITEMS.csv) · [六章 104 节研究问题、方法、结果及页码](paper/v14/SECTION_RESULTS.md) · [本版数据及生成过程](paper/v14/README.md)
 
 本版供两位老师讨论。请将本页列出的材料作为 GitHub 研究分支的当前稿。旧版本保留原貌，工作室正式下载文件未替换。封面保留匿名格式。拟议会期未确认，未向外部群发送消息。
+
+## V14 新增计算与后续工作
+
+[续接记录](paper/v14/README.md) · [截面弯矩选帧偏差](paper/v14/selection14/README.md) · [相邻构件](paper/v14/transfer14/README.md) · [原始 ODB 时移分析](paper/v14/history14/README.md)
+
+本次新增表 5-13（b）和图 5-15，详见 PDF 第 151、156、157 页。导师书面回复与汇报材料仍为上次版本。以下为 V13 的研究背景与交付记录，涉及论文页码请以 V14 逐节索引为准。
 
 ## 结论为何改变
 

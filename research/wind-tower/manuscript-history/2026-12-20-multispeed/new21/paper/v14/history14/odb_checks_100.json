@@ -1,0 +1,43 @@
+{
+  "checked": {
+    "A100/history/gravity.npz": "3dcea0a110080648387442bdf4e31d15df8ad87cdc45110c4ae016fc032c433d",
+    "A100/dynamic/cont.odb": "f4d94f13364bbba83cef5ae6d4215c43c8a309d8ee0f50b899041d268a8cbe74",
+    "B100/history/gravity.npz": "3dcea0a110080648387442bdf4e31d15df8ad87cdc45110c4ae016fc032c433d",
+    "B100/dynamic/cont.odb": "b916f03895ae6665474d02e53022447412183396c7ed721ce3f1ddd0ab138f7f",
+    "R100/history/gravity.npz": "3dcea0a110080648387442bdf4e31d15df8ad87cdc45110c4ae016fc032c433d",
+    "R100/dynamic/cont.odb": "3aee4e1892bfeecbc4260515a8ad48c292f2aa6c5a77c8631077ee96c9c4e902",
+    "R100/incomplete_job_F11/cont.odb": "b1cf06afa6179622ecc3c0779abb5f66ef796e153f1fc8ef54a55b903635161e"
+  },
+  "cases": {
+    "C24": {
+      "rows": 4809,
+      "max_component_error_MPa": 8.000000008223651e-06,
+      "max_VM_error_MPa": 8.425029463410283e-06,
+      "max_envelope_error_MPa": 4.739363959060938e-06
+    },
+    "C15": {
+      "rows": 4809,
+      "max_component_error_MPa": 8.000000008223651e-06,
+      "max_VM_error_MPa": 6.749564818164799e-06,
+      "max_envelope_error_MPa": 5.282534900175051e-06
+    },
+    "C09": {
+      "rows": 4809,
+      "max_component_error_MPa": 1.1999999998124622e-05,
+      "max_VM_error_MPa": 1.0368662628934544e-05,
+      "max_envelope_error_MPa": 5.362964230926082e-06
+    },
+    "C19": {
+      "rows": 4809,
+      "max_component_error_MPa": 8.000000008223651e-06,
+      "max_VM_error_MPa": 6.834964295876489e-06,
+      "max_envelope_error_MPa": 5.435664320430078e-06
+    },
+    "C11": {
+      "rows": 4809,
+      "max_component_error_MPa": 1.0051226723817308e-05,
+      "max_VM_error_MPa": 9.383826608200252e-06,
+      "max_envelope_error_MPa": 7.04707872500876e-06
+    }
+  }
+}
