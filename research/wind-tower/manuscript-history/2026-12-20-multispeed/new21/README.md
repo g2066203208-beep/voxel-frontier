@@ -1,8 +1,14 @@
 # 风与地震荷载作用下钢—混凝土混合式风力机塔筒动力响应及结构性能研究
 
-**[本次组会材料](defense15/README.md)**　[18 页 PPT](defense15/Seminar.pptx) · [幻灯片 PDF](defense15/Seminar.pdf) · [逐页讲稿](defense15/Script.md) · [6 页书面汇报 Word](defense15/Report.docx) · [书面汇报 PDF](defense15/Report.pdf) · [23 项答复](defense15/Reply.md) · [会前预告草稿](defense15/Brief.md)
+**[本次组会材料](defense15/README.md)**　[18 页 PPT](defense15/Seminar.pptx) · [幻灯片 PDF](defense15/Seminar.pdf) · [逐页讲稿](defense15/Script.md) · [6 页书面汇报 Word](defense15/Report.docx) · [书面汇报 PDF](defense15/Report.pdf) · [23 项答复与研究补充](paper/v16/Reply.md) · [会前预告草稿](defense15/Brief.md)
 
-**[论文 V15](paper/v15/README.md)**　[论文 Word](paper/v15/print/Thesis.docx) · [论文 PDF](paper/v15/print/Thesis.pdf) · [46 项原始发言核查](paper/v15/ITEMS.csv) · [六章 104 节](paper/v15/SECTION_RESULTS.md) · [原任务书](../../../governance/ADVISOR_SCOPE_RESET_20261219.md) · [Issue #52](https://github.com/g2066203208-beep/voxel-frontier/issues/52)
+**[论文 V16](paper/v16/README.md)**　[论文 Word](paper/v16/print/Thesis.docx) · [论文 PDF](paper/v16/print/Thesis.pdf) · [46 项原始发言核查](paper/v16/ITEMS.csv) · [六章 104 节](paper/v16/SECTION_RESULTS.md) · [原任务书](../../../governance/ADVISOR_SCOPE_RESET_20261219.md) · [Issue #52](https://github.com/g2066203208-beep/voxel-frontier/issues/52)
+
+## V16 论文补充
+
+[混凝土顶节沿高、环向应力及额定单风结果](paper/v16/crown/README.md) · [截面弯矩分解](paper/v16/moment/README.md) · [导师答复](paper/v16/Reply.md) · [上一版论文](paper/v15/README.md)
+
+第 152 页表 5-13（b）已补入额定单风分离结果。第 153 页图 5-11（b）检查钢混结合部下方混凝土内外两层的轴向应力。12 对工况在各自控制点同刻对照，轴向拉应力降幅中初态差占 74.51%～90.03%。不再沿用 V15 汇报中“缺少额定单风相邻应力”的说法。详见本版第 164、166 页。
 
 ## 本次组会的研究问题
 
@@ -10,7 +16,7 @@
 
 第 126 s 额定风震组合下，内环由 100 加厚至 120 mm，钢塔侧、混凝土侧的合弯矩均略升约 0.46%。全法兰峰值降低 6.18%，外缘升高 5.89%。钢塔底节等效应力降低 0.21%，混凝土顶节最大主应力降低 1.96%。可确认法兰应力重分布，不能据此推断界面抗滑能力。见[同刻数据](paper/v14/transfer14/events.csv)。
 
-本次重写组会材料，旧 24 页组会稿和 10 页书面回复从当前交付中撤下。论文仍为 172 页 V15 匿名审阅稿。未改动正式工作室下载、原始计算与模型。会期、老师意见和另一位同学进展待确认。本次仅通过 GitHub 交付。
+本次重写组会材料，旧 24 页组会稿和 10 页书面回复从当前交付中撤下。18 页汇报和 6 页书面稿保留原有 V15 数据范围。新的论文为 173 页 V16 匿名审阅稿。未改动正式工作室下载、原始计算与模型。会期、老师意见和另一位同学进展待确认。本次仅通过 GitHub 交付。
 
 ## V15 新增研究
 
@@ -23,7 +29,7 @@
 
 [续接记录](paper/v14/README.md) · [截面弯矩选帧偏差](paper/v14/selection14/README.md) · [相邻构件](paper/v14/transfer14/README.md) · [原始 ODB 时移分析](paper/v14/history14/README.md)
 
-V14 新增表 5-13（b）和图 5-15，详见 PDF 第 151、156、157 页。以下为 V13 的研究背景与交付记录，涉及论文页码请以 V15 逐节索引为准。
+V14 新增表 5-13（b）和图 5-15，详见 PDF 第 151、156、157 页。以下为 V13 的研究背景与交付记录，涉及论文页码请以 V16 逐节索引为准。
 
 ## 结论为何改变
 

@@ -4,6 +4,8 @@
 
 [老师原意和论文依据](Scope.md) · [分项答复](Reply.md) · [会前预告草稿](Brief.md) · [学位论文 PDF](../paper/v15/print/Thesis.pdf) · [学位论文 Word](../paper/v15/print/Thesis.docx) · [Issue #52](https://github.com/g2066203208-beep/voxel-frontier/issues/52)
 
+**后续进展**　[论文 V16](../paper/v16/README.md) 和 [更新答复](../paper/v16/Reply.md) 已补入额定单风相邻构件的线性分离结果、顶节初态分解和两类峰时的筋束弯矩对照。此处文件为 V15 汇报时的记录。
+
 **核心研究问题**　高塔的整体响应能否代表钢混结合部各处的受力？选择局部构造改进后，需求如何在相邻构件之间变化？
 
 |位置|研究证据|汇报页|书面页|
