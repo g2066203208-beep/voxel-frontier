@@ -1,0 +1,77 @@
+{
+  "moment_balance_max_Nm": 5.960464477539063e-08,
+  "R47B_rounding_abs_max_N_or_Nm": 4.999339580535889e-06,
+  "RNA_Fxyz_abs_max_N": [
+    151833.7845131,
+    189607.6982381,
+    1358282.550488
+  ],
+  "RNA_Mxyz_abs_max_Nm": [
+    22385564.63984877,
+    13925808.294206185,
+    15604989.633610819
+  ],
+  "key": "native-full-15-NTM",
+  "ramp_s": 10.0,
+  "rotor_channels": "y,z,x; hub to reference via cross product",
+  "rotor_csv_RNA_Fmax_abs_diff_N": 4.994217306375504e-07,
+  "rotor_csv_RNA_Mmax_abs_diff_Nm": 5.435198545455933e-06,
+  "tower_Fmax_abs_diff_N": 4.547473508864641e-13,
+  "rp": [
+    0.0,
+    160.0,
+    0.0
+  ],
+  "hub": [
+    0.0,
+    161.36880577351,
+    -7.0729823564514
+  ],
+  "loads_sha256": "d193d8ab0bd209873aaf1126dd60a9044e3dfa917478e3e8e6d191ec98aef4ce",
+  "outb_sha256": "bb5d144f3a6a2a5795c5f80c1587fda9604eb133d09e4c7596254a39e328b011",
+  "bts_sha256": "51457dc483a900991d1ffb73c05f565d16d071f0274c7424669de6f7f3814e2b",
+  "endpoint_sha256": "b6dcfe7eacdae0677ce986e98e67e96d8b68280dc70de0c37dc085e312eeab5e",
+  "name_count": 150,
+  "time_count": 12000,
+  "first_time_s": 0.0,
+  "last_time_s": 599.95,
+  "physical_input_s": "100.00–699.95",
+  "numpy": "2.2.4",
+  "script_sha256": "8d893464dbcf270db519fa159e46e28ddf9e10c1e0fe4b6182f6c73f04e5b3c3",
+  "source_transfer_sha256": "b584c52a621315f9c558a7169b7a8d6d17182118fc94a4ec5e6ca894ee9c1fe9",
+  "source_tower_sha256": "09ee495bf390e3289e4aeac5844416aacc00d48ef88e8b2ad120ef0fd1118cf8",
+  "controller_timing": "100.00–699.95 s",
+  "controller": {
+    "Wind1VelX_mps": {
+      "mean": 15.111284692751328,
+      "minimum": 5.67073615484456,
+      "maximum": 23.09618646636924,
+      "std_ddof1": 2.6218502395161334
+    },
+    "RotSpeed_rpm": {
+      "mean": 9.631154923551845,
+      "minimum": 8.469210020723684,
+      "maximum": 10.669997567938344,
+      "std_ddof1": 0.38969280791635696
+    },
+    "BldPitch1_deg": {
+      "mean": 11.143045381754652,
+      "minimum": 4.284602833097658,
+      "maximum": 15.02407729725889,
+      "std_ddof1": 2.4528759121023183
+    },
+    "GenPwr_kW": {
+      "mean": 10005.251380675616,
+      "minimum": 7222.689358043239,
+      "maximum": 11116.12486882301,
+      "std_ddof1": 488.18391173307566
+    },
+    "power_nonpositive_count": 0,
+    "winds_above_25_mps_count": 0,
+    "mean_rotor_Fxi_N": 809766.9719875997,
+    "mean_tower_longitudinal_N": 45263.27135803506,
+    "total_tower_Fx_peak_N": 77411.151698598,
+    "samples": 12000,
+    "qualification": "Output channels only. No closure on pitch/stop logic or certified shutdown."
+  }
+}
