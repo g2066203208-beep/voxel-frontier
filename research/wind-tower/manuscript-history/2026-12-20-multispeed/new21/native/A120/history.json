@@ -1,0 +1,60 @@
+{
+  "name": "R52_A120_history_20261221.zip",
+  "bytes": 125927349,
+  "sha256": "0cb898d8e3314b0b0168ed277e35be531ac9f5fd9aa8584ec956fae20214a920",
+  "contents_sha256": {
+    "C09_hist.npz": "beb7c1e9945dc3727cea89d1f7d9303f59647b2b8560795fd295368aa2547009",
+    "C09_points.npz": "df04b247070c062196e18efa3b38f91072ea45c15b9b0c0c122fca5843b37105",
+    "C09_reference.npz": "1cf5b7290ddf1584b16733353f70459065e81e4fdb76a99c6a64659a9075f078",
+    "C19_hist.npz": "c895cca668dc7a8c10b5b2b8ad8cda3522c6909db1f879eaba492f005dd80656",
+    "C19_points.npz": "a2439e89363a08c0a71f6a7a74058fb5eefc540118e29c71d01668f870cc65c7",
+    "C19_reference.npz": "be6fc8802c8adf2bc2adfd425b171c93ba5ccb3c8d48005a1813f77109ffd79f",
+    "E07_hist.npz": "1f57b4ff144e14b13492b7c2a4dde7f0ec99c4803524a8dfc5fe9f141fda1928",
+    "E07_points.npz": "603c046a048d6b949ed1ec948ead6c3e8c0c02e78808c8c44056af7386d33d2b",
+    "E07_reference.npz": "9bd56c2558c68a1480fa769a4038d8f2743a12b389f18a58a99d773813b73cdb",
+    "W09_hist.npz": "2b811b1e853c20e10607daf31d0f7b4ce4a46d6ebb0f3d6ad76362e84207745f",
+    "W09_points.npz": "02cf8140df0eec13c8d51d6188a2ee4d2eda27498f476f7a5133d94c7b2d4964",
+    "W09_reference.npz": "e284129e52558ba19e78f798e35b727f48f08e248379863729d0959ab13fb85c",
+    "W19_hist.npz": "7b823e0aef2b0c7626eab1936fda0281c01236aa541511ee7c3e3cb69f59b146",
+    "W19_points.npz": "c79ec4c997eb570f7827b1371240e94d320078267f4378befc3a07a11829f909",
+    "W19_reference.npz": "98956fdd9ebfd1eb68f4451a56aa59a6be76b2836840cb24db0a18987c9a5f05",
+    "gravity.npz": "2c3158a04e23b1ba34c0b8dbb14f4fda10a7faabe6fba09265db286f3f9c5491",
+    "section_fields.npz": "c738f56e688f243492a5c48366e302649c2dea8bcdbcd0a461bb6e0a15334599"
+  },
+  "restore": "Concatenate the numbered parts in order. Verify SHA-256 before extraction. Verify each extracted file against contents_sha256.",
+  "parts": [
+    {
+      "id": 913391417,
+      "name": "R52_A120_history_20261221.zip.001",
+      "size": 48234496,
+      "digest": "sha256:21f65d91d1c6655e6671a86676bd07c8ced2e558d39c0580e85b24d815403c2f",
+      "url": "https://api.github.com/repos/g2066203208-beep/voxel-frontier/releases/assets/913391417",
+      "state": "uploaded",
+      "release_id": 484239687,
+      "draft": true,
+      "verified_server_digest": true
+    },
+    {
+      "id": 913391463,
+      "name": "R52_A120_history_20261221.zip.002",
+      "size": 48234496,
+      "digest": "sha256:72a811c542f00bbcfdfdd89bf38970549c2d394ee2d99f8b219920c67ce2747c",
+      "url": "https://api.github.com/repos/g2066203208-beep/voxel-frontier/releases/assets/913391463",
+      "state": "uploaded",
+      "release_id": 484239687,
+      "draft": true,
+      "verified_server_digest": true
+    },
+    {
+      "id": 913398852,
+      "name": "R52_A120_history_20261221.zip.003",
+      "size": 29458357,
+      "digest": "sha256:e3f85ea4a7686587eda7dee0f648b56794cc9017d38a4a834abacd66b2135936",
+      "url": "https://api.github.com/repos/g2066203208-beep/voxel-frontier/releases/assets/913398852",
+      "state": "uploaded",
+      "release_id": 484239687,
+      "draft": true,
+      "verified_server_digest": true
+    }
+  ]
+}
