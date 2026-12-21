@@ -1,0 +1,92 @@
+{
+  "independent_modal_dynamic_steps": 18,
+  "archives": [
+    {
+      "path": "A100/dynamic.json",
+      "sha256": "0c95747bb770975139391dcbb263ac6e130146628eceeed3d0d114eab37fa3f8",
+      "bytes": 1787815544,
+      "parts": 38,
+      "inputs": 3
+    },
+    {
+      "path": "A100/history.json",
+      "sha256": "2eeaab7e0ed501d13fde39f4717d4bd4c3c855b0cef0b9ea677427502aa006de",
+      "bytes": 125887830,
+      "parts": 3,
+      "inputs": 17
+    },
+    {
+      "path": "A100/initial.json",
+      "sha256": "7f6965478db6c34d6c86cd0b4b36e25a1a7c2caac44a87b1d1df1704526853d6",
+      "bytes": 34163191,
+      "parts": 1,
+      "inputs": 2
+    },
+    {
+      "path": "A120/dynamic.json",
+      "sha256": "77f1e2aeb351cc08f903aa662c8a7b0e08bc470d83ff76b8fdfc011d65e5383b",
+      "bytes": 1788164502,
+      "parts": 38,
+      "inputs": 3
+    },
+    {
+      "path": "A120/history.json",
+      "sha256": "0cb898d8e3314b0b0168ed277e35be531ac9f5fd9aa8584ec956fae20214a920",
+      "bytes": 125927349,
+      "parts": 3,
+      "inputs": 17
+    },
+    {
+      "path": "A120/initial.json",
+      "sha256": "2572053ba2ba0f7e807d66676548f1d199ecfea38461ca42f4ca300608afeb0a",
+      "bytes": 34315110,
+      "parts": 1,
+      "inputs": 2
+    },
+    {
+      "path": "B100/dynamic.json",
+      "sha256": "9248b204975e58132712b3299cfccbb50f1a40b323221bd2515851dc7fb22623",
+      "bytes": 1508131898,
+      "parts": 32,
+      "inputs": 3
+    },
+    {
+      "path": "B100/history.json",
+      "sha256": "957602e1cdcccbf1bb54a319edc158a67c93de6928184e65ef82da20c9a1e1c0",
+      "bytes": 103737152,
+      "parts": 3,
+      "inputs": 14
+    },
+    {
+      "path": "B120/dynamic.json",
+      "sha256": "7770dba89e64756004ac51b310ec37f924b09fafd73e332175ede442d05b2d08",
+      "bytes": 1508414603,
+      "parts": 32,
+      "inputs": 3
+    },
+    {
+      "path": "B120/history.json",
+      "sha256": "bccfd3cb92adc4bbeabbfe4712f3199eaaff232df0365f2edce2cf6f9166523e",
+      "bytes": 103797986,
+      "parts": 3,
+      "inputs": 14
+    },
+    {
+      "path": "V15/wind.json",
+      "sha256": "08c919f918a61005f71fa09f4dc7e21ce3f0ed5b16fa362e624a896c21555da2",
+      "bytes": 272717390,
+      "parts": 6,
+      "inputs": 16
+    },
+    {
+      "path": "V24/wind.json",
+      "sha256": "27f73c33ba68d76a1893635df445a39936967f0531d0757e350a1b74fd9dd298",
+      "bytes": 272635088,
+      "parts": 6,
+      "inputs": 16
+    }
+  ],
+  "bytes": 7665707643,
+  "volumes": 166,
+  "scope": "GitHub server digest receipts matched to local computed inputs, raw dynamic databases, status and extracted arrays. No repeat download of all volumes. Model packages are recorded separately."
+}
