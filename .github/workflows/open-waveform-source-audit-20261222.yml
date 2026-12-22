@@ -1,0 +1,68 @@
+name: Public seismic waveform source audit
+on:
+  push:
+    branches: ['research/advisor-highwind-prep-20261215']
+    paths: ['.github/workflows/open-waveform-source-audit-20261222.yml']
+permissions:
+  contents: read
+jobs:
+  acquisition:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Download open published archives and inspect record inventory
+        shell: bash
+        run: |
+          mkdir -p evidence
+          cat > /tmp/source_audit.py <<'PY'
+          import concurrent.futures, hashlib, json, pathlib, requests, zipfile
+          root=pathlib.Path('evidence')
+          sources={
+            'usgs_dds7_1979': 'https://escweb.wr.usgs.gov/nsmp-data/data2/cdrom_sm_1933-1986/1979/1979.zip',
+            'chi_chi_figshare': 'https://figshare.com/ndownloader/files/35391776',
+          }
+          def work(k,url):
+            p=root/(k+'.zip')
+            result={'source':url}
+            try:
+              with requests.get(url,stream=True,timeout=(20,90)) as r:
+                r.raise_for_status()
+                with p.open('wb') as f:
+                  for x in r.iter_content(1024*1024):
+                    f.write(x)
+              result['bytes']=p.stat().st_size
+              result['sha256']=hashlib.sha256(p.read_bytes()).hexdigest()
+              with zipfile.ZipFile(p) as z:
+                names=z.namelist()
+                (root/(k+'_inventory.txt')).write_text('\n'.join(names))
+                hits=[n for n in names if any(t in n.lower() for t in ['yakut','steli','st.elias','059v2','tcu068','tcu_068','tcu-068','2728'])]
+                result['member_count']=len(names)
+                result['hits']=hits
+                for i,n in enumerate(hits):
+                  info=z.getinfo(n)
+                  if not info.is_dir() and info.file_size<20_000_000:
+                    q=root/(k+'_'+str(i)+'_'+pathlib.PurePosixPath(n).name)
+                    q.write_bytes(z.read(n))
+                    print(k,n,info.file_size,repr(q.read_bytes()[:160]),flush=True)
+                # Legacy USGS file names sometimes use station numbers or EQ directories; index needed to identify.
+                for i,n in enumerate(names):
+                  if not z.getinfo(n).is_dir() and pathlib.PurePosixPath(n).name.lower().startswith(('readme','index','catalog','stn','event')):
+                    if z.getinfo(n).file_size<1_000_000:
+                      (root/(k+'_index_'+str(i)+'_'+pathlib.PurePosixPath(n).name)).write_bytes(z.read(n))
+            except Exception as e:
+              result['error']=str(e)
+              if p.exists() and not zipfile.is_zipfile(p): p.unlink()
+            print(json.dumps({k:result}),flush=True)
+            return k,result
+          with concurrent.futures.ThreadPoolExecutor() as ex:
+            results=dict(ex.map(lambda kv:work(*kv),sources.items()))
+          (root/'source_audit.json').write_text(json.dumps(results,indent=2))
+          PY
+          python -m pip install --quiet requests
+          python /tmp/source_audit.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: public-waveform-source-audit-20261222
+          path: evidence/
+          retention-days: 14
