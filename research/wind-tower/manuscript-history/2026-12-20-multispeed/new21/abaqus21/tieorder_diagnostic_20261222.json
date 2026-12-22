@@ -1,0 +1,220 @@
+{
+  "coarse": {
+    "odb_path": "D:\\WT52\\J112Mesh22\\source\\B100\\run.odb",
+    "inp_path": "D:\\WT52\\J112Mesh22\\source\\B100\\run.inp",
+    "odb_sha256": "27dc5d3be22504abbd958759d48e0f8c64212cde4dce2ee82c70fdfb13ea42fc",
+    "inp_sha256": "7b9d279f99e9006299c0980e94bcdb57fe94349f18c7fea7a712b09755d2f59d",
+    "steps": {
+      "PT_BALANCE": {
+        "time": 1.0,
+        "flange_PEEQ_max": 0.0015213440638035536,
+        "flange_PEEQ_element": 5016,
+        "flange_PEEQ_ip": 8,
+        "flange_PEEQ_count_gt_1e-8": 3976,
+        "flange_PEEQ_count_gt_1": 0,
+        "tendon_element_count": 36,
+        "tendon_stress_min_MPa": 1226.290688,
+        "tendon_stress_max_MPa": 1226.308864,
+        "tendon_force_sum_MN": 49.444392632319996,
+        "anchor_node_count_with_U": 144,
+        "anchor_U_max_abs_m": [
+          0.001367041957564652,
+          0.031165054067969322,
+          0.001367041957564652
+        ],
+        "anchor_U_max_vector_magnitude_m": 0.03119452190894712,
+        "anchor_U_max_vector_node_label": 8400,
+        "anchor_node_8400_U_m": [
+          -0.0010054222075268626,
+          -0.031165054067969322,
+          0.000909245980437845
+        ],
+        "anchor_node_8400_U_magnitude_m": 0.03119452190894712
+      },
+      "Gravity": {
+        "time": 1.0,
+        "flange_PEEQ_max": 0.0015213440638035536,
+        "flange_PEEQ_element": 5016,
+        "flange_PEEQ_ip": 8,
+        "flange_PEEQ_count_gt_1e-8": 4198,
+        "flange_PEEQ_count_gt_1": 0,
+        "tendon_element_count": 36,
+        "tendon_stress_min_MPa": 1210.597504,
+        "tendon_stress_max_MPa": 1215.050496,
+        "tendon_force_sum_MN": 48.90069653504,
+        "anchor_node_count_with_U": 144,
+        "anchor_U_max_abs_m": [
+          0.0013309069909155369,
+          0.0401712991297245,
+          0.03556026145815849
+        ],
+        "anchor_U_max_vector_magnitude_m": 0.05193576496517147,
+        "anchor_U_max_vector_node_label": 8384,
+        "anchor_node_8400_U_m": [
+          -0.0009705655393190682,
+          -0.03973763808608055,
+          -0.033334944397211075
+        ],
+        "anchor_node_8400_U_magnitude_m": 0.05187716642311516
+      }
+    }
+  },
+  "H2": {
+    "odb_path": "D:\\WT52\\J112Mesh22\\cases\\B100_H2\\J112B100H2.odb",
+    "inp_path": "D:\\WT52\\J112Mesh22\\cases\\B100_H2\\mesh.inp",
+    "odb_sha256": "aac20b404f05ab8283f6c082eee5d4ebef0146ce511dcc12fd30637ec01ef2e0",
+    "inp_sha256": "cb5f9a4b339bbc7e9db2183773537a823aab6f51a75ac7057a25849ba34de0e4",
+    "steps": {
+      "PT_BALANCE": {
+        "time": 1.0,
+        "flange_PEEQ_max": 51.655460357666016,
+        "flange_PEEQ_element": 40124,
+        "flange_PEEQ_ip": 7,
+        "flange_PEEQ_count_gt_1e-8": 28080,
+        "flange_PEEQ_count_gt_1": 5040,
+        "tendon_element_count": 36,
+        "tendon_stress_min_MPa": 677.445504,
+        "tendon_stress_max_MPa": 677.448512,
+        "tendon_force_sum_MN": 27.31465117696,
+        "anchor_node_count_with_U": 144,
+        "anchor_U_max_abs_m": [
+          0.3235127627849579,
+          0.6236637234687805,
+          0.3235127627849579
+        ],
+        "anchor_U_max_vector_magnitude_m": 0.7026275531567069,
+        "anchor_U_max_vector_node_label": 8400,
+        "anchor_node_8400_U_m": [
+          0.2832179367542267,
+          -0.6236637234687805,
+          0.15657790005207062
+        ],
+        "anchor_node_8400_U_magnitude_m": 0.7026275531567069
+      },
+      "Gravity": {
+        "time": 1.0,
+        "flange_PEEQ_max": 51.655460357666016,
+        "flange_PEEQ_element": 40124,
+        "flange_PEEQ_ip": 7,
+        "flange_PEEQ_count_gt_1e-8": 28080,
+        "flange_PEEQ_count_gt_1": 5040,
+        "tendon_element_count": 36,
+        "tendon_stress_min_MPa": 661.772416,
+        "tendon_stress_max_MPa": 666.193664,
+        "tendon_force_sum_MN": 26.77182154752,
+        "anchor_node_count_with_U": 144,
+        "anchor_U_max_abs_m": [
+          0.3235304355621338,
+          0.6324934959411621,
+          0.35774192214012146
+        ],
+        "anchor_U_max_vector_magnitude_m": 0.7260136082988924,
+        "anchor_U_max_vector_node_label": 8414,
+        "anchor_node_8400_U_m": [
+          0.2832552194595337,
+          -0.6322166919708252,
+          0.12233030050992966
+        ],
+        "anchor_node_8400_U_magnitude_m": 0.7034885694739124
+      }
+    }
+  },
+  "TIEORDER": {
+    "odb_path": "D:\\WT52\\J112Mesh22\\cases\\B100_TIEORDER_DIAG\\J112B100TIEORDER_RUN.odb",
+    "inp_path": "D:\\WT52\\J112Mesh22\\cases\\B100_TIEORDER_DIAG\\mesh_tieorder_diag.inp",
+    "odb_sha256": "22fec4e62ec18969f44ad4bf3db5c83229197a0163e4bbb1d87d9336625e329d",
+    "inp_sha256": "d01ad5bbcfe0c72ae46f68f220809c1ef1ba8aa2c1cc0beafa76edc41a603e9e",
+    "steps": {
+      "PT_BALANCE": {
+        "time": 1.0,
+        "flange_PEEQ_max": 51.670196533203125,
+        "flange_PEEQ_element": 40124,
+        "flange_PEEQ_ip": 7,
+        "flange_PEEQ_count_gt_1e-8": 28008,
+        "flange_PEEQ_count_gt_1": 5040,
+        "tendon_element_count": 36,
+        "tendon_stress_min_MPa": 677.445568,
+        "tendon_stress_max_MPa": 677.448576,
+        "tendon_force_sum_MN": 27.314653183999997,
+        "anchor_node_count_with_U": 144,
+        "anchor_U_max_abs_m": [
+          0.32361024618148804,
+          0.623738706111908,
+          0.32361024618148804
+        ],
+        "anchor_U_max_vector_magnitude_m": 0.7027391532789057,
+        "anchor_U_max_vector_node_label": 8400,
+        "anchor_node_8400_U_m": [
+          0.28331074118614197,
+          -0.623738706111908,
+          0.15661215782165527
+        ],
+        "anchor_node_8400_U_magnitude_m": 0.7027391532789057
+      },
+      "Gravity": {
+        "time": 1.0,
+        "flange_PEEQ_max": 51.670196533203125,
+        "flange_PEEQ_element": 40124,
+        "flange_PEEQ_ip": 7,
+        "flange_PEEQ_count_gt_1e-8": 28008,
+        "flange_PEEQ_count_gt_1": 5040,
+        "tendon_element_count": 36,
+        "tendon_stress_min_MPa": 661.7712,
+        "tendon_stress_max_MPa": 666.192256,
+        "tendon_force_sum_MN": 26.771768575999996,
+        "anchor_node_count_with_U": 144,
+        "anchor_U_max_abs_m": [
+          0.3236280083656311,
+          0.6325691938400269,
+          0.35783958435058594
+        ],
+        "anchor_U_max_vector_magnitude_m": 0.7261277927335341,
+        "anchor_U_max_vector_node_label": 8414,
+        "anchor_node_8400_U_m": [
+          0.2833482027053833,
+          -0.6322924494743347,
+          0.12236429750919342
+        ],
+        "anchor_node_8400_U_magnitude_m": 0.7036000049342975
+      }
+    },
+    "tie_warning_nodes": {
+      "count": 8748,
+      "instances": [
+        "FLANGE_SOLID-1"
+      ],
+      "y_min_m": 112.0999984741211,
+      "y_max_m": 112.0999984741211,
+      "radius_min_m": 1.5996191767199013,
+      "radius_max_m": 2.485000107289456,
+      "r_lt_2p424_count": 8532,
+      "r_2p424_to_2p484_count": 192,
+      "r_gt_2p484_count": 24
+    },
+    "hotspot_element_geometry": {
+      "element": 40124,
+      "connectivity": [
+        55230,
+        55233,
+        55235,
+        55232,
+        55231,
+        55234,
+        55236,
+        8400
+      ],
+      "centroid_m": [
+        1.3152145743370056,
+        112.09166717529297,
+        -1.1180826425552368
+      ],
+      "centroid_radius_m": 1.7262381562611147,
+      "anchor_node_8400_in_element": true,
+      "anchor_node_8400_coordinates_m": [
+        1.3194791078567505,
+        112.0999984741211,
+        -1.1265877485275269
+      ]
+    }
+  }
+}
