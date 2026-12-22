@@ -1,0 +1,98 @@
+name: Direct open time history spectrum verification
+on:
+  push:
+    branches: ['research/advisor-highwind-prep-20261215']
+    paths: ['.github/workflows/open-waveform-spectrum-check-20261222.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Calculate actual 5 percent RotD50 and optimize one-record replacement
+        run: |
+          python -m pip install --quiet numpy scipy pandas requests
+          cat > verify.py <<'PY'
+          import requests,zipfile,io,numpy as np,pandas as pd,json,hashlib,pathlib,re
+          from scipy.signal import cont2discrete, lfilter
+          from scipy.optimize import linprog
+          from scipy.linalg import expm
+          D={"points":[6.703760809814306,6.680472977486806,1.7405228530650605,1.487696747894909,1.1663303747419493,1.0513588813541501,0.9354536950420954,0.4440103010389841,0.4139929621196439,0.3420791571169569],"old":{"EQ01":[0.05961346953580116,0.06008150105489223,0.29082244737362717,0.39110147713178084,0.5208195310092302,0.5915428432979785,0.7713946967872306,0.9095711559927023,0.8044853228949413,0.6008043644861547],"EQ02":[0.00696889739747254,0.0069619602484855036,0.12874115951721424,0.15134704235209678,0.18043227893921343,0.20544039203766581,0.2767412911723904,0.4983351568376133,0.5266398311684233,0.41743778666277914],"EQ03":[0.09995587327954143,0.1008442757214618,0.3349584182527477,0.39401597114448006,0.2948359074388821,0.2645798872017963,0.3309506399284782,0.30137598033054747,0.33327807413556404,0.49390634528553495],"EQ04":[0.029462992148529217,0.02983573418230199,0.14148878407684667,0.18774428740616944,0.3258417416426746,0.3875038438030067,0.44443948647523573,1.6021310429608748,1.5849363623559753,1.4039522407261034],"EQ05":[0.051877111654253974,0.052354452605165476,0.1973371747892536,0.2417494866460264,0.4454417512676473,0.6064708917977307,0.8192465803166357,2.2843836695877946,2.303831615820089,3.4534949781963844],"EQ06":[0.017472449086716718,0.017643629154513035,0.18104681148938886,0.14812330528546513,0.1752471173277932,0.18397466766928397,0.2139573395174644,0.22640204181361825,0.24387788685339,0.26754476884976575],"EQ07":[0.1583295979928744,0.15841134083474498,0.35474138220777873,0.33460752654747195,0.44476777821068775,0.3975398338918277,0.49030847137924144,0.435317224816267,0.42829702735731723,0.42086849381971236]},"targets":{"I7R":[0.6104378031696278,0.6148905954159473,1.3059261912690645,1.503944902331783,1.8741196561119384,2.0555953669429945,2.2852811865546396,4.469747300408732,4.760166057849207,4.905],"I8D":[0.5316629168761411,0.5355410916903961,1.0422415654703134,1.2002775500383716,1.4957088825721774,1.6405421282915198,1.8238511926160066,3.5672432751407186,3.799022454102251,4.4145]}}
+          P=np.array(D['points']); R=pathlib.Path('evidence');R.mkdir(exist_ok=True)
+          source='https://figshare.com/ndownloader/files/35391776'
+          r=requests.get(source,timeout=(20,90));r.raise_for_status(); assert hashlib.sha256(r.content).hexdigest()=='82c6c4c90ef687d12ecac9faf14acdbd3bed08cdc5a04baff7d002f381ed91df'
+          z=zipfile.ZipFile(io.BytesIO(r.content))
+          angles=np.radians(np.arange(180))
+          def rotd(a,b,dt):
+              # exact oscillator discretization for linearly interpolated acceleration
+              out=[]
+              for T in P:
+                  w=2*np.pi/T; A=np.array([[0,1],[-w*w,-.1*w]])
+                  B=np.array([[0],[-1.]])
+                  M=np.zeros((4,4));M[:2,:2]=A;M[:2,2:3]=B;M[2,3]=1
+                  F=expm(M*dt); Phi=F[:2,:2]; G1=F[:2,3]/dt; G0=F[:2,2]-G1
+                  # Append two free-decay cycles, conservatively allowing end response.
+                  v=np.column_stack([a,b]);v=np.vstack([v,np.zeros((int(np.ceil(2*T/dt)),2))])
+                  state=np.zeros((2,2));res=np.zeros((len(v),2))
+                  for i in range(len(v)-1):
+                      state=Phi@state+G0[:,None]*v[i]+G1[:,None]*v[i+1];res[i+1]=state[0]
+                  out.append(float(np.median(np.max(np.abs(res@np.stack([np.cos(angles),np.sin(angles)])),axis=0))*w*w))
+              return out
+          def choose(candidate,sc):
+              target=np.array(D['targets'][sc]); best=None
+              for omit in D['old']:
+                  names=[e for e in D['old'] if e!=omit]
+                  A=np.array([D['old'][e] for e in names]+[candidate]).T/target[:,None]/7
+                  ans=linprog([0]*7+[1],A_ub=np.vstack([np.c_[A,-np.ones(len(P))],np.c_[-A,-np.ones(len(P))]]),b_ub=np.r_[np.ones(len(P)),-np.ones(len(P))],bounds=[(.5,5)]*7+[(0,None)],method='highs')
+                  if ans.success:
+                      val={'omitted':omit,'max_abs_pct':float(ans.x[-1]*100),'scales':dict(zip(names+['new'],ans.x[:7].tolist())),'modal_ratio_pct':(100*A@ans.x[:7]).tolist()}
+                      if best is None or val['max_abs_pct']<best['max_abs_pct']: best=val
+              return best
+          results=[]
+          for en in sorted(n for n in z.namelist() if n.endswith('_E.txt')):
+              nn=en[:-6]+'_N.txt'
+              if nn not in z.namelist():continue
+              station=pathlib.PurePosixPath(en).name[:-6]
+              try:
+                  e=pd.read_csv(z.open(en));n=pd.read_csv(z.open(nn));te=e.iloc[:,0].to_numpy(float);tn=n.iloc[:,0].to_numpy(float);dt=float(np.median(np.diff(te)))
+                  assert len(te)==len(tn) and np.allclose(te,tn,rtol=0,atol=1e-8) and np.allclose(np.diff(te),dt,atol=1e-7) and dt>0
+                  # Source acceleration column is cm/s^2; numerically convert to m/s^2; check metadata before adopting.
+                  a=e.iloc[:,1].to_numpy(float)/100;b=n.iloc[:,1].to_numpy(float)/100; assert np.isfinite(a).all() and np.isfinite(b).all()
+                  s=rotd(a,b,dt)
+                  row={'station':station,'source':source,'npts':len(te),'dt':dt,'duration':float(te[-1]-te[0]),'pga_E_mps2':float(np.max(np.abs(a))),'pga_N_mps2':float(np.max(np.abs(b))),'rotd50_mps2':s,'I7R':choose(s,'I7R'),'I8D':choose(s,'I8D')}
+                  results.append(row)
+                  if station=='TCU068':print('TCU068',json.dumps(row),flush=True)
+              except Exception as e:print('skip',station,str(e),flush=True)
+          for sc in ['I7R','I8D']:
+              rank=sorted(results,key=lambda x:x[sc]['max_abs_pct'] if x[sc] else 1e10)
+              print('BEST',sc,json.dumps(rank[:3]),flush=True)
+              if rank:
+                  sta=rank[0]['station']
+                  for en in z.namelist():
+                      if pathlib.PurePosixPath(en).name in (sta+'_E.txt',sta+'_N.txt'):
+                          (R/pathlib.PurePosixPath(en).name).write_bytes(z.read(en))
+          (R/'screen.json').write_text(json.dumps(results,indent=2))
+          (R/'reference_points.json').write_text(json.dumps(D,indent=2))
+          # Original uncorrected USGS DDS7: log headers; no uncorrected input acceptance.
+          u=requests.get('https://escweb.wr.usgs.gov/nsmp-data/data2/cdrom_sm_1933-1986/1979/1979.zip',timeout=(20,90));u.raise_for_status()
+          assert hashlib.sha256(u.content).hexdigest()=='1b6c261206faf7af7e6414e6c97ffa128da38e0ebbfdad9e8ba28800f646d70f'
+          zz=zipfile.ZipFile(io.BytesIO(u.content))
+          for nm in zz.namelist():
+              if nm.startswith('059v27ya'):
+                  data=zz.read(nm)
+                  (R/nm).write_bytes(data)
+                  print('USGS_HEADER',nm, '\\n'.join(data.decode('ascii','replace').splitlines()[:35]),flush=True)
+          
+          PY
+          OPENBLAS_NUM_THREADS=1 python verify.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: real-waveform-check-20261222
+          path: |
+            evidence/
+            verify.py
