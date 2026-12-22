@@ -1,0 +1,168 @@
+name: Recover exact ETM wind fields and transfer loads, no OpenFAST rerun
+on:
+  push:
+    branches: [research/advisor-highwind-prep-20261215]
+    paths: ['.github/workflows/etm-postprocess-repair-20261222.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  repair:
+    runs-on: windows-latest
+    timeout-minutes: 65
+    strategy:
+      fail-fast: false
+      matrix:
+        speed: [15, 24]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 617f15d48c15bbdc6d715b50490b20ae61ecf6b2
+          path: source-repo
+          sparse-checkout: |
+            public/thesis-studio/wind-figures/tower-drag/calculate_tower_drag.py
+            public/thesis-studio/wind-figures/tower-drag/geometry.csv
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 1ccaaa80941d083cb1488e4949b4c184c413a598
+          path: method-repo
+          lfs: true
+          sparse-checkout: |
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/bf8_pair.py
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/transfer.py
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/tower/tower.py
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/new21/wind/transfer_new_wind.py
+            research/wind-tower/simplified-study/2026-12-03/inputs/simple_modes.npz
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy scipy requests
+      - name: Wait for original completed solver evidence only
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SPEED: ${{ matrix.speed }}
+        run: |
+          @'
+          import requests,os,time
+          url='https://api.github.com/repos/g2066203208-beep/voxel-frontier/actions/runs/51094452070/artifacts'
+          name='etm-'+os.environ['SPEED']+'-representative-evidence'
+          for _ in range(90):
+              r=requests.get(url,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN']},timeout=20);r.raise_for_status()
+              if any(x['name']==name and not x['expired'] for x in r.json()['artifacts']):print(name,'available');break
+              time.sleep(10)
+          else:raise RuntimeError('Original artifact not available')
+          '@ | Set-Content -Encoding utf8 wait_art.py
+          python wait_art.py
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 51094452070
+          github-token: ${{ github.token }}
+          name: etm-${{ matrix.speed }}-representative-evidence
+          path: ORIGINAL
+      - name: Validate original OpenFAST result and restore pinned source bytes
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SPEED: ${{ matrix.speed }}
+        run: |
+          @'
+          from pathlib import Path as P
+          import json,hashlib,os,subprocess,shutil,requests,time
+          def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+          orig=P('ORIGINAL');key='native-full-'+os.environ['SPEED']+'-1ETM';w=P('WORK')/key; (w/'case').mkdir(parents=True)
+          a=json.loads((orig/'wind.json').read_text());b=json.loads((orig/'fast.json').read_text())
+          assert a['key']==b['key']==key and sha(orig/'DTU_10MW_RWT.outb')==b['outb_sha256']
+          assert sha(orig/'case.inp')==a['input_sha256'] and sha(orig/'rotor.csv')==b['csv_sha256']
+          assert 'OpenFAST terminated normally' in (orig/'openfast.log').read_text(errors='replace')
+          for n in ('case.inp','wind.json','fast.json','input.json','TurbSim.log','openfast.log','case.sum','rotor.csv'):shutil.copyfile(orig/n,w/n)
+          shutil.copyfile(orig/'DTU_10MW_RWT.outb',w/'case/DTU_10MW_RWT.outb')
+          dst=P('DATA/analysis/tower/source/tower-drag');dst.mkdir(parents=True)
+          fixed={'calculate_tower_drag.py':'ace2e7446090b518beaa9b6b2654314f60b3e84f189cdd23cc2f506cc498e870','geometry.csv':'4d70f6399cfc7c8cf59ceff4d525fc82e3e372de8f04201b7207511c9367188a'}
+          for n,h in fixed.items():
+              raw=subprocess.check_output(['git','-C','source-repo','show','HEAD:public/thesis-studio/wind-figures/tower-drag/'+n])
+              options=[raw,raw.replace(b'\r\n',b'\n'),raw.replace(b'\r\n',b'\n').replace(b'\n',b'\r\n')]
+              for v in options:
+                  if hashlib.sha256(v).hexdigest()==h:(dst/n).write_bytes(v);break
+              else:raise ValueError((n,'original required checksum unavailable',[hashlib.sha256(v).hexdigest() for v in options]))
+          print('All original output and pinned tower geometry/source hashes match.')
+          P('bin').mkdir();p=P('bin/TurbSim_x64.exe');h='4dc06dd324d45663eef87ee445bc048d09df8e24641ea2624bd8d30e3559648b'
+          r=requests.get('https://api.github.com/repos/OpenFAST/openfast/releases/assets/174516625',params={'ts':int(time.time())},headers={'Accept':'application/octet-stream','Authorization':'Bearer '+os.environ['GH_TOKEN']},timeout=(20,180));r.raise_for_status();assert hashlib.sha256(r.content).hexdigest()==h;p.write_bytes(r.content)
+          '@ | Set-Content -Encoding utf8 restore.py
+          python restore.py
+      - name: Restore deterministic BTS with original input (TurbSim only)
+        shell: pwsh
+        run: |
+          $key="native-full-${{ matrix.speed }}-1ETM"
+          $exe=Resolve-Path bin/TurbSim_x64.exe
+          New-Item -ItemType Directory -Path REGEN | Out-Null
+          Copy-Item "WORK/$key/case.inp" REGEN/case.inp
+          Push-Location REGEN
+          & $exe case.inp *>&1 | Tee-Object -FilePath recreate_turbsim.log
+          $code=$LASTEXITCODE
+          Pop-Location
+          if($code -ne 0){throw "TurbSim restoration failed: $code"}
+      - name: Prove complete original wind field byte identity
+        shell: pwsh
+        env:
+          SPEED: ${{ matrix.speed }}
+        run: |
+          @'
+          from pathlib import Path as P
+          import os,re,hashlib,struct,json,datetime,shutil
+          key='native-full-'+os.environ['SPEED']+'-1ETM';w=P('WORK')/key;orig=P('ORIGINAL')
+          wanted=json.loads((w/'wind.json').read_text())['bts_sha256']
+          b=P('REGEN/case.bts').read_bytes();n=struct.unpack_from('<i',b,66)[0];info=b[70:70+n].decode('ascii');pat=r'\d{2}-[A-Za-z]{3}-\d{4}\s+at\s+\d{2}:\d{2}:\d{2}'
+          print('Regenerated header:',repr(info))
+          assert re.search(pat,info),'unexpected BTS description'
+          texts=[(orig/x).read_text(errors='replace') for x in ('openfast.log','case.sum','TurbSim.log')]
+          cand=[]
+          for text in texts:
+              for match in re.findall(pat,text):
+                  value=' '.join(match.split())
+                  if value not in cand:cand.append(value)
+          print('Original signature time candidates:',cand)
+          assert cand,'no timestamp from archived original solver/summary'
+          good=None
+          if hashlib.sha256(b).hexdigest()==wanted:good=b
+          # The old description is part of the original file, not the numerical payload.
+          for dt in cand:
+              desc=re.sub(pat,dt,info).encode('ascii')
+              if len(desc)!=n:continue
+              reconstructed=b[:70]+desc+b[70+n:]
+              if hashlib.sha256(reconstructed).hexdigest()==wanted:
+                  good=reconstructed;break
+          assert good is not None,'regenerated wind field did not match original full SHA-256; HOLD load transfer, no mixing different wind histories'
+          target=w/'case.bts';target.write_bytes(good);os.link(target,w/'case/new_wind.bts')
+          report=dict(original_expected_sha256=wanted,actual_sha256=hashlib.sha256(good).hexdigest(),raw_regenerated_sha256=hashlib.sha256(b).hexdigest(),unchanged_numerical_payload_sha256=hashlib.sha256(b[70+n:]).hexdigest(),original_description=good[70:70+n].decode('ascii'),regenerated_description=info,openfast_rerun=False)
+          (w/'bts_restoration.json').write_text(json.dumps(report,indent=2));print(json.dumps(report,indent=2))
+          '@ | Set-Content -Encoding utf8 verify_bts.py
+          python verify_bts.py
+      - name: Map same archived native output and byte-identical restored BTS
+        shell: pwsh
+        run: |
+          $script="method-repo/research/wind-tower/manuscript-history/2026-12-20-multispeed/new21/wind/transfer_new_wind.py"
+          python -B $script DATA WORK native-full-${{ matrix.speed }}-1ETM
+          if($LASTEXITCODE -ne 0){throw "Transfer failed: $LASTEXITCODE"}
+      - name: Preserve verified transfer and original evidence
+        if: always()
+        shell: pwsh
+        run: |
+          $key="native-full-${{ matrix.speed }}-1ETM"
+          New-Item -ItemType Directory -Force -Path evidence | Out-Null
+          if(Test-Path ORIGINAL){Copy-Item ORIGINAL/* evidence/ -ErrorAction SilentlyContinue}
+          foreach($fn in @("paired_endpoint_loads.npz","tower.json","transfer.json","columns.csv","bts_restoration.json")){
+            if(Test-Path "WORK/$key/$fn"){Copy-Item "WORK/$key/$fn" evidence/}
+          }
+          if(Test-Path "WORK/$key.npz"){Copy-Item "WORK/$key.npz" evidence/}
+          if(Test-Path REGEN/recreate_turbsim.log){Copy-Item REGEN/recreate_turbsim.log evidence/}
+          if(Test-Path REGEN/case.bts){Get-FileHash -Algorithm SHA256 REGEN/case.bts | ConvertTo-Json | Set-Content evidence/regenerated_bts_hash.json}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: etm-${{ matrix.speed }}-transfer-repair-evidence
+          path: evidence/
+          if-no-files-found: warn
