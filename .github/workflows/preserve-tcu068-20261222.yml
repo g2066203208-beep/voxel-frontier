@@ -1,0 +1,45 @@
+name: Preserve selected public TCU068 waveforms
+on:
+  push:
+    branches: ['research/advisor-highwind-prep-20261215']
+    paths: ['.github/workflows/preserve-tcu068-20261222.yml']
+permissions:
+  contents: write
+jobs:
+  preserve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/advisor-highwind-prep-20261215
+          fetch-depth: 1
+          sparse-checkout: research/wind-tower/seismic-audit-20261222
+      - name: Verify licensed public archive and save exact original components
+        run: |
+          python - <<'PY'
+          import urllib.request, hashlib, zipfile, io, pathlib, json
+          url='https://figshare.com/ndownloader/files/35391776'
+          with urllib.request.urlopen(url,timeout=60) as f: data=f.read()
+          digest=hashlib.sha256(data).hexdigest()
+          assert digest=='82c6c4c90ef687d12ecac9faf14acdbd3bed08cdc5a04baff7d002f381ed91df',digest
+          root=pathlib.Path('research/wind-tower/seismic-audit-20261222/selected-waveforms/TCU068')
+          root.mkdir(parents=True,exist_ok=True)
+          z=zipfile.ZipFile(io.BytesIO(data)); entries=[]
+          for name in ('TCU068_E.txt','TCU068_N.txt'):
+              raw=z.read(name)
+              assert len(raw.splitlines())==19001
+              (root/name).write_bytes(raw)
+              entries.append({'name':name,'sha256':hashlib.sha256(raw).hexdigest(),'bytes':len(raw),'npts':19000,'dt_s':0.005})
+          meta={'credit':'Ayushi Tiwari (2022), Processed and Corrected Data.zip, Figshare, DOI: 10.6084/m9.figshare.19919375, CC BY 4.0; data originally collected by Taiwan Central Weather Bureau, energy-based corrected by author','license':'https://creativecommons.org/licenses/by/4.0/','source':url,'archive_sha256':digest,'files':entries,'notes':'Original unmodified file bytes. This is not PEER processing. Scale factors and scope in ../../FINAL_WAVEFORM_SELECTION.md.'}
+          (root/'SOURCE.json').write_text(json.dumps(meta,indent=2)+'\n',encoding='utf-8')
+          print(json.dumps(meta,indent=2))
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add research/wind-tower/seismic-audit-20261222/selected-waveforms/TCU068
+          if ! git diff --cached --quiet; then
+            git commit -m "Preserve exact CC BY TCU068 selected acceleration source files"
+            git push origin HEAD:research/advisor-highwind-prep-20261215
+          fi
+          git rev-parse HEAD
