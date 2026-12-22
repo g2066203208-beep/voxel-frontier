@@ -31,3 +31,14 @@ P(M_j≤u | N_j≥1) = [exp(-20λ_j(1-F_U(u)))−exp(-20λ_j)]/[1−exp(-20λ_j)
 ## 3. 下一步：整机响应组合系数（未完成）
 
 优先利用上述95%风速9.64532/9.42563/9.40607 m/s开展实际气动时程、或先核已有9.343881 m/s算例是否可用作邻近敏感性点，不冒充同条件结果。按九组既定地震波各7条，与代表背景风同步求解，保留单风、单震与联合峰值同窗数据，按第3、4节文献方法拟合塔底及结合部需求函数，并按实际抗力统计和目标可靠度校准γW、γE。抗力/可靠度尚无本塔合格数据；旧单记录峰值反推系数只作诊断。正式分项系数不凭预估值填表；现有概率研究、IEC安全工况仍独立保留，待本机Abaqus实际计算。
+
+## 4. 原论文证据截图（实际PDF渲染裁切）
+
+2012 WCEE正式会议论文原始PDF共10页，下载文件SHA256：e1d1c3a933adf2cf9e1ab39b2fa8ea46331e46d4e16ede55572d266cd3e16e6d。只裁切研究所需的标题、数学式与数据表，不转载全文。
+- [第1页作者与题名](mensah-2012-evidence/title_p1.svg)
+- [第6页式4.2：结构抗力、运行及地震分项系数](mensah-2012-evidence/design_equation_p6.svg)
+- [第7页式4.4：可靠度校准](mensah-2012-evidence/calibration_equation_p7.svg)
+- [第8页表5.1：不同可靠指标和机组状态下系数](mensah-2012-evidence/coefficient_table_p8.svg)
+- [第8页式5.1：文献5MW示例](mensah-2012-evidence/recommended_equation_p8.svg)
+
+补充方法参考：Yu Q.-Q., Liu L.-H., Gu X.-L., Zhang Y.-Y. (2025), *Probabilistic multi-hazard risk assessment of high-rise buildings subjected to concurrent earthquakes and strong winds*, Engineering Structures, [DOI:10.1016/j.engstruct.2025.119972](https://doi.org/10.1016/j.engstruct.2025.119972)。其公开摘要与“Concurrent probability of earthquakes and strong winds”节预览支持在独立假设下用单灾害概率计算联合发生概率，随后做结构易损性分析；未取得全文，不声称采用其具体方程。本研究第2节的条件泊松最大值公式是本研究自行推导，95%覆盖率和11.4m/s基准是研究参数，并非Mensah或Yu文献指定。 
