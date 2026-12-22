@@ -1,0 +1,17 @@
+{
+  "scale": 0.9228498855303817,
+  "direction": "CWB E to X, N to Z",
+  "dt_s": 0.005,
+  "npts": 19000,
+  "last_time_s": 94.995,
+  "pga_mps2": [
+    4.698736334672215,
+    3.3330107890758036
+  ],
+  "files": {
+    "TCU068_X.inc": "60bc61db076d4fc2fe9d97ab43894e2e98e952af6325633dc02fb335d7424686",
+    "TCU068_Z.inc": "1da40969572f10ee5965a821c4c617b0887c6a8523af0df2af2f518ea08a9e0a",
+    "base_motion_mps2.csv": "09fca66e447af23f750c4d5b9feaa5c845fcaea28b957a7707d5823726339d55"
+  },
+  "scope": "Independent I7R A100 native pure earthquake pilot only; not a solver result. Base motion applied once, no wind; preserve original structure."
+}
