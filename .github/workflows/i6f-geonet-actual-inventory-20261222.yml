@@ -1,0 +1,43 @@
+name: GeoNet real engineering record inventory for low hazard
+on:
+  push:
+    branches: ['research/advisor-highwind-prep-20261215']
+    paths: ['.github/workflows/i6f-geonet-actual-inventory-20261222.yml']
+permissions:
+  contents: read
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Download two official scientific data archives
+        run: |
+          mkdir -p evidence
+          base=https://static.geonet.org.nz/info/resources/applications_data/earthquake/strong_motion
+          (curl --silent --show-error --fail --location --connect-timeout 20 --max-time 400 "$base/ForStructuralAnalyses.zip" -o structural.zip) &
+          (curl --silent --show-error --fail --location --connect-timeout 20 --max-time 400 "$base/Flatfiles.zip" -o flat.zip) &
+          wait
+          python - <<'PY'
+          import zipfile,pathlib,hashlib,json
+          root=pathlib.Path('evidence')
+          for fn in ['structural.zip','flat.zip']:
+              p=pathlib.Path(fn)
+              with zipfile.ZipFile(p) as z:
+                  print(fn,p.stat().st_size,'sha256',hashlib.file_digest(p.open('rb'),'sha256').hexdigest(),'members',len(z.namelist()),flush=True)
+                  names=z.namelist();(root/(p.stem+'_files.txt')).write_text('\n'.join(names))
+                  print('first names',names[:15],flush=True)
+                  for n in names:
+                      if 'AKSS' in n and '20150105' in n or 'DFHS' in n and '20160214' in n:
+                          print('candidate member',n,flush=True)
+                          print(repr(z.read(n)[:4000]),flush=True)
+                  if fn=='structural.zip':
+                      for n in names:
+                          if not z.getinfo(n).is_dir():
+                              print('sample file',n,repr(z.read(n)[:4000]),flush=True)
+                              break
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: geonet-structural-inventory
+          path: evidence/
