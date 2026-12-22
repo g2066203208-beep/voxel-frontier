@@ -18,3 +18,14 @@
 限制：风轮气动驱动柔性塔响应；塔身气动关闭，尚缺0–158m全塔同步分布风荷载，不能作为实际完整Abaqus塔筒材料应力/安全验算。单种子固定15°偏航；50m/s该角超出正常偏航DLC6.1湍流案例±8°研究范围，作为偏航探索样本，不称全DLC认证。40/50是I类假设的1/50年湍流均速，56/70是对应稳态参考，非场址实测。
 
 [运行和工作流](https://github.com/g2066203208-beep/voxel-frontier/actions/runs/51077044200)；[40档原始16件证据](https://github.com/g2066203208-beep/voxel-frontier/actions/runs/51077044200/artifacts/17557084750)，[50档原始16件证据](https://github.com/g2066203208-beep/voxel-frontier/actions/runs/51077044200/artifacts/17559820463)。[从实际求解日志逐字段解析的完整报告](native_reports.json)。未启动Abaqus，未重复已有风工况。
+
+## 同时刻水平合量及长期归档
+
+归档工作流 [51088240408](https://github.com/g2066203208-beep/voxel-frontier/actions/runs/51088240408) 已成功，直接从12001点原始OUT计算同时刻合量，再取峰值：
+
+|工况|塔顶水平合位移最大值(m)|塔底水平合弯矩最大值(MN·m)|风轮水平合气动力最大值(MN)|
+|---|---:|---:|---:|
+|40 m/s|1.3201|196.8243|0.86886|
+|50 m/s|2.0585|310.9706|1.37345|
+
+[实际时程图](native_time_histories.png) · [实际并发结果及压缩包哈希](concurrent_peaks.json) · [40m/s永久原档](raw_40_mps.zip) · [50m/s永久原档](raw_50_mps.zip)。归档过程对两个原始OUT核对SHA256、正常终止日志及12001点，压缩包CRC/原OUT哈希核查通过。归档完成后已从GitHub回读确认四文件存在。未重跑求解器。
