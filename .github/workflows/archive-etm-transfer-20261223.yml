@@ -1,0 +1,73 @@
+name: Archive completed ETM full-load evidence without rerun
+on:
+  push:
+    branches: [research/advisor-highwind-prep-20261215]
+    paths: ['.github/workflows/archive-etm-transfer-20261223.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/advisor-highwind-prep-20261215
+          sparse-checkout: research/wind-tower
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 51101885441
+          github-token: ${{ github.token }}
+          pattern: etm-*-transfer-repair-evidence
+          path: /tmp/etm-artifacts
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy matplotlib
+      - name: Validate and archive raw native output plus synchronized transfer
+        run: |
+          python - <<'PY'
+          import hashlib,json,zipfile
+          from pathlib import Path
+          import numpy as np
+          import matplotlib
+          matplotlib.use('Agg')
+          import matplotlib.pyplot as plt
+          def sha(p): return hashlib.sha256(p.read_bytes()).hexdigest()
+          root=Path('research/wind-tower/etm-transfer-20261223');root.mkdir(parents=True,exist_ok=True)
+          fig,axes=plt.subplots(3,1,figsize=(10,8),sharex=True,layout='constrained'); reports=[]
+          for v in [15,24]:
+              p=Path(f'/tmp/etm-artifacts/etm-{v}-transfer-repair-evidence')
+              f=json.loads((p/'fast.json').read_bytes());w=json.loads((p/'wind.json').read_bytes());tr=json.loads((p/'transfer.json').read_bytes());t=json.loads((p/'tower.json').read_bytes());b=json.loads((p/'bts_restoration.json').read_bytes())
+              raw=p/'DTU_10MW_RWT.outb';loads=p/f'native-full-{v}-1ETM.npz';ep=p/'paired_endpoint_loads.npz'
+              assert 'OpenFAST terminated normally' in (p/'openfast.log').read_text(errors='replace')
+              assert sha(raw)==f['outb_sha256']==tr['outb_sha256'] and sha(loads)==tr['loads_sha256'] and sha(ep)==tr['endpoint_sha256']==t['npz_sha256']
+              assert b['actual_sha256']==b['original_expected_sha256']==w['bts_sha256']==tr['bts_sha256'] and b['openfast_rerun']==False
+              assert t['sections']==36 and t['channels']==144 and tr['name_count']==150 and tr['time_count']==12000
+              with np.load(loads,allow_pickle=False) as a:
+                  x=a['values'];time=a['time_s'];names=a['names'];assert x.shape==(150,12000) and np.isfinite(x).all() and len(names)==150 and np.allclose(np.diff(time),.05)
+                  axes[0].plot(time,x[144]/1e6,lw=.5,label=f'{v} m/s');axes[1].plot(time,x[147]/1e6,lw=.5);axes[2].plot(time,x[:144:2].sum(0)/1e3,lw=.5)
+              zpath=root/f'raw_transfer_{v}_mps.zip'
+              with zipfile.ZipFile(zpath,'w',zipfile.ZIP_DEFLATED,compresslevel=6) as z:
+                  for source in sorted(p.iterdir()):
+                      if source.is_file():z.write(source,source.name)
+              assert zpath.stat().st_size<100*1024*1024
+              with zipfile.ZipFile(zpath) as z:assert z.testzip() is None and hashlib.sha256(z.read(raw.name)).hexdigest()==f['outb_sha256']
+              reports.append(dict(speed_mps=v,raw_archive_sha256=sha(zpath),fast=f,wind=w,restoration=b,tower=t,transfer=tr))
+          axes[0].legend();axes[0].set_ylabel('RNA Fx (MN)');axes[1].set_ylabel('RNA Mx (MN m)');axes[2].set_ylabel('Tower longitudinal (kN)');axes[2].set_xlabel('Time after 100 s warm-up (s)')
+          for ax in axes:ax.grid(alpha=.25)
+          fig.suptitle('ETM: original OpenFAST outputs, exact restored BTS and mapped forces')
+          fig.savefig(root/'actual_transfer_histories.png',dpi=160)
+          (root/'verified_reports.json').write_text(json.dumps(reports,ensure_ascii=False,indent=2))
+          print(json.dumps([{k:r[k] for k in ['speed_mps','raw_archive_sha256']}|{'controller':r['transfer']['controller']} for r in reports],indent=2))
+          PY
+      - name: Commit permanent evidence to research branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/wind-tower/etm-transfer-20261223/
+          git commit -m "Preserve verified 15 and 24 m/s ETM synchronized loads and native solver evidence"
+          git pull --rebase origin research/advisor-highwind-prep-20261215
+          git push origin HEAD:research/advisor-highwind-prep-20261215
