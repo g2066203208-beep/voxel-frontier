@@ -52,7 +52,7 @@ jobs:
           frames=[]
           with zipfile.ZipFile(out/'Flatfiles.zip') as z:
               for name in z.namelist():
-                  if not name.lower().endswith(('.csv','.txt','.xlsx','.xls','.dat')): continue
+                  if Path(name).name.lower() != 'nzdatabase_flatfile_psa_5pc.csv': continue
                   b=z.read(name)
                   try:
                       if name.lower().endswith(('.xlsx','.xls')):
@@ -65,7 +65,7 @@ jobs:
                       print(name,d.shape,'RotD50 spectral columns',len(pairs))
                       if len(pairs)>10: frames.append((name,d,pairs))
                   except Exception as e: print('read',name,repr(e))
-          if not frames: raise RuntimeError('No recognized RotD50 flatfile; see source_members and logs')
+          if len(frames)!=1: raise RuntimeError('Expected exactly one 5-percent-damped RotD50 flatfile; see source_members and logs')
           new=[]; counts={}
           def reject(k): counts[k]=counts.get(k,0)+1
           for name,d,pairs in frames:
