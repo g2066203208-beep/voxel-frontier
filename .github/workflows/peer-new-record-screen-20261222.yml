@@ -85,7 +85,7 @@ jobs:
                   name=col(lambda v:'earthquakename' in v)
                   sta=col(lambda v:'stationname' in v)
                   mw=col(lambda v:'earthquakemagnitude' in v)
-                  vs=col(lambda v:v.startswith('preferredvs30') and 'msec' in v)
+                  vs=col(lambda v:v=='vs30msselectedforanalysis' or (v.startswith('preferredvs30') and 'msec' in v))
                   fmin=col(lambda v:'lowestusablefreq' in v and ('avecomponent' in v or 'averagecomponent' in v))
                   sp=[]
                   for i,v in enumerate(row):
