@@ -1,0 +1,153 @@
+name: HE first-mode OpenFAST free-decay evidence
+
+on:
+  push:
+    branches:
+      - research/advisor-highwind-prep-20261215
+    paths:
+      - '.github/workflows/he-first-mode-free-decay-20261222.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  free_decay:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    steps:
+      - name: Restore pinned archived 158m case
+        uses: actions/checkout@v4
+        with:
+          ref: a590611f6991702c0629e6074fb872ce6611fd9e
+          lfs: true
+          sparse-checkout: |
+            research/wind-tower/archive/local-assets-20261004/openfast-36-r2/part-001.zip
+            research/wind-tower/references/baselines-and-site-20261004/runtime-binaries/openfast_x64_v353.exe
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install analysis tools
+        run: python -m pip install numpy scipy matplotlib pandas "git+https://github.com/OpenFAST/openfast_toolbox.git"
+      - name: Verify input identity and prepare independent free-decay case
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = "Stop"
+          New-Item -ItemType Directory -Force -Path work,evidence | Out-Null
+          Expand-Archive -Path "research/wind-tower/archive/local-assets-20261004/openfast-36-r2/part-001.zip" -DestinationPath work/static
+          @'
+          from pathlib import Path
+          import hashlib, json, re
+          root=Path('work/static/CASES/U09p343881_ETM_S01')
+          evidence=Path('evidence')
+          expected={
+              'DTU_10MW_RWT.fst':'5307e04d27721095ce6cbb6c125b8be1b4be71790af6c6258e3187343f5db605',
+              'DTU_10MW_RWT_ElastoDyn.dat':'6d2d871374e25edcfaeb50627831052e8df57bd27cccc5089cae256800492d65',
+              'C02R3R2_158M_Tower.dat':'f738d35fc9c8b8d8745f2ed9490c92578b056cfe37201bbfa0bfdb24906d2983',
+              'C02R3R2_158M_Tower_ZERO_DAMPING_20260831.dat':'6b45e4018657bfd60aa0d0259c5a0a112a2d4c1b404f0085ba2ee21abeccadd6'
+          }
+          digest=lambda p: hashlib.sha256(p.read_bytes()).hexdigest()
+          for rel,h in expected.items():
+              p=root/rel
+              if digest(p)!=h: raise SystemExit('Original archived hash mismatch: '+rel)
+          fst=root/'DTU_10MW_RWT.fst'
+          ed=root/'DTU_10MW_RWT_ElastoDyn.dat'
+          def read(p): return p.read_text(encoding='utf-8-sig',errors='strict')
+          def field(s,key):
+              matches=re.findall(r'^\s*("[^"]*"|[^\s]+)\s+'+re.escape(key)+r'\s*(?:-|$)',s,re.M)
+              if len(matches)!=1: raise ValueError((key,matches))
+              return matches[0]
+          def update(s,key,val):
+              before=field(s,key)
+              pat=r'^(\s*)("[^"]*"|[^\s]+)(\s+'+re.escape(key)+r'\s*(?:-|$))'
+              new,n=re.subn(pat,lambda m:m[1]+str(val)+m[3],s,flags=re.M)
+              if n!=1: raise ValueError((key,n))
+              return new
+          f,e=read(fst),read(ed)
+          if float(field(e,'TowerHt'))!=158 or float(field(e,'TowerBsHt'))!=0:
+              raise ValueError('Not the 158 m archived tower')
+          if field(f,'CompElast')!='1': raise ValueError('Unexpected structural formulation')
+          keys=['TowerHt','TowerBsHt','Twr2Shft','OverHang','ShftTilt','NacCMxn','NacCMyn','NacCMzn','HubMass','NacMass','HubIner','NacYIner','TwrNodes','TwrFile','BldFile(1)','TwFADOF1','TwFADOF2','TwSSDOF1','TwSSDOF2','FlapDOF1','FlapDOF2','EdgeDOF','PtfmSgDOF','PtfmSwDOF','PtfmHvDOF','PtfmRDOF','PtfmPDOF','PtfmYDOF','GenDOF','DrTrDOF','RotSpeed']
+          original={k:field(e,k) for k in keys}
+          for k in ('PtfmSgDOF','PtfmSwDOF','PtfmHvDOF','PtfmRDOF','PtfmPDOF','PtfmYDOF'):
+              if original[k].lower()!='false': raise ValueError('Base not fixed: '+k)
+          tower=root/original['TwrFile'].strip('"').replace('\\','/')
+          if not tower.is_file(): raise ValueError('Missing referenced tower input')
+          for k,v in {'TMax':600,'CompInflow':0,'CompAero':0,'CompServo':0,'TStart':0,'OutFileFmt':3,'Linearize':'False'}.items(): f=update(f,k,v)
+          for k,v in {'RotSpeed':0,'GenDOF':'False','DrTrDOF':'False','TTDspFA':0.2,'TTDspSS':0,'OoPDefl':0,'IPDefl':0}.items(): e=update(e,k,v)
+          # Preserve tower and blade mode basis, masses, offsets, station stiffness and archived damping.
+          lines=e.splitlines()
+          start=next(i for i,l in enumerate(lines) if l.strip().startswith('OutList'))
+          end=next(i for i in range(start+1,len(lines)) if lines[i].strip().upper().startswith('END'))
+          e='\n'.join(lines[:start+1]+['"YawBrTDxt"','"YawBrTDyt"','"RotSpeed"']+lines[end:])+'\n'
+          fst.write_text(f,encoding='utf-8')
+          ed.write_text(e,encoding='utf-8')
+          for p in (fst,ed,tower):
+              (evidence/p.name).write_bytes(p.read_bytes())
+          exe=Path('research/wind-tower/references/baselines-and-site-20261004/runtime-binaries/openfast_x64_v353.exe')
+          meta={'source_commit':'a590611f6991702c0629e6074fb872ce6611fd9e','source_case':'U09p343881_ETM_S01','identity':'Existing 158 m structural deck, free-decay comparison; not exact He model reproduction','he_OpenFAST_Hz':0.1289,'original_hashes':expected,'original_ED_fields':original,'changed_FST':{'CompInflow':0,'CompAero':0,'CompServo':0,'TMax':600},'changed_ED':{'RotSpeed_rpm':0,'GenDOF':False,'DrTrDOF':False,'TTDspFA_m':0.2,'TTDspSS_m':0},'modified_hashes':{p.name:digest(p) for p in (fst,ed,tower)},'solver_sha256':digest(exe),'limitations':['He original FST/ED files unavailable','Tower mass/EI, offsets and blade flexibility retained from archived local baseline; no parameter tuning','He 12 m/s 10% turbulence is a separate test','He 0.13906 digitized blue curve is not the OpenFAST curve']}
+          (evidence/'input_identity.json').write_text(json.dumps(meta,indent=2))
+          print(json.dumps(meta,indent=2))
+          '@ | Set-Content -Encoding utf8 work/prep.py
+          python work/prep.py
+      - name: Run native OpenFAST v3.5.3 once
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = "Stop"
+          $exe=Resolve-Path "research/wind-tower/references/baselines-and-site-20261004/runtime-binaries/openfast_x64_v353.exe"
+          $evidence=Resolve-Path evidence
+          Push-Location work/static/CASES/U09p343881_ETM_S01
+          & $exe DTU_10MW_RWT.fst *>&1 | Tee-Object -FilePath "$evidence/solver.log"
+          $code=$LASTEXITCODE
+          Copy-Item -ErrorAction SilentlyContinue DTU_10MW_RWT.outb,DTU_10MW_RWT.out,DTU_10MW_RWT.ED.sum,DTU_10MW_RWT.sum $evidence
+          Pop-Location
+          if ($code -ne 0) { throw "OpenFAST exit code $code" }
+      - name: Measure direct response frequency and plot actual data
+        shell: pwsh
+        run: |
+          @'
+          import json, numpy as np
+          from pathlib import Path
+          from scipy.signal import find_peaks, butter, sosfiltfilt, detrend
+          import matplotlib
+          matplotlib.use('Agg')
+          import matplotlib.pyplot as plt
+          from openfast_toolbox.io.fast_output_file import FASTOutputFile
+          p=Path('evidence')
+          a=FASTOutputFile(str(p/'DTU_10MW_RWT.outb')).toDataFrame()
+          t=np.asarray(a['Time_[s]'],float)
+          y=np.asarray(a['YawBrTDxt_[m]'],float)
+          if not np.all(np.isfinite(y)) or t[-1]<599: raise ValueError('Missing complete finite 600 s output')
+          dt=float(np.median(np.diff(t)))
+          clean=detrend(y)
+          f=np.fft.rfftfreq(len(t),dt)
+          amp=np.abs(np.fft.rfft(clean*np.hanning(len(t))))
+          band=(f>=.07)&(f<=.25)
+          peak=float(f[np.where(band)[0][np.argmax(amp[band])]])
+          filt=sosfiltfilt(butter(3,[.07,.25],btype='bandpass',fs=1/dt,output='sos'),clean)
+          ii,_=find_peaks(filt,distance=int(3/dt),prominence=np.max(np.abs(filt))*.01)
+          ii=ii[(t[ii]>10)&(t[ii]<t[-1]-10)]
+          if len(ii)<8: raise ValueError('Insufficient resolved decay peaks')
+          intervals=np.diff(t[ii])
+          valid=(intervals>4)&(intervals<14)
+          if np.mean(valid)<.9: raise ValueError('Irregular peak intervals')
+          pf=float(1/np.median(intervals[valid]))
+          if abs(pf-peak)>0.005: raise ValueError('FFT/peak disagreement')
+          report={'status':'native output verified; frequency comparison, not exact He-model validation','samples':len(t),'last_time_s':float(t[-1]),'dt_s':dt,'fft_Hz':peak,'fft_bin_Hz':float(f[1]),'peak_period_frequency_Hz':pf,'valid_peak_intervals':int(sum(valid)),'He_OpenFAST_Hz':.1289,'difference_pct':100*(pf/.1289-1),'initial_response_m':float(y[0]),'response_range_m':[float(y.min()),float(y.max())]}
+          (p/'frequency_report.json').write_text(json.dumps(report,indent=2))
+          np.savetxt(p/'peak_times.csv',np.c_[t[ii],filt[ii]],delimiter=',',header='time_s,filtered_displacement_m',comments='')
+          fig,ax=plt.subplots(2,1,figsize=(9,6),layout='constrained')
+          ax[0].plot(t,y,color='#285273',lw=.8);ax[0].set(xlabel='Time (s)',ylabel='Tower-top FA displacement (m)',title='Native OpenFAST: archived 158 m tower, free decay')
+          ax[1].plot(f[band],amp[band]/max(amp[band]),color='#285273');ax[1].axvline(.1289,color='#d67a25',ls='--',label='He OpenFAST: 0.1289 Hz');ax[1].axvline(peak,color='#285273',ls=':',label=f'Native FFT: {peak:.3f} Hz');ax[1].set(xlabel='Frequency (Hz)',ylabel='Normalized amplitude');ax[1].legend()
+          fig.savefig(p/'native_free_decay.png',dpi=180)
+          print(json.dumps(report,indent=2))
+          '@ | Set-Content -Encoding utf8 work/analyze.py
+          python work/analyze.py
+      - name: Preserve actual inputs, solver logs and results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: he-158m-openfast-native-decay-evidence
+          path: evidence/
+          if-no-files-found: warn
