@@ -16,8 +16,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Download only published strong-motion flatfiles
-        run: |      - name: Install numerical tools
+      - name: Install numerical tools
         run: pip install numpy pandas scipy openpyxl
       - name: Screen new records and optimize seven-record mean separately
         run: |
