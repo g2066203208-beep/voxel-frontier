@@ -1,0 +1,89 @@
+{
+  "credit": "GeoNet / Earth Sciences New Zealand; Van Houtte et al. (2017), The New Zealand Strong Motion Database; Kaiser et al. (2017), Site characterisation of GeoNet stations for the New Zealand strong motion database. CC BY 3.0 NZ.",
+  "source": "https://static.geonet.org.nz/info/resources/applications_data/earthquake/strong_motion/ForStructuralAnalyses.zip",
+  "dataset_page": "https://www.geonet.org.nz/data/supplementary/nzsmdb",
+  "archive_sha256": "a0ec9c00a1e649a46c8e8da00cb819d98c13499bd24d63e6d5fff4dfe780627f",
+  "data_format": "Source V2A unmodified; derived CSV converts mm/s\u00b2 to m/s\u00b2 and rotates horizontal sensor axes to global East, South; unscaled.",
+  "records": [
+    {
+      "event": "GeoNet-3366146",
+      "record": "20100903_163541_SOCS",
+      "archive_member": "ForStructuralAnalyses/20100903_163541_SOCS.V2A",
+      "source_sha256": "c57f31e1f0d67a704ca2c7b4d72259c8d91287fd5a45821c30d0994c85789495",
+      "converted_east_south_sha256": "1329f5071abb3a3f2683554f945aa74fdbf76899c5045730f0140c86cf74265d",
+      "npts": 29800,
+      "dt_s": 0.005,
+      "scale_I6F": 3.913884759605003,
+      "sensor_azimuth": [
+        172,
+        82
+      ],
+      "fmin": 0.034,
+      "fmax": 25.0
+    },
+    {
+      "event": "GeoNet-3528839",
+      "record": "20110613_022049_MCNS",
+      "archive_member": "ForStructuralAnalyses/20110613_022049_MCNS.V2A",
+      "source_sha256": "16c4802807b6fd15b2026ce4b41325fd947ed91b704b1d59844a5ded8fd3d88c",
+      "converted_east_south_sha256": "43c8cfd1e4c15f6978a333d63a85877e94154e603447559a45281f5260bbb02d",
+      "npts": 29400,
+      "dt_s": 0.005,
+      "scale_I6F": 0.5,
+      "sensor_azimuth": [
+        56,
+        326
+      ],
+      "fmin": 0.085,
+      "fmax": 25.0
+    },
+    {
+      "event": "GeoNet-3631359",
+      "record": "20111223_005838_CACS",
+      "archive_member": "ForStructuralAnalyses/20111223_005838_CACS.V2A",
+      "source_sha256": "31d87da7f896c6ce315fcc10bff5f63514b08fda9691a35c72904e9df92d49de",
+      "converted_east_south_sha256": "5828655ffa0d76aab8367ff77201ce3aefc4138a228b1c76ee7f1ef3f2f9e0ba",
+      "npts": 16000,
+      "dt_s": 0.005,
+      "scale_I6F": 0.49999999999968714,
+      "sensor_azimuth": [
+        40,
+        310
+      ],
+      "fmin": 0.102,
+      "fmax": 46.0
+    },
+    {
+      "event": "GeoNet-3631380",
+      "record": "20111223_021803_GLWS",
+      "archive_member": "ForStructuralAnalyses/20111223_021803_GLWS.V2A",
+      "source_sha256": "2145af738bc6049d073026f0c7f627e0d3a706744fa9f2a3111063f75a8936ca",
+      "converted_east_south_sha256": "4781c26f413828e783444eaccccc370a18fd4a2d41adbc6b0aa26b62775094ae",
+      "npts": 19400,
+      "dt_s": 0.005,
+      "scale_I6F": 0.5209296887247401,
+      "sensor_azimuth": [
+        101,
+        11
+      ],
+      "fmin": 0.085,
+      "fmax": 25.0
+    },
+    {
+      "event": "GeoNet-3711648",
+      "record": "20120525_024450_AKSS",
+      "archive_member": "ForStructuralAnalyses/20120525_024450_AKSS.V2A",
+      "source_sha256": "5083c3381de7cf1a15f2b72167e76c4b82b763f5c527d50888cbd2f0014f457c",
+      "converted_east_south_sha256": "8fd8120653d8b2f88a8fd58def0ff23b803bdf36e6d093299be04ee9dec002f1",
+      "npts": 26800,
+      "dt_s": 0.005,
+      "scale_I6F": 0.5,
+      "sensor_azimuth": [
+        92,
+        2
+      ],
+      "fmin": 0.102,
+      "fmax": 65.0
+    }
+  ]
+}
