@@ -40,7 +40,7 @@ Ayushi Tiwari (2022). *Processed and Corrected Data.zip*. Figshare. DOI [10.6084
 | 16 | 0.413993 | 11.049313 | 96.928% | 94.147% |
 | 19 | 0.342079 | 9.731595 | 103.072% | 95.367% |
 
-判据：比值80–120%内。此次两组全部十点通过。具体结构计算前，应冻结输入版本、比例、分量及施加方向；既有结构仿真结果不得因选波改变而当作新组合的独立计算结果。
+判据：比值80–120%内。此次两组全部十点通过。原模型正X向东、正Z向南，TCU068 E→X，N取负→Z；旋向反号不影响 RotD50 或本表谱比。具体结构计算前，应冻结输入版本、比例、分量及施加方向；既有结构仿真结果不得因选波改变而当作新组合的独立计算结果。
 
 ## 5. 可复现证据
 [运行 51065110653](https://github.com/g2066203208-beep/voxel-frontier/actions/runs/51065110653)；提交 `5820881e48f0ac958163a1051239a312605fcab0`；[数据/脚本/实际验证结果](https://github.com/g2066203208-beep/voxel-frontier/actions/runs/51065110653/artifacts/17548134464)；artifact SHA256 `eb8f55e9fd565012a756c2dde50be0f09bae3d64810ecc2316a4dd96e27723b5`。仓库脚本 `.github/workflows/open-waveform-spectrum-check-20261222.yml` 包含真实下载、哈希校验、准确周期及参数，不依赖临时产物保存。 [Issue #52 选波复核记录](https://github.com/g2066203208-beep/voxel-frontier/issues/52#issuecomment-7952161166)。
