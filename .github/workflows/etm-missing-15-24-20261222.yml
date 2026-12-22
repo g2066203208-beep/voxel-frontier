@@ -1,0 +1,110 @@
+name: Missing 15 and 24 m/s ETM representative loads
+on:
+  push:
+    branches: [research/advisor-highwind-prep-20261215]
+    paths: ['.github/workflows/etm-missing-15-24-20261222.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  run_etm:
+    runs-on: windows-latest
+    timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      matrix:
+        speed: [15, 24]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 617f15d48c15bbdc6d715b50490b20ae61ecf6b2
+          path: source-repo
+          lfs: true
+          sparse-checkout: |
+            public/thesis-studio/wind-figures/native/native-full-19.20214-1ETM/case.inp
+            public/thesis-studio/wind-figures/blade-aero/original-inputs.zip
+            public/thesis-studio/wind-figures/blade-aero/source_receipt.json
+            public/thesis-studio/wind-figures/tower-drag/calculate_tower_drag.py
+            public/thesis-studio/wind-figures/tower-drag/geometry.csv
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 1ccaaa80941d083cb1488e4949b4c184c413a598
+          path: method-repo
+          lfs: true
+          sparse-checkout: |
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/native.py
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/restore.py
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/bts.py
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/bf8_pair.py
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/transfer.py
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/tower/tower.py
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/new21/wind/run_new_wind.py
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/new21/wind/transfer_new_wind.py
+            research/wind-tower/simplified-study/2026-12-03/inputs/simple_modes.npz
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy scipy requests
+      - name: Stage exact archived input and binaries
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          @'
+          from pathlib import Path as P
+          import requests,os,hashlib,shutil,time,json
+          source=P('source-repo/public/thesis-studio/wind-figures');dst=P('DATA')
+          for a,b in [('native/native-full-19.20214-1ETM/case.inp','sources/native/native-full-19.20214-1ETM/case.inp'),('blade-aero/original-inputs.zip','sources/blade-aero/original-inputs.zip'),('blade-aero/source_receipt.json','sources/blade-aero/source_receipt.json'),('tower-drag/calculate_tower_drag.py','analysis/tower/source/tower-drag/calculate_tower_drag.py'),('tower-drag/geometry.csv','analysis/tower/source/tower-drag/geometry.csv')]:
+              p=dst/b;p.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(source/a,p)
+          bins={'alt_TurbSim_x64.exe':('OpenFAST/openfast',174516625,'4dc06dd324d45663eef87ee445bc048d09df8e24641ea2624bd8d30e3559648b'),'alt_openfast_x64.exe':('OpenFAST/openfast',161786442,'0cc8147fdda188365b8eacda8a831e74fafef59440d71185d66c3272af9e176a'),'alt_libdiscon.dll':('NatLabRockies/ROSCO',75611214,'7aebb0d2166c0cc095d11c2b7bc13da136547c557b0f331dcdce84fe181802aa')}
+          (dst/'bin').mkdir()
+          for n,(slug,asset,h) in bins.items():
+              for i in range(3):
+                  r=requests.get('https://api.github.com/repos/'+slug+'/releases/assets/'+str(asset),params={'ts':int(time.time())},headers={'Accept':'application/octet-stream','Authorization':'Bearer '+os.environ['GH_TOKEN']},timeout=(20,180))
+                  if r.ok and hashlib.sha256(r.content).hexdigest()==h:
+                      (dst/'bin'/n).write_bytes(r.content);break
+                  if i==2:raise RuntimeError((n,r.status_code,len(r.content),'binary identity mismatch'))
+          print('Pinned source: 19.20214 1ETM; only URef changes; seed preserved 20261124.')
+          '@ | Set-Content -Encoding utf8 stage.py
+          python stage.py
+      - name: Run archived pipeline, only new 15 or 24 m/s ETM
+        shell: pwsh
+        run: |
+          $ErrorActionPreference="Stop"
+          $script="method-repo/research/wind-tower/manuscript-history/2026-12-20-multispeed/new21/wind/run_new_wind.py"
+          python -B $script DATA WORK ${{ matrix.speed }} 1ETM
+          if($LASTEXITCODE -ne 0){throw "Native run failed: $LASTEXITCODE"}
+      - name: Map synchronized wind loads to existing 36-segment 150-channel basis
+        shell: pwsh
+        run: |
+          $ErrorActionPreference="Stop"
+          $script="method-repo/research/wind-tower/manuscript-history/2026-12-20-multispeed/new21/wind/transfer_new_wind.py"
+          python -B $script DATA WORK native-full-${{ matrix.speed }}-1ETM
+          if($LASTEXITCODE -ne 0){throw "Transfer failed: $LASTEXITCODE"}
+      - name: Collect input, actual output and load transfer evidence
+        if: always()
+        shell: pwsh
+        run: |
+          $key="native-full-${{ matrix.speed }}-1ETM"
+          New-Item -Path evidence -ItemType Directory -Force | Out-Null
+          $w="WORK/$key"
+          if (Test-Path $w) {
+            foreach($fn in @("case.inp","wind.json","fast.json","input.json","TurbSim.log","openfast.log","case.sum","rotor.csv","paired_endpoint_loads.npz","tower.json","transfer.json","columns.csv")) {
+              if(Test-Path "$w/$fn"){Copy-Item "$w/$fn" "evidence/$fn"}
+            }
+            foreach($fn in @("DTU_10MW_RWT.fst","DTU_10MW_RWT_ElastoDyn.dat","DTU_10MW_InflowWind.dat","DTU_10MW_RWT.outb","DTU_10MW_RWT.sum")){
+              if(Test-Path "$w/case/$fn"){Copy-Item "$w/case/$fn" "evidence/$fn"}
+            }
+            if(Test-Path "WORK/$key.npz"){Copy-Item "WORK/$key.npz" evidence/}
+            if(Test-Path "$w/case/Rotor/DTU_10MW_RWT_AeroDyn15.dat"){Copy-Item "$w/case/Rotor/DTU_10MW_RWT_AeroDyn15.dat" evidence/}
+            if(Test-Path "$w/case/Control/DTU_10MW_RWT_ServoDyn.dat"){Copy-Item "$w/case/Control/DTU_10MW_RWT_ServoDyn.dat" evidence/}
+            Get-ChildItem evidence -File | Get-FileHash -Algorithm SHA256 | ConvertTo-Json | Set-Content evidence/hashes.json
+          }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: etm-${{ matrix.speed }}-representative-evidence
+          path: evidence/
+          if-no-files-found: warn
