@@ -1,0 +1,84 @@
+name: Nine-intensity level actual-spectrum completion
+on:
+  push:
+    branches: ['research/advisor-highwind-prep-20261215']
+    paths: ['.github/workflows/nine-level-seismic-screen-20261222.yml']
+permissions:
+  actions: read
+  contents: read
+jobs:
+  screen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: real-waveform-check-20261222
+          run-id: 51065110653
+          github-token: ${{ github.token }}
+          path: previous
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Compare all nine scenarios preserving passed ensembles
+        run: |
+          python -m pip install --quiet numpy scipy
+          cat > nine.py <<'PY'
+          import numpy as np,json,pathlib,itertools
+          from scipy.optimize import linprog
+          D={"points":[6.703760809814306,6.680472977486806,1.7405228530650605,1.487696747894909,1.1663303747419493,1.0513588813541501,0.9354536950420954,0.4440103010389841,0.4139929621196439,0.3420791571169569],"old":{"EQ01":[0.05995123743336671,0.06042285723071179,0.2904517168496178,0.3911706890571372,0.5181325580133926,0.5927922283781868,0.697786206880516,0.9060719822365503,0.8245106022359365,0.5832771495800617],"EQ02":[0.00696889739747254,0.0069619602484855036,0.12874115951721424,0.15134704235209678,0.18043227893921343,0.20544039203766581,0.2767412911723904,0.4983351568376133,0.5266398311684233,0.41743778666277914],"EQ03":[0.10009549276247347,0.10092471778882833,0.32928195141475447,0.39398829709656613,0.2877867035513638,0.26497757667673816,0.32967877860992034,0.3000457420289594,0.3277290722827134,0.5134557813368879],"EQ04":[0.029245070199019518,0.029567454403325283,0.14144703325973973,0.1877312246357567,0.31803958626791196,0.38781295970228147,0.446615636805107,1.6007446054198058,1.603748677000986,1.3776732639461646],"EQ05":[0.05230756210587387,0.05288531638004024,0.19763289254726454,0.24173967541810315,0.45392079169357813,0.606081634486092,0.8166965701429556,2.313443351322829,2.2872214550390577,3.453392045041763],"EQ06":[0.017472449086716718,0.017643629154513035,0.18104681148938886,0.14812330528546513,0.1752471173277932,0.18397466766928397,0.2139573395174644,0.22640204181361825,0.24387788685339,0.26754476884976575],"EQ07":[0.15900300534175327,0.15916142544011425,0.3533254023570141,0.3347498932781333,0.4324604419430364,0.39536614245561946,0.5305483634074255,0.43578434338512156,0.40954345906054884,0.42218851718303796]},"origins":{"EQ01":"exact R4 modal spectral values from existing independently recomputed spectrum.csv, reversed I7F factor","EQ02":"existing 83-point raw spectra interpolation; exact time histories needed for final independent validation","EQ03":"exact R4 modal spectral values from existing independently recomputed spectrum.csv, reversed I7F factor","EQ04":"exact R4 modal spectral values from existing independently recomputed spectrum.csv, reversed I7F factor","EQ05":"exact R4 modal spectral values from existing independently recomputed spectrum.csv, reversed I7F factor","EQ06":"existing 83-point raw spectra interpolation; exact time histories needed for final independent validation","EQ07":"exact R4 modal spectral values from existing independently recomputed spectrum.csv, reversed I7F factor"},"prior":{"I6F":[0.5,0.5,0.5,0.5,0.5,0.5,0.5],"I6D":[0.5,0.5,0.6380745114651154,0.555215508808973,0.9960389149870554,0.5,4.158009461926477],"I6R":[5,0.5,5,1.485040218510207,1.5709827177053501,5,5],"I7F":[0.5,0.5,0.5224782841819687,0.5,0.5205775456722075,0.5,2.528509342550457],"I7D":[0.5,0.5,5,0.5,3.3981918110974583,0.5,5],"I7R":[5,5,5,5,5,5,5],"I8F":[0.5,0.5,1.7375276057950866,0.5,1.561630195751976,0.5,5],"I8D":[5,5,5,5,5,5,5],"I8R":[5,5,5,5,5,5,5]},"previous":{"station":"TCU068","source":"https://figshare.com/ndownloader/files/35391776","npts":19000,"dt":0.004999999999999005,"duration":94.995,"pga_E_mps2":5.09155,"pga_N_mps2":3.61165,"rotd50_mps2":[3.2295360767996906,3.230883993233375,6.088586922785337,7.290146997575875,7.201073627564882,7.178147561619851,6.756221776224272,10.251294706840435,11.04931255478617,9.73159535823104],"I7R":{"omitted":"EQ03","max_abs_pct":3.071547241263581,"scales":{"EQ01":0.5,"EQ02":1.2654826037846012,"EQ04":5,"EQ05":4.763135524402753,"EQ06":0.5,"EQ07":4.697793896368518,"new":0.9228498855303817},"modal_ratio_pct":[97.49329434726471,96.9284527587364,102.07966534563344,103.07154724126353,99.56836957806931,97.0582562206852,96.92845275873643,100.9821933944408,96.92845275873638,103.07154724126357]},"I8D":{"omitted":"EQ01","max_abs_pct":5.852592907094907,"scales":{"EQ02":0.5,"EQ03":0.5,"EQ04":1.6677806021895705,"EQ05":5,"EQ06":0.5,"EQ07":4.12371683056242,"new":0.7743658394368469},"modal_ratio_pct":[94.70207817204938,94.14740709290508,105.8525929070949,105.85259290709492,100.34669240269653,97.55901591656902,97.9243872578082,97.47565169782322,94.14740709290507,95.36676586870749]}}}
+          P=np.array(D['points']);old=D['old'];records=json.loads(pathlib.Path('previous/evidence/screen.json').read_text())
+          # Previously computed direct records from a legitimately open, exact archive hashed in prior run.
+          cands={x['station']:x['rotd50_mps2'] for x in records}
+          assert 'TCU068' in cands
+          scenarios={f'I{i}{q}': (v,[.35,.35,.4][j]) for i,vals in [(6,[.04,.12,.28]),(7,[.08,.23,.50]),(8,[.16,.45,.90])] for j,(q,v) in enumerate(zip('FDR',vals))}
+          def target(v,tg):
+              t=np.minimum(P,6)
+              b=np.select([t<.1,t<=tg,t<=5*tg],[.45+5.5*t,1,(tg/np.maximum(t,.1))**.9],5**(-.9)-.02*(t-5*tg))
+              return b*v*9.81*(6/np.maximum(P,6))**2
+          def run(names,values,tgt):
+              A=np.array(values).T/tgt[:,None]/7
+              ans=linprog([0]*7+[1],A_ub=np.vstack([np.c_[A,-np.ones(len(P))],np.c_[-A,-np.ones(len(P))]]),b_ub=np.r_[np.ones(len(P)),-np.ones(len(P))],bounds=[(.5,5)]*7+[(0,None)],method='highs')
+              assert ans.success
+              return {'max_abs_pct':100*float(ans.x[-1]),'scales':dict(zip(names,ans.x[:7].tolist())),'ratio_pct':(100*A@ans.x[:7]).tolist()}
+          def evaluate(names,values,factors,tgt):
+              A=np.array(values).T/tgt[:,None]/7;r=100*A@np.array(factors)
+              return {'max_abs_pct':float(np.max(abs(r-100))),'scales':dict(zip(names,factors)),'ratio_pct':r.tolist()}
+          report={}
+          for sc,(v,tg) in scenarios.items():
+              tgt=target(v,tg); names=list(old); vals=list(old.values())
+              baseline=run(names,vals,tgt)
+              if sc in ('I7R','I8D'):
+                  # Preserve the already-frozen candidate and factors if corrected exact-source check still passes.
+                  prior=D['previous'][sc];names=[n for n in prior['scales'] if n!='new']+['TCU068'];vals=[old[n] for n in names[:-1]]+[cands['TCU068']]
+                  factors=[prior['scales'].get(n,prior['scales'].get('new')) for n in names]
+                  frozen=evaluate(names,vals,factors,tgt); best=frozen if frozen['max_abs_pct']<=20+1e-6 else run(names,vals,tgt)
+              else:
+                  frozen=evaluate(list(old),list(old.values()),D['prior'][sc],tgt)
+                  best=frozen if frozen['max_abs_pct']<=20+1e-6 else baseline
+              if best['max_abs_pct']>20+1e-6:
+                  options=[]
+                  # Only one Chi-Chi station in the seven-event ensemble (no multi-station fake independence).
+                  for drop in old:
+                      keep=[n for n in old if n!=drop]
+                      for station,spec in cands.items():
+                          trial=run(keep+[station],[old[n] for n in keep]+[spec],tgt)
+                          trial['replaced']=drop
+                          options.append(trial)
+                  best=min(options+[best],key=lambda a:a['max_abs_pct'])
+              best['pass_20pct']=best['max_abs_pct']<=20+1e-7;best['target_mps2']=tgt.tolist()
+              report[sc]=best
+              print(sc,json.dumps(best),flush=True)
+          print('PASS_COUNT',sum(v['pass_20pct'] for v in report.values()),flush=True)
+          R=pathlib.Path('nine');R.mkdir()
+          (R/'nine.json').write_text(json.dumps({'points':D['points'],'old_spectrum_origin':D['origins'],'scenarios':report,'source_notice':'Fresh target function, five old exact R4 spectra plus two old 83-point interpolated, new published open records calculated directly in previous native Python run; no new structure solver.'},indent=2))
+          
+          PY
+          python nine.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: nine-level-seismic-screen
+          path: |
+            nine/
+            nine.py
