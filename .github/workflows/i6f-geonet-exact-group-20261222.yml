@@ -1,0 +1,154 @@
+name: Six-degree frequent exact open-waveform group
+on:
+  push:
+    branches: ['research/advisor-highwind-prep-20261215']
+    paths: ['.github/workflows/i6f-geonet-exact-group-20261222.yml']
+permissions:
+  actions: read
+  contents: read
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: real-waveform-check-20261222
+          run-id: 51065110653
+          github-token: ${{ github.token }}
+          path: chi
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Retrieve and verify official data archives
+        run: |
+          set -e
+          base=https://static.geonet.org.nz/info/resources/applications_data/earthquake/strong_motion
+          curl -fsSL --connect-timeout 20 --max-time 400 "$base/ForStructuralAnalyses.zip" -o structural.zip &
+          a=$!
+          curl -fsSL --connect-timeout 20 --max-time 100 "$base/Flatfiles.zip" -o flat.zip &
+          b=$!
+          wait "$a"
+          wait "$b"
+          echo 'a0ec9c00a1e649a46c8e8da00cb819d98c13499bd24d63e6d5fff4dfe780627f  structural.zip' | sha256sum -c -
+          echo '121f2965b60eb4504a223522e97bb22a654bed1f7372dcdc02a599eb6eeae589  flat.zip' | sha256sum -c -
+      - name: Parse actual dual-horizontal histories, compute 5 percent RotD50, fit 7 distinct events
+        run: |
+          python -m pip install --quiet numpy scipy pandas
+          cat > exact.py <<'PY'
+          import re, csv, json, pathlib, hashlib, zipfile, io, numpy as np, pandas as pd, math
+          from scipy.linalg import expm
+          from scipy.signal import lfilter
+          from scipy.spatial import ConvexHull
+          from scipy.optimize import milp, linprog, Bounds, LinearConstraint
+          D={"points":[6.703760809814306,6.680472977486806,1.7405228530650605,1.487696747894909,1.1663303747419493,1.0513588813541501,0.9354536950420954,0.4440103010389841,0.4139929621196439,0.3420791571169569],"old":{"EQ01":[0.05995123743336671,0.06042285723071179,0.2904517168496178,0.3911706890571372,0.5181325580133926,0.5927922283781868,0.697786206880516,0.9060719822365503,0.8245106022359365,0.5832771495800617],"EQ02":[0.00696889739747254,0.0069619602484855036,0.12874115951721424,0.15134704235209678,0.18043227893921343,0.20544039203766581,0.2767412911723904,0.4983351568376133,0.5266398311684233,0.41743778666277914],"EQ03":[0.10009549276247347,0.10092471778882833,0.32928195141475447,0.39398829709656613,0.2877867035513638,0.26497757667673816,0.32967877860992034,0.3000457420289594,0.3277290722827134,0.5134557813368879],"EQ04":[0.029245070199019518,0.029567454403325283,0.14144703325973973,0.1877312246357567,0.31803958626791196,0.38781295970228147,0.446615636805107,1.6007446054198058,1.603748677000986,1.3776732639461646],"EQ05":[0.05230756210587387,0.05288531638004024,0.19763289254726454,0.24173967541810315,0.45392079169357813,0.606081634486092,0.8166965701429556,2.313443351322829,2.2872214550390577,3.453392045041763],"EQ06":[0.017472449086716718,0.017643629154513035,0.18104681148938886,0.14812330528546513,0.1752471173277932,0.18397466766928397,0.2139573395174644,0.22640204181361825,0.24387788685339,0.26754476884976575],"EQ07":[0.15900300534175327,0.15916142544011425,0.3533254023570141,0.3347498932781333,0.4324604419430364,0.39536614245561946,0.5305483634074255,0.43578434338512156,0.40954345906054884,0.42218851718303796]},"origins":{"EQ01":"exact R4 modal spectral values from existing independently recomputed spectrum.csv, reversed I7F factor","EQ02":"existing 83-point raw spectra interpolation; exact time histories needed for final independent validation","EQ03":"exact R4 modal spectral values from existing independently recomputed spectrum.csv, reversed I7F factor","EQ04":"exact R4 modal spectral values from existing independently recomputed spectrum.csv, reversed I7F factor","EQ05":"exact R4 modal spectral values from existing independently recomputed spectrum.csv, reversed I7F factor","EQ06":"existing 83-point raw spectra interpolation; exact time histories needed for final independent validation","EQ07":"exact R4 modal spectral values from existing independently recomputed spectrum.csv, reversed I7F factor"},"prior":{"I6F":[0.5,0.5,0.5,0.5,0.5,0.5,0.5],"I6D":[0.5,0.5,0.6380745114651154,0.555215508808973,0.9960389149870554,0.5,4.158009461926477],"I6R":[5,0.5,5,1.485040218510207,1.5709827177053501,5,5],"I7F":[0.5,0.5,0.5224782841819687,0.5,0.5205775456722075,0.5,2.528509342550457],"I7D":[0.5,0.5,5,0.5,3.3981918110974583,0.5,5],"I7R":[5,5,5,5,5,5,5],"I8F":[0.5,0.5,1.7375276057950866,0.5,1.561630195751976,0.5,5],"I8D":[5,5,5,5,5,5,5],"I8R":[5,5,5,5,5,5,5]},"previous":{"station":"TCU068","source":"https://figshare.com/ndownloader/files/35391776","npts":19000,"dt":0.004999999999999005,"duration":94.995,"pga_E_mps2":5.09155,"pga_N_mps2":3.61165,"rotd50_mps2":[3.2295360767996906,3.230883993233375,6.088586922785337,7.290146997575875,7.201073627564882,7.178147561619851,6.756221776224272,10.251294706840435,11.04931255478617,9.73159535823104],"I7R":{"omitted":"EQ03","max_abs_pct":3.071547241263581,"scales":{"EQ01":0.5,"EQ02":1.2654826037846012,"EQ04":5,"EQ05":4.763135524402753,"EQ06":0.5,"EQ07":4.697793896368518,"new":0.9228498855303817},"modal_ratio_pct":[97.49329434726471,96.9284527587364,102.07966534563344,103.07154724126353,99.56836957806931,97.0582562206852,96.92845275873643,100.9821933944408,96.92845275873638,103.07154724126357]},"I8D":{"omitted":"EQ01","max_abs_pct":5.852592907094907,"scales":{"EQ02":0.5,"EQ03":0.5,"EQ04":1.6677806021895705,"EQ05":5,"EQ06":0.5,"EQ07":4.12371683056242,"new":0.7743658394368469},"modal_ratio_pct":[94.70207817204938,94.14740709290508,105.8525929070949,105.85259290709492,100.34669240269653,97.55901591656902,97.9243872578082,97.47565169782322,94.14740709290507,95.36676586870749]}}}
+          P=np.array(D['points']); goal=.04*9.81*np.select([P<=.35,P<=1.75,P<=6],[1,(.35/P)**.9,5**(-.9)-.02*(P-1.75)],(5**(-.9)-.02*(6-1.75))*(6/P)**2)
+          R=pathlib.Path('verified');R.mkdir()
+          Z=zipfile.ZipFile('structural.zip'); F=zipfile.ZipFile('flat.zip')
+          Dframe=pd.read_csv(io.BytesIO(F.read('NZdatabase_flatfile_PSA_5pc.csv')))
+          Dframe['Record']=Dframe['Record'].astype(str).str.strip()
+          meta={str(r['Record']):r for _,r in Dframe.iterrows()}
+          def state(force,w,dt):
+              G=np.array([[0,1,0,0],[-w*w,-.1*w,1,0],[0,0,0,1],[0,0,0,0]])
+              E=expm(dt*G);T=E[:2,:2];b1=E[:2,3]/dt;b0=E[:2,2]-b1
+              d=force[1:,None]*b1+force[:-1,None]*b0
+              y=d[:,0].copy();y[1:]+=T[0,1]*d[:-1,1]-T[1,1]*d[:-1,0]
+              return np.r_[0,lfilter([1],[1,-np.trace(T),np.linalg.det(T)],y)]
+          angles=np.radians(np.arange(180));directions=np.vstack([np.cos(angles),np.sin(angles)])
+          def rotd(a,dt):
+              ans=[]
+              for t in P:
+                  w=2*np.pi/t;y=np.column_stack([state(-v,w,dt)*w*w for v in np.pad(a,((0,int(round(2*t/dt))),(0,0))).T])
+                  hull=y[ConvexHull(y).vertices]
+                  ans.append(float(np.median(np.max(abs(hull@directions),axis=0))))
+              return ans
+          def chunks(lines,width=8):
+              return [v for line in lines for i in range(0,len(line),width) if (v:=line[i:i+width].strip())]
+          def read_v2a(name):
+              b=Z.read(name);ls=b.decode('ascii','replace').splitlines()
+              offs=[i for i,s in enumerate(ls) if s.lower().startswith('corrected accelerogram')]
+              assert len(offs)==3,(name,len(offs))
+              h=[]
+              for i in offs:
+                  ints=list(map(int,chunks(ls[i+16:i+20])))
+                  real=list(map(float,chunks(ls[i+20:i+26])))
+                  assert len(ints)==40 and len(real)==60
+                  n=ints[33];dt=real[25];az=ints[27]
+                  if re.search(r'vertical|\bup\b|\bdown\b',ls[i+12],re.I):continue
+                  assert 0<=az<=360 and n>0 and dt>0
+                  a=np.array(list(map(float,chunks(ls[i+26:i+26+math.ceil(n/10)]))))[:n]/1000
+                  assert len(a)==n and np.isfinite(a).all()
+                  pga=abs(real[35])/1000
+                  assert abs(np.max(abs(a))-pga)<=max(.001,.02*pga),(name,np.max(abs(a)),pga)
+                  h.append((az,dt,a,real[50]))
+              assert len(h)==2 and abs(h[0][1]-h[1][1])<1e-9 and len(h[0][2])==len(h[1][2])
+              az=np.radians([h[0][0],h[1][0]])
+              # Component azimuths clockwise from North, E positive, model Z south.
+              M=np.c_[np.sin(az),-np.cos(az)]
+              assert abs(abs(np.linalg.det(M))-1)<.02
+              a=np.column_stack([h[0][2],h[1][2]])@np.linalg.inv(M).T
+              return a,h[0][1],[h[0][0],h[1][0]],[h[0][3],h[1][3]]
+          old_event={'IT-2012-0008','3468575','EMSC-20160824_0000006','2013p543824','3468635','EMSC-20161026_0000095','2016p858000'}
+          C=[dict(name=k,event='old-'+k,kind='old',spec=v) for k,v in D['old'].items()]
+          for x in json.loads(pathlib.Path('chi/evidence/screen.json').read_text()):
+              C.append(dict(name=x['station'],event='ChiChi-1999',kind='Figshare',spec=x['rotd50_mps2']))
+          counts={};geo=[]
+          def skip(k):counts[k]=counts.get(k,0)+1
+          for name in Z.namelist():
+              if not name.lower().endswith('.v2a'):continue
+              station=pathlib.PurePosixPath(name).stem
+              r=meta.get(station)
+              if r is None:skip('no_metadata');continue
+              try:
+                  event=str(r.CuspID).strip().removesuffix('.0');mw=float(r.Mw);vs=float(r.Vs30);fmin=float(r.fmin);fmax=float(r.fmax)
+                  if event in old_event or not event or event=='nan':skip('old_event');continue
+                  if not (mw>=5 and 250<=vs<=600 and fmin<=1/max(P) and fmax>=1/min(P) and str(r.TectClass).lower().strip()=='crustal'):skip('metadata');continue
+                  a,dt,az,hp=read_v2a(name);spec=rotd(a,dt)
+                  if np.any(.5*np.asarray(spec)>7*1.2*goal):skip('too_large_at_min_scale');continue
+                  c=dict(name=station,event='GeoNet-'+event,kind='GeoNet',member=name,spec=spec,mw=mw,vs30=vs,fmin=fmin,fmax=fmax,azimuth=az,highpass=hp,dt_s=dt,npts=len(a),pga_mps2=np.max(abs(a),axis=0).tolist(),origin=str(r.Origin_time))
+                  geo.append(c)
+              except Exception as e:
+                  skip('parse_or_metadata_error')
+                  if counts['parse_or_metadata_error']<=4:print('SKIP',name,repr(e),flush=True)
+          print('actual eligible',len(geo),'events',len(set(x['event'] for x in geo)),'skips',counts,flush=True)
+          C+=geo
+          # Exclude candidates too strong even at 0.5 for this target, and preserve event uniqueness.
+          C=[c for c in C if np.all(.5*np.asarray(c['spec'])<=7*1.2*goal)]
+          n=len(C);S=np.array([v['spec'] for v in C]).T/goal[:,None]/7
+          A=[];lo=[];hi=[]
+          def row(x,l,h):A.append(x);lo.append(l);hi.append(h)
+          for i in range(n):
+              z=np.zeros(2*n+1);z[i]=1;z[n+i]=-5;row(z,-np.inf,0)
+              z=np.zeros(2*n+1);z[i]=-1;z[n+i]=.5;row(z,-np.inf,0)
+          z=np.zeros(2*n+1);z[n:2*n]=1;row(z,7,7)
+          for e in set(c['event'] for c in C):
+              z=np.zeros(2*n+1);z[n:2*n]=[c['event']==e for c in C];row(z,-np.inf,1)
+          for s in S:
+              row(np.r_[s,np.zeros(n),-1],-np.inf,1)
+              row(np.r_[-s,np.zeros(n),-1],-np.inf,-1)
+          obj=np.r_[np.zeros(2*n),1.]
+          res=milp(obj,integrality=np.r_[np.zeros(n),np.ones(n),0],bounds=Bounds(np.zeros(2*n+1),np.r_[np.full(n,5),np.ones(n),1.]),constraints=LinearConstraint(A,lo,hi),options={'time_limit':45,'mip_rel_gap':.02})
+          print('SOLVER',res.message,flush=True)
+          assert res.x is not None
+          sel=[dict(**C[i],scale=float(res.x[i])) for i in range(n) if res.x[n+i]>.5]
+          rat=(100*S@res.x[:n]);report={'scenario':'I6F','target':goal.tolist(),'points':P.tolist(),'max_abs_pct':float(np.max(abs(rat-100))),'ratio_pct':rat.tolist(),'selected':sel,'counts':counts,'actual_geonet_records':len(geo),'basis':'direct 5% RotD50 from official processed V2A structural archive; source metadata matched and long-period fmin applied; old EQ02/EQ06 interpolation if retained','solver':res.message}
+          print('I6F_ACTUAL',json.dumps(report),flush=True)
+          for s in sel:
+              if s['kind']=='GeoNet':
+                  raw=Z.read(s['member']);(R/pathlib.PurePosixPath(s['member']).name).write_bytes(raw)
+                  a,dt,az,hp=read_v2a(s['member'])
+                  with (R/(s['name']+'_east_south.csv')).open('w',newline='') as f:
+                      w=csv.writer(f);w.writerow(['t_s','x_east_mps2','z_south_mps2']);w.writerows((i*dt,x,y) for i,(x,y) in enumerate(a))
+                  s['original_sha256']=hashlib.sha256(raw).hexdigest()
+          (R/'result.json').write_text(json.dumps(report,indent=2))
+          (R/'candidates.json').write_text(json.dumps(geo,indent=2))
+          
+          PY
+          OPENBLAS_NUM_THREADS=1 python exact.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: i6f-exact-waveforms
+          path: |
+            verified/
+            exact.py
