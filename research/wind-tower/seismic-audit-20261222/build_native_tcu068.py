@@ -42,7 +42,7 @@ for name in ['TCU068_E.txt','TCU068_N.txt']:
     a=[float(row[1])/100 for row in rows[1:]]
     assert all(abs(v-i*.005)<1e-8 for i,v in enumerate(t))
     assert all(math.isfinite(v) for v in a)
-    vals.append(a)
+    vals.append(a if name.endswith('_E.txt') else [-v for v in a])
 scale=.9228498855303817
 scaled=[[x*scale for x in a] for a in vals]
 amps=''
@@ -61,6 +61,6 @@ with (out/'input.inp').open('wb') as f:f.write(deck)
 with (out/'base_motion_mps2.csv').open('w',newline='') as f:
     w=csv.writer(f);w.writerow(['t_s','A_X_mps2','A_Z_mps2'])
     w.writerows((i*.005,x,y) for i,(x,y) in enumerate(zip(*scaled)))
-meta={'status':'PREPARED only; no Abaqus solve in this workflow','parent_asset_id':913205841,'parent_zip_sha256':'4cfbd61e7c029df2d85efc1f0b421cb73fca0f76e3b755fdb075da28530bfa62','parent_deck_sha256':sha(data),'deck_sha256':sha(deck),'unchanged_structure_and_initial_state_sha256':sha(clean.encode()),'new_step':'E_TCU068_I7R','old_external_amplitudes_removed':count,'modal_dynamic_steps':1,'base_motions':2,'scale':scale,'orientation':'E -> global X; N -> global Z (pilot declared, not a hazard direction optimization)','duration_s':94.995,'dt_s':.005,'sample_count':19000,'PGA_mps2':[max(map(abs,a)) for a in scaled],'source_sha256':source_meta['files'],'note':'Retain original A100 30-mode model, PT_BALANCE and gravity, damping and history output. Do not alter stiffness or use new OpenFAST candidate in Abaqus. Native local solver required; data check then run this one job only, report ODB/STA/MSG and relative/absolute response.'}
+meta={'status':'PREPARED only; no Abaqus solve in this workflow','parent_asset_id':913205841,'parent_zip_sha256':'4cfbd61e7c029df2d85efc1f0b421cb73fca0f76e3b755fdb075da28530bfa62','parent_deck_sha256':sha(data),'deck_sha256':sha(deck),'unchanged_structure_and_initial_state_sha256':sha(clean.encode()),'new_step':'E_TCU068_I7R','old_external_amplitudes_removed':count,'modal_dynamic_steps':1,'base_motions':2,'scale':scale,'orientation':'E -> global X; -N -> global Z (original model Z points south)','duration_s':94.995,'dt_s':.005,'sample_count':19000,'PGA_mps2':[max(map(abs,a)) for a in scaled],'source_sha256':source_meta['files'],'note':'Retain original A100 30-mode model, PT_BALANCE and gravity, damping and history output. Do not alter stiffness or use new OpenFAST candidate in Abaqus. Native local solver required; data check then run this one job only, report ODB/STA/MSG and relative/absolute response.'}
 (out/'preflight.json').write_text(json.dumps(meta,indent=2)+'\n')
 print(json.dumps(meta,indent=2))
