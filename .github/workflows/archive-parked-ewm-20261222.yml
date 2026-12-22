@@ -1,0 +1,77 @@
+name: Archive completed parked EWM outputs without solver
+on:
+  push:
+    branches: [research/advisor-highwind-prep-20261215]
+    paths: ['.github/workflows/archive-parked-ewm-20261222.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/advisor-highwind-prep-20261215
+          sparse-checkout: research/wind-tower/parked-ewm-20261222
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 51077044200
+          github-token: ${{ github.token }}
+          pattern: parked-ewm-*-evidence
+          path: /tmp/parked-output
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy matplotlib
+      - name: Verify actual raw histories, plot and preserve evidence
+        run: |
+          python - <<'PY'
+          import numpy as np, matplotlib
+          matplotlib.use('Agg')
+          import matplotlib.pyplot as plt
+          import json,hashlib,zipfile
+          from pathlib import Path
+          root=Path('research/wind-tower/parked-ewm-20261222')
+          ref=json.loads((root/'native_reports.json').read_text())
+          fig,axes=plt.subplots(3,1,figsize=(10,8),sharex=True,layout='constrained')
+          summary=[]
+          for r,color in zip(ref,['#315d7c','#c06e31']):
+              v=r['speed_mps'];p=Path(f'/tmp/parked-output/parked-ewm-{v}-evidence')
+              raw=p/'DTU_10MW_RWT.out'
+              assert hashlib.sha256(raw.read_bytes()).hexdigest()==r['raw_output_sha256']
+              assert 'OpenFAST terminated normally' in (p/'openfast.log').read_text(errors='replace')
+              assert 'TurbSim terminated normally' in (p/'turbsim.log').read_text(errors='replace')
+              ls=raw.read_text().splitlines(); i=next(i for i,l in enumerate(ls) if l.split()[:1]==['Time']);names=ls[i].split();d=np.loadtxt(ls[i+2:]);t=d[:,0];s=t-t[0]
+              assert len(t)==12001 and abs(t[-1]-700)<.001 and np.all(np.isfinite(d))
+              x=lambda k:d[:,names.index(k)]
+              axes[0].plot(s,x('Wind1VelX'),lw=.55,color=color,label=f'{v} m/s')
+              axes[1].plot(s,x('YawBrTDyt'),lw=.65,color=color)
+              axes[2].plot(s,x('TwrBsMxt')/1000,lw=.65,color=color)
+              # Calculate resultant maxima only from concurrent components, not independent maxima.
+              summary.append({'speed_mps':v,'tower_top_horizontal_peak_m':float(np.hypot(x('YawBrTDxt'),x('YawBrTDyt')).max()),'tower_base_horizontal_bending_peak_MNm':float(np.hypot(x('TwrBsMxt'),x('TwrBsMyt')).max()/1000),'rotor_horizontal_force_peak_MN':float(np.hypot(x('RtAeroFxi'),x('RtAeroFyi')).max()/1e6)})
+              zpath=root/f'raw_{v}_mps.zip'
+              with zipfile.ZipFile(zpath,'w',zipfile.ZIP_DEFLATED,compresslevel=6) as z:
+                  for f in sorted(p.iterdir()):
+                      if f.is_file():z.write(f,f.name)
+              with zipfile.ZipFile(zpath) as z:assert z.testzip() is None and hashlib.sha256(z.read(raw.name)).hexdigest()==r['raw_output_sha256']
+              summary[-1]['archive_sha256']=hashlib.sha256(zpath.read_bytes()).hexdigest()
+          axes[0].set_ylabel('Hub wind (m/s)');axes[0].legend()
+          axes[1].set_ylabel('Tower-top lateral (m)')
+          axes[2].set_ylabel('Base Mx (MN m)');axes[2].set_xlabel('Time after 100 s warm-up (s)')
+          for ax in axes:ax.grid(alpha=.25)
+          fig.suptitle('Native OpenFAST parked EWM, matched pose / single seed (rotor-only aero)')
+          fig.savefig(root/'native_time_histories.png',dpi=180)
+          (root/'concurrent_peaks.json').write_text(json.dumps(summary,indent=2))
+          print(json.dumps(summary,indent=2))
+          PY
+      - name: Save verified outputs on research branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/wind-tower/parked-ewm-20261222/
+          git commit -m "Preserve completed parked EWM raw outputs, actual histories and simultaneous peaks"
+          git pull --rebase origin research/advisor-highwind-prep-20261215
+          git push origin HEAD:research/advisor-highwind-prep-20261215
