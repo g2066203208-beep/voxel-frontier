@@ -1,0 +1,143 @@
+name: ESM new earthquake records - 7R and 8D pre-screen
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - research/advisor-highwind-prep-20261215
+    paths:
+      - '.github/workflows/esm-new-record-screen-20261222.yml'
+permissions:
+  contents: read
+jobs:
+  screen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Download public ESM SA table
+        run: |
+          mkdir -p evidence
+          curl --fail --location --retry 1 --connect-timeout 20 --max-time 180 'https://esm-db.eu/esmws/flatfile/1/query?spectra=SA&min-magnitude=5.5&max-event-depth=40&min-vs30=250&max-vs30=600&quality-class=BEST,GOOD&late-triggered=N&channel=HN,HG,HL&starttime=1980-01-01' -o evidence/ESM_SA.csv
+          sha256sum evidence/ESM_SA.csv | tee evidence/source_sha256.txt
+          head -c 600 evidence/ESM_SA.csv
+      - name: Install numerical tools
+        run: pip install numpy pandas scipy openpyxl
+      - name: Screen new records and optimize seven-record mean separately
+        run: |
+          cat > screen.py <<'PY'
+          import io, re, json, zipfile, itertools
+          from pathlib import Path
+          import numpy as np
+          import pandas as pd
+          from scipy.optimize import milp, Bounds, LinearConstraint
+          out=Path('evidence')
+          points=np.array([6.703760809814306,6.680472977486806,1.7405228530650605,1.487696747894909,1.1663303747419493,1.0513588813541501,0.9354536950420954,0.4440103010389841,0.4139929621196439,0.3420791571169569])
+          modes=[1,2,4,6,7,9,10,14,16,19]
+          old={"I7R":[[0.09848623850695372,0.09857256547567984,0.22242966151600424,0.2600515367789782,0.27818498527174335,0.2877856200793734,0.33783427608142097,0.2037029962590681,0.16916822155507572,0.12248814770359932],[0.011426490935126212,0.011358530348232908,0.09908173201746348,0.10063380798061843,0.09637417160986352,0.0999467600390311,0.12119955472140068,0.11160464348527441,0.11074250965603005,0.08510454366213642],[0.1644341133847789,0.16464644024310063,0.252166087330909,0.2619894446909961,0.1574805046376284,0.12871812711720088,0.1449406773530871,0.06749465370506873,0.07008214752996406,0.10069446387064933],[0.048042994308074176,0.0482357168909178,0.10832098385115226,0.12483509604592377,0.17404162997524034,0.18852063757588872,0.19464340732533442,0.358805236622317,0.3332824826845792,0.28622879525506695],[0.08592941960542763,0.08627598148278016,0.15134845085621235,0.16074428043299163,0.23792350255315978,0.29504811635119815,0.35879113059263107,0.5115991146316125,0.4844527129571222,0.7040764481542068],[0.028619302587209444,0.02868705360743204,0.13906351729837493,0.09849027790628319,0.09360462473110219,0.08950368416076225,0.09370316286751262,0.05070386629210005,0.05128295970290273,0.05454531475020709],[0.26120574950292474,0.25965256774424433,0.27057870583001875,0.22248752966781363,0.23756351377823698,0.19340314720903615,0.21473184632313141,0.09749146334953414,0.09006285677734464,0.08580397427517071]],"I8D":[[0.11307864657905158,0.11317776435362406,0.27870383442036734,0.3258439542335748,0.34856512186810923,0.3605946943429278,0.42330554073044047,0.2552393675977208,0.21196737740879704,0.13609794189288812],[0.013119519535723195,0.01304148943422764,0.12414917347833773,0.12609392095174002,0.1207566067568864,0.1252330515225194,0.15186275247946218,0.1398403516260623,0.13876009999794647,0.09456060406904046],[0.18879781860756376,0.18904160529426625,0.3159635049161319,0.3282721482170202,0.1973226960371177,0.16128350572700453,0.18161032241144753,0.08457063982504877,0.08781276340525063,0.1118827376340548],[0.05516137946093382,0.05538265716595692,0.13572593395027324,0.15641807707256009,0.21807374651505335,0.23621590844345247,0.24388772431015399,0.4495821041815133,0.4176021544799614,0.31803199472785215],[0.09866132180100587,0.09905923270349355,0.1896392473005399,0.201412199310451,0.2981175802199319,0.36969458481898076,0.44956442936002083,0.6410324682512553,0.6070180918149926,0.7823071646157853],[0.03285973808786997,0.03293752757183508,0.174246254905403,0.1234080828902114,0.11728637113517637,0.11214790239906514,0.1174098391846579,0.06353182331543097,0.06425742597551803,0.06060590527800787],[0.29990781534794864,0.29812450334593266,0.33903447190158514,0.2787763430763181,0.29766651514508785,0.24233368134783043,0.2690584903763642,0.12215657063710836,0.11284854435159167,0.09533774919463413]]}
+          scenarios={'I7R':(.5,.4),'I8D':(.45,.35)}
+          old_events=['IT-2012-0008','3468575','EMSC-20160824_0000006','2013p543824','3468635','EMSC-20161026_0000095','2016p858000']
+          exclude={x.lower() for x in old_events}|{'emsc-20161030_0000029','3366146'}
+          def norm(x): return re.sub(r'[^a-z0-9]','',str(x).lower())
+          def target(t,a,tg):
+              if t<=tg: y=1
+              elif t<=5*tg: y=(tg/t)**.9
+              elif t<=6: y=5**(-.9)-.02*(t-5*tg)
+              else: y=(5**(-.9)-.02*(6-5*tg))*(6/t)**2
+              return y*a*9.81
+          path=out/'ESM_SA.csv'
+          d=pd.read_csv(path,sep=None,engine='python')
+          d.columns=[str(c).strip().lower() for c in d.columns]
+          print('ESM columns',list(d.columns),'shape',d.shape)
+          pairs=[]
+          for c in d.columns:
+              m=re.fullmatch(r'rotd50_t(\d+)_(\d+)',c)
+              if m: pairs.append((float(m.group(1)+'.'+m.group(2)),c))
+          pairs=sorted(pairs)
+          if len(pairs)<15: raise RuntimeError('SA response did not provide RotD50 spectra; do not substitute other components')
+          T=np.array([p[0] for p in pairs]);cols=[p[1] for p in pairs]
+          new=[];counts={}
+          def reject(k): counts[k]=counts.get(k,0)+1
+          def num(r,k):
+              try:return float(r[k])
+              except:return np.nan
+          for _,r in d.iterrows():
+              ev=str(r.get('esm_event_id','')).strip()
+              origin=str(r.get('event_time',''))
+              aliases=[ev,str(r.get('emsc_event_id','')),str(r.get('usgs_event_id','')),str(r.get('ingv_event_id',''))]
+              if not ev or ev.lower()=='nan' or any(x.lower() in exclude for x in aliases):reject('prior_or_no_identity');continue
+              if origin.startswith(('2012-05','2016-08','2016-10')):reject('prior_Italy_sequence_date');continue
+              hp=[num(r,'u_hp'),num(r,'v_hp')];lp=[num(r,'u_lp'),num(r,'v_lp')]
+              # Conservative proxy: require both component high-pass frequencies below 2/3 of lowest target frequency.
+              if not all(np.isfinite(hp)) or max(hp) > (2/3)/max(points):reject('high_pass_proxy');continue
+              if not all(np.isfinite(lp)) or min(lp)<1/min(points):reject('low_pass_proxy');continue
+              vs,mw=num(r,'preferred_vs30_m_s'),num(r,'mw')
+              if not np.isfinite(vs) or not 250<=vs<=600 or not np.isfinite(mw) or mw<5.5:reject('metadata');continue
+              vals=pd.to_numeric(r[cols],errors='coerce').to_numpy(float)/100
+              valid=np.isfinite(vals)&(vals>0)
+              if valid.sum()<5 or T[valid].min()>min(points) or T[valid].max()<max(points):reject('missing_spectrum');continue
+              spec=np.exp(np.interp(np.log(points),np.log(T[valid]),np.log(vals[valid])))
+              sta=str(r.get('station_code',''));net=str(r.get('network_code',''));loc=str(r.get('location_code',''));ch=str(r.get('channel_code',''))
+              rec=':'.join([ev,net,sta,loc,ch])
+              new.append(dict(event=ev,station=sta,network=net,record=rec,origin=origin,vs30=vs,mw=mw,rrup=num(r,'rup_dist'),hp_UV=hp,lp_UV=lp,quality=str(r.get('quality_class','')),source='ESM v3.0 SA',kind='ESM-new',spec=spec))
+          new=list({x['record']:x for x in new}.values())
+          print('counts',counts,'new',len(new),'events',len({x['event'] for x in new}))
+          (out/'screen_counts.json').write_text(json.dumps({'eligible_records':len(new),'events':len({x['event'] for x in new}),'rejections':counts,'selected_modes':modes,'periods_s':points.tolist(),'caution':'ESM SA published spectrum values cm/s2; high-pass proxy not actual validated usable bandwidth; Vs30 is provisional filter. Acquire actual dual-component time series and verify before formal use.'},indent=2))
+          pd.DataFrame([{**{k:v for k,v in x.items() if k!='spec'},**{f'Sa_mode_{m}':v for m,v in zip(modes,x['spec'])}} for x in new]).to_csv(out/'new_candidate_spectra.csv',index=False)
+          reports=[]
+          for sc,(aa,tg) in scenarios.items():
+              goal=np.array([target(t,aa,tg) for t in points])
+              candidates=[dict(event=e,record=f'EQ{i+1:02d}',kind='old',ratio=np.array(old[sc][i])) for i,e in enumerate(old_events)]
+              for x in new: candidates.append(dict(**x,ratio=x['spec']/goal))
+              # Keep maximum 12 per event, selecting both individual overlap and long-period strength.
+              keep=candidates[:7]
+              for ev in sorted({x['event'] for x in candidates[7:]}):
+                  group=[x for x in candidates[7:] if x['event']==ev]
+                  def err(x):
+                      r=x['ratio'];k=np.clip(2/(r.min()+r.max()),.5,5)
+                      return np.max(np.abs(r*k-1))
+                  order=sorted(group,key=err)[:6]+sorted(group,key=lambda x:-min(x['ratio'][:2]))[:6]
+                  keep.extend({x['record']:x for x in order}.values())
+              n=len(keep);R=np.stack([x['ratio'] for x in keep],axis=1)/7
+              # Variables x_i (selection), k_i (independent scale linked to x), e (max pct deviation).
+              A=[];lo=[];hi=[]
+              def row(a,l=-np.inf,h=np.inf): A.append(a);lo.append(l);hi.append(h)
+              for i in range(n):
+                  a=np.zeros(2*n+1);a[i]=-.5;a[n+i]=1;row(a,0)
+                  a=np.zeros(2*n+1);a[i]=-5;a[n+i]=1;row(a,h=0)
+              a=np.zeros(2*n+1);a[:n]=1;row(a,7,7)
+              for ev in sorted({x['event'] for x in keep}):
+                  a=np.zeros(2*n+1);a[:n]=[x['event']==ev for x in keep];row(a,h=1)
+              for z in R:
+                  a=np.zeros(2*n+1);a[n:2*n]=z;a[-1]=-1;row(a,h=1)
+                  a=np.zeros(2*n+1);a[n:2*n]=-z;a[-1]=-1;row(a,h=-1)
+              c=np.zeros(2*n+1);c[-1]=1
+              upper=np.r_[np.ones(n),np.full(n,5.),np.inf]
+              result=milp(c,integrality=np.r_[np.ones(n),np.zeros(n+1)],bounds=Bounds(np.zeros(2*n+1),upper),constraints=LinearConstraint(np.array(A),lo,hi),options={'time_limit':55,'mip_rel_gap':.005})
+              if result.x is None:
+                  reports.append(dict(scenario=sc,status=str(result.message),available=n));continue
+              e=float(result.x[-1]);best=result
+              if e<=.2+1e-7:
+                  # Prefer retaining old records only after finding a passing seven-wave set.
+                  upper[-1]=.2;c=np.r_[[x['kind']!='old' for x in keep],np.zeros(n+1)]
+                  kresult=milp(c,integrality=np.r_[np.ones(n),np.zeros(n+1)],bounds=Bounds(np.zeros(2*n+1),upper),constraints=LinearConstraint(np.array(A),lo,hi),options={'time_limit':55,'mip_rel_gap':0.})
+                  if kresult.x is not None: best=kresult
+              idx=np.flatnonzero(best.x[:n]>.5);ratios=R@best.x[n:2*n]
+              rows=[dict(**{k:v for k,v in keep[i].items() if k not in ('ratio','spec')},scale=float(best.x[n+i])) for i in idx]
+              reports.append(dict(scenario=sc,solver_status=str(best.message),selected_count=len(idx),new_count=sum(x['kind']!='old' for x in rows),max_abs_error_pct=float(max(abs(ratios-1))*100),modal_ratio_pct=(ratios*100).tolist(),selection=rows,threshold_met=bool(len(idx)==7 and max(abs(ratios-1))<=.2000001)))
+          (out/'shortlist_report.json').write_text(json.dumps(reports,indent=2,ensure_ascii=False,default=str))
+          print(json.dumps(reports,indent=2,ensure_ascii=False,default=str))
+          PY
+          python screen.py
+      - name: Archive small evidence and logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: esm-new-wave-seismic-screen-20261222
+          path: |
+            evidence/*.json
+            evidence/new_candidate_spectra.csv
+            evidence/*.txt
+            screen.py
+          if-no-files-found: warn
