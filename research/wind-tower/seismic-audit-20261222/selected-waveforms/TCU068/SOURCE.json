@@ -1,0 +1,23 @@
+{
+  "credit": "Ayushi Tiwari (2022), Processed and Corrected Data.zip, Figshare, DOI: 10.6084/m9.figshare.19919375, CC BY 4.0; data originally collected by Taiwan Central Weather Bureau, energy-based corrected by author",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://figshare.com/ndownloader/files/35391776",
+  "archive_sha256": "82c6c4c90ef687d12ecac9faf14acdbd3bed08cdc5a04baff7d002f381ed91df",
+  "files": [
+    {
+      "name": "TCU068_E.txt",
+      "sha256": "d086c13380273d57fc36b2d6681d79a38274b7bdbde94c6218cfb2970f4eca36",
+      "bytes": 874014,
+      "npts": 19000,
+      "dt_s": 0.005
+    },
+    {
+      "name": "TCU068_N.txt",
+      "sha256": "81c2de44c278938cf1365171155b4a1161268024a48cbe762962928f3d4c9f36",
+      "bytes": 855014,
+      "npts": 19000,
+      "dt_s": 0.005
+    }
+  ],
+  "notes": "Original unmodified file bytes. This is not PEER processing. Scale factors and scope in ../../FINAL_WAVEFORM_SELECTION.md."
+}
