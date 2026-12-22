@@ -1,0 +1,65 @@
+name: Preserve final nine-scenario new waveforms
+on:
+  push:
+    branches: ['research/advisor-highwind-prep-20261215']
+    paths: ['.github/workflows/preserve-nine-scenario-records-20261222.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  preserve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/advisor-highwind-prep-20261215
+          sparse-checkout: research/wind-tower/seismic-audit-20261222
+      - uses: actions/download-artifact@v4
+        with:
+          name: i6f-exact-waveforms
+          run-id: 51074104862
+          github-token: ${{ github.token }}
+          path: i6f
+      - name: Verify and save selected GeoNet originals and TCU075
+        run: |
+          python - <<'PY'
+          import pathlib,json,hashlib,urllib.request,zipfile,io,shutil
+          P=pathlib.Path; base=P('research/wind-tower/seismic-audit-20261222/selected-waveforms')
+          root=P('i6f')
+          result=json.loads(next(root.rglob('result.json')).read_text())
+          assert result['max_abs_pct']<20 and len(result['selected'])==7 and len({s['event'] for s in result['selected']})==7
+          sha=lambda b:hashlib.sha256(b).hexdigest()
+          geonet=base/'GeoNet_I6F';geonet.mkdir(exist_ok=True)
+          rows=[]
+          for s in result['selected']:
+              if s['kind']!='GeoNet':continue
+              file=P(s['member']).name
+              source=next(root.rglob(file));b=source.read_bytes()
+              assert sha(b)==s['original_sha256']
+              derived=next(root.rglob(s['name']+'_east_south.csv'))
+              shutil.copyfile(source,geonet/file)
+              shutil.copyfile(derived,geonet/derived.name)
+              rows.append({'event':s['event'],'record':s['name'],'archive_member':s['member'],'source_sha256':sha(b),'converted_east_south_sha256':sha(derived.read_bytes()),'npts':s['npts'],'dt_s':s['dt_s'],'scale_I6F':s['scale'],'sensor_azimuth':s['azimuth'],'fmin':s['fmin'],'fmax':s['fmax']})
+          assert len(rows)==5
+          (geonet/'SOURCE.json').write_text(json.dumps({'credit':'GeoNet / Earth Sciences New Zealand; Van Houtte et al. (2017), The New Zealand Strong Motion Database; Kaiser et al. (2017), Site characterisation of GeoNet stations for the New Zealand strong motion database. CC BY 3.0 NZ.','source':'https://static.geonet.org.nz/info/resources/applications_data/earthquake/strong_motion/ForStructuralAnalyses.zip','dataset_page':'https://www.geonet.org.nz/data/supplementary/nzsmdb','archive_sha256':'a0ec9c00a1e649a46c8e8da00cb819d98c13499bd24d63e6d5fff4dfe780627f','data_format':'Source V2A unmodified; derived CSV converts mm/s² to m/s² and rotates horizontal sensor axes to global East, South; unscaled.','records':rows},indent=2)+'\n')
+          with urllib.request.urlopen('https://figshare.com/ndownloader/files/35391776',timeout=60) as f:b=f.read()
+          assert sha(b)=='82c6c4c90ef687d12ecac9faf14acdbd3bed08cdc5a04baff7d002f381ed91df'
+          Z=zipfile.ZipFile(io.BytesIO(b));new=base/'TCU075';new.mkdir(exist_ok=True)
+          files=[]
+          for name in ('TCU075_E.txt','TCU075_N.txt'):
+              data=Z.read(name)
+              (new/name).write_bytes(data)
+              files.append({'name':name,'sha256':sha(data),'bytes':len(data),'npts':len(data.splitlines())-1})
+          assert files[0]['npts']==files[1]['npts']
+          (new/'SOURCE.json').write_text(json.dumps({'credit':'Ayushi Tiwari (2022), Processed and Corrected Data.zip, Figshare DOI 10.6084/m9.figshare.19919375, CC BY 4.0; original CWB data, author energy-based corrected. E→X, minus N→Z. Unscaled original file bytes.','source':'https://figshare.com/ndownloader/files/35391776','archive_sha256':'82c6c4c90ef687d12ecac9faf14acdbd3bed08cdc5a04baff7d002f381ed91df','files':files},indent=2)+'\n')
+          print('preserved',len(rows),'GeoNet distinct events and TCU075',files)
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add research/wind-tower/seismic-audit-20261222/selected-waveforms/GeoNet_I6F research/wind-tower/seismic-audit-20261222/selected-waveforms/TCU075
+          if ! git diff --cached --quiet; then
+            git commit -m "Preserve five verified GeoNet and TCU075 waveform originals for all nine groups"
+            git push origin HEAD:research/advisor-highwind-prep-20261215
+          fi
+          git rev-parse HEAD
