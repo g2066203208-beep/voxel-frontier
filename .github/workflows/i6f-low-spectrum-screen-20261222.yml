@@ -1,0 +1,76 @@
+name: Complete six-degree frequent spectrum candidate selection
+on:
+  push:
+    branches: ['research/advisor-highwind-prep-20261215']
+    paths: ['.github/workflows/i6f-low-spectrum-screen-20261222.yml']
+permissions:
+  actions: read
+  contents: read
+jobs:
+  screen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: real-waveform-check-20261222
+          run-id: 51065110653
+          github-token: ${{ github.token }}
+          path: chi
+      - uses: actions/download-artifact@v4
+        with:
+          name: geonet-new-wave-seismic-screen-20261222
+          run-id: 51059712594
+          github-token: ${{ github.token }}
+          path: geo
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Optimize unique seismic events with seven-record mean
+        run: |
+          python -m pip install --quiet scipy numpy pandas
+          cat > low.py <<'PY'
+          import json,pathlib,numpy as np,pandas as pd
+          from scipy.optimize import milp, Bounds, LinearConstraint
+          D={"points":[6.703760809814306,6.680472977486806,1.7405228530650605,1.487696747894909,1.1663303747419493,1.0513588813541501,0.9354536950420954,0.4440103010389841,0.4139929621196439,0.3420791571169569],"old":{"EQ01":[0.05995123743336671,0.06042285723071179,0.2904517168496178,0.3911706890571372,0.5181325580133926,0.5927922283781868,0.697786206880516,0.9060719822365503,0.8245106022359365,0.5832771495800617],"EQ02":[0.00696889739747254,0.0069619602484855036,0.12874115951721424,0.15134704235209678,0.18043227893921343,0.20544039203766581,0.2767412911723904,0.4983351568376133,0.5266398311684233,0.41743778666277914],"EQ03":[0.10009549276247347,0.10092471778882833,0.32928195141475447,0.39398829709656613,0.2877867035513638,0.26497757667673816,0.32967877860992034,0.3000457420289594,0.3277290722827134,0.5134557813368879],"EQ04":[0.029245070199019518,0.029567454403325283,0.14144703325973973,0.1877312246357567,0.31803958626791196,0.38781295970228147,0.446615636805107,1.6007446054198058,1.603748677000986,1.3776732639461646],"EQ05":[0.05230756210587387,0.05288531638004024,0.19763289254726454,0.24173967541810315,0.45392079169357813,0.606081634486092,0.8166965701429556,2.313443351322829,2.2872214550390577,3.453392045041763],"EQ06":[0.017472449086716718,0.017643629154513035,0.18104681148938886,0.14812330528546513,0.1752471173277932,0.18397466766928397,0.2139573395174644,0.22640204181361825,0.24387788685339,0.26754476884976575],"EQ07":[0.15900300534175327,0.15916142544011425,0.3533254023570141,0.3347498932781333,0.4324604419430364,0.39536614245561946,0.5305483634074255,0.43578434338512156,0.40954345906054884,0.42218851718303796]},"origins":{"EQ01":"exact R4 modal spectral values from existing independently recomputed spectrum.csv, reversed I7F factor","EQ02":"existing 83-point raw spectra interpolation; exact time histories needed for final independent validation","EQ03":"exact R4 modal spectral values from existing independently recomputed spectrum.csv, reversed I7F factor","EQ04":"exact R4 modal spectral values from existing independently recomputed spectrum.csv, reversed I7F factor","EQ05":"exact R4 modal spectral values from existing independently recomputed spectrum.csv, reversed I7F factor","EQ06":"existing 83-point raw spectra interpolation; exact time histories needed for final independent validation","EQ07":"exact R4 modal spectral values from existing independently recomputed spectrum.csv, reversed I7F factor"},"prior":{"I6F":[0.5,0.5,0.5,0.5,0.5,0.5,0.5],"I6D":[0.5,0.5,0.6380745114651154,0.555215508808973,0.9960389149870554,0.5,4.158009461926477],"I6R":[5,0.5,5,1.485040218510207,1.5709827177053501,5,5],"I7F":[0.5,0.5,0.5224782841819687,0.5,0.5205775456722075,0.5,2.528509342550457],"I7D":[0.5,0.5,5,0.5,3.3981918110974583,0.5,5],"I7R":[5,5,5,5,5,5,5],"I8F":[0.5,0.5,1.7375276057950866,0.5,1.561630195751976,0.5,5],"I8D":[5,5,5,5,5,5,5],"I8R":[5,5,5,5,5,5,5]},"previous":{"station":"TCU068","source":"https://figshare.com/ndownloader/files/35391776","npts":19000,"dt":0.004999999999999005,"duration":94.995,"pga_E_mps2":5.09155,"pga_N_mps2":3.61165,"rotd50_mps2":[3.2295360767996906,3.230883993233375,6.088586922785337,7.290146997575875,7.201073627564882,7.178147561619851,6.756221776224272,10.251294706840435,11.04931255478617,9.73159535823104],"I7R":{"omitted":"EQ03","max_abs_pct":3.071547241263581,"scales":{"EQ01":0.5,"EQ02":1.2654826037846012,"EQ04":5,"EQ05":4.763135524402753,"EQ06":0.5,"EQ07":4.697793896368518,"new":0.9228498855303817},"modal_ratio_pct":[97.49329434726471,96.9284527587364,102.07966534563344,103.07154724126353,99.56836957806931,97.0582562206852,96.92845275873643,100.9821933944408,96.92845275873638,103.07154724126357]},"I8D":{"omitted":"EQ01","max_abs_pct":5.852592907094907,"scales":{"EQ02":0.5,"EQ03":0.5,"EQ04":1.6677806021895705,"EQ05":5,"EQ06":0.5,"EQ07":4.12371683056242,"new":0.7743658394368469},"modal_ratio_pct":[94.70207817204938,94.14740709290508,105.8525929070949,105.85259290709492,100.34669240269653,97.55901591656902,97.9243872578082,97.47565169782322,94.14740709290507,95.36676586870749]}}}
+          P=np.asarray(D['points']); out=pathlib.Path('low');out.mkdir(exist_ok=True)
+          target=np.array([.0471264827107787,.04745561704106904,.09263572006580888,.10669087240491468,.13281612679698887,.14581907858279802,.16198327424176673,.3167644951581345,.33736232128606103,.3924])
+          C=[dict(name=k,event='old-'+k,kind='old',spec=v) for k,v in D['old'].items()]
+          z=json.loads(pathlib.Path('chi/evidence/screen.json').read_text())
+          C+=[dict(name=x['station'],event='ChiChi-1999',kind='Figshare',spec=x['rotd50_mps2']) for x in z]
+          p=next(pathlib.Path('geo').rglob('new_candidate_spectra.csv'))
+          g=pd.read_csv(p)
+          print('GeoNet columns',list(g.columns),flush=True)
+          for _,r in g.iterrows():
+              C.append(dict(name=str(r['record']),event='GeoNet-'+str(r['event']),kind='GeoNet',station=str(r['station']),origin=str(r['origin']),mw=float(r['mw']),vs30=float(r['vs30']),fmin=float(r['fmin']),fmax=float(r['fmax']),spec=[float(r['Sa_mode_'+str(i)]) for i in [1,2,4,6,7,9,10,14,16,19]]))
+          n=len(C);S=np.array([v['spec'] for v in C]).T/target[:,None]/7
+          M=[];lo=[];hi=[]
+          def row(x,l,h):M.append(x);lo.append(l);hi.append(h)
+          for i in range(n):
+              a=np.zeros(2*n+1);a[i]=1;a[n+i]=-5;row(a,-np.inf,0)
+              a=np.zeros(2*n+1);a[i]=-1;a[n+i]=.5;row(a,-np.inf,0)
+          a=np.zeros(2*n+1);a[n:2*n]=1;row(a,7,7)
+          for e in set(c['event'] for c in C):
+              a=np.zeros(2*n+1);a[n:2*n]=[c['event']==e for c in C];row(a,-np.inf,1)
+          for s in S:
+              a=np.r_[s,np.zeros(n),-1];row(a,-np.inf,1)
+              a=np.r_[-s,np.zeros(n),-1];row(a,-np.inf,-1)
+          obj=np.r_[np.zeros(2*n),1]
+          loB=np.zeros(2*n+1);hiB=np.r_[np.full(n,5),np.ones(n),1.]
+          res=milp(obj,integrality=np.r_[np.zeros(n),np.ones(n),0],bounds=Bounds(loB,hiB),constraints=LinearConstraint(M,lo,hi),options={'time_limit':80})
+          print('SOLVER',res.message,flush=True)
+          if res.x is None: raise RuntimeError('No feasible combination')
+          sel=[{**C[i],'scale':float(res.x[i])} for i in range(n) if res.x[n+i]>.5]
+          report={'scope':'I6F spectrum candidate optimization, GeoNet flatfile prescreen not yet actual timehistory','max_abs_pct':float(max(abs(100*S@res.x[:n]-100))),'ratios_pct':(100*S@res.x[:n]).tolist(),'selected':sel}
+          print('I6F_RESULT',json.dumps(report),flush=True)
+          (out/'I6F.json').write_text(json.dumps(report,indent=2))
+          
+          PY
+          python low.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: i6f-low-spectrum-screen
+          path: |
+            low/
+            low.py
