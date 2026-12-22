@@ -1,0 +1,51 @@
+name: Freeze TCU068 scaled Abaqus amplitude input
+on:
+  push:
+    branches: ['research/advisor-highwind-prep-20261215']
+    paths: ['.github/workflows/freeze-tcu068-i7r-motion-20261222.yml']
+permissions:
+  contents: write
+jobs:
+  freeze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/advisor-highwind-prep-20261215
+          sparse-checkout: research/wind-tower/seismic-audit-20261222
+      - name: Prepare exact single-case base accelerations
+        run: |
+          python - <<'PY'
+          import pathlib,csv,hashlib,json,math
+          root=pathlib.Path('research/wind-tower/seismic-audit-20261222/selected-waveforms/TCU068')
+          dest=root.parent/'I7R_A100_pilot';dest.mkdir(exist_ok=True)
+          manifest=json.loads((root/'SOURCE.json').read_text())
+          data=[]
+          for f in manifest['files']:
+              p=root/f['name'];b=p.read_bytes();assert hashlib.sha256(b).hexdigest()==f['sha256']
+              rows=list(csv.reader(b.decode().splitlines()))
+              assert len(rows)==19001
+              t=[float(row[0]) for row in rows[1:]]
+              a=[float(row[1])*0.01*.9228498855303817 for row in rows[1:]]
+              assert all(abs(x-i*.005)<1e-8 for i,x in enumerate(t)) and all(math.isfinite(x) for x in a)
+              data.append(a)
+          for axis,series in zip('XZ',data):
+              with (dest/('TCU068_'+axis+'.inc')).open('w') as f:
+                  f.write('*Amplitude, name=TCU068_'+axis+', time=STEP TIME\n')
+                  f.writelines(f'{i*.005:.3f},{v:.14e}\n' for i,v in enumerate(series))
+          with (dest/'base_motion_mps2.csv').open('w',newline='') as f:
+              w=csv.writer(f);w.writerow(['t_s','A_X_mps2','A_Z_mps2'])
+              w.writerows((round(i*.005,3),x,y) for i,(x,y) in enumerate(zip(*data)))
+          meta={'scale':.9228498855303817,'direction':'CWB E to X, N to Z','dt_s':.005,'npts':19000,'last_time_s':94.995,'pga_mps2':[max(map(abs,a)) for a in data],'files':{p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(dest.glob('*')) if p.suffix in ['.inc','.csv']},'scope':'Independent I7R A100 native pure earthquake pilot only; not a solver result. Base motion applied once, no wind; preserve original structure.'}
+          (dest/'motion_manifest.json').write_text(json.dumps(meta,indent=2)+'\n')
+          print(json.dumps(meta,indent=2))
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add research/wind-tower/seismic-audit-20261222/selected-waveforms/I7R_A100_pilot
+          if ! git diff --cached --quiet; then
+            git commit -m "Freeze verified scaled I7R dual-horizontal pilot input"
+            git push origin HEAD:research/advisor-highwind-prep-20261215
+          fi
+          git rev-parse HEAD
