@@ -1,0 +1,253 @@
+name: IEC expanded wind matrix inputs and two operating pilots
+on:
+  push:
+    branches: [research/advisor-highwind-prep-20261215]
+    paths: ['.github/workflows/iec-expanded-wind-20261223.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 726ab4f55602dc4ca31076336ac06cd367ce5619
+          path: research-code
+          sparse-checkout: research/wind-tower/cloud-completion-20261223/openfast/iec-expanded
+      - uses: actions/checkout@v4
+        with:
+          ref: 617f15d48c15bbdc6d715b50490b20ae61ecf6b2
+          path: source-repo
+          sparse-checkout: |
+            public/thesis-studio/wind-figures/native/native-full-19.20214-NTM/case.inp
+            public/thesis-studio/wind-figures/native/native-full-19.20214-1ETM/case.inp
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Generate and verify all 312 distinct TurbSim inputs
+        run: |
+          python -B research-code/research/wind-tower/cloud-completion-20261223/openfast/iec-expanded/prepare_matrix.py research-code/research/wind-tower/cloud-completion-20261223/openfast/iec-expanded/candidate_matrix.csv source-repo prepared
+          python - <<'PY'
+          from pathlib import Path
+          import zipfile,hashlib,json
+          root=Path('prepared')
+          m=json.loads((root/'manifest.json').read_text())
+          assert m['candidate_rows']==324 and m['unique_fields']==312
+          with zipfile.ZipFile(root/'prepared_inputs.zip','w',zipfile.ZIP_DEFLATED) as z:
+              for p in sorted((root/'inputs').glob('*.inp')):
+                  assert hashlib.sha256(p.read_bytes()).hexdigest()==m['fields'][p.stem]['sha256']
+                  z.write(p,'inputs/'+p.name)
+              z.write(root/'manifest.json','manifest.json')
+              z.write(root/'candidate_matrix.csv','candidate_matrix.csv')
+          with zipfile.ZipFile(root/'prepared_inputs.zip') as z:
+              assert z.testzip() is None and len(z.namelist())==314
+          print('Input ZIP checked; no solver run during preparation.')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: iec-expanded-prepared
+          path: prepared/
+          retention-days: 90
+  pilot:
+    needs: prepare
+    runs-on: windows-latest
+    timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        case_id: [U10_NTM_S01, U10_1ETM_S01]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 726ab4f55602dc4ca31076336ac06cd367ce5619
+          path: research-code
+          sparse-checkout: research/wind-tower/cloud-completion-20261223/openfast/iec-expanded
+      - uses: actions/checkout@v4
+        with:
+          ref: 617f15d48c15bbdc6d715b50490b20ae61ecf6b2
+          path: source-repo
+          lfs: true
+          sparse-checkout: |
+            public/thesis-studio/wind-figures/native/native-full-19.20214-NTM/case.inp
+            public/thesis-studio/wind-figures/native/native-full-19.20214-1ETM/case.inp
+            public/thesis-studio/wind-figures/blade-aero/original-inputs.zip
+            public/thesis-studio/wind-figures/blade-aero/source_receipt.json
+            public/thesis-studio/wind-figures/tower-drag/calculate_tower_drag.py
+            public/thesis-studio/wind-figures/tower-drag/geometry.csv
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 1ccaaa80941d083cb1488e4949b4c184c413a598
+          path: method-repo
+          lfs: true
+          sparse-checkout: |
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/native.py
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/restore.py
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/bts.py
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/bf8_pair.py
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/transfer.py
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/tower/tower.py
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/new21/wind/transfer_new_wind.py
+            research/wind-tower/simplified-study/2026-12-03/inputs/simple_modes.npz
+          sparse-checkout-cone-mode: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: iec-expanded-prepared
+          path: prepared
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy scipy requests
+      - name: Stage exact archived input and binaries
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          @'
+          from pathlib import Path as P
+          import requests,os,hashlib,shutil,time,json
+          source=P('source-repo/public/thesis-studio/wind-figures');dst=P('DATA')
+          for a,b in [('native/native-full-19.20214-1ETM/case.inp','sources/native/native-full-19.20214-1ETM/case.inp'),('blade-aero/original-inputs.zip','sources/blade-aero/original-inputs.zip'),('blade-aero/source_receipt.json','sources/blade-aero/source_receipt.json'),('tower-drag/calculate_tower_drag.py','analysis/tower/source/tower-drag/calculate_tower_drag.py'),('tower-drag/geometry.csv','analysis/tower/source/tower-drag/geometry.csv')]:
+              p=dst/b;p.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(source/a,p)
+          bins={'alt_TurbSim_x64.exe':('OpenFAST/openfast',174516625,'4dc06dd324d45663eef87ee445bc048d09df8e24641ea2624bd8d30e3559648b'),'alt_openfast_x64.exe':('OpenFAST/openfast',161786442,'0cc8147fdda188365b8eacda8a831e74fafef59440d71185d66c3272af9e176a'),'alt_libdiscon.dll':('NatLabRockies/ROSCO',75611214,'7aebb0d2166c0cc095d11c2b7bc13da136547c557b0f331dcdce84fe181802aa')}
+          (dst/'bin').mkdir()
+          for n,(slug,asset,h) in bins.items():
+              for i in range(3):
+                  r=requests.get('https://api.github.com/repos/'+slug+'/releases/assets/'+str(asset),params={'ts':int(time.time())},headers={'Accept':'application/octet-stream','Authorization':'Bearer '+os.environ['GH_TOKEN']},timeout=(20,180))
+                  if r.ok and hashlib.sha256(r.content).hexdigest()==h:
+                      (dst/'bin'/n).write_bytes(r.content);break
+                  if i==2:raise RuntimeError((n,r.status_code,len(r.content),'binary identity mismatch'))
+          print('Pinned original aeroelastic model and solver/controller binaries staged.')
+          '@ | Set-Content -Encoding utf8 stage.py
+          python stage.py
+      - name: Run gated native 10 m/s operating pilot and 150-channel transfer
+        shell: pwsh
+        run: |
+          $ErrorActionPreference="Stop"
+          python -B research-code/research/wind-tower/cloud-completion-20261223/openfast/iec-expanded/run_operating_pilot.py prepared method-repo/research/wind-tower/manuscript-history/2026-12-20-multispeed DATA WORK ${{ matrix.case_id }}
+          if ($LASTEXITCODE -ne 0) {throw "Pilot failed or held: $LASTEXITCODE"}
+      - name: Package verified evidence (excluding the full BTS)
+        if: success()
+        shell: pwsh
+        run: |
+          @'
+          from pathlib import Path
+          import zipfile,json,hashlib,shutil,os
+          root=Path('WORK')
+          rep=json.loads((root/'pilot_receipt.json').read_text())
+          p=root/rep['mapped_npz'];assert hashlib.sha256(p.read_bytes()).hexdigest()==rep['mapped_npz_sha256']
+          dest=Path('result');dest.mkdir()
+          shutil.copy2(p,dest/'loads.npz')
+          w=root/p.stem
+          evidence=dest/'native_evidence.zip'
+          names=['case.inp','wind.json','fast.json','input.json','TurbSim.log','openfast.log','case.sum','rotor.csv','paired_endpoint_loads.npz','tower.json','transfer.json','columns.csv','BTS_preflight.json',
+                 'case/DTU_10MW_RWT.fst','case/DTU_10MW_RWT_ElastoDyn.dat','case/DTU_10MW_InflowWind.dat','case/DTU_10MW_RWT.outb','case/Rotor/DTU_10MW_RWT_AeroDyn15.dat','case/Control/DTU_10MW_RWT_ServoDyn.dat']
+          with zipfile.ZipFile(evidence,'w',zipfile.ZIP_DEFLATED,compresslevel=3) as z:
+              for name in names:
+                  f=w/name;assert f.is_file(),name;z.write(f,name)
+          with zipfile.ZipFile(evidence) as z:assert z.testzip() is None
+          rep['evidence_zip_sha256']=hashlib.sha256(evidence.read_bytes()).hexdigest()
+          rep['full_BTS_artifact']='iec-expanded-'+rep['case_id']+'-BTS'
+          (dest/'report.json').write_text(json.dumps(rep,indent=2)+'\n')
+          print(rep['case_id'],rep['mapped_npz_sha256'])
+          '@ | Set-Content -Encoding utf8 pack.py
+          python -B pack.py
+          if($LASTEXITCODE -ne 0){throw "Package check failed"}
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: iec-expanded-${{ matrix.case_id }}-result
+          path: result/
+          retention-days: 90
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: iec-expanded-${{ matrix.case_id }}-BTS
+          path: WORK/native-full-*/case.bts
+          if-no-files-found: warn
+          retention-days: 90
+          compression-level: 3
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: iec-expanded-${{ matrix.case_id }}-diagnostic
+          path: |
+            WORK/native-full-*/*.json
+            WORK/native-full-*/*.log
+            WORK/native-full-*/*.inp
+            WORK/native-full-*/case.sum
+            WORK/native-full-*/case/*.outb
+          if-no-files-found: warn
+          retention-days: 90
+  archive:
+    if: always()
+    needs: [prepare, pilot]
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/advisor-highwind-prep-20261215
+          sparse-checkout: research/wind-tower/cloud-completion-20261223/openfast/iec-expanded
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: iec-expanded-prepared
+          path: incoming/iec-expanded-prepared
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          pattern: iec-expanded-*-result
+          path: incoming
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Archive generated inputs and completed pilot results separately
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib,json,shutil,zipfile,os
+          def sha(p):
+              with p.open('rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()
+          root=Path('research/wind-tower/cloud-completion-20261223/openfast/iec-expanded/results')/os.environ['GITHUB_RUN_ID']
+          root.mkdir(parents=True,exist_ok=True)
+          p=Path('incoming/iec-expanded-prepared')
+          prepared=False
+          if p.is_dir():
+              m=json.loads((p/'manifest.json').read_text())
+              assert m['candidate_rows']==324 and m['unique_fields']==312
+              with zipfile.ZipFile(p/'prepared_inputs.zip') as z:
+                  assert z.testzip() is None and len(z.namelist())==314
+                  for k,v in m['fields'].items():
+                      assert hashlib.sha256(z.read('inputs/'+k+'.inp')).hexdigest()==v['sha256']
+              for n in ('prepared_inputs.zip','manifest.json'):shutil.copy2(p/n,root/n)
+              prepared=True
+          verified=[]
+          for caseid in ('U10_NTM_S01','U10_1ETM_S01'):
+              p=Path('incoming/iec-expanded-'+caseid+'-result')
+              if not p.is_dir():continue
+              x=json.loads((p/'report.json').read_text())
+              assert x['case_id']==caseid and x['source_run_id']==os.environ['GITHUB_RUN_ID']
+              assert x['BTS_preflight']['research_preflight_pass']
+              assert x['transfer']['name_count']==150 and x['transfer']['time_count']==12000
+              assert sha(p/'loads.npz')==x['mapped_npz_sha256']
+              assert sha(p/'native_evidence.zip')==x['evidence_zip_sha256']
+              with zipfile.ZipFile(p/'native_evidence.zip') as z:assert z.testzip() is None
+              dst=root/caseid;dst.mkdir(exist_ok=True)
+              for n in ('report.json','loads.npz','native_evidence.zip'):shutil.copy2(p/n,dst/n)
+              verified.append(caseid)
+          (root/'completion.json').write_text(json.dumps(dict(run_id=os.environ['GITHUB_RUN_ID'],prepared_input_files=312 if prepared else 0,candidate_rows=324,verified_new_pilots=verified,complete_initial_stage=prepared and len(verified)==2,scope='input preparation and two initial pilots only; not full candidate matrix or IEC acceptance'),indent=2)+'\n')
+          PY
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add research/wind-tower/cloud-completion-20261223/openfast/iec-expanded/results/
+          git diff --cached --quiet || git commit -m "Archive IEC candidate inputs and operating pilot evidence"
+          git pull --rebase origin research/advisor-highwind-prep-20261215
+          git push origin HEAD:research/advisor-highwind-prep-20261215
+      - name: Require initial stage pass
+        run: python -c "import json,os; assert json.load(open('research/wind-tower/cloud-completion-20261223/openfast/iec-expanded/results/'+os.environ['GITHUB_RUN_ID']+'/completion.json'))['complete_initial_stage']"
