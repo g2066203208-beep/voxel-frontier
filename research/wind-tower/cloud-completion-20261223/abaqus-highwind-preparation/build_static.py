@@ -96,17 +96,17 @@ def load_sources(root):
     assert len(allrows)==8400 and len(sel)==600 and len(ref)==56
     groups={}
     for r in allrows:
-        k=tuple(int(float(r[x])) for x in ['speed_mps','yaw_deg','azimuth_deg'])
+        k=tuple(float(r[x]) for x in ['speed_mps','yaw_deg','azimuth_deg'])
         values=groups.setdefault(k,{})
         assert r['channel'] not in values
         values[r['channel']]=float(r['value_N_or_Nm'])
     assert len(groups)==56 and all(len(v)==150 and all(math.isfinite(x) for x in v.values()) for v in groups.values())
     assert sum(k[0]==70 for k in groups)==20 and sum(k[0]==56 for k in groups)==36
-    reference={tuple(int(x) for x in row['key'].split('/')):row for row in ref}
+    reference={tuple(float(x) for x in row['key'].split('/')):row for row in ref}
     assert set(reference)==set(groups)
     selected={}
     for row in sel:
-        k=tuple(int(float(row[x])) for x in ['speed_mps','yaw_deg','azimuth_deg'])
+        k=tuple(float(row[x]) for x in ['speed_mps','yaw_deg','azimuth_deg'])
         v=float(row['value_N_or_Nm']);ch=row['channel']
         assert groups[k][ch]==v
         selected.setdefault(row['case_id'],{})[ch]=v
