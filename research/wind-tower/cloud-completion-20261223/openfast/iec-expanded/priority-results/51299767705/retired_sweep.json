@@ -1,0 +1,822 @@
+{
+  "old_run_id": "51293370428",
+  "old_conclusion": "cancelled",
+  "all_four_25_shards_ended": true,
+  "jobs": [
+    {
+      "name": "gate",
+      "status": "completed",
+      "conclusion": "success",
+      "steps": [
+        {
+          "name": "Set up job",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Require old batch cancelled before any solve and verify recovered original pilots",
+          "conclusion": "success"
+        },
+        {
+          "name": "Verify descending base plan and prepare parked shards",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Complete job",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "name": "25 m/s / u25-04",
+      "status": "completed",
+      "conclusion": "success",
+      "steps": [
+        {
+          "name": "Set up job",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/download-artifact@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run python -m pip install numpy==2.4.6 scipy requests matplotlib",
+          "conclusion": "success"
+        },
+        {
+          "name": "Stage exact archived input and binaries",
+          "conclusion": "success"
+        },
+        {
+          "name": "Execute all cases in this shard",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Check every case has a completed transfer",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Complete job",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "name": "25 m/s / u25-01",
+      "status": "completed",
+      "conclusion": "success",
+      "steps": [
+        {
+          "name": "Set up job",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/download-artifact@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run python -m pip install numpy==2.4.6 scipy requests matplotlib",
+          "conclusion": "success"
+        },
+        {
+          "name": "Stage exact archived input and binaries",
+          "conclusion": "success"
+        },
+        {
+          "name": "Execute all cases in this shard",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Check every case has a completed transfer",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Complete job",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "name": "25 m/s / u25-02",
+      "status": "completed",
+      "conclusion": "success",
+      "steps": [
+        {
+          "name": "Set up job",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/download-artifact@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run python -m pip install numpy==2.4.6 scipy requests matplotlib",
+          "conclusion": "success"
+        },
+        {
+          "name": "Stage exact archived input and binaries",
+          "conclusion": "success"
+        },
+        {
+          "name": "Execute all cases in this shard",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Check every case has a completed transfer",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Complete job",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "name": "25 m/s / u25-03",
+      "status": "completed",
+      "conclusion": "success",
+      "steps": [
+        {
+          "name": "Set up job",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/download-artifact@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run python -m pip install numpy==2.4.6 scipy requests matplotlib",
+          "conclusion": "success"
+        },
+        {
+          "name": "Stage exact archived input and binaries",
+          "conclusion": "success"
+        },
+        {
+          "name": "Execute all cases in this shard",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Check every case has a completed transfer",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Complete job",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "name": "24 m/s / u24-01",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "steps": [
+        {
+          "name": "Set up job",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/download-artifact@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run python -m pip install numpy==2.4.6 scipy requests matplotlib",
+          "conclusion": "cancelled"
+        },
+        {
+          "name": "Stage exact archived input and binaries",
+          "conclusion": "skipped"
+        },
+        {
+          "name": "Execute all cases in this shard",
+          "conclusion": "skipped"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Check every case has a completed transfer",
+          "conclusion": "skipped"
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "conclusion": "skipped"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Complete job",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "name": "24 m/s / u24-04",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "steps": [
+        {
+          "name": "Set up job",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/download-artifact@v4",
+          "conclusion": "cancelled"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "conclusion": "skipped"
+        },
+        {
+          "name": "Run python -m pip install numpy==2.4.6 scipy requests matplotlib",
+          "conclusion": "skipped"
+        },
+        {
+          "name": "Stage exact archived input and binaries",
+          "conclusion": "skipped"
+        },
+        {
+          "name": "Execute all cases in this shard",
+          "conclusion": "skipped"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Check every case has a completed transfer",
+          "conclusion": "skipped"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Complete job",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "name": "24 m/s / u24-03",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "steps": [
+        {
+          "name": "Set up job",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/download-artifact@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run python -m pip install numpy==2.4.6 scipy requests matplotlib",
+          "conclusion": "cancelled"
+        },
+        {
+          "name": "Stage exact archived input and binaries",
+          "conclusion": "skipped"
+        },
+        {
+          "name": "Execute all cases in this shard",
+          "conclusion": "skipped"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Check every case has a completed transfer",
+          "conclusion": "skipped"
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "conclusion": "skipped"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Complete job",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "name": "24 m/s / u24-02",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "steps": [
+        {
+          "name": "Set up job",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/download-artifact@v4",
+          "conclusion": "cancelled"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "conclusion": "skipped"
+        },
+        {
+          "name": "Run python -m pip install numpy==2.4.6 scipy requests matplotlib",
+          "conclusion": "skipped"
+        },
+        {
+          "name": "Stage exact archived input and binaries",
+          "conclusion": "skipped"
+        },
+        {
+          "name": "Execute all cases in this shard",
+          "conclusion": "skipped"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Check every case has a completed transfer",
+          "conclusion": "skipped"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Complete job",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "name": "22 m/s / ${{ matrix.shard }}",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "steps": []
+    },
+    {
+      "name": "20 m/s / ${{ matrix.shard }}",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "steps": []
+    },
+    {
+      "name": "19.20214 m/s / ${{ matrix.shard }}",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "steps": []
+    },
+    {
+      "name": "18 m/s / ${{ matrix.shard }}",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "steps": []
+    },
+    {
+      "name": "15 m/s / ${{ matrix.shard }}",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "steps": []
+    },
+    {
+      "name": "16 m/s / ${{ matrix.shard }}",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "steps": []
+    },
+    {
+      "name": "14 m/s / ${{ matrix.shard }}",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "steps": []
+    },
+    {
+      "name": "12 m/s / ${{ matrix.shard }}",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "steps": []
+    },
+    {
+      "name": "11.4 m/s / ${{ matrix.shard }}",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "steps": []
+    },
+    {
+      "name": "10 m/s / ${{ matrix.shard }}",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "steps": []
+    },
+    {
+      "name": "9.343881 m/s / ${{ matrix.shard }}",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "steps": []
+    },
+    {
+      "name": "archive",
+      "status": "completed",
+      "conclusion": "failure",
+      "steps": [
+        {
+          "name": "Set up job",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/download-artifact@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Permanently archive per-case status and artifact hashes",
+          "conclusion": "success"
+        },
+        {
+          "name": "Report whether every candidate completed",
+          "conclusion": "failure"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Complete job",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "name": "8 m/s / ${{ matrix.shard }}",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "steps": []
+    },
+    {
+      "name": "6 m/s / ${{ matrix.shard }}",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "steps": []
+    },
+    {
+      "name": "matrix.shard",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "steps": []
+    },
+    {
+      "name": "4 m/s / ${{ matrix.shard }}",
+      "status": "completed",
+      "conclusion": "cancelled",
+      "steps": []
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 17656306976,
+      "name": "full-wind-u25-04-receipt",
+      "size_in_bytes": 11849,
+      "digest": "sha256:5911702d5ad290d794fe3308f8a344745267352390821056d1c32db6d7b16d3a",
+      "expires_at": "2027-03-23T09:04:07Z",
+      "expired": false
+    },
+    {
+      "id": 17656248096,
+      "name": "full-wind-u25-04-data",
+      "size_in_bytes": 222383072,
+      "digest": "sha256:a76b7aa216e5ab9903a019456fe821a9c2259f49e03239d1e1be3bb564c93193",
+      "expires_at": "2027-03-23T09:04:07Z",
+      "expired": false
+    },
+    {
+      "id": 17655906659,
+      "name": "full-wind-u25-02-receipt",
+      "size_in_bytes": 11808,
+      "digest": "sha256:6dddce82c041d83cfa93e86e2baf53f5517367cea36a52d7182ec92eb08ba28b",
+      "expires_at": "2027-03-23T09:04:07Z",
+      "expired": false
+    },
+    {
+      "id": 17655079897,
+      "name": "full-wind-u25-02-data",
+      "size_in_bytes": 222221267,
+      "digest": "sha256:7ecf29b9ca00398c64238c24aef14bac74ea331d1280fa0bfcc0f0675bd7dddd",
+      "expires_at": "2027-03-23T09:04:07Z",
+      "expired": false
+    },
+    {
+      "id": 17653560265,
+      "name": "full-wind-u25-01-data",
+      "size_in_bytes": 222346852,
+      "digest": "sha256:012af6b0ee15dd58b62dc157e78df8e9074022ffbd09d23169cdf8208109b650",
+      "expires_at": "2027-03-23T09:04:07Z",
+      "expired": false
+    },
+    {
+      "id": 17653291084,
+      "name": "full-wind-u25-01-receipt",
+      "size_in_bytes": 11829,
+      "digest": "sha256:0b356ea640888522277e823c0a53e0a01e4b85ef2741f0e6562e590ade85207d",
+      "expires_at": "2027-03-23T09:04:07Z",
+      "expired": false
+    },
+    {
+      "id": 17651817539,
+      "name": "full-wind-u25-03-data",
+      "size_in_bytes": 222404904,
+      "digest": "sha256:99597311004774d65913659ecbe811ff68b0d863a7bf92d5d5681d1bcf848f5d",
+      "expires_at": "2027-03-23T09:04:07Z",
+      "expired": false
+    },
+    {
+      "id": 17651604483,
+      "name": "full-wind-u25-03-receipt",
+      "size_in_bytes": 11839,
+      "digest": "sha256:a79cdf348600dce589b67a260fe9ab5e2ac2e0eb6f112d049d3606af3ede3357",
+      "expires_at": "2027-03-23T09:04:07Z",
+      "expired": false
+    }
+  ],
+  "scope": "Allow 25 m/s shards to end; cancel rest of old broad sweep. Next-stage scheduler race possible; do not count jobs without verified receipts."
+}

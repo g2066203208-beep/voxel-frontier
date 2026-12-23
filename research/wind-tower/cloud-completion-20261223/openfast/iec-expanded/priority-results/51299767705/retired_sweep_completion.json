@@ -1,0 +1,46 @@
+{
+  "expected_25": [
+    "U25_NTM_S01",
+    "U25_NTM_S02",
+    "U25_NTM_S03",
+    "U25_NTM_S04",
+    "U25_NTM_S05",
+    "U25_NTM_S06",
+    "U25_1ETM_S01",
+    "U25_1ETM_S02",
+    "U25_1ETM_S03",
+    "U25_1ETM_S04",
+    "U25_1ETM_S05",
+    "U25_1ETM_S06"
+  ],
+  "verified_25": [
+    "U25_NTM_S01",
+    "U25_NTM_S02",
+    "U25_NTM_S03",
+    "U25_NTM_S04",
+    "U25_NTM_S05",
+    "U25_NTM_S06",
+    "U25_1ETM_S01",
+    "U25_1ETM_S02",
+    "U25_1ETM_S03",
+    "U25_1ETM_S04",
+    "U25_1ETM_S05",
+    "U25_1ETM_S06"
+  ],
+  "failed_or_missing_25": [],
+  "all_received_cases": [
+    "U25_1ETM_S04",
+    "U25_1ETM_S06",
+    "U25_1ETM_S05",
+    "U25_NTM_S05",
+    "U25_NTM_S06",
+    "U25_NTM_S04",
+    "U25_NTM_S03",
+    "U25_NTM_S01",
+    "U25_NTM_S02",
+    "U25_1ETM_S01",
+    "U25_1ETM_S02",
+    "U25_1ETM_S03"
+  ],
+  "scope": "receipt-level audit of old run; original large bundles retained in Actions artifacts, not duplicated or recomputed."
+}
