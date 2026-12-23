@@ -1,0 +1,21 @@
+{
+  "source_commit": "880bdf1471a0b2c9ee8300c575e9700361edc782",
+  "sources": {
+    "research/wind-tower/experiments/WIND36_FE_20261207/case_manifest.json": "4547fc6e43e3a4c9610eab5832c7d3a13551b073",
+    "public/thesis-studio/wind-figures/wind36-fe/receipt.json": "9f3c73c0ff63ce3f3550e6f12d5b4cad5d0023ae",
+    "public/thesis-studio/wind-figures/historical-control/receipt.json": "6ee7e61ac444a6a754aadd732e9f545193f2a1ee",
+    "public/thesis-studio/wind-figures/historical-control/statistics.csv": "acba3e31c175b750ea7b2067b183a2f64092e24f",
+    "public/thesis-studio/wind-figures/native/manifest.json": "3745b0eb122f6eb747df923618e6c636f497c46f"
+  },
+  "ewm_sources": [
+    {
+      "speed": 40,
+      "blob": "ebb8345cbee57ae7fcb3bb363f4f0b9bb7bfcae2"
+    },
+    {
+      "speed": 50,
+      "blob": "14dd91d4b51992c4243af10ce9fccd69868ad955"
+    }
+  ],
+  "basis": "IEC 61400-1:2019 6.3.2.3, 6.3.3.4, 6.3.3.2, 7.5 and 7.6.2; AMD1:2025 Eq44; I-A assumed, Iref=.16, Vref=50, Vave=10, c=2. Sampling minimum is a benchmark only, not DLC acceptance; present reference realisations are different from the historical 36. No solver run."
+}
