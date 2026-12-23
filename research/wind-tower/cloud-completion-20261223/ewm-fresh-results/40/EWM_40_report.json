@@ -1,0 +1,271 @@
+{
+  "speed_mps": 40,
+  "scope": "New synchronized one-way 150-channel external load candidate; rotor-only native OpenFAST response and separate stationary tower drag, no double counting; no native Abaqus result or complete design-load-case certification.",
+  "samples": 12000,
+  "dt_s": 0.05,
+  "raw_window_s": [
+    100,
+    699.95
+  ],
+  "ramp_s": 10,
+  "wind_field": {
+    "bts_sha256_before_openfast": "3bf832a00356f68070b3229764e56ef213b0c79df0b6832fe323e207d35d569f",
+    "bts_sha256_after_openfast": "3bf832a00356f68070b3229764e56ef213b0c79df0b6832fe323e207d35d569f",
+    "full_field_bytes": 219828166,
+    "openfast_rerun": true,
+    "same_run_verified": true,
+    "source": "fresh TurbSim and OpenFAST within same isolated job; no old rotor data used"
+  },
+  "geometry_area_m2": 927.7274513293269,
+  "Cd": 0.5,
+  "rho_kg_m3": 1.225,
+  "ground_wind": "zero below lowest grid point interpolated",
+  "quadrature_relative_force": 1.1059099013829801e-08,
+  "quadrature_relative_moment": 1.1349614384895126e-08,
+  "force_closure_N": 3.637978807091713e-12,
+  "moment_closure_Nm": 9.313225746154785e-10,
+  "binary_text_relative_max": [
+    0.0002821985888494333,
+    6.308872690904572e-05,
+    0.00016459838973225535,
+    0.00017663142307606082,
+    9.822507387589981e-05,
+    0.00012799978210476935
+  ],
+  "hub_FE_m": [
+    -1.8306225395237266,
+    161.36880577350837,
+    -6.831976326983313
+  ],
+  "tower_full_force_horizontal_peak_N": 534695.3625429644,
+  "tower_full_first_moment_horizontal_peak_Nm": 44489258.07845296,
+  "upper_tower_force_horizontal_peak_N": 181258.9916921266,
+  "upper_tower_first_moment_horizontal_peak_Nm": 4285297.475338576,
+  "joint_external_force_horizontal_peak_N": 905344.6701637807,
+  "joint_external_moment_horizontal_peak_Nm": 67039872.90310852,
+  "load_npz_sha256": "f064368f07d4eb1f40a2aee08307a060c5ef603921ebb40c721ddf1112fad4e2",
+  "outb_sha256": "d9a1061ba2e21951ace2f6b16a61058290a9f8fe9eb8aa52b32be5af1e9b8cce",
+  "raw_out_sha256": "d2f904026b3c533df0bf044e198d38ceeac5eb73e0db5cbf24b445ae6ab704a0",
+  "low_grid_m": 1.368804931640625,
+  "duplicate_grid_velocity_max": 0.0,
+  "source_run_id": "51225794247",
+  "recovery_run_id": "51235696205",
+  "new_solver_calls_in_recovery": 0,
+  "archive_receipts": {
+    "bts": {
+      "artifact_id": 17620752720,
+      "archive_sha256": "dd3b220c634009b337c12875ecd4ec83c5431fdc412455719ed2d46bee7f1601"
+    },
+    "native": {
+      "artifact_id": 17621511018,
+      "archive_sha256": "62d160a0b8bcb283c0db4bf8bd0558ff16a12602f2ff4099ab59692b7447948b"
+    }
+  },
+  "external_section_history": "Raw concurrent loads before the 10 s Abaqus loading ramp; mapped NPZ includes ramp.",
+  "raw_openfast_report": {
+    "status": "completed native parked dynamic rotor-only pilot",
+    "sample_count": 12001,
+    "first_s": 100.0,
+    "last_s": 700.0,
+    "metrics": {
+      "Wind1VelX": {
+        "unit": "(m/s)",
+        "mean": 39.906276143654694,
+        "std": 4.4192784522176405,
+        "min": 26.48,
+        "max": 54.87
+      },
+      "RotSpeed": {
+        "unit": "(rpm)",
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "BldPitch1": {
+        "unit": "(deg)",
+        "mean": 90.0,
+        "std": 0.0,
+        "min": 90.0,
+        "max": 90.0
+      },
+      "BldPitch2": {
+        "unit": "(deg)",
+        "mean": 90.0,
+        "std": 0.0,
+        "min": 90.0,
+        "max": 90.0
+      },
+      "BldPitch3": {
+        "unit": "(deg)",
+        "mean": 90.0,
+        "std": 0.0,
+        "min": 90.0,
+        "max": 90.0
+      },
+      "NacYaw": {
+        "unit": "(deg)",
+        "mean": 15.0,
+        "std": 0.0,
+        "min": 15.0,
+        "max": 15.0
+      },
+      "Azimuth": {
+        "unit": "(deg)",
+        "mean": 30.0,
+        "std": 0.0,
+        "min": 30.0,
+        "max": 30.0
+      },
+      "YawBrTDxt": {
+        "unit": "(m)",
+        "mean": 0.10740099239438379,
+        "std": 0.06742210767364283,
+        "min": -0.0934,
+        "max": 0.2888
+      },
+      "YawBrTDyt": {
+        "unit": "(m)",
+        "mean": -0.80789984167986,
+        "std": 0.1801598733601469,
+        "min": -1.301,
+        "max": -0.2548
+      },
+      "TwrBsFxt": {
+        "unit": "(kN)",
+        "mean": 111.85508013665527,
+        "std": 79.31019276651222,
+        "min": -157.0,
+        "max": 346.0
+      },
+      "TwrBsFyt": {
+        "unit": "(kN)",
+        "mean": -559.6577446379468,
+        "std": 186.81722480579558,
+        "min": -1176.0,
+        "max": 59.01
+      },
+      "TwrBsMxt": {
+        "unit": "(kN-m)",
+        "mean": 113499.11340721606,
+        "std": 28066.24306167918,
+        "min": 22620.0,
+        "max": 193300.0
+      },
+      "TwrBsMyt": {
+        "unit": "(kN-m)",
+        "mean": 17376.614271727358,
+        "std": 10984.779103202784,
+        "min": -16980.0,
+        "max": 48130.0
+      },
+      "RtAeroFxi": {
+        "unit": "(N)",
+        "mean": 111804.8370969086,
+        "std": 21210.84703297401,
+        "min": 52600.0,
+        "max": 180300.0
+      },
+      "RtAeroFyi": {
+        "unit": "(N)",
+        "mean": -559038.4134655446,
+        "std": 83921.19495119134,
+        "min": -855300.0,
+        "max": -307400.0
+      },
+      "RtAeroFzi": {
+        "unit": "(N)",
+        "mean": 123427.91992333972,
+        "std": 52702.05809373023,
+        "min": -37810.0,
+        "max": 319700.0
+      },
+      "RtAeroMxi": {
+        "unit": "(N-m)",
+        "mean": 13445022.331472378,
+        "std": 3618219.569221443,
+        "min": 1021000.0,
+        "max": 29500000.0
+      },
+      "RtAeroMyi": {
+        "unit": "(N-m)",
+        "mean": 2901848.779268394,
+        "std": 683418.2383172688,
+        "min": 386800.0,
+        "max": 5482000.0
+      },
+      "RtAeroMzi": {
+        "unit": "(N-m)",
+        "mean": -2205418.7151070745,
+        "std": 506944.10159918363,
+        "min": -4087000.0,
+        "max": -681900.0
+      },
+      "RtAeroFxh": {
+        "unit": "(N)",
+        "mean": -47610.7045996167,
+        "std": 16509.95616402566,
+        "min": -109300.0,
+        "max": 10200.0
+      },
+      "RtAeroFyh": {
+        "unit": "(N)",
+        "mean": -429155.1787351054,
+        "std": 75473.75901173767,
+        "min": -691200.0,
+        "max": -192100.0
+      },
+      "RtAeroFzh": {
+        "unit": "(N)",
+        "mean": 392233.0805766186,
+        "std": 65367.26964306531,
+        "min": 222700.0,
+        "max": 619800.0
+      },
+      "RtAeroMxh": {
+        "unit": "(N-m)",
+        "mean": 13875823.18140155,
+        "std": 3630846.3717088513,
+        "min": 1465000.0,
+        "max": 30080000.0
+      },
+      "RtAeroMyh": {
+        "unit": "(N-m)",
+        "mean": -1110850.557995167,
+        "std": 712098.7695299614,
+        "min": -3821000.0,
+        "max": 986400.0
+      },
+      "RtAeroMzh": {
+        "unit": "(N-m)",
+        "mean": -528804.6101349887,
+        "std": 356648.92105317203,
+        "min": -1944000.0,
+        "max": 746900.0
+      }
+    },
+    "raw_output_sha256": "d2f904026b3c533df0bf044e198d38ceeac5eb73e0db5cbf24b445ae6ab704a0"
+  },
+  "tower_wind_centerline_sha256": "d82a88fcfdeb77436dcbf3dcd5a030598ceb739f0f2033a49503517efde06b47",
+  "raw_BTS_artifact_name": "ewm-40-full-BTS",
+  "input_identity_sha256": "dc963a53d8274917ee758edfeb80580cc10694d762942b40ac69daa9b902fff0",
+  "source_evidence_sha256": {
+    "DTU_10MW_RWT_ElastoDyn.dat": "79db948c9c4327f33c62679351f498b7c64399de18f50ece5593cbed78794819",
+    "ewm.sum": "09ae5c82d63d69d08cd78c901a9968f85a5b84e788a66fab28acff33f2355668",
+    "input_identity.json": "dc963a53d8274917ee758edfeb80580cc10694d762942b40ac69daa9b902fff0",
+    "DTU_10MW_RWT.outb": "d9a1061ba2e21951ace2f6b16a61058290a9f8fe9eb8aa52b32be5af1e9b8cce",
+    "DTU_10MW_RWT.fst": "83ad3f8cf0db504f1f0e7c71776662d9ec2bcd936415c19e455d5e5ea83bff03",
+    "turbsim.log": "64338499d9230e9f0609914896f015854a2b6c7d214083a2bc0af005125b0c65",
+    "bts_hash.json": "8f18bc83be1aa176c66ddba925a997a6434467b89d7c4af3c10d4aeeb42f2ad4",
+    "DTU_10MW_RWT.ED.sum": "b00a642d25c1f10003471c7e9dd56eac4f49e55e2767b926e78fb816c6da3154",
+    "DTU_10MW_RWT.out": "d2f904026b3c533df0bf044e198d38ceeac5eb73e0db5cbf24b445ae6ab704a0",
+    "ewm.inp": "b6411413e91dfa9dd5988a63859e8ff28e88f7953d93db1ae0af4f8ae46d9856",
+    "ewm.hh": "e8759a85e5feae31f56af0c04af0f0dd2f3b5f390d7530b73e844314529c18c3",
+    "report.json": "09a81e5ba85fcd77fec52ceaab273f86f026947817e5ade19eec3f195169a6cb",
+    "openfast.log": "cb4e712d9582dbb44bb71c32388d9ca720745eae48144eb2fb8e9b47002abcea",
+    "DTU_10MW_RWT.sum": "5e589ae30a4c12fa6423e6882eff7947ae7c1fd952b33a6464dcb0371576a89a",
+    "DTU_10MW_RWT_AeroDyn15.dat": "f8e92d4c17a4f9a09763b03a7827759af5daf37a0e4709d91fa7df044397541c",
+    "DTU_10MW_InflowWind.dat": "36de85f32d1708c641060179fbd2b95aff9172677fc9c8b407f8a488a1b85ad7"
+  },
+  "native_and_tower_evidence_zip_sha256": "82ebf0889c36245b759fcff14ba1a7b85fcdf80a1fa8e1cebba3aa681f76e2e5"
+}

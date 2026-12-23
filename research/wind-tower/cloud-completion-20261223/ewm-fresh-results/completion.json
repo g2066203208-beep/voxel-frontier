@@ -1,6 +1,11 @@
 {
-  "run_id": "51225794247",
-  "verified_speeds": [],
-  "complete": false,
-  "scope": "Fresh synchronized external loads only; raw full BTS stored in run artifacts, exact tower samples and native solver evidence permanent in git; no Abaqus solve"
+  "source_run_id": "51225794247",
+  "recovery_run_id": "51235696205",
+  "verified_speeds": [
+    40,
+    50
+  ],
+  "complete": true,
+  "new_solver_calls": 0,
+  "scope": "Same-field synchronized external loads; actual full BTS remains in original Actions artifacts; native outputs, exact tower samples and mapped load arrays permanently archived; no Abaqus solve"
 }
