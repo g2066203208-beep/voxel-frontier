@@ -17,7 +17,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 29646a6ddbe2654f2912615533b66614cf42ddc4
+          ref: 9cae8e0e7a37d3189f2f56784a0e41bda8474137
           path: code
           sparse-checkout: |
             research/wind-tower/cloud-completion-20261223/abaqus-highwind-preparation
