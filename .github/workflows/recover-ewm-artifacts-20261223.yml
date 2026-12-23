@@ -1,0 +1,118 @@
+name: Recover completed 40 and 50 EWM load histories without solver rerun
+on:
+  push:
+    branches: [research/advisor-highwind-prep-20261215]
+    paths: ['.github/workflows/recover-ewm-artifacts-20261223.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: recover-ewm-51225794247
+  cancel-in-progress: false
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        speed: [40, 50]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 186197d6345364ff4d3cd5c3adc8d44d86bce28f
+          sparse-checkout: |
+            research/wind-tower/cloud-completion-20261223/recover_ewm_artifacts.py
+            research/wind-tower/cloud-completion-20261223/ewm_transfer.py
+            research/wind-tower/cloud-completion-20261223/wind-results/geometry.csv
+            research/wind-tower/cloud-completion-20261223/wind-results/calculate_tower_drag.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 1ccaaa80941d083cb1488e4949b4c184c413a598
+          path: method
+          lfs: true
+          sparse-checkout: research/wind-tower/simplified-study/2026-12-03/inputs/simple_modes.npz
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy matplotlib requests
+      - name: Recover verified original BTS and native output and compute only the load conversion
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SPEED: ${{ matrix.speed }}
+        run: |
+          set -euo pipefail
+          python -B research/wind-tower/cloud-completion-20261223/recover_ewm_artifacts.py research/wind-tower/cloud-completion-20261223/wind-results method/research/wind-tower/simplified-study/2026-12-03/inputs/simple_modes.npz result "$SPEED" 2>&1 | tee recovery.log
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: recovered-ewm-${{ matrix.speed }}
+          path: result/
+          if-no-files-found: error
+          retention-days: 90
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: recovery-log-${{ matrix.speed }}
+          path: recovery.log
+          if-no-files-found: warn
+  archive:
+    if: always()
+    needs: recover
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/advisor-highwind-prep-20261215
+          sparse-checkout: research/wind-tower/cloud-completion-20261223/ewm-fresh-results
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          pattern: recovered-ewm-*
+          path: incoming
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Archive actual verified recovered results
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib,json,os,shutil,zipfile
+          root=Path('research/wind-tower/cloud-completion-20261223/ewm-fresh-results')
+          root.mkdir(parents=True,exist_ok=True)
+          def sha(p):
+              with p.open('rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()
+          ok=[]
+          for v in (40,50):
+              p=Path(f'incoming/recovered-ewm-{v}')
+              if not p.is_dir():continue
+              x=json.loads((p/f'EWM_{v}_report.json').read_text())
+              assert x['speed_mps']==v and x['source_run_id']=='51225794247' and x['recovery_run_id']==os.environ['GITHUB_RUN_ID']
+              w=x['wind_field']
+              assert w['same_run_verified'] and w['openfast_rerun'] and w['bts_sha256_before_openfast']==w['bts_sha256_after_openfast']
+              assert x['new_solver_calls_in_recovery']==0 and x['samples']==12000
+              assert sha(p/f'EWM_{v}_150ch.npz')==x['load_npz_sha256']
+              z=p/f'EWM_{v}_native_and_tower_evidence.zip'
+              assert sha(z)==x['native_and_tower_evidence_zip_sha256']
+              with zipfile.ZipFile(z) as zp:
+                  assert zp.testzip() is None
+                  assert hashlib.sha256(zp.read('tower/tower_wind_centerline.npz')).hexdigest()==x['tower_wind_centerline_sha256']
+              dest=root/str(v);dest.mkdir(exist_ok=True)
+              for f in p.iterdir():
+                  if f.is_file():shutil.copy2(f,dest/f.name)
+              ok.append(v)
+          (root/'completion.json').write_text(json.dumps(dict(source_run_id='51225794247',recovery_run_id=os.environ['GITHUB_RUN_ID'],verified_speeds=ok,complete=(ok==[40,50]),new_solver_calls=0,scope='Same-field synchronized external loads; actual full BTS remains in original Actions artifacts; native outputs, exact tower samples and mapped load arrays permanently archived; no Abaqus solve'),indent=2)+'\n')
+          print('Verified synchronized cases:',ok)
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add research/wind-tower/cloud-completion-20261223/ewm-fresh-results/
+          git diff --cached --quiet || git commit -m "Recover original 40/50 EWM synchronized histories from verified saved outputs"
+          git pull --rebase origin research/advisor-highwind-prep-20261215
+          git push origin HEAD:research/advisor-highwind-prep-20261215
+      - name: Require both recovered cases for success
+        run: python -c "import json; assert json.load(open('research/wind-tower/cloud-completion-20261223/ewm-fresh-results/completion.json'))['complete']"
