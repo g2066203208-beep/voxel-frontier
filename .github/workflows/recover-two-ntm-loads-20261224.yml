@@ -1,0 +1,135 @@
+name: Restore historical 15 and 24 m/s NTM tower histories without OpenFAST rerun
+on:
+  push:
+    branches: [research/advisor-highwind-prep-20261215]
+    paths: ['.github/workflows/recover-two-ntm-loads-20261224.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+jobs:
+  restore:
+    runs-on: windows-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        speed: [15,24]
+    name: Restore exact ${{ matrix.speed }} m/s field and historical loads
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 2044bb1db3b14b63275ccf7d51b81215e81922a4
+          path: code
+          sparse-checkout: research/wind-tower/cloud-completion-20261223/native-remaining-prep/recover_15_24_NTM.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 58c0aa136c9c15f8ee569a5fb2bb82ec12abad22
+          path: history
+          lfs: true
+          sparse-checkout: |
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/new21/wind/native-full-${{ matrix.speed }}-NTM/
+            research/wind-tower/simplified-study/2026-12-03/inputs/simple_modes.npz
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 617f15d48c15bbdc6d715b50490b20ae61ecf6b2
+          path: source
+          lfs: true
+          sparse-checkout: |
+            public/thesis-studio/wind-figures/tower-drag/geometry.csv
+            public/thesis-studio/wind-figures/tower-drag/calculate_tower_drag.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy==2.2.4 scipy matplotlib requests
+      - name: Obtain exact historical TurbSim executable
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          @'
+          from pathlib import Path as P
+          import os,requests,hashlib,time
+          for i in range(3):
+              r=requests.get('https://api.github.com/repos/OpenFAST/openfast/releases/assets/174516625',params={'ts':int(time.time())},headers={'Accept':'application/octet-stream','Authorization':'Bearer '+os.environ['GH_TOKEN']},timeout=(20,180))
+              if r.ok and hashlib.sha256(r.content).hexdigest()=='4dc06dd324d45663eef87ee445bc048d09df8e24641ea2624bd8d30e3559648b':
+                  P('TurbSim_x64.exe').write_bytes(r.content);break
+              if i==2:raise RuntimeError('Exact historical executable unavailable')
+          '@ | Set-Content -Encoding utf8 stage.py
+          python stage.py
+          if ($LASTEXITCODE -ne 0) {throw "Binary download failed"}
+      - name: Restore exact BTS then recalculate tower drag and map archived rotor CSV
+        shell: pwsh
+        run: |
+          python -B code/research/wind-tower/cloud-completion-20261223/native-remaining-prep/recover_15_24_NTM.py history/research/wind-tower/manuscript-history/2026-12-20-multispeed/new21/wind/native-full-${{ matrix.speed }}-NTM source/public/thesis-studio/wind-figures/tower-drag history/research/wind-tower/simplified-study/2026-12-03/inputs/simple_modes.npz TurbSim_x64.exe ${{ matrix.speed }} recovered
+          if ($LASTEXITCODE -ne 0) {throw "Historical recovery not verified"}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: restored-${{ matrix.speed }}-NTM
+          path: |
+            recovered/*.npz
+            recovered/*.json
+            recovered/*.csv
+            recovered/*.log
+            recovered/*.inp
+            recovered/*.sum
+            recovered/*.py
+          if-no-files-found: warn
+          retention-days: 90
+  archive:
+    if: always()
+    needs: restore
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/advisor-highwind-prep-20261215
+          sparse-checkout: research/wind-tower/cloud-completion-20261223/native-remaining-prep
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          pattern: restored-*-NTM
+          path: received
+      - name: Save accepted exact-field recovered load files only
+        run: |
+          python - <<'PY'
+          from pathlib import Path as P
+          import os,hashlib,json,shutil,zipfile
+          root=P('research/wind-tower/cloud-completion-20261223/native-remaining-prep/historical-recovery-results')/os.environ['GITHUB_RUN_ID'];root.mkdir(parents=True)
+          ok=[]
+          for speed in (15,24):
+              src=P('received')/f'restored-{speed}-NTM'
+              if not (src/'completion.json').is_file():
+                  if (src/'field_restore.json').is_file():
+                      dest=root/str(speed);dest.mkdir();shutil.copy2(src/'field_restore.json',dest/'field_restore.json')
+                  continue
+              r=json.loads((src/'completion.json').read_text())
+              assert r['status']=='VERIFIED_EXACT_BTS_RECONSTRUCTED_150_CHANNELS' and not r['native_openfast_rerun']
+              p=src/f'native-full-{speed}-NTM.npz'
+              assert hashlib.sha256(p.read_bytes()).hexdigest()==r['new_npz_sha256']
+              dest=root/str(speed);dest.mkdir()
+              shutil.copy2(src/'completion.json',dest/'completion.json')
+              shutil.copy2(src/'channel_check.csv',dest/'channel_check.csv')
+              shutil.copy2(src/'field_restore.json',dest/'field_restore.json')
+              with zipfile.ZipFile(dest/'recovered_loads_and_evidence.zip','w',zipfile.ZIP_DEFLATED,compresslevel=4) as z:
+                  for q in sorted(src.iterdir()):
+                      if q.is_file():z.write(q,q.name)
+              with zipfile.ZipFile(dest/'recovered_loads_and_evidence.zip') as z:
+                  assert z.testzip() is None and hashlib.sha256(z.read(p.name)).hexdigest()==r['new_npz_sha256']
+              ok.append(speed)
+          (root/'completion.json').write_text(json.dumps(dict(recovered_speeds=ok,complete=len(ok)==2,openfast_new_solves=0,scope='historical native CSV retained; no original OUTB recovery asserted'),indent=2)+'\n')
+          print((root/'completion.json').read_text())
+          PY
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add research/wind-tower/cloud-completion-20261223/native-remaining-prep/historical-recovery-results/
+          git commit -m "Archive exact-field 15/24 NTM recovery results and residuals"
+          git pull --rebase origin research/advisor-highwind-prep-20261215
+          git push origin HEAD:research/advisor-highwind-prep-20261215
+      - name: Require both historical fields
+        run: python -c "import json,os; assert json.load(open('research/wind-tower/cloud-completion-20261223/native-remaining-prep/historical-recovery-results/'+os.environ['GITHUB_RUN_ID']+'/completion.json'))['complete']"
