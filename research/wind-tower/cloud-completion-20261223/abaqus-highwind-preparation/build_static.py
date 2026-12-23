@@ -185,8 +185,10 @@ def main(inputs,parents,out):
         # Original Gravity output is preserved. Explicitly request complete static base U/RF/S
         # at last increment using a high frequency; last increment is always output in Standard.
         # OP=ADD retains all original base output, including the material diagnostics.
-        assert base.rstrip().endswith('*End Step')
         k=base.rfind('*End Step')
+        assert k>=0
+        trailing=base[k+len('*End Step'):]
+        assert all(not l.strip() or l.lstrip().startswith('**') for l in trailing.splitlines()), repr(trailing[:500])
         addition='** Added full-field base-state output only; no change of physics.\n*Output, field, op=ADD, frequency=1000000\n*Node Output\nU,RF\n*Element Output, position=INTEGRATION POINTS\nS\n'
         base_output=base[:k]+addition+base[k:]
         assert base_output.replace(addition,'',1)==base
