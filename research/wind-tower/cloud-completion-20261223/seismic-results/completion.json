@@ -1,0 +1,13 @@
+{
+  "input_candidates": 63,
+  "direct_spectrum_groups": 9,
+  "groups_passing_frozen_criterion": 9,
+  "BF8_pure_screens": 63,
+  "BF8_combined_screens": 126,
+  "BF8_structural_modal_damping": 0.01,
+  "target_spectrum_damping": 0.05,
+  "BF8_source_model_unchanged": true,
+  "Abaqus_native_runs": 0,
+  "OpenFAST_new_runs": 0,
+  "scope": "Frozen 63 candidates and 126 new representative linear combinations with existing 15/24 ETM, not native FE, not local damage or collapse prediction. Only one selected native pilot previously authorized. Spectral selection checks and BF8 demands are separate."
+}
