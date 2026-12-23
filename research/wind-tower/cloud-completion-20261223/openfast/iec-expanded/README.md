@@ -18,3 +18,9 @@
 - Prior 14 dynamic/56 steady records remain valid at their own conditions. Historical 36 outputs lack all distributed load channels; no full IEC extrapolation claim from them.
 - For 6.2 (50-year storm loss of grid and possible yaw loss), 1.4 ECD, 1.5 EWS, 5.1 emergency stop and 1.8 earthquake+grid loss (site-dependent), explicitly list not included in 324 and not verified; if claiming full design adequacy, add required scenarios after controller/operational definitions. Existing prescribed shutdown is a separate comparison. No fatigue added. No arbitrary EWM + rare earthquake maximum superposition.
 - Staged execution: generate TurbSim inputs for all 312 unique fields and cross-check parameters; only two 10 m/s S01 operating pilots (NTM and ETM) authorized for this initial workflow to check generation/control/150-channel mapping. Do not launch the entire 324 candidates in parallel. Pilot pass is not all-matrix completion. Each further stage should use verified exact field hashes and controller state, one wind source per rotor and tower; select Abaqus control cases by displacement, acceleration, base and 112 m moment separately.
+
+## 2026-12-23 用户授权：全部候选OpenFAST计算
+
+工作流51284205570已触发（提交eee50bbd60a9b7ce5f0823fcc79697757a85b116）。继承51282257976两项10m/s试算和51240342314两项正偏航EWM，先等待原试算及归档验收；通过后自动展开剩余320项（298运行、22停驻，100个最多3项的运行分片和12个停驻共享风场分片；最大同时6+2个分片）。已有56个稳态姿态和14个历史代表荷载不重跑。4/25m/s的33项按现有规定初始状态及控制器执行边界诊断，单独标记，不能作切入切出认证。所有有效种子的有限窗统计偏差单列复核，不删除随机样本。EWM第1种子负偏航恢复51240342314同一原始BTS并核对完整SHA，其他正负偏航共享新生成的同一个BTS。
+
+归档：每例输入、真实OUTB/日志、150通道×12000点荷载、实际塔身风速样本、CRC及SHA通过后写入GitHub Actions分片数据附件（90天）；每例验收JSON、失败诊断索引和全矩阵汇总永久提交Git研究分支。节约空间，本次批量不上传约68GB完整三维BTS；保存实际输入、BTS哈希与用于塔身积分的精确样本，不承诺可由输入无条件逐字节重建原BTS。若试算失败，批量门禁停止，不自动重跑已算工况。无Abaqus求解，无疲劳或整机认证承诺。此为实际工作流触发，不是320项已经完成。
