@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
-  actions: write
+  actions: read
 concurrency:
   group: iec-descending-basic-wind
   cancel-in-progress: false
@@ -19,45 +19,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: c21244054cecbbbab7af54ac01da26f9041b0558
+          ref: a85fc7fbdd93c2c01efd3e1ffb70d80ccb65422c
           path: research-code
           sparse-checkout: |
             research/wind-tower/cloud-completion-20261223/openfast/iec-expanded
             research/wind-tower/cloud-completion-20261223/iec_parked_transfer.py
             research/wind-tower/cloud-completion-20261223/ewm_transfer.py
           sparse-checkout-cone-mode: false
-      - name: Retire superseded 324-case run only while it is still at the gate
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          python - <<'PY'
-          import os,json,time,urllib.request,urllib.error
-          repo=os.environ['GITHUB_REPOSITORY']
-          run='51284205570'
-          def req(path,method='GET'):
-              url='https://api.github.com/repos/'+repo+'/'+path
-              q=urllib.request.Request(url,method=method,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'})
-              with urllib.request.urlopen(q,timeout=60) as f:
-                  data=f.read()
-                  return json.loads(data) if data else None
-          old=req('actions/runs/'+run)
-          assert old['head_sha']=='eee50bbd60a9b7ce5f0823fcc79697757a85b116'
-          assert old['name']=='Execute complete expanded OpenFAST wind matrix'
-          j=req('actions/runs/'+run+'/jobs?per_page=100')
-          assert j['total_count']<=1 and all(x['name']=='gate' for x in j['jobs']), 'HOLD: old run already expanded; do not duplicate or discard started cases'
-          if old['status']!='completed':
-              req('actions/runs/'+run+'/cancel','POST')
-              for i in range(60):
-                  old=req('actions/runs/'+run)
-                  if old['status']=='completed':break
-                  time.sleep(5)
-              else:raise RuntimeError('HOLD: old run not stopped')
-          j=req('actions/runs/'+run+'/jobs?per_page=100')
-          assert old['status']=='completed' and j['total_count']<=1 and all(x['name']=='gate' for x in j['jobs']), 'HOLD: old solver shards exist'
-          assert old['conclusion'] in ('cancelled','failure','timed_out'),old
-          print('Superseded batch stopped, no operating/parked jobs started. Preserve original two pilots.')
-          PY
-      - name: Require the already-running 10 m/s pilots, without repeating them
+      - name: Require old batch cancelled before any solve and verify recovered original pilots
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -67,25 +36,34 @@ jobs:
           def get(path):
               req=urllib.request.Request('https://api.github.com/repos/'+repo+'/'+path,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json'})
               with urllib.request.urlopen(req,timeout=60) as r:return json.load(r)
-          for i in range(150):
-              x=get('actions/runs/51282257976')
-              print('Existing pilot run',x['status'],x['conclusion'],flush=True)
+          old=get('actions/runs/51284205570')
+          assert old['status']=='completed' and old['conclusion']=='cancelled'
+          jobs=get('actions/runs/51284205570/jobs?per_page=100')
+          assert all(j['name']=='gate' or (j['conclusion'] in ('cancelled','skipped') and not j['steps']) for j in jobs['jobs']), 'HOLD: old solver jobs may have executed'
+          gate=next(j for j in jobs['jobs'] if j['name']=='gate')
+          assert any('allocate all 320' in s['name'] and s['conclusion']=='skipped' for s in gate['steps'])
+          a=get('actions/runs/51284205570/artifacts?per_page=100')
+          assert a['total_count']==0
+          print('Old batch cancelled before solver dispatch; empty placeholder jobs are not native solves.')
+          for i in range(100):
+              x=get('actions/runs/51293221161')
+              print('Recover original native pilots',x['status'],x['conclusion'],flush=True)
               if x['status']=='completed':
-                  assert x['conclusion']=='success','HOLD: initial pilots failed, no batch solver dispatched'
+                  assert x['conclusion']=='success','HOLD: archived pilot load recovery failed; no new solver dispatched'
                   break
-              time.sleep(45)
-          else:raise RuntimeError('HOLD: pilot run has not completed within gate interval')
-          path='research/wind-tower/cloud-completion-20261223/openfast/iec-expanded/results/51282257976/completion.json'
+              time.sleep(30)
+          else:raise RuntimeError('HOLD: recovery not complete within gate interval')
+          path='research/wind-tower/cloud-completion-20261223/openfast/iec-expanded/recovery-results/51293221161/completion.json'
           x=get('contents/'+path+'?ref='+urllib.parse.quote('research/advisor-highwind-prep-20261215',safe=''))
           rec=json.loads(base64.b64decode(x['content']))
-          assert rec['complete_initial_stage'] and rec['prepared_input_files']==312
-          assert set(rec['verified_new_pilots'])=={'U10_NTM_S01','U10_1ETM_S01'}
+          assert rec['complete'] and rec['native_source_run_id']=='51282257976'
+          assert set(rec['verified_cases'])=={'U10_NTM_S01','U10_1ETM_S01'}
           for v in (40,50):
               path='research/wind-tower/cloud-completion-20261223/iec-wind-audit/parked-supplement-results/'+str(v)+'/EWM_'+str(v)+'_report.json'
               x=get('contents/'+path+'?ref='+urllib.parse.quote('research/advisor-highwind-prep-20261215',safe=''))
               rec=json.loads(base64.b64decode(x['content']))
               assert rec['source_run_id']=='51240342314' and rec['wind_field']['same_run_verified']
-          print('Existing 4 completed cases accepted for reuse; no new solver calls in gate.')
+          print('Four existing native solves and load conversions accepted; no repeated pilot calculation.')
           PY
       - name: Verify descending base plan and prepare parked shards
         id: matrix
@@ -125,7 +103,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: c21244054cecbbbab7af54ac01da26f9041b0558
+          ref: a85fc7fbdd93c2c01efd3e1ffb70d80ccb65422c
           path: research-code
           sparse-checkout: |
             research/wind-tower/cloud-completion-20261223/openfast/iec-expanded
@@ -188,6 +166,10 @@ jobs:
                   if r.ok and hashlib.sha256(r.content).hexdigest()==h:
                       (dst/'bin'/n).write_bytes(r.content);break
                   if i==2:raise RuntimeError((n,r.status_code,len(r.content),'binary identity mismatch'))
+          import sys
+          sys.path.insert(0,str(P('research-code/research/wind-tower/cloud-completion-20261223/openfast/iec-expanded').resolve()))
+          from recover_pilot_loads import stage
+          print('Pinned tower source canonicalization',json.dumps(stage(P('source-repo'),dst)))
           print('Pinned original aeroelastic model and solver/controller binaries staged.')
           '@ | Set-Content -Encoding utf8 stage.py
           python stage.py
@@ -233,7 +215,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: c21244054cecbbbab7af54ac01da26f9041b0558
+          ref: a85fc7fbdd93c2c01efd3e1ffb70d80ccb65422c
           path: research-code
           sparse-checkout: |
             research/wind-tower/cloud-completion-20261223/openfast/iec-expanded
@@ -296,6 +278,10 @@ jobs:
                   if r.ok and hashlib.sha256(r.content).hexdigest()==h:
                       (dst/'bin'/n).write_bytes(r.content);break
                   if i==2:raise RuntimeError((n,r.status_code,len(r.content),'binary identity mismatch'))
+          import sys
+          sys.path.insert(0,str(P('research-code/research/wind-tower/cloud-completion-20261223/openfast/iec-expanded').resolve()))
+          from recover_pilot_loads import stage
+          print('Pinned tower source canonicalization',json.dumps(stage(P('source-repo'),dst)))
           print('Pinned original aeroelastic model and solver/controller binaries staged.')
           '@ | Set-Content -Encoding utf8 stage.py
           python stage.py
@@ -341,7 +327,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: c21244054cecbbbab7af54ac01da26f9041b0558
+          ref: a85fc7fbdd93c2c01efd3e1ffb70d80ccb65422c
           path: research-code
           sparse-checkout: |
             research/wind-tower/cloud-completion-20261223/openfast/iec-expanded
@@ -404,6 +390,10 @@ jobs:
                   if r.ok and hashlib.sha256(r.content).hexdigest()==h:
                       (dst/'bin'/n).write_bytes(r.content);break
                   if i==2:raise RuntimeError((n,r.status_code,len(r.content),'binary identity mismatch'))
+          import sys
+          sys.path.insert(0,str(P('research-code/research/wind-tower/cloud-completion-20261223/openfast/iec-expanded').resolve()))
+          from recover_pilot_loads import stage
+          print('Pinned tower source canonicalization',json.dumps(stage(P('source-repo'),dst)))
           print('Pinned original aeroelastic model and solver/controller binaries staged.')
           '@ | Set-Content -Encoding utf8 stage.py
           python stage.py
@@ -449,7 +439,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: c21244054cecbbbab7af54ac01da26f9041b0558
+          ref: a85fc7fbdd93c2c01efd3e1ffb70d80ccb65422c
           path: research-code
           sparse-checkout: |
             research/wind-tower/cloud-completion-20261223/openfast/iec-expanded
@@ -512,6 +502,10 @@ jobs:
                   if r.ok and hashlib.sha256(r.content).hexdigest()==h:
                       (dst/'bin'/n).write_bytes(r.content);break
                   if i==2:raise RuntimeError((n,r.status_code,len(r.content),'binary identity mismatch'))
+          import sys
+          sys.path.insert(0,str(P('research-code/research/wind-tower/cloud-completion-20261223/openfast/iec-expanded').resolve()))
+          from recover_pilot_loads import stage
+          print('Pinned tower source canonicalization',json.dumps(stage(P('source-repo'),dst)))
           print('Pinned original aeroelastic model and solver/controller binaries staged.')
           '@ | Set-Content -Encoding utf8 stage.py
           python stage.py
@@ -557,7 +551,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: c21244054cecbbbab7af54ac01da26f9041b0558
+          ref: a85fc7fbdd93c2c01efd3e1ffb70d80ccb65422c
           path: research-code
           sparse-checkout: |
             research/wind-tower/cloud-completion-20261223/openfast/iec-expanded
@@ -620,6 +614,10 @@ jobs:
                   if r.ok and hashlib.sha256(r.content).hexdigest()==h:
                       (dst/'bin'/n).write_bytes(r.content);break
                   if i==2:raise RuntimeError((n,r.status_code,len(r.content),'binary identity mismatch'))
+          import sys
+          sys.path.insert(0,str(P('research-code/research/wind-tower/cloud-completion-20261223/openfast/iec-expanded').resolve()))
+          from recover_pilot_loads import stage
+          print('Pinned tower source canonicalization',json.dumps(stage(P('source-repo'),dst)))
           print('Pinned original aeroelastic model and solver/controller binaries staged.')
           '@ | Set-Content -Encoding utf8 stage.py
           python stage.py
@@ -665,7 +663,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: c21244054cecbbbab7af54ac01da26f9041b0558
+          ref: a85fc7fbdd93c2c01efd3e1ffb70d80ccb65422c
           path: research-code
           sparse-checkout: |
             research/wind-tower/cloud-completion-20261223/openfast/iec-expanded
@@ -728,6 +726,10 @@ jobs:
                   if r.ok and hashlib.sha256(r.content).hexdigest()==h:
                       (dst/'bin'/n).write_bytes(r.content);break
                   if i==2:raise RuntimeError((n,r.status_code,len(r.content),'binary identity mismatch'))
+          import sys
+          sys.path.insert(0,str(P('research-code/research/wind-tower/cloud-completion-20261223/openfast/iec-expanded').resolve()))
+          from recover_pilot_loads import stage
+          print('Pinned tower source canonicalization',json.dumps(stage(P('source-repo'),dst)))
           print('Pinned original aeroelastic model and solver/controller binaries staged.')
           '@ | Set-Content -Encoding utf8 stage.py
           python stage.py
@@ -773,7 +775,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: c21244054cecbbbab7af54ac01da26f9041b0558
+          ref: a85fc7fbdd93c2c01efd3e1ffb70d80ccb65422c
           path: research-code
           sparse-checkout: |
             research/wind-tower/cloud-completion-20261223/openfast/iec-expanded
@@ -836,6 +838,10 @@ jobs:
                   if r.ok and hashlib.sha256(r.content).hexdigest()==h:
                       (dst/'bin'/n).write_bytes(r.content);break
                   if i==2:raise RuntimeError((n,r.status_code,len(r.content),'binary identity mismatch'))
+          import sys
+          sys.path.insert(0,str(P('research-code/research/wind-tower/cloud-completion-20261223/openfast/iec-expanded').resolve()))
+          from recover_pilot_loads import stage
+          print('Pinned tower source canonicalization',json.dumps(stage(P('source-repo'),dst)))
           print('Pinned original aeroelastic model and solver/controller binaries staged.')
           '@ | Set-Content -Encoding utf8 stage.py
           python stage.py
@@ -881,7 +887,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: c21244054cecbbbab7af54ac01da26f9041b0558
+          ref: a85fc7fbdd93c2c01efd3e1ffb70d80ccb65422c
           path: research-code
           sparse-checkout: |
             research/wind-tower/cloud-completion-20261223/openfast/iec-expanded
@@ -944,6 +950,10 @@ jobs:
                   if r.ok and hashlib.sha256(r.content).hexdigest()==h:
                       (dst/'bin'/n).write_bytes(r.content);break
                   if i==2:raise RuntimeError((n,r.status_code,len(r.content),'binary identity mismatch'))
+          import sys
+          sys.path.insert(0,str(P('research-code/research/wind-tower/cloud-completion-20261223/openfast/iec-expanded').resolve()))
+          from recover_pilot_loads import stage
+          print('Pinned tower source canonicalization',json.dumps(stage(P('source-repo'),dst)))
           print('Pinned original aeroelastic model and solver/controller binaries staged.')
           '@ | Set-Content -Encoding utf8 stage.py
           python stage.py
@@ -989,7 +999,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: c21244054cecbbbab7af54ac01da26f9041b0558
+          ref: a85fc7fbdd93c2c01efd3e1ffb70d80ccb65422c
           path: research-code
           sparse-checkout: |
             research/wind-tower/cloud-completion-20261223/openfast/iec-expanded
@@ -1052,6 +1062,10 @@ jobs:
                   if r.ok and hashlib.sha256(r.content).hexdigest()==h:
                       (dst/'bin'/n).write_bytes(r.content);break
                   if i==2:raise RuntimeError((n,r.status_code,len(r.content),'binary identity mismatch'))
+          import sys
+          sys.path.insert(0,str(P('research-code/research/wind-tower/cloud-completion-20261223/openfast/iec-expanded').resolve()))
+          from recover_pilot_loads import stage
+          print('Pinned tower source canonicalization',json.dumps(stage(P('source-repo'),dst)))
           print('Pinned original aeroelastic model and solver/controller binaries staged.')
           '@ | Set-Content -Encoding utf8 stage.py
           python stage.py
@@ -1097,7 +1111,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: c21244054cecbbbab7af54ac01da26f9041b0558
+          ref: a85fc7fbdd93c2c01efd3e1ffb70d80ccb65422c
           path: research-code
           sparse-checkout: |
             research/wind-tower/cloud-completion-20261223/openfast/iec-expanded
@@ -1160,6 +1174,10 @@ jobs:
                   if r.ok and hashlib.sha256(r.content).hexdigest()==h:
                       (dst/'bin'/n).write_bytes(r.content);break
                   if i==2:raise RuntimeError((n,r.status_code,len(r.content),'binary identity mismatch'))
+          import sys
+          sys.path.insert(0,str(P('research-code/research/wind-tower/cloud-completion-20261223/openfast/iec-expanded').resolve()))
+          from recover_pilot_loads import stage
+          print('Pinned tower source canonicalization',json.dumps(stage(P('source-repo'),dst)))
           print('Pinned original aeroelastic model and solver/controller binaries staged.')
           '@ | Set-Content -Encoding utf8 stage.py
           python stage.py
@@ -1205,7 +1223,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: c21244054cecbbbab7af54ac01da26f9041b0558
+          ref: a85fc7fbdd93c2c01efd3e1ffb70d80ccb65422c
           path: research-code
           sparse-checkout: |
             research/wind-tower/cloud-completion-20261223/openfast/iec-expanded
@@ -1268,6 +1286,10 @@ jobs:
                   if r.ok and hashlib.sha256(r.content).hexdigest()==h:
                       (dst/'bin'/n).write_bytes(r.content);break
                   if i==2:raise RuntimeError((n,r.status_code,len(r.content),'binary identity mismatch'))
+          import sys
+          sys.path.insert(0,str(P('research-code/research/wind-tower/cloud-completion-20261223/openfast/iec-expanded').resolve()))
+          from recover_pilot_loads import stage
+          print('Pinned tower source canonicalization',json.dumps(stage(P('source-repo'),dst)))
           print('Pinned original aeroelastic model and solver/controller binaries staged.')
           '@ | Set-Content -Encoding utf8 stage.py
           python stage.py
@@ -1313,7 +1335,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: c21244054cecbbbab7af54ac01da26f9041b0558
+          ref: a85fc7fbdd93c2c01efd3e1ffb70d80ccb65422c
           path: research-code
           sparse-checkout: |
             research/wind-tower/cloud-completion-20261223/openfast/iec-expanded
@@ -1376,6 +1398,10 @@ jobs:
                   if r.ok and hashlib.sha256(r.content).hexdigest()==h:
                       (dst/'bin'/n).write_bytes(r.content);break
                   if i==2:raise RuntimeError((n,r.status_code,len(r.content),'binary identity mismatch'))
+          import sys
+          sys.path.insert(0,str(P('research-code/research/wind-tower/cloud-completion-20261223/openfast/iec-expanded').resolve()))
+          from recover_pilot_loads import stage
+          print('Pinned tower source canonicalization',json.dumps(stage(P('source-repo'),dst)))
           print('Pinned original aeroelastic model and solver/controller binaries staged.')
           '@ | Set-Content -Encoding utf8 stage.py
           python stage.py
@@ -1421,7 +1447,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: c21244054cecbbbab7af54ac01da26f9041b0558
+          ref: a85fc7fbdd93c2c01efd3e1ffb70d80ccb65422c
           path: research-code
           sparse-checkout: |
             research/wind-tower/cloud-completion-20261223/openfast/iec-expanded
@@ -1484,6 +1510,10 @@ jobs:
                   if r.ok and hashlib.sha256(r.content).hexdigest()==h:
                       (dst/'bin'/n).write_bytes(r.content);break
                   if i==2:raise RuntimeError((n,r.status_code,len(r.content),'binary identity mismatch'))
+          import sys
+          sys.path.insert(0,str(P('research-code/research/wind-tower/cloud-completion-20261223/openfast/iec-expanded').resolve()))
+          from recover_pilot_loads import stage
+          print('Pinned tower source canonicalization',json.dumps(stage(P('source-repo'),dst)))
           print('Pinned original aeroelastic model and solver/controller binaries staged.')
           '@ | Set-Content -Encoding utf8 stage.py
           python stage.py
@@ -1529,7 +1559,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: c21244054cecbbbab7af54ac01da26f9041b0558
+          ref: a85fc7fbdd93c2c01efd3e1ffb70d80ccb65422c
           path: research-code
           sparse-checkout: |
             research/wind-tower/cloud-completion-20261223/openfast/iec-expanded
@@ -1592,6 +1622,10 @@ jobs:
                   if r.ok and hashlib.sha256(r.content).hexdigest()==h:
                       (dst/'bin'/n).write_bytes(r.content);break
                   if i==2:raise RuntimeError((n,r.status_code,len(r.content),'binary identity mismatch'))
+          import sys
+          sys.path.insert(0,str(P('research-code/research/wind-tower/cloud-completion-20261223/openfast/iec-expanded').resolve()))
+          from recover_pilot_loads import stage
+          print('Pinned tower source canonicalization',json.dumps(stage(P('source-repo'),dst)))
           print('Pinned original aeroelastic model and solver/controller binaries staged.')
           '@ | Set-Content -Encoding utf8 stage.py
           python stage.py
@@ -1637,7 +1671,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: c21244054cecbbbab7af54ac01da26f9041b0558
+          ref: a85fc7fbdd93c2c01efd3e1ffb70d80ccb65422c
           path: research-code
           sparse-checkout: |
             research/wind-tower/cloud-completion-20261223/openfast/iec-expanded
@@ -1700,6 +1734,10 @@ jobs:
                   if r.ok and hashlib.sha256(r.content).hexdigest()==h:
                       (dst/'bin'/n).write_bytes(r.content);break
                   if i==2:raise RuntimeError((n,r.status_code,len(r.content),'binary identity mismatch'))
+          import sys
+          sys.path.insert(0,str(P('research-code/research/wind-tower/cloud-completion-20261223/openfast/iec-expanded').resolve()))
+          from recover_pilot_loads import stage
+          print('Pinned tower source canonicalization',json.dumps(stage(P('source-repo'),dst)))
           print('Pinned original aeroelastic model and solver/controller binaries staged.')
           '@ | Set-Content -Encoding utf8 stage.py
           python stage.py
@@ -1745,7 +1783,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: c21244054cecbbbab7af54ac01da26f9041b0558
+          ref: a85fc7fbdd93c2c01efd3e1ffb70d80ccb65422c
           path: research-code
           sparse-checkout: |
             research/wind-tower/cloud-completion-20261223/openfast/iec-expanded
@@ -1808,6 +1846,10 @@ jobs:
                   if r.ok and hashlib.sha256(r.content).hexdigest()==h:
                       (dst/'bin'/n).write_bytes(r.content);break
                   if i==2:raise RuntimeError((n,r.status_code,len(r.content),'binary identity mismatch'))
+          import sys
+          sys.path.insert(0,str(P('research-code/research/wind-tower/cloud-completion-20261223/openfast/iec-expanded').resolve()))
+          from recover_pilot_loads import stage
+          print('Pinned tower source canonicalization',json.dumps(stage(P('source-repo'),dst)))
           print('Pinned original aeroelastic model and solver/controller binaries staged.')
           '@ | Set-Content -Encoding utf8 stage.py
           python stage.py
@@ -1853,7 +1895,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: c21244054cecbbbab7af54ac01da26f9041b0558
+          ref: a85fc7fbdd93c2c01efd3e1ffb70d80ccb65422c
           path: research-code
           sparse-checkout: |
             research/wind-tower/cloud-completion-20261223/openfast/iec-expanded
@@ -1930,6 +1972,10 @@ jobs:
                   if r.ok and hashlib.sha256(r.content).hexdigest()==h:
                       (dst/'bin'/n).write_bytes(r.content);break
                   if i==2:raise RuntimeError((n,r.status_code,len(r.content),'binary identity mismatch'))
+          import sys
+          sys.path.insert(0,str(P('research-code/research/wind-tower/cloud-completion-20261223/openfast/iec-expanded').resolve()))
+          from recover_pilot_loads import stage
+          print('Pinned tower source canonicalization',json.dumps(stage(P('source-repo'),dst)))
           print('Pinned original aeroelastic model and solver/controller binaries staged.')
           '@ | Set-Content -Encoding utf8 stage.py
           python stage.py
@@ -2017,7 +2063,7 @@ jobs:
               state=x.get('state','NOT_EXECUTED_OR_NO_RECEIPT')
               source=run;aid=(x.get('artifact') or {}).get('id','')
               if row['status']=='PILOT':
-                  state='REUSED_VERIFIED';source='51282257976'
+                  state='REUSED_VERIFIED';source='51293221161'
               if row['status']=='REUSE_VERIFIED_51240342314':
                   state='REUSED_VERIFIED';source='51240342314'
               output.append(dict(case_id=cid,speed_mps=row['speed_mps'],model=row['model'],seed=row['seed'],yaw_deg=row['yaw_deg'],phase=row['phase'],state=state,controller_state=x.get('controller_state',''),source_run_id=source,artifact_id=aid,
