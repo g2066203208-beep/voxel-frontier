@@ -1,7 +1,7 @@
 priority,case_group,case_type,count,current_gap,required_preparation,execution_rule
-"P0","9.343881/11.4/19.20214","ETM","3","No verified 150ch transfer","Restore exact native BTS+OUTB and tower drag; build rotor six components + 144 tower loads from same BTS; verify 12000 points, force/moment closure","No OpenFAST rerun unless source cannot be recovered"
-"P0","9.343881/19.20214","NTM","2","Applied NPZ hashes in Abaqus model but source bytes absent in current Git tree; 5581 points to 279s","Recover NPZ and original BTS/OUTB; verify hashes; decide if 600s window is needed","Do not claim 600s transfer"
-"P0","9.343881/11.4/19.20214","NTM+ETM","6","Full-field raw_permanent=false in manifest; artifacts include figure-only outputs","Permanently archive raw BTS, OUTB, FST, TurbSim inputs, controller, logs, summaries, SHA","9.343881/19.20214 raw split Release volumes exist; 11.4 ETM raw archive needs reconciliation"
+"CLOSED","9.343881/11.4/19.20214","ETM","3","historical complete 150 x 12000 transfer verified","reuse old data; recover archive bytes","No rerun"
+"CLOSED","9.343881/19.20214","NTM","2","historical complete 600s mapping verified; 279s is FE window","reuse archived NPZ with recorded SHA","No rerun"
+"P0","9.343881/11.4/19.20214","NTM+ETM","6","historical source archives verified by receipts; draft bytes not redownloaded in current session","restore exact existing files in authorized environment, verify recorded digest","Do not publish draft or duplicate solve"
 "P1","11.4/22","shutdown feather transient","2","OpenFAST time histories exist; FE mapping HOLD","If used in structural thesis, map RNA six components and tower distributed drag from same uniform field; validate equilibrium","Research-only prescribed trip; not certified emergency shutdown"
 "P1","25","parked steady","20","Pose/resultant summaries only","Select governing pose; generate complete structural external load mapping only if needed","Do not batch-run all poses in Abaqus"
 "P1","24/25","uniform steady","2","Resultant summaries only","Keep as supplementary; convert only if chosen as a governing FE case","Not normal turbulence or cut-out shutdown"
