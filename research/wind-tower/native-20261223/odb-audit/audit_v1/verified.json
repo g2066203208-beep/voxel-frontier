@@ -1,0 +1,32 @@
+{
+  "sha256": "be6fc06db08d2258e02fef1cfeccf46f9dba439db2b7b9773b39cfbdcb7a04ea",
+  "step": "E_TCU068_I7R",
+  "frames": 1901,
+  "samples": 19000,
+  "events": {
+    "flange": 853,
+    "outer": 853,
+    "concrete_tension": 853,
+    "steel": 853,
+    "top_displacement": 792,
+    "top_acceleration": 793
+  },
+  "event_seconds": {
+    "flange": 42.650001525878906,
+    "outer": 42.650001525878906,
+    "concrete_tension": 42.650001525878906,
+    "steel": 42.650001525878906,
+    "top_displacement": 39.599998474121094,
+    "top_acceleration": 39.650001525878906
+  },
+  "ips": 55296,
+  "tendons": 36,
+  "max_mpa": 457.77817643015936,
+  "delete_allowed": false,
+  "limitations": [
+    "No verified off-device ODB backup",
+    "No direct full-height section forces",
+    "No dynamic PEEQ or contact slip",
+    "Envelope sampled at field times; full dynamic flange tensors kept only for selected frames"
+  ]
+}
