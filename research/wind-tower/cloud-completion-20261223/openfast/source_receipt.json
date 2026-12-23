@@ -1,0 +1,106 @@
+{
+  "audit_date": "2026-12-23",
+  "main_branch": "research/advisor-highwind-prep-20261215",
+  "sources": [
+    {
+      "path": "public/thesis-studio/wind-figures/native/manifest.json",
+      "blob": "3745b0eb122f6eb747df923618e6c636f497c46f",
+      "ref": "research/advisor-highwind-prep-20261215"
+    },
+    {
+      "path": "public/thesis-studio/wind-figures/tower-drag/receipt.json",
+      "blob": "25f7555e8c9d82c63c875e7b108403327fadb7ac",
+      "ref": "research/advisor-highwind-prep-20261215"
+    },
+    {
+      "path": "public/thesis-studio/wind-figures/historical-control/receipt.json",
+      "blob": "6ee7e61ac444a6a754aadd732e9f545193f2a1ee",
+      "ref": "research/advisor-highwind-prep-20261215"
+    },
+    {
+      "path": "research/wind-tower/experiments/WIND36_FE_20261207/case_manifest.json",
+      "blob": "4547fc6e43e3a4c9610eab5832c7d3a13551b073",
+      "ref": "research/advisor-highwind-prep-20261215"
+    },
+    {
+      "path": "research/wind-tower/etm-transfer-20261223/verified_reports.json",
+      "blob": "68dd39dd1dfa7fb5723ebaa0a2da4537a47123c6",
+      "ref": "research/advisor-highwind-prep-20261215"
+    },
+    {
+      "path": "research/wind-tower/parked-ewm-20261222/README.md",
+      "blob": "f98edce03805402c8babc4893f61b4eba83fda8c",
+      "ref": "research/advisor-highwind-prep-20261215"
+    },
+    {
+      "path": "research/wind-tower/parked-ewm-20261222/native_reports.json",
+      "blob": "b2038bbf2c0a898b3be4719f518a10823aa57988",
+      "ref": "research/advisor-highwind-prep-20261215"
+    },
+    {
+      "path": "research/wind-tower/manuscript-history/2026-12-16-shutdown-transient/rated/config.json",
+      "blob": "617b57c6e8c1447da008a7189b76e96838dd76f0",
+      "ref": "research/advisor-highwind-prep-20261215"
+    },
+    {
+      "path": "research/wind-tower/manuscript-history/2026-12-16-shutdown-transient/highwind/config.json",
+      "blob": "4436458553e837c97082f5ccadcba6d5cc1e95ff",
+      "ref": "research/advisor-highwind-prep-20261215"
+    },
+    {
+      "path": "research/wind-tower/cloud-completion-20261223/ewm-fresh-results/completion.json",
+      "blob": "29b027472fbb18e5872765c035ef1bc7ce257004",
+      "ref": "research/advisor-highwind-prep-20261215"
+    },
+    {
+      "path": "research/wind-tower/cloud-completion-20261223/iec-wind-audit/parked-supplement-results/completion.json",
+      "blob": "80cda2da1fb00f9fa038d603b672eb5c4d33b221",
+      "ref": "research/advisor-highwind-prep-20261215"
+    },
+    {
+      "path": "research/wind-tower/cloud-completion-20261223/wind-results/steady_56_70_joint.csv",
+      "blob": "c297f60cfb8c19742a90faa16befa9a8d83df84c",
+      "ref": "research/advisor-highwind-prep-20261215"
+    },
+    {
+      "path": "research/wind-tower/cloud-completion-20261223/wind-results/steady_56_70_150ch.csv",
+      "blob": "5802b3ef8c9626e90c73798eb067ba286b497a2a",
+      "ref": "research/advisor-highwind-prep-20261215"
+    },
+    {
+      "path": "research/wind-tower/manuscript-history/2026-12-20-multispeed/new21/solve/A100/model.json",
+      "blob": "read at commit 58c0aa136c9c15f8ee569a5fb2bb82ec12abad22",
+      "ref": "58c0aa136c9c15f8ee569a5fb2bb82ec12abad22"
+    },
+    {
+      "path": "research/wind-tower/manuscript-history/2026-12-20-multispeed/new21/rated/input/rated.json",
+      "blob": "read at commit 58c0aa136c9c15f8ee569a5fb2bb82ec12abad22",
+      "ref": "58c0aa136c9c15f8ee569a5fb2bb82ec12abad22"
+    },
+    {
+      "path": "research/wind-tower/manuscript-history/2026-12-20-multispeed/new21/wind/native-full-15-NTM/transfer.json",
+      "blob": "read at commit 58c0aa136c9c15f8ee569a5fb2bb82ec12abad22",
+      "ref": "58c0aa136c9c15f8ee569a5fb2bb82ec12abad22"
+    },
+    {
+      "path": "research/wind-tower/manuscript-history/2026-12-20-multispeed/new21/wind/native-full-24-NTM/transfer.json",
+      "blob": "read at commit 58c0aa136c9c15f8ee569a5fb2bb82ec12abad22",
+      "ref": "58c0aa136c9c15f8ee569a5fb2bb82ec12abad22"
+    },
+    {
+      "path": "research/wind-tower/manuscript-history/2026-12-18-native-i9/data/H22.json",
+      "blob": "read at commit 58c0aa136c9c15f8ee569a5fb2bb82ec12abad22",
+      "ref": "58c0aa136c9c15f8ee569a5fb2bb82ec12abad22"
+    }
+  ],
+  "workflows": {
+    "ewm_original": "51225794247",
+    "ewm_recovery": "51235696205",
+    "iec_upflow": "51240342314"
+  },
+  "notes": [
+    "No new OpenFAST solve started during this inventory audit.",
+    "The six native-full cases 9.343881/11.4/19.20214 are marked raw_permanent=false in native manifest; draft Release volume assets exist for 9.343881 and 19.20214 NTM/ETM. 11.4 ETM raw archive still requires reconciliation.",
+    "All 56/70 steady cases are pose results, not dynamic 600s histories."
+  ]
+}
