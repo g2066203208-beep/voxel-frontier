@@ -22,3 +22,6 @@
 - ../wind-results/wind_completion.json（稳态56，旧恢复HOLD已由fresh结果接替）
 - 历史BASELINE.md、new21/rated/input/README.md（11.4两类映射与旧原生窗口）
 - workflow https://github.com/g2066203208-beep/voxel-frontier/actions/runs/51240342314
+
+## 最新回读：2026-12-23 15:21（北京时间）
+工作流51240342314的40、50和archive三项均success，completion.json确认两档验收，原先两项未完成已关闭。主矩阵14组动态和56组稳态外载准备均完成（70/70）。新增40/50实际平均来流倾角8.00404/8.00413°，每档12000点，原始同步塔身风阻峰值524.774/839.332 kN、112m以上外合矩峰值79.057/62.958 MNm。两档偏航不同，不将差值直接归因于风速。无新增Abaqus高风响应，不宣称全IEC合规。
