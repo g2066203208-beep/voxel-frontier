@@ -3262,7 +3262,7 @@
         {
           "id": "v17-modal-cross-check",
           "kind": "text",
-          "text": "独立OpenFAST候选模型的一阶塔架频率为0.132450 Hz，相对何泽瑜研究所列OpenFAST值0.1289 Hz偏差2.75%；该研究的Abaqus值为0.1361 Hz。不同模型的刚度、质量和边界参数可能不同，此比较仅作为一阶频率量级的交叉核对，不替代本文已完成的Abaqus模型前四阶及前三十阶模态计算，也不将外部高阶数据缺失列作新增计算任务。",
+          "text": "独立OpenFAST候选模型的一阶塔架频率为0.1325 Hz，相对何泽瑜研究所列OpenFAST值0.1289 Hz偏差2.75%（计算采用未舍入频率）；该研究的Abaqus一阶频率为0.1361 Hz。不同模型的刚度、质量及边界条件可能存在差异，外部直接数值对照限于一阶频率；本研究前四阶及前三十阶模态按照自身模型的频率与振型特征辨识。",
           "style": "Normal",
           "has_math": false,
           "has_media": false
@@ -7792,10 +7792,14 @@
         {
           "id": "v17-parked-existing",
           "kind": "text",
-          "text": "40、50 m/s停驻代表工况采用三叶片90°顺桨、偏航15°、初始方位30°及单个随机种子。原生OpenFAST结果的塔顶位移峰值分别为1.3201和2.0585 m，塔底合弯矩峰值分别为196.824和310.971 MN·m。这是原生简化气弹模型结果，不能代替完整混塔精细有限元响应。40、50 m/s湍流与56、70 m/s稳态极端风必须分别标识。",
+          "text": "40、50 m/s停驻代表工况采用三叶片90°顺桨、偏航15°、初始方位30°及单个随机种子。原生OpenFAST简化气弹模型关闭塔身气动，其塔顶水平位移峰值分别为1.3201和2.0585 m，塔底水平合弯矩峰值分别为196.824和310.971 MN·m。该原生结果仅反映上述风轮气动输入下的模型响应。随后分别重新生成两档风场并完成风轮求解和全塔风阻同步映射。两档各取12000个时刻，共150个载荷通道，实际求解前后的风场SHA-256一致。未施加结构起始渐增的全塔水平风阻峰值分别为534.695和858.166 kN，112 m以上外合弯矩峰值分别为67.040和105.157 MN·m；该外载合矩不等于考虑惯性与自重后的结构内力。40、50 m/s为湍流极端风，56、70 m/s为稳态极端风。",
           "style": "Normal",
           "has_math": false,
-          "has_media": false
+          "has_media": false,
+          "evidence_scope": {
+            "kind": "native and synchronized postprocess evidence",
+            "source": "research/wind-tower/cloud-completion-20261223/ewm-fresh-results"
+          }
         },
         {
           "id": "ml18-combination-head",
@@ -8221,6 +8225,30 @@
           "evidence_scope": {
             "kind": "direct calculated spectrum",
             "source": "research/wind-tower/cloud-completion-20261223/seismic-results/exact_spectrum_summary.json"
+          }
+        },
+        {
+          "id": "v17-iec-parameter-audit",
+          "kind": "text",
+          "style": "Normal",
+          "has_math": false,
+          "has_media": false,
+          "text": "以I-A风机等级作为代表性假定，参考IEC 61400-1:2019及AMD1:2025对风况参数与设计载荷工况进行区分。原有TurbSim采用IEC第三版选项和Kaimal模型；A类NTM的纵向标准差目标公式及所采用的ETM参数与上述参考参数一致。历史9.344、11.400和19.202 m/s各有六个NTM、六个ETM随机实现，36个原生结果的时间窗与输出身份已核查，但该批未输出完整风轮气动六分量及塔身分布风力，不作为完整有限元荷载输入。现行同源映射的五档运行代表样本及两档停驻代表样本用于比较条件响应，均不等同于满足完整IEC设计载荷统计要求。场址等级、来流上倾、偏航正负边界、停机保护及极值统计需按研究适用范围另行核对。",
+          "evidence_scope": {
+            "kind": "archived numerical evidence",
+            "source": "research/wind-tower/cloud-completion-20261223/iec-wind-audit/iec_clause_matrix.csv"
+          }
+        },
+        {
+          "id": "v17-iec-six-seed-results",
+          "kind": "text",
+          "style": "Normal",
+          "has_math": false,
+          "has_media": false,
+          "text": "根据历史同档六个随机实现，分别统计各时程峰值。9.344、11.400及19.202 m/s下，NTM的塔底Y向弯矩分量绝对峰值的样本均值分别为271.201、290.198和217.362 MN·m，ETM相应为309.941、322.191和253.844 MN·m。该统计反映历史风轮气动驱动模型在不同随机实现下的条件响应，不作为完整塔身外荷载或五十年一遇设计载荷。",
+          "evidence_scope": {
+            "kind": "archived numerical evidence",
+            "source": "research/wind-tower/cloud-completion-20261223/iec-wind-audit/historical_seed_statistics.csv"
           }
         },
         {
@@ -8724,6 +8752,18 @@
           "style": "Normal",
           "has_math": false,
           "has_media": false
+        },
+        {
+          "id": "v17-tcu068-native",
+          "kind": "text",
+          "style": "Normal",
+          "has_math": false,
+          "has_media": false,
+          "text": "为进一步核查七度罕遇研究情景的高需求记录，采用TCU068双水平地震动，原处理时程共同调幅0.9228498855303817，X、Z向PGA分别为4.698736和3.333011 m/s²，步长0.005 s，共19000点，时长94.995 s。保留原构造与IR120各自的预压、自重平衡及30阶模态分析，输入同一地震动，未施加风荷载。原构造塔顶水平相对位移峰值为6.4478 m，水平绝对加速度峰值为7.2207 m/s²；IR120对应为6.4508 m和7.2200 m/s²。原构造BF8筛选结果的位移峰值为5.5744 m，与上述精细模型有差异；前者为降阶筛选，后者为同波详细模型线性动力响应，不构成实验验证。仅一条地震记录的结果不代表该情景七波统计，也不能预测罕遇地震下的实际大变形或倒塌。",
+          "evidence_scope": {
+            "kind": "reported native Abaqus completed pair; full ODB remains local",
+            "source": "research/wind-tower/native-20261223/IR120_TCU068/results.json"
+          }
         },
         {
           "id": "b0728",
@@ -12950,6 +12990,18 @@
           }
         },
         {
+          "id": "v17-tcu068-flange",
+          "kind": "text",
+          "style": "Normal",
+          "has_math": false,
+          "has_media": false,
+          "text": "在七度罕遇TCU068双水平纯震的原改配对分析中，全法兰合成Mises应力的0.05 s保存帧峰值由457.78降至431.53 MPa，降幅5.73%，两者均发生在42.65 s、4974号单元第8积分点（半径约1.728 m）；半径不小于2.35 m的外缘峰值由398.06升至400.31 MPa。考虑原、改模型315、295 MPa的名义屈服输入，全区峰值应力比分别为1.4533和1.4628。内环加厚方案包含厚度及配套几何、材料厚度分档的变化，不能将响应差异完全归因于厚度单一因素。重力平衡末态最大等效塑性应变由0.001521降至0.000981，不代表动力过程中的塑性演化。全场采样峰值与48个选定积分点0.005 s高频结果的搜索集合不同。该记录进一步揭示局部应力重分布，不能据此认定安全裕度提高；需在控制工况下验证非线性材料响应及实际传力条件。",
+          "evidence_scope": {
+            "kind": "reported native Abaqus completed pair; linear modal perturbation",
+            "source": "research/wind-tower/native-20261223/IR120_TCU068/results.json"
+          }
+        },
+        {
           "kind": "h2",
           "text": "5.5 可能破坏形式与模型适用范围",
           "id": "reset-risk",
@@ -14144,7 +14196,7 @@
     "version": "V31-R52-17",
     "date": "2026-12-23",
     "base_commit": "58c0aa136c9c15f8ee569a5fb2bb82ec12abad22",
-    "scope": "继承V16六章结构；补充已核验ETM、停驻原生OpenFAST结果、九情景直接反应谱、63纯震和126风震BF8筛选、既有结合部初态证据及异常限制。仅研究源稿，待最终图表排版和精细有限元。；第五章补充基于96点初始轴向应力的全环逐点复核。；按导师A11、A36—A38完成12对单风、单震、组合工况的3000对保存帧应力重分布、控制区带与名义应力比复核。",
+    "scope": "继承V16六章结构；补充已核验ETM、停驻原生OpenFAST结果、九情景直接反应谱、63纯震和126风震BF8筛选、既有结合部初态证据及异常限制。仅研究源稿，待最终图表排版和精细有限元。；第五章补充基于96点初始轴向应力的全环逐点复核。；按导师A11、A36—A38完成12对单风、单震、组合工况的3000对保存帧应力重分布、控制区带与名义应力比复核。；新增TCU068原改原生配对、IEC参数与历史36种子证据审计及40/50同步荷载成果；未完成完整DLC与非线性验证。",
     "evidence": "research/wind-tower/cloud-completion-20261223"
   },
   "publication_state": {
