@@ -1,0 +1,11 @@
+{
+  "speed_mps": 25,
+  "verified_input_cases": 12,
+  "verified_value_count": 21600000,
+  "candidate_decks": 24,
+  "selected_union": 4,
+  "BF8_damping": 0.01,
+  "native_datacheck": false,
+  "native_solver": false,
+  "model_scope": "BF8 is screening only; 25 m/s conditional continuous generation, 40/50 locked parked; rotor+separate tower drag one-way loads. No new OpenFAST solve or native FE solve."
+}
