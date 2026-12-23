@@ -1,0 +1,33 @@
+{
+  "figure": "4-18",
+  "wind": "NTM",
+  "model_mm": 100,
+  "time_interval_s": [
+    30,
+    278.995
+  ],
+  "rp_height_m": 160,
+  "rp_dt_s": 0.005,
+  "section_and_plate_frames": 250,
+  "combination": "I7R EQ07 at step time 30 s",
+  "W11": "linear reconstruction; no legacy dynamic GRAV contribution",
+  "display": "paired peaks, not necessarily simultaneous; horizontal positions are unrounded",
+  "source_sha256": {
+    "rated/results/checks.json": "7056f7c5551b06b84439fb887ba51023f28ecadec4a1457bed03577303ec1365",
+    "rated/results/peaks.csv": "1f3103c0bed35e06e4d9d3f59d74060c498eef34830f8b5b4e71ecc526918b2b",
+    "rated/results/five_speed.csv": "a915cc7c2463bdad34d02edaa0eede592c8aa346aa5ff72c98cbe2e4d6325367",
+    "rated/results/sections.csv": "69d112e6bc8ffda100b391259865a2eafedf3f158b47d80ff5a62f0ac6c8e6a9"
+  },
+  "script_sha256": "b2e80366257d05be06f31d6289781e03c3d091d82dc2f9fb8dc0a25621b43913",
+  "png_sha256": "b9c03ff565080321e052ab6e675616a3046699e4e175d826f540581a84b8802e",
+  "csv_sha256": "28b9d75503eda8def8f01d2965d4566f28aa39ea636c80b5ae6aa5f1065fe50b",
+  "width_cm": 14.5,
+  "dpi": 450,
+  "pixels": [
+    2568,
+    1822
+  ],
+  "records": 20,
+  "checked_text_boxes": 46,
+  "rendered_text_within_page_and_disjoint": true
+}

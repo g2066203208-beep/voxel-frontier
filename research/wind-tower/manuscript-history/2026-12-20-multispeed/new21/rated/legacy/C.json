@@ -1,0 +1,99 @@
+{
+  "release_id": 484239687,
+  "asset_id": 900500697,
+  "archive_name": "A52i9_C_20261218.zip",
+  "archive_sha256_from_manifest": "48ed2d7be7b242aa83bbd34ffe9542fc92463c60788e39934f05a252a40c65ae",
+  "C_input_sha256": "13e1e66803399617e7ba91c09c5719c16ebc1b889278ffb21126101938075841",
+  "C_dat_sha256": "d160488e993e6e9c8c06fe319def24a900d9a2202fd2b750958a4d0483e450bf",
+  "C_source_sha256": "5f4c9f1168412f0c516510260b9e608ca05d1246f025b8d35f5116f9fbe9d821",
+  "i9_build_commit": "255a8f9c5ab4187ac61144dfd511aadcf413a33a",
+  "i9_build_sha256": "2627df839056f30ffd30476c5b966c81be2b8b1c79c52a156e6b7c770116e876",
+  "A_input_sha256": "d861b30815e11ca2079ff58bede38cf8cac147ced540078c7c34f55fae6773fd",
+  "C100_direct_download": false,
+  "C100_line_endings": "CRLF",
+  "C100_bytes": 70536136,
+  "C100_reconstructed_sha256": "4a245a569e89b03d46cf3e955baf9d8c37fdd43a83cbbcc78128b8a495b6b947",
+  "matches_source_and_manifest": true,
+  "i9_build_lines": {
+    "12": "for k in 'WC':",
+    "14": "assert len(re.findall('(?im)^\\\\*Equation',y))==108 and y.count('*Cload,')==150 and y.count('*Base Motion')==(2 if k=='C' else 0)",
+    "15": "assert y[y.index('*Initial Conditions, type=STRESS'):]==x[x.index('*Initial Conditions, type=STRESS'):]",
+    "16": "old='0.005,600.000' if k=='C' else '0.005,600.0,1e-7,0.005';assert y.count('\\n'+old+'\\n')==1",
+    "17": "y=y.replace('\\n'+old+'\\n','\\n0.005,110.000\\n');d=P(k);d.mkdir(exist_ok=True);f=d/'run.inp';assert not f.exists();f.write_bytes(y.encode());z=dict(original=sha(files[k]),IR120=sha(files['I']),input_sha256=sha(f),duration=110,dt=.005,wind_cloads=150,changes=['FLANGE_SOLID','PT_36X15P2','Q355 flange material','modal step data 0.005,110.000'],version=2025,cpus=5,memory='3200 mb');print(z);(d/'source.json').write_text(json.dumps(z,indent=2))"
+  },
+  "C_dat_lines": {
+    "4494": "S T E P       4     M O D A L   D Y N A M I C   A N A L Y S I S",
+    "4500": "TIME INCREMENT IS                                    5.000E-03",
+    "4501": "TIME PERIOD IS                                        110.",
+    "4503": "THIS IS A LINEAR PERTURBATION STEP.",
+    "4504": "ALL LOADS ARE DEFINED AS CHANGE IN LOAD TO THE REFERENCE STATE"
+  },
+  "C": {
+    "step": "R4_WIND600_EQ04",
+    "duration_s": 110,
+    "dynamic_gravity": true,
+    "dynamic_GRAV_data_lines": 1,
+    "wind_cloads": 150,
+    "wind_mapping_sha256": "6e8f2d29fc646c18bc9b0a7e1b1b610a84e9c06292605f34b5bab3d9c2f7e111",
+    "EQ04_axes": [
+      "X",
+      "Z"
+    ],
+    "EQ04_record_time_s": [
+      30.0,
+      109.995
+    ],
+    "EQ04_samples_per_axis": 16000,
+    "input_lines": {
+      "511374": "*Amplitude, name=EQ04_X, time=STEP TIME",
+      "515376": "*Amplitude, name=EQ04_Z, time=STEP TIME",
+      "519548": "*Step, name=Gravity, nlgeom=NO, inc=2000, unsymm=YES",
+      "519556": "*Dload, op=NEW",
+      "519557": ", GRAV, 9.81, 0., -1., 0.",
+      "519703": "*Step, name=R4_WIND600_EQ04, perturbation",
+      "519705": "*Modal Dynamic",
+      "519706": "0.005,110.000",
+      "520158": "*Cload, op=NEW, amplitude=R55_RNA_MZ",
+      "520159": "SET_RNA_RP, 6, 1.",
+      "520163": "*Dload, op=NEW",
+      "520165": "*Dload, op=NEW",
+      "520166": ", GRAV, 9.81, 0., -1., 0.",
+      "520231": "*Base Motion, dof=1, type=ACCELERATION, amplitude=EQ04_X",
+      "520232": "*Base Motion, dof=3, type=ACCELERATION, amplitude=EQ04_Z"
+    }
+  },
+  "C100": {
+    "step": "R4_WIND600_EQ04",
+    "duration_s": 600,
+    "dynamic_gravity": true,
+    "dynamic_GRAV_data_lines": 1,
+    "wind_cloads": 150,
+    "wind_mapping_sha256": "6e8f2d29fc646c18bc9b0a7e1b1b610a84e9c06292605f34b5bab3d9c2f7e111",
+    "EQ04_axes": [
+      "X",
+      "Z"
+    ],
+    "EQ04_record_time_s": [
+      30.0,
+      109.995
+    ],
+    "EQ04_samples_per_axis": 16000,
+    "input_lines": {
+      "511374": "*Amplitude, name=EQ04_X, time=STEP TIME",
+      "515376": "*Amplitude, name=EQ04_Z, time=STEP TIME",
+      "519548": "*Step, name=Gravity, nlgeom=NO, inc=2000, unsymm=YES",
+      "519556": "*Dload, op=NEW",
+      "519557": ", GRAV, 9.81, 0., -1., 0.",
+      "519703": "*Step, name=R4_WIND600_EQ04, perturbation",
+      "519705": "*Modal Dynamic",
+      "519706": "0.005,600.000",
+      "520158": "*Cload, op=NEW, amplitude=R55_RNA_MZ",
+      "520159": "SET_RNA_RP, 6, 1.",
+      "520163": "*Dload, op=NEW",
+      "520165": "*Dload, op=NEW",
+      "520166": ", GRAV, 9.81, 0., -1., 0.",
+      "520231": "*Base Motion, dof=1, type=ACCELERATION, amplitude=EQ04_X",
+      "520232": "*Base Motion, dof=3, type=ACCELERATION, amplitude=EQ04_Z"
+    }
+  }
+}

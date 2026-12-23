@@ -1,0 +1,11 @@
+{
+  "check_complete": true,
+  "dat_sha256": "5264fe7dad3b328e9ac0011db4d75b9a34ee4b4b4040bcfbc5df0a66b2f5904d",
+  "warnings": [
+    "Interpretation of input data is new with this release: modal dynamics step 4 is taking its velocity initial condition from the initial conditions without the CONTINUE=YES parameter",
+    "Interpretation of input data is new with this release: modal dynamics step 5 is taking its velocity initial condition from the initial conditions without the CONTINUE=YES parameter",
+    "Interpretation of input data is new with this release: modal dynamics step 6 is taking its velocity initial condition from the initial conditions without the CONTINUE=YES parameter",
+    "Interpretation of input data is new with this release: modal dynamics step 7 is taking its velocity initial condition from the initial conditions without the CONTINUE=YES parameter"
+  ],
+  "meaning": "Each modal dynamics step starts from the initial velocity without inheriting the preceding perturbation step."
+}

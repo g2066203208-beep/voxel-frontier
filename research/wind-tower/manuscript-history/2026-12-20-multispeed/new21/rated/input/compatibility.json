@@ -1,0 +1,48 @@
+{
+  "stored_BTS_sha256": "548695c6f8f4241643291624eef4ced091b1b4186d43faad4ea9cb98df3121e1",
+  "raw_rated_BTS_reopened": false,
+  "paired_wind_identity": "archived hash agreement (TurbSim audit / OpenFAST configuration / tower table)",
+  "common_seed": 20261124,
+  "openfast_binary": "0cc8147fdda188365b8eacda8a831e74fafef59440d71185d66c3272af9e176a",
+  "rosco_binary": "7aebb0d2166c0cc095d11c2b7bc13da136547c557b0f331dcdce84fe181802aa",
+  "same_fst": "bb2d3a85c24295b0fb171f1e706bbc35fa2a1d65409ffb7f52391a1695c7bf05",
+  "same_aerodyn": "b0eb8d059af4dcad7d82e28c3460cf3384b9218cbdc094c0195fc3992ec732b7",
+  "samples": 12000,
+  "dt_s": 0.05,
+  "channels": 150,
+  "cases": {
+    "9.343881": {
+      "changed_input_lines": [
+        40
+      ],
+      "source_sha256": "14986b90a17487342ce274ecd0c26c3f69aa6e9dbeee9570422df3688f417653"
+    },
+    "11.4": {
+      "changed_input_lines": [],
+      "source_sha256": "c62ab14d1ed31022b41d0e446fb10673bf5ccdc965813936fc6221f781080cb8"
+    },
+    "15": {
+      "changed_input_lines": [
+        40
+      ],
+      "source_sha256": "d193d8ab0bd209873aaf1126dd60a9044e3dfa917478e3e8e6d191ec98aef4ce"
+    },
+    "19.20214": {
+      "changed_input_lines": [
+        40
+      ],
+      "source_sha256": "2b7f7770622c01bd0537b22ee790f590927f0e666f324659a0985bc91f44a544"
+    },
+    "24": {
+      "changed_input_lines": [
+        40
+      ],
+      "source_sha256": "b8f195e17de268bdd984afa01aae5418443db603c71684026a6fa8c9bf4344af"
+    }
+  },
+  "legacy_export_range_s": [
+    0,
+    110
+  ],
+  "legacy_export_n": 22001
+}

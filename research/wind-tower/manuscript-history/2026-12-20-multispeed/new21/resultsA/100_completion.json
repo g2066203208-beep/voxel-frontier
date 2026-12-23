@@ -1,0 +1,55 @@
+{
+  "solver": "Abaqus/Standard 2025",
+  "tag": "A",
+  "thickness_mm": 100,
+  "model_sha256": "d861b30815e11ca2079ff58bede38cf8cac147ced540078c7c34f55fae6773fd",
+  "restart_input_sha256": "d7363a7355fed99597a36bff6383786cf6a8d9a0a9c554f7879ba316955517a9",
+  "sta_sha256": "6c5dda727bd5803d83d8b85f2804a86c865c9588aebb7558a9a235f4fbb2bd57",
+  "msg_sha256": "967064cb009ef5a61a29e88d80e1662f6105f057ce66231f13b5125780fe1fe5",
+  "dat_sha256": "a22957f1e5448308690cd1ba4cd30fb0256159e75151c1c3e5e70d5a93a2fbef",
+  "gravity_odb_sha256": "18b7ae4e181ff552b1970d38848c1a25d5c4ceafa2300d7ca80abf765faa0c13",
+  "dynamic_odb_sha256": "f4d94f13364bbba83cef5ae6d4215c43c8a309d8ee0f50b899041d268a8cbe74",
+  "dynamic_odb_bytes": 1965296344,
+  "step_samples_including_zero": {
+    "4": 49800,
+    "5": 55800,
+    "6": 55800,
+    "7": 55800,
+    "8": 55800
+  },
+  "final_sta_lines": {
+    "4": "4 49799   1     0     0     0  2.00       249.       0.005000",
+    "5": "5 55799   1     0     0     0  2.00       279.       0.005000",
+    "6": "6 55799   1     0     0     0  2.00       279.       0.005000",
+    "7": "7 55799   1     0     0     0  2.00       279.       0.005000",
+    "8": "8 55799   1     0     0     0  2.00       279.       0.005000"
+  },
+  "sta_exit": " THE ANALYSIS HAS COMPLETED SUCCESSFULLY",
+  "completion": "Abaqus JOB cont COMPLETED",
+  "messages": [
+    "5  WARNING MESSAGES DURING USER INPUT PROCESSING",
+    "0  WARNING MESSAGES DURING ANALYSIS",
+    "0  ANALYSIS WARNINGS ARE NUMERICAL PROBLEM MESSAGES",
+    "0  ANALYSIS WARNINGS ARE NEGATIVE EIGENVALUE MESSAGES",
+    "0  ERROR MESSAGES"
+  ],
+  "history_sha256": {
+    "C09_hist.npz": "c05842d35e834680fd81b95d388a006db6c7cff949a39e116b8c7c4b452d40ba",
+    "C09_points.npz": "bb6a0595be5263b9b0ed51d1039731cade6d3fb51136ee2f802ee94b4d353fc6",
+    "C09_reference.npz": "7f1cec2219ebfb97a7f65773cc56e90862e4112d8545d88dbb8e45feabe00875",
+    "C19_hist.npz": "b6830adbabe056bf0ab938f1ddc0f161c694a5646f85287e3c78919f0a016a23",
+    "C19_points.npz": "a4b55e69b8802943b3971f3078f7d31d45a3dd9bf67eac478f722ed5843e1a4d",
+    "C19_reference.npz": "8ae34ab57bce1a9c63fba0f6fbdc55583d22b0873c239e2f2224363967048e0f",
+    "E07_hist.npz": "17098f207073685621bf6101b8fc575ca267626f57b8ec8962f0ca6e82bd3124",
+    "E07_points.npz": "bf37528c4200b3bd98cd6e3530b96daa25efa58def476d09c9d59c028a0e9946",
+    "E07_reference.npz": "8d1604a103df1c91237f298cc67af7dd99739f7a44b401a19a173e2ec119d867",
+    "gravity.npz": "3dcea0a110080648387442bdf4e31d15df8ad87cdc45110c4ae016fc032c433d",
+    "section_fields.npz": "c7ea4e3e07e4db2b2843a8c63014cec0e5466a1f8485918ddb5c3ff29b93bbd9",
+    "W09_hist.npz": "9dd6b1b1ff0a56a75650c16550ca005e16efea350c4649fcf1230331a6ec8a25",
+    "W09_points.npz": "f38ec330d898d605ad7fddb50f5ccbcdfcd9fe3f0073f55e7bf69ea07fb77e33",
+    "W09_reference.npz": "3354dc3636c2d2de5e3f0eae2c7c130d9da3f47ac0c6e7b7b7ba904e4c5b5a24",
+    "W19_hist.npz": "f287cc3aa0a054bf2f286d28d52f47f2bced0367195ad911b8f6d156feaa1323",
+    "W19_points.npz": "ce8250acc883c8e547c7c5c01567ffba9695d6d4ab080f37ec01b47409e0a83b",
+    "W19_reference.npz": "b2ee5aafaccbbb325b81228b61b0493e5244ad449c1de6545f50f6c165234200"
+  }
+}

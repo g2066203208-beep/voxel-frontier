@@ -1,0 +1,58 @@
+{
+  "commit": "255a8f9c5ab4187ac61144dfd511aadcf413a33a",
+  "scope": "hub-axis OUTB and separate R54 global-axis CSV",
+  "results": [
+    {
+      "case": "NTM",
+      "base": "public/thesis-studio/wind-figures/blade-aero/NTM/",
+      "sha256": "f69a6bf3f8f337fd2190ef6a43d891f6da7f0f4ccd30e5e7fd8e641d4b54570d",
+      "bytes": 33191310,
+      "channels": 1381,
+      "samples": 12001,
+      "t0": 100.0,
+      "end_s": 700.0,
+      "rotor_channels": [
+        "RtAeroFxh",
+        "RtAeroFyh",
+        "RtAeroFzh",
+        "RtAeroMxh",
+        "RtAeroMyh",
+        "RtAeroMzh"
+      ],
+      "csv_sha256": "a281033e99bae40aee58b185f16df76c7a37b9e7489d2593e04d1ecf7d82e9b9",
+      "outb_max_abs_error": 0.0,
+      "R54_csv_sha256": "0361388e12db5e354397b9e01410b6da6df1adad5cfeb60b3a6b19a2bbf60298",
+      "R54_OUTB_source_sha256": "781a0de9d31d63ae3341165ee892ef01082f141ca405576814ba0fe0eac4f79a",
+      "between_run_max_norm_diff_N_Nm": [
+        15.618944293353707,
+        440.9184947963804
+      ]
+    },
+    {
+      "case": "1ETM",
+      "base": "public/thesis-studio/wind-figures/blade-aero/1ETM/",
+      "sha256": "4a3dd4264d4277a13a5baa693f99a28c33856026e6e4170d3e1ff646cdb31292",
+      "bytes": 33191310,
+      "channels": 1381,
+      "samples": 12001,
+      "t0": 100.0,
+      "end_s": 700.0,
+      "rotor_channels": [
+        "RtAeroFxh",
+        "RtAeroFyh",
+        "RtAeroFzh",
+        "RtAeroMxh",
+        "RtAeroMyh",
+        "RtAeroMzh"
+      ],
+      "csv_sha256": "05bcc8c5e234697013eda936b6e0ec0efa2deb72ed3e950536cb0a323b7abe7b",
+      "outb_max_abs_error": 0.0,
+      "R54_csv_sha256": "4415effc84305a2f7512c633abddbc93c38e0a0a0fc5c182d8ac0f0f762734b5",
+      "R54_OUTB_source_sha256": "af6db9d02c6a886689b8ae429b0ac3778d3a27c947f8f58883cbb5566c09d049",
+      "between_run_max_norm_diff_N_Nm": [
+        23.066775486338884,
+        694.0397384222597
+      ]
+    }
+  ]
+}

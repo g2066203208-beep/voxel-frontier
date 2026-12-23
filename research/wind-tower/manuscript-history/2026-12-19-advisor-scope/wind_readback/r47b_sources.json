@@ -1,0 +1,42 @@
+{
+  "repo": "g2066203208-beep/voxel-frontier",
+  "run": 45616279438,
+  "artifacts": {
+    "NTM": {
+      "id": 15023014362,
+      "name": "r47b-global-NTM-700s",
+      "source_zip_sha256": "00b7c9631de1fa40a569c64fd84be1b0b38a3757e5af6065390253f0afc3ec73",
+      "bytes": 31952413,
+      "member_digests": {
+        "case/DTU_10MW_RWT.fst": "bb2d3a85c24295b0fb171f1e706bbc35fa2a1d65409ffb7f52391a1695c7bf05",
+        "case/Rotor/DTU_10MW_RWT_AeroDyn15.dat": "b0eb8d059af4dcad7d82e28c3460cf3384b9218cbdc094c0195fc3992ec732b7",
+        "case/DTU_10MW_RWT.outb": "781a0de9d31d63ae3341165ee892ef01082f141ca405576814ba0fe0eac4f79a",
+        "global_hub_wrench.csv": "f2f66d74bbfa6c080e4987b032fa772af4db1aa158169d37774417ac41d5f77c",
+        "global_wrench_receipt.json": "a4908feb5c42f52d57ad3efcda40fe730d502a4c87301739c054f7ede3a578ad",
+        "native.log": "e2b202629f611f831ebe65b550f69ff85a0fd11b3775030b0fb8bd7b980f8108",
+        "output_only_patch.json": "952f9609ce97cd8f4cf4c80768f697a9fde7085a3341f46b700e9b15026318d3",
+        "run_config.json": "549558d8f6c7c34a1385ac15142d444fe124f74dad8b5f156a5ce6e31baa4703",
+        "source_receipt.json": "a596771443c85e2625cda0569d1a0803653c9218cd5b3d2d4cb69d52ab901262"
+      },
+      "wind_sha256_from_config": "548695c6f8f4241643291624eef4ced091b1b4186d43faad4ea9cb98df3121e1"
+    },
+    "1ETM": {
+      "id": 15024656047,
+      "name": "r47b-global-1ETM-700s",
+      "source_zip_sha256": "8b8b68c9a17aaebc4c6b3e508f63078dd12879a0fb76698c2949b91d16c257fa",
+      "bytes": 32067767,
+      "member_digests": {
+        "case/DTU_10MW_RWT.fst": "bb2d3a85c24295b0fb171f1e706bbc35fa2a1d65409ffb7f52391a1695c7bf05",
+        "case/DTU_10MW_RWT.outb": "af6db9d02c6a886689b8ae429b0ac3778d3a27c947f8f58883cbb5566c09d049",
+        "case/Rotor/DTU_10MW_RWT_AeroDyn15.dat": "b0eb8d059af4dcad7d82e28c3460cf3384b9218cbdc094c0195fc3992ec732b7",
+        "global_hub_wrench.csv": "f11f3b4468e0d079bd280aeb57d40a14aad7b7c507b924e3311623c43712d238",
+        "global_wrench_receipt.json": "5da1731fbddfd2d223c4a6efe9f33b5b39f8d0f58f2131b0d0ef6a7d68a5c40d",
+        "native.log": "389bb8fef345e69ad899e7f16dd99846c429693ad062e3e95e1bc4c71d6ef417",
+        "output_only_patch.json": "952f9609ce97cd8f4cf4c80768f697a9fde7085a3341f46b700e9b15026318d3",
+        "run_config.json": "0d3905011860ef0a03cec8f2b5feeb0dbecf88d021d8cb1b67b8a45ac2f0228b",
+        "source_receipt.json": "a596771443c85e2625cda0569d1a0803653c9218cd5b3d2d4cb69d52ab901262"
+      },
+      "wind_sha256_from_config": "235d1224cc3f0d0b282e9fb94647ca5b507c8c37b6256bf056f02dbabfb3b04e"
+    }
+  }
+}

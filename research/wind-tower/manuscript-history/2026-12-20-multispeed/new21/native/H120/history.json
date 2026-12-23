@@ -1,0 +1,22 @@
+{
+  "name": "R52_H120_history_20261221.zip",
+  "bytes": 1814722,
+  "sha256": "dcfc9875721df6e690c5e1adace53642679f551be1c3911cb2cc6d6a269aea7b",
+  "contents_sha256": {
+    "H120_reference.npz": "49f6e020b6007fcfd99106b4c4381510b4bba21d3418b86c0131f0149e7875a9"
+  },
+  "restore": "Concatenate the numbered parts in order. Verify SHA-256 before extraction. Verify each extracted file against contents_sha256.",
+  "parts": [
+    {
+      "id": 914092459,
+      "name": "R52_H120_history_20261221.zip.001",
+      "size": 1814722,
+      "digest": "sha256:dcfc9875721df6e690c5e1adace53642679f551be1c3911cb2cc6d6a269aea7b",
+      "url": "https://api.github.com/repos/g2066203208-beep/voxel-frontier/releases/assets/914092459",
+      "state": "uploaded",
+      "release_id": 484239687,
+      "draft": true,
+      "verified_server_digest": true
+    }
+  ]
+}

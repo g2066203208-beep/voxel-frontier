@@ -1,0 +1,19 @@
+{
+  "base": "A120",
+  "base_inp": "1487db866106b62d027538055bc8961c110e8c447276d5a35e5eda4d4684a2c0",
+  "standalone_inp": "b7839a801bfa9d68fdbac113da6fe53eafa085c54a18f98078cbce193767fdd2",
+  "restart_inp": "e6f9ea960ab088ecce76dc97850c35df06d5b689ee76c1be05bb9455692ae7b4",
+  "inherited_amplitudes": [
+    "CE_X",
+    "CE_Z"
+  ],
+  "added_wind_amplitudes": 300,
+  "source_files": {
+    "run.mdl": "7eae8dff1e6079c764c2f936274f9d1ec454edd2c671381f8b710db3cce29ce9",
+    "run.stt": "be20b09e321aa130f339c05418a6403d4f23504707e714a7959bb3a9e9ce9cae",
+    "run.res": "868eede4ad1ce703c826fc8c888babb27a6ce6d0888bcd4ac602aa818575eccc",
+    "run.prt": "60fed76f88c6ce64ea1a6f5c5a43ec9000a8dbe6d6d3a08d3f9a0a1444749863",
+    "run.sim": "6dc7324c4a99fa67f48d6157442b2d130ea8c9db8d98ffbbfe993fe0172bf4de",
+    "run.odb": "f3999836bca61a438afa98c547d6361937dabb140e01eef453a9179a525df0da"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "source_sha256": "ace2e7446090b518beaa9b6b2654314f60b3e84f189cdd23cc2f506cc498e870",
+  "geom_sha256": "4d70f6399cfc7c8cf59ceff4d525fc82e3e372de8f04201b7207511c9367188a",
+  "inputs": [
+    {
+      "case": "native-full-9.343881-NTM",
+      "field_sha256": "61cda188390e308fa446bdcefc125e17018ac48531b1b16159cfc70683451ef2",
+      "input_sha256": "cae19370cdcfdd0d53a1ddfa40dfe27354a2123959a8a3394068b1cbe8c2ea4b",
+      "grid": [
+        8,
+        51,
+        51,
+        16,
+        14000
+      ],
+      "reference_height_m": 161.36880493164062,
+      "actual_Uref_mps": 9.343880653381348,
+      "checksum_input_log": "5feec03d963d910720668aa259516bdbf4af3aca85445ac3e282796ad03ef808",
+      "area_m2": 212.00263752426662,
+      "independent_force_rel": 2.080049401755328e-06,
+      "independent_moment_rel": 3.5237474471052727e-06,
+      "first_centerline_below_m": 109.36880493164062,
+      "first_centerline_above_m": 113.36880493164062
+    },
+    {
+      "case": "native-full-15-NTM",
+      "field_sha256": "51457dc483a900991d1ffb73c05f565d16d071f0274c7424669de6f7f3814e2b",
+      "input_sha256": "9673215dd79275e60c91dc404060a86f520bb4d90e8164c21b7fe2c2c0b49631",
+      "grid": [
+        8,
+        51,
+        51,
+        16,
+        14000
+      ],
+      "reference_height_m": 161.36880493164062,
+      "actual_Uref_mps": 15.0,
+      "checksum_input_log": "52bd7d5a83849eb76962f911fbd07d2f7e6af1754e05972386037cae0c896f03",
+      "area_m2": 212.00263752426662,
+      "independent_force_rel": 1.80226154471539e-06,
+      "independent_moment_rel": 3.0183951036468917e-06,
+      "first_centerline_below_m": 109.36880493164062,
+      "first_centerline_above_m": 113.36880493164062
+    },
+    {
+      "case": "native-full-19.20214-NTM",
+      "field_sha256": "4f350cc5093f27706aa3bda1dc849c7f59eaeab4833dbfcbb11f757567c9b67a",
+      "input_sha256": "1516943e1f39bf5763e7db31ebf109fdf0e3616bdf0c5c0dd518bd21190bd006",
+      "grid": [
+        8,
+        51,
+        51,
+        16,
+        14000
+      ],
+      "reference_height_m": 161.36880493164062,
+      "actual_Uref_mps": 19.20214080810547,
+      "checksum_input_log": "ea31f349494601dcfe14034bf42201072fa938b4856f44ee3765801daa25c204",
+      "area_m2": 212.00263752426662,
+      "independent_force_rel": 1.7448308439551783e-06,
+      "independent_moment_rel": 2.803147177018349e-06,
+      "first_centerline_below_m": 109.36880493164062,
+      "first_centerline_above_m": 113.36880493164062
+    },
+    {
+      "case": "native-full-24-NTM",
+      "field_sha256": "7709c47ac446ed3ee7b3e9c2aafb10d620d4c8c89f213de19eebe15cbe7a87f9",
+      "input_sha256": "c27f847644981237ea14c076fc0ee08ff9dfd34428b7fbd3a41ce89f92c1ebed",
+      "grid": [
+        8,
+        51,
+        51,
+        16,
+        14000
+      ],
+      "reference_height_m": 161.36880493164062,
+      "actual_Uref_mps": 24.0,
+      "checksum_input_log": "7a48b543b087750ad98b91092189768bab806ae8af2c884782bc9f8c855f7be0",
+      "area_m2": 212.00263752426662,
+      "independent_force_rel": 1.6922923457039618e-06,
+      "independent_moment_rel": 2.631693456316836e-06,
+      "first_centerline_below_m": 109.36880493164062,
+      "first_centerline_above_m": 113.36880493164062
+    }
+  ]
+}

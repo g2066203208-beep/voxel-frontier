@@ -1,0 +1,46 @@
+{
+  "key": "native-full-24-NTM",
+  "solver": "OpenFAST 3.5.3",
+  "duration_s": 700,
+  "first_s": 100.0,
+  "dt_s": 0.05,
+  "samples": 12001,
+  "channels": 1387,
+  "bts_sha256": "7709c47ac446ed3ee7b3e9c2aafb10d620d4c8c89f213de19eebe15cbe7a87f9",
+  "outb_sha256": "640b52c03f4f85f91339c43bac67f3c71bd7b5c47847238232d2b9a046c74f53",
+  "log_sha256": "7241ee4d7d8c35e0dcee298c1a9754b5e6d1bfca6b460e1a9d5add8048caf2d8",
+  "F_N": {
+    "max_norm_error": 15.926240141736344,
+    "R47B_limit": 21.518117274538188
+  },
+  "M_Nm": {
+    "max_norm_error": 912.9624937772751,
+    "R47B_limit": 1163.5575849813474
+  },
+  "Wind1VelX": {
+    "unit": "(m/s)",
+    "min": 12.123577105583488,
+    "max": 36.110482000038246,
+    "mean": 24.140966072536536
+  },
+  "RotSpeed": {
+    "unit": "(rpm)",
+    "min": 7.171593915651033,
+    "max": 11.75429330329364,
+    "mean": 9.620662574297507
+  },
+  "BldPitch1": {
+    "unit": "(deg)",
+    "min": 17.23317298227273,
+    "max": 25.144372304936272,
+    "mean": 21.852419214226963
+  },
+  "GenPwr": {
+    "unit": "(kW)",
+    "min": 7446.003132199622,
+    "max": 12310.61992761664,
+    "mean": 10021.524366065396
+  },
+  "mean_Fx_N": 516308.6183175581,
+  "csv_sha256": "af9d33e40088d1d2cd18db5fee0315175222fe3bf0f586a49719fe6fe7687ea4"
+}

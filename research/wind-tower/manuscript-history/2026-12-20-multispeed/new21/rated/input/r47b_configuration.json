@@ -1,0 +1,15 @@
+{
+  "type": "NTM",
+  "duration_s": 700.0,
+  "wind_sha256": "548695c6f8f4241643291624eef4ced091b1b4186d43faad4ea9cb98df3121e1",
+  "exe_sha256": "0cc8147fdda188365b8eacda8a831e74fafef59440d71185d66c3272af9e176a",
+  "controller_sha256": "7aebb0d2166c0cc095d11c2b7bc13da136547c557b0f331dcdce84fe181802aa",
+  "controller": "ROSCO 2.6.0 version replacement, byte identity to historical DLL unverified",
+  "AeroDyn_outputs": "RtAero six-component hub wrench; all blade nodes legacy local Fx Fy Mm Fn Ft Fl Fd VRel Alpha",
+  "TwrAero": false,
+  "scope": "new inflow, historical reduced structure, not REV22 or mapped FE load",
+  "source_git_blob": "02a1bab10890323813209870212f1dcbdd1b63ac",
+  "source_sha256": "549558d8f6c7c34a1385ac15142d444fe124f74dad8b5f156a5ce6e31baa4703",
+  "source_path": "public/thesis-studio/inp-archive/R47_RNA_WIND_GATE/global/NTM/run_config.json",
+  "source_ref": "255a8f9c5ab4187ac61144dfd511aadcf413a33a"
+}

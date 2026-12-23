@@ -1,0 +1,261 @@
+{
+  "coordinates": "775dd89d2bc7250906ad1fa436d42e2e4e3ac1104cbfcae4219fb254e3405bab",
+  "models": {
+    "A": {
+      "field_sha256": "c7ea4e3e07e4db2b2843a8c63014cec0e5466a1f8485918ddb5c3ff29b93bbd9",
+      "input_sha256": "d861b30815e11ca2079ff58bede38cf8cac147ced540078c7c34f55fae6773fd",
+      "order": {
+        "C09": {
+          "names": [
+            "S11",
+            "S22",
+            "S33",
+            "S12",
+            "S13",
+            "S23"
+          ],
+          "time_s": 278.9949951171875
+        },
+        "Gravity": {
+          "names": [
+            "S11",
+            "S22",
+            "S33",
+            "S12",
+            "S13",
+            "S23"
+          ],
+          "time_s": 1.0
+        },
+        "W19": {
+          "names": [
+            "S11",
+            "S22",
+            "S33",
+            "S12",
+            "S13",
+            "S23"
+          ],
+          "time_s": 278.9949951171875
+        }
+      },
+      "ratio": null,
+      "retained": {
+        "A_C09.npz": "6f22a954d1d8d59e90509b3f21440e62c2936411a9ed667c027391832f8aabd0",
+        "A_C19.npz": "efe20f18b019887ab33c02dd07768e2b04fd3e32eac562f115622fef0b84fa0a",
+        "A_E07.npz": "0cfa9483158d08dc4feab5d8ba36cbab2c375316fa997b3cb77f28396c091f89",
+        "A_W09.npz": "8c41914578ae4f4e0792376610d885c1f8b6f8b5ef2a2f254073c224657641bc",
+        "A_W19.npz": "494369f6ef6fca46b05a08e23a8261dd9527424396755270d34845bc61bc7b35"
+      }
+    },
+    "A120": {
+      "field_sha256": "c738f56e688f243492a5c48366e302649c2dea8bcdbcd0a461bb6e0a15334599",
+      "input_sha256": "1487db866106b62d027538055bc8961c110e8c447276d5a35e5eda4d4684a2c0",
+      "order": {
+        "C09": {
+          "names": [
+            "S11",
+            "S22",
+            "S33",
+            "S12",
+            "S13",
+            "S23"
+          ],
+          "time_s": 278.9949951171875
+        },
+        "Gravity": {
+          "names": [
+            "S11",
+            "S22",
+            "S33",
+            "S12",
+            "S13",
+            "S23"
+          ],
+          "time_s": 1.0
+        },
+        "W19": {
+          "names": [
+            "S11",
+            "S22",
+            "S33",
+            "S12",
+            "S13",
+            "S23"
+          ],
+          "time_s": 278.9949951171875
+        }
+      },
+      "ratio": null,
+      "retained": {
+        "A120_C09.npz": "0fde6cc43a0b3216d2a4c897d85d7bf3f704e10d995cf22eb4c4073658cfdbf3",
+        "A120_C19.npz": "017a909ff17cfc3d611655b74a02b0be9b095452f10dccfb832381ef33b5070b",
+        "A120_E07.npz": "9467c60e41c9d4c1371971bc5a6d18fa9d3f81469c887fc40a73e5aa36732ca4",
+        "A120_W09.npz": "98ae0b8a14782df5db4cc52ac7347febfd40f7f14e3dff0dd5c7556f8c2dee85",
+        "A120_W19.npz": "e8b93e0ff95d97f19884e6b3f59e5d7bb4dd41d27d1e22762200132b23357a80"
+      }
+    },
+    "B": {
+      "field_sha256": "bd003507c763807f4a9ffc704c6bf3cc89b16691b0fa428e3ea92c6c21c89514",
+      "input_sha256": "c1b007e6a3d34e57b66ca26500878577513507bb0cccfa98c2a568e8562a0fc1",
+      "order": {
+        "C24": {
+          "names": [
+            "S11",
+            "S22",
+            "S33",
+            "S12",
+            "S13",
+            "S23"
+          ],
+          "time_s": 278.9949951171875
+        },
+        "Gravity": {
+          "names": [
+            "S11",
+            "S22",
+            "S33",
+            "S12",
+            "S13",
+            "S23"
+          ],
+          "time_s": 1.0
+        },
+        "W15": {
+          "names": [
+            "S11",
+            "S22",
+            "S33",
+            "S12",
+            "S13",
+            "S23"
+          ],
+          "time_s": 278.9949951171875
+        }
+      },
+      "ratio": null,
+      "retained": {
+        "B_C15.npz": "c147c60c520918d390146fc096d47b54c0511365c0be3a05f32e4119f34b21e4",
+        "B_C24.npz": "38dea9e947346eb6aaf5cb713d117e699a57076b6bf55069d4b5752844a133a3",
+        "B_W15.npz": "18497d9771854cad17b3d38038412b46a585a2e3a1e82ec09b305cd5e8dae27b",
+        "B_W24.npz": "9b9fa544df07141f48b4c43569bdb4758cacf2c7deb580e7232944ea66c55b95"
+      }
+    },
+    "B120": {
+      "field_sha256": "2891f040eb9c74b74ce4680eba7c359b8ffdad5a4b704ebe41265e0bd5de2295",
+      "input_sha256": "b7839a801bfa9d68fdbac113da6fe53eafa085c54a18f98078cbce193767fdd2",
+      "order": {
+        "C24": {
+          "names": [
+            "S11",
+            "S22",
+            "S33",
+            "S12",
+            "S13",
+            "S23"
+          ],
+          "time_s": 278.9949951171875
+        },
+        "Gravity": {
+          "names": [
+            "S11",
+            "S22",
+            "S33",
+            "S12",
+            "S13",
+            "S23"
+          ],
+          "time_s": 1.0
+        },
+        "W15": {
+          "names": [
+            "S11",
+            "S22",
+            "S33",
+            "S12",
+            "S13",
+            "S23"
+          ],
+          "time_s": 278.9949951171875
+        }
+      },
+      "ratio": null,
+      "retained": {
+        "B120_C15.npz": "7ae32c4ce423f5f00aa96f287c6a8d3c7fdfac995733f1057e375f91eb8591f7",
+        "B120_C24.npz": "328a1dc1fbf1385680de7c94929b2922b91caa2d19227b5ac2c97e40e7af0bde",
+        "B120_W15.npz": "f3f02d7ac2282941f17cc63c8c027361760d827617e83f4d63793044203663ad",
+        "B120_W24.npz": "eb525c5a8e2afe4b3930b36d7b525a39d3d423e085e2240389bcbd1b34efda51"
+      }
+    },
+    "R": {
+      "field_sha256": "74d336ec9e5d3a0dd29d5e3a2041fc4a170d9152e7cb1e6a9af7e086e9c11f43",
+      "input_sha256": "ea8a559f04a203d9504c549f59af99ed01cd839a1b5951b03ee622aea1a7e91c",
+      "order": {
+        "C11": [
+          "S11",
+          "S22",
+          "S33",
+          "S12",
+          "S13",
+          "S23"
+        ],
+        "E07": [
+          "S11",
+          "S22",
+          "S33",
+          "S12",
+          "S13",
+          "S23"
+        ],
+        "F11": [
+          "S11",
+          "S22",
+          "S33",
+          "S12",
+          "S13",
+          "S23"
+        ]
+      },
+      "ratio": 0.15483617069309716,
+      "retained": {
+        "R_C11.npz": "fc310b6bc9d3535c6dc1430c373375cc44ee9ce71ea0be1bcdee98fe5873a616",
+        "R_F11.npz": "3f7008bd430a4b60cf98c27aac217060020e949de07118d8466a7944da5d927d"
+      }
+    },
+    "R120": {
+      "field_sha256": "b7bbad0c0ec1037dcbba4df5d760f99d20d7fff1a40c6b9c60f6a737de74cc0a",
+      "input_sha256": "d96f434b43ad39925df4ee07034faa0522db0642c921ac7e4163ae4c4d97c3ab",
+      "order": {
+        "C11": [
+          "S11",
+          "S22",
+          "S33",
+          "S12",
+          "S13",
+          "S23"
+        ],
+        "E07": [
+          "S11",
+          "S22",
+          "S33",
+          "S12",
+          "S13",
+          "S23"
+        ],
+        "F11": [
+          "S11",
+          "S22",
+          "S33",
+          "S12",
+          "S13",
+          "S23"
+        ]
+      },
+      "ratio": 0.15483617069309716,
+      "retained": {
+        "R120_C11.npz": "15be437e56c1c5d121e134e41235742c82dc5c55fe1641893c76b7af2f4bd374",
+        "R120_F11.npz": "3584238c13fd7a7d50de98f5c44a96187b661fffeb77bdb6fc9727b435969910"
+      }
+    }
+  }
+}

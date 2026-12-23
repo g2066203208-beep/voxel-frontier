@@ -1,0 +1,233 @@
+{
+  "name": "R52_H120_dynamic_20261221.zip",
+  "bytes": 951149705,
+  "sha256": "d6728bf87980291f967128618eab63793c6b3b62630b975958d0abcfa5130cb6",
+  "contents_sha256": {
+    "cont.inp": "3258e82f1ec2d2f772a53dbe6e90e16cda743147c1ccae90842ca8d1061dece2",
+    "cont.odb": "4c829e10276d2d7972c6300b41d428a0a7cd826e3357da67634a39cb8c925837",
+    "cont.sta": "0c1bf7b01dd20aba758f1acd68ba42ffacbc540bce4bfb6bfdb135e08c1e0031"
+  },
+  "restore": "Concatenate the numbered parts in order. Verify SHA-256 before extraction. Verify each extracted file against contents_sha256.",
+  "parts": [
+    {
+      "id": 914086036,
+      "name": "R52_H120_dynamic_20261221.zip.001",
+      "size": 48234496,
+      "digest": "sha256:7138274af1e98f0f5191c6c1b406d5ee5b4ddddd128e0fb52e3dd9b3832d18a8",
+      "url": "https://api.github.com/repos/g2066203208-beep/voxel-frontier/releases/assets/914086036",
+      "state": "uploaded",
+      "release_id": 484239687,
+      "draft": true,
+      "verified_server_digest": true
+    },
+    {
+      "id": 914082546,
+      "name": "R52_H120_dynamic_20261221.zip.002",
+      "size": 48234496,
+      "digest": "sha256:754238fb89fed3ff8d4945cb5d40085c6d00677e95d62e4609e203ebb7253b6e",
+      "url": "https://api.github.com/repos/g2066203208-beep/voxel-frontier/releases/assets/914082546",
+      "state": "uploaded",
+      "release_id": 484239687,
+      "draft": true,
+      "verified_server_digest": true
+    },
+    {
+      "id": 914084635,
+      "name": "R52_H120_dynamic_20261221.zip.003",
+      "size": 48234496,
+      "digest": "sha256:1df5c40276009a78080d6745d2f8d4152124efa4cb4d2a9fdb09bcd3638562bb",
+      "url": "https://api.github.com/repos/g2066203208-beep/voxel-frontier/releases/assets/914084635",
+      "state": "uploaded",
+      "release_id": 484239687,
+      "draft": true,
+      "verified_server_digest": true
+    },
+    {
+      "id": 914088540,
+      "name": "R52_H120_dynamic_20261221.zip.004",
+      "size": 48234496,
+      "digest": "sha256:c66349b202cb3ae2aa745a7895719004370b95d7c480452afcbfa5a9208bfadc",
+      "url": "https://api.github.com/repos/g2066203208-beep/voxel-frontier/releases/assets/914088540",
+      "state": "uploaded",
+      "release_id": 484239687,
+      "draft": true,
+      "verified_server_digest": true
+    },
+    {
+      "id": 914088727,
+      "name": "R52_H120_dynamic_20261221.zip.005",
+      "size": 48234496,
+      "digest": "sha256:e6e06dab030991fb271f31744c1e30edae0ed60c8592b300d376ca6964776121",
+      "url": "https://api.github.com/repos/g2066203208-beep/voxel-frontier/releases/assets/914088727",
+      "state": "uploaded",
+      "release_id": 484239687,
+      "draft": true,
+      "verified_server_digest": true
+    },
+    {
+      "id": 914092544,
+      "name": "R52_H120_dynamic_20261221.zip.006",
+      "size": 48234496,
+      "digest": "sha256:03a0460af8c7048f7659df78fde33a69826e8f2e696e9f4cc4c50887b231e016",
+      "url": "https://api.github.com/repos/g2066203208-beep/voxel-frontier/releases/assets/914092544",
+      "state": "uploaded",
+      "release_id": 484239687,
+      "draft": true,
+      "verified_server_digest": true
+    },
+    {
+      "id": 914092638,
+      "name": "R52_H120_dynamic_20261221.zip.007",
+      "size": 48234496,
+      "digest": "sha256:c5be73f8611c86ed80682565eaaa456feb8c4200f66c98393f081770c83ecf50",
+      "url": "https://api.github.com/repos/g2066203208-beep/voxel-frontier/releases/assets/914092638",
+      "state": "uploaded",
+      "release_id": 484239687,
+      "draft": true,
+      "verified_server_digest": true
+    },
+    {
+      "id": 914095454,
+      "name": "R52_H120_dynamic_20261221.zip.008",
+      "size": 48234496,
+      "digest": "sha256:48e3492cf8b939adfd32c55169c2083d4bf4c5f64a8d564712b471e769fd7e4a",
+      "url": "https://api.github.com/repos/g2066203208-beep/voxel-frontier/releases/assets/914095454",
+      "state": "uploaded",
+      "release_id": 484239687,
+      "draft": true,
+      "verified_server_digest": true
+    },
+    {
+      "id": 914096507,
+      "name": "R52_H120_dynamic_20261221.zip.009",
+      "size": 48234496,
+      "digest": "sha256:8451d522f0d35f634dcbf889c24f77a40290c1b59d66898585be5cb96c472f69",
+      "url": "https://api.github.com/repos/g2066203208-beep/voxel-frontier/releases/assets/914096507",
+      "state": "uploaded",
+      "release_id": 484239687,
+      "draft": true,
+      "verified_server_digest": true
+    },
+    {
+      "id": 914098020,
+      "name": "R52_H120_dynamic_20261221.zip.010",
+      "size": 48234496,
+      "digest": "sha256:e0da08401b70090d86a354fff8c7345e3a87ce551a8736238020303a20f4bac2",
+      "url": "https://api.github.com/repos/g2066203208-beep/voxel-frontier/releases/assets/914098020",
+      "state": "uploaded",
+      "release_id": 484239687,
+      "draft": true,
+      "verified_server_digest": true
+    },
+    {
+      "id": 914099411,
+      "name": "R52_H120_dynamic_20261221.zip.011",
+      "size": 48234496,
+      "digest": "sha256:7b0d1bf1148bc1aef00d604cea1bdb686822acf91ed4df146986ee860258b8e7",
+      "url": "https://api.github.com/repos/g2066203208-beep/voxel-frontier/releases/assets/914099411",
+      "state": "uploaded",
+      "release_id": 484239687,
+      "draft": true,
+      "verified_server_digest": true
+    },
+    {
+      "id": 914127216,
+      "name": "R52_H120_dynamic_20261221.zip.012",
+      "size": 48234496,
+      "digest": "sha256:bd369d9e3df3443664c86fce10c5c1685801592ca027693524ca632eb449fddd",
+      "url": "https://api.github.com/repos/g2066203208-beep/voxel-frontier/releases/assets/914127216",
+      "state": "uploaded",
+      "release_id": 484239687,
+      "draft": true,
+      "verified_server_digest": true
+    },
+    {
+      "id": 914103409,
+      "name": "R52_H120_dynamic_20261221.zip.013",
+      "size": 48234496,
+      "digest": "sha256:9a3ead68f2f07711f159cb9e942d413a5adba38e98b27a832a15ae119c6ab84f",
+      "url": "https://api.github.com/repos/g2066203208-beep/voxel-frontier/releases/assets/914103409",
+      "state": "uploaded",
+      "release_id": 484239687,
+      "draft": true,
+      "verified_server_digest": true
+    },
+    {
+      "id": 914114120,
+      "name": "R52_H120_dynamic_20261221.zip.014",
+      "size": 48234496,
+      "digest": "sha256:0b2e3530752a0d1d83040c24b189b77c6a7b2dad29bad3c6c1d8595abfacd837",
+      "url": "https://api.github.com/repos/g2066203208-beep/voxel-frontier/releases/assets/914114120",
+      "state": "uploaded",
+      "release_id": 484239687,
+      "draft": true,
+      "verified_server_digest": true
+    },
+    {
+      "id": 914111841,
+      "name": "R52_H120_dynamic_20261221.zip.015",
+      "size": 48234496,
+      "digest": "sha256:b9d07a7e8ba4c4e3295188e0272cfd6f9fd63af90ecd82d8b25c533622fb5477",
+      "url": "https://api.github.com/repos/g2066203208-beep/voxel-frontier/releases/assets/914111841",
+      "state": "uploaded",
+      "release_id": 484239687,
+      "draft": true,
+      "verified_server_digest": true
+    },
+    {
+      "id": 914146335,
+      "name": "R52_H120_dynamic_20261221_verified.zip.016",
+      "size": 48234496,
+      "digest": "sha256:c96110643353789b6e75a922b6863e7a8b0fb69db345968cdc027f1cb486879e",
+      "url": "https://api.github.com/repos/g2066203208-beep/voxel-frontier/releases/assets/914146335",
+      "state": "uploaded",
+      "release_id": 484239687,
+      "draft": true,
+      "verified_server_digest": true
+    },
+    {
+      "id": 914130093,
+      "name": "R52_H120_dynamic_20261221.zip.017",
+      "size": 48234496,
+      "digest": "sha256:8c2758f7956ddcc79b40fb03c4952e1a2125e7f952198bcc1753a1808feb53ca",
+      "url": "https://api.github.com/repos/g2066203208-beep/voxel-frontier/releases/assets/914130093",
+      "state": "uploaded",
+      "release_id": 484239687,
+      "draft": true,
+      "verified_server_digest": true
+    },
+    {
+      "id": 914130325,
+      "name": "R52_H120_dynamic_20261221.zip.018",
+      "size": 48234496,
+      "digest": "sha256:9be1e44c4fc2c0c5b73dcc21fd49cb40e2409cdbd53a61e50da34724b1e4b56b",
+      "url": "https://api.github.com/repos/g2066203208-beep/voxel-frontier/releases/assets/914130325",
+      "state": "uploaded",
+      "release_id": 484239687,
+      "draft": true,
+      "verified_server_digest": true
+    },
+    {
+      "id": 914133034,
+      "name": "R52_H120_dynamic_20261221.zip.019",
+      "size": 48234496,
+      "digest": "sha256:5e73eb19f2b3d55904acf6d1b811e7b96f02447ba1a3c7ab0eada2af7b85a709",
+      "url": "https://api.github.com/repos/g2066203208-beep/voxel-frontier/releases/assets/914133034",
+      "state": "uploaded",
+      "release_id": 484239687,
+      "draft": true,
+      "verified_server_digest": true
+    },
+    {
+      "id": 914148165,
+      "name": "R52_H120_dynamic_20261221_verified.zip.020",
+      "size": 34694281,
+      "digest": "sha256:7b0833b8bda079fe0bc72e28b04a695238d773dd4cc1a768b28531132b187c2a",
+      "url": "https://api.github.com/repos/g2066203208-beep/voxel-frontier/releases/assets/914148165",
+      "state": "uploaded",
+      "release_id": 484239687,
+      "draft": true,
+      "verified_server_digest": true
+    }
+  ]
+}

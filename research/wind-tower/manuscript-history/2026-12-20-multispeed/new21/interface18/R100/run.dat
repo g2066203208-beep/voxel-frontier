@@ -1,0 +1,2830 @@
+1
+
+   Abaqus 2025                                  Date 21-Dec-2026   Time 20:09:34
+   For use by Supplied by Team-SolidSQUAD under license from Dassault Systemes or its subsidiary.
+
+
+
+                         The Abaqus Software is a product of:
+
+                           Dassault Systemes Americas Corp.
+                           1301 Atwood Avenue, Suite 101W
+                              Johnston, RI 02919, USA
+ 
+
+
+                   The Abaqus Software is available only under license
+                   from Dassault Systemes or its subsidiary and may be
+                   used or reproduced only in accordance with the terms
+                   of such license.
+ 
+                          On machine DESKTOP-1MEIMCL 
+                          you are authorized to run
+                          Abaqus/Standard until 31-Dec-2055
+
+                          Your site id is:  
+
+
+ 
+                    For assistance or any other information you may
+                    obtain contact information for your local office
+                    from the world wide web at:
+
+                      https://www.3ds.com/products-services/simulia/services-support/
+
+ 
+                * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * 
+                *                                                         * 
+                *                   *****************                     * 
+                *                   *  N O T I C E  *                     * 
+                *                   *****************                     * 
+                *                                                         * 
+                *                                                         * 
+                *                       Abaqus 2025                       * 
+                *                                                         * 
+                *       BUILD ID: 2024_09_20-21.00.46 RELr427 198590      * 
+                *                                                         * 
+                *                                                         * 
+                *  Please make sure you are using                         * 
+                *  release Abaqus 2025 manuals                            * 
+                *  plus the notes accompanying this release.              * 
+                *                                                         * 
+                *                                                         * 
+                *                                                         * 
+                *                                                         * 
+                * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * 
+
+
+ 
+
+
+
+     PROCESSING PART, INSTANCE, AND ASSEMBLY INFORMATION
+   *******************************************************
+
+
+     END PROCESSING PART, INSTANCE, AND ASSEMBLY INFORMATION
+   ***********************************************************
+
+
+
+
+     OPTIONS BEING PROCESSED
+   ***************************
+
+
+  *Element, type=C3D8R
+  *Elset, elset=ASSEMBLY_CSEG_31-1_FACE_BOTTOM
+  *Elset, elset=ASSEMBLY_CSEG_31-1_FACE_TOP
+  *Elset, elset=ASSEMBLY_CSEG_31-1_SET_ALL
+  *Elset, elset=ASSEMBLY_CSEG_31-1__SURF_BOTTOM_S6
+  *Elset, elset=ASSEMBLY_CSEG_31-1__SURF_TOP_S4
+  *Element, type=C3D8I
+  *Elset, elset=ASSEMBLY_FLANGE_SOLID-1_BEARING_BOTTOM
+  *Elset, elset=ASSEMBLY_FLANGE_SOLID-1_PLATE_TOP
+  *Elset, elset=ASSEMBLY_FLANGE_SOLID-1_SET_ALL
+  *Elset, elset=ASSEMBLY_FLANGE_SOLID-1__SURF_BEARING_S1
+  *Elset, elset=ASSEMBLY_FLANGE_SOLID-1__SURF_TOP_S2
+  *Element, type=C3D8I
+  *Elset, elset=ASSEMBLY_SSEG_01-1_FACE_BOTTOM
+  *Elset, elset=ASSEMBLY_SSEG_01-1_FACE_TOP
+  *Elset, elset=ASSEMBLY_SSEG_01-1_SET_ALL
+  *Elset, elset=ASSEMBLY_SSEG_01-1__SURF_BOTTOM_S6
+  *Elset, elset=ASSEMBLY_SSEG_01-1__SURF_TOP_S4
+  *Element, type=T3D2
+  *Elset, elset=ASSEMBLY_PT_36X15P2-1_SET_PT_ALL_ELEMS
+  *Elset, elset=ASSEMBLY_PT_36X15P2-1_SET_PT_ALL_GEOM
+  *heading
+          Joint at Y=112 m. Local displacement-driven PT and gravity test.                                                                                                                                                                                                                                                                                                                                                                                                                                                                
+  *material, name=C65
+  *damping, alpha=0.014523, beta=0.00342442
+  *density
+  *elastic
+  *material, name=Q355_FLANGE_PLATE_T100
+  *damping, alpha=0.014523, beta=0.00342442
+  *density
+  *elastic
+  *plastic
+  *material, name=Q355_TOWER_T16_40
+  *damping, alpha=0.014523, beta=0.00342442
+  *density
+  *elastic
+  *plastic, hardening=KINEMATIC
+  *material, name=STRAND_1860
+  *damping, alpha=0.014523, beta=0.00342442
+  *density
+  *elastic
+  *initialconditions, type=STRESS
+  *solidsection, elset=ASSEMBLY_CSEG_31-1_SET_ALL, material=C65
+  *solidsection, elset=ASSEMBLY_FLANGE_SOLID-1_SET_ALL, material=Q355_FLANGE_PLATE_T100
+  *solidsection, elset=ASSEMBLY_SSEG_01-1_SET_ALL, material=Q355_TOWER_T16_40
+  *solidsection, elset=ASSEMBLY_PT_36X15P2-1_SET_PT_ALL_GEOM, material=STRAND_1860
+  *solidsection, elset=ASSEMBLY_CSEG_31-1_SET_ALL, material=C65
+  *solidsection, elset=ASSEMBLY_FLANGE_SOLID-1_SET_ALL, material=Q355_FLANGE_PLATE_T100
+  *solidsection, elset=ASSEMBLY_SSEG_01-1_SET_ALL, material=Q355_TOWER_T16_40
+  *solidsection, elset=ASSEMBLY_PT_36X15P2-1_SET_PT_ALL_GEOM, material=STRAND_1860
+
+ ***WARNING: FOR TWO-DIMENSIONAL MODELS, IF A NON-UNITY THICKNESS IS SPECIFIED 
+             FOR TWO-DIMENSIONAL SOLID ELEMENTS AND THESE ELEMENTS ARE INVOLVED 
+             IN AN INTERACTION SUCH AS CONTACT, THE SAME THICKNESS SHOULD BE 
+             SPECIFIED FOR THE OUT-OF-PLANE THICKNESS OF THE CORRESPONDING 
+             SURFACE UNDER *SURFACE INTERACTION.
+  *tie, name=ASSEMBLY_TIE_C31_FLANGE-1, positiontolerance=0.0001, adjust=NO
+  *tie, name=ASSEMBLY_TIE_S01_FLANGE-1, positiontolerance=0.0001, adjust=NO
+  *surface, type=ELEMENT, name=ASSEMBLY_CSEG_31-1_SURF_BOTTOM
+  *surface, type=ELEMENT, name=ASSEMBLY_CSEG_31-1_SURF_TOP
+  *surface, type=ELEMENT, name=ASSEMBLY_FLANGE_SOLID-1_SURF_BEARING
+  *surface, type=ELEMENT, name=ASSEMBLY_FLANGE_SOLID-1_SURF_TOP
+  *surface, type=ELEMENT, name=ASSEMBLY_SSEG_01-1_SURF_BOTTOM
+  *surface, type=ELEMENT, name=ASSEMBLY_SSEG_01-1_SURF_TOP
+  *tie, name=ASSEMBLY_TIE_C31_FLANGE-1, positiontolerance=0.0001, adjust=NO
+  *tie, name=ASSEMBLY_TIE_S01_FLANGE-1, positiontolerance=0.0001, adjust=NO
+  *surface, type=ELEMENT, name=ASSEMBLY_CSEG_31-1_SURF_BOTTOM
+  *surface, type=ELEMENT, name=ASSEMBLY_CSEG_31-1_SURF_TOP
+  *surface, type=ELEMENT, name=ASSEMBLY_FLANGE_SOLID-1_SURF_BEARING
+  *surface, type=ELEMENT, name=ASSEMBLY_FLANGE_SOLID-1_SURF_TOP
+  *surface, type=ELEMENT, name=ASSEMBLY_SSEG_01-1_SURF_BOTTOM
+  *surface, type=ELEMENT, name=ASSEMBLY_SSEG_01-1_SURF_TOP
+  *surface, type=ELEMENT, name=ASSEMBLY_CSEG_31-1_SURF_BOTTOM
+  *surface, type=ELEMENT, name=ASSEMBLY_CSEG_31-1_SURF_TOP
+  *surface, type=ELEMENT, name=ASSEMBLY_FLANGE_SOLID-1_SURF_BEARING
+  *surface, type=ELEMENT, name=ASSEMBLY_FLANGE_SOLID-1_SURF_TOP
+  *surface, type=ELEMENT, name=ASSEMBLY_SSEG_01-1_SURF_BOTTOM
+  *surface, type=ELEMENT, name=ASSEMBLY_SSEG_01-1_SURF_TOP
+  *tie, name=ASSEMBLY_TIE_C31_FLANGE-1, positiontolerance=0.0001, adjust=NO
+  *tie, name=ASSEMBLY_TIE_S01_FLANGE-1, positiontolerance=0.0001, adjust=NO
+  *tie, name=ASSEMBLY_TIE_C31_FLANGE-1, positiontolerance=0.0001, adjust=NO
+  *tie, name=ASSEMBLY_TIE_S01_FLANGE-1, positiontolerance=0.0001, adjust=NO
+  *initialconditions, type=STRESS
+  *boundary
+  *boundary, amplitude=ACUT_C11
+  *boundary, amplitude=ACUT_C12
+  *boundary, amplitude=ACUT_C13
+  *boundary, amplitude=ACUT_C41
+  *boundary, amplitude=ACUT_C42
+  *boundary, amplitude=ACUT_C43
+  *boundary, amplitude=ACUT_C71
+  *boundary, amplitude=ACUT_C72
+  *boundary, amplitude=ACUT_C73
+  *boundary, amplitude=ACUT_C101
+  *boundary, amplitude=ACUT_C102
+  *boundary, amplitude=ACUT_C103
+  *boundary, amplitude=ACUT_C131
+  *boundary, amplitude=ACUT_C132
+  *boundary, amplitude=ACUT_C133
+  *boundary, amplitude=ACUT_C161
+  *boundary, amplitude=ACUT_C162
+  *boundary, amplitude=ACUT_C163
+  *boundary, amplitude=ACUT_C191
+  *boundary, amplitude=ACUT_C192
+  *boundary, amplitude=ACUT_C193
+  *boundary, amplitude=ACUT_C221
+  *boundary, amplitude=ACUT_C222
+  *boundary, amplitude=ACUT_C223
+  *boundary, amplitude=ACUT_C251
+  *boundary, amplitude=ACUT_C252
+  *boundary, amplitude=ACUT_C253
+  *boundary, amplitude=ACUT_C281
+  *boundary, amplitude=ACUT_C282
+  *boundary, amplitude=ACUT_C283
+  *boundary, amplitude=ACUT_C311
+  *boundary, amplitude=ACUT_C312
+  *boundary, amplitude=ACUT_C313
+  *boundary, amplitude=ACUT_C341
+  *boundary, amplitude=ACUT_C342
+  *boundary, amplitude=ACUT_C343
+  *boundary, amplitude=ACUT_C371
+  *boundary, amplitude=ACUT_C372
+  *boundary, amplitude=ACUT_C373
+  *boundary, amplitude=ACUT_C401
+  *boundary, amplitude=ACUT_C402
+  *boundary, amplitude=ACUT_C403
+  *boundary, amplitude=ACUT_C431
+  *boundary, amplitude=ACUT_C432
+  *boundary, amplitude=ACUT_C433
+  *boundary, amplitude=ACUT_C461
+  *boundary, amplitude=ACUT_C462
+  *boundary, amplitude=ACUT_C463
+  *boundary, amplitude=ACUT_C491
+  *boundary, amplitude=ACUT_C492
+  *boundary, amplitude=ACUT_C493
+  *boundary, amplitude=ACUT_C521
+  *boundary, amplitude=ACUT_C522
+  *boundary, amplitude=ACUT_C523
+  *boundary, amplitude=ACUT_C551
+  *boundary, amplitude=ACUT_C552
+  *boundary, amplitude=ACUT_C553
+  *boundary, amplitude=ACUT_C581
+  *boundary, amplitude=ACUT_C582
+  *boundary, amplitude=ACUT_C583
+  *boundary, amplitude=ACUT_C611
+  *boundary, amplitude=ACUT_C612
+  *boundary, amplitude=ACUT_C613
+  *boundary, amplitude=ACUT_C641
+  *boundary, amplitude=ACUT_C642
+  *boundary, amplitude=ACUT_C643
+  *boundary, amplitude=ACUT_C671
+  *boundary, amplitude=ACUT_C672
+  *boundary, amplitude=ACUT_C673
+  *boundary, amplitude=ACUT_C701
+  *boundary, amplitude=ACUT_C702
+  *boundary, amplitude=ACUT_C703
+  *boundary, amplitude=ACUT_C731
+  *boundary, amplitude=ACUT_C732
+  *boundary, amplitude=ACUT_C733
+  *boundary, amplitude=ACUT_C761
+  *boundary, amplitude=ACUT_C762
+  *boundary, amplitude=ACUT_C763
+  *boundary, amplitude=ACUT_C791
+  *boundary, amplitude=ACUT_C792
+  *boundary, amplitude=ACUT_C793
+  *boundary, amplitude=ACUT_C821
+  *boundary, amplitude=ACUT_C822
+  *boundary, amplitude=ACUT_C823
+  *boundary, amplitude=ACUT_C851
+  *boundary, amplitude=ACUT_C852
+  *boundary, amplitude=ACUT_C853
+  *boundary, amplitude=ACUT_C881
+  *boundary, amplitude=ACUT_C882
+  *boundary, amplitude=ACUT_C883
+  *boundary, amplitude=ACUT_C911
+  *boundary, amplitude=ACUT_C912
+  *boundary, amplitude=ACUT_C913
+  *boundary, amplitude=ACUT_C941
+  *boundary, amplitude=ACUT_C942
+  *boundary, amplitude=ACUT_C943
+  *boundary, amplitude=ACUT_C971
+  *boundary, amplitude=ACUT_C972
+  *boundary, amplitude=ACUT_C973
+  *boundary, amplitude=ACUT_C1001
+  *boundary, amplitude=ACUT_C1002
+  *boundary, amplitude=ACUT_C1003
+  *boundary, amplitude=ACUT_C1031
+  *boundary, amplitude=ACUT_C1032
+  *boundary, amplitude=ACUT_C1033
+  *boundary, amplitude=ACUT_C1061
+  *boundary, amplitude=ACUT_C1062
+  *boundary, amplitude=ACUT_C1063
+  *boundary, amplitude=ACUT_C1091
+  *boundary, amplitude=ACUT_C1092
+  *boundary, amplitude=ACUT_C1093
+  *boundary, amplitude=ACUT_C1121
+  *boundary, amplitude=ACUT_C1122
+  *boundary, amplitude=ACUT_C1123
+  *boundary, amplitude=ACUT_C1151
+  *boundary, amplitude=ACUT_C1152
+  *boundary, amplitude=ACUT_C1153
+  *boundary, amplitude=ACUT_C1181
+  *boundary, amplitude=ACUT_C1182
+  *boundary, amplitude=ACUT_C1183
+  *boundary, amplitude=ACUT_C1211
+  *boundary, amplitude=ACUT_C1212
+  *boundary, amplitude=ACUT_C1213
+  *boundary, amplitude=ACUT_C1241
+  *boundary, amplitude=ACUT_C1242
+  *boundary, amplitude=ACUT_C1243
+  *boundary, amplitude=ACUT_C1271
+  *boundary, amplitude=ACUT_C1272
+  *boundary, amplitude=ACUT_C1273
+  *boundary, amplitude=ACUT_C1301
+  *boundary, amplitude=ACUT_C1302
+  *boundary, amplitude=ACUT_C1303
+  *boundary, amplitude=ACUT_C1331
+  *boundary, amplitude=ACUT_C1332
+  *boundary, amplitude=ACUT_C1333
+  *boundary, amplitude=ACUT_C1361
+  *boundary, amplitude=ACUT_C1362
+  *boundary, amplitude=ACUT_C1363
+  *boundary, amplitude=ACUT_C1391
+  *boundary, amplitude=ACUT_C1392
+  *boundary, amplitude=ACUT_C1393
+  *boundary, amplitude=ACUT_C1421
+  *boundary, amplitude=ACUT_C1422
+  *boundary, amplitude=ACUT_C1423
+  *boundary, amplitude=ACUT_C1451
+  *boundary, amplitude=ACUT_C1452
+  *boundary, amplitude=ACUT_C1453
+  *boundary, amplitude=ACUT_C1481
+  *boundary, amplitude=ACUT_C1482
+  *boundary, amplitude=ACUT_C1483
+  *boundary, amplitude=ACUT_C1511
+  *boundary, amplitude=ACUT_C1512
+  *boundary, amplitude=ACUT_C1513
+  *boundary, amplitude=ACUT_C1541
+  *boundary, amplitude=ACUT_C1542
+  *boundary, amplitude=ACUT_C1543
+  *boundary, amplitude=ACUT_C1571
+  *boundary, amplitude=ACUT_C1572
+  *boundary, amplitude=ACUT_C1573
+  *boundary, amplitude=ACUT_C1601
+  *boundary, amplitude=ACUT_C1602
+  *boundary, amplitude=ACUT_C1603
+  *boundary, amplitude=ACUT_C1631
+  *boundary, amplitude=ACUT_C1632
+  *boundary, amplitude=ACUT_C1633
+  *boundary, amplitude=ACUT_C1661
+  *boundary, amplitude=ACUT_C1662
+  *boundary, amplitude=ACUT_C1663
+  *boundary, amplitude=ACUT_C1691
+  *boundary, amplitude=ACUT_C1692
+  *boundary, amplitude=ACUT_C1693
+  *boundary, amplitude=ACUT_C1721
+  *boundary, amplitude=ACUT_C1722
+  *boundary, amplitude=ACUT_C1723
+  *boundary, amplitude=ACUT_C1751
+  *boundary, amplitude=ACUT_C1752
+  *boundary, amplitude=ACUT_C1753
+  *boundary, amplitude=ACUT_C1781
+  *boundary, amplitude=ACUT_C1782
+  *boundary, amplitude=ACUT_C1783
+  *boundary, amplitude=ACUT_C1811
+  *boundary, amplitude=ACUT_C1812
+  *boundary, amplitude=ACUT_C1813
+  *boundary, amplitude=ACUT_C1841
+  *boundary, amplitude=ACUT_C1842
+  *boundary, amplitude=ACUT_C1843
+  *boundary, amplitude=ACUT_C1871
+  *boundary, amplitude=ACUT_C1872
+  *boundary, amplitude=ACUT_C1873
+  *boundary, amplitude=ACUT_C1901
+  *boundary, amplitude=ACUT_C1902
+  *boundary, amplitude=ACUT_C1903
+  *boundary, amplitude=ACUT_C1931
+  *boundary, amplitude=ACUT_C1932
+  *boundary, amplitude=ACUT_C1933
+  *boundary, amplitude=ACUT_C1961
+  *boundary, amplitude=ACUT_C1962
+  *boundary, amplitude=ACUT_C1963
+  *boundary, amplitude=ACUT_C1991
+  *boundary, amplitude=ACUT_C1992
+  *boundary, amplitude=ACUT_C1993
+  *boundary, amplitude=ACUT_C2021
+  *boundary, amplitude=ACUT_C2022
+  *boundary, amplitude=ACUT_C2023
+  *boundary, amplitude=ACUT_C2051
+  *boundary, amplitude=ACUT_C2052
+  *boundary, amplitude=ACUT_C2053
+  *boundary, amplitude=ACUT_C2081
+  *boundary, amplitude=ACUT_C2082
+  *boundary, amplitude=ACUT_C2083
+  *boundary, amplitude=ACUT_C2111
+  *boundary, amplitude=ACUT_C2112
+  *boundary, amplitude=ACUT_C2113
+  *boundary, amplitude=ACUT_C2141
+  *boundary, amplitude=ACUT_C2142
+  *boundary, amplitude=ACUT_C2143
+  *boundary, amplitude=ACUT_C2171
+  *boundary, amplitude=ACUT_C2172
+  *boundary, amplitude=ACUT_C2173
+  *boundary, amplitude=ACUT_C2201
+  *boundary, amplitude=ACUT_C2202
+  *boundary, amplitude=ACUT_C2203
+  *boundary, amplitude=ACUT_C2231
+  *boundary, amplitude=ACUT_C2232
+  *boundary, amplitude=ACUT_C2233
+  *boundary, amplitude=ACUT_C2261
+  *boundary, amplitude=ACUT_C2262
+  *boundary, amplitude=ACUT_C2263
+  *boundary, amplitude=ACUT_C2291
+  *boundary, amplitude=ACUT_C2292
+  *boundary, amplitude=ACUT_C2293
+  *boundary, amplitude=ACUT_C2321
+  *boundary, amplitude=ACUT_C2322
+  *boundary, amplitude=ACUT_C2323
+  *boundary, amplitude=ACUT_C2351
+  *boundary, amplitude=ACUT_C2352
+  *boundary, amplitude=ACUT_C2353
+  *boundary, amplitude=ACUT_C2381
+  *boundary, amplitude=ACUT_C2382
+  *boundary, amplitude=ACUT_C2383
+  *boundary, amplitude=ACUT_C2411
+  *boundary, amplitude=ACUT_C2412
+  *boundary, amplitude=ACUT_C2413
+  *boundary, amplitude=ACUT_C2441
+  *boundary, amplitude=ACUT_C2442
+  *boundary, amplitude=ACUT_C2443
+  *boundary, amplitude=ACUT_C2471
+  *boundary, amplitude=ACUT_C2472
+  *boundary, amplitude=ACUT_C2473
+  *boundary, amplitude=ACUT_C2501
+  *boundary, amplitude=ACUT_C2502
+  *boundary, amplitude=ACUT_C2503
+  *boundary, amplitude=ACUT_C2531
+  *boundary, amplitude=ACUT_C2532
+  *boundary, amplitude=ACUT_C2533
+  *boundary, amplitude=ACUT_C2561
+  *boundary, amplitude=ACUT_C2562
+  *boundary, amplitude=ACUT_C2563
+  *boundary, amplitude=ACUT_C2591
+  *boundary, amplitude=ACUT_C2592
+  *boundary, amplitude=ACUT_C2593
+  *boundary, amplitude=ACUT_C2621
+  *boundary, amplitude=ACUT_C2622
+  *boundary, amplitude=ACUT_C2623
+  *boundary, amplitude=ACUT_C2651
+  *boundary, amplitude=ACUT_C2652
+  *boundary, amplitude=ACUT_C2653
+  *boundary, amplitude=ACUT_C2681
+  *boundary, amplitude=ACUT_C2682
+  *boundary, amplitude=ACUT_C2683
+  *boundary, amplitude=ACUT_C2711
+  *boundary, amplitude=ACUT_C2712
+  *boundary, amplitude=ACUT_C2713
+  *boundary, amplitude=ACUT_C2741
+  *boundary, amplitude=ACUT_C2742
+  *boundary, amplitude=ACUT_C2743
+  *boundary, amplitude=ACUT_C2771
+  *boundary, amplitude=ACUT_C2772
+  *boundary, amplitude=ACUT_C2773
+  *boundary, amplitude=ACUT_C2801
+  *boundary, amplitude=ACUT_C2802
+  *boundary, amplitude=ACUT_C2803
+  *boundary, amplitude=ACUT_C2831
+  *boundary, amplitude=ACUT_C2832
+  *boundary, amplitude=ACUT_C2833
+  *boundary, amplitude=ACUT_C2861
+  *boundary, amplitude=ACUT_C2862
+  *boundary, amplitude=ACUT_C2863
+  *boundary, amplitude=ACUT_C2891
+  *boundary, amplitude=ACUT_C2892
+  *boundary, amplitude=ACUT_C2893
+  *boundary, amplitude=ACUT_C2901
+  *boundary, amplitude=ACUT_C2902
+  *boundary, amplitude=ACUT_C2903
+  *boundary, amplitude=ACUT_C3071
+  *boundary, amplitude=ACUT_C3072
+  *boundary, amplitude=ACUT_C3073
+  *boundary, amplitude=ACUT_C3161
+  *boundary, amplitude=ACUT_C3162
+  *boundary, amplitude=ACUT_C3163
+  *boundary, amplitude=ACUT_C3251
+  *boundary, amplitude=ACUT_C3252
+  *boundary, amplitude=ACUT_C3253
+  *boundary, amplitude=ACUT_C3341
+  *boundary, amplitude=ACUT_C3342
+  *boundary, amplitude=ACUT_C3343
+  *boundary, amplitude=ACUT_C3431
+  *boundary, amplitude=ACUT_C3432
+  *boundary, amplitude=ACUT_C3433
+  *boundary, amplitude=ACUT_C3521
+  *boundary, amplitude=ACUT_C3522
+  *boundary, amplitude=ACUT_C3523
+  *boundary, amplitude=ACUT_C3611
+  *boundary, amplitude=ACUT_C3612
+  *boundary, amplitude=ACUT_C3613
+  *boundary, amplitude=ACUT_C3701
+  *boundary, amplitude=ACUT_C3702
+  *boundary, amplitude=ACUT_C3703
+  *boundary, amplitude=ACUT_C3791
+  *boundary, amplitude=ACUT_C3792
+  *boundary, amplitude=ACUT_C3793
+  *boundary, amplitude=ACUT_C3881
+  *boundary, amplitude=ACUT_C3882
+  *boundary, amplitude=ACUT_C3883
+  *boundary, amplitude=ACUT_C3971
+  *boundary, amplitude=ACUT_C3972
+  *boundary, amplitude=ACUT_C3973
+  *boundary, amplitude=ACUT_C4061
+  *boundary, amplitude=ACUT_C4062
+  *boundary, amplitude=ACUT_C4063
+  *boundary, amplitude=ACUT_C4151
+  *boundary, amplitude=ACUT_C4152
+  *boundary, amplitude=ACUT_C4153
+  *boundary, amplitude=ACUT_C4241
+  *boundary, amplitude=ACUT_C4242
+  *boundary, amplitude=ACUT_C4243
+  *boundary, amplitude=ACUT_C4331
+  *boundary, amplitude=ACUT_C4332
+  *boundary, amplitude=ACUT_C4333
+  *boundary, amplitude=ACUT_C4421
+  *boundary, amplitude=ACUT_C4422
+  *boundary, amplitude=ACUT_C4423
+  *boundary, amplitude=ACUT_C4511
+  *boundary, amplitude=ACUT_C4512
+  *boundary, amplitude=ACUT_C4513
+  *boundary, amplitude=ACUT_C4601
+  *boundary, amplitude=ACUT_C4602
+  *boundary, amplitude=ACUT_C4603
+  *boundary, amplitude=ACUT_C4691
+  *boundary, amplitude=ACUT_C4692
+  *boundary, amplitude=ACUT_C4693
+  *boundary, amplitude=ACUT_C4781
+  *boundary, amplitude=ACUT_C4782
+  *boundary, amplitude=ACUT_C4783
+  *boundary, amplitude=ACUT_C4871
+  *boundary, amplitude=ACUT_C4872
+  *boundary, amplitude=ACUT_C4873
+  *boundary, amplitude=ACUT_C4961
+  *boundary, amplitude=ACUT_C4962
+  *boundary, amplitude=ACUT_C4963
+  *boundary, amplitude=ACUT_C5051
+  *boundary, amplitude=ACUT_C5052
+  *boundary, amplitude=ACUT_C5053
+  *boundary, amplitude=ACUT_C5141
+  *boundary, amplitude=ACUT_C5142
+  *boundary, amplitude=ACUT_C5143
+  *boundary, amplitude=ACUT_C5231
+  *boundary, amplitude=ACUT_C5232
+  *boundary, amplitude=ACUT_C5233
+  *boundary, amplitude=ACUT_C5321
+  *boundary, amplitude=ACUT_C5322
+  *boundary, amplitude=ACUT_C5323
+  *boundary, amplitude=ACUT_C5411
+  *boundary, amplitude=ACUT_C5412
+  *boundary, amplitude=ACUT_C5413
+  *boundary, amplitude=ACUT_C5501
+  *boundary, amplitude=ACUT_C5502
+  *boundary, amplitude=ACUT_C5503
+  *boundary, amplitude=ACUT_C5591
+  *boundary, amplitude=ACUT_C5592
+  *boundary, amplitude=ACUT_C5593
+  *boundary, amplitude=ACUT_C5681
+  *boundary, amplitude=ACUT_C5682
+  *boundary, amplitude=ACUT_C5683
+  *boundary, amplitude=ACUT_C5771
+  *boundary, amplitude=ACUT_C5772
+  *boundary, amplitude=ACUT_C5773
+  *boundary, amplitude=ACUT_C5861
+  *boundary, amplitude=ACUT_C5862
+  *boundary, amplitude=ACUT_C5863
+  *boundary, amplitude=ACUT_C5951
+  *boundary, amplitude=ACUT_C5952
+  *boundary, amplitude=ACUT_C5953
+  *boundary, amplitude=ACUT_C6041
+  *boundary, amplitude=ACUT_C6042
+  *boundary, amplitude=ACUT_C6043
+  *boundary, amplitude=ACUT_C6131
+  *boundary, amplitude=ACUT_C6132
+  *boundary, amplitude=ACUT_C6133
+  *boundary, amplitude=ACUT_C6221
+  *boundary, amplitude=ACUT_C6222
+  *boundary, amplitude=ACUT_C6223
+  *boundary, amplitude=ACUT_C6311
+  *boundary, amplitude=ACUT_C6312
+  *boundary, amplitude=ACUT_C6313
+  *boundary, amplitude=ACUT_C6401
+  *boundary, amplitude=ACUT_C6402
+  *boundary, amplitude=ACUT_C6403
+  *boundary, amplitude=ACUT_C6491
+  *boundary, amplitude=ACUT_C6492
+  *boundary, amplitude=ACUT_C6493
+  *boundary, amplitude=ACUT_C6581
+  *boundary, amplitude=ACUT_C6582
+  *boundary, amplitude=ACUT_C6583
+  *boundary, amplitude=ACUT_C6671
+  *boundary, amplitude=ACUT_C6672
+  *boundary, amplitude=ACUT_C6673
+  *boundary, amplitude=ACUT_C6761
+  *boundary, amplitude=ACUT_C6762
+  *boundary, amplitude=ACUT_C6763
+  *boundary, amplitude=ACUT_C6851
+  *boundary, amplitude=ACUT_C6852
+  *boundary, amplitude=ACUT_C6853
+  *boundary, amplitude=ACUT_C6941
+  *boundary, amplitude=ACUT_C6942
+  *boundary, amplitude=ACUT_C6943
+  *boundary, amplitude=ACUT_C7031
+  *boundary, amplitude=ACUT_C7032
+  *boundary, amplitude=ACUT_C7033
+  *boundary, amplitude=ACUT_C7121
+  *boundary, amplitude=ACUT_C7122
+  *boundary, amplitude=ACUT_C7123
+  *boundary, amplitude=ACUT_S51
+  *boundary, amplitude=ACUT_S52
+  *boundary, amplitude=ACUT_S53
+  *boundary, amplitude=ACUT_S101
+  *boundary, amplitude=ACUT_S102
+  *boundary, amplitude=ACUT_S103
+  *boundary, amplitude=ACUT_S151
+  *boundary, amplitude=ACUT_S152
+  *boundary, amplitude=ACUT_S153
+  *boundary, amplitude=ACUT_S201
+  *boundary, amplitude=ACUT_S202
+  *boundary, amplitude=ACUT_S203
+  *boundary, amplitude=ACUT_S251
+  *boundary, amplitude=ACUT_S252
+  *boundary, amplitude=ACUT_S253
+  *boundary, amplitude=ACUT_S301
+  *boundary, amplitude=ACUT_S302
+  *boundary, amplitude=ACUT_S303
+  *boundary, amplitude=ACUT_S351
+  *boundary, amplitude=ACUT_S352
+  *boundary, amplitude=ACUT_S353
+  *boundary, amplitude=ACUT_S401
+  *boundary, amplitude=ACUT_S402
+  *boundary, amplitude=ACUT_S403
+  *boundary, amplitude=ACUT_S451
+  *boundary, amplitude=ACUT_S452
+  *boundary, amplitude=ACUT_S453
+  *boundary, amplitude=ACUT_S501
+  *boundary, amplitude=ACUT_S502
+  *boundary, amplitude=ACUT_S503
+  *boundary, amplitude=ACUT_S551
+  *boundary, amplitude=ACUT_S552
+  *boundary, amplitude=ACUT_S553
+  *boundary, amplitude=ACUT_S601
+  *boundary, amplitude=ACUT_S602
+  *boundary, amplitude=ACUT_S603
+  *boundary, amplitude=ACUT_S651
+  *boundary, amplitude=ACUT_S652
+  *boundary, amplitude=ACUT_S653
+  *boundary, amplitude=ACUT_S701
+  *boundary, amplitude=ACUT_S702
+  *boundary, amplitude=ACUT_S703
+  *boundary, amplitude=ACUT_S751
+  *boundary, amplitude=ACUT_S752
+  *boundary, amplitude=ACUT_S753
+  *boundary, amplitude=ACUT_S801
+  *boundary, amplitude=ACUT_S802
+  *boundary, amplitude=ACUT_S803
+  *boundary, amplitude=ACUT_S851
+  *boundary, amplitude=ACUT_S852
+  *boundary, amplitude=ACUT_S853
+  *boundary, amplitude=ACUT_S901
+  *boundary, amplitude=ACUT_S902
+  *boundary, amplitude=ACUT_S903
+  *boundary, amplitude=ACUT_S951
+  *boundary, amplitude=ACUT_S952
+  *boundary, amplitude=ACUT_S953
+  *boundary, amplitude=ACUT_S1001
+  *boundary, amplitude=ACUT_S1002
+  *boundary, amplitude=ACUT_S1003
+  *boundary, amplitude=ACUT_S1051
+  *boundary, amplitude=ACUT_S1052
+  *boundary, amplitude=ACUT_S1053
+  *boundary, amplitude=ACUT_S1101
+  *boundary, amplitude=ACUT_S1102
+  *boundary, amplitude=ACUT_S1103
+  *boundary, amplitude=ACUT_S1151
+  *boundary, amplitude=ACUT_S1152
+  *boundary, amplitude=ACUT_S1153
+  *boundary, amplitude=ACUT_S1201
+  *boundary, amplitude=ACUT_S1202
+  *boundary, amplitude=ACUT_S1203
+  *boundary, amplitude=ACUT_S1251
+  *boundary, amplitude=ACUT_S1252
+  *boundary, amplitude=ACUT_S1253
+  *boundary, amplitude=ACUT_S1301
+  *boundary, amplitude=ACUT_S1302
+  *boundary, amplitude=ACUT_S1303
+  *boundary, amplitude=ACUT_S1351
+  *boundary, amplitude=ACUT_S1352
+  *boundary, amplitude=ACUT_S1353
+  *boundary, amplitude=ACUT_S1401
+  *boundary, amplitude=ACUT_S1402
+  *boundary, amplitude=ACUT_S1403
+  *boundary, amplitude=ACUT_S1451
+  *boundary, amplitude=ACUT_S1452
+  *boundary, amplitude=ACUT_S1453
+  *boundary, amplitude=ACUT_S1501
+  *boundary, amplitude=ACUT_S1502
+  *boundary, amplitude=ACUT_S1503
+  *boundary, amplitude=ACUT_S1551
+  *boundary, amplitude=ACUT_S1552
+  *boundary, amplitude=ACUT_S1553
+  *boundary, amplitude=ACUT_S1601
+  *boundary, amplitude=ACUT_S1602
+  *boundary, amplitude=ACUT_S1603
+  *boundary, amplitude=ACUT_S1651
+  *boundary, amplitude=ACUT_S1652
+  *boundary, amplitude=ACUT_S1653
+  *boundary, amplitude=ACUT_S1701
+  *boundary, amplitude=ACUT_S1702
+  *boundary, amplitude=ACUT_S1703
+  *boundary, amplitude=ACUT_S1751
+  *boundary, amplitude=ACUT_S1752
+  *boundary, amplitude=ACUT_S1753
+  *boundary, amplitude=ACUT_S1801
+  *boundary, amplitude=ACUT_S1802
+  *boundary, amplitude=ACUT_S1803
+  *boundary, amplitude=ACUT_S1851
+  *boundary, amplitude=ACUT_S1852
+  *boundary, amplitude=ACUT_S1853
+  *boundary, amplitude=ACUT_S1901
+  *boundary, amplitude=ACUT_S1902
+  *boundary, amplitude=ACUT_S1903
+  *boundary, amplitude=ACUT_S1951
+  *boundary, amplitude=ACUT_S1952
+  *boundary, amplitude=ACUT_S1953
+  *boundary, amplitude=ACUT_S2001
+  *boundary, amplitude=ACUT_S2002
+  *boundary, amplitude=ACUT_S2003
+  *boundary, amplitude=ACUT_S2051
+  *boundary, amplitude=ACUT_S2052
+  *boundary, amplitude=ACUT_S2053
+  *boundary, amplitude=ACUT_S2101
+  *boundary, amplitude=ACUT_S2102
+  *boundary, amplitude=ACUT_S2103
+  *boundary, amplitude=ACUT_S2151
+  *boundary, amplitude=ACUT_S2152
+  *boundary, amplitude=ACUT_S2153
+  *boundary, amplitude=ACUT_S2201
+  *boundary, amplitude=ACUT_S2202
+  *boundary, amplitude=ACUT_S2203
+  *boundary, amplitude=ACUT_S2251
+  *boundary, amplitude=ACUT_S2252
+  *boundary, amplitude=ACUT_S2253
+  *boundary, amplitude=ACUT_S2301
+  *boundary, amplitude=ACUT_S2302
+  *boundary, amplitude=ACUT_S2303
+  *boundary, amplitude=ACUT_S2351
+  *boundary, amplitude=ACUT_S2352
+  *boundary, amplitude=ACUT_S2353
+  *boundary, amplitude=ACUT_S2401
+  *boundary, amplitude=ACUT_S2402
+  *boundary, amplitude=ACUT_S2403
+  *boundary
+  *boundary, amplitude=ACUT_C11
+  *boundary, amplitude=ACUT_C12
+  *boundary, amplitude=ACUT_C13
+  *boundary, amplitude=ACUT_C41
+  *boundary, amplitude=ACUT_C42
+  *boundary, amplitude=ACUT_C43
+  *boundary, amplitude=ACUT_C71
+  *boundary, amplitude=ACUT_C72
+  *boundary, amplitude=ACUT_C73
+  *boundary, amplitude=ACUT_C101
+  *boundary, amplitude=ACUT_C102
+  *boundary, amplitude=ACUT_C103
+  *boundary, amplitude=ACUT_C131
+  *boundary, amplitude=ACUT_C132
+  *boundary, amplitude=ACUT_C133
+  *boundary, amplitude=ACUT_C161
+  *boundary, amplitude=ACUT_C162
+  *boundary, amplitude=ACUT_C163
+  *boundary, amplitude=ACUT_C191
+  *boundary, amplitude=ACUT_C192
+  *boundary, amplitude=ACUT_C193
+  *boundary, amplitude=ACUT_C221
+  *boundary, amplitude=ACUT_C222
+  *boundary, amplitude=ACUT_C223
+  *boundary, amplitude=ACUT_C251
+  *boundary, amplitude=ACUT_C252
+  *boundary, amplitude=ACUT_C253
+  *boundary, amplitude=ACUT_C281
+  *boundary, amplitude=ACUT_C282
+  *boundary, amplitude=ACUT_C283
+  *boundary, amplitude=ACUT_C311
+  *boundary, amplitude=ACUT_C312
+  *boundary, amplitude=ACUT_C313
+  *boundary, amplitude=ACUT_C341
+  *boundary, amplitude=ACUT_C342
+  *boundary, amplitude=ACUT_C343
+  *boundary, amplitude=ACUT_C371
+  *boundary, amplitude=ACUT_C372
+  *boundary, amplitude=ACUT_C373
+  *boundary, amplitude=ACUT_C401
+  *boundary, amplitude=ACUT_C402
+  *boundary, amplitude=ACUT_C403
+  *boundary, amplitude=ACUT_C431
+  *boundary, amplitude=ACUT_C432
+  *boundary, amplitude=ACUT_C433
+  *boundary, amplitude=ACUT_C461
+  *boundary, amplitude=ACUT_C462
+  *boundary, amplitude=ACUT_C463
+  *boundary, amplitude=ACUT_C491
+  *boundary, amplitude=ACUT_C492
+  *boundary, amplitude=ACUT_C493
+  *boundary, amplitude=ACUT_C521
+  *boundary, amplitude=ACUT_C522
+  *boundary, amplitude=ACUT_C523
+  *boundary, amplitude=ACUT_C551
+  *boundary, amplitude=ACUT_C552
+  *boundary, amplitude=ACUT_C553
+  *boundary, amplitude=ACUT_C581
+  *boundary, amplitude=ACUT_C582
+  *boundary, amplitude=ACUT_C583
+  *boundary, amplitude=ACUT_C611
+  *boundary, amplitude=ACUT_C612
+  *boundary, amplitude=ACUT_C613
+  *boundary, amplitude=ACUT_C641
+  *boundary, amplitude=ACUT_C642
+  *boundary, amplitude=ACUT_C643
+  *boundary, amplitude=ACUT_C671
+  *boundary, amplitude=ACUT_C672
+  *boundary, amplitude=ACUT_C673
+  *boundary, amplitude=ACUT_C701
+  *boundary, amplitude=ACUT_C702
+  *boundary, amplitude=ACUT_C703
+  *boundary, amplitude=ACUT_C731
+  *boundary, amplitude=ACUT_C732
+  *boundary, amplitude=ACUT_C733
+  *boundary, amplitude=ACUT_C761
+  *boundary, amplitude=ACUT_C762
+  *boundary, amplitude=ACUT_C763
+  *boundary, amplitude=ACUT_C791
+  *boundary, amplitude=ACUT_C792
+  *boundary, amplitude=ACUT_C793
+  *boundary, amplitude=ACUT_C821
+  *boundary, amplitude=ACUT_C822
+  *boundary, amplitude=ACUT_C823
+  *boundary, amplitude=ACUT_C851
+  *boundary, amplitude=ACUT_C852
+  *boundary, amplitude=ACUT_C853
+  *boundary, amplitude=ACUT_C881
+  *boundary, amplitude=ACUT_C882
+  *boundary, amplitude=ACUT_C883
+  *boundary, amplitude=ACUT_C911
+  *boundary, amplitude=ACUT_C912
+  *boundary, amplitude=ACUT_C913
+  *boundary, amplitude=ACUT_C941
+  *boundary, amplitude=ACUT_C942
+  *boundary, amplitude=ACUT_C943
+  *boundary, amplitude=ACUT_C971
+  *boundary, amplitude=ACUT_C972
+  *boundary, amplitude=ACUT_C973
+  *boundary, amplitude=ACUT_C1001
+  *boundary, amplitude=ACUT_C1002
+  *boundary, amplitude=ACUT_C1003
+  *boundary, amplitude=ACUT_C1031
+  *boundary, amplitude=ACUT_C1032
+  *boundary, amplitude=ACUT_C1033
+  *boundary, amplitude=ACUT_C1061
+  *boundary, amplitude=ACUT_C1062
+  *boundary, amplitude=ACUT_C1063
+  *boundary, amplitude=ACUT_C1091
+  *boundary, amplitude=ACUT_C1092
+  *boundary, amplitude=ACUT_C1093
+  *boundary, amplitude=ACUT_C1121
+  *boundary, amplitude=ACUT_C1122
+  *boundary, amplitude=ACUT_C1123
+  *boundary, amplitude=ACUT_C1151
+  *boundary, amplitude=ACUT_C1152
+  *boundary, amplitude=ACUT_C1153
+  *boundary, amplitude=ACUT_C1181
+  *boundary, amplitude=ACUT_C1182
+  *boundary, amplitude=ACUT_C1183
+  *boundary, amplitude=ACUT_C1211
+  *boundary, amplitude=ACUT_C1212
+  *boundary, amplitude=ACUT_C1213
+  *boundary, amplitude=ACUT_C1241
+  *boundary, amplitude=ACUT_C1242
+  *boundary, amplitude=ACUT_C1243
+  *boundary, amplitude=ACUT_C1271
+  *boundary, amplitude=ACUT_C1272
+  *boundary, amplitude=ACUT_C1273
+  *boundary, amplitude=ACUT_C1301
+  *boundary, amplitude=ACUT_C1302
+  *boundary, amplitude=ACUT_C1303
+  *boundary, amplitude=ACUT_C1331
+  *boundary, amplitude=ACUT_C1332
+  *boundary, amplitude=ACUT_C1333
+  *boundary, amplitude=ACUT_C1361
+  *boundary, amplitude=ACUT_C1362
+  *boundary, amplitude=ACUT_C1363
+  *boundary, amplitude=ACUT_C1391
+  *boundary, amplitude=ACUT_C1392
+  *boundary, amplitude=ACUT_C1393
+  *boundary, amplitude=ACUT_C1421
+  *boundary, amplitude=ACUT_C1422
+  *boundary, amplitude=ACUT_C1423
+  *boundary, amplitude=ACUT_C1451
+  *boundary, amplitude=ACUT_C1452
+  *boundary, amplitude=ACUT_C1453
+  *boundary, amplitude=ACUT_C1481
+  *boundary, amplitude=ACUT_C1482
+  *boundary, amplitude=ACUT_C1483
+  *boundary, amplitude=ACUT_C1511
+  *boundary, amplitude=ACUT_C1512
+  *boundary, amplitude=ACUT_C1513
+  *boundary, amplitude=ACUT_C1541
+  *boundary, amplitude=ACUT_C1542
+  *boundary, amplitude=ACUT_C1543
+  *boundary, amplitude=ACUT_C1571
+  *boundary, amplitude=ACUT_C1572
+  *boundary, amplitude=ACUT_C1573
+  *boundary, amplitude=ACUT_C1601
+  *boundary, amplitude=ACUT_C1602
+  *boundary, amplitude=ACUT_C1603
+  *boundary, amplitude=ACUT_C1631
+  *boundary, amplitude=ACUT_C1632
+  *boundary, amplitude=ACUT_C1633
+  *boundary, amplitude=ACUT_C1661
+  *boundary, amplitude=ACUT_C1662
+  *boundary, amplitude=ACUT_C1663
+  *boundary, amplitude=ACUT_C1691
+  *boundary, amplitude=ACUT_C1692
+  *boundary, amplitude=ACUT_C1693
+  *boundary, amplitude=ACUT_C1721
+  *boundary, amplitude=ACUT_C1722
+  *boundary, amplitude=ACUT_C1723
+  *boundary, amplitude=ACUT_C1751
+  *boundary, amplitude=ACUT_C1752
+  *boundary, amplitude=ACUT_C1753
+  *boundary, amplitude=ACUT_C1781
+  *boundary, amplitude=ACUT_C1782
+  *boundary, amplitude=ACUT_C1783
+  *boundary, amplitude=ACUT_C1811
+  *boundary, amplitude=ACUT_C1812
+  *boundary, amplitude=ACUT_C1813
+  *boundary, amplitude=ACUT_C1841
+  *boundary, amplitude=ACUT_C1842
+  *boundary, amplitude=ACUT_C1843
+  *boundary, amplitude=ACUT_C1871
+  *boundary, amplitude=ACUT_C1872
+  *boundary, amplitude=ACUT_C1873
+  *boundary, amplitude=ACUT_C1901
+  *boundary, amplitude=ACUT_C1902
+  *boundary, amplitude=ACUT_C1903
+  *boundary, amplitude=ACUT_C1931
+  *boundary, amplitude=ACUT_C1932
+  *boundary, amplitude=ACUT_C1933
+  *boundary, amplitude=ACUT_C1961
+  *boundary, amplitude=ACUT_C1962
+  *boundary, amplitude=ACUT_C1963
+  *boundary, amplitude=ACUT_C1991
+  *boundary, amplitude=ACUT_C1992
+  *boundary, amplitude=ACUT_C1993
+  *boundary, amplitude=ACUT_C2021
+  *boundary, amplitude=ACUT_C2022
+  *boundary, amplitude=ACUT_C2023
+  *boundary, amplitude=ACUT_C2051
+  *boundary, amplitude=ACUT_C2052
+  *boundary, amplitude=ACUT_C2053
+  *boundary, amplitude=ACUT_C2081
+  *boundary, amplitude=ACUT_C2082
+  *boundary, amplitude=ACUT_C2083
+  *boundary, amplitude=ACUT_C2111
+  *boundary, amplitude=ACUT_C2112
+  *boundary, amplitude=ACUT_C2113
+  *boundary, amplitude=ACUT_C2141
+  *boundary, amplitude=ACUT_C2142
+  *boundary, amplitude=ACUT_C2143
+  *boundary, amplitude=ACUT_C2171
+  *boundary, amplitude=ACUT_C2172
+  *boundary, amplitude=ACUT_C2173
+  *boundary, amplitude=ACUT_C2201
+  *boundary, amplitude=ACUT_C2202
+  *boundary, amplitude=ACUT_C2203
+  *boundary, amplitude=ACUT_C2231
+  *boundary, amplitude=ACUT_C2232
+  *boundary, amplitude=ACUT_C2233
+  *boundary, amplitude=ACUT_C2261
+  *boundary, amplitude=ACUT_C2262
+  *boundary, amplitude=ACUT_C2263
+  *boundary, amplitude=ACUT_C2291
+  *boundary, amplitude=ACUT_C2292
+  *boundary, amplitude=ACUT_C2293
+  *boundary, amplitude=ACUT_C2321
+  *boundary, amplitude=ACUT_C2322
+  *boundary, amplitude=ACUT_C2323
+  *boundary, amplitude=ACUT_C2351
+  *boundary, amplitude=ACUT_C2352
+  *boundary, amplitude=ACUT_C2353
+  *boundary, amplitude=ACUT_C2381
+  *boundary, amplitude=ACUT_C2382
+  *boundary, amplitude=ACUT_C2383
+  *boundary, amplitude=ACUT_C2411
+  *boundary, amplitude=ACUT_C2412
+  *boundary, amplitude=ACUT_C2413
+  *boundary, amplitude=ACUT_C2441
+  *boundary, amplitude=ACUT_C2442
+  *boundary, amplitude=ACUT_C2443
+  *boundary, amplitude=ACUT_C2471
+  *boundary, amplitude=ACUT_C2472
+  *boundary, amplitude=ACUT_C2473
+  *boundary, amplitude=ACUT_C2501
+  *boundary, amplitude=ACUT_C2502
+  *boundary, amplitude=ACUT_C2503
+  *boundary, amplitude=ACUT_C2531
+  *boundary, amplitude=ACUT_C2532
+  *boundary, amplitude=ACUT_C2533
+  *boundary, amplitude=ACUT_C2561
+  *boundary, amplitude=ACUT_C2562
+  *boundary, amplitude=ACUT_C2563
+  *boundary, amplitude=ACUT_C2591
+  *boundary, amplitude=ACUT_C2592
+  *boundary, amplitude=ACUT_C2593
+  *boundary, amplitude=ACUT_C2621
+  *boundary, amplitude=ACUT_C2622
+  *boundary, amplitude=ACUT_C2623
+  *boundary, amplitude=ACUT_C2651
+  *boundary, amplitude=ACUT_C2652
+  *boundary, amplitude=ACUT_C2653
+  *boundary, amplitude=ACUT_C2681
+  *boundary, amplitude=ACUT_C2682
+  *boundary, amplitude=ACUT_C2683
+  *boundary, amplitude=ACUT_C2711
+  *boundary, amplitude=ACUT_C2712
+  *boundary, amplitude=ACUT_C2713
+  *boundary, amplitude=ACUT_C2741
+  *boundary, amplitude=ACUT_C2742
+  *boundary, amplitude=ACUT_C2743
+  *boundary, amplitude=ACUT_C2771
+  *boundary, amplitude=ACUT_C2772
+  *boundary, amplitude=ACUT_C2773
+  *boundary, amplitude=ACUT_C2801
+  *boundary, amplitude=ACUT_C2802
+  *boundary, amplitude=ACUT_C2803
+  *boundary, amplitude=ACUT_C2831
+  *boundary, amplitude=ACUT_C2832
+  *boundary, amplitude=ACUT_C2833
+  *boundary, amplitude=ACUT_C2861
+  *boundary, amplitude=ACUT_C2862
+  *boundary, amplitude=ACUT_C2863
+  *boundary, amplitude=ACUT_C2891
+  *boundary, amplitude=ACUT_C2892
+  *boundary, amplitude=ACUT_C2893
+  *boundary, amplitude=ACUT_C2901
+  *boundary, amplitude=ACUT_C2902
+  *boundary, amplitude=ACUT_C2903
+  *boundary, amplitude=ACUT_C3071
+  *boundary, amplitude=ACUT_C3072
+  *boundary, amplitude=ACUT_C3073
+  *boundary, amplitude=ACUT_C3161
+  *boundary, amplitude=ACUT_C3162
+  *boundary, amplitude=ACUT_C3163
+  *boundary, amplitude=ACUT_C3251
+  *boundary, amplitude=ACUT_C3252
+  *boundary, amplitude=ACUT_C3253
+  *boundary, amplitude=ACUT_C3341
+  *boundary, amplitude=ACUT_C3342
+  *boundary, amplitude=ACUT_C3343
+  *boundary, amplitude=ACUT_C3431
+  *boundary, amplitude=ACUT_C3432
+  *boundary, amplitude=ACUT_C3433
+  *boundary, amplitude=ACUT_C3521
+  *boundary, amplitude=ACUT_C3522
+  *boundary, amplitude=ACUT_C3523
+  *boundary, amplitude=ACUT_C3611
+  *boundary, amplitude=ACUT_C3612
+  *boundary, amplitude=ACUT_C3613
+  *boundary, amplitude=ACUT_C3701
+  *boundary, amplitude=ACUT_C3702
+  *boundary, amplitude=ACUT_C3703
+  *boundary, amplitude=ACUT_C3791
+  *boundary, amplitude=ACUT_C3792
+  *boundary, amplitude=ACUT_C3793
+  *boundary, amplitude=ACUT_C3881
+  *boundary, amplitude=ACUT_C3882
+  *boundary, amplitude=ACUT_C3883
+  *boundary, amplitude=ACUT_C3971
+  *boundary, amplitude=ACUT_C3972
+  *boundary, amplitude=ACUT_C3973
+  *boundary, amplitude=ACUT_C4061
+  *boundary, amplitude=ACUT_C4062
+  *boundary, amplitude=ACUT_C4063
+  *boundary, amplitude=ACUT_C4151
+  *boundary, amplitude=ACUT_C4152
+  *boundary, amplitude=ACUT_C4153
+  *boundary, amplitude=ACUT_C4241
+  *boundary, amplitude=ACUT_C4242
+  *boundary, amplitude=ACUT_C4243
+  *boundary, amplitude=ACUT_C4331
+  *boundary, amplitude=ACUT_C4332
+  *boundary, amplitude=ACUT_C4333
+  *boundary, amplitude=ACUT_C4421
+  *boundary, amplitude=ACUT_C4422
+  *boundary, amplitude=ACUT_C4423
+  *boundary, amplitude=ACUT_C4511
+  *boundary, amplitude=ACUT_C4512
+  *boundary, amplitude=ACUT_C4513
+  *boundary, amplitude=ACUT_C4601
+  *boundary, amplitude=ACUT_C4602
+  *boundary, amplitude=ACUT_C4603
+  *boundary, amplitude=ACUT_C4691
+  *boundary, amplitude=ACUT_C4692
+  *boundary, amplitude=ACUT_C4693
+  *boundary, amplitude=ACUT_C4781
+  *boundary, amplitude=ACUT_C4782
+  *boundary, amplitude=ACUT_C4783
+  *boundary, amplitude=ACUT_C4871
+  *boundary, amplitude=ACUT_C4872
+  *boundary, amplitude=ACUT_C4873
+  *boundary, amplitude=ACUT_C4961
+  *boundary, amplitude=ACUT_C4962
+  *boundary, amplitude=ACUT_C4963
+  *boundary, amplitude=ACUT_C5051
+  *boundary, amplitude=ACUT_C5052
+  *boundary, amplitude=ACUT_C5053
+  *boundary, amplitude=ACUT_C5141
+  *boundary, amplitude=ACUT_C5142
+  *boundary, amplitude=ACUT_C5143
+  *boundary, amplitude=ACUT_C5231
+  *boundary, amplitude=ACUT_C5232
+  *boundary, amplitude=ACUT_C5233
+  *boundary, amplitude=ACUT_C5321
+  *boundary, amplitude=ACUT_C5322
+  *boundary, amplitude=ACUT_C5323
+  *boundary, amplitude=ACUT_C5411
+  *boundary, amplitude=ACUT_C5412
+  *boundary, amplitude=ACUT_C5413
+  *boundary, amplitude=ACUT_C5501
+  *boundary, amplitude=ACUT_C5502
+  *boundary, amplitude=ACUT_C5503
+  *boundary, amplitude=ACUT_C5591
+  *boundary, amplitude=ACUT_C5592
+  *boundary, amplitude=ACUT_C5593
+  *boundary, amplitude=ACUT_C5681
+  *boundary, amplitude=ACUT_C5682
+  *boundary, amplitude=ACUT_C5683
+  *boundary, amplitude=ACUT_C5771
+  *boundary, amplitude=ACUT_C5772
+  *boundary, amplitude=ACUT_C5773
+  *boundary, amplitude=ACUT_C5861
+  *boundary, amplitude=ACUT_C5862
+  *boundary, amplitude=ACUT_C5863
+  *boundary, amplitude=ACUT_C5951
+  *boundary, amplitude=ACUT_C5952
+  *boundary, amplitude=ACUT_C5953
+  *boundary, amplitude=ACUT_C6041
+  *boundary, amplitude=ACUT_C6042
+  *boundary, amplitude=ACUT_C6043
+  *boundary, amplitude=ACUT_C6131
+  *boundary, amplitude=ACUT_C6132
+  *boundary, amplitude=ACUT_C6133
+  *boundary, amplitude=ACUT_C6221
+  *boundary, amplitude=ACUT_C6222
+  *boundary, amplitude=ACUT_C6223
+  *boundary, amplitude=ACUT_C6311
+  *boundary, amplitude=ACUT_C6312
+  *boundary, amplitude=ACUT_C6313
+  *boundary, amplitude=ACUT_C6401
+  *boundary, amplitude=ACUT_C6402
+  *boundary, amplitude=ACUT_C6403
+  *boundary, amplitude=ACUT_C6491
+  *boundary, amplitude=ACUT_C6492
+  *boundary, amplitude=ACUT_C6493
+  *boundary, amplitude=ACUT_C6581
+  *boundary, amplitude=ACUT_C6582
+  *boundary, amplitude=ACUT_C6583
+  *boundary, amplitude=ACUT_C6671
+  *boundary, amplitude=ACUT_C6672
+  *boundary, amplitude=ACUT_C6673
+  *boundary, amplitude=ACUT_C6761
+  *boundary, amplitude=ACUT_C6762
+  *boundary, amplitude=ACUT_C6763
+  *boundary, amplitude=ACUT_C6851
+  *boundary, amplitude=ACUT_C6852
+  *boundary, amplitude=ACUT_C6853
+  *boundary, amplitude=ACUT_C6941
+  *boundary, amplitude=ACUT_C6942
+  *boundary, amplitude=ACUT_C6943
+  *boundary, amplitude=ACUT_C7031
+  *boundary, amplitude=ACUT_C7032
+  *boundary, amplitude=ACUT_C7033
+  *boundary, amplitude=ACUT_C7121
+  *boundary, amplitude=ACUT_C7122
+  *boundary, amplitude=ACUT_C7123
+  *boundary, amplitude=ACUT_S51
+  *boundary, amplitude=ACUT_S52
+  *boundary, amplitude=ACUT_S53
+  *boundary, amplitude=ACUT_S101
+  *boundary, amplitude=ACUT_S102
+  *boundary, amplitude=ACUT_S103
+  *boundary, amplitude=ACUT_S151
+  *boundary, amplitude=ACUT_S152
+  *boundary, amplitude=ACUT_S153
+  *boundary, amplitude=ACUT_S201
+  *boundary, amplitude=ACUT_S202
+  *boundary, amplitude=ACUT_S203
+  *boundary, amplitude=ACUT_S251
+  *boundary, amplitude=ACUT_S252
+  *boundary, amplitude=ACUT_S253
+  *boundary, amplitude=ACUT_S301
+  *boundary, amplitude=ACUT_S302
+  *boundary, amplitude=ACUT_S303
+  *boundary, amplitude=ACUT_S351
+  *boundary, amplitude=ACUT_S352
+  *boundary, amplitude=ACUT_S353
+  *boundary, amplitude=ACUT_S401
+  *boundary, amplitude=ACUT_S402
+  *boundary, amplitude=ACUT_S403
+  *boundary, amplitude=ACUT_S451
+  *boundary, amplitude=ACUT_S452
+  *boundary, amplitude=ACUT_S453
+  *boundary, amplitude=ACUT_S501
+  *boundary, amplitude=ACUT_S502
+  *boundary, amplitude=ACUT_S503
+  *boundary, amplitude=ACUT_S551
+  *boundary, amplitude=ACUT_S552
+  *boundary, amplitude=ACUT_S553
+  *boundary, amplitude=ACUT_S601
+  *boundary, amplitude=ACUT_S602
+  *boundary, amplitude=ACUT_S603
+  *boundary, amplitude=ACUT_S651
+  *boundary, amplitude=ACUT_S652
+  *boundary, amplitude=ACUT_S653
+  *boundary, amplitude=ACUT_S701
+  *boundary, amplitude=ACUT_S702
+  *boundary, amplitude=ACUT_S703
+  *boundary, amplitude=ACUT_S751
+  *boundary, amplitude=ACUT_S752
+  *boundary, amplitude=ACUT_S753
+  *boundary, amplitude=ACUT_S801
+  *boundary, amplitude=ACUT_S802
+  *boundary, amplitude=ACUT_S803
+  *boundary, amplitude=ACUT_S851
+  *boundary, amplitude=ACUT_S852
+  *boundary, amplitude=ACUT_S853
+  *boundary, amplitude=ACUT_S901
+  *boundary, amplitude=ACUT_S902
+  *boundary, amplitude=ACUT_S903
+  *boundary, amplitude=ACUT_S951
+  *boundary, amplitude=ACUT_S952
+  *boundary, amplitude=ACUT_S953
+  *boundary, amplitude=ACUT_S1001
+  *boundary, amplitude=ACUT_S1002
+  *boundary, amplitude=ACUT_S1003
+  *boundary, amplitude=ACUT_S1051
+  *boundary, amplitude=ACUT_S1052
+  *boundary, amplitude=ACUT_S1053
+  *boundary, amplitude=ACUT_S1101
+  *boundary, amplitude=ACUT_S1102
+  *boundary, amplitude=ACUT_S1103
+  *boundary, amplitude=ACUT_S1151
+  *boundary, amplitude=ACUT_S1152
+  *boundary, amplitude=ACUT_S1153
+  *boundary, amplitude=ACUT_S1201
+  *boundary, amplitude=ACUT_S1202
+  *boundary, amplitude=ACUT_S1203
+  *boundary, amplitude=ACUT_S1251
+  *boundary, amplitude=ACUT_S1252
+  *boundary, amplitude=ACUT_S1253
+  *boundary, amplitude=ACUT_S1301
+  *boundary, amplitude=ACUT_S1302
+  *boundary, amplitude=ACUT_S1303
+  *boundary, amplitude=ACUT_S1351
+  *boundary, amplitude=ACUT_S1352
+  *boundary, amplitude=ACUT_S1353
+  *boundary, amplitude=ACUT_S1401
+  *boundary, amplitude=ACUT_S1402
+  *boundary, amplitude=ACUT_S1403
+  *boundary, amplitude=ACUT_S1451
+  *boundary, amplitude=ACUT_S1452
+  *boundary, amplitude=ACUT_S1453
+  *boundary, amplitude=ACUT_S1501
+  *boundary, amplitude=ACUT_S1502
+  *boundary, amplitude=ACUT_S1503
+  *boundary, amplitude=ACUT_S1551
+  *boundary, amplitude=ACUT_S1552
+  *boundary, amplitude=ACUT_S1553
+  *boundary, amplitude=ACUT_S1601
+  *boundary, amplitude=ACUT_S1602
+  *boundary, amplitude=ACUT_S1603
+  *boundary, amplitude=ACUT_S1651
+  *boundary, amplitude=ACUT_S1652
+  *boundary, amplitude=ACUT_S1653
+  *boundary, amplitude=ACUT_S1701
+  *boundary, amplitude=ACUT_S1702
+  *boundary, amplitude=ACUT_S1703
+  *boundary, amplitude=ACUT_S1751
+  *boundary, amplitude=ACUT_S1752
+  *boundary, amplitude=ACUT_S1753
+  *boundary, amplitude=ACUT_S1801
+  *boundary, amplitude=ACUT_S1802
+  *boundary, amplitude=ACUT_S1803
+  *boundary, amplitude=ACUT_S1851
+  *boundary, amplitude=ACUT_S1852
+  *boundary, amplitude=ACUT_S1853
+  *boundary, amplitude=ACUT_S1901
+  *boundary, amplitude=ACUT_S1902
+  *boundary, amplitude=ACUT_S1903
+  *boundary, amplitude=ACUT_S1951
+  *boundary, amplitude=ACUT_S1952
+  *boundary, amplitude=ACUT_S1953
+  *boundary, amplitude=ACUT_S2001
+  *boundary, amplitude=ACUT_S2002
+  *boundary, amplitude=ACUT_S2003
+  *boundary, amplitude=ACUT_S2051
+  *boundary, amplitude=ACUT_S2052
+  *boundary, amplitude=ACUT_S2053
+  *boundary, amplitude=ACUT_S2101
+  *boundary, amplitude=ACUT_S2102
+  *boundary, amplitude=ACUT_S2103
+  *boundary, amplitude=ACUT_S2151
+  *boundary, amplitude=ACUT_S2152
+  *boundary, amplitude=ACUT_S2153
+  *boundary, amplitude=ACUT_S2201
+  *boundary, amplitude=ACUT_S2202
+  *boundary, amplitude=ACUT_S2203
+  *boundary, amplitude=ACUT_S2251
+  *boundary, amplitude=ACUT_S2252
+  *boundary, amplitude=ACUT_S2253
+  *boundary, amplitude=ACUT_S2301
+  *boundary, amplitude=ACUT_S2302
+  *boundary, amplitude=ACUT_S2303
+  *boundary, amplitude=ACUT_S2351
+  *boundary, amplitude=ACUT_S2352
+  *boundary, amplitude=ACUT_S2353
+  *boundary, amplitude=ACUT_S2401
+  *boundary, amplitude=ACUT_S2402
+  *boundary, amplitude=ACUT_S2403
+  *tie, name=ASSEMBLY_TIE_C31_FLANGE-1, positiontolerance=0.0001, adjust=NO
+ 
+   TRACKING LOAD BALANCE
+       ASSEMBLY_FLANGE_SOLID-1_SURF_BEARING / ASSEMBLY_CSEG_31-1_SURF_TOP
+      THREAD 1:  469 FACETS
+      THREAD 2:  611 FACETS
+ 
+ 
+   TRACKING LOAD BALANCE
+       ASSEMBLY_FLANGE_SOLID-1_SURF_BEARING / ASSEMBLY_CSEG_31-1_SURF_TOP
+      THREAD 1:  536 FACETS
+      THREAD 2:  544 FACETS
+ 
+  *tie, name=ASSEMBLY_TIE_S01_FLANGE-1, positiontolerance=0.0001, adjust=NO
+ 
+   TRACKING LOAD BALANCE
+       ASSEMBLY_SSEG_01-1_SURF_BOTTOM / ASSEMBLY_FLANGE_SOLID-1_SURF_TOP
+      THREAD 1:  13 FACETS
+      THREAD 2:  11 FACETS
+ 
+ 
+   TRACKING LOAD BALANCE
+       ASSEMBLY_SSEG_01-1_SURF_BOTTOM / ASSEMBLY_FLANGE_SOLID-1_SURF_TOP
+      THREAD 1:  12 FACETS
+      THREAD 2:  12 FACETS
+ 
+
+ ***WARNING: PLEASE MAKE SURE THAT THE MESH DENSITY OF THE SECONDARY SURFACE IN 
+             THE TIE PAIR 
+             (ASSEMBLY_SSEG_01-1_SURF_BOTTOM,ASSEMBLY_FLANGE_SOLID-1_SURF_TOP) 
+             IS FINER THAN THE MAIN SURFACE.  THE ANALYSIS MAY RUN SLOWER, MAY 
+             YIELD INACCURATE RESULTS, AND MAY REQUIRE MORE MEMORY IF THIS IS 
+             NOT THE CASE.
+  *tie, name=ASSEMBLY_TIE_C31_FLANGE-1, positiontolerance=0.0001, adjust=NO
+  *tie, name=ASSEMBLY_TIE_S01_FLANGE-1, positiontolerance=0.0001, adjust=NO
+  *tie, name=ASSEMBLY_TIE_C31_FLANGE-1, positiontolerance=0.0001, adjust=NO
+  *tie, name=ASSEMBLY_TIE_S01_FLANGE-1, positiontolerance=0.0001, adjust=NO
+  *equation
+  *equation
+  *equation
+  *equation
+  *equation
+  *equation
+  *equation
+  *equation
+  *equation
+  *equation
+  *equation
+  *equation
+  *equation
+  *equation
+  *equation
+  *equation
+  *equation
+  *equation
+  *equation
+  *equation
+  *equation
+  *equation
+  *equation
+  *equation
+  *equation
+  *equation
+  *equation
+  *equation
+  *equation
+  *equation
+  *equation
+  *equation
+  *equation
+  *equation
+  *equation
+  *equation
+  *equation
+  *equation
+  *equation
+  *equation
+  *equation
+  *equation
+  *equation
+  *equation
+  *equation
+  *equation
+  *equation
+  *equation
+  *equation
+  *equation
+
+ ***NOTE: DUE TO EXCESSIVE REPORTING, THE ECHO OF THE *MPC and *EQUATION 
+          OPTIONS IS BEING SUPPRESSED.
+  *surface, type=ELEMENT, name=ASSEMBLY_CSEG_31-1_SURF_BOTTOM
+  *surface, type=ELEMENT, name=ASSEMBLY_CSEG_31-1_SURF_TOP
+  *surface, type=ELEMENT, name=ASSEMBLY_FLANGE_SOLID-1_SURF_BEARING
+  *surface, type=ELEMENT, name=ASSEMBLY_FLANGE_SOLID-1_SURF_TOP
+  *surface, type=ELEMENT, name=ASSEMBLY_SSEG_01-1_SURF_BOTTOM
+  *surface, type=ELEMENT, name=ASSEMBLY_SSEG_01-1_SURF_TOP
+  *tie, name=ASSEMBLY_TIE_C31_FLANGE-1, positiontolerance=0.0001, adjust=NO
+  *tie, name=ASSEMBLY_TIE_S01_FLANGE-1, positiontolerance=0.0001, adjust=NO
+  *output, field, frequency=999
+  *output, history, frequency=1
+  *output, field, frequency=999
+  *output, history, frequency=1
+  *elementoutput, directions=YES
+  *elementoutput, directions=YES
+  *initialconditions, type=STRESS
+  *output, field, frequency=999
+  *output, history, frequency=1
+  *output, field, frequency=999
+  *output, history, frequency=1
+  *elementoutput, directions=YES
+  *elementoutput, directions=YES
+  *initialconditions, type=STRESS
+  *initialconditions, type=STRESS
+  *output, field, frequency=999
+  *output, history, frequency=1
+  *output, field, frequency=999
+  *output, history, frequency=1
+  *elementoutput, directions=YES
+  *elementoutput, directions=YES
+ 
+      ELEMENT CONSTRUCTION EXECUTED IN PARALLEL USING 2 THREADS
+ 
+      ELEMENT GEOMETRY CALCULATIONS EXECUTED IN PARALLEL USING 2 THREADS
+  *step, name=PT_BALANCE, nlgeom=NO, inc=2000, unsymm=YES
+  *step, name=Gravity, nlgeom=NO, inc=2000, unsymm=YES
+  *step, name=PT_BALANCE, nlgeom=NO, inc=2000, unsymm=YES
+  *output, field, frequency=999
+  *output, history, frequency=1
+  *step, name=Gravity, nlgeom=NO, inc=2000, unsymm=YES
+  *output, field, frequency=999
+  *output, history, frequency=1
+  *step, name=PT_BALANCE, nlgeom=NO, inc=2000, unsymm=YES
+  *step, name=Gravity, nlgeom=NO, inc=2000, unsymm=YES
+  *step, name=PT_BALANCE, nlgeom=NO, inc=2000, unsymm=YES
+  *static
+  *boundary, amplitude=ACUT_C11
+  *boundary, amplitude=ACUT_C12
+  *boundary, amplitude=ACUT_C13
+  *boundary, amplitude=ACUT_C41
+  *boundary, amplitude=ACUT_C42
+  *boundary, amplitude=ACUT_C43
+  *boundary, amplitude=ACUT_C71
+  *boundary, amplitude=ACUT_C72
+  *boundary, amplitude=ACUT_C73
+  *boundary, amplitude=ACUT_C101
+  *boundary, amplitude=ACUT_C102
+  *boundary, amplitude=ACUT_C103
+  *boundary, amplitude=ACUT_C131
+  *boundary, amplitude=ACUT_C132
+  *boundary, amplitude=ACUT_C133
+  *boundary, amplitude=ACUT_C161
+  *boundary, amplitude=ACUT_C162
+  *boundary, amplitude=ACUT_C163
+  *boundary, amplitude=ACUT_C191
+  *boundary, amplitude=ACUT_C192
+  *boundary, amplitude=ACUT_C193
+  *boundary, amplitude=ACUT_C221
+  *boundary, amplitude=ACUT_C222
+  *boundary, amplitude=ACUT_C223
+  *boundary, amplitude=ACUT_C251
+  *boundary, amplitude=ACUT_C252
+  *boundary, amplitude=ACUT_C253
+  *boundary, amplitude=ACUT_C281
+  *boundary, amplitude=ACUT_C282
+  *boundary, amplitude=ACUT_C283
+  *boundary, amplitude=ACUT_C311
+  *boundary, amplitude=ACUT_C312
+  *boundary, amplitude=ACUT_C313
+  *boundary, amplitude=ACUT_C341
+  *boundary, amplitude=ACUT_C342
+  *boundary, amplitude=ACUT_C343
+  *boundary, amplitude=ACUT_C371
+  *boundary, amplitude=ACUT_C372
+  *boundary, amplitude=ACUT_C373
+  *boundary, amplitude=ACUT_C401
+  *boundary, amplitude=ACUT_C402
+  *boundary, amplitude=ACUT_C403
+  *boundary, amplitude=ACUT_C431
+  *boundary, amplitude=ACUT_C432
+  *boundary, amplitude=ACUT_C433
+  *boundary, amplitude=ACUT_C461
+  *boundary, amplitude=ACUT_C462
+  *boundary, amplitude=ACUT_C463
+  *boundary, amplitude=ACUT_C491
+  *boundary, amplitude=ACUT_C492
+  *boundary, amplitude=ACUT_C493
+  *boundary, amplitude=ACUT_C521
+  *boundary, amplitude=ACUT_C522
+  *boundary, amplitude=ACUT_C523
+  *boundary, amplitude=ACUT_C551
+  *boundary, amplitude=ACUT_C552
+  *boundary, amplitude=ACUT_C553
+  *boundary, amplitude=ACUT_C581
+  *boundary, amplitude=ACUT_C582
+  *boundary, amplitude=ACUT_C583
+  *boundary, amplitude=ACUT_C611
+  *boundary, amplitude=ACUT_C612
+  *boundary, amplitude=ACUT_C613
+  *boundary, amplitude=ACUT_C641
+  *boundary, amplitude=ACUT_C642
+  *boundary, amplitude=ACUT_C643
+  *boundary, amplitude=ACUT_C671
+  *boundary, amplitude=ACUT_C672
+  *boundary, amplitude=ACUT_C673
+  *boundary, amplitude=ACUT_C701
+  *boundary, amplitude=ACUT_C702
+  *boundary, amplitude=ACUT_C703
+  *boundary, amplitude=ACUT_C731
+  *boundary, amplitude=ACUT_C732
+  *boundary, amplitude=ACUT_C733
+  *boundary, amplitude=ACUT_C761
+  *boundary, amplitude=ACUT_C762
+  *boundary, amplitude=ACUT_C763
+  *boundary, amplitude=ACUT_C791
+  *boundary, amplitude=ACUT_C792
+  *boundary, amplitude=ACUT_C793
+  *boundary, amplitude=ACUT_C821
+  *boundary, amplitude=ACUT_C822
+  *boundary, amplitude=ACUT_C823
+  *boundary, amplitude=ACUT_C851
+  *boundary, amplitude=ACUT_C852
+  *boundary, amplitude=ACUT_C853
+  *boundary, amplitude=ACUT_C881
+  *boundary, amplitude=ACUT_C882
+  *boundary, amplitude=ACUT_C883
+  *boundary, amplitude=ACUT_C911
+  *boundary, amplitude=ACUT_C912
+  *boundary, amplitude=ACUT_C913
+  *boundary, amplitude=ACUT_C941
+  *boundary, amplitude=ACUT_C942
+  *boundary, amplitude=ACUT_C943
+  *boundary, amplitude=ACUT_C971
+  *boundary, amplitude=ACUT_C972
+  *boundary, amplitude=ACUT_C973
+  *boundary, amplitude=ACUT_C1001
+  *boundary, amplitude=ACUT_C1002
+  *boundary, amplitude=ACUT_C1003
+  *boundary, amplitude=ACUT_C1031
+  *boundary, amplitude=ACUT_C1032
+  *boundary, amplitude=ACUT_C1033
+  *boundary, amplitude=ACUT_C1061
+  *boundary, amplitude=ACUT_C1062
+  *boundary, amplitude=ACUT_C1063
+  *boundary, amplitude=ACUT_C1091
+  *boundary, amplitude=ACUT_C1092
+  *boundary, amplitude=ACUT_C1093
+  *boundary, amplitude=ACUT_C1121
+  *boundary, amplitude=ACUT_C1122
+  *boundary, amplitude=ACUT_C1123
+  *boundary, amplitude=ACUT_C1151
+  *boundary, amplitude=ACUT_C1152
+  *boundary, amplitude=ACUT_C1153
+  *boundary, amplitude=ACUT_C1181
+  *boundary, amplitude=ACUT_C1182
+  *boundary, amplitude=ACUT_C1183
+  *boundary, amplitude=ACUT_C1211
+  *boundary, amplitude=ACUT_C1212
+  *boundary, amplitude=ACUT_C1213
+  *boundary, amplitude=ACUT_C1241
+  *boundary, amplitude=ACUT_C1242
+  *boundary, amplitude=ACUT_C1243
+  *boundary, amplitude=ACUT_C1271
+  *boundary, amplitude=ACUT_C1272
+  *boundary, amplitude=ACUT_C1273
+  *boundary, amplitude=ACUT_C1301
+  *boundary, amplitude=ACUT_C1302
+  *boundary, amplitude=ACUT_C1303
+  *boundary, amplitude=ACUT_C1331
+  *boundary, amplitude=ACUT_C1332
+  *boundary, amplitude=ACUT_C1333
+  *boundary, amplitude=ACUT_C1361
+  *boundary, amplitude=ACUT_C1362
+  *boundary, amplitude=ACUT_C1363
+  *boundary, amplitude=ACUT_C1391
+  *boundary, amplitude=ACUT_C1392
+  *boundary, amplitude=ACUT_C1393
+  *boundary, amplitude=ACUT_C1421
+  *boundary, amplitude=ACUT_C1422
+  *boundary, amplitude=ACUT_C1423
+  *boundary, amplitude=ACUT_C1451
+  *boundary, amplitude=ACUT_C1452
+  *boundary, amplitude=ACUT_C1453
+  *boundary, amplitude=ACUT_C1481
+  *boundary, amplitude=ACUT_C1482
+  *boundary, amplitude=ACUT_C1483
+  *boundary, amplitude=ACUT_C1511
+  *boundary, amplitude=ACUT_C1512
+  *boundary, amplitude=ACUT_C1513
+  *boundary, amplitude=ACUT_C1541
+  *boundary, amplitude=ACUT_C1542
+  *boundary, amplitude=ACUT_C1543
+  *boundary, amplitude=ACUT_C1571
+  *boundary, amplitude=ACUT_C1572
+  *boundary, amplitude=ACUT_C1573
+  *boundary, amplitude=ACUT_C1601
+  *boundary, amplitude=ACUT_C1602
+  *boundary, amplitude=ACUT_C1603
+  *boundary, amplitude=ACUT_C1631
+  *boundary, amplitude=ACUT_C1632
+  *boundary, amplitude=ACUT_C1633
+  *boundary, amplitude=ACUT_C1661
+  *boundary, amplitude=ACUT_C1662
+  *boundary, amplitude=ACUT_C1663
+  *boundary, amplitude=ACUT_C1691
+  *boundary, amplitude=ACUT_C1692
+  *boundary, amplitude=ACUT_C1693
+  *boundary, amplitude=ACUT_C1721
+  *boundary, amplitude=ACUT_C1722
+  *boundary, amplitude=ACUT_C1723
+  *boundary, amplitude=ACUT_C1751
+  *boundary, amplitude=ACUT_C1752
+  *boundary, amplitude=ACUT_C1753
+  *boundary, amplitude=ACUT_C1781
+  *boundary, amplitude=ACUT_C1782
+  *boundary, amplitude=ACUT_C1783
+  *boundary, amplitude=ACUT_C1811
+  *boundary, amplitude=ACUT_C1812
+  *boundary, amplitude=ACUT_C1813
+  *boundary, amplitude=ACUT_C1841
+  *boundary, amplitude=ACUT_C1842
+  *boundary, amplitude=ACUT_C1843
+  *boundary, amplitude=ACUT_C1871
+  *boundary, amplitude=ACUT_C1872
+  *boundary, amplitude=ACUT_C1873
+  *boundary, amplitude=ACUT_C1901
+  *boundary, amplitude=ACUT_C1902
+  *boundary, amplitude=ACUT_C1903
+  *boundary, amplitude=ACUT_C1931
+  *boundary, amplitude=ACUT_C1932
+  *boundary, amplitude=ACUT_C1933
+  *boundary, amplitude=ACUT_C1961
+  *boundary, amplitude=ACUT_C1962
+  *boundary, amplitude=ACUT_C1963
+  *boundary, amplitude=ACUT_C1991
+  *boundary, amplitude=ACUT_C1992
+  *boundary, amplitude=ACUT_C1993
+  *boundary, amplitude=ACUT_C2021
+  *boundary, amplitude=ACUT_C2022
+  *boundary, amplitude=ACUT_C2023
+  *boundary, amplitude=ACUT_C2051
+  *boundary, amplitude=ACUT_C2052
+  *boundary, amplitude=ACUT_C2053
+  *boundary, amplitude=ACUT_C2081
+  *boundary, amplitude=ACUT_C2082
+  *boundary, amplitude=ACUT_C2083
+  *boundary, amplitude=ACUT_C2111
+  *boundary, amplitude=ACUT_C2112
+  *boundary, amplitude=ACUT_C2113
+  *boundary, amplitude=ACUT_C2141
+  *boundary, amplitude=ACUT_C2142
+  *boundary, amplitude=ACUT_C2143
+  *boundary, amplitude=ACUT_C2171
+  *boundary, amplitude=ACUT_C2172
+  *boundary, amplitude=ACUT_C2173
+  *boundary, amplitude=ACUT_C2201
+  *boundary, amplitude=ACUT_C2202
+  *boundary, amplitude=ACUT_C2203
+  *boundary, amplitude=ACUT_C2231
+  *boundary, amplitude=ACUT_C2232
+  *boundary, amplitude=ACUT_C2233
+  *boundary, amplitude=ACUT_C2261
+  *boundary, amplitude=ACUT_C2262
+  *boundary, amplitude=ACUT_C2263
+  *boundary, amplitude=ACUT_C2291
+  *boundary, amplitude=ACUT_C2292
+  *boundary, amplitude=ACUT_C2293
+  *boundary, amplitude=ACUT_C2321
+  *boundary, amplitude=ACUT_C2322
+  *boundary, amplitude=ACUT_C2323
+  *boundary, amplitude=ACUT_C2351
+  *boundary, amplitude=ACUT_C2352
+  *boundary, amplitude=ACUT_C2353
+  *boundary, amplitude=ACUT_C2381
+  *boundary, amplitude=ACUT_C2382
+  *boundary, amplitude=ACUT_C2383
+  *boundary, amplitude=ACUT_C2411
+  *boundary, amplitude=ACUT_C2412
+  *boundary, amplitude=ACUT_C2413
+  *boundary, amplitude=ACUT_C2441
+  *boundary, amplitude=ACUT_C2442
+  *boundary, amplitude=ACUT_C2443
+  *boundary, amplitude=ACUT_C2471
+  *boundary, amplitude=ACUT_C2472
+  *boundary, amplitude=ACUT_C2473
+  *boundary, amplitude=ACUT_C2501
+  *boundary, amplitude=ACUT_C2502
+  *boundary, amplitude=ACUT_C2503
+  *boundary, amplitude=ACUT_C2531
+  *boundary, amplitude=ACUT_C2532
+  *boundary, amplitude=ACUT_C2533
+  *boundary, amplitude=ACUT_C2561
+  *boundary, amplitude=ACUT_C2562
+  *boundary, amplitude=ACUT_C2563
+  *boundary, amplitude=ACUT_C2591
+  *boundary, amplitude=ACUT_C2592
+  *boundary, amplitude=ACUT_C2593
+  *boundary, amplitude=ACUT_C2621
+  *boundary, amplitude=ACUT_C2622
+  *boundary, amplitude=ACUT_C2623
+  *boundary, amplitude=ACUT_C2651
+  *boundary, amplitude=ACUT_C2652
+  *boundary, amplitude=ACUT_C2653
+  *boundary, amplitude=ACUT_C2681
+  *boundary, amplitude=ACUT_C2682
+  *boundary, amplitude=ACUT_C2683
+  *boundary, amplitude=ACUT_C2711
+  *boundary, amplitude=ACUT_C2712
+  *boundary, amplitude=ACUT_C2713
+  *boundary, amplitude=ACUT_C2741
+  *boundary, amplitude=ACUT_C2742
+  *boundary, amplitude=ACUT_C2743
+  *boundary, amplitude=ACUT_C2771
+  *boundary, amplitude=ACUT_C2772
+  *boundary, amplitude=ACUT_C2773
+  *boundary, amplitude=ACUT_C2801
+  *boundary, amplitude=ACUT_C2802
+  *boundary, amplitude=ACUT_C2803
+  *boundary, amplitude=ACUT_C2831
+  *boundary, amplitude=ACUT_C2832
+  *boundary, amplitude=ACUT_C2833
+  *boundary, amplitude=ACUT_C2861
+  *boundary, amplitude=ACUT_C2862
+  *boundary, amplitude=ACUT_C2863
+  *boundary, amplitude=ACUT_C2891
+  *boundary, amplitude=ACUT_C2892
+  *boundary, amplitude=ACUT_C2893
+  *boundary, amplitude=ACUT_C2901
+  *boundary, amplitude=ACUT_C2902
+  *boundary, amplitude=ACUT_C2903
+  *boundary, amplitude=ACUT_C3071
+  *boundary, amplitude=ACUT_C3072
+  *boundary, amplitude=ACUT_C3073
+  *boundary, amplitude=ACUT_C3161
+  *boundary, amplitude=ACUT_C3162
+  *boundary, amplitude=ACUT_C3163
+  *boundary, amplitude=ACUT_C3251
+  *boundary, amplitude=ACUT_C3252
+  *boundary, amplitude=ACUT_C3253
+  *boundary, amplitude=ACUT_C3341
+  *boundary, amplitude=ACUT_C3342
+  *boundary, amplitude=ACUT_C3343
+  *boundary, amplitude=ACUT_C3431
+  *boundary, amplitude=ACUT_C3432
+  *boundary, amplitude=ACUT_C3433
+  *boundary, amplitude=ACUT_C3521
+  *boundary, amplitude=ACUT_C3522
+  *boundary, amplitude=ACUT_C3523
+  *boundary, amplitude=ACUT_C3611
+  *boundary, amplitude=ACUT_C3612
+  *boundary, amplitude=ACUT_C3613
+  *boundary, amplitude=ACUT_C3701
+  *boundary, amplitude=ACUT_C3702
+  *boundary, amplitude=ACUT_C3703
+  *boundary, amplitude=ACUT_C3791
+  *boundary, amplitude=ACUT_C3792
+  *boundary, amplitude=ACUT_C3793
+  *boundary, amplitude=ACUT_C3881
+  *boundary, amplitude=ACUT_C3882
+  *boundary, amplitude=ACUT_C3883
+  *boundary, amplitude=ACUT_C3971
+  *boundary, amplitude=ACUT_C3972
+  *boundary, amplitude=ACUT_C3973
+  *boundary, amplitude=ACUT_C4061
+  *boundary, amplitude=ACUT_C4062
+  *boundary, amplitude=ACUT_C4063
+  *boundary, amplitude=ACUT_C4151
+  *boundary, amplitude=ACUT_C4152
+  *boundary, amplitude=ACUT_C4153
+  *boundary, amplitude=ACUT_C4241
+  *boundary, amplitude=ACUT_C4242
+  *boundary, amplitude=ACUT_C4243
+  *boundary, amplitude=ACUT_C4331
+  *boundary, amplitude=ACUT_C4332
+  *boundary, amplitude=ACUT_C4333
+  *boundary, amplitude=ACUT_C4421
+  *boundary, amplitude=ACUT_C4422
+  *boundary, amplitude=ACUT_C4423
+  *boundary, amplitude=ACUT_C4511
+  *boundary, amplitude=ACUT_C4512
+  *boundary, amplitude=ACUT_C4513
+  *boundary, amplitude=ACUT_C4601
+  *boundary, amplitude=ACUT_C4602
+  *boundary, amplitude=ACUT_C4603
+  *boundary, amplitude=ACUT_C4691
+  *boundary, amplitude=ACUT_C4692
+  *boundary, amplitude=ACUT_C4693
+  *boundary, amplitude=ACUT_C4781
+  *boundary, amplitude=ACUT_C4782
+  *boundary, amplitude=ACUT_C4783
+  *boundary, amplitude=ACUT_C4871
+  *boundary, amplitude=ACUT_C4872
+  *boundary, amplitude=ACUT_C4873
+  *boundary, amplitude=ACUT_C4961
+  *boundary, amplitude=ACUT_C4962
+  *boundary, amplitude=ACUT_C4963
+  *boundary, amplitude=ACUT_C5051
+  *boundary, amplitude=ACUT_C5052
+  *boundary, amplitude=ACUT_C5053
+  *boundary, amplitude=ACUT_C5141
+  *boundary, amplitude=ACUT_C5142
+  *boundary, amplitude=ACUT_C5143
+  *boundary, amplitude=ACUT_C5231
+  *boundary, amplitude=ACUT_C5232
+  *boundary, amplitude=ACUT_C5233
+  *boundary, amplitude=ACUT_C5321
+  *boundary, amplitude=ACUT_C5322
+  *boundary, amplitude=ACUT_C5323
+  *boundary, amplitude=ACUT_C5411
+  *boundary, amplitude=ACUT_C5412
+  *boundary, amplitude=ACUT_C5413
+  *boundary, amplitude=ACUT_C5501
+  *boundary, amplitude=ACUT_C5502
+  *boundary, amplitude=ACUT_C5503
+  *boundary, amplitude=ACUT_C5591
+  *boundary, amplitude=ACUT_C5592
+  *boundary, amplitude=ACUT_C5593
+  *boundary, amplitude=ACUT_C5681
+  *boundary, amplitude=ACUT_C5682
+  *boundary, amplitude=ACUT_C5683
+  *boundary, amplitude=ACUT_C5771
+  *boundary, amplitude=ACUT_C5772
+  *boundary, amplitude=ACUT_C5773
+  *boundary, amplitude=ACUT_C5861
+  *boundary, amplitude=ACUT_C5862
+  *boundary, amplitude=ACUT_C5863
+  *boundary, amplitude=ACUT_C5951
+  *boundary, amplitude=ACUT_C5952
+  *boundary, amplitude=ACUT_C5953
+  *boundary, amplitude=ACUT_C6041
+  *boundary, amplitude=ACUT_C6042
+  *boundary, amplitude=ACUT_C6043
+  *boundary, amplitude=ACUT_C6131
+  *boundary, amplitude=ACUT_C6132
+  *boundary, amplitude=ACUT_C6133
+  *boundary, amplitude=ACUT_C6221
+  *boundary, amplitude=ACUT_C6222
+  *boundary, amplitude=ACUT_C6223
+  *boundary, amplitude=ACUT_C6311
+  *boundary, amplitude=ACUT_C6312
+  *boundary, amplitude=ACUT_C6313
+  *boundary, amplitude=ACUT_C6401
+  *boundary, amplitude=ACUT_C6402
+  *boundary, amplitude=ACUT_C6403
+  *boundary, amplitude=ACUT_C6491
+  *boundary, amplitude=ACUT_C6492
+  *boundary, amplitude=ACUT_C6493
+  *boundary, amplitude=ACUT_C6581
+  *boundary, amplitude=ACUT_C6582
+  *boundary, amplitude=ACUT_C6583
+  *boundary, amplitude=ACUT_C6671
+  *boundary, amplitude=ACUT_C6672
+  *boundary, amplitude=ACUT_C6673
+  *boundary, amplitude=ACUT_C6761
+  *boundary, amplitude=ACUT_C6762
+  *boundary, amplitude=ACUT_C6763
+  *boundary, amplitude=ACUT_C6851
+  *boundary, amplitude=ACUT_C6852
+  *boundary, amplitude=ACUT_C6853
+  *boundary, amplitude=ACUT_C6941
+  *boundary, amplitude=ACUT_C6942
+  *boundary, amplitude=ACUT_C6943
+  *boundary, amplitude=ACUT_C7031
+  *boundary, amplitude=ACUT_C7032
+  *boundary, amplitude=ACUT_C7033
+  *boundary, amplitude=ACUT_C7121
+  *boundary, amplitude=ACUT_C7122
+  *boundary, amplitude=ACUT_C7123
+  *boundary, amplitude=ACUT_S51
+  *boundary, amplitude=ACUT_S52
+  *boundary, amplitude=ACUT_S53
+  *boundary, amplitude=ACUT_S101
+  *boundary, amplitude=ACUT_S102
+  *boundary, amplitude=ACUT_S103
+  *boundary, amplitude=ACUT_S151
+  *boundary, amplitude=ACUT_S152
+  *boundary, amplitude=ACUT_S153
+  *boundary, amplitude=ACUT_S201
+  *boundary, amplitude=ACUT_S202
+  *boundary, amplitude=ACUT_S203
+  *boundary, amplitude=ACUT_S251
+  *boundary, amplitude=ACUT_S252
+  *boundary, amplitude=ACUT_S253
+  *boundary, amplitude=ACUT_S301
+  *boundary, amplitude=ACUT_S302
+  *boundary, amplitude=ACUT_S303
+  *boundary, amplitude=ACUT_S351
+  *boundary, amplitude=ACUT_S352
+  *boundary, amplitude=ACUT_S353
+  *boundary, amplitude=ACUT_S401
+  *boundary, amplitude=ACUT_S402
+  *boundary, amplitude=ACUT_S403
+  *boundary, amplitude=ACUT_S451
+  *boundary, amplitude=ACUT_S452
+  *boundary, amplitude=ACUT_S453
+  *boundary, amplitude=ACUT_S501
+  *boundary, amplitude=ACUT_S502
+  *boundary, amplitude=ACUT_S503
+  *boundary, amplitude=ACUT_S551
+  *boundary, amplitude=ACUT_S552
+  *boundary, amplitude=ACUT_S553
+  *boundary, amplitude=ACUT_S601
+  *boundary, amplitude=ACUT_S602
+  *boundary, amplitude=ACUT_S603
+  *boundary, amplitude=ACUT_S651
+  *boundary, amplitude=ACUT_S652
+  *boundary, amplitude=ACUT_S653
+  *boundary, amplitude=ACUT_S701
+  *boundary, amplitude=ACUT_S702
+  *boundary, amplitude=ACUT_S703
+  *boundary, amplitude=ACUT_S751
+  *boundary, amplitude=ACUT_S752
+  *boundary, amplitude=ACUT_S753
+  *boundary, amplitude=ACUT_S801
+  *boundary, amplitude=ACUT_S802
+  *boundary, amplitude=ACUT_S803
+  *boundary, amplitude=ACUT_S851
+  *boundary, amplitude=ACUT_S852
+  *boundary, amplitude=ACUT_S853
+  *boundary, amplitude=ACUT_S901
+  *boundary, amplitude=ACUT_S902
+  *boundary, amplitude=ACUT_S903
+  *boundary, amplitude=ACUT_S951
+  *boundary, amplitude=ACUT_S952
+  *boundary, amplitude=ACUT_S953
+  *boundary, amplitude=ACUT_S1001
+  *boundary, amplitude=ACUT_S1002
+  *boundary, amplitude=ACUT_S1003
+  *boundary, amplitude=ACUT_S1051
+  *boundary, amplitude=ACUT_S1052
+  *boundary, amplitude=ACUT_S1053
+  *boundary, amplitude=ACUT_S1101
+  *boundary, amplitude=ACUT_S1102
+  *boundary, amplitude=ACUT_S1103
+  *boundary, amplitude=ACUT_S1151
+  *boundary, amplitude=ACUT_S1152
+  *boundary, amplitude=ACUT_S1153
+  *boundary, amplitude=ACUT_S1201
+  *boundary, amplitude=ACUT_S1202
+  *boundary, amplitude=ACUT_S1203
+  *boundary, amplitude=ACUT_S1251
+  *boundary, amplitude=ACUT_S1252
+  *boundary, amplitude=ACUT_S1253
+  *boundary, amplitude=ACUT_S1301
+  *boundary, amplitude=ACUT_S1302
+  *boundary, amplitude=ACUT_S1303
+  *boundary, amplitude=ACUT_S1351
+  *boundary, amplitude=ACUT_S1352
+  *boundary, amplitude=ACUT_S1353
+  *boundary, amplitude=ACUT_S1401
+  *boundary, amplitude=ACUT_S1402
+  *boundary, amplitude=ACUT_S1403
+  *boundary, amplitude=ACUT_S1451
+  *boundary, amplitude=ACUT_S1452
+  *boundary, amplitude=ACUT_S1453
+  *boundary, amplitude=ACUT_S1501
+  *boundary, amplitude=ACUT_S1502
+  *boundary, amplitude=ACUT_S1503
+  *boundary, amplitude=ACUT_S1551
+  *boundary, amplitude=ACUT_S1552
+  *boundary, amplitude=ACUT_S1553
+  *boundary, amplitude=ACUT_S1601
+  *boundary, amplitude=ACUT_S1602
+  *boundary, amplitude=ACUT_S1603
+  *boundary, amplitude=ACUT_S1651
+  *boundary, amplitude=ACUT_S1652
+  *boundary, amplitude=ACUT_S1653
+  *boundary, amplitude=ACUT_S1701
+  *boundary, amplitude=ACUT_S1702
+  *boundary, amplitude=ACUT_S1703
+  *boundary, amplitude=ACUT_S1751
+  *boundary, amplitude=ACUT_S1752
+  *boundary, amplitude=ACUT_S1753
+  *boundary, amplitude=ACUT_S1801
+  *boundary, amplitude=ACUT_S1802
+  *boundary, amplitude=ACUT_S1803
+  *boundary, amplitude=ACUT_S1851
+  *boundary, amplitude=ACUT_S1852
+  *boundary, amplitude=ACUT_S1853
+  *boundary, amplitude=ACUT_S1901
+  *boundary, amplitude=ACUT_S1902
+  *boundary, amplitude=ACUT_S1903
+  *boundary, amplitude=ACUT_S1951
+  *boundary, amplitude=ACUT_S1952
+  *boundary, amplitude=ACUT_S1953
+  *boundary, amplitude=ACUT_S2001
+  *boundary, amplitude=ACUT_S2002
+  *boundary, amplitude=ACUT_S2003
+  *boundary, amplitude=ACUT_S2051
+  *boundary, amplitude=ACUT_S2052
+  *boundary, amplitude=ACUT_S2053
+  *boundary, amplitude=ACUT_S2101
+  *boundary, amplitude=ACUT_S2102
+  *boundary, amplitude=ACUT_S2103
+  *boundary, amplitude=ACUT_S2151
+  *boundary, amplitude=ACUT_S2152
+  *boundary, amplitude=ACUT_S2153
+  *boundary, amplitude=ACUT_S2201
+  *boundary, amplitude=ACUT_S2202
+  *boundary, amplitude=ACUT_S2203
+  *boundary, amplitude=ACUT_S2251
+  *boundary, amplitude=ACUT_S2252
+  *boundary, amplitude=ACUT_S2253
+  *boundary, amplitude=ACUT_S2301
+  *boundary, amplitude=ACUT_S2302
+  *boundary, amplitude=ACUT_S2303
+  *boundary, amplitude=ACUT_S2351
+  *boundary, amplitude=ACUT_S2352
+  *boundary, amplitude=ACUT_S2353
+  *boundary, amplitude=ACUT_S2401
+  *boundary, amplitude=ACUT_S2402
+  *boundary, amplitude=ACUT_S2403
+  *output, field, frequency=999
+  *nodeoutput
+  *elementoutput, directions=YES
+  *output, history, frequency=1
+  *energyoutput
+  *endstep
+
+ ***NOTE: OUTPUT REQUEST PEEQ IS NOT AVAILABLE FOR THE MATERIAL C65
+
+ ***NOTE: OUTPUT REQUEST PEEQ IS NOT AVAILABLE FOR THE MATERIAL STRAND_1860
+  *step, name=Gravity, nlgeom=NO, inc=2000, unsymm=YES
+  *static
+  *dload, op=NEW
+
+ ***NOTE: ALL VALID ELEMENTS HAVE BEEN COLLECTED IN ELEMENT SET 
+          _Whole_Model_GRAV_Elset FOR APPLICATION OF LOAD TYPE GRAV.
+  *output, field, frequency=999
+  *nodeoutput
+  *elementoutput, directions=YES
+  *output, history, frequency=1
+  *energyoutput
+  *endstep
+
+ ***NOTE: OUTPUT REQUEST PEEQ IS NOT AVAILABLE FOR THE MATERIAL C65
+
+ ***NOTE: OUTPUT REQUEST PEEQ IS NOT AVAILABLE FOR THE MATERIAL STRAND_1860
+  *boundary
+  *step, name=PT_BALANCE, nlgeom=NO, inc=2000, unsymm=YES
+  *static
+  *boundary, amplitude=ACUT_C11
+  *boundary, amplitude=ACUT_C12
+  *boundary, amplitude=ACUT_C13
+  *boundary, amplitude=ACUT_C41
+  *boundary, amplitude=ACUT_C42
+  *boundary, amplitude=ACUT_C43
+  *boundary, amplitude=ACUT_C71
+  *boundary, amplitude=ACUT_C72
+  *boundary, amplitude=ACUT_C73
+  *boundary, amplitude=ACUT_C101
+  *boundary, amplitude=ACUT_C102
+  *boundary, amplitude=ACUT_C103
+  *boundary, amplitude=ACUT_C131
+  *boundary, amplitude=ACUT_C132
+  *boundary, amplitude=ACUT_C133
+  *boundary, amplitude=ACUT_C161
+  *boundary, amplitude=ACUT_C162
+  *boundary, amplitude=ACUT_C163
+  *boundary, amplitude=ACUT_C191
+  *boundary, amplitude=ACUT_C192
+  *boundary, amplitude=ACUT_C193
+  *boundary, amplitude=ACUT_C221
+  *boundary, amplitude=ACUT_C222
+  *boundary, amplitude=ACUT_C223
+  *boundary, amplitude=ACUT_C251
+  *boundary, amplitude=ACUT_C252
+  *boundary, amplitude=ACUT_C253
+  *boundary, amplitude=ACUT_C281
+  *boundary, amplitude=ACUT_C282
+  *boundary, amplitude=ACUT_C283
+  *boundary, amplitude=ACUT_C311
+  *boundary, amplitude=ACUT_C312
+  *boundary, amplitude=ACUT_C313
+  *boundary, amplitude=ACUT_C341
+  *boundary, amplitude=ACUT_C342
+  *boundary, amplitude=ACUT_C343
+  *boundary, amplitude=ACUT_C371
+  *boundary, amplitude=ACUT_C372
+  *boundary, amplitude=ACUT_C373
+  *boundary, amplitude=ACUT_C401
+  *boundary, amplitude=ACUT_C402
+  *boundary, amplitude=ACUT_C403
+  *boundary, amplitude=ACUT_C431
+  *boundary, amplitude=ACUT_C432
+  *boundary, amplitude=ACUT_C433
+  *boundary, amplitude=ACUT_C461
+  *boundary, amplitude=ACUT_C462
+  *boundary, amplitude=ACUT_C463
+  *boundary, amplitude=ACUT_C491
+  *boundary, amplitude=ACUT_C492
+  *boundary, amplitude=ACUT_C493
+  *boundary, amplitude=ACUT_C521
+  *boundary, amplitude=ACUT_C522
+  *boundary, amplitude=ACUT_C523
+  *boundary, amplitude=ACUT_C551
+  *boundary, amplitude=ACUT_C552
+  *boundary, amplitude=ACUT_C553
+  *boundary, amplitude=ACUT_C581
+  *boundary, amplitude=ACUT_C582
+  *boundary, amplitude=ACUT_C583
+  *boundary, amplitude=ACUT_C611
+  *boundary, amplitude=ACUT_C612
+  *boundary, amplitude=ACUT_C613
+  *boundary, amplitude=ACUT_C641
+  *boundary, amplitude=ACUT_C642
+  *boundary, amplitude=ACUT_C643
+  *boundary, amplitude=ACUT_C671
+  *boundary, amplitude=ACUT_C672
+  *boundary, amplitude=ACUT_C673
+  *boundary, amplitude=ACUT_C701
+  *boundary, amplitude=ACUT_C702
+  *boundary, amplitude=ACUT_C703
+  *boundary, amplitude=ACUT_C731
+  *boundary, amplitude=ACUT_C732
+  *boundary, amplitude=ACUT_C733
+  *boundary, amplitude=ACUT_C761
+  *boundary, amplitude=ACUT_C762
+  *boundary, amplitude=ACUT_C763
+  *boundary, amplitude=ACUT_C791
+  *boundary, amplitude=ACUT_C792
+  *boundary, amplitude=ACUT_C793
+  *boundary, amplitude=ACUT_C821
+  *boundary, amplitude=ACUT_C822
+  *boundary, amplitude=ACUT_C823
+  *boundary, amplitude=ACUT_C851
+  *boundary, amplitude=ACUT_C852
+  *boundary, amplitude=ACUT_C853
+  *boundary, amplitude=ACUT_C881
+  *boundary, amplitude=ACUT_C882
+  *boundary, amplitude=ACUT_C883
+  *boundary, amplitude=ACUT_C911
+  *boundary, amplitude=ACUT_C912
+  *boundary, amplitude=ACUT_C913
+  *boundary, amplitude=ACUT_C941
+  *boundary, amplitude=ACUT_C942
+  *boundary, amplitude=ACUT_C943
+  *boundary, amplitude=ACUT_C971
+  *boundary, amplitude=ACUT_C972
+  *boundary, amplitude=ACUT_C973
+  *boundary, amplitude=ACUT_C1001
+  *boundary, amplitude=ACUT_C1002
+  *boundary, amplitude=ACUT_C1003
+  *boundary, amplitude=ACUT_C1031
+  *boundary, amplitude=ACUT_C1032
+  *boundary, amplitude=ACUT_C1033
+  *boundary, amplitude=ACUT_C1061
+  *boundary, amplitude=ACUT_C1062
+  *boundary, amplitude=ACUT_C1063
+  *boundary, amplitude=ACUT_C1091
+  *boundary, amplitude=ACUT_C1092
+  *boundary, amplitude=ACUT_C1093
+  *boundary, amplitude=ACUT_C1121
+  *boundary, amplitude=ACUT_C1122
+  *boundary, amplitude=ACUT_C1123
+  *boundary, amplitude=ACUT_C1151
+  *boundary, amplitude=ACUT_C1152
+  *boundary, amplitude=ACUT_C1153
+  *boundary, amplitude=ACUT_C1181
+  *boundary, amplitude=ACUT_C1182
+  *boundary, amplitude=ACUT_C1183
+  *boundary, amplitude=ACUT_C1211
+  *boundary, amplitude=ACUT_C1212
+  *boundary, amplitude=ACUT_C1213
+  *boundary, amplitude=ACUT_C1241
+  *boundary, amplitude=ACUT_C1242
+  *boundary, amplitude=ACUT_C1243
+  *boundary, amplitude=ACUT_C1271
+  *boundary, amplitude=ACUT_C1272
+  *boundary, amplitude=ACUT_C1273
+  *boundary, amplitude=ACUT_C1301
+  *boundary, amplitude=ACUT_C1302
+  *boundary, amplitude=ACUT_C1303
+  *boundary, amplitude=ACUT_C1331
+  *boundary, amplitude=ACUT_C1332
+  *boundary, amplitude=ACUT_C1333
+  *boundary, amplitude=ACUT_C1361
+  *boundary, amplitude=ACUT_C1362
+  *boundary, amplitude=ACUT_C1363
+  *boundary, amplitude=ACUT_C1391
+  *boundary, amplitude=ACUT_C1392
+  *boundary, amplitude=ACUT_C1393
+  *boundary, amplitude=ACUT_C1421
+  *boundary, amplitude=ACUT_C1422
+  *boundary, amplitude=ACUT_C1423
+  *boundary, amplitude=ACUT_C1451
+  *boundary, amplitude=ACUT_C1452
+  *boundary, amplitude=ACUT_C1453
+  *boundary, amplitude=ACUT_C1481
+  *boundary, amplitude=ACUT_C1482
+  *boundary, amplitude=ACUT_C1483
+  *boundary, amplitude=ACUT_C1511
+  *boundary, amplitude=ACUT_C1512
+  *boundary, amplitude=ACUT_C1513
+  *boundary, amplitude=ACUT_C1541
+  *boundary, amplitude=ACUT_C1542
+  *boundary, amplitude=ACUT_C1543
+  *boundary, amplitude=ACUT_C1571
+  *boundary, amplitude=ACUT_C1572
+  *boundary, amplitude=ACUT_C1573
+  *boundary, amplitude=ACUT_C1601
+  *boundary, amplitude=ACUT_C1602
+  *boundary, amplitude=ACUT_C1603
+  *boundary, amplitude=ACUT_C1631
+  *boundary, amplitude=ACUT_C1632
+  *boundary, amplitude=ACUT_C1633
+  *boundary, amplitude=ACUT_C1661
+  *boundary, amplitude=ACUT_C1662
+  *boundary, amplitude=ACUT_C1663
+  *boundary, amplitude=ACUT_C1691
+  *boundary, amplitude=ACUT_C1692
+  *boundary, amplitude=ACUT_C1693
+  *boundary, amplitude=ACUT_C1721
+  *boundary, amplitude=ACUT_C1722
+  *boundary, amplitude=ACUT_C1723
+  *boundary, amplitude=ACUT_C1751
+  *boundary, amplitude=ACUT_C1752
+  *boundary, amplitude=ACUT_C1753
+  *boundary, amplitude=ACUT_C1781
+  *boundary, amplitude=ACUT_C1782
+  *boundary, amplitude=ACUT_C1783
+  *boundary, amplitude=ACUT_C1811
+  *boundary, amplitude=ACUT_C1812
+  *boundary, amplitude=ACUT_C1813
+  *boundary, amplitude=ACUT_C1841
+  *boundary, amplitude=ACUT_C1842
+  *boundary, amplitude=ACUT_C1843
+  *boundary, amplitude=ACUT_C1871
+  *boundary, amplitude=ACUT_C1872
+  *boundary, amplitude=ACUT_C1873
+  *boundary, amplitude=ACUT_C1901
+  *boundary, amplitude=ACUT_C1902
+  *boundary, amplitude=ACUT_C1903
+  *boundary, amplitude=ACUT_C1931
+  *boundary, amplitude=ACUT_C1932
+  *boundary, amplitude=ACUT_C1933
+  *boundary, amplitude=ACUT_C1961
+  *boundary, amplitude=ACUT_C1962
+  *boundary, amplitude=ACUT_C1963
+  *boundary, amplitude=ACUT_C1991
+  *boundary, amplitude=ACUT_C1992
+  *boundary, amplitude=ACUT_C1993
+  *boundary, amplitude=ACUT_C2021
+  *boundary, amplitude=ACUT_C2022
+  *boundary, amplitude=ACUT_C2023
+  *boundary, amplitude=ACUT_C2051
+  *boundary, amplitude=ACUT_C2052
+  *boundary, amplitude=ACUT_C2053
+  *boundary, amplitude=ACUT_C2081
+  *boundary, amplitude=ACUT_C2082
+  *boundary, amplitude=ACUT_C2083
+  *boundary, amplitude=ACUT_C2111
+  *boundary, amplitude=ACUT_C2112
+  *boundary, amplitude=ACUT_C2113
+  *boundary, amplitude=ACUT_C2141
+  *boundary, amplitude=ACUT_C2142
+  *boundary, amplitude=ACUT_C2143
+  *boundary, amplitude=ACUT_C2171
+  *boundary, amplitude=ACUT_C2172
+  *boundary, amplitude=ACUT_C2173
+  *boundary, amplitude=ACUT_C2201
+  *boundary, amplitude=ACUT_C2202
+  *boundary, amplitude=ACUT_C2203
+  *boundary, amplitude=ACUT_C2231
+  *boundary, amplitude=ACUT_C2232
+  *boundary, amplitude=ACUT_C2233
+  *boundary, amplitude=ACUT_C2261
+  *boundary, amplitude=ACUT_C2262
+  *boundary, amplitude=ACUT_C2263
+  *boundary, amplitude=ACUT_C2291
+  *boundary, amplitude=ACUT_C2292
+  *boundary, amplitude=ACUT_C2293
+  *boundary, amplitude=ACUT_C2321
+  *boundary, amplitude=ACUT_C2322
+  *boundary, amplitude=ACUT_C2323
+  *boundary, amplitude=ACUT_C2351
+  *boundary, amplitude=ACUT_C2352
+  *boundary, amplitude=ACUT_C2353
+  *boundary, amplitude=ACUT_C2381
+  *boundary, amplitude=ACUT_C2382
+  *boundary, amplitude=ACUT_C2383
+  *boundary, amplitude=ACUT_C2411
+  *boundary, amplitude=ACUT_C2412
+  *boundary, amplitude=ACUT_C2413
+  *boundary, amplitude=ACUT_C2441
+  *boundary, amplitude=ACUT_C2442
+  *boundary, amplitude=ACUT_C2443
+  *boundary, amplitude=ACUT_C2471
+  *boundary, amplitude=ACUT_C2472
+  *boundary, amplitude=ACUT_C2473
+  *boundary, amplitude=ACUT_C2501
+  *boundary, amplitude=ACUT_C2502
+  *boundary, amplitude=ACUT_C2503
+  *boundary, amplitude=ACUT_C2531
+  *boundary, amplitude=ACUT_C2532
+  *boundary, amplitude=ACUT_C2533
+  *boundary, amplitude=ACUT_C2561
+  *boundary, amplitude=ACUT_C2562
+  *boundary, amplitude=ACUT_C2563
+  *boundary, amplitude=ACUT_C2591
+  *boundary, amplitude=ACUT_C2592
+  *boundary, amplitude=ACUT_C2593
+  *boundary, amplitude=ACUT_C2621
+  *boundary, amplitude=ACUT_C2622
+  *boundary, amplitude=ACUT_C2623
+  *boundary, amplitude=ACUT_C2651
+  *boundary, amplitude=ACUT_C2652
+  *boundary, amplitude=ACUT_C2653
+  *boundary, amplitude=ACUT_C2681
+  *boundary, amplitude=ACUT_C2682
+  *boundary, amplitude=ACUT_C2683
+  *boundary, amplitude=ACUT_C2711
+  *boundary, amplitude=ACUT_C2712
+  *boundary, amplitude=ACUT_C2713
+  *boundary, amplitude=ACUT_C2741
+  *boundary, amplitude=ACUT_C2742
+  *boundary, amplitude=ACUT_C2743
+  *boundary, amplitude=ACUT_C2771
+  *boundary, amplitude=ACUT_C2772
+  *boundary, amplitude=ACUT_C2773
+  *boundary, amplitude=ACUT_C2801
+  *boundary, amplitude=ACUT_C2802
+  *boundary, amplitude=ACUT_C2803
+  *boundary, amplitude=ACUT_C2831
+  *boundary, amplitude=ACUT_C2832
+  *boundary, amplitude=ACUT_C2833
+  *boundary, amplitude=ACUT_C2861
+  *boundary, amplitude=ACUT_C2862
+  *boundary, amplitude=ACUT_C2863
+  *boundary, amplitude=ACUT_C2891
+  *boundary, amplitude=ACUT_C2892
+  *boundary, amplitude=ACUT_C2893
+  *boundary, amplitude=ACUT_C2901
+  *boundary, amplitude=ACUT_C2902
+  *boundary, amplitude=ACUT_C2903
+  *boundary, amplitude=ACUT_C3071
+  *boundary, amplitude=ACUT_C3072
+  *boundary, amplitude=ACUT_C3073
+  *boundary, amplitude=ACUT_C3161
+  *boundary, amplitude=ACUT_C3162
+  *boundary, amplitude=ACUT_C3163
+  *boundary, amplitude=ACUT_C3251
+  *boundary, amplitude=ACUT_C3252
+  *boundary, amplitude=ACUT_C3253
+  *boundary, amplitude=ACUT_C3341
+  *boundary, amplitude=ACUT_C3342
+  *boundary, amplitude=ACUT_C3343
+  *boundary, amplitude=ACUT_C3431
+  *boundary, amplitude=ACUT_C3432
+  *boundary, amplitude=ACUT_C3433
+  *boundary, amplitude=ACUT_C3521
+  *boundary, amplitude=ACUT_C3522
+  *boundary, amplitude=ACUT_C3523
+  *boundary, amplitude=ACUT_C3611
+  *boundary, amplitude=ACUT_C3612
+  *boundary, amplitude=ACUT_C3613
+  *boundary, amplitude=ACUT_C3701
+  *boundary, amplitude=ACUT_C3702
+  *boundary, amplitude=ACUT_C3703
+  *boundary, amplitude=ACUT_C3791
+  *boundary, amplitude=ACUT_C3792
+  *boundary, amplitude=ACUT_C3793
+  *boundary, amplitude=ACUT_C3881
+  *boundary, amplitude=ACUT_C3882
+  *boundary, amplitude=ACUT_C3883
+  *boundary, amplitude=ACUT_C3971
+  *boundary, amplitude=ACUT_C3972
+  *boundary, amplitude=ACUT_C3973
+  *boundary, amplitude=ACUT_C4061
+  *boundary, amplitude=ACUT_C4062
+  *boundary, amplitude=ACUT_C4063
+  *boundary, amplitude=ACUT_C4151
+  *boundary, amplitude=ACUT_C4152
+  *boundary, amplitude=ACUT_C4153
+  *boundary, amplitude=ACUT_C4241
+  *boundary, amplitude=ACUT_C4242
+  *boundary, amplitude=ACUT_C4243
+  *boundary, amplitude=ACUT_C4331
+  *boundary, amplitude=ACUT_C4332
+  *boundary, amplitude=ACUT_C4333
+  *boundary, amplitude=ACUT_C4421
+  *boundary, amplitude=ACUT_C4422
+  *boundary, amplitude=ACUT_C4423
+  *boundary, amplitude=ACUT_C4511
+  *boundary, amplitude=ACUT_C4512
+  *boundary, amplitude=ACUT_C4513
+  *boundary, amplitude=ACUT_C4601
+  *boundary, amplitude=ACUT_C4602
+  *boundary, amplitude=ACUT_C4603
+  *boundary, amplitude=ACUT_C4691
+  *boundary, amplitude=ACUT_C4692
+  *boundary, amplitude=ACUT_C4693
+  *boundary, amplitude=ACUT_C4781
+  *boundary, amplitude=ACUT_C4782
+  *boundary, amplitude=ACUT_C4783
+  *boundary, amplitude=ACUT_C4871
+  *boundary, amplitude=ACUT_C4872
+  *boundary, amplitude=ACUT_C4873
+  *boundary, amplitude=ACUT_C4961
+  *boundary, amplitude=ACUT_C4962
+  *boundary, amplitude=ACUT_C4963
+  *boundary, amplitude=ACUT_C5051
+  *boundary, amplitude=ACUT_C5052
+  *boundary, amplitude=ACUT_C5053
+  *boundary, amplitude=ACUT_C5141
+  *boundary, amplitude=ACUT_C5142
+  *boundary, amplitude=ACUT_C5143
+  *boundary, amplitude=ACUT_C5231
+  *boundary, amplitude=ACUT_C5232
+  *boundary, amplitude=ACUT_C5233
+  *boundary, amplitude=ACUT_C5321
+  *boundary, amplitude=ACUT_C5322
+  *boundary, amplitude=ACUT_C5323
+  *boundary, amplitude=ACUT_C5411
+  *boundary, amplitude=ACUT_C5412
+  *boundary, amplitude=ACUT_C5413
+  *boundary, amplitude=ACUT_C5501
+  *boundary, amplitude=ACUT_C5502
+  *boundary, amplitude=ACUT_C5503
+  *boundary, amplitude=ACUT_C5591
+  *boundary, amplitude=ACUT_C5592
+  *boundary, amplitude=ACUT_C5593
+  *boundary, amplitude=ACUT_C5681
+  *boundary, amplitude=ACUT_C5682
+  *boundary, amplitude=ACUT_C5683
+  *boundary, amplitude=ACUT_C5771
+  *boundary, amplitude=ACUT_C5772
+  *boundary, amplitude=ACUT_C5773
+  *boundary, amplitude=ACUT_C5861
+  *boundary, amplitude=ACUT_C5862
+  *boundary, amplitude=ACUT_C5863
+  *boundary, amplitude=ACUT_C5951
+  *boundary, amplitude=ACUT_C5952
+  *boundary, amplitude=ACUT_C5953
+  *boundary, amplitude=ACUT_C6041
+  *boundary, amplitude=ACUT_C6042
+  *boundary, amplitude=ACUT_C6043
+  *boundary, amplitude=ACUT_C6131
+  *boundary, amplitude=ACUT_C6132
+  *boundary, amplitude=ACUT_C6133
+  *boundary, amplitude=ACUT_C6221
+  *boundary, amplitude=ACUT_C6222
+  *boundary, amplitude=ACUT_C6223
+  *boundary, amplitude=ACUT_C6311
+  *boundary, amplitude=ACUT_C6312
+  *boundary, amplitude=ACUT_C6313
+  *boundary, amplitude=ACUT_C6401
+  *boundary, amplitude=ACUT_C6402
+  *boundary, amplitude=ACUT_C6403
+  *boundary, amplitude=ACUT_C6491
+  *boundary, amplitude=ACUT_C6492
+  *boundary, amplitude=ACUT_C6493
+  *boundary, amplitude=ACUT_C6581
+  *boundary, amplitude=ACUT_C6582
+  *boundary, amplitude=ACUT_C6583
+  *boundary, amplitude=ACUT_C6671
+  *boundary, amplitude=ACUT_C6672
+  *boundary, amplitude=ACUT_C6673
+  *boundary, amplitude=ACUT_C6761
+  *boundary, amplitude=ACUT_C6762
+  *boundary, amplitude=ACUT_C6763
+  *boundary, amplitude=ACUT_C6851
+  *boundary, amplitude=ACUT_C6852
+  *boundary, amplitude=ACUT_C6853
+  *boundary, amplitude=ACUT_C6941
+  *boundary, amplitude=ACUT_C6942
+  *boundary, amplitude=ACUT_C6943
+  *boundary, amplitude=ACUT_C7031
+  *boundary, amplitude=ACUT_C7032
+  *boundary, amplitude=ACUT_C7033
+  *boundary, amplitude=ACUT_C7121
+  *boundary, amplitude=ACUT_C7122
+  *boundary, amplitude=ACUT_C7123
+  *boundary, amplitude=ACUT_S51
+  *boundary, amplitude=ACUT_S52
+  *boundary, amplitude=ACUT_S53
+  *boundary, amplitude=ACUT_S101
+  *boundary, amplitude=ACUT_S102
+  *boundary, amplitude=ACUT_S103
+  *boundary, amplitude=ACUT_S151
+  *boundary, amplitude=ACUT_S152
+  *boundary, amplitude=ACUT_S153
+  *boundary, amplitude=ACUT_S201
+  *boundary, amplitude=ACUT_S202
+  *boundary, amplitude=ACUT_S203
+  *boundary, amplitude=ACUT_S251
+  *boundary, amplitude=ACUT_S252
+  *boundary, amplitude=ACUT_S253
+  *boundary, amplitude=ACUT_S301
+  *boundary, amplitude=ACUT_S302
+  *boundary, amplitude=ACUT_S303
+  *boundary, amplitude=ACUT_S351
+  *boundary, amplitude=ACUT_S352
+  *boundary, amplitude=ACUT_S353
+  *boundary, amplitude=ACUT_S401
+  *boundary, amplitude=ACUT_S402
+  *boundary, amplitude=ACUT_S403
+  *boundary, amplitude=ACUT_S451
+  *boundary, amplitude=ACUT_S452
+  *boundary, amplitude=ACUT_S453
+  *boundary, amplitude=ACUT_S501
+  *boundary, amplitude=ACUT_S502
+  *boundary, amplitude=ACUT_S503
+  *boundary, amplitude=ACUT_S551
+  *boundary, amplitude=ACUT_S552
+  *boundary, amplitude=ACUT_S553
+  *boundary, amplitude=ACUT_S601
+  *boundary, amplitude=ACUT_S602
+  *boundary, amplitude=ACUT_S603
+  *boundary, amplitude=ACUT_S651
+  *boundary, amplitude=ACUT_S652
+  *boundary, amplitude=ACUT_S653
+  *boundary, amplitude=ACUT_S701
+  *boundary, amplitude=ACUT_S702
+  *boundary, amplitude=ACUT_S703
+  *boundary, amplitude=ACUT_S751
+  *boundary, amplitude=ACUT_S752
+  *boundary, amplitude=ACUT_S753
+  *boundary, amplitude=ACUT_S801
+  *boundary, amplitude=ACUT_S802
+  *boundary, amplitude=ACUT_S803
+  *boundary, amplitude=ACUT_S851
+  *boundary, amplitude=ACUT_S852
+  *boundary, amplitude=ACUT_S853
+  *boundary, amplitude=ACUT_S901
+  *boundary, amplitude=ACUT_S902
+  *boundary, amplitude=ACUT_S903
+  *boundary, amplitude=ACUT_S951
+  *boundary, amplitude=ACUT_S952
+  *boundary, amplitude=ACUT_S953
+  *boundary, amplitude=ACUT_S1001
+  *boundary, amplitude=ACUT_S1002
+  *boundary, amplitude=ACUT_S1003
+  *boundary, amplitude=ACUT_S1051
+  *boundary, amplitude=ACUT_S1052
+  *boundary, amplitude=ACUT_S1053
+  *boundary, amplitude=ACUT_S1101
+  *boundary, amplitude=ACUT_S1102
+  *boundary, amplitude=ACUT_S1103
+  *boundary, amplitude=ACUT_S1151
+  *boundary, amplitude=ACUT_S1152
+  *boundary, amplitude=ACUT_S1153
+  *boundary, amplitude=ACUT_S1201
+  *boundary, amplitude=ACUT_S1202
+  *boundary, amplitude=ACUT_S1203
+  *boundary, amplitude=ACUT_S1251
+  *boundary, amplitude=ACUT_S1252
+  *boundary, amplitude=ACUT_S1253
+  *boundary, amplitude=ACUT_S1301
+  *boundary, amplitude=ACUT_S1302
+  *boundary, amplitude=ACUT_S1303
+  *boundary, amplitude=ACUT_S1351
+  *boundary, amplitude=ACUT_S1352
+  *boundary, amplitude=ACUT_S1353
+  *boundary, amplitude=ACUT_S1401
+  *boundary, amplitude=ACUT_S1402
+  *boundary, amplitude=ACUT_S1403
+  *boundary, amplitude=ACUT_S1451
+  *boundary, amplitude=ACUT_S1452
+  *boundary, amplitude=ACUT_S1453
+  *boundary, amplitude=ACUT_S1501
+  *boundary, amplitude=ACUT_S1502
+  *boundary, amplitude=ACUT_S1503
+  *boundary, amplitude=ACUT_S1551
+  *boundary, amplitude=ACUT_S1552
+  *boundary, amplitude=ACUT_S1553
+  *boundary, amplitude=ACUT_S1601
+  *boundary, amplitude=ACUT_S1602
+  *boundary, amplitude=ACUT_S1603
+  *boundary, amplitude=ACUT_S1651
+  *boundary, amplitude=ACUT_S1652
+  *boundary, amplitude=ACUT_S1653
+  *boundary, amplitude=ACUT_S1701
+  *boundary, amplitude=ACUT_S1702
+  *boundary, amplitude=ACUT_S1703
+  *boundary, amplitude=ACUT_S1751
+  *boundary, amplitude=ACUT_S1752
+  *boundary, amplitude=ACUT_S1753
+  *boundary, amplitude=ACUT_S1801
+  *boundary, amplitude=ACUT_S1802
+  *boundary, amplitude=ACUT_S1803
+  *boundary, amplitude=ACUT_S1851
+  *boundary, amplitude=ACUT_S1852
+  *boundary, amplitude=ACUT_S1853
+  *boundary, amplitude=ACUT_S1901
+  *boundary, amplitude=ACUT_S1902
+  *boundary, amplitude=ACUT_S1903
+  *boundary, amplitude=ACUT_S1951
+  *boundary, amplitude=ACUT_S1952
+  *boundary, amplitude=ACUT_S1953
+  *boundary, amplitude=ACUT_S2001
+  *boundary, amplitude=ACUT_S2002
+  *boundary, amplitude=ACUT_S2003
+  *boundary, amplitude=ACUT_S2051
+  *boundary, amplitude=ACUT_S2052
+  *boundary, amplitude=ACUT_S2053
+  *boundary, amplitude=ACUT_S2101
+  *boundary, amplitude=ACUT_S2102
+  *boundary, amplitude=ACUT_S2103
+  *boundary, amplitude=ACUT_S2151
+  *boundary, amplitude=ACUT_S2152
+  *boundary, amplitude=ACUT_S2153
+  *boundary, amplitude=ACUT_S2201
+  *boundary, amplitude=ACUT_S2202
+  *boundary, amplitude=ACUT_S2203
+  *boundary, amplitude=ACUT_S2251
+  *boundary, amplitude=ACUT_S2252
+  *boundary, amplitude=ACUT_S2253
+  *boundary, amplitude=ACUT_S2301
+  *boundary, amplitude=ACUT_S2302
+  *boundary, amplitude=ACUT_S2303
+  *boundary, amplitude=ACUT_S2351
+  *boundary, amplitude=ACUT_S2352
+  *boundary, amplitude=ACUT_S2353
+  *boundary, amplitude=ACUT_S2401
+  *boundary, amplitude=ACUT_S2402
+  *boundary, amplitude=ACUT_S2403
+  *endstep
+  *step, name=Gravity, nlgeom=NO, inc=2000, unsymm=YES
+  *static
+  *endstep
+
+
+
+                            P R O B L E M   S I Z E
+
+
+          NUMBER OF ELEMENTS IS                                  7428
+          NUMBER OF NODES IS                                    46440
+          NUMBER OF NODES DEFINED BY THE USER                   11400
+          NUMBER OF INTERNAL NODES GENERATED BY THE PROGRAM     35040
+          TOTAL NUMBER OF VARIABLES IN THE MODEL               125304
+          (DEGREES OF FREEDOM PLUS MAX NO. OF ANY LAGRANGE MULTIPLIER
+           VARIABLES. INCLUDE *PRINT,SOLVE=YES TO GET THE ACTUAL NUMBER.)
+
+
+
+                              END OF USER INPUT PROCESSING
+
+
+
+     JOB TIME SUMMARY
+       USER TIME (SEC)      =      1.1    
+       SYSTEM TIME (SEC)    =     0.10    
+       TOTAL CPU TIME (SEC) =      1.2    
+       WALLCLOCK TIME (SEC) =            2
+1
+
+   Abaqus 2025                                  Date 21-Dec-2026   Time 20:09:41
+   For use by Supplied by Team-SolidSQUAD under license from Dassault Systemes or its subsidiary.
+
+     Joint at Y=112 m. Local displacement-driven PT and gravity test.                          STEP    1  INCREMENT    1
+                                                                                          TIME COMPLETED IN THIS STEP   0.00    
+
+
+                        S T E P       1     S T A T I C   A N A L Y S I S
+
+
+                                                                                          
+
+     AUTOMATIC TIME CONTROL WITH -
+          A SUGGESTED INITIAL TIME INCREMENT OF                5.000E-02
+          AND A TOTAL TIME PERIOD OF                            1.00    
+          THE MINIMUM TIME INCREMENT ALLOWED IS                1.000E-08
+          THE MAXIMUM TIME INCREMENT ALLOWED IS                5.000E-02
+
+     LINEAR EQUATION SOLVER TYPE         DIRECT SPARSE
+
+          UNSYMMETRIC MATRIX STORAGE AND SOLUTION WILL BE USED
+
+
+
+                    TOTAL MASS OF MODEL
+
+                       141068.6    
+
+
+                    LOCATION OF THE CENTER OF MASS OF THE MODEL
+
+                      1.8052104E-16       99.55309         -7.7366161E-17
+
+
+                    MOMENTS OF INERTIA ABOUT THE ORIGIN
+                           I(XX)               I(YY)               I(ZZ)
+
+                      1.6015486E+09       699545.4          1.6015486E+09
+
+
+                    PRODUCTS OF INERTIA ABOUT THE ORIGIN
+                           I(XY)               I(XZ)               I(YZ)
+
+                     -1.1641532E-10      4.5474735E-12     -1.8626451E-09
+
+
+                    MOMENTS OF INERTIA ABOUT THE CENTER OF MASS
+                           I(XX)               I(YY)               I(ZZ)
+
+                      2.0344352E+08       699545.4          2.0344352E+08
+
+
+                    PRODUCTS OF INERTIA ABOUT THE CENTER OF MASS
+                           I(XY)               I(XZ)               I(YZ)
+
+                      2.4187888E-09      4.5474735E-12     -2.9491612E-09
+  
+                   M E M O R Y   E S T I M A T E
+  
+ PROCESS      FLOATING PT       MINIMUM MEMORY        MEMORY TO
+              OPERATIONS           REQUIRED          MINIMIZE I/O
+             PER ITERATION           (MB)               (MB)
+  
+     1          9.10E+09               46                255
+  
+ NOTE:
+      (1) SINCE ABAQUS DOES NOT PRE-ALLOCATE MEMORY AND ONLY ALLOCATES MEMORY AS NEEDED DURING THE ANALYSIS,
+          THE MEMORY REQUIREMENT PRINTED HERE CAN ONLY BE VIEWED AS A GENERAL GUIDELINE BASED ON THE BEST
+          KNOWLEDGE AVAILABLE AT THE BEGINNING OF A STEP BEFORE THE SOLUTION PROCESS HAS BEGUN.
+      (2) THE ESTIMATE IS NORMALLY UPDATED AT THE BEGINNING OF EVERY STEP. IT IS THE MAXIMUM VALUE OF THE
+          ESTIMATE FROM THE CURRENT STEP TO THE LAST STEP OF THE ANALYSIS, WITH UNSYMMETRIC SOLUTION TAKEN
+          INTO ACCOUNT IF APPLICABLE. 
+      (3) SINCE THE ESTIMATE IS BASED ON THE ACTIVE DEGREES OF FREEDOM IN THE FIRST ITERATION OF THE 
+          CURRENT STEP, THE MEMORY ESTIMATE MIGHT BE SIGNIFICANTLY DIFFERENT THAN ACTUAL USAGE FOR 
+          PROBLEMS WITH SUBSTANTIAL CHANGES IN ACTIVE DEGREES OF FREEDOM BETWEEN STEPS (OR EVEN WITHIN
+          THE SAME STEP). EXAMPLES ARE: PROBLEMS WITH SIGNIFICANT CONTACT CHANGES, PROBLEMS WITH MODEL
+          CHANGE, PROBLEMS WITH BOTH STATIC STEP AND STEADY STATE DYNAMIC PROCEDURES WHERE ACOUSTIC 
+          ELEMENTS WILL ONLY BE ACTIVATED IN THE STEADY STATE DYNAMIC STEPS.
+      (4) FOR MULTI-PROCESS EXECUTION, THE ESTIMATED VALUE OF FLOATING POINT OPERATIONS FOR EACH PROCESS
+          IS BASED ON AN INITIAL SCHEDULING OF OPERATIONS AND MIGHT NOT REFLECT THE ACTUAL FLOATING 
+          POINT OPERATIONS COMPLETED ON EACH PROCESS. OPERATIONS ARE DYNAMICALLY BALANCED DURING EXECUTION, 
+          SO THE ACTUAL BALANCE OF OPERATIONS BETWEEN PROCESSES IS EXPECTED TO BE BETTER THAN THE ESTIMATE
+          PRINTED HERE.
+      (5) THE UPPER LIMIT OF MEMORY THAT CAN BE ALLOCATED BY ABAQUS WILL IN GENERAL DEPEND ON THE VALUE OF
+          THE "MEMORY" PARAMETER AND THE AMOUNT OF PHYSICAL MEMORY AVAILABLE ON THE MACHINE. PLEASE SEE
+          THE "ABAQUS ANALYSIS USER'S MANUAL" FOR MORE DETAILS. THE ACTUAL USAGE OF MEMORY AND OF DISK
+          SPACE FOR SCRATCH DATA WILL DEPEND ON THIS UPPER LIMIT AS WELL AS THE MEMORY REQUIRED TO MINIMIZE
+          I/O. IF THE MEMORY UPPER LIMIT IS GREATER THAN THE MEMORY REQUIRED TO MINIMIZE I/O, THEN THE ACTUAL
+          MEMORY USAGE WILL BE CLOSE TO THE ESTIMATED "MEMORY TO MINIMIZE I/O" VALUE, AND THE SCRATCH DISK
+          USAGE WILL BE CLOSE-TO-ZERO; OTHERWISE, THE ACTUAL MEMORY USED WILL BE CLOSE TO THE PREVIOUSLY
+          MENTIONED MEMORY LIMIT, AND THE SCRATCH DISK USAGE WILL BE ROUGHLY PROPORTIONAL TO THE DIFFERENCE
+          BETWEEN THE ESTIMATED "MEMORY TO MINIMIZE I/O" AND THE MEMORY UPPER LIMIT. HOWEVER ACCURATE
+          ESTIMATE OF THE SCRATCH DISK SPACE IS NOT POSSIBLE.
+      (6) USING "*RESTART, WRITE" CAN GENERATE A LARGE AMOUNT OF DATA WRITTEN IN THE WORK DIRECTORY.
+1
+
+   Abaqus 2025                                  Date 21-Dec-2026   Time 20:10:59
+   For use by Supplied by Team-SolidSQUAD under license from Dassault Systemes or its subsidiary.
+
+     Joint at Y=112 m. Local displacement-driven PT and gravity test.                          STEP    2  INCREMENT    1
+                                                                                          TIME COMPLETED IN THIS STEP   0.00    
+
+
+                        S T E P       2     S T A T I C   A N A L Y S I S
+
+
+                                                                                          
+
+     AUTOMATIC TIME CONTROL WITH -
+          A SUGGESTED INITIAL TIME INCREMENT OF                1.000E-02
+          AND A TOTAL TIME PERIOD OF                            1.00    
+          THE MINIMUM TIME INCREMENT ALLOWED IS                1.000E-08
+          THE MAXIMUM TIME INCREMENT ALLOWED IS                5.000E-02
+
+     LINEAR EQUATION SOLVER TYPE         DIRECT SPARSE
+
+          UNSYMMETRIC MATRIX STORAGE AND SOLUTION WILL BE USED
+  
+                   M E M O R Y   E S T I M A T E
+  
+ PROCESS      FLOATING PT       MINIMUM MEMORY        MEMORY TO
+              OPERATIONS           REQUIRED          MINIMIZE I/O
+             PER ITERATION           (MB)               (MB)
+  
+     1          9.10E+09               39                255
+  
+ NOTE:
+      (1) SINCE ABAQUS DOES NOT PRE-ALLOCATE MEMORY AND ONLY ALLOCATES MEMORY AS NEEDED DURING THE ANALYSIS,
+          THE MEMORY REQUIREMENT PRINTED HERE CAN ONLY BE VIEWED AS A GENERAL GUIDELINE BASED ON THE BEST
+          KNOWLEDGE AVAILABLE AT THE BEGINNING OF A STEP BEFORE THE SOLUTION PROCESS HAS BEGUN.
+      (2) THE ESTIMATE IS NORMALLY UPDATED AT THE BEGINNING OF EVERY STEP. IT IS THE MAXIMUM VALUE OF THE
+          ESTIMATE FROM THE CURRENT STEP TO THE LAST STEP OF THE ANALYSIS, WITH UNSYMMETRIC SOLUTION TAKEN
+          INTO ACCOUNT IF APPLICABLE. 
+      (3) SINCE THE ESTIMATE IS BASED ON THE ACTIVE DEGREES OF FREEDOM IN THE FIRST ITERATION OF THE 
+          CURRENT STEP, THE MEMORY ESTIMATE MIGHT BE SIGNIFICANTLY DIFFERENT THAN ACTUAL USAGE FOR 
+          PROBLEMS WITH SUBSTANTIAL CHANGES IN ACTIVE DEGREES OF FREEDOM BETWEEN STEPS (OR EVEN WITHIN
+          THE SAME STEP). EXAMPLES ARE: PROBLEMS WITH SIGNIFICANT CONTACT CHANGES, PROBLEMS WITH MODEL
+          CHANGE, PROBLEMS WITH BOTH STATIC STEP AND STEADY STATE DYNAMIC PROCEDURES WHERE ACOUSTIC 
+          ELEMENTS WILL ONLY BE ACTIVATED IN THE STEADY STATE DYNAMIC STEPS.
+      (4) FOR MULTI-PROCESS EXECUTION, THE ESTIMATED VALUE OF FLOATING POINT OPERATIONS FOR EACH PROCESS
+          IS BASED ON AN INITIAL SCHEDULING OF OPERATIONS AND MIGHT NOT REFLECT THE ACTUAL FLOATING 
+          POINT OPERATIONS COMPLETED ON EACH PROCESS. OPERATIONS ARE DYNAMICALLY BALANCED DURING EXECUTION, 
+          SO THE ACTUAL BALANCE OF OPERATIONS BETWEEN PROCESSES IS EXPECTED TO BE BETTER THAN THE ESTIMATE
+          PRINTED HERE.
+      (5) THE UPPER LIMIT OF MEMORY THAT CAN BE ALLOCATED BY ABAQUS WILL IN GENERAL DEPEND ON THE VALUE OF
+          THE "MEMORY" PARAMETER AND THE AMOUNT OF PHYSICAL MEMORY AVAILABLE ON THE MACHINE. PLEASE SEE
+          THE "ABAQUS ANALYSIS USER'S MANUAL" FOR MORE DETAILS. THE ACTUAL USAGE OF MEMORY AND OF DISK
+          SPACE FOR SCRATCH DATA WILL DEPEND ON THIS UPPER LIMIT AS WELL AS THE MEMORY REQUIRED TO MINIMIZE
+          I/O. IF THE MEMORY UPPER LIMIT IS GREATER THAN THE MEMORY REQUIRED TO MINIMIZE I/O, THEN THE ACTUAL
+          MEMORY USAGE WILL BE CLOSE TO THE ESTIMATED "MEMORY TO MINIMIZE I/O" VALUE, AND THE SCRATCH DISK
+          USAGE WILL BE CLOSE-TO-ZERO; OTHERWISE, THE ACTUAL MEMORY USED WILL BE CLOSE TO THE PREVIOUSLY
+          MENTIONED MEMORY LIMIT, AND THE SCRATCH DISK USAGE WILL BE ROUGHLY PROPORTIONAL TO THE DIFFERENCE
+          BETWEEN THE ESTIMATED "MEMORY TO MINIMIZE I/O" AND THE MEMORY UPPER LIMIT. HOWEVER ACCURATE
+          ESTIMATE OF THE SCRATCH DISK SPACE IS NOT POSSIBLE.
+      (6) USING "*RESTART, WRITE" CAN GENERATE A LARGE AMOUNT OF DATA WRITTEN IN THE WORK DIRECTORY.
+
+
+          THE ANALYSIS HAS BEEN COMPLETED
+
+
+
+                              ANALYSIS COMPLETE
+                              WITH      2 WARNING MESSAGES ON THE DAT FILE
+
+
+
+     JOB TIME SUMMARY
+       USER TIME (SEC)      =     4.68E+02
+       SYSTEM TIME (SEC)    =      22.    
+       TOTAL CPU TIME (SEC) =     4.90E+02
+       WALLCLOCK TIME (SEC) =          144

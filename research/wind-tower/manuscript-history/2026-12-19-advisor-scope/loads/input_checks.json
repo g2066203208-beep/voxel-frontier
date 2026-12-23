@@ -1,0 +1,167 @@
+{
+  "commit": "255a8f9c5ab4187ac61144dfd511aadcf413a33a",
+  "hours": [
+    77180,
+    95402,
+    10311,
+    1187,
+    0,
+    0
+  ],
+  "returns_5_10_20_50_100": {
+    "genextreme": [
+      15.768287609952754,
+      16.38928974319601,
+      16.91017576539116,
+      17.49039880035177,
+      17.864928429946524
+    ],
+    "gumbel_r": [
+      15.77004898659038,
+      16.590713702083434,
+      17.37791500015316,
+      18.39686633394764,
+      19.160426970490732
+    ]
+  },
+  "hub": {
+    "1ETM": {
+      "n": 12000,
+      "mean_ms": 11.547394955260058,
+      "sample_sd_ms": 3.377246130455947
+    },
+    "NTM": {
+      "n": 12000,
+      "mean_ms": 11.494993647436301,
+      "sample_sd_ms": 2.1762459469081974
+    }
+  },
+  "n_shared_means": 144,
+  "max_abs_diff_channel_means": 2.9103830456733704e-11,
+  "peak_discrepancy_MNm": 5.684341886080802e-14,
+  "OpenFAST": {
+    "U09p343881_NTM": {
+      "n": 6,
+      "M_peak_mean_MNm": 271.7346560069071,
+      "M_peak_sd_MNm": 10.736150548590503,
+      "M_mean_vector_norm_mean_MNm": 177.43477577918657,
+      "M_mean_vector_norm_sd_MNm": 2.7766710670892216,
+      "RotThrust_MN": 1.27383847397528,
+      "RotSpeed_rpm": 7.712016203802105,
+      "BldPitch1_deg": 0.3952399641485272,
+      "GenPwr_MW": 6.230954404884716,
+      "RtAeroCt": 0.7977173328520664
+    },
+    "U09p343881_ETM": {
+      "n": 6,
+      "M_peak_mean_MNm": 310.50739450669124,
+      "M_peak_sd_MNm": 23.475845141552842,
+      "M_mean_vector_norm_mean_MNm": 167.1898454715064,
+      "M_mean_vector_norm_sd_MNm": 7.462130120162324,
+      "RotThrust_MN": 1.2126934861266685,
+      "RotSpeed_rpm": 7.984239135305807,
+      "BldPitch1_deg": 1.34172206409438,
+      "GenPwr_MW": 6.586068578862506,
+      "RtAeroCt": 0.7764189054631349
+    },
+    "U11p4_NTM": {
+      "n": 6,
+      "M_peak_mean_MNm": 290.48279035963805,
+      "M_peak_sd_MNm": 6.418652548705933,
+      "M_mean_vector_norm_mean_MNm": 193.4596392551659,
+      "M_mean_vector_norm_sd_MNm": 6.195425750312505,
+      "RotThrust_MN": 1.3644377341199336,
+      "RotSpeed_rpm": 9.075774664195267,
+      "BldPitch1_deg": 3.7424374343262,
+      "GenPwr_MW": 9.122971092200025,
+      "RtAeroCt": 0.6086875825671626
+    },
+    "U11p4_ETM": {
+      "n": 6,
+      "M_peak_mean_MNm": 322.56475366090507,
+      "M_peak_sd_MNm": 5.174729407044753,
+      "M_mean_vector_norm_mean_MNm": 174.30953003252898,
+      "M_mean_vector_norm_sd_MNm": 8.707696649776627,
+      "RotThrust_MN": 1.2497106464972023,
+      "RotSpeed_rpm": 9.003746015628748,
+      "BldPitch1_deg": 4.53049699963756,
+      "GenPwr_MW": 8.805264427793189,
+      "RtAeroCt": 0.5777920653652017
+    },
+    "U19p202140_NTM": {
+      "n": 6,
+      "M_peak_mean_MNm": 219.1695080745475,
+      "M_peak_sd_MNm": 9.116423510090002,
+      "M_mean_vector_norm_mean_MNm": 108.30888385014784,
+      "M_mean_vector_norm_sd_MNm": 1.3689830631412556,
+      "RotThrust_MN": 0.8314816290414851,
+      "RotSpeed_rpm": 9.592416988726246,
+      "BldPitch1_deg": 16.602077957676624,
+      "GenPwr_MW": 9.98646533397389,
+      "RtAeroCt": 0.11675937941071533
+    },
+    "U19p202140_ETM": {
+      "n": 6,
+      "M_peak_mean_MNm": 254.7326163422725,
+      "M_peak_sd_MNm": 17.896849042039662,
+      "M_mean_vector_norm_mean_MNm": 104.97013252130502,
+      "M_mean_vector_norm_sd_MNm": 2.039100135930895,
+      "RotThrust_MN": 0.8111122094199438,
+      "RotSpeed_rpm": 9.587250814775606,
+      "BldPitch1_deg": 16.683210046886263,
+      "GenPwr_MW": 9.95232267697502,
+      "RtAeroCt": 0.11729557489846543
+    }
+  },
+  "highwind_and_shutdown": {
+    "NTM": {
+      "source_sha256": "0130c4acfca7a5e50e34a8d1bde8b791b6a030391eb2654eb32babb91c09be84",
+      "status": "STATIC_DISTRIBUTED_FRAGMENTS_ONLY_ROTATING_FE_HOLD",
+      "external_max_Mx_MNm": 237.7962213837597
+    },
+    "1ETM": {
+      "source_sha256": "5979b98b006cc2c8b3b9dbd0b1494fc069afcac9f5afc3694f353422ae987a77",
+      "status": "STATIC_DISTRIBUTED_FRAGMENTS_ONLY_ROTATING_FE_HOLD",
+      "external_max_Mx_MNm": 234.82390360574058
+    },
+    "11.4 shutdown": {
+      "outb_sha256": "ce9578874203780ccda0a4fb0ca215e6889e648259b84ff9373be96eeb4ea78e",
+      "TwrBsMyt_kNm": {
+        "mean": 42643.958200652785,
+        "std": 118699.08634259593,
+        "min": -184975.77573825573,
+        "max": 219919.3167445251
+      }
+    },
+    "22.0 shutdown": {
+      "outb_sha256": "6505797029d3ed8da511570cc118ec9b8dd0f4839a6e7c79e15435daf52c0882",
+      "TwrBsMyt_kNm": {
+        "mean": 17509.87160426743,
+        "std": 58894.95670993375,
+        "min": -170319.74876089863,
+        "max": 96151.76723585888
+      }
+    }
+  },
+  "legacy_TD_6_56_max_abs_diff": 5.096190136555379e-10,
+  "legacy_T1_6_227_average": 0.0680487606950253,
+  "candidate_inputs": 18,
+  "candidate_solver_invoked": false,
+  "source_sha256": {
+    "public/thesis-studio/primary-data/era5-wind-bins.csv": "e4058620a36b23bb218103875d4dc5b0711fc45d418b23a2208c2fc9c16c9102",
+    "public/thesis-studio/figure-audit/R53/annual_maxima.csv": "6133f2c9ad154938e3a1c29c7c3ff6d1023566c6532d86f635c41a1714ff241e",
+    "public/thesis-studio/wind-figures/wind36-review/openfast-36.csv": "c95acf806c9fccd3f95ac58070886de0d941a80ac8f784ea697ec457bcaf2f8d",
+    "public/thesis-studio/wind-figures/historical-control/statistics.csv": "299c79352d1f034883ef0e71af8b5881f06edbc3374adc87990300ce0af8b445",
+    "public/thesis-studio/primary-data/wind-36-envelopes.csv": "b4e3151597a40b229272525b8b882f540bc23314d9c15db3ea0e0573e62ba2c8",
+    "research/wind-tower/experiments/T061/openfast_36_resultants.csv": "3baf1b75f9d60d9c1eaf33401dd9217199ea56d586020005750401a004a685b7",
+    "public/thesis-studio/wind-figures/native/native-full-11.4-1ETM/hub_uvw.csv": "f6f2bc8d4531f564c81b107af471a95700d3fe224e3cfc28a1578ac1293de5d1",
+    "public/thesis-studio/wind-figures/native/native-full-11.4-NTM/hub_uvw.csv": "3372e7a5ef3cc7258ac317792efb52c6a3930e81114f90c7e66c6dc518d648bd",
+    "research/wind-tower/manuscript-history/2026-12-16-rna-full/distributed-1ETM/1ETM/receipt.json": "f81cff199f09efb2dc0ff798c4c990b3c0bdfa88185e7dd5587eff12677e7c78",
+    "research/wind-tower/manuscript-history/2026-12-16-rna-full/distributed-NTM/NTM/receipt.json": "3d9e3e507fb4e1cd459d5a6bbc633c32d7420a5a988f1be5f8fbb79e6dca6d39",
+    "research/wind-tower/manuscript-history/2026-12-16-shutdown-transient/highwind/result.json": "f4b565cdfff322fd30783bc0bc51a2561ce79ec54350a9390fef1fb05fb3cb84",
+    "research/wind-tower/manuscript-history/2026-12-16-shutdown-transient/rated/result.json": "21480e85dd35e632a2eca2bddc26bf9f441bdc17aa72107273be6875fe523a03",
+    "public/thesis-studio/seismic-archive/v7/suite_spectrum.csv": "e9dd62ef044a2294ddc129328c277613adb02c4855017ff8e58c3c7551fd0c37",
+    "research/wind-tower/manuscript-history/2026-12-16-advisor-preparation/seismic-inp/receipt.json": "e3751d6278318022abb50ca93f4c4aebe9cc231fec7b1189353f1387beded02e",
+    "research/wind-tower/manuscript-history/2026-12-16-advisor-preparation/seismic-fit/fit_cases.csv": "b112ebc80566eabc89b4765261a826617e6994f5b9a0ea124d5a800ca71cf0cf"
+  }
+}

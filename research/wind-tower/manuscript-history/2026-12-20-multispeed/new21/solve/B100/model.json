@@ -1,0 +1,57 @@
+{
+  "K05": "63d63135215bcc8bb46e1b7ce3c624b1a93aeccf95bbbeb552aa27bae0f87cf6",
+  "IR120geometry": "7369c839aaca556018afa3b206e9af87aeab349fd13432d3b30d4cb24be7ae10",
+  "thickness_mm": 100,
+  "structure": "1812290db2ce249e51da16947327e1c6ed89f8fd455f7641638aa886062b42f3",
+  "old_ir120_with_wind_digest": "04e8323c79bd6cf07f8f1d8a75bc0d464d6f338e27514f9395032eba7c26ea39",
+  "cloads": "6e8f2d29fc646c18bc9b0a7e1b1b610a84e9c06292605f34b5bab3d9c2f7e111",
+  "dt_s": 0.005,
+  "field_dt_s": 1.0,
+  "local_history_dt_s": 0.05,
+  "wind": {
+    "V15": {
+      "source": "native-full-15-NTM.npz",
+      "sha256": "d193d8ab0bd209873aaf1126dd60a9044e3dfa917478e3e8e6d191ec98aef4ce",
+      "points": 5581,
+      "until": 279.0,
+      "speed": 15.0
+    },
+    "V24": {
+      "source": "native-full-24-NTM.npz",
+      "sha256": "b8f195e17de268bdd984afa01aae5418443db603c71684026a6fa8c9bf4344af",
+      "points": 5581,
+      "until": 279.0,
+      "speed": 24.0
+    }
+  },
+  "cases": [
+    {
+      "name": "W15",
+      "wind": "V15",
+      "eq": null,
+      "duration": 278.995
+    },
+    {
+      "name": "C15",
+      "wind": "V15",
+      "eq": "CE",
+      "duration": 278.995
+    },
+    {
+      "name": "W24",
+      "wind": "V24",
+      "eq": null,
+      "duration": 278.995
+    },
+    {
+      "name": "C24",
+      "wind": "V24",
+      "eq": "CE",
+      "duration": 278.995
+    }
+  ],
+  "quake": "6d8b3f0637591b48818250d8aa94a313b8012c4c4ba1e7ed1612fbf8697d6eb4",
+  "record": "I7R_EQ07",
+  "earthquake_length_s": 248.995,
+  "sha256": "c1b007e6a3d34e57b66ca26500878577513507bb0cccfa98c2a568e8562a0fc1"
+}

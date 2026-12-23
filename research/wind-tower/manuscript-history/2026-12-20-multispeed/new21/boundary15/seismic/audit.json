@@ -1,0 +1,27 @@
+{
+  "source_sha256": {
+    "seismic/screen.csv": "05823bad3033ec3a61eeea0cd7b18b38be770fe9780adf5bfdc16f9a8154d4c5",
+    "seismic/R4_modes.csv": "df48abb00893e2bff2a50d479f0322a1542e1dc7e8fdc9f8afcae1cbc104a490",
+    "seismic/spectrum.csv": "f2e7bc35762049366fa74f85f3dc2442d8d91f23cfa0c1da068e2be50f4cfe3b",
+    "seismic/K05_modal_excerpt.txt": "d1a1b05fd08b648cbdb1de3155bf479e0b19a04cb41fa4a364d6709dc1394a10",
+    "seismic/check.json": "2024aab7e817b133ed552c4903c0184dda330e2686bcb86c803416e79d0e7eff",
+    "seismic/sources.csv": "5a3efcffae8cece29d3292ca273bedaaf6911f4efd9dba084ed96c8c809e6bb2",
+    "seismic/spectrum.py": "d991f82d2f47acd99726a4c99836e797f42f49eb6e93feb8700c5306f92e4441",
+    "paper/v14/manuscript-advisor-v31.json": "eb7ecdbdb1657b7f8da24c9f7b057c333ebf681a57eab76629902b54554997c9"
+  },
+  "python": "3.13.3",
+  "numpy": "2.2.4",
+  "scipy": "1.15.3",
+  "ref_BF8_s": 6.227050730952412,
+  "R4_periods_s": [
+    6.703760809814306,
+    6.680472977486806,
+    1.9021532374648102,
+    1.7405228530650605
+  ],
+  "cross_checked_values": 90,
+  "max_abs_RotD50_difference_ms2": 4.440892098500626e-16,
+  "n_control_rows": 175,
+  "single_LP_cross_checks": 70,
+  "group_LPs": 20
+}

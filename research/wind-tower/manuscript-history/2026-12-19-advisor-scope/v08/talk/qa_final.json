@@ -1,0 +1,146 @@
+{
+  "finalSha256": "2bf8ae3bb748d68fee42eda8d849be453f8a139e6d9d08f7f01ccd497b8039a0",
+  "byteCount": 4548588,
+  "packageIntegrity": {
+    "chart_count": 0,
+    "claim_boundary": "Structural package checks only; no slide text, notes, formulas, chart values, or native PowerPoint execution were inspected.",
+    "finding_count": 0,
+    "findings": [],
+    "notes_parts_skipped": 15,
+    "relationship_part_count": 40,
+    "slide_count": 15,
+    "status": "pass",
+    "exitCode": 0,
+    "findingCount": 0,
+    "warnings": []
+  },
+  "presentationLayout": {
+    "finding_count": 0,
+    "findings": [],
+    "font_policy": {
+      "chart_workbook_text_uses": {},
+      "checked_text_script_count": 234,
+      "native_font_rendering_verified": false,
+      "observed_font_families": [
+        "Microsoft YaHei"
+      ],
+      "observed_font_use_counts": {
+        "Microsoft YaHei": 234
+      },
+      "passed": true,
+      "performed": true,
+      "primary_font_families": [
+        "Microsoft YaHei"
+      ],
+      "size_grid": {
+        "increment_pt": 0.5,
+        "nonconforming_uses": 0,
+        "passed": true,
+        "preserved_source_uses": 0
+      }
+    },
+    "semantic_headings_checked_by_slide": {
+      "1": 2,
+      "2": 2,
+      "3": 2,
+      "4": 2,
+      "5": 2,
+      "6": 2,
+      "7": 2,
+      "8": 2,
+      "9": 2,
+      "10": 2,
+      "11": 2,
+      "12": 2,
+      "13": 2,
+      "14": 2,
+      "15": 2
+    },
+    "slide_count": 15,
+    "slide_size_in": [
+      13.3333,
+      7.5
+    ],
+    "speaker_notes_slides_checked": 15,
+    "subtitle_rules": {
+      "checked_slides": 15,
+      "matched_rules": [],
+      "passed": true,
+      "performed": true,
+      "template_sha256": null
+    },
+    "warning_count": 0,
+    "warnings": [],
+    "exitCode": 0,
+    "findingCount": 0,
+    "fontPolicy": {
+      "chart_workbook_text_uses": {},
+      "checked_text_script_count": 234,
+      "native_font_rendering_verified": false,
+      "observed_font_families": [
+        "Microsoft YaHei"
+      ],
+      "observed_font_use_counts": {
+        "Microsoft YaHei": 234
+      },
+      "passed": true,
+      "performed": true,
+      "primary_font_families": [
+        "Microsoft YaHei"
+      ],
+      "size_grid": {
+        "increment_pt": 0.5,
+        "nonconforming_uses": 0,
+        "passed": true,
+        "preserved_source_uses": 0
+      }
+    }
+  },
+  "source": "47e3a918b02862cf7bb2112959cbd0a4f46b917032b8a0df7c1fbbdff057894c",
+  "tableEditTests": [
+    [
+      8,
+      3,
+      2
+    ],
+    [
+      9,
+      2,
+      3
+    ],
+    [
+      10,
+      3,
+      3
+    ],
+    [
+      13,
+      3,
+      3
+    ]
+  ],
+  "titleUnchanged": true,
+  "sameFigures": {
+    "ppt/media/image.png": "8d0dfbfb5c5bc926015c094396af44c190ea8a5925853270668925c0f724177d",
+    "ppt/media/image2.png": "58264c16153a6ef29a061f785e81b6af82673e12e95ec3206dcc98cde3628ff4",
+    "ppt/media/image3.png": "3fa2f49cb3c9d4b54e59382d6436e2712f7ef5b4e5ee310f2427c37ba0b85e2e",
+    "ppt/media/image4.png": "23f51bcc3de9fb58115f324ba7c99a0e59315b7ba2547db9b91bc772ed0d54c0",
+    "ppt/media/image5.png": "8f7b1cd7ab416b05fa0ceb14b218ad031827d19fe72f9bff1acee8bf68cf67a5",
+    "ppt/media/image6.png": "8abe6d9de4f9d1d5c532f0a9d5c4ab7aec12c53722ea1d89103fe13ecb217015",
+    "ppt/media/image7.png": "e989337bb4db4ee4ee0de970c443ea7a5f4f49f2ebe78c627f8e28112e2a27fb",
+    "ppt/media/image8.png": "17dff8dd40e0ec2eaf52895f7e4b56ef120cee2e72b710b7788fdeaae5fd170a",
+    "ppt/media/image9.png": "0a3fd5b3f137b7e3ec99c85ca67aafa22e5f4aa2331c3bd35bfcd3880569616f",
+    "ppt/media/image10.png": "e3ea9b40e6262a5429eb59ea30bbd4733da10309a800c4fa95127efb173b9cb8",
+    "ppt/media/image11.png": "510240e11236f8fc23b623808355927540aabc4e7a001a65404d154fed958d57"
+  },
+  "changedSlides": [
+    1,
+    5,
+    8,
+    10,
+    11,
+    14
+  ],
+  "notesComparedToScript": 15,
+  "unchangedRenderCount": 9
+}

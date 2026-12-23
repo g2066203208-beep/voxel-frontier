@@ -1,0 +1,46 @@
+{
+  "SHA256": {
+    "native_translation.npz": "2c110470eaa96789ca3e5a42e07ab9715f1f0612831e7048eef5eecee8f01f60",
+    "modal_sections.csv": "a530b2033ce1989e45c6775cb5c0d680def3805465e950cf42bea3a786a0c33d",
+    "R57_NTM_PILOT.inp": "5eb50f015b4137af578eeeba3680646f022c5b3bd613c65710d017cf5cd4744f"
+  },
+  "mass_kg": 676727.2338445096,
+  "R57": [
+    {
+      "mode": 1,
+      "freq": 0.15404,
+      "projection": "x-z",
+      "eta_pct": 21.719925108756005,
+      "blade_to_top": 1.141376886305283,
+      "display_scale": 10222.787211373397,
+      "top_error": 0.0
+    },
+    {
+      "mode": 2,
+      "freq": 0.15457,
+      "projection": "x-z",
+      "eta_pct": 20.940687965018956,
+      "blade_to_top": 1.116391455492274,
+      "display_scale": 9491.023153019238,
+      "top_error": 0.0
+    },
+    {
+      "mode": 3,
+      "freq": 0.52687,
+      "projection": "x-z",
+      "eta_pct": 98.70727925153454,
+      "blade_to_top": 71.58543897754396,
+      "display_scale": 1527.857359380457,
+      "top_error": 0.0
+    },
+    {
+      "mode": 4,
+      "freq": 0.57229,
+      "projection": "x-z",
+      "eta_pct": 99.74041175600945,
+      "blade_to_top": 47.09173282597547,
+      "display_scale": 1195.2185493991883,
+      "top_error": 0.0
+    }
+  ]
+}

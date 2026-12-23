@@ -1,0 +1,20 @@
+{
+  "source_commit": "255a8f9c5ab4187ac61144dfd511aadcf413a33a",
+  "r4_dat_sha256": "9dd6ffe1ba2ad96f4f39f3b35a0ef25a55f4f631d5c4094c26e2dd1735e098c1",
+  "modal_excerpt_sha256": "d1a1b05fd08b648cbdb1de3155bf479e0b19a04cb41fa4a364d6709dc1394a10",
+  "bf8_history_sha256": "c84893421e1b77a65662c7be446a3c449ccff2dc9ca131e7acbb1bb2622075ce",
+  "I7R_EQ07_event_abs_diff_ms2": [
+    1.1102230246251565e-16,
+    1.1102230246251565e-16
+  ],
+  "event_time_abs_diff_s": 5.684341886080802e-14,
+  "ref_t1_s": 6.227050730952412,
+  "R4_T1_s": 6.703760809814306,
+  "band_s": [
+    1.3407521619628613,
+    6.703760809814306
+  ],
+  "band_n": 38,
+  "max_abs_psa_error_vs_legacy_ms2": 2.276234756237727e-12,
+  "zeta": 0.05
+}

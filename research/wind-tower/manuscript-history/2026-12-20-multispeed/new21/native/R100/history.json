@@ -1,0 +1,42 @@
+{
+  "name": "R52_R100_history_20261221.zip",
+  "bytes": 54675388,
+  "sha256": "f3610799f1fe2d403801891064183728a976fd0c9d8610a561f38462c5015ac7",
+  "contents_sha256": {
+    "C11_hist.npz": "b31ea53b5422239ce971bb1d9548e1801ea03a8bd9f861bd5537077a81ce8f9e",
+    "C11_points.npz": "4c3a908c0983efc41f5a1c2bce63f4f25037c9cc3b93d18137e8514ea9dde190",
+    "C11_reference.npz": "6f6dc3c850b069ec0ea5d5b016482588e6a460f656d890a23a2fd6e88ace1111",
+    "C11_rings.npz": "49952023a99f3a322f4cc1b7469e45a2b2cf87f544a263bf50c876ade7d26898",
+    "F11_hist.npz": "f5f2f1a4d42c25763d80f46f3778ef9be4c05989ba1d8f0d2d396b3a68010a01",
+    "F11_points.npz": "77068b3237c91f1e2e824a9a9a001d18f9621aa7b177fab70f542c8f4d317ced",
+    "F11_reference.npz": "e79ee7be1c1b7b05f0f7255d0340e295b574ac7fd879cb31f9e866008cd6c64a",
+    "F11_rings.npz": "14a86f9f64af9741e6c943a51b17b368b77fbba152fe847379813eb7bd18c10f",
+    "gravity.npz": "3dcea0a110080648387442bdf4e31d15df8ad87cdc45110c4ae016fc032c433d",
+    "section_fields.npz": "74d336ec9e5d3a0dd29d5e3a2041fc4a170d9152e7cb1e6a9af7e086e9c11f43"
+  },
+  "restore": "Concatenate the numbered parts in order. Verify SHA-256 before extraction. Verify each extracted file against contents_sha256.",
+  "parts": [
+    {
+      "id": 913891839,
+      "name": "R52_R100_history_20261221.zip.001",
+      "size": 48234496,
+      "digest": "sha256:ac92434e56170db55f4f241941ee6fa158f1283e69acc3c3d2eccb322175767e",
+      "url": "https://api.github.com/repos/g2066203208-beep/voxel-frontier/releases/assets/913891839",
+      "state": "uploaded",
+      "release_id": 484239687,
+      "draft": true,
+      "verified_server_digest": true
+    },
+    {
+      "id": 913891794,
+      "name": "R52_R100_history_20261221.zip.002",
+      "size": 6440892,
+      "digest": "sha256:a3c93b145a29d22d6c864c3ccc1032fe362ca49ba09dcbe1fdc929e4a60260ad",
+      "url": "https://api.github.com/repos/g2066203208-beep/voxel-frontier/releases/assets/913891794",
+      "state": "uploaded",
+      "release_id": 484239687,
+      "draft": true,
+      "verified_server_digest": true
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "W": {
+    "higher_at_s": [
+      17.0,
+      18.0,
+      19.0,
+      59.0,
+      61.0,
+      62.0
+    ],
+    "max_change_pct": 0.06688408946247115,
+    "peak_ratio_change_pct": -0.5349363738832769
+  },
+  "E": {
+    "higher_at_s": [],
+    "max_change_pct": -0.8699156471702052,
+    "peak_ratio_change_pct": -1.4609624588490355
+  },
+  "C": {
+    "higher_at_s": [
+      17.0,
+      18.0,
+      19.0,
+      61.0,
+      62.0
+    ],
+    "max_change_pct": 0.06609135135680066,
+    "peak_ratio_change_pct": -0.41676753637253094
+  },
+  "cuts": 2480,
+  "max_residual_MNm": 3.623822253073615e-06,
+  "sources": {
+    "research/wind-tower/manuscript-history/2026-12-19-advisor-scope/global/data/W_cuts.csv": "12477a0eb2ffd69d9f9a0bc7b141e91d4b6f3e07782004cd8388137671e31175",
+    "research/wind-tower/manuscript-history/2026-12-19-advisor-scope/global/data/E_cuts.csv": "419b47dda72be411b692009744baefc65458f721c1d5f1f024498f322546f9c9",
+    "research/wind-tower/manuscript-history/2026-12-19-advisor-scope/global/data/C_cuts.csv": "5f526a8f9a718cc3f4b611d71ee0d561d4ea509ae4ba50ba3ae0362de31443e5",
+    "research/wind-tower/manuscript-history/2026-12-19-advisor-scope/audit/flange_sources.csv": "a1557808225989ed743ee03a5faa0f2f8a4e99213be6174b66900c9926b4f02c",
+    "research/wind-tower/manuscript-history/2026-12-18-native-i9/data/W100.csv": "3d664fffef8a632855106ed6c10921e9271f8f45bad3268aad62561d968efd86",
+    "research/wind-tower/manuscript-history/2026-12-18-native-i9/data/W.csv": "4162f7dc78bde2cea1b69af4e8a0c9a096a3d796e3439a754e30a4c545180902",
+    "research/wind-tower/manuscript-history/2026-12-17-flange-return/EQ04_frame_extrema.csv": "735b997e8081fb150edeef012c44a7009f8e9ad22c09ff95073cc0fa503b3560",
+    "research/wind-tower/manuscript-history/2026-12-17-inner-ring-study/EQ04_native/120_response.csv": "a453243763a9b25553293d5451df520c971d0f8b565d2f648daaba9720636104",
+    "research/wind-tower/manuscript-history/2026-12-18-native-i9/data/C100.csv": "b4674c50d212ed801ee8c33404c0c69f1d7fbdb3ca0a3e3d165640eb5d607e32",
+    "research/wind-tower/manuscript-history/2026-12-18-native-i9/data/C.csv": "286b29441d7f8a34a16d8328902f685206d8bd326c31e22a2cec32fc9433d76c"
+  }
+}

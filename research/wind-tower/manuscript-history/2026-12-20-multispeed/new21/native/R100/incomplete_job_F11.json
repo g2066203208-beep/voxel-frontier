@@ -1,0 +1,112 @@
+{
+  "name": "R52_R100_incomplete_job_F11_20261221.zip",
+  "bytes": 428267389,
+  "sha256": "e5b92531e5299b86a95136f843de3d2dead5451f76dc1534981a0178be0ab9b3",
+  "contents_sha256": {
+    "cont.inp": "d96f434b43ad39925df4ee07034faa0522db0642c921ac7e4163ae4c4d97c3ab",
+    "cont.odb": "b1cf06afa6179622ecc3c0779abb5f66ef796e153f1fc8ef54a55b903635161e",
+    "cont.sta": "7c8716fad346ef458f4df37b929e6daad2644c138047a5daf96cc7573cb766f0"
+  },
+  "restore": "Concatenate the numbered parts in order. Verify SHA-256 before extraction. Verify each extracted file against contents_sha256.",
+  "parts": [
+    {
+      "id": 913796846,
+      "name": "R52_R100_incomplete_job_F11_20261221.zip.001",
+      "size": 48234496,
+      "digest": "sha256:f90c8b6c7fc8e2dbe17c2a8a856c9187210e6fe6a438940d16fefba7eb0d32b3",
+      "url": "https://api.github.com/repos/g2066203208-beep/voxel-frontier/releases/assets/913796846",
+      "state": "uploaded",
+      "release_id": 484239687,
+      "draft": true,
+      "verified_server_digest": true
+    },
+    {
+      "id": 913806793,
+      "name": "R52_R100_incomplete_job_F11_20261221.zip.002",
+      "size": 48234496,
+      "digest": "sha256:d801e74466971706a99fdc67490521e295ac1e13d77878b380fd70704fbf4728",
+      "url": "https://api.github.com/repos/g2066203208-beep/voxel-frontier/releases/assets/913806793",
+      "state": "uploaded",
+      "release_id": 484239687,
+      "draft": true,
+      "verified_server_digest": true
+    },
+    {
+      "id": 913808502,
+      "name": "R52_R100_incomplete_job_F11_20261221.zip.003",
+      "size": 48234496,
+      "digest": "sha256:e99b97fcdb9c597247d4b90856f21c4c519442ac81c29afb17f649d3d1bd6229",
+      "url": "https://api.github.com/repos/g2066203208-beep/voxel-frontier/releases/assets/913808502",
+      "state": "uploaded",
+      "release_id": 484239687,
+      "draft": true,
+      "verified_server_digest": true
+    },
+    {
+      "id": 913808563,
+      "name": "R52_R100_incomplete_job_F11_20261221.zip.004",
+      "size": 48234496,
+      "digest": "sha256:ac33e7971d339e1431f61c54df32339c63c2eab6ba2a9fbfe38e0bf46ec2b864",
+      "url": "https://api.github.com/repos/g2066203208-beep/voxel-frontier/releases/assets/913808563",
+      "state": "uploaded",
+      "release_id": 484239687,
+      "draft": true,
+      "verified_server_digest": true
+    },
+    {
+      "id": 913810823,
+      "name": "R52_R100_incomplete_job_F11_20261221.zip.005",
+      "size": 48234496,
+      "digest": "sha256:22af5e92cf03700bc36bb95dd9d5adb0031b18ad35479d27fc785d215cbd3548",
+      "url": "https://api.github.com/repos/g2066203208-beep/voxel-frontier/releases/assets/913810823",
+      "state": "uploaded",
+      "release_id": 484239687,
+      "draft": true,
+      "verified_server_digest": true
+    },
+    {
+      "id": 913810894,
+      "name": "R52_R100_incomplete_job_F11_20261221.zip.006",
+      "size": 48234496,
+      "digest": "sha256:6a5ff5815ba981dcb49316eb09a96e125745b987d697af0ee315ec913f45bba4",
+      "url": "https://api.github.com/repos/g2066203208-beep/voxel-frontier/releases/assets/913810894",
+      "state": "uploaded",
+      "release_id": 484239687,
+      "draft": true,
+      "verified_server_digest": true
+    },
+    {
+      "id": 913813221,
+      "name": "R52_R100_incomplete_job_F11_20261221.zip.007",
+      "size": 48234496,
+      "digest": "sha256:052536db065330afdea2d666e6065883348c55d9628d5ead5e5f73447a6ac3bb",
+      "url": "https://api.github.com/repos/g2066203208-beep/voxel-frontier/releases/assets/913813221",
+      "state": "uploaded",
+      "release_id": 484239687,
+      "draft": true,
+      "verified_server_digest": true
+    },
+    {
+      "id": 913813313,
+      "name": "R52_R100_incomplete_job_F11_20261221.zip.008",
+      "size": 48234496,
+      "digest": "sha256:b011afbfe94b0a4411d18e97f807e250ad47e0f58ff60c47ec3a87a9e264888a",
+      "url": "https://api.github.com/repos/g2066203208-beep/voxel-frontier/releases/assets/913813313",
+      "state": "uploaded",
+      "release_id": 484239687,
+      "draft": true,
+      "verified_server_digest": true
+    },
+    {
+      "id": 913822674,
+      "name": "R52_R100_incomplete_job_F11_20261221.zip.009",
+      "size": 42391421,
+      "digest": "sha256:a34d185a6fdc63e8358e148fec86f2576b30b2dd36e109eb1501101dba8d48d0",
+      "url": "https://api.github.com/repos/g2066203208-beep/voxel-frontier/releases/assets/913822674",
+      "state": "uploaded",
+      "release_id": 484239687,
+      "draft": true,
+      "verified_server_digest": true
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "standalone_parent": "A",
+  "standalone_parent_sha256": "d861b30815e11ca2079ff58bede38cf8cac147ced540078c7c34f55fae6773fd",
+  "sha256": "ea8a559f04a203d9504c549f59af99ed01cd839a1b5951b03ee622aea1a7e91c",
+  "structure": "1812290db2ce249e51da16947327e1c6ed89f8fd455f7641638aa886062b42f3",
+  "cloads": "6e8f2d29fc646c18bc9b0a7e1b1b610a84e9c06292605f34b5bab3d9c2f7e111",
+  "wind_sha256": "c62ab14d1ed31022b41d0e446fb10673bf5ccdc965813936fc6221f781080cb8",
+  "ratio": 0.15483617069309716,
+  "dt": 0.005,
+  "ring_dt": 0.025,
+  "rings": [
+    "R46_01_U",
+    "R46_08_U",
+    "R46_16_U",
+    "R46_24_U",
+    "R46_31_U",
+    "R46_33_U",
+    "R46_35_U",
+    "R46_36_U"
+  ],
+  "cases": [
+    {
+      "name": "C11",
+      "wind": 11.4,
+      "eq": "I7R"
+    }
+  ],
+  "source_files": {
+    "run.mdl": "3d973c6210631a7843edf9e8212c60066542e46de7cfeb88f6d4ea2a172d995f",
+    "run.stt": "748a0d9547f18a649379ffa2e71fbbd0241d0142acc684f124c712ea03e5597f",
+    "run.res": "edbbe6b87958fe4513f86c3e5e953b7db76d9511822ee90d9b9b6f61dd41be96",
+    "run.prt": "60fed76f88c6ce64ea1a6f5c5a43ec9000a8dbe6d6d3a08d3f9a0a1444749863",
+    "run.sim": "71fe087290f09f32ec69d0ed776a6baa87796c234a027e5da419c3f89b189a16",
+    "run.odb": "18b7ae4e181ff552b1970d38848c1a25d5c4ceafa2300d7ca80abf765faa0c13"
+  },
+  "split_F11": {
+    "input_sha256": "d96f434b43ad39925df4ee07034faa0522db0642c921ac7e4163ae4c4d97c3ab",
+    "odb_sha256": "b1cf06afa6179622ecc3c0779abb5f66ef796e153f1fc8ef54a55b903635161e",
+    "sta_sha256": "7c8716fad346ef458f4df37b929e6daad2644c138047a5daf96cc7573cb766f0",
+    "job_success": false,
+    "step": 4,
+    "case": "F11",
+    "source": "savedF"
+  }
+}

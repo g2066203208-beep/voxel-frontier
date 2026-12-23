@@ -1,0 +1,25 @@
+{
+  "figure": "4-16",
+  "image_sha256": "d852132149c47e1519f89678ba795939b8ba7c1beb617fe57c41b35c391956c7",
+  "source_sha256": "7fee0de92deb329096070af3f025edf29dd332562f4a1945fb5fed8fc3b526f6",
+  "signed_closure_error": {
+    "U1_m": 5.551115123125783e-17,
+    "U3_m": 2.220446049250313e-16,
+    "dN_MN": 2.5174307083375425e-14,
+    "dM1_MNm": 2.5579538487363607e-13,
+    "dM3_MNm": 6.394884621840902e-14
+  },
+  "model": "IR120",
+  "series": [
+    "W11",
+    "D11-W11",
+    "D11"
+  ],
+  "sampling": "250 saved fields; peak times independent, no increment interpolation",
+  "segment_top": "outer ring mean horizontal displacement; segment maximum axial increment assigned to top height",
+  "moment": "bottom-layer mid-cut of each concrete segment; no tendon or shift to 112 m",
+  "stress_axis": "logarithmic MPa; separate concrete and steel traces",
+  "width_cm": 14.5,
+  "height_cm": 9.65,
+  "dpi": 450
+}

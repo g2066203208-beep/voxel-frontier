@@ -1,0 +1,339 @@
+{
+  "100": {
+    "k": 0.15483617069309716,
+    "parent": "A",
+    "input_sha256": "ea8a559f04a203d9504c549f59af99ed01cd839a1b5951b03ee622aea1a7e91c",
+    "split_F11": {
+      "input_sha256": "d96f434b43ad39925df4ee07034faa0522db0642c921ac7e4163ae4c4d97c3ab",
+      "odb_sha256": "b1cf06afa6179622ecc3c0779abb5f66ef796e153f1fc8ef54a55b903635161e",
+      "sta_sha256": "7c8716fad346ef458f4df37b929e6daad2644c138047a5daf96cc7573cb766f0",
+      "job_success": false,
+      "step": 4,
+      "case": "F11",
+      "source": "savedF"
+    },
+    "initial": {
+      "PT_MN": 48.900696821759986,
+      "PEEQ": 0.0015213735168799758,
+      "PEEQ_site": "4849/IP7",
+      "gravity_MPa": 315.00001548749725,
+      "modes_Hz": [
+        0.14917,
+        0.14969,
+        0.52572,
+        0.57454,
+        0.61623,
+        0.67218,
+        0.85739,
+        0.9174,
+        0.95115,
+        1.069,
+        1.2955,
+        1.658,
+        1.7723,
+        2.2522,
+        2.3504,
+        2.4155,
+        2.7815,
+        2.8476,
+        2.9233,
+        3.4322,
+        3.5969,
+        4.048,
+        4.6268,
+        4.8667,
+        5.3037,
+        5.7299,
+        5.8487,
+        5.8665,
+        6.034,
+        6.1017
+      ]
+    },
+    "input_hashes": {
+      "C11_frames.csv": "17b41199d72af3d22f263bac37b288d28b49fa5cdc6c97b25e53a8037316f26e",
+      "C11_geometry.json": "d9c7a360c91c192ee28da8997b37e60e946e459435de6e5b135324c703e6fa98",
+      "C11_hist.npz": "b31ea53b5422239ce971bb1d9548e1801ea03a8bd9f861bd5537077a81ce8f9e",
+      "C11_points.npz": "4c3a908c0983efc41f5a1c2bce63f4f25037c9cc3b93d18137e8514ea9dde190",
+      "C11_reference.npz": "6f6dc3c850b069ec0ea5d5b016482588e6a460f656d890a23a2fd6e88ace1111",
+      "C11_rings.npz": "49952023a99f3a322f4cc1b7469e45a2b2cf87f544a263bf50c876ade7d26898",
+      "F11_frames.csv": "4a0508c81d85d9459ade0906862c044c63606d66a8e0a135ff9a7cde9bed90c9",
+      "F11_geometry.json": "d9c7a360c91c192ee28da8997b37e60e946e459435de6e5b135324c703e6fa98",
+      "F11_hist.npz": "f5f2f1a4d42c25763d80f46f3778ef9be4c05989ba1d8f0d2d396b3a68010a01",
+      "F11_points.npz": "77068b3237c91f1e2e824a9a9a001d18f9621aa7b177fab70f542c8f4d317ced",
+      "F11_reference.npz": "e79ee7be1c1b7b05f0f7255d0340e295b574ac7fd879cb31f9e866008cd6c64a",
+      "F11_rings.npz": "14a86f9f64af9741e6c943a51b17b368b77fbba152fe847379813eb7bd18c10f",
+      "finished.json": "a6579696272906814dde553927c025496465579126542d8cd1a7e94672617563",
+      "gravity.npz": "3dcea0a110080648387442bdf4e31d15df8ad87cdc45110c4ae016fc032c433d",
+      "initial.json": "5e2c7048ea6cd5454297e823f60316726af3edb771a627611e8d99b689969f8d",
+      "intensity11.csv": "e6181bf90afb249c70e3f31d76d1f322cbce737b399b9a2da085e8a93953d8fc",
+      "order.json": "aa5db5bf74bb8ab8ae9c3b6332260614c817102648a8d42a0a9ae1b5f0d05bcb",
+      "savedF_check.json": "afafd6fd9254681d2f8011cbafcbe992765eea8674dfc1fbacaf7e8c7ac60067",
+      "section_fields.npz": "74d336ec9e5d3a0dd29d5e3a2041fc4a170d9152e7cb1e6a9af7e086e9c11f43",
+      "wind_check.csv": "1f1631e351c74ab41a02f233df9b775ef483e16f899daeee52ecc07c94f525bb"
+    },
+    "max_ground_error_ms2": 2.7755575615628914e-17,
+    "prequake_max_rp_U_A": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "prequake_max_ring_ms2": 0.0,
+    "E07_RP": {
+      "U1": {
+        "max_abs": 1.2849919350799155e-07,
+        "relative_abs_max": 8.365935424519773e-08
+      },
+      "U3": {
+        "max_abs": 2.6011166234952604e-07,
+        "relative_abs_max": 2.889576027522713e-07
+      },
+      "A1": {
+        "max_abs": 2.442306423766638e-07,
+        "relative_abs_max": 1.1296182153527019e-07
+      },
+      "A3": {
+        "max_abs": 1.391023687347115e-07,
+        "relative_abs_max": 9.06704959442528e-08
+      }
+    },
+    "prequake_max_probe_MPa": 0.0,
+    "E07_probe_MPa": {
+      "max_abs": 9.483899422235709e-06,
+      "relative_abs_max": 2.0196227086357353e-07
+    },
+    "E07_flange_MPa": {
+      "frames": 250,
+      "ip_per_frame": 55296,
+      "max_abs": 1.0051226727370022e-05,
+      "relative_abs_max": 1.418415784745989e-07,
+      "F11_vm_recovery_error": 7.930878012984977e-06
+    },
+    "old_wind": {
+      "model": "W100",
+      "integer_times": 81,
+      "same_ip": 4,
+      "max_abs_errors": {
+        "U1_diff": 0.001882432910283005,
+        "U3_diff": 0.16255998589001464,
+        "A1_diff": 0.04961044964429502,
+        "A3_diff": 0.17677783593365204,
+        "flange_diff_MPa": 12.580559250902695,
+        "outer_diff_MPa": 13.182088411565914
+      },
+      "max_abs_matched_tensor_MPa": 13.799060640510504
+    },
+    "manufactured": {
+      "C": 1.9770851622524788e-12,
+      "S": 1.1035616864774056e-13,
+      "T": 5.551115123125783e-17
+    },
+    "E07_sections_max_abs": {
+      "C": [
+        7.700090605411436e-08,
+        7.228720745149075e-07,
+        9.134315875902743e-08,
+        1.3125389035639756e-06,
+        2.684845528122537e-07,
+        1.0244860719765825e-06
+      ],
+      "S": [
+        4.6633779449134494e-08,
+        5.11719546102303e-07,
+        4.614744786302083e-08,
+        1.1544850577749344e-06,
+        1.3724581404694902e-07,
+        6.426325929731469e-07
+      ],
+      "T": [
+        0.0,
+        2.744929290929201e-08,
+        0.0,
+        4.00108647629616e-08,
+        0.0,
+        2.5085531976377535e-08
+      ],
+      "CT": [
+        7.700090605411436e-08,
+        7.320281546112709e-07,
+        9.134315875902743e-08,
+        1.2750416285012278e-06,
+        2.684845528122537e-07,
+        1.0083477013367315e-06
+      ]
+    },
+    "checks": {
+      "prequake": true,
+      "E07_RP": true,
+      "E07_fields": true,
+      "E07_sections": true,
+      "legacy_rp": false,
+      "legacy_fields": false
+    }
+  },
+  "120": {
+    "k": 0.15483617069309716,
+    "parent": "A120",
+    "input_sha256": "d96f434b43ad39925df4ee07034faa0522db0642c921ac7e4163ae4c4d97c3ab",
+    "split_F11": null,
+    "initial": {
+      "PT_MN": 49.00802113535999,
+      "PEEQ": 0.0009812937350943685,
+      "PEEQ_site": "4849/IP7",
+      "gravity_MPa": 291.8821607574053,
+      "modes_Hz": [
+        0.14916,
+        0.14967,
+        0.52572,
+        0.57451,
+        0.6162,
+        0.67205,
+        0.85712,
+        0.91738,
+        0.95108,
+        1.0688,
+        1.2955,
+        1.658,
+        1.7723,
+        2.2518,
+        2.3504,
+        2.4145,
+        2.7813,
+        2.8476,
+        2.922,
+        3.4318,
+        3.5969,
+        4.0479,
+        4.6269,
+        4.8667,
+        5.3031,
+        5.7297,
+        5.8485,
+        5.8655,
+        6.0332,
+        6.1009
+      ]
+    },
+    "input_hashes": {
+      "C11_frames.csv": "eba5054df63c229e7b158af85fa0c89d2bc24070d93ba8a1650e0f21d200525d",
+      "C11_geometry.json": "d9c7a360c91c192ee28da8997b37e60e946e459435de6e5b135324c703e6fa98",
+      "C11_hist.npz": "dca689f765e8a0f3bcde9c371076f4f4fca24fc4c07d8562d538e0c4048b1ba5",
+      "C11_points.npz": "f8487162cf26d1b7413bc2db7d89a51811b9f7abcf03e84ec622a5bfc4a0d339",
+      "C11_reference.npz": "20c915664d1498ea665e159a097efbe532f39ecaa6ee5a6905203cf0fcd91208",
+      "C11_rings.npz": "05cc3b43dc03a60378a049ca2e3fb742429cf68454be40d6e6d6b9f1ad4aa08e",
+      "F11_frames.csv": "322001d9b42e484ca3e1e0ffc16635d40f0ce5a157257d34c7c55cb1dc04bc66",
+      "F11_geometry.json": "d9c7a360c91c192ee28da8997b37e60e946e459435de6e5b135324c703e6fa98",
+      "F11_hist.npz": "30bdc59a18fcf565ed8cea88c3ed7fc7b0d56a40d801e76ac100a63aa2ba02c8",
+      "F11_points.npz": "1c9bfa453e97a750e1e5bc0abc258823014ab2319453701e7e650d7e7facaf7a",
+      "F11_reference.npz": "66e16cdbb78ea20af7d06c591874c16cc1be16ec526c7d7e0ee3751f340dfd32",
+      "F11_rings.npz": "037ad5ac0407e9972d1995c0d06d9a65b97251beede63fed986c82d6275342b6",
+      "finished.json": "a6579696272906814dde553927c025496465579126542d8cd1a7e94672617563",
+      "gravity.npz": "2c3158a04e23b1ba34c0b8dbb14f4fda10a7faabe6fba09265db286f3f9c5491",
+      "initial.json": "189d7cff2727b6755a79abb2d2ea9a82b67b2c3f2439cf4e6d59e56ffde308c9",
+      "intensity11.csv": "b52cf0cbda86920e44f7831dfa6bbe3124059867785a495d5030b682caad26aa",
+      "order.json": "aa5db5bf74bb8ab8ae9c3b6332260614c817102648a8d42a0a9ae1b5f0d05bcb",
+      "section_fields.npz": "b7bbad0c0ec1037dcbba4df5d760f99d20d7fff1a40c6b9c60f6a737de74cc0a",
+      "wind_check.csv": "f5c8ccb287089f93576e9552b62fb5e403849dcd13a72f1cc910355be517b7e0"
+    },
+    "max_ground_error_ms2": 2.7755575615628914e-17,
+    "prequake_max_rp_U_A": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "prequake_max_ring_ms2": 0.0,
+    "E07_RP": {
+      "U1": {
+        "max_abs": 1.3732418202572205e-07,
+        "relative_abs_max": 8.937616321652968e-08
+      },
+      "U3": {
+        "max_abs": 2.6941538811234435e-07,
+        "relative_abs_max": 2.990472624176376e-07
+      },
+      "A1": {
+        "max_abs": 2.252213051612273e-07,
+        "relative_abs_max": 1.0411683403486455e-07
+      },
+      "A3": {
+        "max_abs": 1.2674992477812452e-07,
+        "relative_abs_max": 8.258846284048283e-08
+      }
+    },
+    "prequake_max_probe_MPa": 0.0,
+    "E07_probe_MPa": {
+      "max_abs": 1.0050646245929329e-05,
+      "relative_abs_max": 2.1968470094177538e-07
+    },
+    "E07_flange_MPa": {
+      "frames": 250,
+      "ip_per_frame": 55296,
+      "max_abs": 1.019394100509885e-05,
+      "relative_abs_max": 1.4802796401646265e-07,
+      "F11_vm_recovery_error": 7.931909351555078e-06
+    },
+    "old_wind": {
+      "model": "W",
+      "integer_times": 81,
+      "same_ip": 67,
+      "max_abs_errors": {
+        "U1_diff": 0.0018807816231452834,
+        "U3_diff": 0.16259205295471224,
+        "A1_diff": 0.049567854540117404,
+        "A3_diff": 0.17848341911987317,
+        "flange_diff_MPa": 12.740177143143342,
+        "outer_diff_MPa": 12.9253056220181
+      },
+      "max_abs_matched_tensor_MPa": 14.475847801569387
+    },
+    "manufactured": {
+      "C": 1.9770851622524788e-12,
+      "S": 1.1035616864774056e-13,
+      "T": 5.551115123125783e-17
+    },
+    "E07_sections_max_abs": {
+      "C": [
+        7.904910916474045e-08,
+        8.41444131462199e-07,
+        7.752867664523322e-08,
+        1.245048575349017e-06,
+        1.8631786524725413e-07,
+        8.496150982750805e-07
+      ],
+      "S": [
+        5.05256073923821e-08,
+        4.463857177817998e-07,
+        5.640125227968085e-08,
+        1.0115595401316568e-06,
+        1.3754262373488757e-07,
+        8.490386196368174e-07
+      ],
+      "T": [
+        0.0,
+        2.6669099126991336e-08,
+        0.0,
+        3.7250772687132967e-08,
+        0.0,
+        2.8333135143610022e-08
+      ],
+      "CT": [
+        7.904910916474045e-08,
+        8.468156033995811e-07,
+        7.752867664523322e-08,
+        1.2495508716625636e-06,
+        1.8631786524725413e-07,
+        8.556969213202592e-07
+      ]
+    },
+    "checks": {
+      "prequake": true,
+      "E07_RP": true,
+      "E07_fields": true,
+      "E07_sections": true,
+      "legacy_rp": false,
+      "legacy_fields": false
+    }
+  }
+}

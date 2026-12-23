@@ -1,0 +1,94 @@
+{
+  "original_files_checked": 17,
+  "edits": [
+    [
+      "DTU_10MW_RWT.fst",
+      "AeroFile",
+      "\"..\\Rotor\\DTU_10MW_RWT_AeroDyn15.dat\"",
+      "\"Rotor/DTU_10MW_RWT_AeroDyn15.dat\""
+    ],
+    [
+      "DTU_10MW_RWT.fst",
+      "TMax",
+      "700",
+      "700.0"
+    ],
+    [
+      "DTU_10MW_RWT.fst",
+      "TStart",
+      "100",
+      "100"
+    ],
+    [
+      "DTU_10MW_RWT.fst",
+      "DT_Out",
+      "0.05",
+      "0.05"
+    ],
+    [
+      "DTU_10MW_RWT.fst",
+      "OutFileFmt",
+      "2",
+      "2"
+    ],
+    [
+      "DTU_10MW_InflowWind.dat",
+      "WindType",
+      "3",
+      "3"
+    ],
+    [
+      "DTU_10MW_InflowWind.dat",
+      "FileName_BTS",
+      "[archived absolute path omitted]",
+      "\"new_wind.bts\""
+    ],
+    [
+      "DTU_10MW_RWT_ServoDyn.dat",
+      "DLL_FileName",
+      "\"libdiscon.dll\"",
+      "\"libdiscon.dll\""
+    ],
+    [
+      "DTU_10MW_RWT_ElastoDyn.dat",
+      "BldFile(1)",
+      "\"..\\Rotor\\DTU_10MW_ElastoDyn_Blades.dat\"",
+      "\"Rotor/DTU_10MW_ElastoDyn_Blades.dat\""
+    ],
+    [
+      "DTU_10MW_RWT_ElastoDyn.dat",
+      "BldFile(2)",
+      "\"..\\Rotor\\DTU_10MW_ElastoDyn_Blades.dat\"",
+      "\"Rotor/DTU_10MW_ElastoDyn_Blades.dat\""
+    ],
+    [
+      "DTU_10MW_RWT_ElastoDyn.dat",
+      "BldFile(3)",
+      "\"..\\Rotor\\DTU_10MW_ElastoDyn_Blades.dat\"",
+      "\"Rotor/DTU_10MW_ElastoDyn_Blades.dat\""
+    ]
+  ],
+  "channels": [
+    "RtAeroFxh",
+    "RtAeroFyh",
+    "RtAeroFzh",
+    "RtAeroMxh",
+    "RtAeroMyh",
+    "RtAeroMzh",
+    "RtAeroFxi",
+    "RtAeroFyi",
+    "RtAeroFzi",
+    "RtAeroMxi",
+    "RtAeroMyi",
+    "RtAeroMzi"
+  ],
+  "inputs": {
+    "DTU_10MW_RWT.fst": "bb2d3a85c24295b0fb171f1e706bbc35fa2a1d65409ffb7f52391a1695c7bf05",
+    "DTU_10MW_InflowWind.dat": "3e587efa8b286553500fbd12bf030cda4912eb3c60b112fa6451a45db61c6eaa",
+    "DTU_10MW_RWT_ElastoDyn.dat": "f10f7fe549dab31fce7427695251a6c08a233e8b895c3022232631b270b10bab",
+    "Control/DTU_10MW_RWT_ServoDyn.dat": "2066e97a7f3948ef5865e0a0cd0b03db7edbdbe008b7a88c496c85e55e19fb8e",
+    "Rotor/DTU_10MW_RWT_AeroDyn15.dat": "b0eb8d059af4dcad7d82e28c3460cf3384b9218cbdc094c0195fc3992ec732b7"
+  },
+  "controller_sha256": "7aebb0d2166c0cc095d11c2b7bc13da136547c557b0f331dcdce84fe181802aa",
+  "solver_sha256": "0cc8147fdda188365b8eacda8a831e74fafef59440d71185d66c3272af9e176a"
+}

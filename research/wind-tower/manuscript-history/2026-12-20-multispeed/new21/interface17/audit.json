@@ -1,0 +1,72 @@
+{
+  "A": {
+    "source": "A",
+    "input_sha256": "d861b30815e11ca2079ff58bede38cf8cac147ced540078c7c34f55fae6773fd",
+    "output_sha256": "e44c52cf04671e462ed6eb89f68407839f61543f23363532274da8ad1b1c4577",
+    "message_sha256": "161651cdc6a8d4d3242af1881abcf63f1552a59adf53654ffb5495b2eff894f6",
+    "message_line": 2346,
+    "warning": " ***WARNING: PLEASE MAKE SURE THAT THE MESH DENSITY OF THE SECONDARY SURFACE IN \n             THE TIE PAIR \n             (ASSEMBLY_CSEG_31-1_SURF_TOP,ASSEMBLY_FLANGE_SOLID-1_SURF_BEARING) \n             IS FINER THAN THE MAIN SURFACE.  THE ANALYSIS MAY RUN SLOWER, MAY \n             YIELD INACCURATE RESULTS, AND MAY REQUIRE MORE MEMORY IF THIS IS \n             NOT THE CASE.",
+    "anchors": 108,
+    "ties": [
+      "*Tie, name=TIE_C31_FLANGE-1, adjust=no, position tolerance=0.0001\nCSEG_31-1.SURF_TOP, FLANGE_SOLID-1.SURF_BEARING\n",
+      "*Tie, name=TIE_S01_FLANGE-1, adjust=no, position tolerance=0.0001\nSSEG_01-1.SURF_BOTTOM, FLANGE_SOLID-1.SURF_TOP\n"
+    ],
+    "CSEG_31": {
+      "facets": 96,
+      "nodes": 144,
+      "elevation_m": 111.99999995,
+      "r_min_m": 1.9849999559459728,
+      "r_max_m": 2.4849999850421454,
+      "area_m2": 7.001423161519364,
+      "mean_facet_m2": 0.07293149126582671,
+      "min_edge_m": 0.24999978813598947,
+      "max_edge_m": 0.325053574863836
+    },
+    "FLANGE_SOLID": {
+      "facets": 1080,
+      "nodes": 1296,
+      "elevation_m": 112.0,
+      "r_min_m": 1.980923691404725,
+      "r_max_m": 2.4850001100286883,
+      "area_m2": 7.001424963872508,
+      "mean_facet_m2": 0.006482800892474544,
+      "min_edge_m": 0.016983356231584548,
+      "max_edge_m": 0.1200001300000002
+    }
+  },
+  "A120": {
+    "source": "A120",
+    "input_sha256": "1487db866106b62d027538055bc8961c110e8c447276d5a35e5eda4d4684a2c0",
+    "output_sha256": "aa506d84cac62c20931be73e77c3d1a004bf35c0781ccb18dee7e56c2c10aa84",
+    "message_sha256": "f47c5820aad93a6635cf5671b7e079d41f2c303d4b4da61d1d82c5d3993a1169",
+    "message_line": 2346,
+    "warning": " ***WARNING: PLEASE MAKE SURE THAT THE MESH DENSITY OF THE SECONDARY SURFACE IN \n             THE TIE PAIR \n             (ASSEMBLY_CSEG_31-1_SURF_TOP,ASSEMBLY_FLANGE_SOLID-1_SURF_BEARING) \n             IS FINER THAN THE MAIN SURFACE.  THE ANALYSIS MAY RUN SLOWER, MAY \n             YIELD INACCURATE RESULTS, AND MAY REQUIRE MORE MEMORY IF THIS IS \n             NOT THE CASE.",
+    "anchors": 108,
+    "ties": [
+      "*Tie, name=TIE_C31_FLANGE-1, adjust=no, position tolerance=0.0001\nCSEG_31-1.SURF_TOP, FLANGE_SOLID-1.SURF_BEARING\n",
+      "*Tie, name=TIE_S01_FLANGE-1, adjust=no, position tolerance=0.0001\nSSEG_01-1.SURF_BOTTOM, FLANGE_SOLID-1.SURF_TOP\n"
+    ],
+    "CSEG_31": {
+      "facets": 96,
+      "nodes": 144,
+      "elevation_m": 111.99999995,
+      "r_min_m": 1.9849999559459728,
+      "r_max_m": 2.4849999850421454,
+      "area_m2": 7.001423161519364,
+      "mean_facet_m2": 0.07293149126582671,
+      "min_edge_m": 0.24999978813598947,
+      "max_edge_m": 0.325053574863836
+    },
+    "FLANGE_SOLID": {
+      "facets": 1080,
+      "nodes": 1296,
+      "elevation_m": 112.0,
+      "r_min_m": 1.980923691404725,
+      "r_max_m": 2.4850001100286883,
+      "area_m2": 7.001424963872508,
+      "mean_facet_m2": 0.006482800892474544,
+      "min_edge_m": 0.016983356231584548,
+      "max_edge_m": 0.1200001300000002
+    }
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "archive_control": {
+    "main_digest": "04e8323c79bd6cf07f8f1d8a75bc0d464d6f338e27514f9395032eba7c26ea39",
+    "wind_tables": 150,
+    "activated_wind_terms": 150,
+    "activated_seismic_terms": 2,
+    "wind_cloads_digest": "6e8f2d29fc646c18bc9b0a7e1b1b610a84e9c06292605f34b5bab3d9c2f7e111"
+  },
+  "earthquake_sha256": "6d8b3f0637591b48818250d8aa94a313b8012c4c4ba1e7ed1612fbf8697d6eb4",
+  "decks": [
+    {
+      "deck_sha256": "c1b007e6a3d34e57b66ca26500878577513507bb0cccfa98c2a568e8562a0fc1",
+      "source_model_sha256": "1812290db2ce249e51da16947327e1c6ed89f8fd455f7641638aa886062b42f3",
+      "thickness_mm": 100,
+      "steps": [
+        "W15",
+        "C15",
+        "W24",
+        "C24"
+      ],
+      "input_tables": 302,
+      "shift_s": 30,
+      "peak_ground_error_ms2": 5.551115123125783e-16,
+      "wind": {
+        "15": {
+          "wind": "15",
+          "points": 5581,
+          "rotor_sha256": "f01fefb35d3cda6cb311b51a10b04dec703dd548bd9c9a89d58062d4e354cc41",
+          "tower_sha256": "b6dcfe7eacdae0677ce986e98e67e96d8b68280dc70de0c37dc085e312eeab5e",
+          "max_endpoint_offset_m": 1.1000000199601345e-07,
+          "max_ring_centroid_offset_m": 2.266705341943028e-16,
+          "max_abs_weight_error": 1.600000000046009e-06,
+          "max_ring_amplitude_error_N": 5.002220859751105e-12,
+          "rotor_errors_N_Nm": [
+            4.994217306375504e-07,
+            8.055567741394043e-05
+          ],
+          "tower_F_N": [
+            0.07732992181263398,
+            9.989506694554775e-07
+          ],
+          "tower_M_Nm": [
+            3.1463083745911717,
+            5.414925796479842e-07
+          ],
+          "whole_F_N": [
+            0.07732989476062357,
+            5.561922894903082e-08
+          ],
+          "whole_M_Nm": [
+            3.1463120132684708,
+            1.4027831480399422e-08
+          ]
+        },
+        "24": {
+          "wind": "24",
+          "points": 5581,
+          "rotor_sha256": "af9d33e40088d1d2cd18db5fee0315175222fe3bf0f586a49719fe6fe7687ea4",
+          "tower_sha256": "bfe9f9d2ecc4f158657c74ba5f83c16f592ae773b8bbb9a298912226f1477201",
+          "max_endpoint_offset_m": 1.1000000199601345e-07,
+          "max_ring_centroid_offset_m": 2.266705341943028e-16,
+          "max_abs_weight_error": 1.600000000046009e-06,
+          "max_ring_amplitude_error_N": 5.002220859751105e-12,
+          "rotor_errors_N_Nm": [
+            5.00003807246685e-08,
+            1.3023614883422852e-05
+          ],
+          "tower_F_N": [
+            0.18951152011868544,
+            9.781689654540516e-07
+          ],
+          "tower_M_Nm": [
+            8.34759658202529,
+            5.480348792560732e-07
+          ],
+          "whole_F_N": [
+            0.18951155676040798,
+            1.733371581169306e-07
+          ],
+          "whole_M_Nm": [
+            8.347595378756523,
+            4.992582800790248e-08
+          ]
+        }
+      },
+      "loading_sha256": "868fd46117a23cccefb225fdd4550a23bb904ab14ed906e11d64a1e0717496a0"
+    },
+    {
+      "deck_sha256": "b7839a801bfa9d68fdbac113da6fe53eafa085c54a18f98078cbce193767fdd2",
+      "source_model_sha256": "20f223c95a3f1ca3d8086a81514171b4ad1b3398e6550ff6fb5a92edfc831ddb",
+      "thickness_mm": 120,
+      "steps": [
+        "W15",
+        "C15",
+        "W24",
+        "C24"
+      ],
+      "input_tables": 302,
+      "shift_s": 30,
+      "peak_ground_error_ms2": 5.551115123125783e-16,
+      "wind": {
+        "15": {
+          "wind": "15",
+          "points": 5581,
+          "rotor_sha256": "f01fefb35d3cda6cb311b51a10b04dec703dd548bd9c9a89d58062d4e354cc41",
+          "tower_sha256": "b6dcfe7eacdae0677ce986e98e67e96d8b68280dc70de0c37dc085e312eeab5e",
+          "max_endpoint_offset_m": 1.1000000199601345e-07,
+          "max_ring_centroid_offset_m": 2.266705341943028e-16,
+          "max_abs_weight_error": 1.600000000046009e-06,
+          "max_ring_amplitude_error_N": 5.002220859751105e-12,
+          "rotor_errors_N_Nm": [
+            4.994217306375504e-07,
+            8.055567741394043e-05
+          ],
+          "tower_F_N": [
+            0.07732992181263398,
+            9.989506694554775e-07
+          ],
+          "tower_M_Nm": [
+            3.1463083745911717,
+            5.414925796479842e-07
+          ],
+          "whole_F_N": [
+            0.07732989476062357,
+            5.561922894903082e-08
+          ],
+          "whole_M_Nm": [
+            3.1463120132684708,
+            1.4027831480399422e-08
+          ]
+        },
+        "24": {
+          "wind": "24",
+          "points": 5581,
+          "rotor_sha256": "af9d33e40088d1d2cd18db5fee0315175222fe3bf0f586a49719fe6fe7687ea4",
+          "tower_sha256": "bfe9f9d2ecc4f158657c74ba5f83c16f592ae773b8bbb9a298912226f1477201",
+          "max_endpoint_offset_m": 1.1000000199601345e-07,
+          "max_ring_centroid_offset_m": 2.266705341943028e-16,
+          "max_abs_weight_error": 1.600000000046009e-06,
+          "max_ring_amplitude_error_N": 5.002220859751105e-12,
+          "rotor_errors_N_Nm": [
+            5.00003807246685e-08,
+            1.3023614883422852e-05
+          ],
+          "tower_F_N": [
+            0.18951152011868544,
+            9.781689654540516e-07
+          ],
+          "tower_M_Nm": [
+            8.34759658202529,
+            5.480348792560732e-07
+          ],
+          "whole_F_N": [
+            0.18951155676040798,
+            1.733371581169306e-07
+          ],
+          "whole_M_Nm": [
+            8.347595378756523,
+            4.992582800790248e-08
+          ]
+        }
+      },
+      "loading_sha256": "868fd46117a23cccefb225fdd4550a23bb904ab14ed906e11d64a1e0717496a0"
+    }
+  ]
+}

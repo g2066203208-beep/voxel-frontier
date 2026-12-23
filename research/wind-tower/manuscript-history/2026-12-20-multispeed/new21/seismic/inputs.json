@@ -1,0 +1,98 @@
+{
+  "archive_sha256": "506359994e97fa3615a6e7d6883396d136fc3076f6a68314f6be4f9c2051a6a6",
+  "axes": "X east, Z south (minus north), m/s^2, event clock from 0",
+  "inputs": [
+    {
+      "scenario": "I7R",
+      "eq": "EQ07",
+      "n": 49800,
+      "time_end_s": 248.995,
+      "sample_s": 0.005,
+      "k4_inp_sha256": "1b15f85cf33987037e32eab1e1433b986e0131c023cf5e231607cead2b08c5d4",
+      "k4_raw_scale": 2.70291854637092,
+      "k4_multiplier": 1.6343642340157591,
+      "raw_scale": 4.417553399646498,
+      "output": "I7R_EQ07.csv",
+      "sha256": "6d8b3f0637591b48818250d8aa94a313b8012c4c4ba1e7ed1612fbf8697d6eb4",
+      "PGA_X_ms2": 0.9798133439070024,
+      "PGA_Z_ms2": 0.9148753091658403,
+      "first_ms2": [
+        -0.0,
+        -0.0
+      ],
+      "last_ms2": [
+        0.0004417553398921412,
+        0.0004417553398921412
+      ]
+    },
+    {
+      "scenario": "I7D",
+      "eq": "EQ01",
+      "n": 40000,
+      "time_end_s": 199.995,
+      "sample_s": 0.005,
+      "k4_inp_sha256": "b64d51c49a2ce59c9ea6f169092705ef31b07eca2c7e6169303e19a0e35fa1d8",
+      "k4_raw_scale": 5.0,
+      "k4_multiplier": 0.8728862714941201,
+      "raw_scale": 4.3644313574706,
+      "output": "I7D_EQ01.csv",
+      "sha256": "3a08d1d1107f8d2cb5073a65718a583fdfdb3d11c47e7ff83e75e529fd68f0b3",
+      "PGA_X_ms2": 1.177198255716689,
+      "PGA_Z_ms2": 1.8275609390855734,
+      "first_ms2": [
+        0.0,
+        -0.0
+      ],
+      "last_ms2": [
+        -4.661212691607033e-05,
+        -9.440265025808835e-05
+      ]
+    },
+    {
+      "scenario": "I7D",
+      "eq": "EQ07",
+      "n": 49800,
+      "time_end_s": 248.995,
+      "sample_s": 0.005,
+      "k4_inp_sha256": "1b15f85cf33987037e32eab1e1433b986e0131c023cf5e231607cead2b08c5d4",
+      "k4_raw_scale": 2.70291854637092,
+      "k4_multiplier": 0.7275437610991767,
+      "raw_scale": 1.9664915251714186,
+      "output": "I7D_EQ07.csv",
+      "sha256": "802a4f62157e4ea50ee036a94dcd4beeb16aaebb2ba4f24cde7c41f31f195440",
+      "PGA_X_ms2": 0.436167820223107,
+      "PGA_Z_ms2": 0.40726039490709354,
+      "first_ms2": [
+        -0.0,
+        -0.0
+      ],
+      "last_ms2": [
+        0.00019664915248486436,
+        0.00019664915248486436
+      ]
+    },
+    {
+      "scenario": "I7F",
+      "eq": "EQ07",
+      "n": 49800,
+      "time_end_s": 248.995,
+      "sample_s": 0.005,
+      "k4_inp_sha256": "1b15f85cf33987037e32eab1e1433b986e0131c023cf5e231607cead2b08c5d4",
+      "k4_raw_scale": 2.70291854637092,
+      "k4_multiplier": 0.25305869951275706,
+      "raw_scale": 0.6839970522335368,
+      "output": "I7F_EQ07.csv",
+      "sha256": "650ce976aff7dff92ba3e16cd4ac2d221fcfa4c9745ace9dd29bbdaa46d0567f",
+      "PGA_X_ms2": 0.15171054616455892,
+      "PGA_Z_ms2": 0.14165578953290206,
+      "first_ms2": [
+        -0.0,
+        -0.0
+      ],
+      "last_ms2": [
+        6.839970521212671e-05,
+        6.839970521212671e-05
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "figure": "4-19",
+  "axes": "height (m) vs horizontal absolute acceleration (m/s^2)",
+  "panels_mm": [
+    100,
+    120
+  ],
+  "legend": {
+    "W11": "none",
+    "E07": "I7R",
+    "F11": "I7F",
+    "C11": "I7R"
+  },
+  "ring_aggregation": "mean relative components first; then add ground and take norm",
+  "rp_and_ring_nominal_dt_s": 0.025,
+  "samples": 9961,
+  "event_window_s": [
+    0,
+    248.995
+  ],
+  "reference": "RP = ASSEMBLY.1",
+  "upper_axis": "expanded 158 m ring and 160 m reference, no line between these different locations",
+  "lower_axis": "lines guide the eye between sampled levels; dashed horizontal line at 112 m",
+  "peak_vector_max_component_or_norm_error_ms2": 4.440892098500626e-16,
+  "rp_max_error_vs_peaks_same_sampling_ms2": 0.0,
+  "validation_scope": "rebuild vectors at exported peak times, not a second search through raw histories",
+  "source_sha256": {
+    "rated/results/checks.json": "7056f7c5551b06b84439fb887ba51023f28ecadec4a1457bed03577303ec1365",
+    "rated/results/peaks.csv": "1f3103c0bed35e06e4d9d3f59d74060c498eef34830f8b5b4e71ecc526918b2b",
+    "rated/results/height.csv": "000e4969428af6579db93186a80ccbf70c7eac407378ab299217b8cf4cf6d7c1",
+    "rated/results/100_C11_geometry.json": "d9c7a360c91c192ee28da8997b37e60e946e459435de6e5b135324c703e6fa98",
+    "rated/results/100_F11_geometry.json": "d9c7a360c91c192ee28da8997b37e60e946e459435de6e5b135324c703e6fa98",
+    "rated/results/120_C11_geometry.json": "d9c7a360c91c192ee28da8997b37e60e946e459435de6e5b135324c703e6fa98",
+    "rated/results/120_F11_geometry.json": "d9c7a360c91c192ee28da8997b37e60e946e459435de6e5b135324c703e6fa98"
+  },
+  "script_sha256": "b2e80366257d05be06f31d6289781e03c3d091d82dc2f9fb8dc0a25621b43913",
+  "png_sha256": "b329e22975e133d0ce22990345e9914d241aab383a28b2e7054b17cb0973c8eb",
+  "csv_sha256": "f16bb567b781c4418b02d5f9d51944de4e3c5cf2705c5d93a7bfa747b3715bb1",
+  "width_cm": 14.5,
+  "dpi": 450,
+  "pixels": [
+    2568,
+    1782
+  ],
+  "records": 72,
+  "checked_text_boxes": 45,
+  "rendered_text_within_page_and_disjoint": true
+}

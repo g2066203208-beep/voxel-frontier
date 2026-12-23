@@ -1,0 +1,42 @@
+{
+  "checked": {
+    "A120/history/gravity.npz": "2c3158a04e23b1ba34c0b8dbb14f4fda10a7faabe6fba09265db286f3f9c5491",
+    "A120/dynamic/cont.odb": "df3657aaeb53446eb22b41ab69df2019b94080628e85093fad81e72be783121b",
+    "B120/history/gravity.npz": "2c3158a04e23b1ba34c0b8dbb14f4fda10a7faabe6fba09265db286f3f9c5491",
+    "B120/dynamic/cont.odb": "7dec6bf2fbe34abf21558b3b64cc4bde3f93a461f6ab09abe91ea398a77a53ac",
+    "R120/history/gravity.npz": "2c3158a04e23b1ba34c0b8dbb14f4fda10a7faabe6fba09265db286f3f9c5491",
+    "R120/dynamic/cont.odb": "24aaca379c0c8615177c57a6c03c86144f9dfe28417a0d6182b49255e9f77d3f"
+  },
+  "cases": {
+    "C24": {
+      "rows": 4809,
+      "max_component_error_MPa": 8.000000008223651e-06,
+      "max_VM_error_MPa": 7.5131680574713755e-06,
+      "max_envelope_error_MPa": 5.415828795207744e-06
+    },
+    "C15": {
+      "rows": 4809,
+      "max_component_error_MPa": 8.000000008223651e-06,
+      "max_VM_error_MPa": 6.5592998907959554e-06,
+      "max_envelope_error_MPa": 6.559299862374246e-06
+    },
+    "C09": {
+      "rows": 4809,
+      "max_component_error_MPa": 8.000000008223651e-06,
+      "max_VM_error_MPa": 7.907096545523018e-06,
+      "max_envelope_error_MPa": 6.563040273022125e-06
+    },
+    "C19": {
+      "rows": 4809,
+      "max_component_error_MPa": 8.000000008223651e-06,
+      "max_VM_error_MPa": 6.748752880980646e-06,
+      "max_envelope_error_MPa": 4.726671249954961e-06
+    },
+    "C11": {
+      "rows": 4809,
+      "max_component_error_MPa": 1.0193941008651564e-05,
+      "max_VM_error_MPa": 9.385051569665848e-06,
+      "max_envelope_error_MPa": 6.895470875178944e-06
+    }
+  }
+}

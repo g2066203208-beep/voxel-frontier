@@ -1,0 +1,191 @@
+{
+  "K05/run.inp": {
+    "role": "K4 EQ05",
+    "sha256": "63d63135215bcc8bb46e1b7ce3c624b1a93aeccf95bbbeb552aa27bae0f87cf6",
+    "counts": {
+      "*part": 38,
+      "*equation": 108,
+      "*tie": 35
+    },
+    "links": [
+      {
+        "line": 60929,
+        "definition": "*Tie, name=TIE_C31_FLANGE-1, adjust=no, position tolerance=0.0001",
+        "pair": "CSEG_31-1.SURF_TOP, FLANGE_SOLID-1.SURF_BEARING"
+      },
+      {
+        "line": 60932,
+        "definition": "*Tie, name=TIE_S01_FLANGE-1, adjust=no, position tolerance=0.0001",
+        "pair": "SSEG_01-1.SURF_BOTTOM, FLANGE_SOLID-1.SURF_TOP"
+      },
+      {
+        "line": 61063,
+        "definition": "*Tie, name=TEST_TIE_30, adjust=no",
+        "pair": "CSEG_30-1.SURF_TOP, CSEG_31-1.SURF_BOTTOM"
+      }
+    ]
+  },
+  "J03/run.inp": {
+    "role": "local static",
+    "sha256": "18828b79513ef484ab432c88aa00953adae5cfc3407f81702e6fff2a21d1538b",
+    "counts": {
+      "*part": 2,
+      "*contact pair": 1
+    },
+    "links": [
+      {
+        "line": 3038,
+        "definition": "*Contact Pair,interaction=CC_DRY_MU050,type=SURFACE TO SURFACE,adjust=1e-06",
+        "pair": "CSEG_31-1.SURF_BOTTOM, CSEG_30-1.SURF_TOP"
+      }
+    ]
+  },
+  "J05/run.inp": {
+    "role": "local static",
+    "sha256": "0f1130a2031fca0b2549bd6e27e12beb0cc51f0bbba7b195e6933e5b4a95d72d",
+    "counts": {
+      "*part": 2,
+      "*contact pair": 1
+    },
+    "links": [
+      {
+        "line": 3038,
+        "definition": "*Contact Pair,interaction=CC_DRY_MU050,type=SURFACE TO SURFACE,adjust=1e-06",
+        "pair": "CSEG_31-1.SURF_BOTTOM, CSEG_30-1.SURF_TOP"
+      }
+    ]
+  },
+  "N100/run.inp": {
+    "role": "Q420N initial state",
+    "sha256": "25b69aa64aba40c5776bae9052ee2880a5f683c34e9b5250792adc914e5afcbd",
+    "counts": {
+      "*part": 38,
+      "*equation": 108,
+      "*tie": 35
+    },
+    "links": [
+      {
+        "line": 60929,
+        "definition": "*Tie, name=TIE_C31_FLANGE-1, adjust=no, position tolerance=0.0001",
+        "pair": "CSEG_31-1.SURF_TOP, FLANGE_SOLID-1.SURF_BEARING"
+      },
+      {
+        "line": 60932,
+        "definition": "*Tie, name=TIE_S01_FLANGE-1, adjust=no, position tolerance=0.0001",
+        "pair": "SSEG_01-1.SURF_BOTTOM, FLANGE_SOLID-1.SURF_TOP"
+      },
+      {
+        "line": 61063,
+        "definition": "*Tie, name=TEST_TIE_30, adjust=no",
+        "pair": "CSEG_30-1.SURF_TOP, CSEG_31-1.SURF_BOTTOM"
+      }
+    ]
+  },
+  "N120/run.inp": {
+    "role": "Q420N initial state",
+    "sha256": "578d219cc83061b8c1cdca61eae08907642e0477dc21573d41981ec0a24974cc",
+    "counts": {
+      "*part": 38,
+      "*equation": 108,
+      "*tie": 35
+    },
+    "links": [
+      {
+        "line": 60929,
+        "definition": "*Tie, name=TIE_C31_FLANGE-1, adjust=no, position tolerance=0.0001",
+        "pair": "CSEG_31-1.SURF_TOP, FLANGE_SOLID-1.SURF_BEARING"
+      },
+      {
+        "line": 60932,
+        "definition": "*Tie, name=TIE_S01_FLANGE-1, adjust=no, position tolerance=0.0001",
+        "pair": "SSEG_01-1.SURF_BOTTOM, FLANGE_SOLID-1.SURF_TOP"
+      },
+      {
+        "line": 61063,
+        "definition": "*Tie, name=TEST_TIE_30, adjust=no",
+        "pair": "CSEG_30-1.SURF_TOP, CSEG_31-1.SURF_BOTTOM"
+      }
+    ]
+  },
+  "Bridge/run.inp": {
+    "role": "partial, configuration only",
+    "sha256": "829d3a22a10789d854f8c627f257bac66886b689e0877f3f5b1fbd582137c168",
+    "counts": {
+      "*part": 38,
+      "*equation": 108,
+      "*tie": 34,
+      "*contact pair": 1
+    },
+    "links": [
+      {
+        "line": 60929,
+        "definition": "*Tie, name=TIE_C31_FLANGE-1, adjust=no, position tolerance=0.0001",
+        "pair": "CSEG_31-1.SURF_TOP, FLANGE_SOLID-1.SURF_BEARING"
+      },
+      {
+        "line": 60932,
+        "definition": "*Tie, name=TIE_S01_FLANGE-1, adjust=no, position tolerance=0.0001",
+        "pair": "SSEG_01-1.SURF_BOTTOM, FLANGE_SOLID-1.SURF_TOP"
+      },
+      {
+        "line": 61332,
+        "definition": "*Contact Pair,interaction=CC_DRY_MU050,type=SURFACE TO SURFACE,adjust=1e-06",
+        "pair": "CSEG_31-1.SURF_BOTTOM, CSEG_30-1.SURF_TOP"
+      }
+    ]
+  },
+  "native/B100/probe.inp": {
+    "role": "contact probe",
+    "sha256": "637d3cbdffadcfcc824a0338899476b587684bb6b17524963c91b5fab44267f2",
+    "counts": {
+      "*part": 100,
+      "*equation": 108,
+      "*tie": 5,
+      "*contact pair": 30
+    },
+    "links": [
+      {
+        "line": 180247,
+        "definition": "*Tie, name=TIE_C31_FLANGE-1, adjust=no, position tolerance=0.0001",
+        "pair": "CSEG_31-1.SURF_TOP, FLANGE_SOLID-1.SURF_BEARING"
+      },
+      {
+        "line": 180250,
+        "definition": "*Tie, name=TIE_S01_FLANGE-1, adjust=no, position tolerance=0.0001",
+        "pair": "SSEG_01-1.SURF_BOTTOM, FLANGE_SOLID-1.SURF_TOP"
+      },
+      {
+        "line": 188749,
+        "definition": "*Contact Pair, interaction=CC_DRY_MU050, type=SURFACE TO SURFACE, adjust=1e-06",
+        "pair": "CSEG_31-1.SURF_BOTTOM, CSEG_30-1.SURF_TOP"
+      }
+    ]
+  },
+  "native/B120/probe.inp": {
+    "role": "contact probe",
+    "sha256": "7369c839aaca556018afa3b206e9af87aeab349fd13432d3b30d4cb24be7ae10",
+    "counts": {
+      "*part": 100,
+      "*equation": 108,
+      "*tie": 5,
+      "*contact pair": 30
+    },
+    "links": [
+      {
+        "line": 180247,
+        "definition": "*Tie, name=TIE_C31_FLANGE-1, adjust=no, position tolerance=0.0001",
+        "pair": "CSEG_31-1.SURF_TOP, FLANGE_SOLID-1.SURF_BEARING"
+      },
+      {
+        "line": 180250,
+        "definition": "*Tie, name=TIE_S01_FLANGE-1, adjust=no, position tolerance=0.0001",
+        "pair": "SSEG_01-1.SURF_BOTTOM, FLANGE_SOLID-1.SURF_TOP"
+      },
+      {
+        "line": 188749,
+        "definition": "*Contact Pair, interaction=CC_DRY_MU050, type=SURFACE TO SURFACE, adjust=1e-06",
+        "pair": "CSEG_31-1.SURF_BOTTOM, CSEG_30-1.SURF_TOP"
+      }
+    ]
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "adjacent_stress_pairs": 11,
+  "cases": [
+    "W09",
+    "W11",
+    "W15",
+    "W19",
+    "W24",
+    "E07",
+    "C09",
+    "C11",
+    "C15",
+    "C19",
+    "C24",
+    "F11"
+  ],
+  "comparisons": {
+    "CT_at_plate_MNm": {
+      "count": 24,
+      "max_abs_error": 8.93543017355114e-09,
+      "tolerance": 1e-06
+    },
+    "CT_component_MNm": {
+      "count": 12000,
+      "max_abs_error": 1.000000082740371e-08,
+      "tolerance": 1e-06
+    },
+    "H120_clock_s": {
+      "count": 250,
+      "max_abs_error": 4.8828125045474735e-06,
+      "tolerance": 1e-05
+    },
+    "S_at_plate_MNm": {
+      "count": 24,
+      "max_abs_error": 8.597680789534934e-09,
+      "tolerance": 1e-06
+    },
+    "W11_H120_outer_MPa": {
+      "count": 250,
+      "max_abs_error": 7.900827995399595e-06,
+      "tolerance": 1e-05
+    },
+    "W11_H120_plate_MPa": {
+      "count": 250,
+      "max_abs_error": 3.309581700250419e-06,
+      "tolerance": 1e-05
+    },
+    "W11_tensor_vm_MPa": {
+      "count": 500,
+      "max_abs_error": 0.0,
+      "tolerance": 1e-06
+    },
+    "bending_norm_MNm": {
+      "count": 12000,
+      "max_abs_error": 1.1530175925145159e-08,
+      "tolerance": 1e-06
+    },
+    "flange_envelope_s": {
+      "count": 48,
+      "max_abs_error": 0.0,
+      "tolerance": 1e-06
+    },
+    "flange_in_section_file_MPa": {
+      "count": 6000,
+      "max_abs_error": 4.999947122996673e-09,
+      "tolerance": 1e-06
+    },
+    "moment_envelope_MNm": {
+      "count": 48,
+      "max_abs_error": 8.93543017355114e-09,
+      "tolerance": 1e-06
+    },
+    "moment_envelope_s": {
+      "count": 48,
+      "max_abs_error": 0.0,
+      "tolerance": 1e-06
+    },
+    "peak_in_inner_band_MPa": {
+      "count": 22,
+      "max_abs_error": 0.0,
+      "tolerance": 1e-06
+    },
+    "phase_s": {
+      "count": 6000,
+      "max_abs_error": 0.0,
+      "tolerance": 1e-06
+    },
+    "plate_ratio": {
+      "count": 24,
+      "max_abs_error": 0.0,
+      "tolerance": 1e-06
+    },
+    "principal_tensor_MPa": {
+      "count": 36,
+      "max_abs_error": 2.1316282072803006e-14,
+      "tolerance": 1e-06
+    },
+    "principal_time_s": {
+      "count": 36,
+      "max_abs_error": 0.0,
+      "tolerance": 1e-06
+    },
+    "relative_peak_change_pct": {
+      "count": 33,
+      "max_abs_error": 0.0,
+      "tolerance": 1e-06
+    },
+    "section_clock_s": {
+      "count": 6000,
+      "max_abs_error": 0.0,
+      "tolerance": 1e-06
+    },
+    "step_clock_s": {
+      "count": 6000,
+      "max_abs_error": 4.8828125045474735e-06,
+      "tolerance": 1e-05
+    },
+    "stress_envelope_MPa": {
+      "count": 136,
+      "max_abs_error": 0.0,
+      "tolerance": 1e-06
+    }
+  },
+  "envelope_rows": 108,
+  "event_rows": 24,
+  "frames_each": 250,
+  "sources": 43,
+  "windows": 24
+}

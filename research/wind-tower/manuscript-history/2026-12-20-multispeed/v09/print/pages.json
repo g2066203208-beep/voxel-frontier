@@ -1,0 +1,2004 @@
+{
+  "version": "V31-R52-09",
+  "source_sha256": "c095582e09daf116f99e8b5ebed8f60dcfe7893a3d9623e9a9d2da4362afd7be",
+  "docx_sha256": "8eb6ef9cb7c07409533fb217388a864bee8ff5ddd842d8aa04aee7215029aed3",
+  "pdf_sha256": "88f7ac37c84664c10a1bd8ba3f0c1230a186d59f5917492e9eb17e21674b8693",
+  "word": {
+    "oMath": 66,
+    "drawing": 88,
+    "tbl": 81,
+    "fldSimple": 109,
+    "bookmarkStart": 112
+  },
+  "bookmarks": 112,
+  "toc_entries": 111,
+  "page_count": 157,
+  "first_chapter": 9,
+  "missing_new_word_text": [],
+  "pdf_issues": [],
+  "toc_misses": [],
+  "absent_full_caption_strings": [],
+  "new_paragraphs_needing_review": [],
+  "headings": [
+    [
+      "摘要",
+      3,
+      "I"
+    ],
+    [
+      "Abstract",
+      4,
+      "II"
+    ],
+    [
+      "目录",
+      5,
+      "III"
+    ],
+    [
+      "第一章 绪论",
+      9,
+      "1"
+    ],
+    [
+      "1.1 研究背景及意义",
+      9,
+      "1"
+    ],
+    [
+      "1.2 国内外研究现状",
+      10,
+      "2"
+    ],
+    [
+      "1.2.1 混合塔筒结构与动力学建模",
+      10,
+      "2"
+    ],
+    [
+      "1.2.2 风荷载作用下动力响应",
+      12,
+      "4"
+    ],
+    [
+      "1.2.3 地震作用下动力响应",
+      12,
+      "4"
+    ],
+    [
+      "1.2.4 风与地震荷载组合作用",
+      13,
+      "5"
+    ],
+    [
+      "1.2.5 钢—混凝土过渡连接区受力",
+      13,
+      "5"
+    ],
+    [
+      "1.3 现有研究存在的问题",
+      14,
+      "6"
+    ],
+    [
+      "1.4 本文主要研究内容及技术路线",
+      15,
+      "7"
+    ],
+    [
+      "1.4.1 主要研究内容",
+      15,
+      "7"
+    ],
+    [
+      "1.4.2 技术路线",
+      16,
+      "8"
+    ],
+    [
+      "第二章 混合塔筒有限元模型建立与验证",
+      17,
+      "9"
+    ],
+    [
+      "2.1 引言",
+      17,
+      "9"
+    ],
+    [
+      "2.2 参考风力机与混合塔筒结构",
+      17,
+      "9"
+    ],
+    [
+      "2.3 材料本构关系",
+      20,
+      "12"
+    ],
+    [
+      "2.3.1 混凝土本构模型",
+      20,
+      "12"
+    ],
+    [
+      "2.3.2 钢材本构模型",
+      22,
+      "14"
+    ],
+    [
+      "2.3.3 预应力钢绞线本构模型",
+      22,
+      "14"
+    ],
+    [
+      "2.4 有限元模型建立",
+      23,
+      "15"
+    ],
+    [
+      "2.4.1 混合塔筒模型",
+      23,
+      "15"
+    ],
+    [
+      "2.4.2 钢筋及预应力筋模型",
+      23,
+      "15"
+    ],
+    [
+      "2.4.3 风轮—机舱组件模型",
+      24,
+      "16"
+    ],
+    [
+      "2.4.4 连接方式及边界条件",
+      25,
+      "17"
+    ],
+    [
+      "2.4.5 网格划分",
+      25,
+      "17"
+    ],
+    [
+      "2.5 有限元模型验证",
+      26,
+      "18"
+    ],
+    [
+      "2.5.1 静力特性验证",
+      26,
+      "18"
+    ],
+    [
+      "2.5.2 动力特性验证",
+      29,
+      "21"
+    ],
+    [
+      "2.5.3 数值敏感性与离散精度评价",
+      36,
+      "28"
+    ],
+    [
+      "2.5.4 模型体系及研究适用范围",
+      36,
+      "28"
+    ],
+    [
+      "2.6 本章小结",
+      40,
+      "32"
+    ],
+    [
+      "第三章 风与地震荷载模型",
+      41,
+      "33"
+    ],
+    [
+      "3.1 引言",
+      41,
+      "33"
+    ],
+    [
+      "3.2 场址风环境分析",
+      41,
+      "33"
+    ],
+    [
+      "3.2.1 风速统计特性",
+      41,
+      "33"
+    ],
+    [
+      "3.2.2 风速概率分布",
+      48,
+      "40"
+    ],
+    [
+      "3.3 随机风场模拟",
+      49,
+      "41"
+    ],
+    [
+      "3.3.1 湍流风场理论",
+      49,
+      "41"
+    ],
+    [
+      "3.3.2 随机风场生成",
+      51,
+      "43"
+    ],
+    [
+      "3.3.3 风场模拟结果验证",
+      52,
+      "44"
+    ],
+    [
+      "3.4 风荷载计算",
+      55,
+      "47"
+    ],
+    [
+      "3.4.1 叶素动量理论",
+      55,
+      "47"
+    ],
+    [
+      "3.4.2 风轮气动力计算",
+      59,
+      "51"
+    ],
+    [
+      "3.4.3 塔筒风荷载计算",
+      60,
+      "52"
+    ],
+    [
+      "3.4.4 整机荷载特性",
+      63,
+      "55"
+    ],
+    [
+      "3.4.5 风荷载传递方法",
+      67,
+      "59"
+    ],
+    [
+      "3.5 地震荷载计算",
+      72,
+      "64"
+    ],
+    [
+      "3.5.1 场址地震参数",
+      72,
+      "64"
+    ],
+    [
+      "3.5.2 地震动选取与调幅",
+      72,
+      "64"
+    ],
+    [
+      "3.5.3 地震动输入方法",
+      77,
+      "69"
+    ],
+    [
+      "3.6 风与地震荷载组合",
+      79,
+      "71"
+    ],
+    [
+      "3.6.1 时程组合与重现期",
+      79,
+      "71"
+    ],
+    [
+      "3.6.2 代表风速与地震动强度",
+      80,
+      "72"
+    ],
+    [
+      "3.6.3 条件概率与运行状态",
+      83,
+      "75"
+    ],
+    [
+      "3.6.4 高风速荷载及较强地震输入",
+      85,
+      "77"
+    ],
+    [
+      "3.6.5 工况选择及比较方法",
+      91,
+      "83"
+    ],
+    [
+      "3.6.6 候选地震动组合的谱适配能力",
+      93,
+      "85"
+    ],
+    [
+      "3.7 本章小结",
+      94,
+      "86"
+    ],
+    [
+      "第四章 风与地震荷载作用下混合塔筒动力响应",
+      95,
+      "87"
+    ],
+    [
+      "4.1 引言",
+      95,
+      "87"
+    ],
+    [
+      "4.2 动力分析方法及工况",
+      95,
+      "87"
+    ],
+    [
+      "4.3 风荷载作用下的动力响应",
+      97,
+      "89"
+    ],
+    [
+      "4.3.1 位移及加速度响应",
+      97,
+      "89"
+    ],
+    [
+      "4.3.2 内力及应力响应",
+      98,
+      "90"
+    ],
+    [
+      "4.3.3 不同风况下的响应分析",
+      98,
+      "90"
+    ],
+    [
+      "4.4 地震作用下的动力响应",
+      99,
+      "91"
+    ],
+    [
+      "4.4.1 位移及加速度响应",
+      99,
+      "91"
+    ],
+    [
+      "4.4.2 内力及应力响应",
+      99,
+      "91"
+    ],
+    [
+      "4.5 风与地震荷载组合作用下的动力响应",
+      100,
+      "92"
+    ],
+    [
+      "4.5.1 风与地震荷载组合响应分析",
+      100,
+      "92"
+    ],
+    [
+      "4.5.2 不同荷载工况下的响应对比",
+      101,
+      "93"
+    ],
+    [
+      "4.6 动力响应影响因素分析",
+      108,
+      "100"
+    ],
+    [
+      "4.6.1 预应力的影响",
+      108,
+      "100"
+    ],
+    [
+      "4.6.2 阻尼比及起震时刻的影响",
+      108,
+      "100"
+    ],
+    [
+      "4.6.3 截面几何变化对沿高程受力需求的影响",
+      113,
+      "105"
+    ],
+    [
+      "4.6.4 地震输入强度对组合作用响应的影响",
+      115,
+      "107"
+    ],
+    [
+      "4.6.5 代表场地长周期地震动与风荷载组合",
+      116,
+      "108"
+    ],
+    [
+      "4.6.6 代表工况的原生动力时程及控制指标",
+      118,
+      "110"
+    ],
+    [
+      "4.6.7 三类作用下塔身变形与应力沿高分布",
+      120,
+      "112"
+    ],
+    [
+      "4.6.8 不同风速下的控制工况及其对地震输入的敏感性",
+      124,
+      "116"
+    ],
+    [
+      "4.7 本章小结",
+      126,
+      "118"
+    ],
+    [
+      "第五章 钢—混凝土过渡连接区受力性能及结构改进",
+      127,
+      "119"
+    ],
+    [
+      "5.1 过渡连接区构造及传力特征",
+      127,
+      "119"
+    ],
+    [
+      "5.1.1 研究区域与结构构造",
+      127,
+      "119"
+    ],
+    [
+      "5.1.2 截面内力与荷载传递",
+      127,
+      "119"
+    ],
+    [
+      "5.2 代表工况下过渡法兰受力",
+      127,
+      "119"
+    ],
+    [
+      "5.2.1 动力应力评价及工况",
+      127,
+      "119"
+    ],
+    [
+      "5.2.2 法兰与钢塔段应力对比",
+      128,
+      "120"
+    ],
+    [
+      "5.2.3 相同作用时刻的应力对照",
+      129,
+      "121"
+    ],
+    [
+      "5.3 静动力总应力与控制部位分析",
+      130,
+      "122"
+    ],
+    [
+      "5.3.1 同点应力重建及材料参数",
+      130,
+      "122"
+    ],
+    [
+      "5.3.2 材料状态与控制位置比较",
+      131,
+      "123"
+    ],
+    [
+      "5.3.3 控制积分点定位与板厚应力分解",
+      132,
+      "124"
+    ],
+    [
+      "5.3.4 控制材料点与板厚方向应力分量",
+      133,
+      "125"
+    ],
+    [
+      "5.4 内环局部加厚方案及响应比较",
+      135,
+      "127"
+    ],
+    [
+      "5.4.1 内环选区及参数化构造",
+      135,
+      "127"
+    ],
+    [
+      "5.4.2 材料厚度效应与截面指标",
+      136,
+      "128"
+    ],
+    [
+      "5.4.3 内环弯曲及地震作用下的应力重分布",
+      137,
+      "129"
+    ],
+    [
+      "5.4.4 塑性增量与方案选择",
+      140,
+      "132"
+    ],
+    [
+      "5.4.5 三类作用下的改进效果与控制位置迁移",
+      140,
+      "132"
+    ],
+    [
+      "5.5 可能破坏形式与模型适用范围",
+      144,
+      "136"
+    ],
+    [
+      "5.5.1 法兰受弯与局部压剪风险",
+      144,
+      "136"
+    ],
+    [
+      "5.5.2 接缝开闭与初始损伤的影响",
+      145,
+      "137"
+    ],
+    [
+      "5.5.3 材料初态与动力分析的区别",
+      147,
+      "139"
+    ],
+    [
+      "5.6 本章小结",
+      148,
+      "140"
+    ],
+    [
+      "第六章 结论与展望",
+      149,
+      "141"
+    ],
+    [
+      "6.1 主要研究结论",
+      149,
+      "141"
+    ],
+    [
+      "6.2 展望",
+      150,
+      "142"
+    ],
+    [
+      "参考文献",
+      151,
+      "143"
+    ]
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "characters": 91,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 2,
+      "characters": 256,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 3,
+      "characters": 945,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 4,
+      "characters": 1465,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 5,
+      "characters": 3904,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 6,
+      "characters": 4076,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 7,
+      "characters": 3579,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 8,
+      "characters": 2010,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 9,
+      "characters": 526,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 10,
+      "characters": 461,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 11,
+      "characters": 399,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 12,
+      "characters": 956,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 13,
+      "characters": 873,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 14,
+      "characters": 803,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 15,
+      "characters": 323,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 16,
+      "characters": 151,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 17,
+      "characters": 577,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 18,
+      "characters": 154,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 19,
+      "characters": 771,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 20,
+      "characters": 599,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 21,
+      "characters": 509,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 22,
+      "characters": 859,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 23,
+      "characters": 976,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 24,
+      "characters": 552,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 25,
+      "characters": 519,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 26,
+      "characters": 906,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 27,
+      "characters": 495,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 28,
+      "characters": 987,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 29,
+      "characters": 930,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 30,
+      "characters": 244,
+      "pictures": 2,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 31,
+      "characters": 942,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 32,
+      "characters": 821,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 33,
+      "characters": 167,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 34,
+      "characters": 812,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 35,
+      "characters": 618,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 36,
+      "characters": 1030,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 37,
+      "characters": 683,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 38,
+      "characters": 157,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 39,
+      "characters": 160,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 40,
+      "characters": 421,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 41,
+      "characters": 774,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 42,
+      "characters": 905,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 43,
+      "characters": 314,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 44,
+      "characters": 277,
+      "pictures": 2,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 45,
+      "characters": 136,
+      "pictures": 2,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 46,
+      "characters": 137,
+      "pictures": 2,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 47,
+      "characters": 237,
+      "pictures": 2,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 48,
+      "characters": 729,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 49,
+      "characters": 674,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 50,
+      "characters": 855,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 51,
+      "characters": 376,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 52,
+      "characters": 236,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 53,
+      "characters": 367,
+      "pictures": 2,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 54,
+      "characters": 580,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 55,
+      "characters": 171,
+      "pictures": 2,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 56,
+      "characters": 548,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 57,
+      "characters": 529,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 58,
+      "characters": 710,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 59,
+      "characters": 796,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 60,
+      "characters": 808,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 61,
+      "characters": 269,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 62,
+      "characters": 289,
+      "pictures": 2,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 63,
+      "characters": 968,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 64,
+      "characters": 818,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 65,
+      "characters": 202,
+      "pictures": 2,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 66,
+      "characters": 750,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 67,
+      "characters": 659,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 68,
+      "characters": 640,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 69,
+      "characters": 1045,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 70,
+      "characters": 607,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 71,
+      "characters": 512,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 72,
+      "characters": 504,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 73,
+      "characters": 695,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 74,
+      "characters": 107,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 75,
+      "characters": 384,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 76,
+      "characters": 606,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 77,
+      "characters": 566,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 78,
+      "characters": 1009,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 79,
+      "characters": 882,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 80,
+      "characters": 998,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 81,
+      "characters": 777,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 82,
+      "characters": 607,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 83,
+      "characters": 987,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 84,
+      "characters": 1087,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 85,
+      "characters": 626,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 86,
+      "characters": 623,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 87,
+      "characters": 388,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 88,
+      "characters": 409,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 89,
+      "characters": 650,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 90,
+      "characters": 690,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 91,
+      "characters": 957,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 92,
+      "characters": 921,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 93,
+      "characters": 862,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 94,
+      "characters": 606,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 95,
+      "characters": 739,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 96,
+      "characters": 888,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 97,
+      "characters": 862,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 98,
+      "characters": 1001,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 99,
+      "characters": 808,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 100,
+      "characters": 644,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 101,
+      "characters": 356,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 102,
+      "characters": 251,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 103,
+      "characters": 48,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 104,
+      "characters": 48,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 105,
+      "characters": 49,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 106,
+      "characters": 624,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 107,
+      "characters": 983,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 108,
+      "characters": 603,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 109,
+      "characters": 763,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 110,
+      "characters": 710,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 111,
+      "characters": 416,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 112,
+      "characters": 933,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 113,
+      "characters": 660,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 114,
+      "characters": 528,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 115,
+      "characters": 852,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 116,
+      "characters": 746,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 117,
+      "characters": 657,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 118,
+      "characters": 1058,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 119,
+      "characters": 192,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 120,
+      "characters": 533,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 121,
+      "characters": 1043,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 122,
+      "characters": 493,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 123,
+      "characters": 620,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 124,
+      "characters": 460,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 125,
+      "characters": 910,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 126,
+      "characters": 698,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 127,
+      "characters": 664,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 128,
+      "characters": 575,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 129,
+      "characters": 391,
+      "pictures": 2,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 130,
+      "characters": 678,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 131,
+      "characters": 1019,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 132,
+      "characters": 984,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 133,
+      "characters": 999,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 134,
+      "characters": 545,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 135,
+      "characters": 479,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 136,
+      "characters": 936,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 137,
+      "characters": 640,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 138,
+      "characters": 690,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 139,
+      "characters": 669,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 140,
+      "characters": 1019,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 141,
+      "characters": 492,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 142,
+      "characters": 644,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 143,
+      "characters": 641,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 144,
+      "characters": 875,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 145,
+      "characters": 939,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 146,
+      "characters": 367,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 147,
+      "characters": 851,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 148,
+      "characters": 555,
+      "pictures": 1,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 149,
+      "characters": 1002,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 150,
+      "characters": 714,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 151,
+      "characters": 1812,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 152,
+      "characters": 2153,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 153,
+      "characters": 2087,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 154,
+      "characters": 1937,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 155,
+      "characters": 2196,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 156,
+      "characters": 1188,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    },
+    {
+      "page": 157,
+      "characters": 1139,
+      "pictures": 0,
+      "page_size": [
+        595.3,
+        841.89
+      ]
+    }
+  ],
+  "online_contents": {
+    "online_blocks": 1066,
+    "heading_rows_excluding_front": 109,
+    "verify_word_parts": "All members identical to printed source after adding structured contents row"
+  }
+}

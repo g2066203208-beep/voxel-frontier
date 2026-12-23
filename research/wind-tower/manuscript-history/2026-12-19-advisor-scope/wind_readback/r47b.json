@@ -1,0 +1,127 @@
+{
+  "ref": "255a8f9c5ab4187ac61144dfd511aadcf413a33a",
+  "run": 45616279438,
+  "rotation": "OpenFAST (x,y,z) -> R47B (x,z,-y) -> R54 (y,z,x), both force and moment",
+  "results": [
+    {
+      "case": "NTM",
+      "action_artifact_id": 15023014362,
+      "output_zip": "r47b-NTM-outputs.zip",
+      "output_zip_sha256": "57ca2bc8619a4259d99965303da66da2008c45a214b7a5844a9c797609a05da3",
+      "output_bytes": 31792378,
+      "samples": 12001,
+      "channels": 1387,
+      "global_outb_sha256": "781a0de9d31d63ae3341165ee892ef01082f141ca405576814ba0fe0eac4f79a",
+      "global_csv_sha256": "f2f66d74bbfa6c080e4987b032fa772af4db1aa158169d37774417ac41d5f77c",
+      "r54_csv_sha256": "0361388e12db5e354397b9e01410b6da6df1adad5cfeb60b3a6b19a2bbf60298",
+      "hub_axis_outb_to_blade_aero_csv_max_abs_error_N_Nm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "unmapped_different_axes_not_error_N_Nm": [
+        4.998873919248581e-07,
+        243656.1720085176,
+        274843.8201831362,
+        4.999339580535889e-06,
+        20862776.317631233,
+        21980825.021997027
+      ],
+      "mapped_inertial_axis_outb_to_r47b_csv_max_abs_error_N_Nm": [
+        4.998873919248581e-07,
+        5.00003807246685e-08,
+        4.959292709827423e-08,
+        4.999339580535889e-06,
+        4.969537258148193e-06,
+        4.995614290237427e-06
+      ],
+      "mapped_inertial_axis_outb_to_r54_csv_max_abs_error_N_Nm": [
+        4.959292709827423e-08,
+        5.00003807246685e-08,
+        4.998873919248581e-07,
+        4.995614290237427e-06,
+        4.969537258148193e-06,
+        4.999339580535889e-06
+      ],
+      "r47b_to_r54_axis_rotation_max_abs_error_N_Nm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "hub_inertial_norm_max_abs_error_N_Nm": [
+        15.618944002315402,
+        440.9184955470264
+      ],
+      "combined_half_step_bound_N_Nm": [
+        16.30343042298641,
+        622.5666136618163
+      ]
+    },
+    {
+      "case": "1ETM",
+      "action_artifact_id": 15024656047,
+      "output_zip": "r47b-1ETM-outputs.zip",
+      "output_zip_sha256": "ee369e094483c919686865548fae6af68838ace235231cf8d790b7d6f7ae9621",
+      "output_bytes": 31910165,
+      "samples": 12001,
+      "channels": 1387,
+      "global_outb_sha256": "af6db9d02c6a886689b8ae429b0ac3778d3a27c947f8f58883cbb5566c09d049",
+      "global_csv_sha256": "f11f3b4468e0d079bd280aeb57d40a14aad7b7c507b924e3311623c43712d238",
+      "r54_csv_sha256": "4415effc84305a2f7512c633abddbc93c38e0a0a0fc5c182d8ac0f0f762734b5",
+      "hub_axis_outb_to_blade_aero_csv_max_abs_error_N_Nm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "unmapped_different_axes_not_error_N_Nm": [
+        4.998873919248581e-07,
+        307399.25754870084,
+        323350.4778698722,
+        4.997476935386658e-06,
+        29268468.397069946,
+        32186325.3183662
+      ],
+      "mapped_inertial_axis_outb_to_r47b_csv_max_abs_error_N_Nm": [
+        4.998873919248581e-07,
+        5.00003807246685e-08,
+        4.9854861572384834e-08,
+        4.997476935386658e-06,
+        4.990026354789734e-06,
+        4.995614290237427e-06
+      ],
+      "mapped_inertial_axis_outb_to_r54_csv_max_abs_error_N_Nm": [
+        4.9854861572384834e-08,
+        5.00003807246685e-08,
+        4.998873919248581e-07,
+        4.995614290237427e-06,
+        4.990026354789734e-06,
+        4.997476935386658e-06
+      ],
+      "r47b_to_r54_axis_rotation_max_abs_error_N_Nm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "hub_inertial_norm_max_abs_error_N_Nm": [
+        23.066775357583538,
+        694.0397392828017
+      ],
+      "combined_half_step_bound_N_Nm": [
+        23.831900553302248,
+        906.7737551195169
+      ]
+    }
+  ]
+}

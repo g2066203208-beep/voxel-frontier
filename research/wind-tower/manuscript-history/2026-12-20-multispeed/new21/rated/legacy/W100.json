@@ -1,0 +1,22 @@
+{
+  "method": "in_memory_reverse_conversion",
+  "direct_W100_download": false,
+  "W_input_sha256": "c962e4b787bec7d4a3b0bfd87f1ba6bae009f7b8939bde80a1717b473515224b",
+  "A_input_sha256": "d861b30815e11ca2079ff58bede38cf8cac147ced540078c7c34f55fae6773fd",
+  "W100_reconstructed_sha256": "66eef2b542e745ea593fbe7d6771911d60f62ebde5a34e42a4c4f09675f48bbb",
+  "W100_bytes": 69836520,
+  "line_endings": "CRLF",
+  "matches_source_and_manifest": true,
+  "dynamic_gravity": true,
+  "W100_lines": {
+    "511544": "*Step, name=Gravity, nlgeom=NO, inc=2000, unsymm=YES",
+    "511552": "*Dload, op=NEW",
+    "511553": ", GRAV, 9.81, 0., -1., 0.",
+    "511699": "*Step, name=DYN_NTM_PILOT, perturbation",
+    "511701": "*Modal Dynamic",
+    "511702": "0.005,600.0,1e-7,0.005",
+    "512159": "*Dload, op=NEW",
+    "512161": "*Dload, op=NEW",
+    "512162": ", GRAV, 9.81, 0., -1., 0."
+  }
+}

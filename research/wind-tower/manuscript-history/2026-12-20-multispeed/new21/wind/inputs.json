@@ -1,0 +1,26 @@
+{
+  "source": "sources/native/native-full-19.20214-NTM/case.inp",
+  "source_sha256": "1516943e1f39bf5763e7db31ebf109fdf0e3616bdf0c5c0dd518bd21190bd006",
+  "control": {
+    "seed": 20261124,
+    "model": "NTM",
+    "TurbModel": "IECKAI",
+    "input_difference": "URef only",
+    "hub_height_m": 161.368806
+  },
+  "input_files": {
+    "NTM15.inp": {
+      "sha256": "9673215dd79275e60c91dc404060a86f520bb4d90e8164c21b7fe2c2c0b49631",
+      "speed_mps": 15
+    },
+    "NTM24.inp": {
+      "sha256": "c27f847644981237ea14c076fc0ee08ff9dfd34428b7fbd3a41ce89f92c1ebed",
+      "speed_mps": 24
+    }
+  },
+  "binaries": {
+    "alt_libdiscon.dll": "7aebb0d2166c0cc095d11c2b7bc13da136547c557b0f331dcdce84fe181802aa",
+    "alt_openfast_x64.exe": "0cc8147fdda188365b8eacda8a831e74fafef59440d71185d66c3272af9e176a",
+    "alt_TurbSim_x64.exe": "4dc06dd324d45663eef87ee445bc048d09df8e24641ea2624bd8d30e3559648b"
+  }
+}

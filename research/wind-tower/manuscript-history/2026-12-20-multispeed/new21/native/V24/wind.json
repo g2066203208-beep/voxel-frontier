@@ -1,0 +1,92 @@
+{
+  "name": "R52_V24_wind_20261221.zip",
+  "bytes": 272635088,
+  "sha256": "27f73c33ba68d76a1893635df445a39936967f0531d0757e350a1b74fd9dd298",
+  "contents_sha256": {
+    "native-full-24-NTM/case.inp": "c27f847644981237ea14c076fc0ee08ff9dfd34428b7fbd3a41ce89f92c1ebed",
+    "native-full-24-NTM/case.bts": "7709c47ac446ed3ee7b3e9c2aafb10d620d4c8c89f213de19eebe15cbe7a87f9",
+    "native-full-24-NTM/case.hh": "146eae4dde88ad04f25ca9f2133caad277ce7f50dc92ec082ca95c5d3bf0f305",
+    "native-full-24-NTM/case.sum": "022cc61861a374c8de157d2906480c3d81c51963da5861b13c3a4005824f5349",
+    "native-full-24-NTM/TurbSim.log": "7a48b543b087750ad98b91092189768bab806ae8af2c884782bc9f8c855f7be0",
+    "native-full-24-NTM/input.json": "00077233528df8dc91ad167427ef80bd12ab05ece621d590476af341801b556b",
+    "native-full-24-NTM/case/DTU_10MW_RWT.outb": "640b52c03f4f85f91339c43bac67f3c71bd7b5c47847238232d2b9a046c74f53",
+    "native-full-24-NTM/fast.json": "200c3bd9885b802e29595bc8e99ea246db57b8aaee8974f811c2b6e1c484c891",
+    "native-full-24-NTM/openfast.log": "7241ee4d7d8c35e0dcee298c1a9754b5e6d1bfca6b460e1a9d5add8048caf2d8",
+    "native-full-24-NTM/wind.json": "380ab33d9a8f27d8e22ee1bd8a1e87797db640317e98ccd7588d4a508e98d991",
+    "native-full-24-NTM/rotor.csv": "af9d33e40088d1d2cd18db5fee0315175222fe3bf0f586a49719fe6fe7687ea4",
+    "native-full-24-NTM/tower.json": "24ed5ea035432db8cc4fde55da8a657982b8fd2ff93893d4de16566562afdafc",
+    "native-full-24-NTM/paired_endpoint_loads.npz": "bfe9f9d2ecc4f158657c74ba5f83c16f592ae773b8bbb9a298912226f1477201",
+    "native-full-24-NTM/transfer.json": "1f5eb9203a4f91107ecd39d2a71a109bb4fbf1ecb4f0ffde04c5c86742459d65",
+    "native-full-24-NTM/columns.csv": "6a71ed2d5f37511c51e0ad4ecd916e0e43e42ba4975237b6a55562cbd5497de2",
+    "native-full-24-NTM.npz": "b8f195e17de268bdd984afa01aae5418443db603c71684026a6fa8c9bf4344af"
+  },
+  "restore": "Concatenate the numbered parts in order. Verify SHA-256 before extraction. Verify each extracted file against contents_sha256.",
+  "parts": [
+    {
+      "id": 913426096,
+      "name": "R52_V24_wind_20261221.zip.001",
+      "size": 48234496,
+      "digest": "sha256:accb0bab080d5579081b94b8f9bcc70ffbf7f7115f111438b00d55368487512e",
+      "url": "https://api.github.com/repos/g2066203208-beep/voxel-frontier/releases/assets/913426096",
+      "state": "uploaded",
+      "release_id": 484239687,
+      "draft": true,
+      "verified_server_digest": true
+    },
+    {
+      "id": 913426197,
+      "name": "R52_V24_wind_20261221.zip.002",
+      "size": 48234496,
+      "digest": "sha256:bd3c6d1393f88abd6e77d20fbad59c3643b1c4baa0452445c987977b931dfda0",
+      "url": "https://api.github.com/repos/g2066203208-beep/voxel-frontier/releases/assets/913426197",
+      "state": "uploaded",
+      "release_id": 484239687,
+      "draft": true,
+      "verified_server_digest": true
+    },
+    {
+      "id": 913429517,
+      "name": "R52_V24_wind_20261221.zip.003",
+      "size": 48234496,
+      "digest": "sha256:c91605e801e903ddd03ae298f25408a5048fc313c9861c5c4bdefc3d85e62bc9",
+      "url": "https://api.github.com/repos/g2066203208-beep/voxel-frontier/releases/assets/913429517",
+      "state": "uploaded",
+      "release_id": 484239687,
+      "draft": true,
+      "verified_server_digest": true
+    },
+    {
+      "id": 913429599,
+      "name": "R52_V24_wind_20261221.zip.004",
+      "size": 48234496,
+      "digest": "sha256:4b335a2771a57103715117a72d9934606c1bf94d476b4d9d879d3efb34a2c638",
+      "url": "https://api.github.com/repos/g2066203208-beep/voxel-frontier/releases/assets/913429599",
+      "state": "uploaded",
+      "release_id": 484239687,
+      "draft": true,
+      "verified_server_digest": true
+    },
+    {
+      "id": 913433309,
+      "name": "R52_V24_wind_20261221.zip.005",
+      "size": 48234496,
+      "digest": "sha256:e34b33daccf8fdafb31f4301ab801636a59c9a8c3dd69513f58ef0f77b9519a1",
+      "url": "https://api.github.com/repos/g2066203208-beep/voxel-frontier/releases/assets/913433309",
+      "state": "uploaded",
+      "release_id": 484239687,
+      "draft": true,
+      "verified_server_digest": true
+    },
+    {
+      "id": 913433822,
+      "name": "R52_V24_wind_20261221.zip.006",
+      "size": 31462608,
+      "digest": "sha256:f45ce6b9dc842edb8f0ec894d2b81e3ce74df4271b3ec529bdd8c393aa404239",
+      "url": "https://api.github.com/repos/g2066203208-beep/voxel-frontier/releases/assets/913433822",
+      "state": "uploaded",
+      "release_id": 484239687,
+      "draft": true,
+      "verified_server_digest": true
+    }
+  ]
+}
