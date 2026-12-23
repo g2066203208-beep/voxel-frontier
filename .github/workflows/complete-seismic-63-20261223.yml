@@ -1,0 +1,77 @@
+name: Verify and prepare 63 seismic inputs and BF8 response screening
+on:
+  push:
+    branches: [research/advisor-highwind-prep-20261215]
+    paths: ['.github/workflows/complete-seismic-63-20261223.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  seismic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/advisor-highwind-prep-20261215
+          path: current
+          lfs: true
+          sparse-checkout: |
+            research/wind-tower/cloud-completion-20261223/seismic_63.py
+            research/wind-tower/seismic-audit-20261222/NINE_SCENARIOS_INPUTS.csv
+            research/wind-tower/seismic-audit-20261222/NINE_SCENARIOS_SELECTION.json
+            research/wind-tower/seismic-audit-20261222/selected-waveforms
+            research/wind-tower/etm-transfer-20261223
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 1ccaaa80941d083cb1488e4949b4c184c413a598
+          path: method
+          lfs: true
+          sparse-checkout: |
+            public/thesis-studio/seismic-archive/v7
+            public/thesis-studio/inp-archive/R45_EQ_RESEARCH_CANDIDATE
+            research/wind-tower/simplified-study/2026-12-03/cases.csv
+            research/wind-tower/simplified-study/2026-12-03/inputs
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/bf8_pair.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 255a8f9c5ab4187ac61144dfd511aadcf413a33a
+          path: spec
+          sparse-checkout: |
+            research/wind-tower/manuscript-history/2026-12-18-followup/spec/records.csv
+            research/wind-tower/manuscript-history/2026-12-18-followup/spec/raw_spectra.csv
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy scipy matplotlib
+      - name: Verify source records, generate amplitudes, calculate direct spectra and reduced-order demands
+        run: python -B current/research/wind-tower/cloud-completion-20261223/seismic_63.py result method current spec
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: nine-scenarios-63-inputs-bf8-screen
+          path: result/
+          if-no-files-found: warn
+      - name: Preserve evidence on research branch
+        if: always()
+        run: |
+          if [ ! -e result/63_input_manifest.csv ]; then echo "No completed input matrix to archive"; exit 0; fi
+          dest=current/research/wind-tower/cloud-completion-20261223/seismic-results
+          mkdir -p "$dest"
+          cp -r result/. "$dest/"
+          cd current
+          git sparse-checkout add research/wind-tower/cloud-completion-20261223/seismic-results
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add --sparse research/wind-tower/cloud-completion-20261223/seismic-results
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Archive verified seismic amplitude packs and actual reduced-order results"
+          git pull --rebase origin research/advisor-highwind-prep-20261215
+          git push origin HEAD:research/advisor-highwind-prep-20261215
