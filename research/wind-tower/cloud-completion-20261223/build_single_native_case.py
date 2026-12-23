@@ -77,7 +77,12 @@ def prepare(parent,out,kind,result,selection,record=None):
         rep=readj(result/f'EWM_{speed}_report.json')
         p=result/f'EWM_{speed}_150ch.npz'
         assert sha(p.read_bytes())==rep['load_npz_sha256'] and rep['speed_mps']==speed
-        assert rep['wind_field']['openfast_rerun'] is False and rep['samples']==12000
+        wf=rep['wind_field']
+        if wf['openfast_rerun']:
+            assert wf['same_run_verified'] and wf['bts_sha256_before_openfast']==wf['bts_sha256_after_openfast']
+        else:
+            assert re.fullmatch('[0-9a-f]{64}',wf['original_bts_sha256'])
+        assert rep['samples']==12000
         with np.load(p,allow_pickle=False) as q:
             t=q['time_s'];names=list(map(str,q['names']));v=q['values']
         assert set(names)=={x for x,_ in c} and v.shape==(150,12000) and np.isfinite(v).all()
