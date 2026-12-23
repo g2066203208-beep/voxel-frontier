@@ -1,0 +1,90 @@
+{
+  "state": "BUILT_AND_TEXT_AUDITED_NOT_DATACHECKED",
+  "solver_invoked": false,
+  "datacheck_passed": false,
+  "parents": [
+    {
+      "parent": {
+        "asset_id": 913205841,
+        "zip_sha": "4cfbd61e7c029df2d85efc1f0b421cb73fca0f76e3b755fdb075da28530bfa62",
+        "inp_sha": "d861b30815e11ca2079ff58bede38cf8cac147ced540078c7c34f55fae6773fd",
+        "structure": "1812290db2ce249e51da16947327e1c6ed89f8fd455f7641638aa886062b42f3"
+      },
+      "initial_steps": [
+        "PT_BALANCE",
+        "Gravity"
+      ],
+      "removed_amplitudes": 304,
+      "removed_modal_step": true,
+      "structure_before_modal_removal": "1812290db2ce249e51da16947327e1c6ed89f8fd455f7641638aa886062b42f3",
+      "base_sha256": "6d6c28b21a569f0c7a56a8ca19c76c0280f5541b506a13a2e2eb16254d016529",
+      "cloads_digest": "6e8f2d29fc646c18bc9b0a7e1b1b610a84e9c06292605f34b5bab3d9c2f7e111",
+      "model": "A100",
+      "file": "A100_EWM_STATIC.inp",
+      "sha256": "4d0decafe35e58b4f7cb30582cdf85fc462293ab9355e12fe205b707f77040b6",
+      "bytes": 3038970,
+      "cases": [
+        "S70_M_CONTROL",
+        "S70_F_CONTROL",
+        "S56_M_CONTROL",
+        "S56_F_CONTROL"
+      ],
+      "nsteps": 6,
+      "static_steps": 4,
+      "cload_rows": 600,
+      "base_output_only_added": true,
+      "solver_invoked": false,
+      "datacheck_passed": false
+    },
+    {
+      "parent": {
+        "asset_id": 913206837,
+        "zip_sha": "2a00d452a38850b5bebdab3e47761511dbbfa23572f7ebbd740b75500ffa25e4",
+        "inp_sha": "1487db866106b62d027538055bc8961c110e8c447276d5a35e5eda4d4684a2c0",
+        "structure": "20f223c95a3f1ca3d8086a81514171b4ad1b3398e6550ff6fb5a92edfc831ddb"
+      },
+      "initial_steps": [
+        "PT_BALANCE",
+        "Gravity"
+      ],
+      "removed_amplitudes": 304,
+      "removed_modal_step": true,
+      "structure_before_modal_removal": "20f223c95a3f1ca3d8086a81514171b4ad1b3398e6550ff6fb5a92edfc831ddb",
+      "base_sha256": "c6ce5f820fcc95a80563a281338a5535113f04e9b679e20e3941c74037dd8eea",
+      "cloads_digest": "6e8f2d29fc646c18bc9b0a7e1b1b610a84e9c06292605f34b5bab3d9c2f7e111",
+      "model": "IR120",
+      "file": "IR120_EWM_STATIC.inp",
+      "sha256": "e293c391c1ac9631af0d2d9b04dcf0c88b3b3d4743bad63a2ccaa3491175aba0",
+      "bytes": 3027930,
+      "cases": [
+        "S70_M_CONTROL",
+        "S70_F_CONTROL",
+        "S56_M_CONTROL",
+        "S56_F_CONTROL"
+      ],
+      "nsteps": 6,
+      "static_steps": 4,
+      "cload_rows": 600,
+      "base_output_only_added": true,
+      "solver_invoked": false,
+      "datacheck_passed": false
+    }
+  ],
+  "actual_pose_projection_checks": 112,
+  "actual_control_cload_readbacks": 1200,
+  "max_relative_projection_residual": 7.32714509140232e-07,
+  "source_hashes": {
+    "steady_56_70_150ch.csv": "aba163d8f7a0af8bb42134ced2d110a441e224913549c3344eead5bf9c4391ab",
+    "selected_static_loads_600rows.csv": "be26f7781d958711dfd3d6d5abadf20bf5fd0c82128976c4c797b9b0af935c1f",
+    "all_56_recomputed_actions.csv": "7b3118f54161e224aaed06dedae468a561b5380c36a2b9a02b3604079b0774ef",
+    "receipt.json": "83098d04846d1ade7e15cb67a8f0fa3f7aaf408c550bbef7585a1c173fae1e90",
+    "geometry.csv": "4d70f6399cfc7c8cf59ceff4d525fc82e3e372de8f04201b7207511c9367188a"
+  },
+  "limits": [
+    "4 steady external load control poses, not continuous critical search or turbulent wind response",
+    "Fixed original RNA geometry with external loads moved to original RP; no geometric yaw/azimuth reassembly",
+    "Linear perturbation: no new plasticity, damage, contact opening or ultimate strength result",
+    "Abaqus/Standard native Data Check and solution only on licensed local machine; no new modal extraction",
+    "Base outputs added only; all original physical input and PT_BALANCE/Gravity preserved"
+  ]
+}

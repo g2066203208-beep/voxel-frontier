@@ -1,0 +1,62 @@
+{
+  "A100_EWM_STATIC.inp": {
+    "bytes": 3038970,
+    "sha256": "4d0decafe35e58b4f7cb30582cdf85fc462293ab9355e12fe205b707f77040b6"
+  },
+  "IR120_EWM_STATIC.inp": {
+    "bytes": 3027930,
+    "sha256": "e293c391c1ac9631af0d2d9b04dcf0c88b3b3d4743bad63a2ccaa3491175aba0"
+  },
+  "README.md": {
+    "bytes": 5220,
+    "sha256": "5e77188216c0856e2405151ff828b225a2c846b91c9f7a46e5a3f5aa14b76823"
+  },
+  "RUN_STATIC.ps1": {
+    "bytes": 3356,
+    "sha256": "554208c07f495cf6504eb942a7ed41c075d0d7c3e8ba5c7987087a736a0ee4d8"
+  },
+  "all_56_poses_actual_deck_projection.csv": {
+    "bytes": 39732,
+    "sha256": "fa4758bc7196489848f7f42d33ea1e4bab22108de850a1e70e73725fa108b7b9"
+  },
+  "all_56_recomputed_actions.csv": {
+    "bytes": 10761,
+    "sha256": "7b3118f54161e224aaed06dedae468a561b5380c36a2b9a02b3604079b0774ef"
+  },
+  "build_static.py": {
+    "bytes": 14928,
+    "sha256": "1dfa4a2dcb0e0375101771de9f3ec7ebf8355d699bde6d2afcc71a640772120e"
+  },
+  "channel_mapping.csv": {
+    "bytes": 37976,
+    "sha256": "1bdcd628bde84f69ec2b472f6ad076d7cd1991353c31210d2cdbc4ad12e29a87"
+  },
+  "control_load_readback.csv": {
+    "bytes": 94586,
+    "sha256": "8b20924f01ed542ceed8a779b2af16b2a33bbbd0f39b82886b58df5ac415db12"
+  },
+  "extract_static.py": {
+    "bytes": 9406,
+    "sha256": "0c4787b5327184fe9ed3dd33994dbcd1ef4215df29330dcfb1c38f89da762e41"
+  },
+  "geometry.csv": {
+    "bytes": 3822,
+    "sha256": "4d70f6399cfc7c8cf59ceff4d525fc82e3e372de8f04201b7207511c9367188a"
+  },
+  "preflight.json": {
+    "bytes": 3774,
+    "sha256": "e93db62529b00eea7f24ec282c4134ddbedbde6e27f34a196408503d90e79537"
+  },
+  "receipt.json": {
+    "bytes": 3016,
+    "sha256": "83098d04846d1ade7e15cb67a8f0fa3f7aaf408c550bbef7585a1c173fae1e90"
+  },
+  "selected_static_loads_600rows.csv": {
+    "bytes": 27101,
+    "sha256": "be26f7781d958711dfd3d6d5abadf20bf5fd0c82128976c4c797b9b0af935c1f"
+  },
+  "steady_56_70_150ch.csv": {
+    "bytes": 275880,
+    "sha256": "aba163d8f7a0af8bb42134ced2d110a441e224913549c3344eead5bf9c4391ab"
+  }
+}
