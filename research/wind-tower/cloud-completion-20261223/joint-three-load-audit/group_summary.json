@@ -1,0 +1,216 @@
+{
+  "source_commit": "58c0aa136c9c15f8ee569a5fb2bb82ec12abad22",
+  "source_blobs": {
+    "resultsA/100_W09_fields.csv": "c588695edbc1081fdde5e48e1a43a666d18b69be",
+    "resultsA/120_W09_fields.csv": "d6dc8dc4df553ccd4202c75b085bd1df9423f892",
+    "resultsA/100_W19_fields.csv": "fd0e607b405db88fc333e4d1fa0d9f233ed48feb",
+    "resultsA/120_W19_fields.csv": "11e4e5ea5ebed4652e0fc4711626967c08192c63",
+    "resultsA/100_E07_fields.csv": "67e422512b0675688ec8a04c837693ac4198df90",
+    "resultsA/120_E07_fields.csv": "5fa5c6cd2a791595fb3ad3e59f22264cad56b714",
+    "resultsA/100_C09_fields.csv": "d7736808182adfe60e322b8fa7938ff3332c7ac0",
+    "resultsA/120_C09_fields.csv": "df823c8acd25cbe0c34334fb318d86c05c74228f",
+    "resultsA/100_C19_fields.csv": "03d13754c0af00f486d5d2db2db2879ac4b3fa98",
+    "resultsA/120_C19_fields.csv": "3d638e945c000d2077cc18016d4d60a97bafb7f9",
+    "resultsB/100_W15_fields.csv": "c42518687a5631c1234199d594bdc3419ad3d1d5",
+    "resultsB/120_W15_fields.csv": "f62b5591f9386f6827a612518649378ed59df1b9",
+    "resultsB/100_W24_fields.csv": "15e52768f5946a508ffacb8c509b9a8cf0f7545d",
+    "resultsB/120_W24_fields.csv": "3f5c2ed29ef1a31551f8177b16a9c37370482ec4",
+    "resultsB/100_C15_fields.csv": "ead428452da42daa6f167eacfb34a52449d779b4",
+    "resultsB/120_C15_fields.csv": "19854fcf0e8d753c1b0f429454acca52da1d73f5",
+    "resultsB/100_C24_fields.csv": "dd8df30a6713924d453a8c547e172e23658b47d8",
+    "resultsB/120_C24_fields.csv": "7986ee876a6fcd75b042c1691598d5b087ac7f97",
+    "rated/results/100_wind_check.csv": "f5fc9128a0c924841c84a2a466550c9c55dc1210",
+    "rated/results/120_wind_check.csv": "28c5e87dba9455064253c8effc760201e1ebde4e",
+    "rated/results/100_C11_frames.csv": "cce77f1aa15f530235ef6abd4a21973a2f5f7d4e",
+    "rated/results/120_C11_frames.csv": "0c2223e089c75c9803cf6774c114ccbc050ced4b",
+    "rated/results/100_F11_frames.csv": "8a45d855c00e3502c527353145dda8ba202d37dd",
+    "rated/results/120_F11_frames.csv": "1427870126cc2d4949bc5c3790d455781ea4689e",
+    "paper/v16/crown/wind11.csv": "990a45af200830ab8290eae1854c921bca62e83c"
+  },
+  "script_blob": "5335c01e4589dbdced156635ef85786b215e0be5",
+  "peak_reference_max_abs_diff_MPa": {
+    "flange": 0,
+    "outer": 0,
+    "crown": 1.4210854715202004e-14,
+    "neighbor": 0
+  },
+  "groups": [
+    {
+      "group": "wind",
+      "cases": 5,
+      "frames": 1250,
+      "plate_lower": 1250,
+      "outer_higher": 1250,
+      "plate_lower_outer_higher": 1250,
+      "ratio_higher": 874,
+      "ratio_lower": 375,
+      "ratio_equal": 1,
+      "crown_lower": 1250,
+      "steel_lower": 1245,
+      "pt_higher": 709,
+      "site_changed": 372,
+      "zone_known": 1000,
+      "zone_changed": 286,
+      "zone_inner100": 714,
+      "zone_inner120": 1000,
+      "zone_outer100": 0,
+      "zone_outer120": 0,
+      "over_nominal100": 1250,
+      "over_nominal120": 1213,
+      "plate_drop_pct_range": [
+        6.188903874615825,
+        6.263188925031815
+      ],
+      "outer_change_pct_range": [
+        6.106075951513823,
+        6.828289504412566
+      ],
+      "crown_change_pct_range": [
+        -2.6337491639820687,
+        -2.298723880130349
+      ],
+      "steel_change_pct_range": [
+        -0.8633719340152668,
+        -0.5201093270281176
+      ],
+      "tendon_change_pct_range": [
+        0.01629674544310067,
+        0.19120694162655383
+      ],
+      "peak_ratio_higher_cases": 5
+    },
+    {
+      "group": "earthquake",
+      "cases": 1,
+      "frames": 250,
+      "plate_lower": 250,
+      "outer_higher": 250,
+      "plate_lower_outer_higher": 250,
+      "ratio_higher": 19,
+      "ratio_lower": 231,
+      "ratio_equal": 0,
+      "crown_lower": 250,
+      "steel_lower": 250,
+      "pt_higher": 179,
+      "site_changed": 237,
+      "zone_known": 250,
+      "zone_changed": 229,
+      "zone_inner100": 21,
+      "zone_inner120": 250,
+      "zone_outer100": 0,
+      "zone_outer120": 0,
+      "over_nominal100": 226,
+      "over_nominal120": 88,
+      "plate_drop_pct_range": [
+        6.313568750325771,
+        6.313568750325771
+      ],
+      "outer_change_pct_range": [
+        9.193751394599147,
+        9.193751394599147
+      ],
+      "crown_change_pct_range": [
+        -2.8948819486266153,
+        -2.8948819486266153
+      ],
+      "steel_change_pct_range": [
+        -0.929034231258874,
+        -0.929034231258874
+      ],
+      "tendon_change_pct_range": [
+        0.12421611713173686,
+        0.12421611713173686
+      ],
+      "peak_ratio_higher_cases": 1
+    },
+    {
+      "group": "combined",
+      "cases": 6,
+      "frames": 1500,
+      "plate_lower": 1500,
+      "outer_higher": 1500,
+      "plate_lower_outer_higher": 1500,
+      "ratio_higher": 1030,
+      "ratio_lower": 470,
+      "ratio_equal": 0,
+      "crown_lower": 1500,
+      "steel_lower": 1499,
+      "pt_higher": 842,
+      "site_changed": 409,
+      "zone_known": 1500,
+      "zone_changed": 279,
+      "zone_inner100": 1221,
+      "zone_inner120": 1500,
+      "zone_outer100": 0,
+      "zone_outer120": 0,
+      "over_nominal100": 1500,
+      "over_nominal120": 1474,
+      "plate_drop_pct_range": [
+        6.175857924690975,
+        6.209325345869265
+      ],
+      "outer_change_pct_range": [
+        5.338629916719051,
+        6.306239047499895
+      ],
+      "crown_change_pct_range": [
+        -2.4054781295841154,
+        -1.9574713181727321
+      ],
+      "steel_change_pct_range": [
+        -0.6865423859698128,
+        -0.2085668667135332
+      ],
+      "tendon_change_pct_range": [
+        -0.02608028420121311,
+        0.0715729754052763
+      ],
+      "peak_ratio_higher_cases": 6
+    },
+    {
+      "group": "all",
+      "cases": 12,
+      "frames": 3000,
+      "plate_lower": 3000,
+      "outer_higher": 3000,
+      "plate_lower_outer_higher": 3000,
+      "ratio_higher": 1923,
+      "ratio_lower": 1076,
+      "ratio_equal": 1,
+      "crown_lower": 3000,
+      "steel_lower": 2994,
+      "pt_higher": 1730,
+      "site_changed": 1018,
+      "zone_known": 2750,
+      "zone_changed": 794,
+      "zone_inner100": 1956,
+      "zone_inner120": 2750,
+      "zone_outer100": 0,
+      "zone_outer120": 0,
+      "over_nominal100": 2976,
+      "over_nominal120": 2775,
+      "plate_drop_pct_range": [
+        6.175857924690975,
+        6.313568750325771
+      ],
+      "outer_change_pct_range": [
+        5.338629916719051,
+        9.193751394599147
+      ],
+      "crown_change_pct_range": [
+        -2.8948819486266153,
+        -1.9574713181727321
+      ],
+      "steel_change_pct_range": [
+        -0.929034231258874,
+        -0.2085668667135332
+      ],
+      "tendon_change_pct_range": [
+        -0.02608028420121311,
+        0.19120694162655383
+      ],
+      "peak_ratio_higher_cases": 12
+    }
+  ],
+  "scope": "12 matched cases, 3000 pairs of saved FE output frames. W11 reconstructed from same initial state. Comparison of regional maxima, not necessarily same material point. Ratio uses nominal thickness classes 315/295 MPa and tolerance 1e-6; no damage or yield-state inference."
+}
