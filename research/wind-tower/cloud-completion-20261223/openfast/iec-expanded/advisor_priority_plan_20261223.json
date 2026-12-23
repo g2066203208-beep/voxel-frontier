@@ -1,0 +1,97 @@
+{
+  "scope": "Adviser-led priority; supersede full descending batch after current 25 m/s stage; retain all historical validated cases; no fatigue.",
+  "adviser_source": {
+    "ref": "58c0aa136c9c15f8ee569a5fb2bb82ec12abad22",
+    "path": "research/wind-tower/manuscript-history/2026-12-20-multispeed/new21/paper/v16/ITEMS.csv",
+    "items": [
+      "A10",
+      "A11",
+      "A20",
+      "A21",
+      "A22",
+      "A23",
+      "A30",
+      "A31",
+      "A36",
+      "A37",
+      "A38"
+    ],
+    "limitation": "Reviewed the indexed meeting ledger, not a fresh read of the original audio/transcript."
+  },
+  "old_run": {
+    "id": 51293370428,
+    "head": "24b30c50cac39fbad53257dcded646a93802864c",
+    "current_stage": "25 m/s",
+    "policy": "Allow existing four shards to finish and upload; then cancel remainder, archive receipts and artifact identities; race with next stage possible and must be reported. No destructive cancellation of active 25 m/s solves."
+  },
+  "urgent_new_native": [
+    {
+      "id": "U40_1EWM1_S01_YM20",
+      "speed": 40,
+      "yaw": -20,
+      "seed": 20261222,
+      "paired_existing": "+20 deg, exact original BTS 51240342314"
+    },
+    {
+      "id": "U50_1EWM50_S01_YM8",
+      "speed": 50,
+      "yaw": -8,
+      "seed": 20261222,
+      "paired_existing": "+8 deg, exact original BTS 51240342314"
+    }
+  ],
+  "reuse_existing": {
+    "operating_speeds_mps": [
+      9.343881,
+      10,
+      11.4,
+      15,
+      19.20214,
+      24
+    ],
+    "note": "10 m/s 8° and historical 0° differ; do not merge as identical; 15/24 NTM binary package location still needs verification. No blanket rerun."
+  },
+  "high_wind_control_poses": [
+    {
+      "speed": 56,
+      "yaw": 30,
+      "azimuth": 60,
+      "joint_horizontal_moment_MNm": 116.31055535029826,
+      "criterion": "maximum sampled external horizontal resultant moment at 112m"
+    },
+    {
+      "speed": 70,
+      "yaw": 15,
+      "azimuth": 30,
+      "joint_horizontal_moment_MNm": 130.50688788142182,
+      "criterion": "maximum sampled external horizontal resultant moment at 112m"
+    },
+    {
+      "speed": 56,
+      "yaw": -30,
+      "azimuth": 0,
+      "joint_horizontal_force_MN": 1.6195275291752136,
+      "criterion": "maximum sampled external horizontal resultant force at 112m"
+    },
+    {
+      "speed": 70,
+      "yaw": 15,
+      "azimuth": 0,
+      "joint_horizontal_force_MN": 2.1517741021139543,
+      "criterion": "maximum sampled external horizontal resultant force at 112m"
+    }
+  ],
+  "parked_positive_control": [
+    {
+      "speed": 40,
+      "yaw": 20,
+      "joint_horizontal_moment_peak_MNm": 79.05688691434528
+    },
+    {
+      "speed": 50,
+      "yaw": 8,
+      "joint_horizontal_moment_peak_MNm": 62.95831483448508
+    }
+  ],
+  "limitation": "External load screening, not actual section internal force, failure or Abaqus response. Compare force/moment and dynamic response independently; existing 56/70 static pose approximation is not a dynamic replacement. 25 m/s only boundary-controller diagnostic, not automatic cut-out proof. Additional samples subject to observed response and uncertainty. 108 extra NTM and other broad normal-wind runs deferred."
+}
