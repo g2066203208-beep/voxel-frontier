@@ -1,0 +1,278 @@
+name: IEC parked positive-yaw and 8-degree upflow representative supplements
+on:
+  push:
+    branches: [research/advisor-highwind-prep-20261215]
+    paths: ['.github/workflows/iec-parked-upflow-20261223.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  parked:
+    runs-on: windows-latest
+    timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - speed: 40
+            model: 1EWM1
+            yaw: 20
+          - speed: 50
+            model: 1EWM50
+            yaw: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 617f15d48c15bbdc6d715b50490b20ae61ecf6b2
+          lfs: true
+          sparse-checkout: |
+            public/thesis-studio/wind-figures/native/native-full-19.20214-NTM/case.inp
+            public/thesis-studio/wind-figures/blade-aero/original-inputs.zip
+            public/thesis-studio/wind-figures/blade-aero/source_receipt.json
+            public/thesis-studio/wind-figures/tower-drag/geometry.csv
+            public/thesis-studio/wind-figures/tower-drag/calculate_tower_drag.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 1ccaaa80941d083cb1488e4949b4c184c413a598
+          path: method
+          lfs: true
+          sparse-checkout: research/wind-tower/simplified-study/2026-12-03/inputs/simple_modes.npz
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 8b891807d4f0b90a0d8a6ed8adf0a3ced3c4341d
+          path: research-code
+          sparse-checkout: |
+            research/wind-tower/cloud-completion-20261223/iec_parked_transfer.py
+            research/wind-tower/cloud-completion-20261223/iec_parked_preflight.py
+            research/wind-tower/cloud-completion-20261223/ewm_transfer.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy requests matplotlib
+      - name: Restore archived model, generate parked EWM input
+        shell: pwsh
+        env:
+          SPEED: ${{ matrix.speed }}
+          MODEL: ${{ matrix.model }}
+          YAW: ${{ matrix.yaw }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          @'
+          from pathlib import Path as P
+          import hashlib, re, json, zipfile, requests, os, time, shutil
+          src=P('public/thesis-studio/wind-figures')
+          dst=P('case'); dst.mkdir()
+          ev=P('evidence');ev.mkdir()
+          def sha(p): return hashlib.sha256(p.read_bytes()).hexdigest()
+          def update(p,k,value):
+              s=p.read_text(encoding='utf-8-sig')
+              pat=r'(?m)^([ \t]*)(?:"[^"\r\n]*"|[^ \t\r\n]+)([ \t]+'+re.escape(k)+r'(?=[ \t]|$)[^\r\n]*)'
+              s,n=re.subn(pat,lambda m:m[1]+str(value)+m[2],s)
+              assert n==1,(p,k,n)
+              p.write_text(s,encoding='utf-8')
+          def field(p,k):
+              matches=re.findall(r'(?m)^\s*("[^"\r\n]*"|\S+)[ \t]+'+re.escape(k)+r'(?=[ \t]|$)',p.read_text())
+              assert len(matches)==1,(p,k,matches)
+              return matches[0]
+          with zipfile.ZipFile(src/'blade-aero/original-inputs.zip') as z:
+              assert z.testzip() is None
+              for n in z.namelist(): assert (dst/n).resolve().is_relative_to(dst.resolve())
+              z.extractall(dst)
+          entries=json.loads((src/'blade-aero/source_receipt.json').read_bytes())['inputs']
+          for item in entries: assert sha(dst/item['name'])==item['sha256'],item
+          assert len(entries)==17
+          (P('bin')).mkdir()
+          binaries={'TurbSim_x64.exe':(174516625,'4dc06dd324d45663eef87ee445bc048d09df8e24641ea2624bd8d30e3559648b'),'openfast_x64.exe':(161786442,'0cc8147fdda188365b8eacda8a831e74fafef59440d71185d66c3272af9e176a')}
+          for n,(asset,h) in binaries.items():
+              url='https://api.github.com/repos/OpenFAST/openfast/releases/assets/'+str(asset)
+              for i in range(3):
+                  r=requests.get(url,params={'ts':int(time.time())},headers={'Accept':'application/octet-stream','Authorization':'Bearer '+os.environ['GH_TOKEN']},timeout=(15,180))
+                  if r.ok and hashlib.sha256(r.content).hexdigest()==h:
+                      (P('bin')/n).write_bytes(r.content); break
+                  if i==2: raise RuntimeError((n,r.status_code,len(r.content),'binary identity mismatch'))
+          speed=float(os.environ['SPEED']);model=os.environ['MODEL'];yaw=int(os.environ['YAW'])
+          inp=dst/'ewm.inp';shutil.copyfile(src/'native/native-full-19.20214-NTM/case.inp',inp)
+          params={'URef':speed,'IEC_WindType':'"'+model+'"','RandSeed1':20261222,'PLExp':0.11,'WindProfileType':'"PL"','InCDec1':'"default"','ScaleIEC':1,'VFlowAng':8}
+          for k,v in params.items():update(inp,k,v)
+          fst=dst/'DTU_10MW_RWT.fst';ed=dst/'DTU_10MW_RWT_ElastoDyn.dat';iw=dst/'DTU_10MW_InflowWind.dat';ad=dst/'Rotor/DTU_10MW_RWT_AeroDyn15.dat'
+          assert float(field(ed,'TowerHt'))==158
+          assert float(field(ed,'TowerBsHt'))==0
+          for k in ('PtfmSgDOF','PtfmSwDOF','PtfmHvDOF','PtfmRDOF','PtfmPDOF','PtfmYDOF'):assert field(ed,k).lower()=='false'
+          settings={str(fst):{'AeroFile':'"Rotor/DTU_10MW_RWT_AeroDyn15.dat"','TMax':700,'TStart':100,'DT_Out':0.05,'OutFileFmt':3,'CompServo':0,'CompInflow':1,'CompAero':2,'Linearize':'False'},
+                    str(ed):{'GenDOF':'False','DrTrDOF':'False','RotSpeed':0,'BlPitch(1)':90,'BlPitch(2)':90,'BlPitch(3)':90,'Azimuth':30,'NacYaw':yaw,'YawDOF':'False','TwFADOF1':'True','TwFADOF2':'True','TwSSDOF1':'True','TwSSDOF2':'True','FlapDOF1':'True','FlapDOF2':'True','EdgeDOF':'True','TTDspFA':0,'TTDspSS':0,'OoPDefl':0,'IPDefl':0},
+                    str(iw):{'WindType':3,'FileName_BTS':'"ewm.bts"'},
+                    str(ad):{'WakeMod':0,'AFAeroMod':1,'TwrAero':'False'}}
+          for file,c in settings.items():
+              for k,v in c.items():update(P(file),k,v)
+          for j in (1,2,3):
+              k=f'BldFile({j})';p=field(ed,k).strip('"').replace('\\','/')
+              if p.startswith('../Rotor/'):p=p[3:];update(ed,k,'"'+p+'"')
+              assert (dst/p).is_file(),p
+          def channels(p,cs,aero=False):
+              l=p.read_text().splitlines()
+              start=next(i for i,x in enumerate(l) if x.strip().startswith('OutList'))
+              end=next(i for i in range(start+1,len(l)) if l[i].strip().upper().startswith('END'))
+              tail=l[end:end+1]
+              if aero:tail+=['---------------------- NODE OUTPUTS --------------------------------------------','0 BldNd_BladesOut','0 BldNd_BlOutNd','OutList','END']
+              p.write_text('\n'.join(l[:start+1]+['"'+x+'"' for x in cs]+tail)+'\n')
+          channels(ed,['RotSpeed','BldPitch1','BldPitch2','BldPitch3','Azimuth','NacYaw','YawBrTDxt','YawBrTDyt','TwrBsFxt','TwrBsFyt','TwrBsMxt','TwrBsMyt'])
+          channels(ad,['RtAero'+x+a for a in 'ih' for x in ('Fx','Fy','Fz','Mx','My','Mz')],True)
+          # Ensure all three velocity components are explicitly requested from InflowWind.
+          iw_lines=iw.read_text().splitlines()
+          ii=next(i for i,l in enumerate(iw_lines) if l.strip().startswith('OutList'))
+          jj=next(i for i in range(ii+1,len(iw_lines)) if iw_lines[i].strip().upper().startswith('END'))
+          block='\n'.join(iw_lines[ii+1:jj])
+          missing=[k for k in ('Wind1VelX','Wind1VelY','Wind1VelZ') if k not in block]
+          if missing:iw.write_text('\n'.join(iw_lines[:jj]+['"'+k+'"' for k in missing]+iw_lines[jj:])+'\n',encoding='utf-8')
+          for p in (inp,fst,ed,iw,ad):shutil.copyfile(p,ev/p.name)
+          meta={'status':'independent research pilot, not design-load-case certification','reference':'IEC 61400-1:2019 §6.3.3.2 eqs 13–17 https://webstore.iec.ch/en/publication/26423; TurbSim v2 manual Table 5 https://openfast.readthedocs.io/en/main/_downloads/cb14d3e2d3533d76e405d730fea19846/TurbSim_v2.00.pdf','assumed_class_I':True,'mean_hub_mps':speed,'model':model,'yaw_deg':yaw,'inflow_uptilt_deg':8,'steady_equivalent_mps':1.4*speed,'target_longitudinal_std_mps':.11*speed,'seed':20261222,'sim_seconds':700,'output_100_to_700_s':True,'source_commit':'617f15d48c15bbdc6d715b50490b20ae61ecf6b2','original_input_receipt':entries,'modified_inputs':{p.name:sha(p) for p in (inp,fst,ed,iw,ad)},'settings':settings,'turbulence':params,'limits':['one positive yaw edge and one seed per speed; not full DLC envelope','locked feathered rotor, blades and tower flexible; no controller, no induction, steady airfoil coefficients','tower aerodynamic drag OFF to preserve archived rotor-only load definition; complete tower wind mapping is separate','archived production structure unmodified; independent calibrated modal candidate not substituted','not site-specific extreme wind assessment']}
+          (ev/'input_identity.json').write_text(json.dumps(meta,indent=2))
+          print(json.dumps(meta,indent=2))
+          '@ | Set-Content -Encoding utf8 prep.py
+          python prep.py
+      - name: Run native TurbSim
+        shell: pwsh
+        run: |
+          $exe=Resolve-Path bin/TurbSim_x64.exe
+          $ev=Resolve-Path evidence
+          Push-Location case
+          & $exe ewm.inp *>&1 | Tee-Object -FilePath "$ev/turbsim.log"
+          $code=$LASTEXITCODE
+          Copy-Item -ErrorAction SilentlyContinue ewm.sum,ewm.hh $ev
+          if($code -ne 0 -or !(Test-Path ewm.bts)){throw "TurbSim failed: $code"}
+          Get-FileHash -Algorithm SHA256 ewm.bts | ConvertTo-Json | Set-Content "$ev/bts_hash.json"
+          Pop-Location
+      - name: Verify actual BTS upward-flow angle BEFORE native OpenFAST
+        shell: pwsh
+        env:
+          SPEED: ${{ matrix.speed }}
+        run: |
+          python -B research-code/research/wind-tower/cloud-completion-20261223/iec_parked_preflight.py case/ewm.bts $env:SPEED evidence/BTS_preflight.json
+          if ($LASTEXITCODE -ne 0) { throw "BTS upflow preflight failed: $LASTEXITCODE" }
+      - name: Native OpenFAST flexible parked solve
+        shell: pwsh
+        run: |
+          $exe=Resolve-Path bin/openfast_x64.exe
+          $ev=Resolve-Path evidence
+          Push-Location case
+          & $exe DTU_10MW_RWT.fst *>&1 | Tee-Object -FilePath "$ev/openfast.log"
+          $code=$LASTEXITCODE
+          Copy-Item -ErrorAction SilentlyContinue DTU_10MW_RWT.out,DTU_10MW_RWT.outb,DTU_10MW_RWT.sum,DTU_10MW_RWT.ED.sum $ev
+          Pop-Location
+          if($code -ne 0){throw "OpenFAST failed: $code"}
+      - name: Verify output, summarize actual rotor loads and dynamic tower response
+        shell: pwsh
+        env:
+          SPEED: ${{ matrix.speed }}
+          YAW: ${{ matrix.yaw }}
+        run: |
+          @'
+          from pathlib import Path
+          import numpy as np,json,hashlib,os,math
+          yaw=int(os.environ['YAW'])
+          e=Path('evidence');p=e/'DTU_10MW_RWT.out'
+          assert 'OpenFAST terminated normally' in (e/'openfast.log').read_text(errors='replace')
+          ls=p.read_text().splitlines()
+          idx=next(i for i,l in enumerate(ls) if l.split()[:1]==['Time'])
+          names=ls[idx].split();units=ls[idx+1].split();d=np.loadtxt(ls[idx+2:])
+          assert d.ndim==2 and d.shape[1]==len(names) and np.isfinite(d).all()
+          t=d[:,0]; assert abs(t[0]-100)<.051 and abs(t[-1]-700)<.001 and np.allclose(np.diff(t),.05,atol=.0001)
+          keys=['Wind1VelX','Wind1VelY','Wind1VelZ','RotSpeed','BldPitch1','BldPitch2','BldPitch3','NacYaw','Azimuth','YawBrTDxt','YawBrTDyt','TwrBsFxt','TwrBsFyt','TwrBsMxt','TwrBsMyt']+['RtAero'+x+a for a in 'ih' for x in ('Fx','Fy','Fz','Mx','My','Mz')]
+          vals={k:d[:,names.index(k)] for k in keys}
+          for k,v in {'RotSpeed':0,'BldPitch1':90,'BldPitch2':90,'BldPitch3':90,'NacYaw':yaw,'Azimuth':30}.items():assert np.max(abs(vals[k]-v))<.05,(k,v)
+          angle=math.degrees(math.atan2(vals['Wind1VelZ'].mean(),math.hypot(vals['Wind1VelX'].mean(),vals['Wind1VelY'].mean())))
+          assert abs(angle-8)<1.,angle
+          assert 0 < vals['Wind1VelX'].std() and np.std(vals['YawBrTDxt'])>0
+          stats={k:dict(unit=units[names.index(k)],mean=float(v.mean()),std=float(v.std()),min=float(v.min()),max=float(v.max())) for k,v in vals.items()}
+          report={'status':'completed native parked 8 degree upflow rotor-only pilot','sample_count':len(t),'first_s':float(t[0]),'last_s':float(t[-1]),'metrics':stats,'raw_output_sha256':hashlib.sha256(p.read_bytes()).hexdigest()}
+          (e/'report.json').write_text(json.dumps(report,indent=2));print(json.dumps(report,indent=2))
+          '@ | Set-Content -Encoding utf8 verify.py
+          python verify.py
+      - name: Transfer synchronized new parked loads
+        shell: pwsh
+        env:
+          SPEED: ${{ matrix.speed }}
+        run: |
+          python -B research-code/research/wind-tower/cloud-completion-20261223/iec_parked_transfer.py case evidence public/thesis-studio/wind-figures/tower-drag method/research/wind-tower/simplified-study/2026-12-03/inputs/simple_modes.npz result $env:SPEED
+          if ($LASTEXITCODE -ne 0) { throw "Transfer failed: $LASTEXITCODE" }
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: iec-ewm-${{ matrix.speed }}-synchronized
+          path: result/
+          if-no-files-found: error
+          retention-days: 90
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: iec-ewm-${{ matrix.speed }}-full-BTS
+          path: case/ewm.bts
+          if-no-files-found: warn
+          retention-days: 90
+          compression-level: 3
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: iec-ewm-${{ matrix.speed }}-diagnostic
+          path: |
+            evidence/
+            !evidence/ewm.bts
+            result/
+          if-no-files-found: warn
+  archive:
+    if: always()
+    needs: parked
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/advisor-highwind-prep-20261215
+          sparse-checkout: research/wind-tower/cloud-completion-20261223/iec-wind-audit
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          pattern: iec-ewm-*-synchronized
+          path: incoming
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify and archive completed representative cases
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import json,hashlib,os,shutil,zipfile
+          def sha(p):
+              with p.open('rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()
+          root=Path('research/wind-tower/cloud-completion-20261223/iec-wind-audit/parked-supplement-results')
+          root.mkdir(parents=True,exist_ok=True)
+          ok=[]
+          for v,yaw in [(40,20),(50,8)]:
+              p=Path(f'incoming/iec-ewm-{v}-synchronized')
+              if not p.is_dir():continue
+              x=json.loads((p/f'EWM_{v}_report.json').read_text())
+              assert x['speed_mps']==v and x['yaw_deg']==yaw and x['inflow_uptilt_deg']==8
+              assert x['source_run_id']==os.environ['GITHUB_RUN_ID']
+              assert x['wind_field']['same_run_verified'] and x['wind_field']['bts_sha256_before_openfast']==x['wind_field']['bts_sha256_after_openfast']
+              assert x['samples']==12000 and abs(x['native_mean_flow_angle_deg']-8)<1
+              assert sha(p/f'EWM_{v}_150ch.npz')==x['load_npz_sha256']
+              z=p/f'EWM_{v}_native_and_tower_evidence.zip'
+              assert sha(z)==x['native_and_tower_evidence_zip_sha256']
+              with zipfile.ZipFile(z) as zp:assert zp.testzip() is None
+              dest=root/str(v);dest.mkdir(exist_ok=True)
+              for f in p.iterdir():
+                  if f.is_file():shutil.copy2(f,dest/f.name)
+              ok.append(v)
+          (root/'completion.json').write_text(json.dumps(dict(run_id=os.environ['GITHUB_RUN_ID'],verified_speeds=ok,complete=(ok==[40,50]),scope='Two positive-yaw representative 8-degree upflow cases; no full DLC qualification or Abaqus solution'),indent=2)+'\n')
+          PY
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add research/wind-tower/cloud-completion-20261223/iec-wind-audit/parked-supplement-results/
+          git diff --cached --quiet || git commit -m "Archive IEC representative high-wind upflow and yaw supplements"
+          git pull --rebase origin research/advisor-highwind-prep-20261215
+          git push origin HEAD:research/advisor-highwind-prep-20261215
+      - name: Require both representative cases
+        run: python -c "import json; assert json.load(open('research/wind-tower/cloud-completion-20261223/iec-wind-audit/parked-supplement-results/completion.json'))['complete']"
