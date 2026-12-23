@@ -1,0 +1,76 @@
+{
+  "peaks.json": {
+    "RNA horizontal relative displacement": [
+      6.447813792308867,
+      39.599998474121094
+    ],
+    "RNA horizontal absolute acceleration": [
+      7.220743447829075,
+      39.654998779296875
+    ],
+    "Flange maximum total von Mises stress, sampled every 0.05 s": [
+      457.77817643015936,
+      42.650001525878906
+    ]
+  },
+  "extracted/summary.json": {
+    "status": "EXTRACTED",
+    "step": "E_TCU068_I7R",
+    "history_region": "Node ASSEMBLY.1",
+    "history_samples": 19000,
+    "history_last_s": 94.99500274658203,
+    "field_frames": 1901,
+    "field_last_s": 94.99500274658203,
+    "top_U_horizontal_peak_m": 6.447813792308867,
+    "top_A_absolute_horizontal_peak_mps2": 7.220743447829075,
+    "initial": {
+      "gravity_end": 1,
+      "PT_MN": 48.900696821759986,
+      "flange_VM_MPa": 315.00001548749725,
+      "modal_frequencies_Hz": [
+        0.14917,
+        0.14969,
+        0.52572,
+        0.57454,
+        0.61623,
+        0.67218,
+        0.85739,
+        0.9174,
+        0.95115,
+        1.069,
+        1.2955,
+        1.658,
+        1.7723,
+        2.2522,
+        2.3504,
+        2.4155,
+        2.7815,
+        2.8476,
+        2.9233,
+        3.4322,
+        3.5969,
+        4.048,
+        4.6268,
+        4.8667,
+        5.3037,
+        5.7299,
+        5.8487,
+        5.8665,
+        6.034,
+        6.1017
+      ],
+      "flange_PEEQ_max": 0.0015213735168799758
+    },
+    "ring_output_complete": true,
+    "scope": "Linear modal perturbation stresses added to gravity/prestress tensor once. No physical failure prediction."
+  },
+  "RUN_STATUS.json": {
+    "native_solve_completed": true,
+    "extraction_completed": true,
+    "odb_sha256": "BE6FC06DB08D2258E02FEF1CFECCF46F9DBA439DB2B7B9773B39CFBDCB7A04EA",
+    "odb_bytes": 2944246088,
+    "job": "A100_I7R",
+    "field_dt_s": 0.05,
+    "plate_dt_s": 0.005
+  }
+}
