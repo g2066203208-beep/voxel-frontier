@@ -1,0 +1,11 @@
+import {readFileSync,writeFileSync} from 'node:fs';
+import {join} from 'node:path';
+import {analyze} from './analyze.mjs';
+const base=process.argv[2]; if(!base) throw Error('Usage: node run_audit.mjs <new21 source folder>');
+const cases=['W09','W19','E07','C09','C19','W15','W24','C15','C24','W11','C11','F11'];
+const path=(c,m)=>c==='W11'?`rated/results/${m}_wind_check.csv`:['C11','F11'].includes(c)?`rated/results/${m}_${c}_frames.csv`:`${['W15','W24','C15','C24'].includes(c)?'resultsB':'resultsA'}/${m}_${c}_fields.csv`;
+const paths=[...cases.flatMap(c=>[100,120].map(m=>path(c,m))),'paper/v16/crown/wind11.csv'];
+const files=Object.fromEntries(paths.map(p=>[p,readFileSync(join(base,p),'utf8')]));
+const d=analyze(files,cases);
+const csv=a=>{const k=Object.keys(a[0]);return k.join(',')+'\n'+a.map(q=>k.map(k=>q[k]??'').join(',')).join('\n')+'\n'};
+for(const [name,v] of [['reproduced_summary.csv',d.summary],['reproduced_peaks.csv',d.peaks],['reproduced_frames.csv',d.pairs]])writeFileSync(name,csv(v));
