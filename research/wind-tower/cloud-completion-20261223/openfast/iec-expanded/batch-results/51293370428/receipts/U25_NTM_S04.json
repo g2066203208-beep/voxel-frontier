@@ -1,0 +1,172 @@
+{
+  "case_id": "U25_NTM_S04",
+  "source_run_id": "51293370428",
+  "field_input": {
+    "field_id": "U25_NTM_S04",
+    "sha256": "a44a709ffe4cc064de08f0cf13dc22cd668da42434d2e61de1fe128a9807a804",
+    "template_git_blob": "bfe1bdb8fa4d2a990fa7bfce030e64f7f84a4b1e",
+    "URef": 25.0,
+    "model": "NTM",
+    "seed": 155921,
+    "target_sigma_mps": 3.8960000000000004,
+    "params": {
+      "RandSeed1": 155921,
+      "IEC_WindType": "\"NTM\"",
+      "URef": "25",
+      "VFlowAng": 8,
+      "HFlowAng": 0,
+      "WindProfileType": "\"PL\"",
+      "PLExp": "0.2",
+      "ScaleIEC": 1
+    }
+  },
+  "BTS_preflight": {
+    "bts_sha256": "35eba1f0f1e82c4e89c532dae7c56f680c0c0cc2fe705df44bd7acc6b0091b07",
+    "mean_uvw_mps": [
+      24.716624794353134,
+      -0.1465897414922514,
+      3.5008642728003094
+    ],
+    "mean_speed_mps": 24.963755335159664,
+    "angle_deg": 8.061611909185062,
+    "projected_sigma_mps": 4.040665971801174,
+    "target_sigma_mps": 3.8960000000000004,
+    "samples": 12000,
+    "research_preflight_pass": true,
+    "tolerance": "chosen screening tolerances: angle 2 deg, mean 5%, projected sigma 15%; not IEC tolerance"
+  },
+  "native_mean_flow_angle_deg": 8.061612850106979,
+  "transfer": {
+    "moment_balance_max_Nm": 2.9802322387695312e-08,
+    "R47B_rounding_abs_max_N_or_Nm": 4.999339580535889e-06,
+    "RNA_Fxyz_abs_max_N": [
+      321630.754184,
+      302624.7036223,
+      998572.9217109
+    ],
+    "RNA_Mxyz_abs_max_Nm": [
+      34961522.502550215,
+      21807015.89964931,
+      20844109.500939738
+    ],
+    "key": "native-full-25-NTM",
+    "ramp_s": 10.0,
+    "rotor_channels": "y,z,x; hub to reference via cross product",
+    "rotor_csv_RNA_Fmax_abs_diff_N": 5.00003807246685e-08,
+    "rotor_csv_RNA_Mmax_abs_diff_Nm": 5.345791578292847e-06,
+    "tower_Fmax_abs_diff_N": 2.7284841053187847e-12,
+    "rp": [
+      0.0,
+      160.0,
+      0.0
+    ],
+    "hub": [
+      0.0,
+      161.36880577351,
+      -7.0729823564514
+    ],
+    "loads_sha256": "5cb3cdbc54dc14b763e77d733f5fb0239cdb696492b615e339522bcc3866084f",
+    "outb_sha256": "1c994d139dc8748d900b3205e7d7c9719ac8da826c5d5607d9decf521ed527dd",
+    "bts_sha256": "35eba1f0f1e82c4e89c532dae7c56f680c0c0cc2fe705df44bd7acc6b0091b07",
+    "endpoint_sha256": "614f7bc2784c91efa8d74e43bc403495b4f571c18cde33ff8e8c46d7e875cedf",
+    "name_count": 150,
+    "time_count": 12000,
+    "first_time_s": 0.0,
+    "last_time_s": 599.95,
+    "physical_input_s": "100.00â€“699.95",
+    "numpy": "2.4.6",
+    "script_sha256": "2dae3a8dac794397ee905b905eacc1f86a9a882ac7decbac810551bbe1de9524",
+    "source_transfer_sha256": "61598c253b8577889304dfa522269a09734f1793c26efe198ff2a5c804e8df33",
+    "source_tower_sha256": "c56369d32913646b99612924346e42797f0ab025547777a103c4dc3e065f0720",
+    "controller_timing": "100.00â€“699.95 s",
+    "controller": {
+      "Wind1VelX_mps": {
+        "mean": 24.716625887745643,
+        "minimum": 8.447241840332024,
+        "maximum": 35.64357112954518,
+        "std_ddof1": 4.01102398877405
+      },
+      "RotSpeed_rpm": {
+        "mean": 9.590431538159445,
+        "minimum": 7.735757958583313,
+        "maximum": 11.325654953949838,
+        "std_ddof1": 0.7308419413534591
+      },
+      "BldPitch1_deg": {
+        "mean": 21.96315521131423,
+        "minimum": 16.205669594216683,
+        "maximum": 25.95981818414379,
+        "std_ddof1": 2.1074933894499854
+      },
+      "GenPwr_kW": {
+        "mean": 9990.036497620775,
+        "minimum": 8046.9681124831595,
+        "maximum": 11811.308246142202,
+        "std_ddof1": 761.8593647070389
+      },
+      "power_nonpositive_count": 0,
+      "winds_above_25_mps_count": 6137,
+      "mean_rotor_Fxi_N": 503029.05294928484,
+      "mean_tower_longitudinal_N": 119814.62183403742,
+      "total_tower_Fx_peak_N": 206225.4695286217,
+      "samples": 12000,
+      "qualification": "Output channels only. No closure on pitch/stop logic or certified shutdown."
+    }
+  },
+  "mapped_npz": "native-full-25-NTM.npz",
+  "mapped_npz_sha256": "5cb3cdbc54dc14b763e77d733f5fb0239cdb696492b615e339522bcc3866084f",
+  "controller_state": "BOUNDARY_CONDITIONAL_REVIEW",
+  "scope": "Native operating sample and one-way mapped loads; 4/25 m/s are prescribed initial-state/controller diagnostics, not verified startup or cutoff. No certification.",
+  "tower_wind_centerline_sha256": "8cf693c77b810503ccf6657b43162ef2df4782aa94beea7ad3f939c02434f2c5",
+  "full_grid_BTS_retained_in_this_batch": false,
+  "member_sha256": {
+    "native/BTS_preflight.json": "e9a25e37a369e7fa58e620a59ce98f6853d29e1d3946a344c2a6133ea83f8d1c",
+    "native/case/C02R3R2_158M_Tower.dat": "f738d35fc9c8b8d8745f2ed9490c92578b056cfe37201bbfa0bfdb24906d2983",
+    "native/case/C02R3R2_158M_Tower_ZERO_DAMPING_20260831.dat": "6b45e4018657bfd60aa0d0259c5a0a112a2d4c1b404f0085ba2ee21abeccadd6",
+    "native/case/Control/Cp_Ct_Cq_10MW.txt": "95bf5593e05f7b204dd24f1dc08810e95c175a71d9ed3ebdbc09da696e8005f9",
+    "native/case/Control/DTU_10MW_RWT_DISCON.IN": "8f5d7546420ee34838e66b63e4b26d64460be5d5492f99c60b6d1ef977ffc61a",
+    "native/case/Control/DTU_10MW_RWT_ServoDyn.dat": "2066e97a7f3948ef5865e0a0cd0b03db7edbdbe008b7a88c496c85e55e19fb8e",
+    "native/case/DTU_10MW_InflowWind.dat": "3e587efa8b286553500fbd12bf030cda4912eb3c60b112fa6451a45db61c6eaa",
+    "native/case/DTU_10MW_RWT.ED.sum": "2af10130d800b7615f595e02a8c9439b5197390af9931f360ae965c3eb9ed046",
+    "native/case/DTU_10MW_RWT.fst": "bb2d3a85c24295b0fb171f1e706bbc35fa2a1d65409ffb7f52391a1695c7bf05",
+    "native/case/DTU_10MW_RWT.outb": "1c994d139dc8748d900b3205e7d7c9719ac8da826c5d5607d9decf521ed527dd",
+    "native/case/DTU_10MW_RWT.RO.dbg": "39805f719ed0f650ee7b41ce1df66ae0ee9c88a76600b10340000f47f2783e1e",
+    "native/case/DTU_10MW_RWT.SrvD.sum": "e20c02f0beb622d9a47776a78fe331a3e4911c941437de329ca0dcc131b0e9e0",
+    "native/case/DTU_10MW_RWT.sum": "be2e30100a3dac65f882333c1b0b91fbc7904921fc6aa12aed5b23c02d844ff6",
+    "native/case/DTU_10MW_RWT_ElastoDyn.dat": "f10f7fe549dab31fce7427695251a6c08a233e8b895c3022232631b270b10bab",
+    "native/case/Rotor/Airfoils/Cylinder_Aerodyn15.dat": "2994cb5f79282170019be0a8c48b60155905365cac4ac88b21dda58c16f925cb",
+    "native/case/Rotor/Airfoils/FFA_W3_241_AeroDyn15.dat": "6c5aff68e1e4d52021867a7cda42616aafc8fdd08d52d6f92d2b7841714c69fd",
+    "native/case/Rotor/Airfoils/FFA_W3_301_AeroDyn15.dat": "2a38e9062d278a55e7bbc8f879022bbb2696906a628ac57a896455146c798296",
+    "native/case/Rotor/Airfoils/FFA_W3_360_AeroDyn15.dat": "d32e7c2ef4babab699126167e2108d92471fbead0a61aafb2ddd40fb662dbcb4",
+    "native/case/Rotor/Airfoils/FFA_W3_480_AeroDyn15.dat": "a8933ac866dc3ec019d77a9c9b2a25fc45a8924f525807a0c36de0b727a3892d",
+    "native/case/Rotor/Airfoils/FFA_W3_600_AeroDyn15.dat": "0f8603417eb31cfd5604aedf64e2e2a5c2994d7d14b94db2ec9fd250a6d5934f",
+    "native/case/Rotor/DTU_10MW_AeroDyn15_blade.dat": "2e1597b858dab17c5bfd98d5963d0e00c2dc279f5107a5f21d4b2a48f8edb9fa",
+    "native/case/Rotor/DTU_10MW_ElastoDyn_Blades.dat": "6ad2426fd429f4e01008700d31d4b64d79358522bcf265ce12f7706e8a1f895d",
+    "native/case/Rotor/DTU_10MW_RWT_AeroDyn15.dat": "b0eb8d059af4dcad7d82e28c3460cf3384b9218cbdc094c0195fc3992ec732b7",
+    "native/case.inp": "a44a709ffe4cc064de08f0cf13dc22cd668da42434d2e61de1fe128a9807a804",
+    "native/case.sum": "9e894c2f8ff005e0f421e89a64214a3c61a07db47e493e1117498d8a56558f59",
+    "native/columns.csv": "a79f44eacc2748ba698e43f24cf168e463ad1f4675d728650c12dc6019999202",
+    "native/fast.json": "040e94f30e54b730ff1ff7db4635423a135117db5692f0c6ae3c021a2ae042c3",
+    "native/input.json": "00077233528df8dc91ad167427ef80bd12ab05ece621d590476af341801b556b",
+    "native/openfast.log": "a8fd25a92965a20e27cedc4a86b52e5c766eb48e411ad66c76ed447121458caa",
+    "native/paired_endpoint_loads.npz": "614f7bc2784c91efa8d74e43bc403495b4f571c18cde33ff8e8c46d7e875cedf",
+    "native/rotor.csv": "17b76e5223c644a7e73c74bd0043a58df92fd86df5a1d3d8c6594948a9cf2d5b",
+    "native/tower.json": "32c69d5c4b15d77134e35d54d12c1d1064c25d15608b85127bdf1ec1f86bdf7b",
+    "native/transfer.json": "5da0ba762620128b55c314eacbdf27f564ed8f16ff9ef4ea737f3ff63f5538ee",
+    "native/TurbSim.log": "74fd08fb43cb754c48c33156154dad0679a8b1960b977a9e1c7a17198b0d940a",
+    "native/wind.json": "518c59e931a1f9b3e8e140ac884c77baf0176c3a3df39730e08e52e7f69146b3",
+    "loads.npz": "5cb3cdbc54dc14b763e77d733f5fb0239cdb696492b615e339522bcc3866084f",
+    "tower_wind_centerline.npz": "8cf693c77b810503ccf6657b43162ef2df4782aa94beea7ad3f939c02434f2c5"
+  },
+  "bundle_sha256": "50b872c27be7c03af0d8796c80d117954f328bad337c1d3b819c6c0ed1eb7d6d",
+  "bundle_bytes": 74079610,
+  "state": "VERIFIED_TRANSFER",
+  "artifact": {
+    "id": 17655079897,
+    "name": "full-wind-u25-02-data",
+    "size_in_bytes": 222221267,
+    "digest": "sha256:7ecf29b9ca00398c64238c24aef14bac74ea331d1280fa0bfcc0f0675bd7dddd",
+    "expires_at": "2027-03-23T09:04:07Z",
+    "expired": false
+  }
+}
