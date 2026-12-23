@@ -91,6 +91,16 @@
       "path": "research/wind-tower/manuscript-history/2026-12-18-native-i9/data/H22.json",
       "blob": "read at commit 58c0aa136c9c15f8ee569a5fb2bb82ec12abad22",
       "ref": "58c0aa136c9c15f8ee569a5fb2bb82ec12abad22"
+    },
+    {
+      "path": "research/wind-tower/manuscript-history/2026-12-20-multispeed/results/wind_transfer.json",
+      "blob": "ed30de211fea46a58b3c39be04c85dab48fd07f5",
+      "ref": "58c0aa136c9c15f8ee569a5fb2bb82ec12abad22"
+    },
+    {
+      "path": "research/wind-tower/manuscript-history/2026-12-20-multispeed/new21/wind/control/transfer.json",
+      "blob": "8de81da6c63d220dccabbe0a87fba5ac36f6e332",
+      "ref": "58c0aa136c9c15f8ee569a5fb2bb82ec12abad22"
     }
   ],
   "workflows": {
@@ -99,8 +109,8 @@
     "iec_upflow": "51240342314"
   },
   "notes": [
-    "No new OpenFAST solve started during this inventory audit.",
-    "The six native-full cases 9.343881/11.4/19.20214 are marked raw_permanent=false in native manifest; draft Release volume assets exist for 9.343881 and 19.20214 NTM/ETM. 11.4 ETM raw archive still requires reconciliation.",
+    "All six historical 150ch mappings were already completed, confirmed by original receipt. Full mapped interval is 0–599.95s; 279s is FE comparison window.",
+    "Draft Release archived bytes not redownloaded. See historical_six_transfer_reconciliation.json. No new solve.",
     "All 56/70 steady cases are pose results, not dynamic 600s histories."
   ]
 }
