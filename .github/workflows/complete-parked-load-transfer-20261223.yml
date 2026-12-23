@@ -1,0 +1,96 @@
+name: Complete existing EWM and steady high-wind external load transfer
+on:
+  push:
+    branches: [research/advisor-highwind-prep-20261215]
+    paths: ['.github/workflows/complete-parked-load-transfer-20261223.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  transfer:
+    runs-on: windows-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/advisor-highwind-prep-20261215
+          path: current
+          sparse-checkout: |
+            research/wind-tower/cloud-completion-20261223/ewm_transfer.py
+            research/wind-tower/parked-ewm-20261222
+          sparse-checkout-cone-mode: false
+          lfs: true
+      - uses: actions/checkout@v4
+        with:
+          ref: 617f15d48c15bbdc6d715b50490b20ae61ecf6b2
+          path: source
+          sparse-checkout: |
+            public/thesis-studio/wind-figures/tower-drag/geometry.csv
+            public/thesis-studio/wind-figures/tower-drag/calculate_tower_drag.py
+          sparse-checkout-cone-mode: false
+          lfs: true
+      - uses: actions/checkout@v4
+        with:
+          ref: 1ccaaa80941d083cb1488e4949b4c184c413a598
+          path: method
+          sparse-checkout: |
+            research/wind-tower/simplified-study/2026-12-03/inputs/simple_modes.npz
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/new21/boundary15/parked/records.json
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/new21/boundary15/parked/actions.csv
+          sparse-checkout-cone-mode: false
+          lfs: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy matplotlib requests
+      - name: Download pinned TurbSim binary only, never rerun OpenFAST
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          @'
+          import requests,hashlib,os,time
+          from pathlib import Path
+          url='https://api.github.com/repos/OpenFAST/openfast/releases/assets/174516625'
+          for i in range(3):
+              r=requests.get(url,params={'ts':int(time.time())},headers={'Accept':'application/octet-stream','Authorization':'Bearer '+os.environ['GH_TOKEN']},timeout=(15,180))
+              if r.ok and hashlib.sha256(r.content).hexdigest()=='4dc06dd324d45663eef87ee445bc048d09df8e24641ea2624bd8d30e3559648b':
+                  Path('TurbSim_x64.exe').write_bytes(r.content);break
+              if i==2: raise RuntimeError(('binary identity mismatch',r.status_code))
+          '@ | Set-Content -Encoding utf8 binary.py
+          python binary.py
+      - name: Reconstruct 56 steady load vectors and exact matched EWM transfer
+        shell: pwsh
+        run: |
+          python -B current/research/wind-tower/cloud-completion-20261223/ewm_transfer.py result current source method TurbSim_x64.exe
+          if ($LASTEXITCODE -ne 0) { throw "Transfer HOLD: $LASTEXITCODE" }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: verified-high-wind-transfer-20261223
+          path: |
+            result/
+            restore/*/restoration.log
+          if-no-files-found: warn
+      - name: Permanently preserve completed evidence and any HOLD
+        if: always()
+        shell: pwsh
+        run: |
+          if (!(Test-Path result/wind_completion.json) -and !(Test-Path result/steady_56_70_joint.csv)) { Write-Host 'No valid result to archive'; exit 0 }
+          $dst='current/research/wind-tower/cloud-completion-20261223/wind-results'
+          New-Item -ItemType Directory -Force $dst | Out-Null
+          Copy-Item result/* $dst
+          Push-Location current
+          git sparse-checkout add research/wind-tower/cloud-completion-20261223/wind-results
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add --sparse research/wind-tower/cloud-completion-20261223/wind-results
+          git diff --cached --quiet
+          if ($LASTEXITCODE -eq 0) { exit 0 }
+          git commit -m "Archive actual high-wind 150-channel candidates, force/moment checks and limitations"
+          if ($LASTEXITCODE -ne 0) { throw 'commit failed' }
+          git pull --rebase origin research/advisor-highwind-prep-20261215
+          if ($LASTEXITCODE -ne 0) { throw 'rebase failed' }
+          git push origin HEAD:research/advisor-highwind-prep-20261215
+          if ($LASTEXITCODE -ne 0) { throw 'push failed' }
+          Pop-Location
