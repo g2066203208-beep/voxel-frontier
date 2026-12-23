@@ -13261,10 +13261,38 @@
         {
           "id": "v17-local-init",
           "kind": "text",
-          "text": "既有四个局部静力模型B100、B120、R100、R120保留为初始状态及传力方式敏感性证据。100与120 mm内环厚度在138点的初始应力差，在B类和R类连接顺序下分别为0.516576和0.356315 MPa，后者降低约31.02%，表明局部初态结果受到连接顺序影响。H2细化模型的单元数由7428增加至59172，筋束合力由48.9007降至26.7718 MN，局部PEEQ由0.00152134增至51.65546；该异常不满足平衡及物理合理性要求，不能作为收敛证据或实际损伤结果。保留已经完成的三类荷载改进对比，不以该异常算例外推破坏机理。",
+          "text": "在原构造及加厚构造各自的整塔截面位移约束下，改变局部模型中混凝土顶面与法兰承压面的绑定主从关系，以考察初始应力对连接离散方式的敏感性。重力平衡末态，高程111.65 m处外层控制点的轴向拉应力，在原绑定方式下由6.0733降至5.5568 MPa，在交换主从面后由5.2732降至4.9169 MPa。两种离散方式对应的加厚降幅相差31.02%，该差值表明厚度效应的定量评价受连接离散方式影响。",
           "style": "Normal",
           "has_math": false,
-          "has_media": false
+          "has_media": false,
+          "evidence_scope": {
+            "kind": "native Abaqus extracted initial state, four existing local static solutions",
+            "source": "research/wind-tower/manuscript-history/2026-12-20-multispeed/new21/interface18/sensitivity.csv"
+          }
+        },
+        {
+          "id": "v17-ring-96",
+          "kind": "text",
+          "style": "Normal",
+          "has_math": false,
+          "has_media": false,
+          "text": "将比较范围扩展至111.65 m处全部96个积分点，按径向位置分为内、外层，每层48点，两种厚度的对应积分点坐标一致。重力平衡末态，在原绑定方式下，外层轴向拉应力的点均值由7.1440降至6.6226 MPa，降幅为0.5215 MPa；交换主从面后，点均值由6.3443降至5.9823 MPa，降幅为0.3620 MPa。两种连接离散下，外层48点的轴向拉应力均下降，表明该变化并非单点现象。相比之下，同厚度交换绑定主从面引起的外层应力点均值变化分别为0.7997和0.6403 MPa，且各对应点的变化幅值均超过原绑定方式下的厚度效应。由此，内环加厚引起的外层初始应力变化方向在环向具有一致性，但应力降幅尚不具备网格独立性。以上点均值为等权算术平均，不代表面积加权截面应力；两种绑定方式均不能直接反映界面开闭及混凝土裂缝。",
+          "evidence_scope": {
+            "kind": "reproducible paired point audit of archived native Abaqus S22",
+            "source": "research/wind-tower/cloud-completion-20261223/joint-ring-audit/ring_point_comparison.csv"
+          }
+        },
+        {
+          "id": "v17-h2-limit",
+          "kind": "text",
+          "style": "Normal",
+          "has_math": false,
+          "has_media": false,
+          "text": "进一步将局部模型实体单元由7428个细化至59172个时，重力末态筋束合力由48.9007降至26.7718 MN，法兰最大等效塑性应变由0.001521增至51.65546，相关节点出现超过0.7 m的位移。异常在预压阶段即已出现，且交换绑定定义顺序未能消除。该状态不满足小变形分析假定，故不纳入局部应力比较及网格收敛评价。",
+          "evidence_scope": {
+            "kind": "failed refined mesh diagnostic; not valid physical damage",
+            "source": "research/wind-tower/manuscript-history/2026-12-20-multispeed/new21/abaqus21/B100_TIEORDER_DIAG_20261222.md"
+          }
         },
         {
           "id": "adv31-ch5-5",
@@ -14080,7 +14108,7 @@
     "version": "V31-R52-17",
     "date": "2026-12-23",
     "base_commit": "58c0aa136c9c15f8ee569a5fb2bb82ec12abad22",
-    "scope": "继承V16六章结构；补充已核验ETM、停驻原生OpenFAST结果、九情景直接反应谱、63纯震和126风震BF8筛选、既有结合部初态证据及异常限制。仅研究源稿，待最终图表排版和精细有限元。",
+    "scope": "继承V16六章结构；补充已核验ETM、停驻原生OpenFAST结果、九情景直接反应谱、63纯震和126风震BF8筛选、既有结合部初态证据及异常限制。仅研究源稿，待最终图表排版和精细有限元。；第五章补充基于96点初始轴向应力的全环逐点复核。",
     "evidence": "research/wind-tower/cloud-completion-20261223"
   },
   "publication_state": {
