@@ -1,0 +1,393 @@
+name: Execute complete expanded OpenFAST wind matrix
+on:
+  push:
+    branches: [research/advisor-highwind-prep-20261215]
+    paths: ['.github/workflows/iec-full-wind-matrix-20261223.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: iec-expanded-full-matrix
+  cancel-in-progress: false
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 130
+    outputs:
+      operating: ${{ steps.matrix.outputs.operating }}
+      parked: ${{ steps.matrix.outputs.parked }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: c21244054cecbbbab7af54ac01da26f9041b0558
+          path: research-code
+          sparse-checkout: |
+            research/wind-tower/cloud-completion-20261223/openfast/iec-expanded
+            research/wind-tower/cloud-completion-20261223/iec_parked_transfer.py
+            research/wind-tower/cloud-completion-20261223/ewm_transfer.py
+          sparse-checkout-cone-mode: false
+      - name: Require the already-running 10 m/s pilots, without repeating them
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import json,os,time,urllib.request,base64,urllib.parse
+          repo=os.environ['GITHUB_REPOSITORY']
+          def get(path):
+              req=urllib.request.Request('https://api.github.com/repos/'+repo+'/'+path,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json'})
+              with urllib.request.urlopen(req,timeout=60) as r:return json.load(r)
+          for i in range(150):
+              x=get('actions/runs/51282257976')
+              print('Existing pilot run',x['status'],x['conclusion'],flush=True)
+              if x['status']=='completed':
+                  assert x['conclusion']=='success','HOLD: initial pilots failed, no batch solver dispatched'
+                  break
+              time.sleep(45)
+          else:raise RuntimeError('HOLD: pilot run has not completed within gate interval')
+          path='research/wind-tower/cloud-completion-20261223/openfast/iec-expanded/results/51282257976/completion.json'
+          x=get('contents/'+path+'?ref='+urllib.parse.quote('research/advisor-highwind-prep-20261215',safe=''))
+          rec=json.loads(base64.b64decode(x['content']))
+          assert rec['complete_initial_stage'] and rec['prepared_input_files']==312
+          assert set(rec['verified_new_pilots'])=={'U10_NTM_S01','U10_1ETM_S01'}
+          for v in (40,50):
+              path='research/wind-tower/cloud-completion-20261223/iec-wind-audit/parked-supplement-results/'+str(v)+'/EWM_'+str(v)+'_report.json'
+              x=get('contents/'+path+'?ref='+urllib.parse.quote('research/advisor-highwind-prep-20261215',safe=''))
+              rec=json.loads(base64.b64decode(x['content']))
+              assert rec['source_run_id']=='51240342314' and rec['wind_field']['same_run_verified']
+          print('Existing 4 completed cases accepted for reuse; no new solver calls in gate.')
+          PY
+      - name: Syntax check and allocate all 320 remaining rows
+        id: matrix
+        run: |
+          python -m py_compile research-code/research/wind-tower/cloud-completion-20261223/openfast/iec-expanded/run_operating_case.py research-code/research/wind-tower/cloud-completion-20261223/openfast/iec-expanded/run_batch_shard.py research-code/research/wind-tower/cloud-completion-20261223/openfast/iec-expanded/prepare_matrix.py
+          python - <<'PY'
+          import csv,json,os,collections
+          from pathlib import Path
+          rows=list(csv.DictReader(Path('research-code/research/wind-tower/cloud-completion-20261223/openfast/iec-expanded/candidate_matrix.csv').open(newline='')))
+          assert len(rows)==324 and len({r['id'] for r in rows})==324
+          todo=[r for r in rows if r['status'] in ('PREPARE_ONLY','HOLD_CONTROL_BOUNDARY')]
+          op=[r for r in todo if r['model'] in ('NTM','1ETM')]
+          parks=collections.defaultdict(list)
+          for r in todo:
+              if r['model'].startswith('1EWM'):parks[r['field_id']].append(r)
+          assert len(todo)==320 and len(op)==298 and sum(map(len,parks.values()))==22 and len(parks)==12
+          assert sum(r['status']=='HOLD_CONTROL_BOUNDARY' for r in op)==33
+          # A shard runs at most 3 operating samples or one shared parked field.
+          operating=[{'shard':f'op-{i//3+1:03d}','cases':[r['id'] for r in op[i:i+3]]} for i in range(0,len(op),3)]
+          parked=[]
+          for key,rs in parks.items():
+              v=int(rs[0]['speed_mps']);k=int(rs[0]['sample_index'])
+              parked.append(dict(shard=f'ewm-{v}-s{k:02d}',speed=v,seed_index=k,cases=[r['id'] for r in rs]))
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f:
+              f.write('operating='+json.dumps({'include':operating},separators=(',',':'))+'\n')
+              f.write('parked='+json.dumps({'include':parked},separators=(',',':'))+'\n')
+          print('Allocated',len(operating),'operating shards and',len(parked),'parked field shards, covering all 320 remaining cases.')
+          PY
+  operating:
+    needs: gate
+    runs-on: windows-latest
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix: ${{ fromJSON(needs.gate.outputs.operating) }}
+    name: ${{ matrix.shard }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: c21244054cecbbbab7af54ac01da26f9041b0558
+          path: research-code
+          sparse-checkout: |
+            research/wind-tower/cloud-completion-20261223/openfast/iec-expanded
+            research/wind-tower/cloud-completion-20261223/iec_parked_transfer.py
+            research/wind-tower/cloud-completion-20261223/ewm_transfer.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 617f15d48c15bbdc6d715b50490b20ae61ecf6b2
+          path: source-repo
+          lfs: true
+          sparse-checkout: |
+            public/thesis-studio/wind-figures/native/native-full-19.20214-1ETM/case.inp
+            public/thesis-studio/wind-figures/blade-aero/original-inputs.zip
+            public/thesis-studio/wind-figures/blade-aero/source_receipt.json
+            public/thesis-studio/wind-figures/tower-drag/calculate_tower_drag.py
+            public/thesis-studio/wind-figures/tower-drag/geometry.csv
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 1ccaaa80941d083cb1488e4949b4c184c413a598
+          path: method-repo
+          lfs: true
+          sparse-checkout: |
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/native.py
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/restore.py
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/bts.py
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/bf8_pair.py
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/transfer.py
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/tower/tower.py
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/new21/wind/transfer_new_wind.py
+            research/wind-tower/simplified-study/2026-12-03/inputs/simple_modes.npz
+          sparse-checkout-cone-mode: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: iec-expanded-prepared
+          run-id: 51282257976
+          github-token: ${{ github.token }}
+          path: prepared
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy==2.4.6 scipy requests matplotlib
+      - name: Stage exact archived input and binaries
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          @'
+          from pathlib import Path as P
+          import requests,os,hashlib,shutil,time,json
+          source=P('source-repo/public/thesis-studio/wind-figures');dst=P('DATA')
+          for a,b in [('native/native-full-19.20214-1ETM/case.inp','sources/native/native-full-19.20214-1ETM/case.inp'),('blade-aero/original-inputs.zip','sources/blade-aero/original-inputs.zip'),('blade-aero/source_receipt.json','sources/blade-aero/source_receipt.json'),('tower-drag/calculate_tower_drag.py','analysis/tower/source/tower-drag/calculate_tower_drag.py'),('tower-drag/geometry.csv','analysis/tower/source/tower-drag/geometry.csv')]:
+              p=dst/b;p.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(source/a,p)
+          bins={'alt_TurbSim_x64.exe':('OpenFAST/openfast',174516625,'4dc06dd324d45663eef87ee445bc048d09df8e24641ea2624bd8d30e3559648b'),'alt_openfast_x64.exe':('OpenFAST/openfast',161786442,'0cc8147fdda188365b8eacda8a831e74fafef59440d71185d66c3272af9e176a'),'alt_libdiscon.dll':('NatLabRockies/ROSCO',75611214,'7aebb0d2166c0cc095d11c2b7bc13da136547c557b0f331dcdce84fe181802aa')}
+          (dst/'bin').mkdir()
+          for n,(slug,asset,h) in bins.items():
+              for i in range(3):
+                  r=requests.get('https://api.github.com/repos/'+slug+'/releases/assets/'+str(asset),params={'ts':int(time.time())},headers={'Accept':'application/octet-stream','Authorization':'Bearer '+os.environ['GH_TOKEN']},timeout=(20,180))
+                  if r.ok and hashlib.sha256(r.content).hexdigest()==h:
+                      (dst/'bin'/n).write_bytes(r.content);break
+                  if i==2:raise RuntimeError((n,r.status_code,len(r.content),'binary identity mismatch'))
+          print('Pinned original aeroelastic model and solver/controller binaries staged.')
+          '@ | Set-Content -Encoding utf8 stage.py
+          python stage.py
+      - name: Execute all cases in this shard
+        shell: pwsh
+        env:
+          CASE_GROUP: ${{ toJSON(matrix.cases) }}
+        run: |
+          $ErrorActionPreference="Stop"
+          python -B research-code/research/wind-tower/cloud-completion-20261223/openfast/iec-expanded/run_batch_shard.py prepared method-repo/research/wind-tower/manuscript-history/2026-12-20-multispeed DATA shard-output reuse
+          if ($LASTEXITCODE -ne 0) {throw "Shard runner failed: $LASTEXITCODE"}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: full-wind-${{ matrix.shard }}-data
+          path: shard-output/bundles/
+          if-no-files-found: warn
+          retention-days: 90
+          compression-level: 0
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: full-wind-${{ matrix.shard }}-receipt
+          path: shard-output/receipts/
+          if-no-files-found: warn
+          retention-days: 90
+      - name: Check every case has a completed transfer
+        shell: pwsh
+        env:
+          CASE_GROUP: ${{ toJSON(matrix.cases) }}
+        run: |
+          python -c "import json,os,pathlib; ids=json.loads(os.environ['CASE_GROUP']); rows=[json.loads((pathlib.Path('shard-output/receipts')/(c+'.json')).read_text(encoding='utf-8')) for c in ids]; assert all(r['state'] in ('VERIFIED_TRANSFER','TRANSFER_COMPLETE_FIELD_STATS_REVIEW') for r in rows),[(r['case_id'],r['state']) for r in rows]"
+  parked:
+    needs: gate
+    runs-on: windows-latest
+    timeout-minutes: 235
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix: ${{ fromJSON(needs.gate.outputs.parked) }}
+    name: ${{ matrix.shard }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: c21244054cecbbbab7af54ac01da26f9041b0558
+          path: research-code
+          sparse-checkout: |
+            research/wind-tower/cloud-completion-20261223/openfast/iec-expanded
+            research/wind-tower/cloud-completion-20261223/iec_parked_transfer.py
+            research/wind-tower/cloud-completion-20261223/ewm_transfer.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 617f15d48c15bbdc6d715b50490b20ae61ecf6b2
+          path: source-repo
+          lfs: true
+          sparse-checkout: |
+            public/thesis-studio/wind-figures/native/native-full-19.20214-1ETM/case.inp
+            public/thesis-studio/wind-figures/blade-aero/original-inputs.zip
+            public/thesis-studio/wind-figures/blade-aero/source_receipt.json
+            public/thesis-studio/wind-figures/tower-drag/calculate_tower_drag.py
+            public/thesis-studio/wind-figures/tower-drag/geometry.csv
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 1ccaaa80941d083cb1488e4949b4c184c413a598
+          path: method-repo
+          lfs: true
+          sparse-checkout: |
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/native.py
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/restore.py
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/bts.py
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/bf8_pair.py
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/transfer.py
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/tower/tower.py
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/new21/wind/transfer_new_wind.py
+            research/wind-tower/simplified-study/2026-12-03/inputs/simple_modes.npz
+          sparse-checkout-cone-mode: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: iec-expanded-prepared
+          run-id: 51282257976
+          github-token: ${{ github.token }}
+          path: prepared
+      - uses: actions/download-artifact@v4
+        if: matrix.seed_index == 1
+        with:
+          name: iec-ewm-${{ matrix.speed }}-full-BTS
+          run-id: 51240342314
+          github-token: ${{ github.token }}
+          path: reuse/field
+      - uses: actions/download-artifact@v4
+        if: matrix.seed_index == 1
+        with:
+          name: iec-ewm-${{ matrix.speed }}-synchronized
+          run-id: 51240342314
+          github-token: ${{ github.token }}
+          path: reuse/evidence
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy==2.4.6 scipy requests matplotlib
+      - name: Stage exact archived input and binaries
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          @'
+          from pathlib import Path as P
+          import requests,os,hashlib,shutil,time,json
+          source=P('source-repo/public/thesis-studio/wind-figures');dst=P('DATA')
+          for a,b in [('native/native-full-19.20214-1ETM/case.inp','sources/native/native-full-19.20214-1ETM/case.inp'),('blade-aero/original-inputs.zip','sources/blade-aero/original-inputs.zip'),('blade-aero/source_receipt.json','sources/blade-aero/source_receipt.json'),('tower-drag/calculate_tower_drag.py','analysis/tower/source/tower-drag/calculate_tower_drag.py'),('tower-drag/geometry.csv','analysis/tower/source/tower-drag/geometry.csv')]:
+              p=dst/b;p.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(source/a,p)
+          bins={'alt_TurbSim_x64.exe':('OpenFAST/openfast',174516625,'4dc06dd324d45663eef87ee445bc048d09df8e24641ea2624bd8d30e3559648b'),'alt_openfast_x64.exe':('OpenFAST/openfast',161786442,'0cc8147fdda188365b8eacda8a831e74fafef59440d71185d66c3272af9e176a'),'alt_libdiscon.dll':('NatLabRockies/ROSCO',75611214,'7aebb0d2166c0cc095d11c2b7bc13da136547c557b0f331dcdce84fe181802aa')}
+          (dst/'bin').mkdir()
+          for n,(slug,asset,h) in bins.items():
+              for i in range(3):
+                  r=requests.get('https://api.github.com/repos/'+slug+'/releases/assets/'+str(asset),params={'ts':int(time.time())},headers={'Accept':'application/octet-stream','Authorization':'Bearer '+os.environ['GH_TOKEN']},timeout=(20,180))
+                  if r.ok and hashlib.sha256(r.content).hexdigest()==h:
+                      (dst/'bin'/n).write_bytes(r.content);break
+                  if i==2:raise RuntimeError((n,r.status_code,len(r.content),'binary identity mismatch'))
+          print('Pinned original aeroelastic model and solver/controller binaries staged.')
+          '@ | Set-Content -Encoding utf8 stage.py
+          python stage.py
+      - name: Execute all cases in this shard
+        shell: pwsh
+        env:
+          CASE_GROUP: ${{ toJSON(matrix.cases) }}
+        run: |
+          $ErrorActionPreference="Stop"
+          python -B research-code/research/wind-tower/cloud-completion-20261223/openfast/iec-expanded/run_batch_shard.py prepared method-repo/research/wind-tower/manuscript-history/2026-12-20-multispeed DATA shard-output reuse
+          if ($LASTEXITCODE -ne 0) {throw "Shard runner failed: $LASTEXITCODE"}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: full-wind-${{ matrix.shard }}-data
+          path: shard-output/bundles/
+          if-no-files-found: warn
+          retention-days: 90
+          compression-level: 0
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: full-wind-${{ matrix.shard }}-receipt
+          path: shard-output/receipts/
+          if-no-files-found: warn
+          retention-days: 90
+      - name: Check every case has a completed transfer
+        shell: pwsh
+        env:
+          CASE_GROUP: ${{ toJSON(matrix.cases) }}
+        run: |
+          python -c "import json,os,pathlib; ids=json.loads(os.environ['CASE_GROUP']); rows=[json.loads((pathlib.Path('shard-output/receipts')/(c+'.json')).read_text(encoding='utf-8')) for c in ids]; assert all(r['state'] in ('VERIFIED_TRANSFER','TRANSFER_COMPLETE_FIELD_STATS_REVIEW') for r in rows),[(r['case_id'],r['state']) for r in rows]"
+  archive:
+    if: always() && needs.gate.result == 'success'
+    needs: [gate, operating, parked]
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/advisor-highwind-prep-20261215
+          sparse-checkout: research/wind-tower/cloud-completion-20261223/openfast/iec-expanded
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          pattern: full-wind-*-receipt
+          path: incoming
+      - name: Permanently archive per-case status and artifact hashes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import csv,json,os,urllib.request
+          root=Path('research/wind-tower/cloud-completion-20261223/openfast/iec-expanded')
+          run=os.environ['GITHUB_RUN_ID'];repo=os.environ['GITHUB_REPOSITORY']
+          dest=root/'batch-results'/run;dest.mkdir(parents=True,exist_ok=True)
+          (dest/'receipts').mkdir(exist_ok=True)
+          rows=list(csv.DictReader((root/'candidate_matrix.csv').open(newline='')))
+          expected={r['id']:r for r in rows}
+          recs={}
+          # Retrieve artifact identity without downloading the large native-output bundles.
+          artifacts={}
+          for page in range(1,20):
+              req=urllib.request.Request(f'https://api.github.com/repos/{repo}/actions/runs/{run}/artifacts?per_page=100&page={page}',headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json'})
+              with urllib.request.urlopen(req,timeout=60) as rr:j=json.load(rr)
+              aa=j['artifacts'];artifacts.update({a['name']:a for a in aa})
+              if len(aa)<100:break
+          for f in Path('incoming').rglob('*.json'):
+              x=json.loads(f.read_text(encoding='utf-8'));cid=x['case_id']
+              assert cid in expected and cid not in recs and x['source_run_id']==run
+              artifact_name=f.parent.name.replace('-receipt','-data')
+              a=artifacts.get(artifact_name)
+              if x['state'] in ('VERIFIED_TRANSFER','TRANSFER_COMPLETE_FIELD_STATS_REVIEW'):
+                  assert a and not a['expired']
+                  assert x['transfer']['name_count']==150 and x['transfer']['time_count']==12000
+                  assert x['transfer']['bts_sha256']==x['BTS_preflight']['bts_sha256']
+                  assert len(x['mapped_npz_sha256'])==64 and len(x['bundle_sha256'])==64
+              x['artifact']=None if not a else {k:a.get(k) for k in ('id','name','size_in_bytes','digest','expires_at','expired')}
+              recs[cid]=x
+              (dest/'receipts'/(cid+'.json')).write_text(json.dumps(x,indent=2,ensure_ascii=False)+'\n')
+          output=[]
+          for row in rows:
+              cid=row['id'];x=recs.get(cid,{})
+              state=x.get('state','NOT_EXECUTED_OR_NO_RECEIPT')
+              source=run;aid=(x.get('artifact') or {}).get('id','')
+              if row['status']=='PILOT':
+                  state='REUSED_VERIFIED';source='51282257976'
+              if row['status']=='REUSE_VERIFIED_51240342314':
+                  state='REUSED_VERIFIED';source='51240342314'
+              output.append(dict(case_id=cid,speed_mps=row['speed_mps'],model=row['model'],seed=row['seed'],yaw_deg=row['yaw_deg'],phase=row['phase'],state=state,controller_state=x.get('controller_state',''),source_run_id=source,artifact_id=aid,
+                                 bts_sha256=x.get('BTS_preflight',{}).get('bts_sha256',''),loads_sha256=x.get('mapped_npz_sha256',''),bundle_sha256=x.get('bundle_sha256',''),error=x.get('error','')))
+          with (dest/'summary.csv').open('w',newline='',encoding='utf-8') as f:
+              w=csv.DictWriter(f,fieldnames=list(output[0]));w.writeheader();w.writerows(output)
+          from collections import Counter
+          count=Counter(r['state'] for r in output)
+          ok=count['VERIFIED_TRANSFER']+count['TRANSFER_COMPLETE_FIELD_STATS_REVIEW']+count['REUSED_VERIFIED']
+          comp=dict(run_id=run,total_candidates=324,states=dict(count),complete_transfers=ok,all_native_and_transfer_complete=ok==324,
+                    boundary_control_review_count=sum(r['controller_state']=='BOUNDARY_CONDITIONAL_REVIEW' for r in output),
+                    scope='324 research candidates, not IEC full certification. Native outputs and exact mapped loads in 90-day Actions shard artifacts; small receipts permanently in Git. Full-grid BTS not retained in new bulk shards; keep inputs, hashes, exact tower centerline, native OUTB. No Abaqus run.')
+          (dest/'completion.json').write_text(json.dumps(comp,indent=2)+'\n')
+          print(json.dumps(comp,indent=2))
+          PY
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add research/wind-tower/cloud-completion-20261223/openfast/iec-expanded/batch-results/
+          git diff --cached --quiet || git commit -m "Archive complete OpenFAST batch matrix per-case evidence and failures"
+          git pull --rebase origin research/advisor-highwind-prep-20261215
+          git push origin HEAD:research/advisor-highwind-prep-20261215
+      - name: Report whether every candidate completed
+        run: python -c "import json,os; x=json.load(open('research/wind-tower/cloud-completion-20261223/openfast/iec-expanded/batch-results/'+os.environ['GITHUB_RUN_ID']+'/completion.json')); assert x['all_native_and_transfer_complete'],x"
