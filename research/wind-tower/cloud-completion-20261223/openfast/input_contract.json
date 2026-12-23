@@ -1,0 +1,50 @@
+{
+  "turbine_model": "DTU 10MW RWT with 158m research tower",
+  "hub_height_m": 161.368806,
+  "openfast_version": "3.5.3",
+  "controller": "ROSCO 2.6.0 replacement in relevant runs; original DLL byte identity not fully verified",
+  "turbulence_model": "IECKAI",
+  "iec_turbulence_class": "A",
+  "iec_option": "1-Ed3",
+  "ntm_etm_seed": 20261124,
+  "grid": {
+    "num_grid_y": 51,
+    "num_grid_z": 51,
+    "grid_width_m": 200,
+    "grid_height_m": 200,
+    "tower_extra_points": 16
+  },
+  "turbSim": {
+    "time_step_s": 0.05,
+    "analysis_time_s": 700,
+    "usable_time": "ALL",
+    "reference_height_m": 161.368806,
+    "default_vertical_flow_angle_deg": 0
+  },
+  "output_window": {
+    "start_s": 100,
+    "end_s": 700,
+    "dt_s": 0.05,
+    "samples": 12001
+  },
+  "tower_aero_in_openfast": false,
+  "tower_aero_method": "separate external integration from same BTS over 36 tower segments; Cd=0.5 baseline, Cd=0.7 sensitivity",
+  "mapped_dynamic_load": {
+    "channels": 150,
+    "tower_endpoint_channels": 144,
+    "rna_wrench_channels": 6,
+    "reference_point_m": [
+      0,
+      160,
+      0
+    ],
+    "samples": 12000,
+    "physical_window_s": [
+      100,
+      699.95
+    ],
+    "dt_s": 0.05,
+    "initial_ramp_s": 10
+  },
+  "scope_note": "This is the verified common setup for the listed representative cases, not a claim that every historical/pilot/steady case uses identical settings or that the full IEC DLC matrix is complete."
+}
