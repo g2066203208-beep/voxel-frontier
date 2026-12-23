@@ -1,0 +1,207 @@
+name: Prepare remaining 9-class earthquake and 25 40 50 m/s native inputs
+on:
+  push:
+    branches: [research/advisor-highwind-prep-20261215]
+    paths: ['.github/workflows/remaining-native-preparation-20261224.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: remaining-native-prep-20261224
+  cancel-in-progress: false
+jobs:
+  cores:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 601b3008f62ffe29c0f4d203305cc0eca8a7f0af
+          sparse-checkout: research/wind-tower/cloud-completion-20261223/native-remaining-prep
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy==2.4.6 requests
+      - name: Read exact original parent archives and stage clean initial-state cores
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import sys,os,time,requests,hashlib
+          from pathlib import Path as P
+          sys.path.insert(0,'research/wind-tower/cloud-completion-20261223/native-remaining-prep')
+          from prepare_native import PARENTS,file_sha
+          p=P('parents');p.mkdir()
+          for model,(aid,zh,ih,ch) in PARENTS.items():
+              f=p/(model+'.zip')
+              for attempt in range(3):
+                  url='https://api.github.com/repos/'+os.environ['GITHUB_REPOSITORY']+'/releases/assets/'+aid
+                  with requests.get(url,params={'ts':int(time.time())},headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/octet-stream','X-GitHub-Api-Version':'2022-11-28'},stream=True,timeout=(20,180)) as rr:
+                      rr.raise_for_status()
+                      with f.open('wb') as fp:
+                          for b in rr.iter_content(1024*1024):fp.write(b)
+                  if file_sha(f)==zh:break
+                  if attempt==2:raise RuntimeError('Parent archive SHA mismatch '+model)
+              print(model,f.stat().st_size,file_sha(f))
+          PY
+          python -B research/wind-tower/cloud-completion-20261223/native-remaining-prep/prepare_native.py stage parents cores
+      - uses: actions/upload-artifact@v4
+        with:
+          name: remaining-native-cores
+          path: cores/
+          retention-days: 30
+  build:
+    needs: cores
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        group: ['seismic','25','40','50']
+    name: Prepare and compute screening / ${{ matrix.group }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 601b3008f62ffe29c0f4d203305cc0eca8a7f0af
+          lfs: true
+          sparse-checkout: |
+            research/wind-tower/cloud-completion-20261223/native-remaining-prep
+            research/wind-tower/cloud-completion-20261223/seismic-results
+            research/wind-tower/cloud-completion-20261223/openfast/iec-expanded/priority-results/51299767705
+            research/wind-tower/cloud-completion-20261223/openfast/iec-expanded/sixseed-results/51336939541
+            research/wind-tower/cloud-completion-20261223/iec-wind-audit/parked-supplement-results
+            research/wind-tower/cloud-completion-20261223/abaqus-highwind-preparation/results/51351267642/channel_mapping.csv
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        if: matrix.group != 'seismic'
+        with:
+          ref: 58c0aa136c9c15f8ee569a5fb2bb82ec12abad22
+          path: methods
+          lfs: true
+          sparse-checkout: |
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/bf8_pair.py
+            research/wind-tower/simplified-study/2026-12-03/cases.csv
+            research/wind-tower/simplified-study/2026-12-03/inputs
+          sparse-checkout-cone-mode: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: remaining-native-cores
+          path: cores
+      - uses: actions/download-artifact@v4
+        if: matrix.group == '25'
+        with:
+          pattern: full-wind-u25-*-data
+          run-id: 51293370428
+          github-token: ${{ github.token }}
+          path: incoming
+      - uses: actions/download-artifact@v4
+        if: matrix.group == '40' || matrix.group == '50'
+        with:
+          pattern: sixseed-ewm-ewm-${{ matrix.group }}-s*-data
+          run-id: 51336939541
+          github-token: ${{ github.token }}
+          path: incoming
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy==2.4.6 scipy requests
+      - name: Build every candidate and verify actual numeric values
+        env:
+          GROUP: ${{ matrix.group }}
+          OPENBLAS_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '1'
+        run: |
+          if [ "$GROUP" = seismic ]; then
+            python -B research/wind-tower/cloud-completion-20261223/native-remaining-prep/prepare_native.py seismic research/wind-tower/cloud-completion-20261223/seismic-results cores research/wind-tower/cloud-completion-20261223/native-remaining-prep/I7R_reuse_verified.csv generated "R52_native_${GROUP}_${GITHUB_RUN_ID}.zip"
+          else
+            python -B research/wind-tower/cloud-completion-20261223/native-remaining-prep/prepare_native.py wind research/wind-tower/cloud-completion-20261223 cores incoming "$GROUP" methods/research/wind-tower/simplified-study/2026-12-03 methods/research/wind-tower/manuscript-history/2026-12-20-multispeed generated "R52_native_${GROUP}_${GITHUB_RUN_ID}.zip"
+          fi
+      - name: Independently materialize one standalone deck from final package
+        run: |
+          python - <<'PY'
+          import csv,zipfile,os,sys,subprocess
+          from pathlib import Path as P
+          p=P('R52_native_'+os.environ.get('GROUP','${{ matrix.group }}')+'_'+os.environ['GITHUB_RUN_ID']+'.zip')
+          with zipfile.ZipFile(p) as z:
+              z.extractall('package-readback')
+          q=P('package-readback')
+          row=next(csv.DictReader((q/'queue.csv').open()))
+          subprocess.run([sys.executable,str(q/'prepare_native.py'),'materialize','--package',str(q),'--case',row['case_id'],'--model',row['model'],'--dest','verify-one'],check=True)
+          print('Final package standalone deck verified against receipt')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: R52-native-${{ matrix.group }}-package
+          path: R52_native_*.zip
+          compression-level: 0
+          retention-days: 30
+      - name: Save one permanent release asset, not duplicate large Git blobs
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GROUP: ${{ matrix.group }}
+        run: |
+          python - <<'PY'
+          from pathlib import Path as P
+          import hashlib,json,os,requests,shutil
+          p=next(P('.').glob('R52_native_*.zip'))
+          with p.open('rb') as f:h=hashlib.file_digest(f,'sha256').hexdigest()
+          head={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'}
+          repo=os.environ['GITHUB_REPOSITORY'];release=484239687
+          rr=requests.get(f'https://api.github.com/repos/{repo}/releases/{release}',headers=head,timeout=40);rr.raise_for_status();assert rr.json()['draft'] is True
+          with p.open('rb') as f:
+              res=requests.post(f'https://uploads.github.com/repos/{repo}/releases/{release}/assets',params={'name':p.name},headers={**head,'Content-Type':'application/zip'},data=f,timeout=(30,300))
+          res.raise_for_status();a=res.json();assert a['size']==p.stat().st_size and a['state']=='uploaded'
+          assert a.get('digest')=='sha256:'+h,('server digest mismatch',a.get('digest'),h)
+          out=P('small-receipts');out.mkdir()
+          for q in P('generated').iterdir():
+              if q.is_file() and q.suffix in ('.csv','.json','.txt'):shutil.copy2(q,out/q.name)
+          (out/'package_receipt.json').write_text(json.dumps(dict(group=os.environ['GROUP'],asset_id=a['id'],release_id=release,file=p.name,bytes=a['size'],sha256=h,server_digest=a['digest'],source_run_id=os.environ['GITHUB_RUN_ID'],native_datacheck=False,native_solve=False),indent=2)+'\n')
+          print((out/'package_receipt.json').read_text())
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: R52-native-${{ matrix.group }}-receipts
+          path: small-receipts/
+          if-no-files-found: warn
+          retention-days: 90
+  archive:
+    needs: build
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/advisor-highwind-prep-20261215
+          sparse-checkout: research/wind-tower/cloud-completion-20261223/native-remaining-prep
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          pattern: R52-native-*-receipts
+          path: received
+      - name: Save all small receipts and count only completed groups
+        run: |
+          python - <<'PY'
+          from pathlib import Path as P
+          import os,json,shutil
+          root=P('research/wind-tower/cloud-completion-20261223/native-remaining-prep/results')/os.environ['GITHUB_RUN_ID'];root.mkdir(parents=True,exist_ok=False)
+          ok={}
+          for g in ('seismic','25','40','50'):
+              p=P('received')/('R52-native-'+g+'-receipts')
+              if (p/'completion.json').exists() and (p/'package_receipt.json').exists():
+                  shutil.copytree(p,root/g)
+                  ok[g]=json.loads((p/'completion.json').read_text())
+          (root/'completion.json').write_text(json.dumps(dict(verified_groups=ok,complete=len(ok)==4,native_datacheck=False,native_solve=False),indent=2)+'\n')
+          print((root/'completion.json').read_text())
+          PY
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add research/wind-tower/cloud-completion-20261223/native-remaining-prep/results/
+          git commit -m "Archive actual remaining seismic and high-wind preflight packages and BF8 screening"
+          git pull --rebase origin research/advisor-highwind-prep-20261215
+          git push origin HEAD:research/advisor-highwind-prep-20261215
+      - name: Require all 4 groups
+        run: python -c "import json,os; assert json.load(open('research/wind-tower/cloud-completion-20261223/native-remaining-prep/results/'+os.environ['GITHUB_RUN_ID']+'/completion.json'))['complete']"
