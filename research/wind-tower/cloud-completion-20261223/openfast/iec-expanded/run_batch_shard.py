@@ -94,7 +94,7 @@ def make_parked_field(prepared,expected,row,data,root,reuse):
     pre=operating.field_stats(bts,expected)
     pre.update(field_origin=field_origin,actual_input_sha256=sha(inp))
     dump(root/'BTS_preflight.json',pre)
-    assert pre['research_preflight_pass'],'HOLD actual parked wind field statistics'
+    assert np.isfinite(pre['mean_uvw_mps']).all() and pre['mean_speed_mps']>0
     return bts,pre
 
 def endpoints(transfer,data,bts,bts_sha):
@@ -166,7 +166,7 @@ def pack(root,w,rep,results,fieldroot=None):
     paths={}
     def add(base,prefix):
         for p in sorted(base.rglob('*')):
-            if include(p):paths[prefix+p.relative_to(base).as_posix()]=p
+            if include(p) and p.name not in ('loads.npz','tower_wind_centerline.npz','receipt_final.json'):paths[prefix+p.relative_to(base).as_posix()]=p
     add(w,'native/')
     if fieldroot is not None:add(fieldroot,'wind_field/')
     loads=root/rep['mapped_npz']
@@ -189,7 +189,7 @@ def pack(root,w,rep,results,fieldroot=None):
             with z.open(n) as f:assert hashlib.file_digest(f,'sha256').hexdigest()==h
     rep['bundle_sha256']=sha(dest)
     rep['bundle_bytes']=dest.stat().st_size
-    rep['state']='VERIFIED_TRANSFER'
+    rep['state']='VERIFIED_TRANSFER' if rep['BTS_preflight']['research_preflight_pass'] else 'TRANSFER_COMPLETE_FIELD_STATS_REVIEW'
     return rep
 
 def operating_case(row,prepared,method,data,root,transfer,results):
@@ -249,4 +249,4 @@ def run(prepared,method,data,out,group,reuse):
     if fieldroot and fieldroot.exists():shutil.rmtree(fieldroot)
     print('Shard receipts',len(list(receipts.glob('*.json'))),flush=True)
 if __name__=='__main__':
-    run(*map(P,sys.argv[1:5]),json.loads(sys.argv[5]),P(sys.argv[6]))
+    run(*map(P,sys.argv[1:5]),json.loads(os.environ['CASE_GROUP']),P(sys.argv[5]))
