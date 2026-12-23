@@ -1,0 +1,178 @@
+{
+  "expected_new_cases": [
+    "U50_1EWM50_S02_YM8",
+    "U50_1EWM50_S02_YP8",
+    "U50_1EWM50_S03_YM8",
+    "U50_1EWM50_S03_YP8",
+    "U50_1EWM50_S04_YM8",
+    "U50_1EWM50_S04_YP8",
+    "U50_1EWM50_S05_YM8",
+    "U50_1EWM50_S05_YP8",
+    "U50_1EWM50_S06_YM8",
+    "U50_1EWM50_S06_YP8",
+    "U40_1EWM1_S02_YM20",
+    "U40_1EWM1_S02_YP20",
+    "U40_1EWM1_S03_YM20",
+    "U40_1EWM1_S03_YP20",
+    "U40_1EWM1_S04_YM20",
+    "U40_1EWM1_S04_YP20",
+    "U40_1EWM1_S05_YM20",
+    "U40_1EWM1_S05_YP20",
+    "U40_1EWM1_S06_YM20",
+    "U40_1EWM1_S06_YP20"
+  ],
+  "verified_new_cases": {
+    "U50_1EWM50_S02_YM8": "VERIFIED_TRANSFER",
+    "U50_1EWM50_S02_YP8": "VERIFIED_TRANSFER",
+    "U50_1EWM50_S03_YM8": "VERIFIED_TRANSFER",
+    "U50_1EWM50_S03_YP8": "VERIFIED_TRANSFER",
+    "U50_1EWM50_S04_YM8": "VERIFIED_TRANSFER",
+    "U50_1EWM50_S04_YP8": "VERIFIED_TRANSFER",
+    "U50_1EWM50_S05_YM8": "VERIFIED_TRANSFER",
+    "U50_1EWM50_S05_YP8": "VERIFIED_TRANSFER",
+    "U50_1EWM50_S06_YM8": "VERIFIED_TRANSFER",
+    "U50_1EWM50_S06_YP8": "VERIFIED_TRANSFER",
+    "U40_1EWM1_S02_YM20": "VERIFIED_TRANSFER",
+    "U40_1EWM1_S02_YP20": "VERIFIED_TRANSFER",
+    "U40_1EWM1_S03_YM20": "VERIFIED_TRANSFER",
+    "U40_1EWM1_S03_YP20": "VERIFIED_TRANSFER",
+    "U40_1EWM1_S04_YM20": "VERIFIED_TRANSFER",
+    "U40_1EWM1_S04_YP20": "VERIFIED_TRANSFER",
+    "U40_1EWM1_S05_YM20": "VERIFIED_TRANSFER",
+    "U40_1EWM1_S05_YP20": "VERIFIED_TRANSFER",
+    "U40_1EWM1_S06_YM20": "VERIFIED_TRANSFER",
+    "U40_1EWM1_S06_YP20": "VERIFIED_TRANSFER"
+  },
+  "failed_new_cases": {},
+  "same_field_pairs": [
+    {
+      "speed_mps": 40,
+      "seed_index": 2,
+      "same_field_both_yaw": true,
+      "bts_hashes": [
+        "02eb0a784da371db008910b91040ce042c29b8cffffdb9baec3352a69f235bfd",
+        "02eb0a784da371db008910b91040ce042c29b8cffffdb9baec3352a69f235bfd"
+      ]
+    },
+    {
+      "speed_mps": 40,
+      "seed_index": 3,
+      "same_field_both_yaw": true,
+      "bts_hashes": [
+        "a2278b579f29a78935228fac94fc67724c92128bad6231d7a23a7381f33b66fd",
+        "a2278b579f29a78935228fac94fc67724c92128bad6231d7a23a7381f33b66fd"
+      ]
+    },
+    {
+      "speed_mps": 40,
+      "seed_index": 4,
+      "same_field_both_yaw": true,
+      "bts_hashes": [
+        "124580781a80b4334aa5f0d968618026b7fbd43a3fdc93023c4c10453fe46c9d",
+        "124580781a80b4334aa5f0d968618026b7fbd43a3fdc93023c4c10453fe46c9d"
+      ]
+    },
+    {
+      "speed_mps": 40,
+      "seed_index": 5,
+      "same_field_both_yaw": true,
+      "bts_hashes": [
+        "abba5c86053066718fa7c2799b2d4f09b0c2229c9e01569fa5cdf7cc613664c0",
+        "abba5c86053066718fa7c2799b2d4f09b0c2229c9e01569fa5cdf7cc613664c0"
+      ]
+    },
+    {
+      "speed_mps": 40,
+      "seed_index": 6,
+      "same_field_both_yaw": true,
+      "bts_hashes": [
+        "a30d612835e8d8c474a546968e140e00dacef039eb352b617cb5cfa8c628b054",
+        "a30d612835e8d8c474a546968e140e00dacef039eb352b617cb5cfa8c628b054"
+      ]
+    },
+    {
+      "speed_mps": 50,
+      "seed_index": 2,
+      "same_field_both_yaw": true,
+      "bts_hashes": [
+        "a7db37c7592d5525136a450f84814b8a360b747dcb949db552be17fe98f6d172",
+        "a7db37c7592d5525136a450f84814b8a360b747dcb949db552be17fe98f6d172"
+      ]
+    },
+    {
+      "speed_mps": 50,
+      "seed_index": 3,
+      "same_field_both_yaw": true,
+      "bts_hashes": [
+        "30561089ca71f7f62f2a5745fb06a0906816b23f6fc6670dafa7e76fb1614b88",
+        "30561089ca71f7f62f2a5745fb06a0906816b23f6fc6670dafa7e76fb1614b88"
+      ]
+    },
+    {
+      "speed_mps": 50,
+      "seed_index": 4,
+      "same_field_both_yaw": true,
+      "bts_hashes": [
+        "0dd1b1e612cf88d25969642384629d25120c6db0097ae44f02ce05aecd2f264f",
+        "0dd1b1e612cf88d25969642384629d25120c6db0097ae44f02ce05aecd2f264f"
+      ]
+    },
+    {
+      "speed_mps": 50,
+      "seed_index": 5,
+      "same_field_both_yaw": true,
+      "bts_hashes": [
+        "19642e45b6a8fe2e34f564d8f31c5a127ce59f4f20afefe7ba64eb3e1b680003",
+        "19642e45b6a8fe2e34f564d8f31c5a127ce59f4f20afefe7ba64eb3e1b680003"
+      ]
+    },
+    {
+      "speed_mps": 50,
+      "seed_index": 6,
+      "same_field_both_yaw": true,
+      "bts_hashes": [
+        "8ca1b6a6ea6ed122187c7dfe78e1c3d3975cb263b5ec04cdc6c93f1bfafa86a6",
+        "8ca1b6a6ea6ed122187c7dfe78e1c3d3975cb263b5ec04cdc6c93f1bfafa86a6"
+      ]
+    }
+  ],
+  "all_ten_pairs_verified": true,
+  "previous_seed1_cases_reused": [
+    {
+      "speed_mps": 50,
+      "seed_index": 1,
+      "yaw_deg": 8,
+      "case_id": "U50_1EWM50_S01_YP8",
+      "run_id": 51240342314,
+      "artifact_id": 17626588654
+    },
+    {
+      "speed_mps": 50,
+      "seed_index": 1,
+      "yaw_deg": -8,
+      "case_id": "U50_1EWM50_S01_YM8",
+      "run_id": 51299767705,
+      "artifact_id": 17651735789
+    },
+    {
+      "speed_mps": 40,
+      "seed_index": 1,
+      "yaw_deg": 20,
+      "case_id": "U40_1EWM1_S01_YP20",
+      "run_id": 51240342314,
+      "artifact_id": 17626597283
+    },
+    {
+      "speed_mps": 40,
+      "seed_index": 1,
+      "yaw_deg": -20,
+      "case_id": "U40_1EWM1_S01_YM20",
+      "run_id": 51299767705,
+      "artifact_id": 17651400708
+    }
+  ],
+  "new_verified_count": 20,
+  "total_count_including_previous_four": 24,
+  "complete_new_batch": true,
+  "scope": "20 new native OpenFAST and same-source tower load transfers, 10 new TurbSim fields. Reuse four earlier seed1 cases without rerunning. New native tower response channels are rotor-driven simplified ElastoDyn responses with TwrAero=False; separately integrated stationary tower drag is mapped only to Abaqus. No native full tower direct-wind response or Abaqus stress/deflection is asserted. Original bundles retained in Actions artifacts, with SHA and expiration recorded; not duplicated into Git. Seed1 native response peaks not re-extracted in this archive."
+}
