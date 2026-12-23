@@ -1,0 +1,179 @@
+{
+  "case_id": "U9.343881_NTM",
+  "speed_mps": 9.343881,
+  "model": "NTM",
+  "solver_rerun": false,
+  "native_outb_read": true,
+  "full_bts_read": true,
+  "complete_mapped_npz_read": false,
+  "scope": "Original multi-volume ZIP, member hashes, full exact BTS and OUTB read, 150x12000 loads reconstructed and RNA peaks verified; final NPZ held in separate signed archive not downloaded in this job.",
+  "archive_expected": {
+    "moment_balance_max_Nm": 5.960464477539063e-08,
+    "R47B_rounding_abs_max_N_or_Nm": 4.995614290237427e-06,
+    "RNA_Fxyz_abs_max_N": [
+      87279.52757983,
+      187215.8621027,
+      1509133.835606
+    ],
+    "RNA_Mxyz_abs_max_Nm": [
+      13778314.326643297,
+      11400339.76854137,
+      12681120.869383538
+    ],
+    "case": "9.343881-NTM",
+    "archive_tower_sha256": "d3f72b6c1489efe424025c379f4c4f561bd0d998f48ef68d25c8d849b18d8962",
+    "tower_sha256": "67ca4748101a489ea53e0f119b9a8cb2a4dcee9cb0da0fd771394ac0ad794835",
+    "outb_sha256": "415ca0965872ac6dfe658eafe22b8c17671b73c9347812d7f90525c6c33952b8",
+    "bts_sha256": "61cda188390e308fa446bdcefc125e17018ac48531b1b16159cfc70683451ef2",
+    "npz": "native-full-9.343881-NTM.npz",
+    "npz_sha256": "14986b90a17487342ce274ecd0c26c3f69aa6e9dbeee9570422df3688f417653"
+  },
+  "archive_sha256": "a400bb3a956327149ee930afe3c2e4960a5849b9aa137bc63c49974143aa9f7d",
+  "BTS": {
+    "bytes": 219828166,
+    "sha256": "61cda188390e308fa446bdcefc125e17018ac48531b1b16159cfc70683451ef2",
+    "grid": [
+      51,
+      51,
+      16
+    ],
+    "samples": 14000
+  },
+  "outb": {
+    "channels": 1387,
+    "samples": 12001,
+    "time": [
+      100.0,
+      700.0
+    ],
+    "dt": 0.05,
+    "bytes": 33335514,
+    "sha256": "415ca0965872ac6dfe658eafe22b8c17671b73c9347812d7f90525c6c33952b8"
+  },
+  "samples": [
+    {
+      "time_s": 100.0,
+      "axial_force_N": 757151.367487305,
+      "wind_mps": 8.16603536476327,
+      "rpm": 6.802538491809005,
+      "pitch_deg": 0.19216014125254932,
+      "power_kW": 3065.9556127298306
+    },
+    {
+      "time_s": 100.05,
+      "axial_force_N": 748821.423370516,
+      "wind_mps": 8.325974144558018,
+      "rpm": 6.8009067385275515,
+      "pitch_deg": 0.19657787858297623,
+      "power_kW": 3065.621282660979
+    },
+    {
+      "time_s": 100.1,
+      "axial_force_N": 745080.8612455331,
+      "wind_mps": 8.219958744719515,
+      "rpm": 6.797153705980208,
+      "pitch_deg": 0.20092198695789604,
+      "power_kW": 3065.064065879559
+    },
+    {
+      "time_s": 110.0,
+      "axial_force_N": 892588.4899664946,
+      "wind_mps": 9.057297267436297,
+      "rpm": 7.063129490857122,
+      "pitch_deg": 0.298774868826852,
+      "power_kW": 4066.048292021861
+    },
+    {
+      "time_s": 400.0,
+      "axial_force_N": 1125467.2558014896,
+      "wind_mps": 10.133323053129214,
+      "rpm": 7.373121820501243,
+      "pitch_deg": -1.143262102112432e-05,
+      "power_kW": 5732.126468466686
+    },
+    {
+      "time_s": 700.0,
+      "axial_force_N": 1220952.2974303807,
+      "wind_mps": 13.045592539671768,
+      "rpm": 8.283069037903765,
+      "pitch_deg": 0.30046833480351565,
+      "power_kW": 8062.741378432613
+    }
+  ],
+  "native_statistics": [
+    {
+      "mean": 1076393.819016601,
+      "std": 205723.47530700613,
+      "minimum": 566296.3784487528,
+      "maximum": 1509133.835605508,
+      "peak_abs": 1509133.835605508
+    },
+    {
+      "mean": -4490.724741454942,
+      "std": 17806.348075577625,
+      "minimum": -87279.52757982734,
+      "maximum": 55844.21653402654,
+      "peak_abs": 87279.52757982734
+    },
+    {
+      "mean": -111960.62040371263,
+      "std": 30400.187524406014,
+      "minimum": -187215.86210269015,
+      "maximum": -24140.126519776197,
+      "peak_abs": 187215.86210269015
+    },
+    {
+      "mean": 7804877.40871494,
+      "std": 1941901.5628777621,
+      "minimum": 2339223.772263766,
+      "maximum": 12680348.221366467,
+      "peak_abs": 12680348.221366467
+    },
+    {
+      "mean": 1637012.6852096075,
+      "std": 2971297.110407134,
+      "minimum": -6349160.025206916,
+      "maximum": 13343441.204142384,
+      "peak_abs": 13343441.204142384
+    },
+    {
+      "mean": 353751.0059489308,
+      "std": 3173862.9568591584,
+      "minimum": -9021269.830318956,
+      "maximum": 11191042.720871275,
+      "peak_abs": 11191042.720871275
+    },
+    {
+      "mean": 9.427065074255708,
+      "std": 1.9197171014857302,
+      "minimum": 2.001473871274821,
+      "maximum": 15.336827476680513,
+      "peak_abs": 15.336827476680513
+    },
+    {
+      "mean": 7.747451312426124,
+      "std": 0.6741641270358381,
+      "minimum": 6.6157027410825835,
+      "maximum": 9.289126523583894,
+      "peak_abs": 9.289126523583894
+    },
+    {
+      "mean": 0.2991072298461178,
+      "std": 0.5261767874868003,
+      "minimum": -0.00045320635406381505,
+      "maximum": 2.412183593225331,
+      "peak_abs": 2.412183593225331
+    },
+    {
+      "mean": 6351.8210271204225,
+      "std": 1882.8370309141862,
+      "minimum": 2377.9043310328175,
+      "maximum": 9681.344685100481,
+      "peak_abs": 9681.344685100481
+    }
+  ],
+  "tower_reintegrated_from_exact_BTS": true,
+  "reconstructed_values": 1800000,
+  "peak_error": 6.759336102636071e-16,
+  "state": "PASS_NATIVE_BTS_RECONSTRUCTED"
+}

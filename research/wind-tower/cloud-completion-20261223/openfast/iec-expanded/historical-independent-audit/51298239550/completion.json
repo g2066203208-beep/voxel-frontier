@@ -1,0 +1,12 @@
+{
+  "run_id": "51298239550",
+  "case_count": 12,
+  "states": {
+    "PASS_NATIVE_BTS_RECONSTRUCTED": 4,
+    "PASS_MAPPED_ARRAY_READBACK": 4,
+    "PASS_RECONSTRUCTED_150_PEAKS": 2,
+    "PARTIAL_NATIVE_CSV_VERIFIED": 2
+  },
+  "no_new_solver": true,
+  "scope": "Independent actual-byte audit; distinguish full mapped-array comparison, raw-source reconstruction, CSV-only or held cases. Not IEC certification."
+}

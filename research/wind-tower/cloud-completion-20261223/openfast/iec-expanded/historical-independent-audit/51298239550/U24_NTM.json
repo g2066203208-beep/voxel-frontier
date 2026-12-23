@@ -1,0 +1,138 @@
+{
+  "case_id": "U24_NTM",
+  "speed_mps": 24.0,
+  "model": "NTM",
+  "solver_rerun": false,
+  "native_outb_read": false,
+  "full_bts_read": false,
+  "complete_mapped_npz_read": false,
+  "scope": "Verified complete numerical rotor CSV and native completion log; rederived six RNA channels and checked all six archived peaks. Original OUTB, BTS and final mapped NPZ not located remotely; 144 tower arrays NOT independently read.",
+  "state": "PARTIAL_NATIVE_CSV_VERIFIED",
+  "csv_sha256": "af9d33e40088d1d2cd18db5fee0315175222fe3bf0f586a49719fe6fe7687ea4",
+  "log_sha256": "7241ee4d7d8c35e0dcee298c1a9754b5e6d1bfca6b460e1a9d5add8048caf2d8",
+  "samples": [
+    {
+      "time_s": 100.0,
+      "axial_force_N": 484509.89237993024,
+      "wind_mps": 19.797483384932516,
+      "rpm": 8.149320364693818,
+      "pitch_deg": 19.21860817354224,
+      "power_kW": 8497.53531384115
+    },
+    {
+      "time_s": 100.05,
+      "axial_force_N": 491621.2012916095,
+      "wind_mps": 20.09285886749641,
+      "rpm": 8.141768193581202,
+      "pitch_deg": 19.200862750479274,
+      "power_kW": 8488.33088136031
+    },
+    {
+      "time_s": 100.1,
+      "axial_force_N": 463741.8117303381,
+      "wind_mps": 19.72684216047795,
+      "rpm": 8.129391024257744,
+      "pitch_deg": 19.183117327416305,
+      "power_kW": 8469.105494162433
+    },
+    {
+      "time_s": 110.0,
+      "axial_force_N": 691288.4037666284,
+      "wind_mps": 21.971622624622164,
+      "rpm": 9.787372293518539,
+      "pitch_deg": 17.528688598994794,
+      "power_kW": 10185.286776073495
+    },
+    {
+      "time_s": 400.0,
+      "axial_force_N": 617927.223445499,
+      "wind_mps": 25.85542590279504,
+      "rpm": 10.009182356196533,
+      "pitch_deg": 21.712141906798333,
+      "power_kW": 10427.12581657809
+    },
+    {
+      "time_s": 700.0,
+      "axial_force_N": 290210.5811479208,
+      "wind_mps": 28.52917794756489,
+      "rpm": 8.716292618222562,
+      "pitch_deg": 24.086889950979874,
+      "power_kW": 9091.072750266792
+    }
+  ],
+  "native_statistics": [
+    {
+      "mean": 516308.6183175581,
+      "std": 153850.25443117862,
+      "minimum": 12594.257118431073,
+      "maximum": 1014830.0195418658,
+      "peak_abs": 1014830.0195418658
+    },
+    {
+      "mean": -57087.248725524594,
+      "std": 61861.742544348104,
+      "minimum": -356108.4253355527,
+      "maximum": 138397.49619707649,
+      "peak_abs": 356108.4253355527
+    },
+    {
+      "mean": -18196.012032034003,
+      "std": 66686.02748628178,
+      "minimum": -259415.74547336565,
+      "maximum": 197101.78405560946,
+      "peak_abs": 259415.74547336565
+    },
+    {
+      "mean": 9926421.742935102,
+      "std": 3524952.8148969803,
+      "minimum": -2354100.734510014,
+      "maximum": 21103503.77069924,
+      "peak_abs": 21103503.77069924
+    },
+    {
+      "mean": 7363055.686874644,
+      "std": 6104389.314294604,
+      "minimum": -12766295.353203349,
+      "maximum": 32798675.528048605,
+      "peak_abs": 32798675.528048605
+    },
+    {
+      "mean": -488252.7065287853,
+      "std": 6399061.422526515,
+      "minimum": -21627206.97848162,
+      "maximum": 21332121.751903646,
+      "peak_abs": 21627206.97848162
+    },
+    {
+      "mean": 24.140966072536543,
+      "std": 3.7326899122379653,
+      "minimum": 12.123577105583488,
+      "maximum": 36.110482000038246,
+      "peak_abs": 36.110482000038246
+    },
+    {
+      "mean": 9.620662574297507,
+      "std": 0.8521915936314239,
+      "minimum": 7.171593915651033,
+      "maximum": 11.75429330329364,
+      "peak_abs": 11.75429330329364
+    },
+    {
+      "mean": 21.852419214226963,
+      "std": 1.904493360083728,
+      "minimum": 17.23317298227273,
+      "maximum": 25.144372304936272,
+      "peak_abs": 25.144372304936272
+    },
+    {
+      "mean": 10021.524366065396,
+      "std": 888.1605614591376,
+      "minimum": 7446.003132199622,
+      "maximum": 12310.61992761664,
+      "peak_abs": 12310.61992761664
+    }
+  ],
+  "rna_reconstructed_values": 72000,
+  "rna_peak_normalized_error": 1.1287677786916463e-16,
+  "recorded_mapped_npz_sha256": "b8f195e17de268bdd984afa01aae5418443db603c71684026a6fa8c9bf4344af"
+}

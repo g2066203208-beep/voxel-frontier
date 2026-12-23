@@ -1,0 +1,138 @@
+{
+  "case_id": "U15_NTM",
+  "speed_mps": 15.0,
+  "model": "NTM",
+  "solver_rerun": false,
+  "native_outb_read": false,
+  "full_bts_read": false,
+  "complete_mapped_npz_read": false,
+  "scope": "Verified complete numerical rotor CSV and native completion log; rederived six RNA channels and checked all six archived peaks. Original OUTB, BTS and final mapped NPZ not located remotely; 144 tower arrays NOT independently read.",
+  "state": "PARTIAL_NATIVE_CSV_VERIFIED",
+  "csv_sha256": "f01fefb35d3cda6cb311b51a10b04dec703dd548bd9c9a89d58062d4e354cc41",
+  "log_sha256": "72f7123adcb7bd8629057e89f9b8f1cc45cb64f740dae9dca33b80aa211d12e0",
+  "samples": [
+    {
+      "time_s": 100.0,
+      "axial_force_N": 1167406.9542360052,
+      "wind_mps": 12.928349128874714,
+      "rpm": 9.082817864817775,
+      "pitch_deg": 5.366825910252167,
+      "power_kW": 9439.633578997811
+    },
+    {
+      "time_s": 100.05,
+      "axial_force_N": 1155694.0991194781,
+      "wind_mps": 13.159943959443693,
+      "rpm": 9.083153683471505,
+      "pitch_deg": 5.358632216451785,
+      "power_kW": 9428.939775809586
+    },
+    {
+      "time_s": 100.1,
+      "axial_force_N": 1151981.7452985866,
+      "wind_mps": 12.979401031824477,
+      "rpm": 9.081978318183452,
+      "pitch_deg": 5.35060239652741,
+      "power_kW": 9417.236002320251
+    },
+    {
+      "time_s": 110.0,
+      "axial_force_N": 1021443.2629843816,
+      "wind_mps": 13.977306197295631,
+      "rpm": 9.834883739844438,
+      "pitch_deg": 8.203482703944559,
+      "power_kW": 10248.263330080797
+    },
+    {
+      "time_s": 400.0,
+      "axial_force_N": 867524.5278308477,
+      "wind_mps": 16.136110364218176,
+      "rpm": 9.822727104579439,
+      "pitch_deg": 11.30086283436512,
+      "power_kW": 10230.618554820225
+    },
+    {
+      "time_s": 700.0,
+      "axial_force_N": 679558.2047771375,
+      "wind_mps": 19.583443289966514,
+      "rpm": 9.256301781334308,
+      "pitch_deg": 12.945828801729894,
+      "power_kW": 9641.805869272986
+    }
+  ],
+  "native_statistics": [
+    {
+      "mean": 809756.1221611511,
+      "std": 155161.1032764086,
+      "minimum": 365265.784561091,
+      "maximum": 1358282.5504881283,
+      "peak_abs": 1358282.5504881283
+    },
+    {
+      "mean": -19398.77212354438,
+      "std": 28689.506692069175,
+      "minimum": -151833.78451312485,
+      "maximum": 70909.73167232137,
+      "peak_abs": 151833.78451312485
+    },
+    {
+      "mean": -76907.98488763852,
+      "std": 36088.36145956339,
+      "minimum": -189607.6982380736,
+      "maximum": 33977.20312381801,
+      "peak_abs": 189607.6982380736
+    },
+    {
+      "mean": 9962627.850084191,
+      "std": 1607617.4070523232,
+      "minimum": 3844082.976185026,
+      "maximum": 15515654.35904581,
+      "peak_abs": 15515654.35904581
+    },
+    {
+      "mean": 3815287.31879569,
+      "std": 4260923.99053164,
+      "minimum": -8459313.719581734,
+      "maximum": 22143914.46286686,
+      "peak_abs": 22143914.46286686
+    },
+    {
+      "mean": 50059.72053691,
+      "std": 4474698.234742748,
+      "minimum": -14335717.318631701,
+      "maximum": 13505883.943298902,
+      "peak_abs": 14335717.318631701
+    },
+    {
+      "mean": 15.11165734158036,
+      "std": 2.6220588058925696,
+      "minimum": 5.67073615484456,
+      "maximum": 23.09618646636924,
+      "peak_abs": 23.09618646636924
+    },
+    {
+      "mean": 9.631123688392924,
+      "std": 0.3896915935696145,
+      "minimum": 8.469210020723684,
+      "maximum": 10.669997567938344,
+      "peak_abs": 10.669997567938344
+    },
+    {
+      "mean": 11.14319560118803,
+      "std": 2.4528289116696023,
+      "minimum": 4.284602833097658,
+      "maximum": 15.02407729725889,
+      "peak_abs": 15.02407729725889
+    },
+    {
+      "mean": 10005.221096073383,
+      "std": 488.17484386585045,
+      "minimum": 7222.689358043239,
+      "maximum": 11116.12486882301,
+      "peak_abs": 11116.12486882301
+    }
+  ],
+  "rna_reconstructed_values": 72000,
+  "rna_peak_normalized_error": 4.992445388440845e-16,
+  "recorded_mapped_npz_sha256": "d193d8ab0bd209873aaf1126dd60a9044e3dfa917478e3e8e6d191ec98aef4ce"
+}
