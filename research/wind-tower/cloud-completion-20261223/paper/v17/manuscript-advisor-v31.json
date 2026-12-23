@@ -12914,6 +12914,42 @@
           "has_math": false
         },
         {
+          "id": "v17-three-load-frames",
+          "kind": "text",
+          "style": "Normal",
+          "has_math": false,
+          "has_media": false,
+          "text": "为核实局部加厚效果是否仅出现在个别峰时，在五档正常湍流单风、EQ07单震、五档风震罕遇研究组合及额定风多遇研究组合中，对原构造与IR120各250个共同保存时刻进行逐帧比较，共形成3000对数据。额定单风沿用同初态下有符号扰动分离结果，其他工况采用已有独立模态动力步。各区最大应力在对应区域内分别搜索，并非同一积分点的应力。结果显示，全部3000对数据中，内环加厚后法兰全区最大等效应力均下降、外缘最大等效应力均上升，混凝土顶节最大主应力均下降；钢塔底节最大等效应力在2994对数据中下降。12对工况的全区峰值降幅为6.176%～6.314%，外缘峰值增幅为5.339%～9.194%。由此可知，加厚对所考察工况的主要作用是局部应力重分布，而非各区域应力同步降低。",
+          "evidence_scope": {
+            "kind": "paired archived Abaqus output frame audit, not new solver results",
+            "source": "research/wind-tower/cloud-completion-20261223/joint-three-load-audit/group_summary.json"
+          }
+        },
+        {
+          "id": "v17-three-load-location",
+          "kind": "text",
+          "style": "Normal",
+          "has_math": false,
+          "has_media": false,
+          "text": "进一步依据法兰积分点半径识别全区最大等效应力的控制区。额定单风逐帧资料未完整记录控制点半径，故区带统计仅纳入其余2750对数据。沿用半径1.70～1.80 m的内侧传力带及半径不小于2.35 m的外缘定义，原构造有1956个保存帧的全区最大值位于内侧传力带，IR120相应数量为2750，794对保存帧的控制区带发生变化。外缘应力升高并未使其成为全区最大应力控制区域。该变化仅反映给定模型下的极值位置，不代表塑性区扩展或破坏部位转移。",
+          "evidence_scope": {
+            "kind": "paired archived Abaqus output frame audit, not new solver results",
+            "source": "research/wind-tower/cloud-completion-20261223/joint-three-load-audit/group_summary.json"
+          }
+        },
+        {
+          "id": "v17-three-load-nominal",
+          "kind": "text",
+          "style": "Normal",
+          "has_math": false,
+          "has_media": false,
+          "text": "考虑毛坯厚度对应的315 MPa和295 MPa名义强度，全区峰值应力比在12对工况中均略有升高。逐帧比较中，名义应力比升高、降低的配对数量分别为1923和1076，另有1对在1×10⁻⁶的比较容差内。EQ07单震的250对保存帧中231对名义应力比降低，但峰值应力比仍由1.074235升至1.074644。因此，评价局部改进时应同时报告全窗峰值、区域应力分布和名义应力比，不能仅以应力降低或某些时刻应力比降低认定承载能力提高。保存帧计数不等同于持续时间；模态线性扰动的应力筛查不作为实际屈服或损伤判据。",
+          "evidence_scope": {
+            "kind": "paired archived Abaqus output frame audit, not new solver results",
+            "source": "research/wind-tower/cloud-completion-20261223/joint-three-load-audit/group_summary.json"
+          }
+        },
+        {
           "kind": "h2",
           "text": "5.5 可能破坏形式与模型适用范围",
           "id": "reset-risk",
@@ -14108,7 +14144,7 @@
     "version": "V31-R52-17",
     "date": "2026-12-23",
     "base_commit": "58c0aa136c9c15f8ee569a5fb2bb82ec12abad22",
-    "scope": "继承V16六章结构；补充已核验ETM、停驻原生OpenFAST结果、九情景直接反应谱、63纯震和126风震BF8筛选、既有结合部初态证据及异常限制。仅研究源稿，待最终图表排版和精细有限元。；第五章补充基于96点初始轴向应力的全环逐点复核。",
+    "scope": "继承V16六章结构；补充已核验ETM、停驻原生OpenFAST结果、九情景直接反应谱、63纯震和126风震BF8筛选、既有结合部初态证据及异常限制。仅研究源稿，待最终图表排版和精细有限元。；第五章补充基于96点初始轴向应力的全环逐点复核。；按导师A11、A36—A38完成12对单风、单震、组合工况的3000对保存帧应力重分布、控制区带与名义应力比复核。",
     "evidence": "research/wind-tower/cloud-completion-20261223"
   },
   "publication_state": {
