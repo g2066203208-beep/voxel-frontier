@@ -1,0 +1,130 @@
+name: Recover existing 10 m/s native results without rerun
+on:
+  push:
+    branches: [research/advisor-highwind-prep-20261215]
+    paths: ['.github/workflows/iec-recover-10mps-20261223.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+jobs:
+  recover:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        case_id: [U10_NTM_S01, U10_1ETM_S01]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: a85fc7fbdd93c2c01efd3e1ffb70d80ccb65422c
+          path: research-code
+          sparse-checkout: research/wind-tower/cloud-completion-20261223/openfast/iec-expanded
+      - uses: actions/checkout@v4
+        with:
+          ref: 617f15d48c15bbdc6d715b50490b20ae61ecf6b2
+          path: source-repo
+          lfs: true
+          sparse-checkout: |
+            public/thesis-studio/wind-figures/tower-drag/calculate_tower_drag.py
+            public/thesis-studio/wind-figures/tower-drag/geometry.csv
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 1ccaaa80941d083cb1488e4949b4c184c413a598
+          path: method-repo
+          lfs: true
+          sparse-checkout: |
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/native.py
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/restore.py
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/bts.py
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/bf8_pair.py
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/transfer.py
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/tower/tower.py
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/new21/wind/transfer_new_wind.py
+            research/wind-tower/simplified-study/2026-12-03/inputs/simple_modes.npz
+          sparse-checkout-cone-mode: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: iec-expanded-${{ matrix.case_id }}-diagnostic
+          run-id: 51282257976
+          github-token: ${{ github.token }}
+          path: diagnostic
+      - uses: actions/download-artifact@v4
+        with:
+          name: iec-expanded-${{ matrix.case_id }}-BTS
+          run-id: 51282257976
+          github-token: ${{ github.token }}
+          path: field
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy==2.4.6 scipy==1.17.1
+      - name: Recover original 150-channel loads, no native solver calls
+        shell: pwsh
+        run: |
+          $ErrorActionPreference="Stop"
+          python -B research-code/research/wind-tower/cloud-completion-20261223/openfast/iec-expanded/recover_pilot_loads.py source-repo method-repo/research/wind-tower/manuscript-history/2026-12-20-multispeed DATA diagnostic field WORK result ${{ matrix.case_id }}
+          if ($LASTEXITCODE -ne 0) {throw "Recovery failed: $LASTEXITCODE"}
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: recovered-${{ matrix.case_id }}
+          path: result/
+          retention-days: 90
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: recovery-diagnostic-${{ matrix.case_id }}
+          path: |
+            WORK/native-full-*/*.json
+            WORK/native-full-*/*.log
+          if-no-files-found: warn
+  archive:
+    if: always()
+    needs: recover
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/advisor-highwind-prep-20261215
+          sparse-checkout: research/wind-tower/cloud-completion-20261223/openfast/iec-expanded
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          pattern: recovered-U10*
+          path: incoming
+      - name: Archive and verify both recovered results
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib,json,shutil,zipfile,os
+          def sha(p):
+              with p.open('rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()
+          root=Path('research/wind-tower/cloud-completion-20261223/openfast/iec-expanded/recovery-results')/os.environ['GITHUB_RUN_ID'];root.mkdir(parents=True,exist_ok=True)
+          ok=[]
+          for cid in ('U10_NTM_S01','U10_1ETM_S01'):
+              p=Path('incoming/recovered-'+cid)
+              if not p.is_dir():continue
+              x=json.loads((p/'report.json').read_text())
+              assert x['case_id']==cid and x['source_run_id']==os.environ['GITHUB_RUN_ID']
+              assert x['native_source_run_id']=='51282257976' and not x['native_solver_rerun'] and not x['turbsim_rerun']
+              assert x['transfer']['name_count']==150 and x['transfer']['time_count']==12000
+              assert sha(p/'loads.npz')==x['mapped_npz_sha256']
+              assert sha(p/'native_evidence.zip')==x['evidence_zip_sha256']
+              with zipfile.ZipFile(p/'native_evidence.zip') as z:assert z.testzip() is None
+              dst=root/cid;dst.mkdir(exist_ok=True)
+              for n in ('report.json','loads.npz','native_evidence.zip'):shutil.copy2(p/n,dst/n)
+              ok.append(cid)
+          (root/'completion.json').write_text(json.dumps(dict(run_id=os.environ['GITHUB_RUN_ID'],native_source_run_id='51282257976',verified_cases=ok,complete=len(ok)==2,scope='Recover original native output and BTS; no TurbSim or OpenFAST rerun'),indent=2)+'\n')
+          PY
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add research/wind-tower/cloud-completion-20261223/openfast/iec-expanded/recovery-results/
+          git diff --cached --quiet || git commit -m "Archive recovered original 10 m/s wind loads"
+          git pull --rebase origin research/advisor-highwind-prep-20261215
+          git push origin HEAD:research/advisor-highwind-prep-20261215
+      - name: Require both recovered loads
+        run: python -c "import os,json; assert json.load(open('research/wind-tower/cloud-completion-20261223/openfast/iec-expanded/recovery-results/'+os.environ['GITHUB_RUN_ID']+'/completion.json'))['complete']"
