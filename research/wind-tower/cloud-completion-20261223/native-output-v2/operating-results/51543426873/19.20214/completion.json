@@ -1,0 +1,22 @@
+{
+  "verified_candidates": 4,
+  "priority_standalone_decks": 0,
+  "native_datacheck": false,
+  "native_solve": false,
+  "speed_mps": 19.20214,
+  "verified_wind_cases": 2,
+  "verified_values": 3600000,
+  "provenance": {
+    "NTM": {
+      "state": "PASS_NATIVE_BTS_RECONSTRUCTED",
+      "exported_load_sha256": "2e1c0c7411c8b9f2f557e0df4681951a8b35d86d1cb3c6bb16d3df0355d429c9",
+      "scope": "Original multi-volume ZIP, member hashes, full exact BTS and OUTB read, 150x12000 loads reconstructed and RNA peaks verified; final NPZ held in separate signed archive not downloaded in this job."
+    },
+    "ETM": {
+      "state": "PASS_NATIVE_BTS_RECONSTRUCTED",
+      "exported_load_sha256": "d89338a474eb39cbdd5ec823d5b2ad09b4deb0cf5156e58bcb5567e34094f527",
+      "scope": "Original multi-volume ZIP, member hashes, full exact BTS and OUTB read, 150x12000 loads reconstructed and RNA peaks verified; final NPZ held in separate signed archive not downloaded in this job."
+    }
+  },
+  "solvers_rerun": 0
+}

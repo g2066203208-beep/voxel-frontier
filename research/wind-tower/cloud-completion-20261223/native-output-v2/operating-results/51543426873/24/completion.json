@@ -1,0 +1,14 @@
+{
+  "verified_candidates": 4,
+  "priority_standalone_decks": 0,
+  "native_datacheck": false,
+  "native_solve": false,
+  "speed_mps": 24.0,
+  "verified_wind_cases": 2,
+  "verified_values": 3600000,
+  "provenance": {
+    "source_package_sha256": "2f9d9bdc4835b46b8ae36fb48d00738a1fd9a9de5460701db2cc415d2f2a29c5",
+    "source": "verified synchronized NTM and existing ETM package"
+  },
+  "solvers_rerun": 0
+}

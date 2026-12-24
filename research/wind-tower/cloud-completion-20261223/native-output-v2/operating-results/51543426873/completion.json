@@ -1,0 +1,124 @@
+{
+  "verified_speeds": {
+    "9.343881": {
+      "verified_candidates": 4,
+      "priority_standalone_decks": 0,
+      "native_datacheck": false,
+      "native_solve": false,
+      "speed_mps": 9.343881,
+      "verified_wind_cases": 2,
+      "verified_values": 3600000,
+      "provenance": {
+        "NTM": {
+          "state": "PASS_NATIVE_BTS_RECONSTRUCTED",
+          "exported_load_sha256": "fd6b382d3e3778e6092ff8fc802b4dbb531f8b537f1228f2f91fef45eb9a9db6",
+          "scope": "Original multi-volume ZIP, member hashes, full exact BTS and OUTB read, 150x12000 loads reconstructed and RNA peaks verified; final NPZ held in separate signed archive not downloaded in this job."
+        },
+        "ETM": {
+          "state": "PASS_NATIVE_BTS_RECONSTRUCTED",
+          "exported_load_sha256": "c90daa8bbb2c0cd02ffc9ec8b02d90b613b7231602cedf622bff7f3d04ba3e71",
+          "scope": "Original multi-volume ZIP, member hashes, full exact BTS and OUTB read, 150x12000 loads reconstructed and RNA peaks verified; final NPZ held in separate signed archive not downloaded in this job."
+        }
+      },
+      "solvers_rerun": 0
+    },
+    "10": {
+      "verified_candidates": 4,
+      "priority_standalone_decks": 0,
+      "native_datacheck": false,
+      "native_solve": false,
+      "speed_mps": 10.0,
+      "verified_wind_cases": 2,
+      "verified_values": 3600000,
+      "provenance": {
+        "NTM": {
+          "state": "PASS_MAPPED_ARRAY_READBACK",
+          "exported_load_sha256": "ae45716d9b025279d010c563a18cc5f46690d962f320683d58ca6a19648f2989",
+          "scope": "All mapped values independently reconstructed from OUTB and exact archived tower endpoints; full BTS was verified during recovery run 51293221161, not redownloaded here."
+        },
+        "ETM": {
+          "state": "PASS_MAPPED_ARRAY_READBACK",
+          "exported_load_sha256": "c8630303aa7d8764e0b505e20677692613e15e35a07033efc695c90bcb910816",
+          "scope": "All mapped values independently reconstructed from OUTB and exact archived tower endpoints; full BTS was verified during recovery run 51293221161, not redownloaded here."
+        }
+      },
+      "solvers_rerun": 0
+    },
+    "11.4": {
+      "verified_candidates": 4,
+      "priority_standalone_decks": 0,
+      "native_datacheck": false,
+      "native_solve": false,
+      "speed_mps": 11.4,
+      "verified_wind_cases": 2,
+      "verified_values": 3600000,
+      "provenance": {
+        "NTM": {
+          "state": "PASS_RECONSTRUCTED_150_PEAKS",
+          "exported_load_sha256": "d168330f7e897b5c081b66404ecfeb36d4aec998997c323517e9e337bcccb370",
+          "scope": "Read exact historical global-axis OUTB used by original FE transfer, reconstructed 150x12000, checked every archived channel peak; original Abaqus amplitude deck not downloaded here, no claim of fresh pointwise deck comparison."
+        },
+        "ETM": {
+          "state": "PASS_RECONSTRUCTED_150_PEAKS",
+          "exported_load_sha256": "05b63677ba9f525fb869f8a0a5d3f9f176820120c6f531d7194ad8644b964f71",
+          "scope": "Read exact historical global-axis OUTB used by original FE transfer, reconstructed 150x12000, checked every archived channel peak; original Abaqus amplitude deck not downloaded here, no claim of fresh pointwise deck comparison."
+        }
+      },
+      "solvers_rerun": 0
+    },
+    "15": {
+      "verified_candidates": 4,
+      "priority_standalone_decks": 0,
+      "native_datacheck": false,
+      "native_solve": false,
+      "speed_mps": 15.0,
+      "verified_wind_cases": 2,
+      "verified_values": 3600000,
+      "provenance": {
+        "source_package_sha256": "543114a97ee840cb723f04d6ecc85411cba6aadf8199418e5b8b496e01200d95",
+        "source": "verified synchronized NTM and existing ETM package"
+      },
+      "solvers_rerun": 0
+    },
+    "19.20214": {
+      "verified_candidates": 4,
+      "priority_standalone_decks": 0,
+      "native_datacheck": false,
+      "native_solve": false,
+      "speed_mps": 19.20214,
+      "verified_wind_cases": 2,
+      "verified_values": 3600000,
+      "provenance": {
+        "NTM": {
+          "state": "PASS_NATIVE_BTS_RECONSTRUCTED",
+          "exported_load_sha256": "2e1c0c7411c8b9f2f557e0df4681951a8b35d86d1cb3c6bb16d3df0355d429c9",
+          "scope": "Original multi-volume ZIP, member hashes, full exact BTS and OUTB read, 150x12000 loads reconstructed and RNA peaks verified; final NPZ held in separate signed archive not downloaded in this job."
+        },
+        "ETM": {
+          "state": "PASS_NATIVE_BTS_RECONSTRUCTED",
+          "exported_load_sha256": "d89338a474eb39cbdd5ec823d5b2ad09b4deb0cf5156e58bcb5567e34094f527",
+          "scope": "Original multi-volume ZIP, member hashes, full exact BTS and OUTB read, 150x12000 loads reconstructed and RNA peaks verified; final NPZ held in separate signed archive not downloaded in this job."
+        }
+      },
+      "solvers_rerun": 0
+    },
+    "24": {
+      "verified_candidates": 4,
+      "priority_standalone_decks": 0,
+      "native_datacheck": false,
+      "native_solve": false,
+      "speed_mps": 24.0,
+      "verified_wind_cases": 2,
+      "verified_values": 3600000,
+      "provenance": {
+        "source_package_sha256": "2f9d9bdc4835b46b8ae36fb48d00738a1fd9a9de5460701db2cc415d2f2a29c5",
+        "source": "verified synchronized NTM and existing ETM package"
+      },
+      "solvers_rerun": 0
+    }
+  },
+  "verified_candidates": 24,
+  "complete": true,
+  "native_datacheck": false,
+  "native_solve": false
+}

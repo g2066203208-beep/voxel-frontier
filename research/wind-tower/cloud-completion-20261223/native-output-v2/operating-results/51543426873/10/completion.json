@@ -1,0 +1,22 @@
+{
+  "verified_candidates": 4,
+  "priority_standalone_decks": 0,
+  "native_datacheck": false,
+  "native_solve": false,
+  "speed_mps": 10.0,
+  "verified_wind_cases": 2,
+  "verified_values": 3600000,
+  "provenance": {
+    "NTM": {
+      "state": "PASS_MAPPED_ARRAY_READBACK",
+      "exported_load_sha256": "ae45716d9b025279d010c563a18cc5f46690d962f320683d58ca6a19648f2989",
+      "scope": "All mapped values independently reconstructed from OUTB and exact archived tower endpoints; full BTS was verified during recovery run 51293221161, not redownloaded here."
+    },
+    "ETM": {
+      "state": "PASS_MAPPED_ARRAY_READBACK",
+      "exported_load_sha256": "c8630303aa7d8764e0b505e20677692613e15e35a07033efc695c90bcb910816",
+      "scope": "All mapped values independently reconstructed from OUTB and exact archived tower endpoints; full BTS was verified during recovery run 51293221161, not redownloaded here."
+    }
+  },
+  "solvers_rerun": 0
+}

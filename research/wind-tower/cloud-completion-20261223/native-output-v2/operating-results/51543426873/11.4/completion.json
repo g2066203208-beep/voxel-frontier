@@ -1,0 +1,22 @@
+{
+  "verified_candidates": 4,
+  "priority_standalone_decks": 0,
+  "native_datacheck": false,
+  "native_solve": false,
+  "speed_mps": 11.4,
+  "verified_wind_cases": 2,
+  "verified_values": 3600000,
+  "provenance": {
+    "NTM": {
+      "state": "PASS_RECONSTRUCTED_150_PEAKS",
+      "exported_load_sha256": "d168330f7e897b5c081b66404ecfeb36d4aec998997c323517e9e337bcccb370",
+      "scope": "Read exact historical global-axis OUTB used by original FE transfer, reconstructed 150x12000, checked every archived channel peak; original Abaqus amplitude deck not downloaded here, no claim of fresh pointwise deck comparison."
+    },
+    "ETM": {
+      "state": "PASS_RECONSTRUCTED_150_PEAKS",
+      "exported_load_sha256": "05b63677ba9f525fb869f8a0a5d3f9f176820120c6f531d7194ad8644b964f71",
+      "scope": "Read exact historical global-axis OUTB used by original FE transfer, reconstructed 150x12000, checked every archived channel peak; original Abaqus amplitude deck not downloaded here, no claim of fresh pointwise deck comparison."
+    }
+  },
+  "solvers_rerun": 0
+}
