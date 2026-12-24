@@ -97,8 +97,7 @@ def retrieve(key,rec,meta,oldroot,old,periods,rawroot):
     orig=oldroot/'records'/key
     oldrep=old.get(key)
     archive_sha=None
-    if all((orig/n).is_file() for n in rec['files']):
-        assert oldrep is not None and oldrep['sha256']==rec['sha256'] and oldrep['files']==rec['files']
+    if all((orig/n).is_file() for n in rec['files']) and oldrep is not None and oldrep['sha256']==rec['sha256'] and oldrep['files']==rec['files']:
         raw=[(orig/n).read_bytes() for n in rec['files']]
         state='REUSE_ARCHIVED_ASC'
         archive_sha=oldrep['sha256']
@@ -121,7 +120,8 @@ def retrieve(key,rec,meta,oldroot,old,periods,rawroot):
     assert h[0]['DATE_TIME_FIRST_SAMPLE_YYYYMMDD_HHMMSS']==h[1]['DATE_TIME_FIRST_SAMPLE_YYYYMMDD_HHMMSS']
     assert h[0]['DATE_TIME_FIRST_SAMPLE_PRECISION']==h[1]['DATE_TIME_FIRST_SAMPLE_PRECISION']
     a=np.stack(arr,axis=1)
-    if state=='REUSE_ARCHIVED_ASC':
+    if (orig/'pair_mps2.npz').is_file():
+        assert oldrep is not None and oldrep['files']==rec['files']
         with np.load(orig/'pair_mps2.npz',allow_pickle=False) as z:
             assert float(z['dt'])==DT and np.array_equal(a[:,0],z['a']) and np.array_equal(a[:,1],z['b'])
     pga=float(np.max(abs(a)));assert abs(pga-rec['pga_actual_mps2'])<1e-7
@@ -142,7 +142,7 @@ def retrieve(key,rec,meta,oldroot,old,periods,rawroot):
     for n,b in zip(rec['files'],raw):(rid/n).write_bytes(b)
     np.savez_compressed(rid/'base_pair_mps2.npz',dt=DT,raw_uv=a,global_xz=x,azimuth_deg=az,rotation=R)
     receipt=dict(record=key,event=q['esm_event_id'],station=q['station_code'],network=q['network_code'],source_state=state,source_url=rec['url'],
-                 prior_archive_sha256=rec['sha256'],source_archive_sha256=archive_sha,archive_hash_matches_prior=archive_sha==rec['sha256'],
+                 prior_archive_sha256=rec['sha256'],source_archive_sha256=archive_sha,archive_hash_matches_prior=archive_sha==rec['sha256'],archived_numeric_pair_compared=(orig/'pair_mps2.npz').is_file(),archived_source_zip_sha256=oldrep['sha256'] if oldrep else None,
                  files=rec['files'],ASC_sha256=[sha(b) for b in raw],npz_sha256=fsha(rid/'base_pair_mps2.npz'),
                  azimuth_deg=az.tolist(),inclination_deg=inc.tolist(),rotation=R.tolist(),vs30_mps=float(q['preferred_vs30_m_s']),
                  catalog_quality=q['quality_class'],magnitude_Mw=q['mw'],epicentral_distance_km=q['epi_dist'],
