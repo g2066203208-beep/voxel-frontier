@@ -1,0 +1,218 @@
+name: ESM actual nine-suite earthquake check
+on:
+  workflow_dispatch:
+  push:
+    branches: ['research/advisor-highwind-prep-20261215']
+    paths: ['.github/workflows/esm-actual-nine-suites-20261224.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Download and verify real earthquake pairs
+        run: |
+          pip install -q numpy pandas scipy requests
+          cat > screen.py <<'PY'
+          import io, re, json, zipfile, itertools
+          from pathlib import Path
+          import numpy as np
+          import pandas as pd
+          from scipy.optimize import milp, Bounds, LinearConstraint
+          out=Path('evidence')
+          points=np.array([6.703760809814306,6.680472977486806,1.7405228530650605,1.487696747894909,1.1663303747419493,1.0513588813541501,0.9354536950420954,0.4440103010389841,0.4139929621196439,0.3420791571169569])
+          modes=[1,2,4,6,7,9,10,14,16,19]
+          scenarios={'I6F':(.18,.04,.35),'I6D':(.05*9.80665,.12,.35),'I6R':(1.25,.28,.4),'I7F':(.35,.08,.35),'I7D':(.10*9.80665,.23,.35),'I7R':(2.2,.5,.4),'I8F':(.70,.16,.35),'I8D':(.20*9.80665,.45,.35),'I8R':(4.,.90,.4)}
+          def norm(x): return re.sub(r'[^a-z0-9]','',str(x).lower())
+          def target(t,a,tg):
+              if t<=tg: y=1
+              elif t<=5*tg: y=(tg/t)**.9
+              elif t<=6: y=5**(-.9)-.02*(t-5*tg)
+              else: y=(5**(-.9)-.02*(6-5*tg))*(6/t)**2
+              return y*a*9.80665
+          import requests, hashlib, concurrent.futures, math
+          out.mkdir(exist_ok=True)
+          fields=['esm_event_id','event_time','mw','emec_mw','fm_type_code','network_code','station_code','location_code','channel_code','preferred_vs30_m_s','epi_dist','rup_dist','web_availability_code','u_channel_code','v_channel_code','w_channel_code','u_inclination_deg','v_inclination_deg','w_inclination_deg','u_azimuth_deg','v_azimuth_deg','w_azimuth_deg','processing_status','quality_class','processing_type','u_hp','v_hp','w_hp','u_pga','v_pga','w_pga','rotD50_pga','u_T90','v_T90','rotD50_T90']
+          periods=['0_250','0_300','0_350','0_400','0_450','0_500','0_600','0_700','0_750','0_800','0_900','1_000','1_200','1_400','1_600','1_800','2_000','2_500','3_000','3_500','4_000','4_500','5_000','6_000','7_000','8_000','9_000','10_000']
+          fields += ['rotd50_t'+p for p in periods]
+          url='https://esm-db.eu/esmws/flatfile/1/query'
+          r=requests.get(url,params={'min-magnitude':'5.5','min-vs30':'250','max-vs30':'600','quality-class':'BEST,GOOD','late-triggered':'N','include-fields':','.join(fields),'spectra':'SA'},timeout=150)
+          r.raise_for_status()
+          (out/'candidate_table.csv').write_bytes(r.content)
+          print('TABLE',r.url,hashlib.sha256(r.content).hexdigest(),flush=True)
+          df=pd.read_csv(io.BytesIO(r.content),sep=';',dtype=str).fillna('')
+          T=np.array([float(p.replace('_','.')) for p in periods])
+          def num(x):
+              try:return float(x)
+              except:return np.nan
+          new=[];counts={}
+          for _,q in df.iterrows():
+              q=q.to_dict()
+              pga=max(abs(num(q['u_pga'])),abs(num(q['v_pga'])))/100
+              hp=[num(q['u_hp']),num(q['v_hp'])]
+              inc=[num(q['u_inclination_deg']),num(q['v_inclination_deg'])]
+              az=[num(q['u_azimuth_deg']),num(q['v_azimuth_deg'])]
+              if not np.isfinite(pga) or pga<=0 or not all(np.isfinite(h) and 0<=h<=1/max(points) for h in hp):continue
+              if not all(np.isfinite(i) and abs(i-90)<=10 for i in inc):continue
+              if not all(np.isfinite(a) for a in az) or abs((az[0]-az[1])%180-90)>10:continue
+              vals=np.array([num(q['rotd50_t'+p]) for p in periods])/100
+              if not np.all(np.isfinite(vals)&(vals>0)):continue
+              spec=np.exp(np.interp(np.log(points),np.log(T),np.log(vals)))
+              rec='.'.join(q[k] for k in ('esm_event_id','network_code','station_code','location_code','channel_code','processing_type'))
+              new.append(dict(event=q['esm_event_id'],record=rec,station=q['station_code'],pga_table_mps2=pga,spec=spec,**q))
+          new=list({x['record']:x for x in new}.values())
+          print('ELIGIBLE',len(new),'events',len({x['event'] for x in new}),'example',str(new[:1])[:1000],flush=True)
+          from scipy.sparse import csr_matrix
+          reports=[]
+          # For each hazard level use the same seven events and records across intensities.
+          # Primary criterion: match all three spectra simultaneously, preferentially all three multipliers modest.
+          for level in ('F','D','R'):
+              ids=[f'I{i}{level}' for i in (6,7,8)]
+              pgas=np.array([scenarios[s][0] for s in ids])
+              goals=np.stack([[target(t,scenarios[s][1],scenarios[s][2]) for t in points] for s in ids])
+              allc=[]
+              for x in new:
+                  ks=pgas/x['pga_table_mps2']
+                  ratios=ks[:,None]*x['spec'][None,:]/goals
+                  allc.append(dict(**x,ks=ks,ratios=ratios,err=np.max(np.abs(ratios-1)),scl=np.mean(np.abs(np.log(ks)))))
+              trials=[]
+              for lower,upper in [(1/3,3),(.25,4),(.1,10)]:
+                  elig=[x for x in allc if min(x['ks'])>=lower and max(x['ks'])<=upper]
+                  keep=[]
+                  for ev in sorted({x['event'] for x in elig}):
+                      group=[x for x in elig if x['event']==ev]
+                      chosen=sorted(group,key=lambda z:z['err']+.1*z['scl'])[:15]
+                      chosen+=sorted(group,key=lambda z:z['ratios'][0,0])[:4]+sorted(group,key=lambda z:-z['ratios'][0,0])[:4]
+                      chosen+=sorted(group,key=lambda z:z['scl'])[:4]
+                      keep.extend({x['record']:x for x in chosen}.values())
+                  n=len(keep)
+                  if len({x['event'] for x in keep})<7:
+                      trials.append(dict(lower=lower,upper=upper,n=n,status='fewer than 7 events'));continue
+                  R=np.stack([x['ratios'].ravel() for x in keep],axis=1)/7
+                  A=[];lo=[];hi=[]
+                  def row(a,l=-np.inf,h=np.inf): A.append(a);lo.append(l);hi.append(h)
+                  row(np.r_[np.ones(n),0],7,7)
+                  for ev in sorted({x['event'] for x in keep}):
+                      row(np.r_[np.array([x['event']==ev for x in keep],float),0],h=1)
+                  for z in R:
+                      row(np.r_[z,-1],h=1);row(np.r_[-z,-1],h=-1)
+                  opt=milp(np.r_[np.zeros(n),1],integrality=np.r_[np.ones(n),0],bounds=Bounds(np.zeros(n+1),np.r_[np.ones(n),np.inf]),constraints=LinearConstraint(csr_matrix(A),lo,hi),options={'time_limit':45,'mip_rel_gap':.01})
+                  idx=np.flatnonzero(opt.x[:n]>.5) if opt.x is not None else []
+                  ratios=R[:,idx].sum(axis=1) if len(idx) else np.full(30,np.nan)
+                  err=max(abs(ratios-1)) if len(idx) else np.inf
+                  ok=len(idx)==7 and len({keep[i]['event'] for i in idx})==7 and err<=.200001
+                  trials.append(dict(lower=lower,upper=upper,n=n,eligible=len(elig),solver_status=str(opt.message),max_error_pct=float(err*100) if np.isfinite(err) else None,pass_preliminary=bool(ok)))
+                  if not ok:continue
+                  # Prefer near-unity compromise while ensuring no worse than optimal max-error + 2 percentage points, capped at 20%.
+                  cap=min(.20,err+.02)
+                  res=milp(np.r_[[x['scl']+.10*min(x['err'],5) for x in keep],0],integrality=np.r_[np.ones(n),0],bounds=Bounds(np.zeros(n+1),np.r_[np.ones(n),cap]),constraints=LinearConstraint(csr_matrix(A),lo,hi),options={'time_limit':25,'mip_rel_gap':.02})
+                  ix=np.flatnonzero(res.x[:n]>.5) if res.x is not None else []
+                  if len(ix)==7 and len({keep[i]['event'] for i in ix})==7 and max(abs(R[:,ix].sum(axis=1)-1))<=cap+1e-6:
+                      idx=ix;ratios=R[:,idx].sum(axis=1)
+                  means=ratios.reshape(3,10)*100
+                  selected=[]
+                  for i in idx:
+                      x=keep[i]
+                      selected.append({**{key:val for key,val in x.items() if key not in ('spec','ks','ratios')},'scales_by_scenario':dict(zip(ids,x['ks'].tolist())),'individual_ratios_pct':dict(zip(ids,(x['ratios']*100).tolist()))})
+                  reports.append(dict(level=level,scenarios=ids,pga_targets_mps2=pgas.tolist(),trials=trials,selected_count=7,mean_error_pct=dict(zip(ids,np.max(abs(means-100),axis=1).tolist())),mean_ratios_pct=dict(zip(ids,means.tolist())),selection=selected,pass_preliminary=True))
+                  break
+              else:reports.append(dict(level=level,scenarios=ids,trials=trials,selected_count=0,pass_preliminary=False))
+              print('LEVEL',level,'PASS' if reports[-1]['pass_preliminary'] else 'NO PASS',reports[-1].get('mean_error_pct'),flush=True)
+              (out/'matched_suites_report.json').write_text(json.dumps(reports,indent=2,ensure_ascii=False,default=str))
+          from scipy.signal import lsim
+          def parse(raw):
+              header={};nums=[]
+              for line in raw.decode('ascii','replace').splitlines():
+                  if ':' in line:
+                      k,v=line.split(':',1);header[k.strip()]=v.strip()
+                  elif line.strip():
+                      try:nums.extend(float(s) for s in line.split())
+                      except ValueError:pass
+              a=np.array(nums)/100
+              assert len(a)==int(header['NDATA']) and np.all(np.isfinite(a)), (len(a),header.get('NDATA'))
+              return header,a
+          def rotd(a,b,dt):
+              ang=np.deg2rad(np.arange(180))
+              out=[]
+              for t in points:
+                  w=2*np.pi/t
+                  # Zero-padded decay; exact linear-input state integration in lsim.
+                  pad=int(np.ceil(2*t/dt))
+                  time=np.arange(len(a)+pad)*dt
+                  sys=([[0,1],[-w*w,-.1*w]],[[0],[-1]],[[1,0]],[[0]])
+                  u=lsim(sys,np.pad(a,(0,pad)),time)[1]*w*w
+                  v=lsim(sys,np.pad(b,(0,pad)),time)[1]*w*w
+                  peaks=[]
+                  for i in range(0,180,20):
+                      th=ang[i:i+20]
+                      peaks.extend(np.max(np.abs(u[:,None]*np.cos(th)+v[:,None]*np.sin(th)),axis=0))
+                  out.append(float(np.median(peaks)))
+              return np.array(out)
+          rawdir=out/'records';rawdir.mkdir(exist_ok=True)
+          def fetch(x):
+              try:
+                  p={'eventid':x['event'],'station':x['station'],'format':'ascii','data-type':'ACC','processing-type':x['processing_type'] or 'MP,AP,MB'}
+                  rr=requests.get('https://esm-db.eu/esmws/eventdata/1/query',params=p,timeout=(15,100));rr.raise_for_status()
+                  z=zipfile.ZipFile(io.BytesIO(rr.content)); pair=[]
+                  for key in ['u_channel_code','v_channel_code']:
+                      ch=x[key]
+                      prefix='.'.join([x['network_code'],x['station'],x['location_code'],ch])+'.'
+                      ns=[n for n in z.namelist() if n.startswith(prefix) and n.endswith('.ASC')]
+                      if len(ns)!=1:
+                          ns=[n for n in z.namelist() if n.split('.')[0]==x['network_code'] and n.split('.')[1]==x['station'] and n.split('.')[3]==ch and n.endswith('.ASC')]
+                      assert len(ns)==1,(prefix,ns,z.namelist()[:20])
+                      raw=z.read(ns[0]);h,a=parse(raw);assert h['EVENT_ID']==x['event'] and h['NETWORK']==x['network_code'] and h['STATION_CODE']==x['station']
+                      pair.append((h,a,ns[0],raw))
+                  h,a,na,ra=pair[0];j,b,nb,rb=pair[1]
+                  dt=float(h['SAMPLING_INTERVAL_S'])
+                  assert len(a)==len(b) and dt==float(j['SAMPLING_INTERVAL_S']) and h['DATE_TIME_FIRST_SAMPLE_YYYYMMDD_HHMMSS']==j['DATE_TIME_FIRST_SAMPLE_YYYYMMDD_HHMMSS']
+                  pga=float(max(np.max(abs(a)),np.max(abs(b))))
+                  pdir=rawdir/x['record'];pdir.mkdir(exist_ok=True)
+                  (pdir/na).write_bytes(ra);(pdir/nb).write_bytes(rb)
+                  np.savez_compressed(pdir/'pair_mps2.npz',dt=dt,a=a,b=b)
+                  s=rotd(a,b,dt)
+                  ans={'record':x['record'],'url':rr.url,'sha256':hashlib.sha256(rr.content).hexdigest(),'pga_actual_mps2':pga,'pga_table_mps2':x['pga_table_mps2'],'dt':dt,'n':len(a),'duration_s':(len(a)-1)*dt,'spec_actual':s.tolist(),'files':[na,nb]}
+                  print('VERIFIED_RECORD',json.dumps(ans),flush=True)
+                  return ans
+              except Exception as e:
+                  print('RECORD_FAILED',x['record'],str(e),flush=True)
+                  return {'record':x['record'],'error':str(e)}
+          selected={x['record']:x for report in reports for x in report.get('selection',[])}
+          with concurrent.futures.ThreadPoolExecutor(max_workers=4) as ex:
+              actual={q['record']:q for q in ex.map(fetch,selected.values())}
+          (out/'actual_records.json').write_text(json.dumps(actual,indent=2))
+          final=[]
+          for report in reports:
+              waves=report.get('selection',[]);ids=report['scenarios']
+              ok= len(waves)==7 and all('spec_actual' in actual[x['record']] for x in waves)
+              for sid in ids:
+                  row={'scenario':sid,'actual_pairs':sum('spec_actual' in actual[x['record']] for x in waves),'pass_research_screen':False}
+                  if ok:
+                      goal=np.array([target(t,scenarios[sid][1],scenarios[sid][2]) for t in points])
+                      ratios=[];scales={}
+                      for x in waves:
+                          q=actual[x['record']];k=scenarios[sid][0]/q['pga_actual_mps2'];scales[x['record']]=k
+                          ratios.append(k*np.array(q['spec_actual'])/goal)
+                          pdir=rawdir/x['record'];p=np.load(pdir/'pair_mps2.npz')
+                          np.savez_compressed(pdir/(sid+'.npz'),dt=p['dt'],a=p['a']*k,b=p['b']*k)
+                      mean=np.mean(ratios,axis=0);err=float(max(abs(mean-1))*100)
+                      row.update(scales=scales,mean_ratios=mean.tolist(),error_pct=err,pass_research_screen=err<=20.0001)
+                  final.append(row);print('ACTUAL_SUITE',json.dumps(row),flush=True)
+          (out/'actual_nine_suite_checks.json').write_text(json.dumps(final,indent=2))
+          print('CAUTION: provisional site target extrapolates beyond 6s; not formal code acceptance. No Abaqus run.')
+          PY
+          python -u screen.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: esm-actual-nine-suites-20261224
+          path: |
+            evidence/
+            screen.py
