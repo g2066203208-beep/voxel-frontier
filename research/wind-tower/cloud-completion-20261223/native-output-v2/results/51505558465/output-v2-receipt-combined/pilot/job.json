@@ -1,0 +1,19 @@
+{
+  "case_id": "C_U24_8397b8b42784",
+  "model": "A100",
+  "kind": "combined",
+  "step": "C_U24_8397b8b42784",
+  "duration_s": 124.995,
+  "event_onset_s": 30.0,
+  "wind_file": "inputs/U24_1ETM.npz",
+  "wind_sha256": "474e05a767a6f85385a154ae957a97380083c95212df711229cfe8fffdd13731",
+  "eq_file": "eq/8397b8b427845cb7e88a32430e11bcc9c109174bebb99aefcc8861305b939cdd.inc",
+  "eq_sha256": "21419a97c318b3c933e8c097c8916726a42b116b639471e38691cbd5fb8fd514",
+  "deck_sha256": "b079fdc42f718ac7294609626300566005defa35be59dac9fb2a79fba96d3595",
+  "deck_bytes": "60130600",
+  "profile": "fine",
+  "field_interval_s": 0.05,
+  "native_datacheck": "False",
+  "native_solve": "False",
+  "expected_max_frames": 2501
+}
