@@ -1,0 +1,76 @@
+{
+  "source_commit": "71e3a05add903889881315ed97aaf2be98e14cf8",
+  "source_file": "research/wind-tower/seismic-audit-20261224/esm-long-period-literature-validation.json",
+  "source_blob": "12e48ce80a605e0950b394f7098c0b19b41000cf",
+  "calculation": "Independent arithmetic readback of archived actual_record RotD50 samples; 5% damping, g=9.81, site II group 1 assumption; Tg=.35/.40s; for the ten archived T in [.342,6.704], use alpha_max*g*max(.12, 1 if T<=Tg else (Tg/T)^.9 if T<=5Tg else 5^(-.9)-.02*(T-5Tg)). No new raw waveform reading or solver run.",
+  "references": [
+    "https://ebook.chinabuilding.com.cn/zbooklib/book/detail/show?SiteID=1&bookID=57958",
+    "https://www.renrendoc.com/paper/296325325.html"
+  ],
+  "limitations": "GB50191 reference comparison, parameter assumptions not an approved field site; §5.1.6 formula from public text transcription pending official copy; ±20% is research screen, not a certification. No direction-specific or duration verification, no release of new seismic inputs.",
+  "summaries": [
+    {
+      "scenario": "I6F",
+      "Tminus1_error_pct": 4.882903086868207,
+      "GB50191_reference_error_pct": 4.915384460431815,
+      "T1_mean_over_reference": 0.954008179394831,
+      "screen_20pct": true
+    },
+    {
+      "scenario": "I7F",
+      "Tminus1_error_pct": 7.5250446677885385,
+      "GB50191_reference_error_pct": 7.556623780975391,
+      "T1_mean_over_reference": 0.9275079521894188,
+      "screen_20pct": true
+    },
+    {
+      "scenario": "I8F",
+      "Tminus1_error_pct": 7.5250446677885385,
+      "GB50191_reference_error_pct": 7.556623780975391,
+      "T1_mean_over_reference": 0.9275079521894188,
+      "screen_20pct": true
+    },
+    {
+      "scenario": "I6D",
+      "Tminus1_error_pct": 11.624009492266174,
+      "GB50191_reference_error_pct": 12.736189704080825,
+      "T1_mean_over_reference": 0.8726381029591918,
+      "screen_20pct": true
+    },
+    {
+      "scenario": "I7D",
+      "Tminus1_error_pct": 9.080177234712128,
+      "GB50191_reference_error_pct": 9.04292763290413,
+      "T1_mean_over_reference": 0.9105788900443738,
+      "screen_20pct": true
+    },
+    {
+      "scenario": "I8D",
+      "Tminus1_error_pct": 11.504181173261308,
+      "GB50191_reference_error_pct": 11.466103802524241,
+      "T1_mean_over_reference": 0.9308139764898044,
+      "screen_20pct": true
+    },
+    {
+      "scenario": "I6R",
+      "Tminus1_error_pct": 17.220558548651166,
+      "GB50191_reference_error_pct": 17.248826757505608,
+      "T1_mean_over_reference": 0.8496605668157607,
+      "screen_20pct": true
+    },
+    {
+      "scenario": "I7R",
+      "Tminus1_error_pct": 18.412582505550578,
+      "GB50191_reference_error_pct": 18.440443652197537,
+      "T1_mean_over_reference": 0.8374254546536141,
+      "screen_20pct": true
+    },
+    {
+      "scenario": "I8R",
+      "Tminus1_error_pct": 17.588467177323817,
+      "GB50191_reference_error_pct": 17.61660974969447,
+      "T1_mean_over_reference": 0.845884297629913,
+      "screen_20pct": true
+    }
+  ]
+}
