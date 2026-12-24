@@ -62,7 +62,7 @@ jobs:
               inc=[num(q['u_inclination_deg']),num(q['v_inclination_deg'])]
               az=[num(q['u_azimuth_deg']),num(q['v_azimuth_deg'])]
               if not np.isfinite(pga) or pga<=0 or not all(np.isfinite(h) and 0<=h<=1/max(points) for h in hp):continue
-              if not all(np.isfinite(i) and abs(i-90)<=10 for i in inc):continue
+              if not all(np.isfinite(i) and abs(i)<=10 for i in inc):continue
               if not all(np.isfinite(a) for a in az) or abs((az[0]-az[1])%180-90)>10:continue
               vals=np.array([num(q['rotd50_t'+p]) for p in periods])/100
               if not np.all(np.isfinite(vals)&(vals>0)):continue
@@ -138,6 +138,7 @@ jobs:
                   elif line.strip():
                       try:nums.extend(float(s) for s in line.split())
                       except ValueError:pass
+              assert header.get('UNITS')=='cm/s^2',header.get('UNITS')
               a=np.array(nums)/100
               assert len(a)==int(header['NDATA']) and np.all(np.isfinite(a)), (len(a),header.get('NDATA'))
               return header,a
@@ -161,11 +162,11 @@ jobs:
           rawdir=out/'records';rawdir.mkdir(exist_ok=True)
           def fetch(x):
               try:
-                  p={'eventid':x['event'],'station':x['station'],'format':'ascii','data-type':'ACC','processing-type':x['processing_type'] or 'MP,AP,MB'}
+                  p={'eventid':x['event'],'station':x['station'],'format':'ascii','data-type':'ACC','processing-type':'MP' if 'manual' in x['processing_type'].lower() else 'AP'}
                   rr=requests.get('https://esm-db.eu/esmws/eventdata/1/query',params=p,timeout=(15,100));rr.raise_for_status()
                   z=zipfile.ZipFile(io.BytesIO(rr.content)); pair=[]
                   for key in ['u_channel_code','v_channel_code']:
-                      ch=x[key]
+                      ch=x['channel_code']+x[key] if len(x[key])==1 else x[key]
                       prefix='.'.join([x['network_code'],x['station'],x['location_code'],ch])+'.'
                       ns=[n for n in z.namelist() if n.startswith(prefix) and n.endswith('.ASC')]
                       if len(ns)!=1:
