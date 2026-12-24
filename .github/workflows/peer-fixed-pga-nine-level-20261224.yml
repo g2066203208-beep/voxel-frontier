@@ -1,0 +1,187 @@
+name: PEER nine-level fixed PGA screening - 20261224
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - research/advisor-highwind-prep-20261215
+    paths:
+      - '.github/workflows/peer-fixed-pga-nine-level-20261224.yml'
+permissions:
+  contents: read
+jobs:
+  screen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install numerical tools
+        run: pip install numpy pandas scipy openpyxl
+      - name: Screen fixed PGA and distinct-event seven-wave suites
+        run: |
+          cat > screen.py <<'PY'
+          import io, re, json, zipfile, itertools
+          from pathlib import Path
+          import numpy as np
+          import pandas as pd
+          from scipy.optimize import milp, Bounds, LinearConstraint
+          out=Path('evidence')
+          points=np.array([6.703760809814306,6.680472977486806,1.7405228530650605,1.487696747894909,1.1663303747419493,1.0513588813541501,0.9354536950420954,0.4440103010389841,0.4139929621196439,0.3420791571169569])
+          modes=[1,2,4,6,7,9,10,14,16,19]
+          scenarios={'I6F':(.18,.04,.35),'I6D':(.05*9.80665,.12,.35),'I6R':(1.25,.28,.4),'I7F':(.35,.08,.35),'I7D':(.10*9.80665,.23,.35),'I7R':(2.2,.5,.4),'I8F':(.70,.16,.35),'I8D':(.20*9.80665,.45,.35),'I8R':(4.,.90,.4)}
+          def norm(x): return re.sub(r'[^a-z0-9]','',str(x).lower())
+          def target(t,a,tg):
+              if t<=tg: y=1
+              elif t<=5*tg: y=(tg/t)**.9
+              elif t<=6: y=5**(-.9)-.02*(t-5*tg)
+              else: y=(5**(-.9)-.02*(6-5*tg))*(6/t)**2
+              return y*a*9.80665
+          import openpyxl, subprocess
+          def get_table():
+              for i in (1,2):
+                  url=f'https://apps.peer.berkeley.edu/publications/ngawest2_files/Updated_NGA_West2_flatfiles_part{i}.zip'
+                  p=Path(f'peerpart{i}.zip')
+                  subprocess.run(['curl','--fail','--location','--connect-timeout','20','--max-time','240',url,'-o',str(p)],check=True)
+                  import hashlib
+                  with p.open('rb') as f: digest=hashlib.file_digest(f,'sha256').hexdigest()
+                  print('download',url,'SHA256',digest)
+                  with zipfile.ZipFile(p) as z:
+                      members=z.namelist();print('members',members)
+                      names=[n for n in members if re.search(r'rotd50.*(?:d050|5pc|5pct).*\.xlsx$',n,re.I)]
+                      if len(names)==1:
+                          target=Path('peer_5pct.xlsx')
+                          with z.open(names[0]) as f, target.open('wb') as w:
+                              import shutil;shutil.copyfileobj(f,w)
+                          (out/'source_sha256.txt').write_text(f'{url}\n{digest}\n{names[0]}\n')
+                          return target
+                      if len(names)>1: raise RuntimeError('Ambiguous 5%-damped table: '+str(names))
+              raise RuntimeError('No verified 5%-damped RotD50 workbook')
+          xlsx=get_table()
+          wb=openpyxl.load_workbook(xlsx,read_only=True,data_only=True)
+          new=[];counts={};found=False
+          def reject(k):counts[k]=counts.get(k,0)+1
+          def num(x):
+              try:return float(x)
+              except:return np.nan
+          for ws in wb:
+              it=ws.iter_rows(values_only=True)
+              for j,row in enumerate(it):
+                  if j>20:break
+                  def norm2(x):return re.sub(r'[^a-z0-9]','',str(x).lower())
+                  rr=[norm2(v) for v in row]
+                  if not any('recordsequencenumber' in v for v in rr):continue
+                  print('workbook',ws.title,'header row',j+1,'headers',row[:135])
+                  found=True
+                  def col(pred):
+                      hits=[i for i,v in enumerate(rr) if pred(v)]
+                      if len(hits)!=1:raise RuntimeError('Ambiguous or missing field '+str(hits))
+                      return hits[0]
+                  rsn=col(lambda v:'recordsequencenumber' in v)
+                  event=col(lambda v:v=='eqid')
+                  name=col(lambda v:'earthquakename' in v)
+                  sta=col(lambda v:'stationname' in v)
+                  mw=col(lambda v:'earthquakemagnitude' in v)
+                  vs=col(lambda v:v=='vs30msselectedforanalysis' or (v.startswith('preferredvs30') and 'msec' in v))
+                  fmin=col(lambda v:'lowestusablefreq' in v and ('avecomponent' in v or 'averagecomponent' in v))
+                  f1=col(lambda v:v.startswith('lowestusablefreqh1'))
+                  f2=col(lambda v:v.startswith('lowestusablefreqh2'))
+                  pga_col=col(lambda v:v=='pgag')
+                  rrup=col(lambda v:v=='campbellrdistkm')
+                  mech=col(lambda v:v=='mechanismbasedonrakeangle')
+                  h1file=col(lambda v:v=='filenamehorizontal1')
+                  h2file=col(lambda v:v=='filenamehorizontal2')
+                  sp=[]
+                  for i,v in enumerate(row):
+                      m=re.match(r'^T\s*(\d+\.\d+)\s*S$',str(v).strip(),re.I)
+                      if m:sp.append((float(m.group(1)),i))
+                  sp=sorted(sp)
+                  if len(sp)<30:raise RuntimeError('Spectra header not verified; count='+str(len(sp)))
+                  T=np.array([t for t,i in sp])
+                  for rec in it:
+                      rid,eq=num(rec[rsn]),num(rec[event])
+                      if not np.isfinite(rid) or rid<0 or not np.isfinite(eq) or eq<0:continue
+                      earthquake=str(rec[name]);site=str(rec[sta])
+                      f,v,m=num(rec[fmin]),num(rec[vs]),num(rec[mw])
+                      f_pair=[num(rec[f1]),num(rec[f2])]
+                      pga=num(rec[pga_col])*9.80665
+                      if not np.isfinite(pga) or pga<=0:reject('invalid_PGA');continue
+                      if not all(np.isfinite(x) and 0<x<=1/max(points) for x in f_pair):reject('usable_frequency_each_component');continue
+                      if not np.isfinite(v) or not 250<=v<=600 or not np.isfinite(m) or m<5.5:reject('metadata');continue
+                      vals=np.array([num(rec[i]) for _,i in sp])*9.80665
+                      valid=np.isfinite(vals)&(vals>0)
+                      if valid.sum()<5 or T[valid].min()>min(points) or T[valid].max()<max(points):reject('missing_spectrum');continue
+                      spec=np.exp(np.interp(np.log(points),np.log(T[valid]),np.log(vals[valid])))
+                      new.append(dict(event='PEER-'+str(int(eq)),station=site,record='RSN'+str(int(rid)),earthquake=earthquake,vs30=v,mw=m,fmin=f,fmin_H1=f_pair[0],fmin_H2=f_pair[1],rrup=num(rec[rrup]),mechanism=str(rec[mech]),h1file=str(rec[h1file]),h2file=str(rec[h2file]),pga_table_mps2=pga,source='NGA-West2 official RotD50 d050',kind='PEER-new',spec=spec))
+                  break
+              if found:break
+          if not found:raise RuntimeError('No recognized NGA-West2 record table')
+          new=list({x['record']:x for x in new}.values())
+          print('counts',counts,'new',len(new),'events',len({x['event'] for x in new}))
+          (out/'screen_counts.json').write_text(json.dumps({'eligible_records':len(new),'events':len({x['event'] for x in new}),'rejections':counts,'selected_modes':modes,'periods_s':points.tolist(),'caution':'5% RotD50 spectral table, both components usable at 6.7 s; PGA table statistic is not verified as max horizontal PGA. Vs30 250-600 and Mw>=5.5 provisional, not formal site hazard. Before formal use obtain raw dual waveforms, recompute main-component PGA and spectra, verify duration and hazard. No new INP or structural solve.'},indent=2))
+          pd.DataFrame([{**{k:v for k,v in x.items() if k!='spec'},**{f'Sa_mode_{m}':v for m,v in zip(modes,x['spec'])}} for x in new]).to_csv(out/'new_candidate_spectra.csv',index=False)
+          reports=[]
+          from scipy.sparse import csr_matrix
+          # Fixed table PGA, not arbitrary independent spectrum scales. Preferred range
+          # is an engineering screening choice, not China's normative multiplier cap.
+          for sc,(pga_goal,aa,tg) in scenarios.items():
+              goal=np.array([target(t,aa,tg) for t in points])
+              allc=[]
+              for x in new:
+                  k=pga_goal/x['pga_table_mps2']
+                  r=x['spec']*k/goal
+                  e=max(abs(r-1))
+                  allc.append(dict(**x,k=k,ratio=r,individual_error=e))
+              trial_reports=[]
+              for lower,upper in [(1/3,3),(0.25,4),(0.1,10)]:
+                  eligible=[x for x in allc if lower<=x['k']<=upper]
+                  keep=[]
+                  for ev in sorted({x['event'] for x in eligible}):
+                      group=[x for x in eligible if x['event']==ev]
+                      score=lambda z:z['individual_error']+.05*abs(np.log(z['k']))
+                      chosen=sorted(group,key=score)[:12]
+                      # Diversity at the long period plus spectrum shape; not just best individual records.
+                      chosen+=sorted(group,key=lambda z:z['ratio'][0])[:3]
+                      chosen+=sorted(group,key=lambda z:-z['ratio'][0])[:3]
+                      chosen+=sorted(group,key=lambda z:abs(np.log(z['k'])))[:3]
+                      keep.extend({x['record']:x for x in chosen}.values())
+                  n=len(keep)
+                  if len({x['event'] for x in keep})<7:
+                      trial_reports.append(dict(lower=lower,upper=upper,n=n,status='fewer than 7 events'));continue
+                  R=np.stack([x['ratio'] for x in keep],axis=1)/7
+                  A=[];lo=[];hi=[]
+                  def row(a,l=-np.inf,h=np.inf): A.append(a);lo.append(l);hi.append(h)
+                  row(np.ones(n),7,7)
+                  for ev in sorted({x['event'] for x in keep}):
+                      row(np.array([x['event']==ev for x in keep],float),h=1)
+                  for z in R:row(z,.8,1.2)
+                  c=np.array([abs(np.log(x['k']))+.10*min(x['individual_error'],5) for x in keep])
+                  result=milp(c,integrality=np.ones(n),bounds=Bounds(np.zeros(n),np.ones(n)),constraints=LinearConstraint(csr_matrix(A),lo,hi),options={'time_limit':30,'mip_rel_gap':.02})
+                  idx=np.flatnonzero(result.x>.5) if result.x is not None else []
+                  ratios=R[:,idx].sum(axis=1) if len(idx) else np.full(len(points),np.nan)
+                  ok=len(idx)==7 and len({keep[i]['event'] for i in idx})==7 and max(abs(ratios-1))<=.200001
+                  trial_reports.append(dict(lower=lower,upper=upper,n=n,eligible=len(eligible),status=str(result.message),pass_preliminary=bool(ok)))
+                  if ok:
+                      selected=[]
+                      for i in idx:
+                          x=keep[i];selected.append({**{key:val for key,val in x.items() if key not in ('spec','ratio')},'individual_error_pct':100*x['individual_error'],'modal_ratios_pct':(x['ratio']*100).tolist()})
+                      reports.append(dict(scenario=sc,pga_target_mps2=pga_goal,alpha=aa,tg=tg,trial_reports=trial_reports,selected_count=7,mean_error_pct=float(max(abs(ratios-1))*100),mean_ratios_pct=(ratios*100).tolist(),selection=selected,pass_preliminary=True));break
+              else:
+                  reports.append(dict(scenario=sc,pga_target_mps2=pga_goal,alpha=aa,tg=tg,trial_reports=trial_reports,selected_count=0,pass_preliminary=False))
+              print(sc,'PASS' if reports[-1]['pass_preliminary'] else 'NO VERIFIED FEASIBLE SUITE',reports[-1].get('mean_error_pct'),flush=True)
+              (out/'fixed_pga_nine_report.json').write_text(json.dumps(reports,indent=2,ensure_ascii=False,default=str))
+          print(json.dumps(reports,indent=2,ensure_ascii=False,default=str))
+          PY
+          mkdir -p evidence
+          python screen.py
+      - name: Archive evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: peer-fixed-pga-nine-level-20261224
+          path: |
+            evidence/*.json
+            evidence/*.csv
+            evidence/*.txt
+            screen.py
+          if-no-files-found: warn
