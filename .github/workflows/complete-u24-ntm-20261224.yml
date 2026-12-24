@@ -1,0 +1,136 @@
+name: Complete U24 NTM synchronized wind loads
+on:
+  push:
+    branches: [research/advisor-highwind-prep-20261215]
+    paths: ['.github/workflows/complete-u24-ntm-20261224.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: complete-u24-ntm-20261224
+  cancel-in-progress: false
+jobs:
+  solve:
+    runs-on: windows-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: a85fc7fbdd93c2c01efd3e1ffb70d80ccb65422c
+          path: research-code
+          sparse-checkout: research/wind-tower/cloud-completion-20261223/openfast/iec-expanded
+      - uses: actions/checkout@v4
+        with:
+          ref: bb22c82fd7a48d659d838d9cb5676fecea1d696f
+          path: code
+          sparse-checkout: research/wind-tower/cloud-completion-20261223/native-remaining-prep
+      - uses: actions/checkout@v4
+        with:
+          ref: 58c0aa136c9c15f8ee569a5fb2bb82ec12abad22
+          path: history
+          sparse-checkout: research/wind-tower/manuscript-history/2026-12-20-multispeed/new21/wind/native-full-24-NTM
+      - uses: actions/checkout@v4
+        with:
+          ref: 617f15d48c15bbdc6d715b50490b20ae61ecf6b2
+          path: source-repo
+          lfs: true
+          sparse-checkout: |
+            public/thesis-studio/wind-figures/native/native-full-19.20214-1ETM/case.inp
+            public/thesis-studio/wind-figures/blade-aero/original-inputs.zip
+            public/thesis-studio/wind-figures/blade-aero/source_receipt.json
+            public/thesis-studio/wind-figures/tower-drag/geometry.csv
+            public/thesis-studio/wind-figures/tower-drag/calculate_tower_drag.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 1ccaaa80941d083cb1488e4949b4c184c413a598
+          path: method
+          lfs: true
+          sparse-checkout: |
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/native.py
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/restore.py
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/bts.py
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/bf8_pair.py
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/transfer.py
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/tower/tower.py
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/new21/wind/transfer_new_wind.py
+            research/wind-tower/simplified-study/2026-12-03/cases.csv
+            research/wind-tower/simplified-study/2026-12-03/inputs
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 7daccd85317ffcabc7fded8472d7dc9ad80730bc
+          path: existing-etm
+          lfs: true
+          sparse-checkout: |
+            research/wind-tower/etm-transfer-20261223/raw_transfer_24_mps.zip
+            research/wind-tower/etm-transfer-20261223/verified_reports.json
+          sparse-checkout-cone-mode: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: remaining-native-cores
+          run-id: 51378446909
+          github-token: ${{ github.token }}
+          path: cores
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy==2.4.6 scipy requests matplotlib
+      - name: Stage exact archived input and binaries
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          @'
+          from pathlib import Path as P
+          import requests,os,hashlib,shutil,time,json
+          source=P('source-repo/public/thesis-studio/wind-figures');dst=P('DATA')
+          for a,b in [('native/native-full-19.20214-1ETM/case.inp','sources/native/native-full-19.20214-1ETM/case.inp'),('blade-aero/original-inputs.zip','sources/blade-aero/original-inputs.zip'),('blade-aero/source_receipt.json','sources/blade-aero/source_receipt.json'),('tower-drag/calculate_tower_drag.py','analysis/tower/source/tower-drag/calculate_tower_drag.py'),('tower-drag/geometry.csv','analysis/tower/source/tower-drag/geometry.csv')]:
+              p=dst/b;p.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(source/a,p)
+          bins={'alt_TurbSim_x64.exe':('OpenFAST/openfast',174516625,'4dc06dd324d45663eef87ee445bc048d09df8e24641ea2624bd8d30e3559648b'),'alt_openfast_x64.exe':('OpenFAST/openfast',161786442,'0cc8147fdda188365b8eacda8a831e74fafef59440d71185d66c3272af9e176a'),'alt_libdiscon.dll':('NatLabRockies/ROSCO',75611214,'7aebb0d2166c0cc095d11c2b7bc13da136547c557b0f331dcdce84fe181802aa')}
+          (dst/'bin').mkdir()
+          for n,(slug,asset,h) in bins.items():
+              for i in range(3):
+                  r=requests.get('https://api.github.com/repos/'+slug+'/releases/assets/'+str(asset),params={'ts':int(time.time())},headers={'Accept':'application/octet-stream','Authorization':'Bearer '+os.environ['GH_TOKEN']},timeout=(20,180))
+                  if r.ok and hashlib.sha256(r.content).hexdigest()==h:
+                      (dst/'bin'/n).write_bytes(r.content);break
+                  if i==2:raise RuntimeError((n,r.status_code,len(r.content),'binary identity mismatch'))
+          import sys
+          sys.path.insert(0,str(P('research-code/research/wind-tower/cloud-completion-20261223/openfast/iec-expanded').resolve()))
+          from recover_pilot_loads import stage
+          print('Pinned tower source canonicalization',json.dumps(stage(P('source-repo'),dst)))
+          print('Pinned original aeroelastic model and solver/controller binaries staged.')
+          '@ | Set-Content -Encoding utf8 stage.py
+          python stage.py
+      - name: Solve only U24 NTM with original input and validate native load candidates
+        shell: pwsh
+        run: |
+          python -B code/research/wind-tower/cloud-completion-20261223/native-remaining-prep/complete_U24.py DATA method/research/wind-tower/manuscript-history/2026-12-20-multispeed history/research/wind-tower/manuscript-history/2026-12-20-multispeed/new21/wind/native-full-24-NTM cores existing-etm/research/wind-tower/etm-transfer-20261223 work out
+          if ($LASTEXITCODE -ne 0) {throw "U24 verification failed"}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: U24-diagnostics
+          path: |
+            work/native-full-24-NTM/TurbSim.log
+            work/native-full-24-NTM/openfast.log
+            work/native-full-24-NTM/*.json
+            out/*.csv
+            out/completion.json
+          if-no-files-found: warn
+          retention-days: 90
+      - uses: actions/upload-artifact@v4
+        with:
+          name: U24-native-inputs
+          path: out/R52_U24_NTM_ETM_native_inputs.zip
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 90
+      - uses: actions/upload-artifact@v4
+        with:
+          name: U24-synchronized-evidence
+          path: out/R52_U24_NTM_synchronized_evidence.zip
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 90
