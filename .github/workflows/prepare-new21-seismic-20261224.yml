@@ -20,7 +20,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: f72685c18293ae8ffb3f55917e7ddb7bdaa52d6d
+          ref: 0da4e25ebc851eb8f58245cf0d68c705e48975e7
           sparse-checkout: |
             research/wind-tower/seismic-audit-20261224/native-prep-21-v3
             research/wind-tower/cloud-completion-20261223/native-output-v2/prepare_output_v2.py
