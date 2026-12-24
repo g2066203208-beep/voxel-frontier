@@ -1,0 +1,218 @@
+{
+  "status": "U24_NTM_SYNCHRONIZED_TRANSFER_VERIFIED",
+  "new_openfast_solves": 1,
+  "new_turbsim_solves": 1,
+  "original_ntm_result_preserved": true,
+  "original_bts_sha256": "7709c47ac446ed3ee7b3e9c2aafb10d620d4c8c89f213de19eebe15cbe7a87f9",
+  "actual_bts_sha256": "d358a541baa8c43c2f564649e0737ffc4db6342f177d99f42858ddc95eb4f5c4",
+  "historical_input_sha256": "c27f847644981237ea14c076fc0ee08ff9dfd34428b7fbd3a41ce89f92c1ebed",
+  "actual_input_sha256": "c27f847644981237ea14c076fc0ee08ff9dfd34428b7fbd3a41ce89f92c1ebed",
+  "old_outb_sha256": "640b52c03f4f85f91339c43bac67f3c71bd7b5c47847238232d2b9a046c74f53",
+  "actual_outb_sha256": "b6a8c04ff46bb80c18fc5f9a5617a22d4a410f3cd4dd8b0d4d33652df6627250",
+  "load_npz_sha256": "ad1a47525bc734f629f909f55d3805e375b38214f566a321b56fbf7fb3eeee2c",
+  "wind": {
+    "key": "native-full-24-NTM",
+    "input_sha256": "c27f847644981237ea14c076fc0ee08ff9dfd34428b7fbd3a41ce89f92c1ebed",
+    "bts_sha256": "d358a541baa8c43c2f564649e0737ffc4db6342f177d99f42858ddc95eb4f5c4",
+    "binary_sha256": "4dc06dd324d45663eef87ee445bc048d09df8e24641ea2624bd8d30e3559648b",
+    "URef_mps": 24,
+    "seed": 20261124,
+    "model": "NTM",
+    "historical_bts_sha256": "7709c47ac446ed3ee7b3e9c2aafb10d620d4c8c89f213de19eebe15cbe7a87f9",
+    "same_as_historical_bytes": false
+  },
+  "fast": {
+    "key": "native-full-24-NTM",
+    "solver": "OpenFAST 3.5.3",
+    "duration_s": 700,
+    "first_s": 100,
+    "dt_s": 0.05,
+    "samples": 12001,
+    "channels": 1387,
+    "bts_sha256": "d358a541baa8c43c2f564649e0737ffc4db6342f177d99f42858ddc95eb4f5c4",
+    "outb_sha256": "b6a8c04ff46bb80c18fc5f9a5617a22d4a410f3cd4dd8b0d4d33652df6627250",
+    "log_sha256": "7866b7ba54f59cc4f12d60ecb914b4d2f08d85e6cb35fd7c77e64caca77b4db3",
+    "F_N": {
+      "max_norm_error": 16.05367848399328,
+      "R47B_limit": 21.517713775822873
+    },
+    "M_Nm": {
+      "max_norm_error": 841.1088199708611,
+      "R47B_limit": 1163.546726350007
+    },
+    "Wind1VelX": {
+      "unit": "(m/s)",
+      "min": 12.123378464538204,
+      "max": 36.11037124113271,
+      "mean": 24.140975331183757
+    },
+    "RotSpeed": {
+      "unit": "(rpm)",
+      "min": 7.171592069841165,
+      "max": 11.754289579808221,
+      "mean": 9.620662411184368
+    },
+    "BldPitch1": {
+      "unit": "(deg)",
+      "min": 17.23319400642815,
+      "max": 25.144346697650555,
+      "mean": 21.852422315342483
+    },
+    "GenPwr": {
+      "unit": "(kW)",
+      "min": 7446.012730658052,
+      "max": 12310.616095721047,
+      "mean": 10021.524726238036
+    },
+    "mean_Fx_N": 516308.6210561137,
+    "csv_sha256": "234ebc3e5cb0f377d6e5647af232b414643eb25ad630afe6738c684c5cce3b80"
+  },
+  "transfer": {
+    "moment_balance_max_Nm": 5.960464477539063e-8,
+    "R47B_rounding_abs_max_N_or_Nm": 0.000004999339580535889,
+    "RNA_Fxyz_abs_max_N": [
+      356116.4337017,
+      259412.3574373,
+      1014813.196332
+    ],
+    "RNA_Mxyz_abs_max_Nm": [
+      33002732.794427175,
+      21921138.058509976,
+      21142991.458082132
+    ],
+    "key": "native-full-24-NTM",
+    "ramp_s": 10,
+    "rotor_channels": "y,z,x; hub to reference via cross product",
+    "rotor_csv_RNA_Fmax_abs_diff_N": 4.780013114213943e-7,
+    "rotor_csv_RNA_Mmax_abs_diff_Nm": 0.0000052656978368759155,
+    "tower_Fmax_abs_diff_N": 1.3642420526593924e-12,
+    "rp": [
+      0,
+      160,
+      0
+    ],
+    "hub": [
+      0,
+      161.36880577351,
+      -7.0729823564514
+    ],
+    "loads_sha256": "ad1a47525bc734f629f909f55d3805e375b38214f566a321b56fbf7fb3eeee2c",
+    "outb_sha256": "b6a8c04ff46bb80c18fc5f9a5617a22d4a410f3cd4dd8b0d4d33652df6627250",
+    "bts_sha256": "d358a541baa8c43c2f564649e0737ffc4db6342f177d99f42858ddc95eb4f5c4",
+    "endpoint_sha256": "50f2615dd0c75f3e68d252000e99d04d6b2af6f19dd3324a4ef55026f15d2cdf",
+    "name_count": 150,
+    "time_count": 12000,
+    "first_time_s": 0,
+    "last_time_s": 599.95,
+    "physical_input_s": "100.00�699.95",
+    "numpy": "2.4.6",
+    "script_sha256": "2dae3a8dac794397ee905b905eacc1f86a9a882ac7decbac810551bbe1de9524",
+    "source_transfer_sha256": "61598c253b8577889304dfa522269a09734f1793c26efe198ff2a5c804e8df33",
+    "source_tower_sha256": "c56369d32913646b99612924346e42797f0ab025547777a103c4dc3e065f0720",
+    "controller_timing": "100.00�699.95 s",
+    "controller": {
+      "Wind1VelX_mps": {
+        "mean": 24.14060965917697,
+        "minimum": 12.123378464538204,
+        "maximum": 36.11037124113271,
+        "std_ddof1": 3.732680019924025
+      },
+      "RotSpeed_rpm": {
+        "mean": 9.62073776971305,
+        "minimum": 7.171592069841165,
+        "maximum": 11.754289579808221,
+        "std_ddof1": 0.8521895104001365
+      },
+      "BldPitch1_deg": {
+        "mean": 21.852236111320686,
+        "minimum": 17.23319400642815,
+        "maximum": 25.144346697650555,
+        "std_ddof1": 1.9044691423897424
+      },
+      "GenPwr_kW": {
+        "mean": 10021.602263481307,
+        "minimum": 7446.012730658052,
+        "maximum": 12310.616095721047,
+        "std_ddof1": 888.1595270622238
+      },
+      "power_nonpositive_count": 0,
+      "winds_above_25_mps_count": 5166,
+      "mean_rotor_Fxi_N": 516327.4621037151,
+      "mean_tower_longitudinal_N": 114409.9008987206,
+      "total_tower_Fx_peak_N": 193741.71384387277,
+      "samples": 12000,
+      "qualification": "Output channels only. No closure on pitch/stop logic or certified shutdown."
+    }
+  },
+  "tower": {
+    "key": "native-full-24-NTM",
+    "bts_sha256": "d358a541baa8c43c2f564649e0737ffc4db6342f177d99f42858ddc95eb4f5c4",
+    "npz_sha256": "50f2615dd0c75f3e68d252000e99d04d6b2af6f19dd3324a4ef55026f15d2cdf",
+    "geometry_sha256": "4d70f6399cfc7c8cf59ceff4d525fc82e3e372de8f04201b7207511c9367188a",
+    "source_commit": "617f15d48c15bbdc6d715b50490b20ae61ecf6b2",
+    "original_script_sha256": "ace2e7446090b518beaa9b6b2654314f60b3e84f189cdd23cc2f506cc498e870",
+    "samples": 12000,
+    "start_s": 100,
+    "last_s": 699.95,
+    "dt_s": 0.05,
+    "sections": 36,
+    "channels": 144,
+    "area_m2": 927.7274513293269,
+    "Cd": 0.5,
+    "rho_kg_m3": 1.225,
+    "ground": "zero",
+    "lowest_z_m": 1.368804931640625,
+    "duplicate_z0_velocity_diff_m_s": 0,
+    "quadrature_order": 3,
+    "quadrature_rel_F": 0.000004656719490351811,
+    "quadrature_rel_M": 6.78143074517915e-8,
+    "mapping_residual_N": 1.8189894035458565e-12,
+    "mapping_residual_Nm": 4.656612873077393e-10
+  },
+  "ETM_reused": true,
+  "ETM_input_npz_sha256": "474e05a767a6f85385a154ae957a97380083c95212df711229cfe8fffdd13731",
+  "verified_cases": 2,
+  "verified_values": 3600000,
+  "candidate_decks": 4,
+  "native_datacheck": false,
+  "native_solve": false,
+  "artifacts": {
+    "R52_U24_NTM_synchronized_evidence.zip": {
+      "bytes": 272100628,
+      "sha256": "22680cc5762bde3087a9108399438a07115dbf62bef79294ea18660913079622"
+    },
+    "R52_U24_NTM_ETM_native_inputs.zip": {
+      "bytes": 28683846,
+      "sha256": "2f9d9bdc4835b46b8ae36fb48d00738a1fd9a9de5460701db2cc415d2f2a29c5"
+    }
+  },
+  "scope": "One new synchronized 24 m/s NTM sample from unchanged historical inputs, existing 24 m/s ETM reused. New realization distinct from old if hash differs. One-way aero + stationary tower drag; conditional generation, not certified cut-out or complete IEC certification. BF8 screening is not Abaqus response.",
+  "source_run_id": 51493547816,
+  "source_artifacts": [
+    {
+      "id": 17732902320,
+      "name": "U24-synchronized-evidence",
+      "size_in_bytes": 272100816,
+      "digest": "sha256:5fb2f6ee7bbd5aa14b7afbe3810372c39b5851f69ce1ec13020ed5d17b26bb1a",
+      "expires_at": "2027-03-24T02:40:29Z",
+      "expired": false
+    },
+    {
+      "id": 17732502274,
+      "name": "U24-native-inputs",
+      "size_in_bytes": 28684026,
+      "digest": "sha256:e6c138fab20c41fab33621c0de4ad11d2c59c346025a39d443c4bfa30aab67c9",
+      "expires_at": "2027-03-24T02:40:29Z",
+      "expired": false
+    },
+    {
+      "id": 17731464669,
+      "name": "U24-diagnostics",
+      "size_in_bytes": 18018,
+      "digest": "sha256:8a0984c389c9f79f44a1e6d3e4266c5dcd76f7ee16ab8e082dff09f034bb6329",
+      "expires_at": "2027-03-24T02:40:29Z",
+      "expired": false
+    }
+  ],
+  "permanent_binary_archive": false
+}
