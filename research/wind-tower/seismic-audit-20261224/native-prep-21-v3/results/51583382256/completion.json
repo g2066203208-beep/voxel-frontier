@@ -1,0 +1,19 @@
+{
+  "status": "HOLD_TEXT_AUDITED_NOT_NATIVE_CHECKED",
+  "source_records": 21,
+  "archived_ASC_reused": 0,
+  "source_refetch": 21,
+  "inputs": 63,
+  "unique_input_hashes": 63,
+  "candidate_decks": 126,
+  "screen_decks_verified": 126,
+  "fine_decks_verified": 126,
+  "priority_standalone_decks": 14,
+  "source_selection_sha256": "b00b55dbd34e902971102053317d528d7df7c45af7f73e43127536b356582e35",
+  "native_datacheck": false,
+  "native_solve": false,
+  "formal_release": false,
+  "global_RotD50_pass_count": 9,
+  "both_directions_pass_count": 4,
+  "scope": "Latest 21-record research matrix, two horizontal components only. Preserve frozen scales and time histories. No re-optimization, no formal code/site acceptance. Original 16 native results are separate historical evidence."
+}

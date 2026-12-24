@@ -1,0 +1,2375 @@
+{
+  "EMSC-20161030_0000029.IT.SRL..HG.manual (Paolucci et al 2011)": {
+    "record": "EMSC-20161030_0000029.IT.SRL..HG.manual (Paolucci et al 2011)",
+    "event": "EMSC-20161030_0000029",
+    "station": "SRL",
+    "network": "IT",
+    "source_state": "REFETCH_ESM_VERIFY_SAMPLES_AND_SPECTRA",
+    "source_url": "https://esm-db.eu/esmws/eventdata/1/query?eventid=EMSC-20161030_0000029&station=SRL&format=ascii&data-type=ACC&processing-type=MP",
+    "prior_archive_sha256": "e12b42258301f91150d2968a536e8348ac523d13b4a136ae97d1d2878d388f8a",
+    "source_archive_sha256": "9f3120e5e7a3160e2856f3e043ba8493b3c39f3ee8d8fe686ec0d448f80a7212",
+    "archive_hash_matches_prior": false,
+    "archived_numeric_pair_compared": true,
+    "archived_source_zip_sha256": "7aea17eaf02262ebcca5b0c78605830a773468b8f307834dd1de730655696967",
+    "files": [
+      "IT.SRL..HGE.D.EMSC-20161030_0000029.ACC.MP.ASC",
+      "IT.SRL..HGN.D.EMSC-20161030_0000029.ACC.MP.ASC"
+    ],
+    "ASC_sha256": [
+      "59ac86c9a11b00fbd6aab3cce29bbab2145d14722c67e5e8d5a0c67f76356ae5",
+      "c43ae9d04c1adae04ecd38a014d004e0d26a7f50962c6afbcebf7162efd13e05"
+    ],
+    "npz_sha256": "663a44d399f6a303d65b96ddad66e56f0357e92eb58a50f09de11980bc76afba",
+    "azimuth_deg": [
+      270.0,
+      180.0
+    ],
+    "inclination_deg": [
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      [
+        -1.0,
+        1.8369701987210297e-16
+      ],
+      [
+        1.2246467991473532e-16,
+        1.0
+      ]
+    ],
+    "vs30_mps": 272.0,
+    "catalog_quality": "GOOD",
+    "magnitude_Mw": "6.6",
+    "epicentral_distance_km": "85.63328525511",
+    "hp_Hz": [
+      0.04,
+      0.04
+    ],
+    "min_corner_period_s": 25.0,
+    "license": [
+      "CC-BY3_0-IT (http://creativecommons.org/licenses/by/3.0/deed.en)",
+      "CC-BY3_0-IT (http://creativecommons.org/licenses/by/3.0/deed.en)"
+    ],
+    "source_citation": "Mascandola C., Felicetta C., Russo E., Luzi L., Lanzano G., Sgobba S., Brunelli G., Ramadan F., Pacor F., ORFEUS Strong-Motion SMC (2026). Engineering Strong Motion Database (ESM), version 3.0. Istituto Nazionale di Geofisica e Vulcanologia (INGV). https://doi.org/10.13127/esm.3",
+    "sample_start": "20161030_064026.204",
+    "dt": 0.005,
+    "n": 11279,
+    "end_s": 56.39,
+    "pga_UV_mps2": 0.33212128,
+    "pga_X_mps2": 0.3159153,
+    "pga_Z_mps2": 0.33212128,
+    "D5_95_s": 19.335233044951263,
+    "D10_s": 41.235,
+    "raw_spectrum_max_rel_error": 5.038886590362715e-13,
+    "raw_rotD50": [
+      0.05285284974797479,
+      0.05314252068051472,
+      0.11707839601673378,
+      0.11896984569685626,
+      0.20904103648595385,
+      0.17596808468559405,
+      0.15517690792365246,
+      0.4578114613616914,
+      0.5299890983321347,
+      0.5356392978125095
+    ],
+    "global_rotD50": [
+      0.05285284974801102,
+      0.05314252068055203,
+      0.11707839601673882,
+      0.1189698456968604,
+      0.209041036485952,
+      0.17596808468560005,
+      0.1551769079236546,
+      0.4578114613616949,
+      0.5299890983321338,
+      0.535639297812514
+    ],
+    "global_PSA_X": [
+      0.05443621167430277,
+      0.054468228373886624,
+      0.09743014887527489,
+      0.09520900224504363,
+      0.2229346978203311,
+      0.19274389793284413,
+      0.21846478456070448,
+      0.6141518824762502,
+      0.6982086384168806,
+      0.47881661261630554
+    ],
+    "global_PSA_Z": [
+      0.04312201778512179,
+      0.04400619119142262,
+      0.14905693872511963,
+      0.11848112075012264,
+      0.19613920278613511,
+      0.14675851685264074,
+      0.1439632442145557,
+      0.42912108994333986,
+      0.48847380171799093,
+      0.6922866193125913
+    ],
+    "scope": "PGA is original instrument maximum horizontal component, retained frozen scalar; geographic max-component PGA may differ. 1-degree discrete RotD50 after orientation may differ slightly. Filter corner is diagnostic, not site/code certification."
+  },
+  "EMSC-20170720_0000091.KO.CAME..HN.manual (Paolucci et al 2011)": {
+    "record": "EMSC-20170720_0000091.KO.CAME..HN.manual (Paolucci et al 2011)",
+    "event": "EMSC-20170720_0000091",
+    "station": "CAME",
+    "network": "KO",
+    "source_state": "REFETCH_ESM_VERIFY_SAMPLES_AND_SPECTRA",
+    "source_url": "https://esm-db.eu/esmws/eventdata/1/query?eventid=EMSC-20170720_0000091&station=CAME&format=ascii&data-type=ACC&processing-type=MP",
+    "prior_archive_sha256": "d337dc394345ec9a01d2f92d8ce9229e00c72d138c56038fccf20bebe3dd90a2",
+    "source_archive_sha256": "14eae43b39660143b68bdd4ca20b399a07e216245bf6e28223c917c82acf9c91",
+    "archive_hash_matches_prior": false,
+    "archived_numeric_pair_compared": true,
+    "archived_source_zip_sha256": "8fd5f327e6e3efbe19ffca8920f8939bae3ec45a00039f7fea1cbcae2d52ad89",
+    "files": [
+      "KO.CAME..HNE.D.EMSC-20170720_0000091.ACC.MP.ASC",
+      "KO.CAME..HNN.D.EMSC-20170720_0000091.ACC.MP.ASC"
+    ],
+    "ASC_sha256": [
+      "e8fddee645bd4fe641014d19c8f567fabdc5eec82684b358acc17e9dea963d77",
+      "56df3be8dd2694e773e85c0159c99b127d65b04f8721f9a96be9322c5f3d2105"
+    ],
+    "npz_sha256": "581fab1d0fc1c6f80c81cf263531c6b3ddaa6f43219c2d531cb2a48351ea6855",
+    "azimuth_deg": [
+      90.0,
+      0.0
+    ],
+    "inclination_deg": [
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      [
+        1.0,
+        -6.123233995736766e-17
+      ],
+      [
+        0.0,
+        -1.0
+      ]
+    ],
+    "vs30_mps": 506.0,
+    "catalog_quality": "GOOD",
+    "magnitude_Mw": "6.6",
+    "epicentral_distance_km": "167.37766654516",
+    "hp_Hz": [
+      0.03,
+      0.03
+    ],
+    "min_corner_period_s": 33.333333333333336,
+    "license": [
+      "U (unknown license)",
+      "U (unknown license)"
+    ],
+    "source_citation": "Mascandola C., Felicetta C., Russo E., Luzi L., Lanzano G., Sgobba S., Brunelli G., Ramadan F., Pacor F., ORFEUS Strong-Motion SMC (2026). Engineering Strong Motion Database (ESM), version 3.0. Istituto Nazionale di Geofisica e Vulcanologia (INGV). https://doi.org/10.13127/esm.3",
+    "sample_start": "20170720_223124.760",
+    "dt": 0.005,
+    "n": 20130,
+    "end_s": 100.645,
+    "pga_UV_mps2": 0.31714254000000003,
+    "pga_X_mps2": 0.31714254000000003,
+    "pga_Z_mps2": 0.29194455999999996,
+    "D5_95_s": 23.0073174061255,
+    "D10_s": 58.290000000000006,
+    "raw_spectrum_max_rel_error": 4.062064103516759e-12,
+    "raw_rotD50": [
+      0.03330822437857722,
+      0.03387056058719428,
+      0.10943296078128194,
+      0.13295436460575155,
+      0.12967958846829614,
+      0.1670084846600412,
+      0.2289688311675256,
+      0.6638371778884689,
+      0.6691907044598135,
+      0.9015705354119733
+    ],
+    "global_rotD50": [
+      0.033308224378582746,
+      0.03387056058719032,
+      0.10943296078128406,
+      0.13295436460575125,
+      0.12967958846829614,
+      0.16700848466004262,
+      0.22896883116752897,
+      0.6638371778884693,
+      0.6691907044598124,
+      0.9015705354119732
+    ],
+    "global_PSA_X": [
+      0.03319038202557122,
+      0.03376689579338577,
+      0.12229023592798004,
+      0.164238551918354,
+      0.12975760489751426,
+      0.16696374914436943,
+      0.2688841983796387,
+      0.8149663627323205,
+      0.8402985352918791,
+      1.0943987971813138
+    ],
+    "global_PSA_Z": [
+      0.03342606673159426,
+      0.03397422538099486,
+      0.06336518670402083,
+      0.06258093491952144,
+      0.1427693488775483,
+      0.13526110552899628,
+      0.13342874547215894,
+      0.5446297321924725,
+      0.49524717517556544,
+      0.732555312325973
+    ],
+    "scope": "PGA is original instrument maximum horizontal component, retained frozen scalar; geographic max-component PGA may differ. 1-degree discrete RotD50 after orientation may differ slightly. Filter corner is diagnostic, not site/code certification."
+  },
+  "EMSC-20190808_0000070.KO.KHL..HN.manual (Paolucci et al 2011)": {
+    "record": "EMSC-20190808_0000070.KO.KHL..HN.manual (Paolucci et al 2011)",
+    "event": "EMSC-20190808_0000070",
+    "station": "KHL",
+    "network": "KO",
+    "source_state": "REFETCH_ESM_VERIFY_SAMPLES_AND_SPECTRA",
+    "source_url": "https://esm-db.eu/esmws/eventdata/1/query?eventid=EMSC-20190808_0000070&station=KHL&format=ascii&data-type=ACC&processing-type=MP",
+    "prior_archive_sha256": "ff91106d1633f2bdb7a322b2b52205b01e223a3bf83427d4ad81244b29a63765",
+    "source_archive_sha256": "feba69833f0bbecce65f56f792b0fcc312b1e5c8d5837482a0c3c3b94626f32e",
+    "archive_hash_matches_prior": false,
+    "archived_numeric_pair_compared": true,
+    "archived_source_zip_sha256": "805df7b2212d557834e6500af89aca8548de84c1ccf879856076ca4ae5d19485",
+    "files": [
+      "KO.KHL..HNE.D.EMSC-20190808_0000070.ACC.MP.ASC",
+      "KO.KHL..HNN.D.EMSC-20190808_0000070.ACC.MP.ASC"
+    ],
+    "ASC_sha256": [
+      "9ed3fbea43337f5ba62c74f1eccf977ab279f057f3846a3ede09892bbf5f11dc",
+      "b4ce2deec3028de71f36c1281c47d7457414780f8e361861166f17ea8e7b8f50"
+    ],
+    "npz_sha256": "3c6a06a922beede4af1afcefc7bdcd88476812ab2346aec0315758c2ee2046a3",
+    "azimuth_deg": [
+      90.0,
+      0.0
+    ],
+    "inclination_deg": [
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      [
+        1.0,
+        -6.123233995736766e-17
+      ],
+      [
+        0.0,
+        -1.0
+      ]
+    ],
+    "vs30_mps": 525.0,
+    "catalog_quality": "BEST",
+    "magnitude_Mw": "5.9",
+    "epicentral_distance_km": "52.25806974104",
+    "hp_Hz": [
+      0.07,
+      0.07
+    ],
+    "min_corner_period_s": 14.285714285714285,
+    "license": [
+      "U (unknown license)",
+      "U (unknown license)"
+    ],
+    "source_citation": "Mascandola C., Felicetta C., Russo E., Luzi L., Lanzano G., Sgobba S., Brunelli G., Ramadan F., Pacor F., ORFEUS Strong-Motion SMC (2026). Engineering Strong Motion Database (ESM), version 3.0. Istituto Nazionale di Geofisica e Vulcanologia (INGV). https://doi.org/10.13127/esm.3",
+    "sample_start": "20190808_112518.940",
+    "dt": 0.005,
+    "n": 21278,
+    "end_s": 106.385,
+    "pga_UV_mps2": 0.45563437,
+    "pga_X_mps2": 0.37983839,
+    "pga_Z_mps2": 0.45563437,
+    "D5_95_s": 16.443530177777546,
+    "D10_s": 32.035000000000004,
+    "raw_spectrum_max_rel_error": 1.5682896674873653e-12,
+    "raw_rotD50": [
+      0.013947513254720567,
+      0.014089812676270306,
+      0.05822580154450528,
+      0.08832923519311395,
+      0.192181363561016,
+      0.20899794783576436,
+      0.20223382924515226,
+      0.7746714458056472,
+      0.8787723482072695,
+      1.1299669293897767
+    ],
+    "global_rotD50": [
+      0.013947513254725721,
+      0.014089812676268665,
+      0.058225801544504026,
+      0.08832923519311156,
+      0.19218136356101698,
+      0.2089979478357608,
+      0.20223382924514943,
+      0.7746714458056461,
+      0.8787723482072709,
+      1.1299669293897758
+    ],
+    "global_PSA_X": [
+      0.008091920712024726,
+      0.008108276359041976,
+      0.04373067706465375,
+      0.05763061999595015,
+      0.16429222543361408,
+      0.17328175868134976,
+      0.15770692455733995,
+      0.8012273813011455,
+      0.851351108894745,
+      0.9921162507756295
+    ],
+    "global_PSA_Z": [
+      0.017988162649715606,
+      0.01820058185612547,
+      0.05750056271728308,
+      0.11609502148783357,
+      0.21872093248087032,
+      0.22570422787642958,
+      0.22171160210577243,
+      0.7228107794086532,
+      0.9048686520996986,
+      1.1943189972105535
+    ],
+    "scope": "PGA is original instrument maximum horizontal component, retained frozen scalar; geographic max-component PGA may differ. 1-degree discrete RotD50 after orientation may differ slightly. Filter corner is diagnostic, not site/code certification."
+  },
+  "EMSC-20201030_0000082.HL.TNSA.00.HN.manual (Paolucci et al 2011)": {
+    "record": "EMSC-20201030_0000082.HL.TNSA.00.HN.manual (Paolucci et al 2011)",
+    "event": "EMSC-20201030_0000082",
+    "station": "TNSA",
+    "network": "HL",
+    "source_state": "REFETCH_ESM_VERIFY_SAMPLES_AND_SPECTRA",
+    "source_url": "https://esm-db.eu/esmws/eventdata/1/query?eventid=EMSC-20201030_0000082&station=TNSA&format=ascii&data-type=ACC&processing-type=MP",
+    "prior_archive_sha256": "f6833328bf978ac82a45bd5f994bb796b3a6800083de3c29071dd8267a96a3ed",
+    "source_archive_sha256": "4e2c6402f8d3963fe2dafa0f87583b1691b03910a01c7be164b5daa34131a37c",
+    "archive_hash_matches_prior": false,
+    "archived_numeric_pair_compared": true,
+    "archived_source_zip_sha256": "e123e644900c9b7e3d5da1977b54f712f9b9e85c9e04010ed403a58571cd1b43",
+    "files": [
+      "HL.TNSA.00.HNE.D.EMSC-20201030_0000082.ACC.MP.ASC",
+      "HL.TNSA.00.HNN.D.EMSC-20201030_0000082.ACC.MP.ASC"
+    ],
+    "ASC_sha256": [
+      "054878027a865acfbb542bcea6b5bf1d80d5a4d355664992bd9754b8ce786a65",
+      "2e17ec957cb879fdc715a190ce3906d612ff1752c11dc4bb3e0f139d34dcb297"
+    ],
+    "npz_sha256": "bcefab05f8ac3ec6d9836f6ec20e508ec284a738792b8752e6197bface107607",
+    "azimuth_deg": [
+      90.0,
+      0.0
+    ],
+    "inclination_deg": [
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      [
+        1.0,
+        -6.123233995736766e-17
+      ],
+      [
+        0.0,
+        -1.0
+      ]
+    ],
+    "vs30_mps": 401.0,
+    "catalog_quality": "GOOD",
+    "magnitude_Mw": "7.0",
+    "epicentral_distance_km": "146.1711015645",
+    "hp_Hz": [
+      0.03,
+      0.03
+    ],
+    "min_corner_period_s": 33.333333333333336,
+    "license": [
+      "U (unknown license)",
+      "U (unknown license)"
+    ],
+    "source_citation": "Mascandola C., Felicetta C., Russo E., Luzi L., Lanzano G., Sgobba S., Brunelli G., Ramadan F., Pacor F., ORFEUS Strong-Motion SMC (2026). Engineering Strong Motion Database (ESM), version 3.0. Istituto Nazionale di Geofisica e Vulcanologia (INGV). https://doi.org/10.13127/esm.3",
+    "sample_start": "20201030_115131.840",
+    "dt": 0.005,
+    "n": 24250,
+    "end_s": 121.245,
+    "pga_UV_mps2": 0.25187595,
+    "pga_X_mps2": 0.25187595,
+    "pga_Z_mps2": 0.19573813,
+    "D5_95_s": 23.73736733164099,
+    "D10_s": 39.69500000000001,
+    "raw_spectrum_max_rel_error": 1.6991324345853058e-12,
+    "raw_rotD50": [
+      0.06988358435708822,
+      0.06996342836016198,
+      0.0897802923239324,
+      0.10249198398654252,
+      0.15864596100734193,
+      0.20230363401675333,
+      0.16792264288039704,
+      0.5181887737801583,
+      0.5101132733505447,
+      0.5941388529487404
+    ],
+    "global_rotD50": [
+      0.06988358435709727,
+      0.06996342836015645,
+      0.0897802923239321,
+      0.10249198398653983,
+      0.15864596100734168,
+      0.20230363401675416,
+      0.1679226428803966,
+      0.5181887737801592,
+      0.5101132733505447,
+      0.5941388529487385
+    ],
+    "global_PSA_X": [
+      0.048625910293592554,
+      0.04920094238907354,
+      0.1036598240252345,
+      0.10606852748592159,
+      0.19480430664575932,
+      0.2625339572672484,
+      0.1943993788837646,
+      0.5788632876454823,
+      0.5653990699745707,
+      0.6382529493158308
+    ],
+    "global_PSA_Z": [
+      0.0929931212323272,
+      0.09280036770149132,
+      0.08028294487853825,
+      0.09878639088242214,
+      0.1117832457883399,
+      0.12235272886816419,
+      0.1123668973160283,
+      0.39706433494662624,
+      0.44808566306968406,
+      0.5585054939997562
+    ],
+    "scope": "PGA is original instrument maximum horizontal component, retained frozen scalar; geographic max-component PGA may differ. 1-degree discrete RotD50 after orientation may differ slightly. Filter corner is diagnostic, not site/code certification."
+  },
+  "INT-20230206_0000008.TK.0123..HN.manual (Paolucci et al 2011)": {
+    "record": "INT-20230206_0000008.TK.0123..HN.manual (Paolucci et al 2011)",
+    "event": "INT-20230206_0000008",
+    "station": "0123",
+    "network": "TK",
+    "source_state": "REFETCH_ESM_VERIFY_SAMPLES_AND_SPECTRA",
+    "source_url": "https://esm-db.eu/esmws/eventdata/1/query?eventid=INT-20230206_0000008&station=0123&format=ascii&data-type=ACC&processing-type=MP",
+    "prior_archive_sha256": "5a174097427d3f34763d6233bb3ef364436f69d4b6cc3b9262f12df785156f8d",
+    "source_archive_sha256": "74529fe636475d01772cb03c6de617bc2d0483af142f3e2f888ac28d9a378d22",
+    "archive_hash_matches_prior": false,
+    "archived_numeric_pair_compared": true,
+    "archived_source_zip_sha256": "dd5c3f8388b5025a069aa7c3ca0dabf3158755e70ae905af978ef0222e15f8a0",
+    "files": [
+      "TK.0123..HNE.D.INT-20230206_0000008.ACC.MP.ASC",
+      "TK.0123..HNN.D.INT-20230206_0000008.ACC.MP.ASC"
+    ],
+    "ASC_sha256": [
+      "4082402cbd7ecd436cb6d4b86b15068a439e3abe6b8bf682951a1326871eeae9",
+      "71c67cb5831769e2039f08d7fa291271688e1cd6b374daa9d94926bb3b2e2322"
+    ],
+    "npz_sha256": "142ffab6c457e3ead3082c360f780bb0eadc45f36f698203b8f5126c3b07ed7d",
+    "azimuth_deg": [
+      90.0,
+      0.0
+    ],
+    "inclination_deg": [
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      [
+        1.0,
+        -6.123233995736766e-17
+      ],
+      [
+        0.0,
+        -1.0
+      ]
+    ],
+    "vs30_mps": 313.0,
+    "catalog_quality": "GOOD",
+    "magnitude_Mw": "7.7",
+    "epicentral_distance_km": "155.50587842995",
+    "hp_Hz": [
+      0.03,
+      0.03
+    ],
+    "min_corner_period_s": 33.333333333333336,
+    "license": [
+      "D (network default license)",
+      "D (network default license)"
+    ],
+    "source_citation": "Mascandola C., Felicetta C., Russo E., Luzi L., Lanzano G., Sgobba S., Brunelli G., Ramadan F., Pacor F., ORFEUS Strong-Motion SMC (2026). Engineering Strong Motion Database (ESM), version 3.0. Istituto Nazionale di Geofisica e Vulcanologia (INGV). https://doi.org/10.13127/esm.3",
+    "sample_start": "20230206_011740.579",
+    "dt": 0.005,
+    "n": 27000,
+    "end_s": 134.995,
+    "pga_UV_mps2": 0.41297991,
+    "pga_X_mps2": 0.39604457,
+    "pga_Z_mps2": 0.41297991,
+    "D5_95_s": 64.45405350005447,
+    "D10_s": 104.97,
+    "raw_spectrum_max_rel_error": 2.2131651226631816e-12,
+    "raw_rotD50": [
+      0.3542944112772568,
+      0.3562682169605692,
+      0.5419808870835504,
+      0.6203542802390833,
+      0.5794854963285572,
+      0.6365431639868939,
+      0.5989557014359888,
+      0.9513888376998992,
+      0.873974417103039,
+      1.1370121032469322
+    ],
+    "global_rotD50": [
+      0.3542944112771683,
+      0.35626821696066613,
+      0.5419808870835486,
+      0.620354280239065,
+      0.5794854963285472,
+      0.6365431639868779,
+      0.5989557014359843,
+      0.951388837699897,
+      0.873974417103036,
+      1.1370121032469356
+    ],
+    "global_PSA_X": [
+      0.3408475543042874,
+      0.34087680537370235,
+      0.504602320862857,
+      0.45909417940046593,
+      0.46564429495748944,
+      0.693522269684255,
+      0.5433733889749391,
+      1.1516443867401442,
+      0.869580489653252,
+      1.134371349269988
+    ],
+    "global_PSA_Z": [
+      0.3730705539855367,
+      0.3732535616210194,
+      0.6093349380740307,
+      0.8408704420004877,
+      0.5892445557105949,
+      0.6545879414241607,
+      0.6310354339194872,
+      0.7093763133042579,
+      0.8761775391478068,
+      1.0857962851637422
+    ],
+    "scope": "PGA is original instrument maximum horizontal component, retained frozen scalar; geographic max-component PGA may differ. 1-degree discrete RotD50 after orientation may differ slightly. Filter corner is diagnostic, not site/code certification."
+  },
+  "INT-20230206_0000222.TK.6302..HN.manual (Paolucci et al 2011)": {
+    "record": "INT-20230206_0000222.TK.6302..HN.manual (Paolucci et al 2011)",
+    "event": "INT-20230206_0000222",
+    "station": "6302",
+    "network": "TK",
+    "source_state": "REFETCH_ESM_VERIFY_SAMPLES_AND_SPECTRA",
+    "source_url": "https://esm-db.eu/esmws/eventdata/1/query?eventid=INT-20230206_0000222&station=6302&format=ascii&data-type=ACC&processing-type=MP",
+    "prior_archive_sha256": "6594ad8716f32ec8617fe387b403cdc69d0fc7e3abb29cf92f77685b49ca51cb",
+    "source_archive_sha256": "40bceba020a1334b598a45e96b627003364a57a3ae31c22cff4c4d0d90681a01",
+    "archive_hash_matches_prior": false,
+    "archived_numeric_pair_compared": true,
+    "archived_source_zip_sha256": "6adce686ffdf5d2ceebd066ac635c87ec28ff8a190f8a4c32a70bdddaaf7dbd1",
+    "files": [
+      "TK.6302..HNE.D.INT-20230206_0000222.ACC.MP.ASC",
+      "TK.6302..HNN.D.INT-20230206_0000222.ACC.MP.ASC"
+    ],
+    "ASC_sha256": [
+      "544928fdf3fd4fd6915efb1db930e1312349b7dbbe5101966f9aa98754d498c7",
+      "a0a1ab2575eac6d61ebefd6f94a9905cd52cd243a46eac0e2a7e07ce71074de3"
+    ],
+    "npz_sha256": "34646a9a0cbc54ab0b13d550d1457cb767d9aa402fc5eeb5b21d83138141c35f",
+    "azimuth_deg": [
+      90.0,
+      0.0
+    ],
+    "inclination_deg": [
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      [
+        1.0,
+        -6.123233995736766e-17
+      ],
+      [
+        0.0,
+        -1.0
+      ]
+    ],
+    "vs30_mps": 321.0,
+    "catalog_quality": "GOOD",
+    "magnitude_Mw": "7.5",
+    "epicentral_distance_km": "242.59280712269",
+    "hp_Hz": [
+      0.03,
+      0.03
+    ],
+    "min_corner_period_s": 33.333333333333336,
+    "license": [
+      "D (network default license)",
+      "D (network default license)"
+    ],
+    "source_citation": "Mascandola C., Felicetta C., Russo E., Luzi L., Lanzano G., Sgobba S., Brunelli G., Ramadan F., Pacor F., ORFEUS Strong-Motion SMC (2026). Engineering Strong Motion Database (ESM), version 3.0. Istituto Nazionale di Geofisica e Vulcanologia (INGV). https://doi.org/10.13127/esm.3",
+    "sample_start": "20230206_102508.486",
+    "dt": 0.005,
+    "n": 29000,
+    "end_s": 144.995,
+    "pga_UV_mps2": 0.2708888,
+    "pga_X_mps2": 0.19427933,
+    "pga_Z_mps2": 0.2708888,
+    "D5_95_s": 69.46393318490426,
+    "D10_s": 113.55,
+    "raw_spectrum_max_rel_error": 1.1005864229681688e-12,
+    "raw_rotD50": [
+      0.14289027027446338,
+      0.1440453045760085,
+      0.20153707570345103,
+      0.16941719426444768,
+      0.2284239708600307,
+      0.2516549176469324,
+      0.263799358897171,
+      0.48586873895953564,
+      0.49252589528484014,
+      0.575500563015487
+    ],
+    "global_rotD50": [
+      0.14289027027443751,
+      0.14404530457598863,
+      0.20153707570345186,
+      0.16941719426445823,
+      0.22842397086003122,
+      0.2516549176469284,
+      0.2637993588971702,
+      0.4858687389595344,
+      0.4925258952848406,
+      0.5755005630154839
+    ],
+    "global_PSA_X": [
+      0.1484555104601274,
+      0.14900491470456556,
+      0.1920523675041447,
+      0.13090671539936297,
+      0.21452801003902502,
+      0.23691466095808025,
+      0.2698957209478372,
+      0.4143002994132614,
+      0.5312114783087283,
+      0.7124021576505319
+    ],
+    "global_PSA_Z": [
+      0.13708986899114958,
+      0.13889089460539872,
+      0.20818984656057885,
+      0.1878348128464996,
+      0.24132808843777437,
+      0.26646754073150386,
+      0.2646687904189195,
+      0.5980796524988964,
+      0.4651911487685831,
+      0.5782886074613799
+    ],
+    "scope": "PGA is original instrument maximum horizontal component, retained frozen scalar; geographic max-component PGA may differ. 1-degree discrete RotD50 after orientation may differ slightly. Filter corner is diagnostic, not site/code certification."
+  },
+  "INT-20260516_0000181.RA.LIQF.00.HN.manual (Paolucci et al 2011)": {
+    "record": "INT-20260516_0000181.RA.LIQF.00.HN.manual (Paolucci et al 2011)",
+    "event": "INT-20260516_0000181",
+    "station": "LIQF",
+    "network": "RA",
+    "source_state": "REFETCH_ESM_VERIFY_SAMPLES_AND_SPECTRA",
+    "source_url": "https://esm-db.eu/esmws/eventdata/1/query?eventid=INT-20260516_0000181&station=LIQF&format=ascii&data-type=ACC&processing-type=MP",
+    "prior_archive_sha256": "8f63082fc7ed2c4179ae256c836e94a7bea9568bf4bd593fa5524cd45fefb6f7",
+    "source_archive_sha256": "023b4f9b2db94b152467c5d4076edb876a97a899ce3efb087ee9af7aaa7d2656",
+    "archive_hash_matches_prior": false,
+    "archived_numeric_pair_compared": true,
+    "archived_source_zip_sha256": "4acc42c12582bdd267b7e56cb1081c8068cf6c67c9df54948584df6c5cb424bc",
+    "files": [
+      "RA.LIQF.00.HN1.D.INT-20260516_0000181.ACC.MP.ASC",
+      "RA.LIQF.00.HN2.D.INT-20260516_0000181.ACC.MP.ASC"
+    ],
+    "ASC_sha256": [
+      "d0199ea77cedb9a0a9af8f7ef03410c5320d24e3e8e0aaf0e5b93071d29f65a7",
+      "0a635e51d7b35a2b097d5659bc774387f5fa6c5d1c705967c9285a91a38bb395"
+    ],
+    "npz_sha256": "296660fccf406e70c99d0fe1f75654fd37b0c487d4c55f72c2688d44c7a918dc",
+    "azimuth_deg": [
+      349.3,
+      79.3
+    ],
+    "inclination_deg": [
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      [
+        -0.18566661538557738,
+        -0.9826127965436152
+      ],
+      [
+        0.9826127965436152,
+        -0.1856666153855772
+      ]
+    ],
+    "vs30_mps": 376.5,
+    "catalog_quality": "GOOD",
+    "magnitude_Mw": "6.0",
+    "epicentral_distance_km": "135.57586892148",
+    "hp_Hz": [
+      0.05,
+      0.05
+    ],
+    "min_corner_period_s": 20.0,
+    "license": [
+      "D (network default license)",
+      "D (network default license)"
+    ],
+    "source_citation": "Mascandola C., Felicetta C., Russo E., Luzi L., Lanzano G., Sgobba S., Brunelli G., Ramadan F., Pacor F., ORFEUS Strong-Motion SMC (2026). Engineering Strong Motion Database (ESM), version 3.0. Istituto Nazionale di Geofisica e Vulcanologia (INGV). https://doi.org/10.13127/esm.3",
+    "sample_start": "20260516_145007.000",
+    "dt": 0.005,
+    "n": 21401,
+    "end_s": 107.0,
+    "pga_UV_mps2": 0.36114363,
+    "pga_X_mps2": 0.32933114213361475,
+    "pga_Z_mps2": 0.29813393078853156,
+    "D5_95_s": 31.28313798479443,
+    "D10_s": 57.86,
+    "raw_spectrum_max_rel_error": 3.116053454333141e-13,
+    "raw_rotD50": [
+      0.007257116856617194,
+      0.007309243185569457,
+      0.15605562995389538,
+      0.19429169541237898,
+      0.30068564601153586,
+      0.39571754189530406,
+      0.6255598133026394,
+      0.3505597270930695,
+      0.31800459551512483,
+      0.4681216789202285
+    ],
+    "global_rotD50": [
+      0.0072649572257552685,
+      0.007317183919567332,
+      0.15602483031725958,
+      0.19432989717996804,
+      0.3006539288783211,
+      0.39536942033612765,
+      0.6258470042588419,
+      0.350551114833099,
+      0.31812684799320157,
+      0.46824338255083664
+    ],
+    "global_PSA_X": [
+      0.007045209332298595,
+      0.0071174750323397375,
+      0.11522603522089665,
+      0.1689406630052662,
+      0.2625154816529049,
+      0.4251004832824137,
+      0.6439405977248333,
+      0.3871258010816699,
+      0.3426085420267515,
+      0.5051801146960742
+    ],
+    "global_PSA_Z": [
+      0.008441870192326582,
+      0.008503681700202203,
+      0.1830613384254126,
+      0.22732223094987308,
+      0.3299375639754594,
+      0.3795493607510758,
+      0.6029474693445258,
+      0.35284057956469866,
+      0.3208997184785207,
+      0.4019058337381214
+    ],
+    "scope": "PGA is original instrument maximum horizontal component, retained frozen scalar; geographic max-component PGA may differ. 1-degree discrete RotD50 after orientation may differ slightly. Filter corner is diagnostic, not site/code certification."
+  },
+  "EMSC-20140524_0000026.HI.THS1..HN.manual (Paolucci et al 2011)": {
+    "record": "EMSC-20140524_0000026.HI.THS1..HN.manual (Paolucci et al 2011)",
+    "event": "EMSC-20140524_0000026",
+    "station": "THS1",
+    "network": "HI",
+    "source_state": "REFETCH_ESM_VERIFY_SAMPLES_AND_SPECTRA",
+    "source_url": "https://esm-db.eu/esmws/eventdata/1/query?eventid=EMSC-20140524_0000026&station=THS1&format=ascii&data-type=ACC&processing-type=MP",
+    "prior_archive_sha256": "883523cdbcaa945e105cc8deb921e858e401c88c8b118295e719c0a6d4ee9479",
+    "source_archive_sha256": "a5416086ffc55ba0be2e10b553f5d945326ecd9d417e8361e1ac38a3e2ba2e0d",
+    "archive_hash_matches_prior": false,
+    "archived_numeric_pair_compared": false,
+    "archived_source_zip_sha256": null,
+    "files": [
+      "HI.THS1..HNE.D.EMSC-20140524_0000026.ACC.MP.ASC",
+      "HI.THS1..HNN.D.EMSC-20140524_0000026.ACC.MP.ASC"
+    ],
+    "ASC_sha256": [
+      "cbc84a0926c55e0b6ed023c5396ec685ba83ab8d707b27bb07efea12b4e18331",
+      "9df51893dc61206be9049cca3a43b033d45e6e96299e260dabc14a380ab2b8a6"
+    ],
+    "npz_sha256": "a47bbf70cbd17b54ceeda60a2e5b8394a53cc23c22bef4efeaec21c52bc7c7e7",
+    "azimuth_deg": [
+      90.0,
+      0.0
+    ],
+    "inclination_deg": [
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      [
+        1.0,
+        -6.123233995736766e-17
+      ],
+      [
+        0.0,
+        -1.0
+      ]
+    ],
+    "vs30_mps": 527.0,
+    "catalog_quality": "GOOD",
+    "magnitude_Mw": "6.9",
+    "epicentral_distance_km": "84.6780378941",
+    "hp_Hz": [
+      0.04,
+      0.04
+    ],
+    "min_corner_period_s": 25.0,
+    "license": [
+      "U (unknown license)",
+      "U (unknown license)"
+    ],
+    "source_citation": "Mascandola C., Felicetta C., Russo E., Luzi L., Lanzano G., Sgobba S., Brunelli G., Ramadan F., Pacor F., ORFEUS Strong-Motion SMC (2026). Engineering Strong Motion Database (ESM), version 3.0. Istituto Nazionale di Geofisica e Vulcanologia (INGV). https://doi.org/10.13127/esm.3",
+    "sample_start": "20140524_092455.820",
+    "dt": 0.005,
+    "n": 22370,
+    "end_s": 111.845,
+    "pga_UV_mps2": 0.84893739,
+    "pga_X_mps2": 0.40287315999999995,
+    "pga_Z_mps2": 0.84893739,
+    "D5_95_s": 35.994402155079634,
+    "D10_s": 54.864999999999995,
+    "raw_spectrum_max_rel_error": 3.0147518908193325e-12,
+    "raw_rotD50": [
+      0.011578565526143458,
+      0.011593970112032004,
+      0.08689886613583762,
+      0.14456444103423313,
+      0.23910645677477477,
+      0.29775073172309086,
+      0.2909397348815972,
+      0.8438727900455086,
+      1.2028923748094003,
+      1.675550283317818
+    ],
+    "global_rotD50": [
+      0.011578565526142741,
+      0.011593970112031945,
+      0.086898866135835,
+      0.14456444103423294,
+      0.23910645677477563,
+      0.2977507317230938,
+      0.2909397348815955,
+      0.8438727900455067,
+      1.202892374809398,
+      1.6755502833178153
+    ],
+    "global_PSA_X": [
+      0.011176997020940488,
+      0.011145223805518778,
+      0.07123810027411151,
+      0.1472889449772021,
+      0.2764835879829631,
+      0.3409721117465453,
+      0.3076334170307991,
+      0.5816784519666269,
+      0.6329755162638852,
+      0.9406527188444647
+    ],
+    "global_PSA_Z": [
+      0.012137485247989396,
+      0.012247124557269827,
+      0.10658612240963891,
+      0.13969085819217947,
+      0.20877228761148783,
+      0.2674784467721248,
+      0.28728990551578465,
+      1.0488763465868942,
+      1.5670148493828768,
+      2.1749733291643465
+    ],
+    "scope": "PGA is original instrument maximum horizontal component, retained frozen scalar; geographic max-component PGA may differ. 1-degree discrete RotD50 after orientation may differ slightly. Filter corner is diagnostic, not site/code certification."
+  },
+  "EMSC-20151117_0000025.HL.LXRA.00.HN.manual (Paolucci et al 2011)": {
+    "record": "EMSC-20151117_0000025.HL.LXRA.00.HN.manual (Paolucci et al 2011)",
+    "event": "EMSC-20151117_0000025",
+    "station": "LXRA",
+    "network": "HL",
+    "source_state": "REFETCH_ESM_VERIFY_SAMPLES_AND_SPECTRA",
+    "source_url": "https://esm-db.eu/esmws/eventdata/1/query?eventid=EMSC-20151117_0000025&station=LXRA&format=ascii&data-type=ACC&processing-type=MP",
+    "prior_archive_sha256": "986551f776cf16dda9356865b48bad54064b0870ab936e1089970720e4a7cac5",
+    "source_archive_sha256": "38c8be945121114ff0db8f12005b78bf285b9a9fac7e3c34acfa6863a8cc05e4",
+    "archive_hash_matches_prior": false,
+    "archived_numeric_pair_compared": false,
+    "archived_source_zip_sha256": null,
+    "files": [
+      "HL.LXRA.00.HNE.D.EMSC-20151117_0000025.ACC.MP.ASC",
+      "HL.LXRA.00.HNN.D.EMSC-20151117_0000025.ACC.MP.ASC"
+    ],
+    "ASC_sha256": [
+      "6916214449a5aab0be8166ac2bfbf58ec5f7a03d9e448bd2beee6d863da48666",
+      "04a4319fc87822bc4ceb83e4d3567ffa4271ad9e9667e4f610ca02baa649f77c"
+    ],
+    "npz_sha256": "f9b090d6d07e6bafe458fc68f7a1d4e7f36bda9c01d66020b1957cee9af1b04a",
+    "azimuth_deg": [
+      320.0,
+      230.0
+    ],
+    "inclination_deg": [
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      [
+        -0.6427876096865396,
+        -0.7660444431189778
+      ],
+      [
+        -0.7660444431189779,
+        0.6427876096865395
+      ]
+    ],
+    "vs30_mps": 462.0,
+    "catalog_quality": "GOOD",
+    "magnitude_Mw": "6.5",
+    "epicentral_distance_km": "53.37758136669",
+    "hp_Hz": [
+      0.04,
+      0.04
+    ],
+    "min_corner_period_s": 25.0,
+    "license": [
+      "U (unknown license)",
+      "U (unknown license)"
+    ],
+    "source_citation": "Mascandola C., Felicetta C., Russo E., Luzi L., Lanzano G., Sgobba S., Brunelli G., Ramadan F., Pacor F., ORFEUS Strong-Motion SMC (2026). Engineering Strong Motion Database (ESM), version 3.0. Istituto Nazionale di Geofisica e Vulcanologia (INGV). https://doi.org/10.13127/esm.3",
+    "sample_start": "20151117_070957.595",
+    "dt": 0.005,
+    "n": 15595,
+    "end_s": 77.97,
+    "pga_UV_mps2": 0.92981221,
+    "pga_X_mps2": 0.9882041776801744,
+    "pga_Z_mps2": 0.8274552144878334,
+    "D5_95_s": 15.380198014906433,
+    "D10_s": 29.78,
+    "raw_spectrum_max_rel_error": 1.5325125907265086e-12,
+    "raw_rotD50": [
+      0.13666678816424416,
+      0.1379377619420951,
+      0.3433258779728464,
+      0.5125772548771383,
+      0.6830059301565163,
+      0.7413355841999485,
+      0.6478461537065988,
+      2.339885086855007,
+      2.563891193260482,
+      2.531803902229612
+    ],
+    "global_rotD50": [
+      0.13666678816417527,
+      0.13793776194211393,
+      0.3433258779728715,
+      0.5125772548771166,
+      0.6830059301565076,
+      0.7413355841999623,
+      0.6478461537066098,
+      2.339885086855009,
+      2.563891193260482,
+      2.5318039022296084
+    ],
+    "global_PSA_X": [
+      0.05797477491855122,
+      0.05782153241313984,
+      0.36760384643988664,
+      0.5458403592327569,
+      0.6050345819189049,
+      0.7060363833132792,
+      0.6801705921834812,
+      2.3783756600226558,
+      2.608478165477437,
+      2.603443327823841
+    ],
+    "global_PSA_Z": [
+      0.1858274498567456,
+      0.1875274548684628,
+      0.31255881984135603,
+      0.46125019192799954,
+      0.6852543731699362,
+      0.6492931716403372,
+      0.5762904863594688,
+      2.309049752231,
+      2.520109383140884,
+      2.4124270753040027
+    ],
+    "scope": "PGA is original instrument maximum horizontal component, retained frozen scalar; geographic max-component PGA may differ. 1-degree discrete RotD50 after orientation may differ slightly. Filter corner is diagnostic, not site/code certification."
+  },
+  "EMSC-20161026_0000077.3A.MZ24..HN.manual (Paolucci et al 2011)": {
+    "record": "EMSC-20161026_0000077.3A.MZ24..HN.manual (Paolucci et al 2011)",
+    "event": "EMSC-20161026_0000077",
+    "station": "MZ24",
+    "network": "3A",
+    "source_state": "REFETCH_ESM_VERIFY_SAMPLES_AND_SPECTRA",
+    "source_url": "https://esm-db.eu/esmws/eventdata/1/query?eventid=EMSC-20161026_0000077&station=MZ24&format=ascii&data-type=ACC&processing-type=MP",
+    "prior_archive_sha256": "a0651f8347a68e24356655683fa4526015d3a0d336447e48755a465aa7e7c6ea",
+    "source_archive_sha256": "693709e16527b9d20693de88c1ff51a1ba911d079cec6ac3ab1e1c1bae0fba91",
+    "archive_hash_matches_prior": false,
+    "archived_numeric_pair_compared": false,
+    "archived_source_zip_sha256": null,
+    "files": [
+      "3A.MZ24..HNE.D.EMSC-20161026_0000077.ACC.MP.ASC",
+      "3A.MZ24..HNN.D.EMSC-20161026_0000077.ACC.MP.ASC"
+    ],
+    "ASC_sha256": [
+      "7aec3a3b588eecd1740d6395bff2d8125378b9396f3d514ec39cfb45e23b04ad",
+      "aa8219f3b0635d249edf1b0c5a65e70697a38b258160c32ff6de8fbda6184876"
+    ],
+    "npz_sha256": "8d2b4458bdbcb0ece85c765ffb69dc5586e47d96a24d3aa53efcdb2321ac38c3",
+    "azimuth_deg": [
+      90.0,
+      0.0
+    ],
+    "inclination_deg": [
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      [
+        1.0,
+        -6.123233995736766e-17
+      ],
+      [
+        0.0,
+        -1.0
+      ]
+    ],
+    "vs30_mps": 348.0,
+    "catalog_quality": "GOOD",
+    "magnitude_Mw": "5.5",
+    "epicentral_distance_km": "28.61648969252",
+    "hp_Hz": [
+      0.1,
+      0.1
+    ],
+    "min_corner_period_s": 10.0,
+    "license": [
+      "U (unknown license)",
+      "U (unknown license)"
+    ],
+    "source_citation": "Mascandola C., Felicetta C., Russo E., Luzi L., Lanzano G., Sgobba S., Brunelli G., Ramadan F., Pacor F., ORFEUS Strong-Motion SMC (2026). Engineering Strong Motion Database (ESM), version 3.0. Istituto Nazionale di Geofisica e Vulcanologia (INGV). https://doi.org/10.13127/esm.3",
+    "sample_start": "20161026_171013.345",
+    "dt": 0.005,
+    "n": 21268,
+    "end_s": 106.33500000000001,
+    "pga_UV_mps2": 1.00466255,
+    "pga_X_mps2": 0.7325206900000001,
+    "pga_Z_mps2": 1.00466255,
+    "D5_95_s": 5.540277083853589,
+    "D10_s": 13.094999999999999,
+    "raw_spectrum_max_rel_error": 1.7379222103916455e-12,
+    "raw_rotD50": [
+      0.005338850192518348,
+      0.005402038938145058,
+      0.08130713568565437,
+      0.13573019470231357,
+      0.2797944579328127,
+      0.343013046625943,
+      0.34576001594374683,
+      2.1116627293418997,
+      2.4574293363833095,
+      2.878777951497892
+    ],
+    "global_rotD50": [
+      0.005338850192517822,
+      0.005402038938145058,
+      0.08130713568565437,
+      0.13573019470231373,
+      0.2797944579328049,
+      0.34301304662594256,
+      0.34576001594374306,
+      2.111662729341915,
+      2.4574293363832966,
+      2.8787779514978844
+    ],
+    "global_PSA_X": [
+      0.002605762397813427,
+      0.0026398498872479024,
+      0.0697600770302328,
+      0.10500733812125006,
+      0.1643152384795875,
+      0.17497527479542135,
+      0.2119507491655035,
+      1.5775065316389127,
+      1.7100151483852188,
+      1.8294858416425608
+    ],
+    "global_PSA_Z": [
+      0.007169360229841359,
+      0.00723438980745956,
+      0.11222393677798743,
+      0.16645214635758232,
+      0.3435017678975164,
+      0.39795121930473654,
+      0.38613098192672796,
+      2.583751667562246,
+      2.958659975613387,
+      3.7747826688803015
+    ],
+    "scope": "PGA is original instrument maximum horizontal component, retained frozen scalar; geographic max-component PGA may differ. 1-degree discrete RotD50 after orientation may differ slightly. Filter corner is diagnostic, not site/code certification."
+  },
+  "INT-20230206_0000008.TK.1215..HN.manual (Paolucci et al 2011)": {
+    "record": "INT-20230206_0000008.TK.1215..HN.manual (Paolucci et al 2011)",
+    "event": "INT-20230206_0000008",
+    "station": "1215",
+    "network": "TK",
+    "source_state": "REFETCH_ESM_VERIFY_SAMPLES_AND_SPECTRA",
+    "source_url": "https://esm-db.eu/esmws/eventdata/1/query?eventid=INT-20230206_0000008&station=1215&format=ascii&data-type=ACC&processing-type=MP",
+    "prior_archive_sha256": "2af2170906e231b0a47e5020f4e60d9f0fa795690577f0693a8a489c862e69d8",
+    "source_archive_sha256": "08d02baea62b770d135e24e59b8a361eab1e85a74f33e1432e4a1d6be0f6c9e8",
+    "archive_hash_matches_prior": false,
+    "archived_numeric_pair_compared": false,
+    "archived_source_zip_sha256": null,
+    "files": [
+      "TK.1215..HNE.D.INT-20230206_0000008.ACC.MP.ASC",
+      "TK.1215..HNN.D.INT-20230206_0000008.ACC.MP.ASC"
+    ],
+    "ASC_sha256": [
+      "93d20f759f5d17bb925932cde4208186de4737fdc6fd0f19d8e7da5783ff5f38",
+      "57b400fcd0f86d804debb9fedd803dba293a10274e5bf95ce027a02b0dfc3a97"
+    ],
+    "npz_sha256": "fb8d7a03d27c496a504133671a8b09fd55842461c85fa810838cb88154436e5a",
+    "azimuth_deg": [
+      90.0,
+      0.0
+    ],
+    "inclination_deg": [
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      [
+        1.0,
+        -6.123233995736766e-17
+      ],
+      [
+        0.0,
+        -1.0
+      ]
+    ],
+    "vs30_mps": 386.0,
+    "catalog_quality": "GOOD",
+    "magnitude_Mw": "7.7",
+    "epicentral_distance_km": "354.60967423352",
+    "hp_Hz": [
+      0.02,
+      0.02
+    ],
+    "min_corner_period_s": 50.0,
+    "license": [
+      "D (network default license)",
+      "D (network default license)"
+    ],
+    "source_citation": "Mascandola C., Felicetta C., Russo E., Luzi L., Lanzano G., Sgobba S., Brunelli G., Ramadan F., Pacor F., ORFEUS Strong-Motion SMC (2026). Engineering Strong Motion Database (ESM), version 3.0. Istituto Nazionale di Geofisica e Vulcanologia (INGV). https://doi.org/10.13127/esm.3",
+    "sample_start": "20230206_011759.502",
+    "dt": 0.005,
+    "n": 42000,
+    "end_s": 209.995,
+    "pga_UV_mps2": 0.66838803,
+    "pga_X_mps2": 0.60616357,
+    "pga_Z_mps2": 0.66838803,
+    "D5_95_s": 41.240896911748024,
+    "D10_s": 71.41,
+    "raw_spectrum_max_rel_error": 7.862667139764952e-13,
+    "raw_rotD50": [
+      0.24821166117770507,
+      0.24913597309322968,
+      0.3942658511825018,
+      0.3518749717097617,
+      0.4615401691758405,
+      0.4377734838163493,
+      0.5637128877907234,
+      1.6207380852339142,
+      1.749780710220209,
+      1.5861448615665754
+    ],
+    "global_rotD50": [
+      0.24821166117775395,
+      0.24913597309315877,
+      0.39426585118250695,
+      0.3518749717097651,
+      0.4615401691758464,
+      0.4377734838163383,
+      0.5637128877907172,
+      1.620738085233909,
+      1.7497807102202096,
+      1.586144861566582
+    ],
+    "global_PSA_X": [
+      0.09930289894689058,
+      0.09857784159609433,
+      0.4221395500833749,
+      0.4449882761838998,
+      0.4352599699147527,
+      0.3787074152229924,
+      0.5044894340250098,
+      1.539585857307299,
+      1.279597699054241,
+      1.6125088055960293
+    ],
+    "global_PSA_Z": [
+      0.3463719693359562,
+      0.3467544916722424,
+      0.3541657818135226,
+      0.32595271630125267,
+      0.4816262381232582,
+      0.4469118484097517,
+      0.5564896169857317,
+      1.662115566554493,
+      1.9894828865823797,
+      1.5644835457765665
+    ],
+    "scope": "PGA is original instrument maximum horizontal component, retained frozen scalar; geographic max-component PGA may differ. 1-degree discrete RotD50 after orientation may differ slightly. Filter corner is diagnostic, not site/code certification."
+  },
+  "INT-20230206_0000222.TK.5807..HN.manual (Paolucci et al 2011)": {
+    "record": "INT-20230206_0000222.TK.5807..HN.manual (Paolucci et al 2011)",
+    "event": "INT-20230206_0000222",
+    "station": "5807",
+    "network": "TK",
+    "source_state": "REFETCH_ESM_VERIFY_SAMPLES_AND_SPECTRA",
+    "source_url": "https://esm-db.eu/esmws/eventdata/1/query?eventid=INT-20230206_0000222&station=5807&format=ascii&data-type=ACC&processing-type=MP",
+    "prior_archive_sha256": "f1b3af1e8f3a9454dfdf8fb388fe92d2d7f50b27c9b51bcabbce679dca999fc8",
+    "source_archive_sha256": "2eec25572ad794564e06f64b9dd0f614a965dc2b0766b369d9454974b8fc0de0",
+    "archive_hash_matches_prior": false,
+    "archived_numeric_pair_compared": true,
+    "archived_source_zip_sha256": "0375e022e7b5864e48da6badb98a6d3d89fe200cf612ff73a7c7ba33e8a8e6aa",
+    "files": [
+      "TK.5807..HNE.D.INT-20230206_0000222.ACC.MP.ASC",
+      "TK.5807..HNN.D.INT-20230206_0000222.ACC.MP.ASC"
+    ],
+    "ASC_sha256": [
+      "a09b1b977faabde415d6c41e12f40cc5c26ce0b1ab7e7f30537be3c019f539fb",
+      "a9c598f78e74954d243453a5af5b81a19a4cab70eb0257cea87e8a96c9ff81e3"
+    ],
+    "npz_sha256": "ed35e077dc8fc243bfd4ebd1d07f341d5f6064bc6fe885671076c60bd6725771",
+    "azimuth_deg": [
+      90.0,
+      0.0
+    ],
+    "inclination_deg": [
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      [
+        1.0,
+        -6.123233995736766e-17
+      ],
+      [
+        0.0,
+        -1.0
+      ]
+    ],
+    "vs30_mps": 533.0,
+    "catalog_quality": "GOOD",
+    "magnitude_Mw": "7.5",
+    "epicentral_distance_km": "79.39945047985",
+    "hp_Hz": [
+      0.03,
+      0.03
+    ],
+    "min_corner_period_s": 33.333333333333336,
+    "license": [
+      "D (network default license)",
+      "D (network default license)"
+    ],
+    "source_citation": "Mascandola C., Felicetta C., Russo E., Luzi L., Lanzano G., Sgobba S., Brunelli G., Ramadan F., Pacor F., ORFEUS Strong-Motion SMC (2026). Engineering Strong Motion Database (ESM), version 3.0. Istituto Nazionale di Geofisica e Vulcanologia (INGV). https://doi.org/10.13127/esm.3",
+    "sample_start": "20230206_102434.282",
+    "dt": 0.005,
+    "n": 21000,
+    "end_s": 104.995,
+    "pga_UV_mps2": 0.9201985100000001,
+    "pga_X_mps2": 0.6405071200000001,
+    "pga_Z_mps2": 0.9201985100000001,
+    "D5_95_s": 33.24556304763355,
+    "D10_s": 57.25,
+    "raw_spectrum_max_rel_error": 7.549323886788782e-13,
+    "raw_rotD50": [
+      0.24493272182263393,
+      0.24606296074135325,
+      0.6046892648158567,
+      0.6816026798006238,
+      0.7974647255924392,
+      0.8511458723205014,
+      0.9115939294051671,
+      2.017588280744626,
+      2.08183970441154,
+      1.5048438188900188
+    ],
+    "global_rotD50": [
+      0.24493272182260878,
+      0.24606296074136552,
+      0.6046892648159328,
+      0.6816026798006349,
+      0.797464725592433,
+      0.8511458723205069,
+      0.9115939294051647,
+      2.0175882807446115,
+      2.0818397044115464,
+      1.5048438188900124
+    ],
+    "global_PSA_X": [
+      0.29425152161869594,
+      0.29540394083936794,
+      0.7056992902169501,
+      0.7515478290777947,
+      0.8466648062381513,
+      0.9296537536423681,
+      1.2390772896575488,
+      1.4718367191237913,
+      1.805624259374617,
+      1.4458992678749207
+    ],
+    "global_PSA_Z": [
+      0.1491090835357147,
+      0.1493907056757542,
+      0.5509979529390218,
+      0.5093761796485101,
+      0.7708403781903469,
+      0.6167530221105487,
+      0.8734815151059981,
+      2.38137364762257,
+      2.341142370130082,
+      1.8858645136000716
+    ],
+    "scope": "PGA is original instrument maximum horizontal component, retained frozen scalar; geographic max-component PGA may differ. 1-degree discrete RotD50 after orientation may differ slightly. Filter corner is diagnostic, not site/code certification."
+  },
+  "INT-20250423_0000104.KO.BOTS..HN.manual (Paolucci et al 2011)": {
+    "record": "INT-20250423_0000104.KO.BOTS..HN.manual (Paolucci et al 2011)",
+    "event": "INT-20250423_0000104",
+    "station": "BOTS",
+    "network": "KO",
+    "source_state": "REFETCH_ESM_VERIFY_SAMPLES_AND_SPECTRA",
+    "source_url": "https://esm-db.eu/esmws/eventdata/1/query?eventid=INT-20250423_0000104&station=BOTS&format=ascii&data-type=ACC&processing-type=MP",
+    "prior_archive_sha256": "55a7e8290debe0c80675942fce47b4140f6c41bbd225ccb6a2d756440daa15aa",
+    "source_archive_sha256": "f934d03759e6ceef423fe6dee7659864ea7332de599fce51a421e0da2dff3694",
+    "archive_hash_matches_prior": false,
+    "archived_numeric_pair_compared": false,
+    "archived_source_zip_sha256": null,
+    "files": [
+      "KO.BOTS..HNE.D.INT-20250423_0000104.ACC.MP.ASC",
+      "KO.BOTS..HNN.D.INT-20250423_0000104.ACC.MP.ASC"
+    ],
+    "ASC_sha256": [
+      "c249541f1a49f25edee67526a0b2129e68f34037fcd9ba28387066bf46881519",
+      "aab6efcfb157fda5b66dd01501b1326a71bd7ddb822c05901564c4d8e7497a48"
+    ],
+    "npz_sha256": "a17042adf64c50323e18911653e617f599d28818e1db069def50cc99ceb40e22",
+    "azimuth_deg": [
+      90.0,
+      0.0
+    ],
+    "inclination_deg": [
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      [
+        1.0,
+        -6.123233995736766e-17
+      ],
+      [
+        0.0,
+        -1.0
+      ]
+    ],
+    "vs30_mps": 503.0,
+    "catalog_quality": "GOOD",
+    "magnitude_Mw": "6.2",
+    "epicentral_distance_km": "27.0998141952",
+    "hp_Hz": [
+      0.03,
+      0.03
+    ],
+    "min_corner_period_s": 33.333333333333336,
+    "license": [
+      "D (network default license)",
+      "D (network default license)"
+    ],
+    "source_citation": "Mascandola C., Felicetta C., Russo E., Luzi L., Lanzano G., Sgobba S., Brunelli G., Ramadan F., Pacor F., ORFEUS Strong-Motion SMC (2026). Engineering Strong Motion Database (ESM), version 3.0. Istituto Nazionale di Geofisica e Vulcanologia (INGV). https://doi.org/10.13127/esm.3",
+    "sample_start": "20250423_094854.500",
+    "dt": 0.005,
+    "n": 20756,
+    "end_s": 103.775,
+    "pga_UV_mps2": 0.91911578,
+    "pga_X_mps2": 0.7533559099999999,
+    "pga_Z_mps2": 0.91911578,
+    "D5_95_s": 8.883890120958668,
+    "D10_s": 11.209999999999997,
+    "raw_spectrum_max_rel_error": 2.6570476435781075e-12,
+    "raw_rotD50": [
+      0.015860440442130867,
+      0.01583877941699708,
+      0.1921350820316425,
+      0.2778517104274271,
+      0.5062261362496268,
+      0.6054040757344705,
+      0.7598677952408408,
+      1.358888789262033,
+      1.5552411553486363,
+      1.7817361554617586
+    ],
+    "global_rotD50": [
+      0.01586044044212831,
+      0.01583877941699729,
+      0.19213508203164248,
+      0.27785171042742807,
+      0.5062261362496336,
+      0.6054040757344671,
+      0.759867795240834,
+      1.3588887892620338,
+      1.5552411553486336,
+      1.7817361554617555
+    ],
+    "global_PSA_X": [
+      0.011708753859708909,
+      0.011702797271461887,
+      0.14452645076259463,
+      0.21775266501455756,
+      0.351970952508792,
+      0.4738432449398306,
+      0.625313424402182,
+      1.7765322044010035,
+      1.8162631098557362,
+      1.6088972698363655
+    ],
+    "global_PSA_Z": [
+      0.018053949868372374,
+      0.018039786256336215,
+      0.22647590431915504,
+      0.31901631382795176,
+      0.5963041735433875,
+      0.7385602930409858,
+      0.9376139913976731,
+      1.0766905324899951,
+      1.3624092106301686,
+      1.9101883984713144
+    ],
+    "scope": "PGA is original instrument maximum horizontal component, retained frozen scalar; geographic max-component PGA may differ. 1-degree discrete RotD50 after orientation may differ slightly. Filter corner is diagnostic, not site/code certification."
+  },
+  "INT-UT19990920_174715.A.C026.00.HN.manual (Paolucci et al 2011)": {
+    "record": "INT-UT19990920_174715.A.C026.00.HN.manual (Paolucci et al 2011)",
+    "event": "INT-UT19990920_174715",
+    "station": "C026",
+    "network": "A",
+    "source_state": "REFETCH_ESM_VERIFY_SAMPLES_AND_SPECTRA",
+    "source_url": "https://esm-db.eu/esmws/eventdata/1/query?eventid=INT-UT19990920_174715&station=C026&format=ascii&data-type=ACC&processing-type=MP",
+    "prior_archive_sha256": "4f6449db2369f6b925806cea00fba0b0f3c6b007a29da1e841d00b2a16a9dae0",
+    "source_archive_sha256": "f9ba46dbc30800bdecbc789a699f7676df8575bdd011a3eb1ba9ac37d834422c",
+    "archive_hash_matches_prior": false,
+    "archived_numeric_pair_compared": true,
+    "archived_source_zip_sha256": "41d2a8ee5bc572150764baccc6eb5d9e5acf0fd50a22f03447cbacc6244cac84",
+    "files": [
+      "A.C026.00.HNE.D.INT-UT19990920_174715.ACC.MP.ASC",
+      "A.C026.00.HNN.D.INT-UT19990920_174715.ACC.MP.ASC"
+    ],
+    "ASC_sha256": [
+      "0a9d752e6da452b84beaeb195cbb0dfd7d6612d38a5f41ef7ecb97ab44470880",
+      "1deb05fb5f7098e52b1281fff7e56aab0ace2e7e08abe487109dc86dc1d9b8b3"
+    ],
+    "npz_sha256": "a007355dacf0b263a9295aec075a29e0b73ebe99fa580943ceb1e933a7e0500b",
+    "azimuth_deg": [
+      90.0,
+      0.0
+    ],
+    "inclination_deg": [
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      [
+        1.0,
+        -6.123233995736766e-17
+      ],
+      [
+        0.0,
+        -1.0
+      ]
+    ],
+    "vs30_mps": 341.0,
+    "catalog_quality": "GOOD",
+    "magnitude_Mw": "7.7",
+    "epicentral_distance_km": "58.27289728156",
+    "hp_Hz": [
+      0.05,
+      0.05
+    ],
+    "min_corner_period_s": 20.0,
+    "license": [
+      "U (unknown license)",
+      "U (unknown license)"
+    ],
+    "source_citation": "Mascandola C., Felicetta C., Russo E., Luzi L., Lanzano G., Sgobba S., Brunelli G., Ramadan F., Pacor F., ORFEUS Strong-Motion SMC (2026). Engineering Strong Motion Database (ESM), version 3.0. Istituto Nazionale di Geofisica e Vulcanologia (INGV). https://doi.org/10.13127/esm.3",
+    "sample_start": "",
+    "dt": 0.005,
+    "n": 17980,
+    "end_s": 89.895,
+    "pga_UV_mps2": 0.75964341,
+    "pga_X_mps2": 0.75964341,
+    "pga_Z_mps2": 0.65592986,
+    "D5_95_s": 43.29191952222427,
+    "D10_s": 63.33,
+    "raw_spectrum_max_rel_error": 1.973933387547189e-12,
+    "raw_rotD50": [
+      0.8899519623865001,
+      0.8991239226077886,
+      1.4265773001015816,
+      1.4240018093685078,
+      1.8032679659295354,
+      1.8167900743731447,
+      1.722417243925604,
+      1.5229434980912742,
+      1.4478042017260049,
+      1.5399416734057496
+    ],
+    "global_rotD50": [
+      0.88995196238588,
+      0.8991239226080148,
+      1.4265773001016022,
+      1.4240018093684954,
+      1.8032679659295325,
+      1.8167900743731513,
+      1.7224172439256482,
+      1.5229434980912577,
+      1.447804201726016,
+      1.5399416734057496
+    ],
+    "global_PSA_X": [
+      0.9701199585534295,
+      0.978414918564913,
+      1.7938664890910054,
+      1.618363502189549,
+      2.160676871989446,
+      2.4074832589151645,
+      1.9080754459329545,
+      1.8923110190634478,
+      1.364114195115512,
+      1.5841392051405125
+    ],
+    "global_PSA_Z": [
+      0.8974526427438981,
+      0.9056551648422768,
+      1.2717063398732518,
+      1.3274892224891326,
+      1.0698682911153599,
+      1.0872712374599285,
+      1.4949091897814875,
+      1.5170667709514587,
+      1.5863109775530966,
+      1.4500776277571243
+    ],
+    "scope": "PGA is original instrument maximum horizontal component, retained frozen scalar; geographic max-component PGA may differ. 1-degree discrete RotD50 after orientation may differ slightly. Filter corner is diagnostic, not site/code certification."
+  },
+  "EMSC-20161026_0000077.3A.MZ01..HN.manual (Paolucci et al 2011)": {
+    "record": "EMSC-20161026_0000077.3A.MZ01..HN.manual (Paolucci et al 2011)",
+    "event": "EMSC-20161026_0000077",
+    "station": "MZ01",
+    "network": "3A",
+    "source_state": "REFETCH_ESM_VERIFY_SAMPLES_AND_SPECTRA",
+    "source_url": "https://esm-db.eu/esmws/eventdata/1/query?eventid=EMSC-20161026_0000077&station=MZ01&format=ascii&data-type=ACC&processing-type=MP",
+    "prior_archive_sha256": "17eebd4d69e36c08cb54796380bd28b6ebc8ec1c8ca547548979584096ed0b04",
+    "source_archive_sha256": "7524eb4d16a7087dc187af0100d4d54d60490696da1fa21c6a47fea7c5656f5c",
+    "archive_hash_matches_prior": false,
+    "archived_numeric_pair_compared": true,
+    "archived_source_zip_sha256": "75ec386a8e81c993b14237df6bb695564a807093d9c8d4b5df5081be1b4dc682",
+    "files": [
+      "3A.MZ01..HNE.D.EMSC-20161026_0000077.ACC.MP.ASC",
+      "3A.MZ01..HNN.D.EMSC-20161026_0000077.ACC.MP.ASC"
+    ],
+    "ASC_sha256": [
+      "f1942df63df4c18dabf94b187a9d4c1548bc12cfa4226e722dda01f31a578ba0",
+      "ee84705981bba5f2c466d3c184d1b5da23755c1b1b4c9740fe4ab8dec3969ee9"
+    ],
+    "npz_sha256": "6d70bd2fa5aa33cccbe5892f05f37fd0185cf804838692b5e60e3509dc607a4a",
+    "azimuth_deg": [
+      90.0,
+      0.0
+    ],
+    "inclination_deg": [
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      [
+        1.0,
+        -6.123233995736766e-17
+      ],
+      [
+        0.0,
+        -1.0
+      ]
+    ],
+    "vs30_mps": 432.0,
+    "catalog_quality": "GOOD",
+    "magnitude_Mw": "5.5",
+    "epicentral_distance_km": "26.36251853105",
+    "hp_Hz": [
+      0.08,
+      0.08
+    ],
+    "min_corner_period_s": 12.5,
+    "license": [
+      "U (unknown license)",
+      "U (unknown license)"
+    ],
+    "source_citation": "Mascandola C., Felicetta C., Russo E., Luzi L., Lanzano G., Sgobba S., Brunelli G., Ramadan F., Pacor F., ORFEUS Strong-Motion SMC (2026). Engineering Strong Motion Database (ESM), version 3.0. Istituto Nazionale di Geofisica e Vulcanologia (INGV). https://doi.org/10.13127/esm.3",
+    "sample_start": "20161026_171027.315",
+    "dt": 0.005,
+    "n": 14380,
+    "end_s": 71.895,
+    "pga_UV_mps2": 2.22716028,
+    "pga_X_mps2": 1.08780064,
+    "pga_Z_mps2": 2.22716028,
+    "D5_95_s": 3.965752515392964,
+    "D10_s": 5.544999999999998,
+    "raw_spectrum_max_rel_error": 1.3378845913748474e-12,
+    "raw_rotD50": [
+      0.0074105095536123,
+      0.007488609630537532,
+      0.09978824244705584,
+      0.15235328069887916,
+      0.31933942740275667,
+      0.40164410543830986,
+      0.49254790559083866,
+      3.2870740356592134,
+      4.028165522449171,
+      5.029807884858013
+    ],
+    "global_rotD50": [
+      0.007410509553613753,
+      0.007488609630536152,
+      0.09978824244705392,
+      0.15235328069887746,
+      0.3193394274027552,
+      0.4016441054383091,
+      0.49254790559083983,
+      3.287074035659198,
+      4.028165522449161,
+      5.029807884858
+    ],
+    "global_PSA_X": [
+      0.004529045218866217,
+      0.00456262033404873,
+      0.09271685679974921,
+      0.1424611462646207,
+      0.32645812965104154,
+      0.4076362248058725,
+      0.49164539697799425,
+      2.4062426088371716,
+      3.1736550881643737,
+      4.945862038451157
+    ],
+    "global_PSA_Z": [
+      0.008084476571265823,
+      0.008136208987126295,
+      0.140518254464558,
+      0.20896310494826148,
+      0.37499149163150386,
+      0.47590603330101766,
+      0.6238193927813235,
+      3.9437596212708907,
+      4.427239845402811,
+      5.694059435227993
+    ],
+    "scope": "PGA is original instrument maximum horizontal component, retained frozen scalar; geographic max-component PGA may differ. 1-degree discrete RotD50 after orientation may differ slightly. Filter corner is diagnostic, not site/code certification."
+  },
+  "EMSC-20161030_0000029.3A.MZ27..HN.manual (Paolucci et al 2011)": {
+    "record": "EMSC-20161030_0000029.3A.MZ27..HN.manual (Paolucci et al 2011)",
+    "event": "EMSC-20161030_0000029",
+    "station": "MZ27",
+    "network": "3A",
+    "source_state": "REFETCH_ESM_VERIFY_SAMPLES_AND_SPECTRA",
+    "source_url": "https://esm-db.eu/esmws/eventdata/1/query?eventid=EMSC-20161030_0000029&station=MZ27&format=ascii&data-type=ACC&processing-type=MP",
+    "prior_archive_sha256": "af2ba252db235782a74a11a689624291f58e611c39bf10ab112d1990edeb12cd",
+    "source_archive_sha256": "186fc896bcc9aeb4291f6d39ccf83bf78e58fe7bcbb3c5b5b66cbf81c87c55d8",
+    "archive_hash_matches_prior": false,
+    "archived_numeric_pair_compared": true,
+    "archived_source_zip_sha256": "f61d4d981c4aeb1a5855eb654c074f753c9b85a4cdbe0d896ecc1f615c1bb528",
+    "files": [
+      "3A.MZ27..HNE.D.EMSC-20161030_0000029.ACC.MP.ASC",
+      "3A.MZ27..HNN.D.EMSC-20161030_0000029.ACC.MP.ASC"
+    ],
+    "ASC_sha256": [
+      "6b510d3bbc70a9c1275594221fbbe466108d6ae0e1f53bac6d9ab6c6f59df5f1",
+      "4bae17524ebb0de71b6412b93907629a4709c56d6fb4912cf4bb307a29d1e8b4"
+    ],
+    "npz_sha256": "b4f9ee8867e510b470787fc02842cecce93c66b16958b3164f9afd6834b94ade",
+    "azimuth_deg": [
+      90.0,
+      0.0
+    ],
+    "inclination_deg": [
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      [
+        1.0,
+        -6.123233995736766e-17
+      ],
+      [
+        0.0,
+        -1.0
+      ]
+    ],
+    "vs30_mps": 422.0,
+    "catalog_quality": "GOOD",
+    "magnitude_Mw": "6.6",
+    "epicentral_distance_km": "28.79621158037",
+    "hp_Hz": [
+      0.04,
+      0.04
+    ],
+    "min_corner_period_s": 25.0,
+    "license": [
+      "U (unknown license)",
+      "U (unknown license)"
+    ],
+    "source_citation": "Mascandola C., Felicetta C., Russo E., Luzi L., Lanzano G., Sgobba S., Brunelli G., Ramadan F., Pacor F., ORFEUS Strong-Motion SMC (2026). Engineering Strong Motion Database (ESM), version 3.0. Istituto Nazionale di Geofisica e Vulcanologia (INGV). https://doi.org/10.13127/esm.3",
+    "sample_start": "20161030_063928.280",
+    "dt": 0.005,
+    "n": 29767,
+    "end_s": 148.83,
+    "pga_UV_mps2": 2.02424724,
+    "pga_X_mps2": 1.9983266,
+    "pga_Z_mps2": 2.02424724,
+    "D5_95_s": 8.527850196023202,
+    "D10_s": 19.335000000000008,
+    "raw_spectrum_max_rel_error": 2.0934477774384154e-12,
+    "raw_rotD50": [
+      0.11865920830977073,
+      0.12005397980721275,
+      0.997204049336609,
+      1.3856199767745372,
+      1.8742068110427565,
+      2.4269626875754318,
+      3.2680909760231582,
+      5.4046715242968215,
+      5.323876745987063,
+      4.948029607930098
+    ],
+    "global_rotD50": [
+      0.11865920830976837,
+      0.1200539798072359,
+      0.9972040493366233,
+      1.385619976774532,
+      1.874206811042757,
+      2.4269626875754247,
+      3.2680909760231622,
+      5.4046715242968,
+      5.323876745987043,
+      4.948029607930097
+    ],
+    "global_PSA_X": [
+      0.08553263862227191,
+      0.08683131593564912,
+      0.6195918840360313,
+      0.9517826746879827,
+      1.817605619417186,
+      2.4890590537222677,
+      3.5253032277695993,
+      4.479582903206002,
+      4.158827399676356,
+      6.386868669015563
+    ],
+    "global_PSA_Z": [
+      0.13121966842591537,
+      0.13277131066875197,
+      1.3182114586560352,
+      1.7214155512580938,
+      2.1101318266981828,
+      2.3699029382256365,
+      2.9480048798796017,
+      5.902580650288585,
+      6.0539386067707985,
+      3.856750295554241
+    ],
+    "scope": "PGA is original instrument maximum horizontal component, retained frozen scalar; geographic max-component PGA may differ. 1-degree discrete RotD50 after orientation may differ slightly. Filter corner is diagnostic, not site/code certification."
+  },
+  "INT-20230206_0000008.TK.2714..HN.manual (Paolucci et al 2011)": {
+    "record": "INT-20230206_0000008.TK.2714..HN.manual (Paolucci et al 2011)",
+    "event": "INT-20230206_0000008",
+    "station": "2714",
+    "network": "TK",
+    "source_state": "REFETCH_ESM_VERIFY_SAMPLES_AND_SPECTRA",
+    "source_url": "https://esm-db.eu/esmws/eventdata/1/query?eventid=INT-20230206_0000008&station=2714&format=ascii&data-type=ACC&processing-type=MP",
+    "prior_archive_sha256": "6229c65d66d7df368b964a26e8b3090d595525472146b92d29a2dc3fe171dcbc",
+    "source_archive_sha256": "4388a56793c0ce07f780de8144067cb71bb745c585c731be7e7f6dd1c36c2816",
+    "archive_hash_matches_prior": false,
+    "archived_numeric_pair_compared": true,
+    "archived_source_zip_sha256": "5ed80b557a24f5eacda92a796b701b34132f0a6659985e659d40729331f6d7a7",
+    "files": [
+      "TK.2714..HNE.D.INT-20230206_0000008.ACC.MP.ASC",
+      "TK.2714..HNN.D.INT-20230206_0000008.ACC.MP.ASC"
+    ],
+    "ASC_sha256": [
+      "bc132763c1d6e3d613ec0d92c7ed7e3f85840c8cab91c8a0b342d0edf1ba1cf9",
+      "02e42b9b6a04a88bebeedcda91b5a6cf61a829f7455d1adce9f50248511fdf8a"
+    ],
+    "npz_sha256": "4614e631729b59c1b2de3d03c2ac50f33891cc2e3f537b183c0e6c9b941690a8",
+    "azimuth_deg": [
+      90.0,
+      0.0
+    ],
+    "inclination_deg": [
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      [
+        1.0,
+        -6.123233995736766e-17
+      ],
+      [
+        0.0,
+        -1.0
+      ]
+    ],
+    "vs30_mps": 484.0,
+    "catalog_quality": "BEST",
+    "magnitude_Mw": "7.7",
+    "epicentral_distance_km": "57.32955194523",
+    "hp_Hz": [
+      0.03,
+      0.03
+    ],
+    "min_corner_period_s": 33.333333333333336,
+    "license": [
+      "D (network default license)",
+      "D (network default license)"
+    ],
+    "source_citation": "Mascandola C., Felicetta C., Russo E., Luzi L., Lanzano G., Sgobba S., Brunelli G., Ramadan F., Pacor F., ORFEUS Strong-Motion SMC (2026). Engineering Strong Motion Database (ESM), version 3.0. Istituto Nazionale di Geofisica e Vulcanologia (INGV). https://doi.org/10.13127/esm.3",
+    "sample_start": "20230206_011713.800",
+    "dt": 0.005,
+    "n": 48000,
+    "end_s": 239.995,
+    "pga_UV_mps2": 1.5429305199999999,
+    "pga_X_mps2": 1.11129695,
+    "pga_Z_mps2": 1.5429305199999999,
+    "D5_95_s": 63.74560531336276,
+    "D10_s": 111.435,
+    "raw_spectrum_max_rel_error": 3.979839704306931e-12,
+    "raw_rotD50": [
+      0.4272882909232315,
+      0.4270625338383752,
+      0.7395916984785873,
+      0.776465839853864,
+      0.9580996260699682,
+      1.062432764388276,
+      1.0503602875571965,
+      1.9773410399640614,
+      1.7595550171799186,
+      1.9103784990057895
+    ],
+    "global_rotD50": [
+      0.4272882909232073,
+      0.42706253383841075,
+      0.7395916984786108,
+      0.7764658398538998,
+      0.9580996260699677,
+      1.0624327643882934,
+      1.0503602875571922,
+      1.9773410399640403,
+      1.759555017179928,
+      1.9103784990057875
+    ],
+    "global_PSA_X": [
+      0.41246518580118063,
+      0.4119211771313186,
+      0.8401930362174739,
+      0.9734547093767622,
+      1.3112398366555622,
+      1.0639726391769877,
+      1.1292082385355098,
+      1.8976756637427357,
+      1.9987194580051326,
+      1.7273472556956202
+    ],
+    "global_PSA_Z": [
+      0.4539866517899276,
+      0.4559592392534512,
+      0.7250520297369211,
+      0.6753579191959648,
+      0.9212849236831923,
+      0.9927347176791692,
+      0.9147814798108431,
+      1.9424162828454865,
+      1.6560625929039277,
+      2.05501280369082
+    ],
+    "scope": "PGA is original instrument maximum horizontal component, retained frozen scalar; geographic max-component PGA may differ. 1-degree discrete RotD50 after orientation may differ slightly. Filter corner is diagnostic, not site/code certification."
+  },
+  "INT-20230206_0000222.TK.4412..HN.manual (Paolucci et al 2011)": {
+    "record": "INT-20230206_0000222.TK.4412..HN.manual (Paolucci et al 2011)",
+    "event": "INT-20230206_0000222",
+    "station": "4412",
+    "network": "TK",
+    "source_state": "REFETCH_ESM_VERIFY_SAMPLES_AND_SPECTRA",
+    "source_url": "https://esm-db.eu/esmws/eventdata/1/query?eventid=INT-20230206_0000222&station=4412&format=ascii&data-type=ACC&processing-type=MP",
+    "prior_archive_sha256": "4fcabcb9fc6fbc7c221b60a1c18b18ba0a3d64cb00adb0fac6f4e850a0c701ee",
+    "source_archive_sha256": "69fb67742e7c38805c00ceb24bbb52ecfd39fa4f92b09d7b40fd5072c2be69ab",
+    "archive_hash_matches_prior": false,
+    "archived_numeric_pair_compared": true,
+    "archived_source_zip_sha256": "5058e690391f8455cdaf61adabbb23bf29d68adf716dacfd7e16c95287e249ce",
+    "files": [
+      "TK.4412..HNE.D.INT-20230206_0000222.ACC.MP.ASC",
+      "TK.4412..HNN.D.INT-20230206_0000222.ACC.MP.ASC"
+    ],
+    "ASC_sha256": [
+      "9ab77028b2b4cc69708e9b9f6334c9b5f32b330ed8ab600c8b15f4d923ddf4dc",
+      "d870f1ef5629fc11f4caa966944bda79967d63fd705a7cc2f86b24b678f5a755"
+    ],
+    "npz_sha256": "5b07d2a962c8a0811b04fad2d5e4e650efbc74dc13f2851d8a7be91440c440fb",
+    "azimuth_deg": [
+      90.0,
+      0.0
+    ],
+    "inclination_deg": [
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      [
+        1.0,
+        -6.123233995736766e-17
+      ],
+      [
+        0.0,
+        -1.0
+      ]
+    ],
+    "vs30_mps": 311.0,
+    "catalog_quality": "GOOD",
+    "magnitude_Mw": "7.5",
+    "epicentral_distance_km": "108.87190008223",
+    "hp_Hz": [
+      0.02,
+      0.02
+    ],
+    "min_corner_period_s": 50.0,
+    "license": [
+      "D (network default license)",
+      "D (network default license)"
+    ],
+    "source_citation": "Mascandola C., Felicetta C., Russo E., Luzi L., Lanzano G., Sgobba S., Brunelli G., Ramadan F., Pacor F., ORFEUS Strong-Motion SMC (2026). Engineering Strong Motion Database (ESM), version 3.0. Istituto Nazionale di Geofisica e Vulcanologia (INGV). https://doi.org/10.13127/esm.3",
+    "sample_start": "20230206_102441.755",
+    "dt": 0.005,
+    "n": 22500,
+    "end_s": 112.495,
+    "pga_UV_mps2": 1.58993663,
+    "pga_X_mps2": 1.26309395,
+    "pga_Z_mps2": 1.58993663,
+    "D5_95_s": 35.505459469638524,
+    "D10_s": 60.31999999999999,
+    "raw_spectrum_max_rel_error": 9.393439918097437e-13,
+    "raw_rotD50": [
+      0.7843811418162958,
+      0.7836084243298953,
+      2.029696499509523,
+      2.136467857745802,
+      2.6813309337813833,
+      2.7149251787139423,
+      2.387541813275882,
+      2.3432332989809663,
+      2.4580630763129827,
+      2.1921168538449765
+    ],
+    "global_rotD50": [
+      0.7843811418161578,
+      0.7836084243300634,
+      2.029696499509426,
+      2.1364678577456937,
+      2.6813309337814006,
+      2.7149251787139437,
+      2.3875418132758375,
+      2.343233298980956,
+      2.45806307631298,
+      2.1921168538449836
+    ],
+    "global_PSA_X": [
+      0.4148827446683638,
+      0.41821509521394884,
+      2.1564437515879495,
+      1.8952050133842742,
+      2.0011001837603297,
+      2.13973789114852,
+      1.700695028577873,
+      2.3884180848162413,
+      2.4592128736220995,
+      2.140054286670125
+    ],
+    "global_PSA_Z": [
+      1.0254463723450051,
+      1.0257294490480575,
+      1.8715950734195927,
+      2.353245892787613,
+      3.092471380258583,
+      3.0324945987643317,
+      3.214814756903966,
+      2.476581918275704,
+      2.408372566873584,
+      2.210467619926522
+    ],
+    "scope": "PGA is original instrument maximum horizontal component, retained frozen scalar; geographic max-component PGA may differ. 1-degree discrete RotD50 after orientation may differ slightly. Filter corner is diagnostic, not site/code certification."
+  },
+  "INT-UT19990920_174715.A.C104.00.HN.manual (Paolucci et al 2011)": {
+    "record": "INT-UT19990920_174715.A.C104.00.HN.manual (Paolucci et al 2011)",
+    "event": "INT-UT19990920_174715",
+    "station": "C104",
+    "network": "A",
+    "source_state": "REFETCH_ESM_VERIFY_SAMPLES_AND_SPECTRA",
+    "source_url": "https://esm-db.eu/esmws/eventdata/1/query?eventid=INT-UT19990920_174715&station=C104&format=ascii&data-type=ACC&processing-type=MP",
+    "prior_archive_sha256": "66ae67d4862f2d98c3d86b883e557942c42f8b5abf994895c62cc5c5cbd4677b",
+    "source_archive_sha256": "0c854bade77f289f87faabc09ee527f29553a7817af26c2494ae32a384fe65d3",
+    "archive_hash_matches_prior": false,
+    "archived_numeric_pair_compared": true,
+    "archived_source_zip_sha256": "3b90f04fc9cb54a5148f1c831b3b3078b52ef6c94834923dfb7c5400459c5dfe",
+    "files": [
+      "A.C104.00.HNE.D.INT-UT19990920_174715.ACC.MP.ASC",
+      "A.C104.00.HNN.D.INT-UT19990920_174715.ACC.MP.ASC"
+    ],
+    "ASC_sha256": [
+      "17898cbf91cafe064fc43ac36424ccb5b9768737be89e5cd882ef4c1018b09df",
+      "107ab886f4e5e8f3db498baac1ac0332e37644dca26d12e7a83b53e8e3c2501b"
+    ],
+    "npz_sha256": "91f2b55c82634f9b13f8ba98b177df73c1fb397cc9c210d09cfc79ea3485e538",
+    "azimuth_deg": [
+      90.0,
+      0.0
+    ],
+    "inclination_deg": [
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      [
+        1.0,
+        -6.123233995736766e-17
+      ],
+      [
+        0.0,
+        -1.0
+      ]
+    ],
+    "vs30_mps": 354.7,
+    "catalog_quality": "GOOD",
+    "magnitude_Mw": "7.7",
+    "epicentral_distance_km": "53.91523133214",
+    "hp_Hz": [
+      0.05,
+      0.05
+    ],
+    "min_corner_period_s": 20.0,
+    "license": [
+      "U (unknown license)",
+      "U (unknown license)"
+    ],
+    "source_citation": "Mascandola C., Felicetta C., Russo E., Luzi L., Lanzano G., Sgobba S., Brunelli G., Ramadan F., Pacor F., ORFEUS Strong-Motion SMC (2026). Engineering Strong Motion Database (ESM), version 3.0. Istituto Nazionale di Geofisica e Vulcanologia (INGV). https://doi.org/10.13127/esm.3",
+    "sample_start": "",
+    "dt": 0.005,
+    "n": 30000,
+    "end_s": 149.995,
+    "pga_UV_mps2": 1.77362072,
+    "pga_X_mps2": 1.42871288,
+    "pga_Z_mps2": 1.77362072,
+    "D5_95_s": 48.887967124693006,
+    "D10_s": 99.52,
+    "raw_spectrum_max_rel_error": 7.428278273747686e-13,
+    "raw_rotD50": [
+      1.4832041160874145,
+      1.4941327531789064,
+      2.3506911141210898,
+      2.628026615010481,
+      2.85949560817627,
+      2.992049060824054,
+      4.0836756427714205,
+      3.866932152487359,
+      3.8354609919140517,
+      4.046495059824167
+    ],
+    "global_rotD50": [
+      1.4832041160879277,
+      1.4941327531794015,
+      2.350691114121079,
+      2.628026615010535,
+      2.8594956081762772,
+      2.9920490608240975,
+      4.083675642771389,
+      3.8669321524873643,
+      3.8354609919140707,
+      4.046495059824165
+    ],
+    "global_PSA_X": [
+      1.0295849574536844,
+      1.0325664769613088,
+      2.6003883087338724,
+      2.6356614190206873,
+      3.1800093617566274,
+      3.282823155590542,
+      3.0487961556883234,
+      4.926671188971662,
+      4.831612783066978,
+      4.197345697849766
+    ],
+    "global_PSA_Z": [
+      1.9001483723811365,
+      1.9206125426518472,
+      1.9060813814027489,
+      2.339732847793945,
+      2.271647819473513,
+      2.5791508570280204,
+      4.8135599585054845,
+      2.9353286393165114,
+      3.205895417304395,
+      3.734639952710435
+    ],
+    "scope": "PGA is original instrument maximum horizontal component, retained frozen scalar; geographic max-component PGA may differ. 1-degree discrete RotD50 after orientation may differ slightly. Filter corner is diagnostic, not site/code certification."
+  },
+  "IT-2009-0009.IT.GSA..HN.manual (Paolucci et al 2011)": {
+    "record": "IT-2009-0009.IT.GSA..HN.manual (Paolucci et al 2011)",
+    "event": "IT-2009-0009",
+    "station": "GSA",
+    "network": "IT",
+    "source_state": "REFETCH_ESM_VERIFY_SAMPLES_AND_SPECTRA",
+    "source_url": "https://esm-db.eu/esmws/eventdata/1/query?eventid=IT-2009-0009&station=GSA&format=ascii&data-type=ACC&processing-type=MP",
+    "prior_archive_sha256": "6fb23d412e445a63e35345c377a741164a2635e81ef189f9694ccc6dcfb507b6",
+    "source_archive_sha256": "cd3f8948aa92263ac94c0641b6023886f0ffcbde8ee23112c32bde85524e132f",
+    "archive_hash_matches_prior": false,
+    "archived_numeric_pair_compared": true,
+    "archived_source_zip_sha256": "23387b6460840e7bbe0c12bd4286f4dad288ba774b7f3ac2e0f943dd740d4aa5",
+    "files": [
+      "IT.GSA..HNE.D.IT-2009-0009.ACC.MP.ASC",
+      "IT.GSA..HNN.D.IT-2009-0009.ACC.MP.ASC"
+    ],
+    "ASC_sha256": [
+      "0eb5d28e899d1f5caded8d9fe1620f73822d759cf15527846f12db996ccd6546",
+      "c217cb3656f8816f2d33a03c9e641d29b3804ab90a5469607ab045e3fe20ac5f"
+    ],
+    "npz_sha256": "5e9079be5dd533b9eae0d496674a859ed1b74e42c73d510e65c513dc1dcbb2bb",
+    "azimuth_deg": [
+      90.0,
+      0.0
+    ],
+    "inclination_deg": [
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      [
+        1.0,
+        -6.123233995736766e-17
+      ],
+      [
+        0.0,
+        -1.0
+      ]
+    ],
+    "vs30_mps": 492.0,
+    "catalog_quality": "GOOD",
+    "magnitude_Mw": "6.1",
+    "epicentral_distance_km": "14.42975796929",
+    "hp_Hz": [
+      0.1,
+      0.1
+    ],
+    "min_corner_period_s": 10.0,
+    "license": [
+      "CC-BY3_0-IT (http://creativecommons.org/licenses/by/3.0/deed.en)",
+      "CC-BY3_0-IT (http://creativecommons.org/licenses/by/3.0/deed.en)"
+    ],
+    "source_citation": "Mascandola C., Felicetta C., Russo E., Luzi L., Lanzano G., Sgobba S., Brunelli G., Ramadan F., Pacor F., ORFEUS Strong-Motion SMC (2026). Engineering Strong Motion Database (ESM), version 3.0. Istituto Nazionale di Geofisica e Vulcanologia (INGV). https://doi.org/10.13127/esm.3",
+    "sample_start": "20090406_013229.000",
+    "dt": 0.005,
+    "n": 20020,
+    "end_s": 100.095,
+    "pga_UV_mps2": 1.4661329900000002,
+    "pga_X_mps2": 1.4661329900000002,
+    "pga_Z_mps2": 1.42514918,
+    "D5_95_s": 8.92199148432212,
+    "D10_s": 16.4,
+    "raw_spectrum_max_rel_error": 1.5573131764777527e-12,
+    "raw_rotD50": [
+      0.0320260321334936,
+      0.03235717021557778,
+      0.3542359946970468,
+      0.35722163772557214,
+      0.5290277793363651,
+      0.7025910191550655,
+      0.7881179092342201,
+      1.9893757376734462,
+      2.1388073361624436,
+      4.0309153733117284
+    ],
+    "global_rotD50": [
+      0.0320260321334936,
+      0.03235717021557778,
+      0.354235994697032,
+      0.3572216377255739,
+      0.5290277793363598,
+      0.7025910191550582,
+      0.7881179092342381,
+      1.9893757376734444,
+      2.1388073361624382,
+      4.030915373311756
+    ],
+    "global_PSA_X": [
+      0.03989912233893474,
+      0.04027869096396992,
+      0.4462097110957821,
+      0.3864364222263664,
+      0.6580957015834281,
+      0.7505084726559911,
+      0.9255510341608136,
+      2.220746703176325,
+      2.449165935389732,
+      3.954578012023058
+    ],
+    "global_PSA_Z": [
+      0.023555314772350275,
+      0.023629512182698244,
+      0.34506532358309056,
+      0.3375178826406013,
+      0.3554669242993997,
+      0.6110929542791399,
+      0.6406458885750548,
+      1.4544382719090703,
+      1.8526998370142032,
+      4.060973913820709
+    ],
+    "scope": "PGA is original instrument maximum horizontal component, retained frozen scalar; geographic max-component PGA may differ. 1-degree discrete RotD50 after orientation may differ slightly. Filter corner is diagnostic, not site/code certification."
+  },
+  "TK-1999-0077.A.ATK.00.HN.manual (Paolucci et al 2011)": {
+    "record": "TK-1999-0077.A.ATK.00.HN.manual (Paolucci et al 2011)",
+    "event": "TK-1999-0077",
+    "station": "ATK",
+    "network": "A",
+    "source_state": "REFETCH_ESM_VERIFY_SAMPLES_AND_SPECTRA",
+    "source_url": "https://esm-db.eu/esmws/eventdata/1/query?eventid=TK-1999-0077&station=ATK&format=ascii&data-type=ACC&processing-type=MP",
+    "prior_archive_sha256": "2b3ad872ee71d57bfe414e5885fb6328e7c432005fde5a6e64b13ee1b5d01fc1",
+    "source_archive_sha256": "25ccb92f520be70f8d83ec0d5d407f7cda275a88fae6dafc6225db3f1310cf8c",
+    "archive_hash_matches_prior": false,
+    "archived_numeric_pair_compared": false,
+    "archived_source_zip_sha256": null,
+    "files": [
+      "A.ATK.00.HNE.D.TK-1999-0077.ACC.MP.ASC",
+      "A.ATK.00.HNN.D.TK-1999-0077.ACC.MP.ASC"
+    ],
+    "ASC_sha256": [
+      "090402e12ec582d11a2e5e8d276bbab5a5637e30832022b469b9e505c48e228b",
+      "3e4fcfc45cca318075e64799de0a4851215acf4bac0b4f487388cd0b93d60ac7"
+    ],
+    "npz_sha256": "e50145dc73de4e7ae36f28f40c835385dfddb2e5bdd59039506e8cc46ead79e3",
+    "azimuth_deg": [
+      90.0,
+      0.0
+    ],
+    "inclination_deg": [
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      [
+        1.0,
+        -6.123233995736766e-17
+      ],
+      [
+        0.0,
+        -1.0
+      ]
+    ],
+    "vs30_mps": 335.0,
+    "catalog_quality": "GOOD",
+    "magnitude_Mw": "7.6",
+    "epicentral_distance_km": "98.92099962284",
+    "hp_Hz": [
+      0.03,
+      0.03
+    ],
+    "min_corner_period_s": 33.333333333333336,
+    "license": [
+      "U (unknown license)",
+      "U (unknown license)"
+    ],
+    "source_citation": "Mascandola C., Felicetta C., Russo E., Luzi L., Lanzano G., Sgobba S., Brunelli G., Ramadan F., Pacor F., ORFEUS Strong-Motion SMC (2026). Engineering Strong Motion Database (ESM), version 3.0. Istituto Nazionale di Geofisica e Vulcanologia (INGV). https://doi.org/10.13127/esm.3",
+    "sample_start": "",
+    "dt": 0.005,
+    "n": 26584,
+    "end_s": 132.915,
+    "pga_UV_mps2": 1.64242573,
+    "pga_X_mps2": 1.64242573,
+    "pga_Z_mps2": 1.00276542,
+    "D5_95_s": 33.62253157066698,
+    "D10_s": 51.205,
+    "raw_spectrum_max_rel_error": 1.366641393072196e-12,
+    "raw_rotD50": [
+      0.24719330394025918,
+      0.24795665081457752,
+      0.6965617859782449,
+      1.1830621471531058,
+      2.0335064210940117,
+      2.46338234562562,
+      2.3761711341624165,
+      2.324741314526666,
+      2.6189233071376075,
+      3.1626605157941894
+    ],
+    "global_rotD50": [
+      0.24719330394025918,
+      0.24795665081453627,
+      0.6965617859782511,
+      1.1830621471531326,
+      2.033506421093991,
+      2.4633823456256043,
+      2.3761711341624294,
+      2.3247413145266593,
+      2.6189233071376083,
+      3.1626605157941894
+    ],
+    "global_PSA_X": [
+      0.19363513285513653,
+      0.19358122567959293,
+      0.5903849061035913,
+      0.7353125233742417,
+      1.973542795918995,
+      2.801877897813061,
+      2.132127529715485,
+      2.35856114517566,
+      3.1443519260648465,
+      4.26317363458956
+    ],
+    "global_PSA_Z": [
+      0.32193638728733975,
+      0.32223825701384223,
+      0.7667181044711374,
+      1.2670512569746764,
+      2.1632204639611503,
+      1.8897001849973238,
+      2.3445261238168027,
+      1.9212250483823936,
+      1.5591531887006536,
+      1.9368174962349007
+    ],
+    "scope": "PGA is original instrument maximum horizontal component, retained frozen scalar; geographic max-component PGA may differ. 1-degree discrete RotD50 after orientation may differ slightly. Filter corner is diagnostic, not site/code certification."
+  }
+}
