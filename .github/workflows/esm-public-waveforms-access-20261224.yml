@@ -1,0 +1,61 @@
+name: ESM public ground motion source access
+on:
+  workflow_dispatch:
+  push:
+    branches: ['research/advisor-highwind-prep-20261215']
+    paths: ['.github/workflows/esm-public-waveforms-access-20261224.yml']
+permissions:
+  contents: read
+jobs:
+  access:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Probe actual public event waveform and filtered spectral table
+        run: |
+          pip install -q requests numpy pandas
+          mkdir -p evidence
+          python - <<'PY'
+          import requests, concurrent.futures, pathlib, re, json, hashlib, io, zipfile
+          R=pathlib.Path('evidence')
+          fields=['esm_event_id','event_time','mw','emec_mw','fm_type_code','network_code','station_code','location_code','channel_code','preferred_vs30_m_s','epi_dist','rup_dist','web_availability_code','u_channel_code','v_channel_code','w_channel_code','u_inclination_deg','v_inclination_deg','w_inclination_deg','u_azimuth_deg','v_azimuth_deg','w_azimuth_deg','processing_status','quality_class','processing_type','u_hp','v_hp','w_hp','u_pga','v_pga','w_pga','rotD50_pga','u_T90','v_T90','rotD50_T90']
+          periods=['0_250','0_300','0_350','0_400','0_450','0_500','0_600','0_700','0_750','0_800','0_900','1_000','1_200','1_400','1_600','1_800','2_000','2_500','3_000','3_500','4_000','4_500','5_000','6_000','7_000','8_000','9_000','10_000']
+          fields += ['rotd50_t'+p for p in periods]
+          endpoints={
+             'sample_wave':('https://esm-db.eu/esmws/eventdata/1/query',{'eventid':'IT-2012-0008','station':'NVL','format':'ascii','data-type':'ACC','processing-type':'MP,AP,MB'}),
+             'candidate_table':('https://esm-db.eu/esmws/flatfile/1/query',{'min-magnitude':'5.5','min-vs30':'250','max-vs30':'600','quality-class':'BEST,GOOD','late-triggered':'N','include-fields':','.join(fields),'spectra':'SA'}),
+             'open_snapshot':('https://shake.mi.ingv.it/esm25/',{})
+          }
+          def get(item):
+              name,(url,params)=item
+              try:
+                  r=requests.get(url,params=params,timeout=(15,150))
+                  meta={'name':name,'status':r.status_code,'url':r.url,'bytes':len(r.content),'content_type':r.headers.get('Content-Type'),'sha256':hashlib.sha256(r.content).hexdigest()}
+                  print('RECEIPT',json.dumps(meta),flush=True)
+                  if r.status_code!=200:
+                      print('ERROR',name,r.text[:500],flush=True);return meta
+                  if name=='sample_wave':
+                      z=zipfile.ZipFile(io.BytesIO(r.content));meta['zip_entries']=z.namelist();print('WAVEFILES',meta['zip_entries'][:20],flush=True)
+                      (R/'sample_waveforms.zip').write_bytes(r.content)
+                      for n in z.namelist()[:2]:
+                          if not n.endswith('/'):print('HEADER',n,z.read(n).decode('ascii','replace').splitlines()[:30],flush=True)
+                  elif name=='candidate_table':
+                      (R/'candidate_table.csv').write_bytes(r.content);print('TABLE_HEADER',r.text.splitlines()[0][:12000],flush=True)
+                  else:
+                      (R/'snapshot_page.html').write_bytes(r.content)
+                      for line in r.text.splitlines():
+                          if re.search(r'metadata_good|waveforms_good_mp|spectra_all|download|https?://[^" ]+\.h5',line,re.I):print('SNAPSHOT',line[:1200],flush=True)
+                  return meta
+              except Exception as e:
+                  print('FAILED',name,str(e),flush=True);return {'name':name,'error':str(e)}
+          with concurrent.futures.ThreadPoolExecutor(max_workers=3) as ex:meta=list(ex.map(get,endpoints.items()))
+          (R/'receipts.json').write_text(json.dumps(meta,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: esm-public-source-probe-20261224
+          path: evidence/
