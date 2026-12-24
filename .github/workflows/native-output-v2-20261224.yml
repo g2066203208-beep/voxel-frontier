@@ -1,0 +1,169 @@
+name: Verify complete tower output and combined native candidates
+on:
+  push:
+    branches: [research/advisor-highwind-prep-20261215]
+    paths: ['.github/workflows/native-output-v2-20261224.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+jobs:
+  wind:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        speed: [25,40,50]
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 56bf9217035741095206b409fcf14fae17b020b9
+          sparse-checkout: research/wind-tower/cloud-completion-20261223/native-output-v2
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.4.6
+      - uses: actions/download-artifact@v4
+        with:
+          name: R52-native-${{ matrix.speed }}-package
+          run-id: 51378446909
+          github-token: ${{ github.token }}
+          path: incoming
+      - name: Verify every full-duration wind candidate
+        env:
+          SPEED: ${{ matrix.speed }}
+          SCRIPT: research/wind-tower/cloud-completion-20261223/native-output-v2
+        run: |
+          python - <<'PY'
+          from pathlib import Path as P
+          import zipfile, hashlib, os, shutil
+          h={'25':'c792ae75eb3edbabcbaa5ac5131bccdb19a029712d53551a341382e98c26bd2d','40':'c09968718ba2e1ff2c3852cafaaf34ff6fd00d185cf438e552ee02e90d2d62c0','50':'b0920e006e22d9c19adccaf8fe783d1dc7abd77ef05bd2c2521a382738744266'}[os.environ['SPEED']]
+          p=[p for p in P('incoming').rglob('*.zip') if hashlib.file_digest(p.open('rb'),'sha256').hexdigest()==h]
+          assert len(p)==1
+          with zipfile.ZipFile(p[0]) as z:
+              assert z.testzip() is None
+              z.extractall('unpacked')
+          q=list(P('unpacked').rglob('queue.csv'));assert len(q)==1
+          shutil.move(str(q[0].parent),'source')
+          PY
+          python "$SCRIPT/extract_full_v2.py" --self-test
+          python "$SCRIPT/prepare_output_v2.py" batch source checked
+          python - <<'PY'
+          import json,shutil
+          from pathlib import Path as P
+          r=json.loads(P('checked/completion.json').read_text());assert r['verified_candidates']==24
+          for n in ['upgrade_receipts.csv','completion.json']:shutil.copy2(P('checked')/n,P('source')/n)
+          for n in ['prepare_output_v2.py','extract_full_v2.py','RUN_CHECK.ps1','prepare_combined_v2.py']:shutil.copy2(P('research/wind-tower/cloud-completion-20261223/native-output-v2')/n,P('source')/n)
+          shutil.copytree('checked/geometry','source/geometry',dirs_exist_ok=True)
+          shutil.make_archive('wind-output-v2','zip','source')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: output-v2-wind-${{ matrix.speed }}
+          path: wind-output-v2.zip
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        with:
+          name: output-v2-receipt-${{ matrix.speed }}
+          path: |
+            checked/completion.json
+            checked/upgrade_receipts.csv
+  combined:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 56bf9217035741095206b409fcf14fae17b020b9
+          sparse-checkout: research/wind-tower/cloud-completion-20261223/native-output-v2
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 7daccd85317ffcabc7fded8472d7dc9ad80730bc
+          path: etm-source
+          sparse-checkout: research/wind-tower/etm-transfer-20261223
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==2.4.6
+      - uses: actions/download-artifact@v4
+        with:
+          name: R52-native-seismic-package
+          run-id: 51378446909
+          github-token: ${{ github.token }}
+          path: incoming
+      - uses: actions/download-artifact@v4
+        with:
+          name: nine-scenarios-63-inputs-bf8-screen
+          run-id: 51217361975
+          github-token: ${{ github.token }}
+          path: frozen
+      - name: Materialize and hash every unique signed combination
+        run: |
+          python - <<'PY'
+          from pathlib import Path as P
+          import hashlib, zipfile, shutil
+          h='da85e99c78bdf5df791807ee8ed3052c897e43720d57b382b87d786b6659975f'
+          p=[p for p in P('incoming').rglob('*.zip') if hashlib.file_digest(p.open('rb'),'sha256').hexdigest()==h];assert len(p)==1
+          with zipfile.ZipFile(p[0]) as z:
+              assert z.testzip() is None
+              z.extractall('unpacked')
+          q=list(P('unpacked').rglob('queue.csv'));assert len(q)==1
+          shutil.move(str(q[0].parent),'seismic')
+          f=list(P('frozen').rglob('63_input_manifest.csv'));assert len(f)==1
+          dest=P('frozen-input');shutil.copytree(f[0].parent,dest)
+          if not (dest/'exact_spectrum_summary.json').exists():
+              x=list(P('seismic').rglob('exact_spectrum_summary.json'));assert len(x)==1
+              shutil.copy2(x[0],dest/'exact_spectrum_summary.json')
+          PY
+          python research/wind-tower/cloud-completion-20261223/native-output-v2/extract_full_v2.py --self-test
+          python research/wind-tower/cloud-completion-20261223/native-output-v2/prepare_combined_v2.py build seismic etm-source/research/wind-tower/etm-transfer-20261223 frozen-input checked
+          python - <<'PY'
+          import json, csv, subprocess, sys, shutil
+          from pathlib import Path as P
+          r=json.loads(P('checked/completion.json').read_text())
+          assert r['nominal_load_combinations']==126 and r['unique_load_combinations']==82 and r['candidate_decks']==164
+          rows=list(csv.DictReader(P('checked/aliases.csv').open()))
+          c=[x['case_id'] for x in rows if x['scenario']=='I8R' and x['record_id']=='N02' and x['speed_mps']=='24'];assert len(c)==1
+          subprocess.run([sys.executable,'checked/prepare_combined_v2.py','materialize','--package','checked','--case',c[0],'--model','A100','--dest','pilot'],check=True)
+          shutil.make_archive('combined-output-v2','zip','checked')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: output-v2-combined-package
+          path: combined-output-v2.zip
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        with:
+          name: output-v2-receipt-combined
+          path: |
+            checked/completion.json
+            checked/queue.csv
+            checked/aliases.csv
+            pilot/job.json
+  archive:
+    needs: [wind,combined]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/advisor-highwind-prep-20261215
+          sparse-checkout: research/wind-tower/cloud-completion-20261223/native-output-v2
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: output-v2-receipt-*
+          path: receipts
+      - name: Preserve actual receipt files
+        env:
+          RUN_ID: ${{ github.run_id }}
+        run: |
+          mkdir -p "research/wind-tower/cloud-completion-20261223/native-output-v2/results/$RUN_ID"
+          cp -r receipts/. "research/wind-tower/cloud-completion-20261223/native-output-v2/results/$RUN_ID/"
+          git add "research/wind-tower/cloud-completion-20261223/native-output-v2/results/$RUN_ID"
+          git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "Archive actual V2 output checks $RUN_ID"
+          git pull --rebase origin research/advisor-highwind-prep-20261215
+          git push origin HEAD:research/advisor-highwind-prep-20261215
