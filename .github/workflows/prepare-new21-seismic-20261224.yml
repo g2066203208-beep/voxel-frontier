@@ -1,0 +1,123 @@
+name: Prepare newest 21-record nine-suite Abaqus candidates
+on:
+  push:
+    branches: [research/advisor-highwind-prep-20261215]
+    paths: ['.github/workflows/prepare-new21-seismic-20261224.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: new21-seismic-preparation
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: f72685c18293ae8ffb3f55917e7ddb7bdaa52d6d
+          sparse-checkout: |
+            research/wind-tower/seismic-audit-20261224/native-prep-21-v3
+            research/wind-tower/cloud-completion-20261223/native-output-v2/prepare_output_v2.py
+            research/wind-tower/cloud-completion-20261223/native-output-v2/extract_full_v2.py
+            research/wind-tower/seismic-audit-20261224/esm-long-period-literature-validation.json
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy==2.4.6 scipy requests
+      - uses: actions/download-artifact@v4
+        with:
+          name: esm-actual-nine-suites-20261224
+          run-id: 51552679971
+          github-token: ${{ github.token }}
+          path: archived-esm
+      - uses: actions/download-artifact@v4
+        with:
+          name: R52-native-seismic-package
+          run-id: 51378446909
+          github-token: ${{ github.token }}
+          path: archived-native
+      - name: Build and verify 126 candidates, preserve HOLD
+        run: |
+          python - <<'PY'
+          from pathlib import Path as P
+          import hashlib,zipfile,shutil
+          p=[p for p in P('archived-native').rglob('*.zip') if hashlib.file_digest(p.open('rb'),'sha256').hexdigest()=='da85e99c78bdf5df791807ee8ed3052c897e43720d57b382b87d786b6659975f']
+          assert len(p)==1
+          with zipfile.ZipFile(p[0]) as z:
+              assert z.testzip() is None
+              z.extractall('previous')
+          q=list(P('previous').rglob('prepare_native.py'));assert len(q)==1
+          shutil.copytree(q[0].parent,'old-package')
+          for n in ('prepare_output_v2.py','extract_full_v2.py'):shutil.copy2(P('research/wind-tower/cloud-completion-20261223/native-output-v2')/n,P('research/wind-tower/seismic-audit-20261224/native-prep-21-v3')/n)
+          shutil.copy2(q[0],P('research/wind-tower/seismic-audit-20261224/native-prep-21-v3')/'prepare_native.py')
+          PY
+          test -f archived-esm/evidence/actual_records.json
+          python -B research/wind-tower/seismic-audit-20261224/native-prep-21-v3/extract_full_v2.py --self-test
+          python -B research/wind-tower/seismic-audit-20261224/native-prep-21-v3/build_latest_seismic.py research/wind-tower/seismic-audit-20261224/esm-long-period-literature-validation.json archived-esm/evidence old-package output
+      - name: Verify both profiles from packaged input and create package
+        run: |
+          python - <<'PY'
+          import csv,hashlib,json,shutil,subprocess,sys,zipfile
+          from pathlib import Path as P
+          d=P('output');r=json.loads((d/'completion.json').read_text())
+          assert r['candidate_decks']==126 and r['inputs']==63 and not r['formal_release']
+          for profile,table in [('screen','screen_receipts.csv'),('fine','upgrade_receipts.csv')]:
+              q=next(csv.DictReader((d/table).open()))
+              dest=P('pilot-'+profile)
+              subprocess.run([sys.executable,'-B',str(d/'prepare_output_v2.py'),'materialize','--package',str(d),'--case',q['case_id'],'--model',q['model'],'--dest',str(dest),'--profile',profile],check=True)
+              h=hashlib.file_digest((dest/'run.inp').open('rb'),'sha256').hexdigest()
+              assert h==q['deck_sha256']
+          p=P('R52_NEW21_seismic_126_HOLD.zip')
+          with zipfile.ZipFile(p,'w',zipfile.ZIP_DEFLATED,compresslevel=4) as z:
+              for f in sorted(d.rglob('*')):
+                  if f.is_file() and '__pycache__' not in f.parts:
+                      z.write(f,f.relative_to(d))
+          with zipfile.ZipFile(p) as z:
+              assert z.testzip() is None
+              assert len([n for n in z.namelist() if n.startswith('inputs/') and n.endswith('.inc')])==63
+          o=P('receipts');o.mkdir()
+          for n in ('completion.json','input_manifest63.csv','modal_spectra630.csv','suite_diagnostics.csv','queue.csv','screen_receipts.csv','upgrade_receipts.csv','source_manifest.json','selected_catalog_metadata.csv'):
+              shutil.copy2(d/n,o/n)
+          h=hashlib.file_digest(p.open('rb'),'sha256').hexdigest()
+          (o/'package_receipt.json').write_text(json.dumps(dict(file=p.name,bytes=p.stat().st_size,sha256=h,formal_release=False,native_solve=False,native_datacheck=False),indent=2)+'\n')
+          print((o/'package_receipt.json').read_text())
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: new21-seismic-native-HOLD
+          path: R52_NEW21_seismic_126_HOLD.zip
+          compression-level: 0
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        with:
+          name: new21-seismic-receipts
+          path: receipts/
+          retention-days: 90
+  archive:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/advisor-highwind-prep-20261215
+          sparse-checkout: research/wind-tower/seismic-audit-20261224/native-prep-21-v3
+      - uses: actions/download-artifact@v4
+        with:
+          name: new21-seismic-receipts
+          path: received
+      - name: Archive actual preflight receipts, no source waveform Git blobs
+        run: |
+          mkdir -p "research/wind-tower/seismic-audit-20261224/native-prep-21-v3/results/${GITHUB_RUN_ID}"
+          cp received/* "research/wind-tower/seismic-audit-20261224/native-prep-21-v3/results/${GITHUB_RUN_ID}/"
+          git add "research/wind-tower/seismic-audit-20261224/native-prep-21-v3/results/${GITHUB_RUN_ID}"
+          git -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "Archive actual new21 earthquake candidate preflight receipts"
+          git pull --rebase origin research/advisor-highwind-prep-20261215
+          git push origin HEAD:research/advisor-highwind-prep-20261215
