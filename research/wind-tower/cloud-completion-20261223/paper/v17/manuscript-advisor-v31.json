@@ -40,7 +40,7 @@
           "id": "b0002",
           "kind": "text",
           "style": "Normal",
-          "text": "风与地震荷载作用下钢—混凝土混合式风力机塔筒动力响应及结构性能研究",
+          "text": "风与地震荷载作用下钢—混凝土混合塔筒动力响应及结构性能研究",
           "has_media": false,
           "has_math": false,
           "word_body_index": 2
@@ -14193,17 +14193,17 @@
     }
   ],
   "online_revision": {
-    "version": "V31-R52-17",
-    "date": "2026-12-23",
+    "version": "V31-R52-17-T1",
+    "date": "2026-12-24",
     "base_commit": "58c0aa136c9c15f8ee569a5fb2bb82ec12abad22",
-    "scope": "继承V16六章结构；补充已核验ETM、停驻原生OpenFAST结果、九情景直接反应谱、63纯震和126风震BF8筛选、既有结合部初态证据及异常限制。仅研究源稿，待最终图表排版和精细有限元。；第五章补充基于96点初始轴向应力的全环逐点复核。；按导师A11、A36—A38完成12对单风、单震、组合工况的3000对保存帧应力重分布、控制区带与名义应力比复核。；新增TCU068原改原生配对、IEC参数与历史36种子证据审计及40/50同步荷载成果；未完成完整DLC与非线性验证。",
+    "scope": "继承V16六章结构；补充已核验ETM、停驻原生OpenFAST结果、九情景直接反应谱、63纯震和126风震BF8筛选、既有结合部初态证据及异常限制。仅研究源稿，待最终图表排版和精细有限元。；第五章补充基于96点初始轴向应力的全环逐点复核。；按导师A11、A36—A38完成12对单风、单震、组合工况的3000对保存帧应力重分布、控制区带与名义应力比复核。；新增TCU068原改原生配对、IEC参数与历史36种子证据审计及40/50同步荷载成果；未完成完整DLC与非线性验证。；2026年12月24日仅修订题名，未新增计算或整合后续结果。",
     "evidence": "research/wind-tower/cloud-completion-20261223"
   },
   "publication_state": {
     "status": "anonymous_research_review",
     "current_text": "manuscript-advisor-v31.json",
     "historical_downloads_are_current": false,
-    "label_zh": "匿名研究源稿 V31-R52-17（待排版与精细有限元验证）",
+    "label_zh": "匿名研究源稿 V31-R52-17-T1（题名修订；待排版与精细有限元验证）",
     "evidence": "research/wind-tower/cloud-completion-20261223"
   }
 }
