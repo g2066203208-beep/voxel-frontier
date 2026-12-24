@@ -1,0 +1,87 @@
+name: Verify open paired ground histories for nine-level shortlist
+on:
+  workflow_dispatch:
+  push:
+    branches: ['research/advisor-highwind-prep-20261215']
+    paths: ['.github/workflows/peer-nine-waveform-taiwan-20261224.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify actual Chi-Chi station histories and fixed PGA scaling
+        run: |
+          python -m pip install --quiet numpy scipy pandas requests
+          cat > verify.py <<'PY'
+          import requests,zipfile,io,numpy as np,pandas as pd,json,hashlib,pathlib,re
+          from scipy.linalg import expm
+          P=np.array([6.703760809814306,6.680472977486806,1.7405228530650605,1.487696747894909,1.1663303747419493,1.0513588813541501,0.9354536950420954,0.4440103010389841,0.4139929621196439,0.3420791571169569])
+          R=pathlib.Path('evidence');R.mkdir(exist_ok=True)
+          selected=json.loads("[{\"scenario\":\"I6R\",\"record\":\"RSN1486\",\"station\":\"TCU046\",\"pga_goal\":1.25,\"alpha\":0.28,\"tg\":0.4,\"pga_table\":1.2400508925,\"k_table\":1.0080231445017085,\"table_ratio\":[175.7632644344239,175.0526413454695,163.77474152891327,134.77217307845112,128.1661825295468,130.81435461703376,135.99602022404054,77.819087099078,86.04659003730978,98.90501073880725]},{\"scenario\":\"I7F\",\"record\":\"RSN1218\",\"station\":\"CHY061\",\"pga_goal\":0.35,\"alpha\":0.08,\"tg\":0.35,\"pga_table\":0.3483714346,\"k_table\":1.0046747960316262,\"table_ratio\":[86.01153639549176,85.04607753199403,169.9000548050262,146.59454508155545,175.0112953477385,154.3024197838565,144.15770785217785,102.9684759911933,107.37418949934356,104.83146192260644]},{\"scenario\":\"I7D\",\"record\":\"RSN1475\",\"station\":\"TCU026\",\"pga_goal\":0.980665,\"alpha\":0.23,\"tg\":0.35,\"pga_table\":0.9911581154999999,\"k_table\":0.9894132779261899,\"table_ratio\":[214.35131555108754,213.424002309629,246.71036228065964,185.7137530139351,203.13608529367633,183.53282547627273,171.6871080489009,113.30887504097579,94.06503048772032,93.20200169455023]},{\"scenario\":\"I7R\",\"record\":\"RSN1528\",\"station\":\"TCU101\",\"pga_goal\":2.2,\"alpha\":0.5,\"tg\":0.4,\"pga_table\":2.2976000285,\"k_table\":0.9575208794875764,\"table_ratio\":[144.90539725333852,144.60249471288586,134.84118619864321,156.13418924230984,155.41659283268595,139.28931082460446,146.33723429624249,111.59741053057304,108.14060397025827,89.8224874125098]},{\"scenario\":\"I8F\",\"record\":\"RSN1586\",\"station\":\"TTN041\",\"pga_goal\":0.7,\"alpha\":0.16,\"tg\":0.35,\"pga_table\":0.7343905985499999,\"k_table\":0.9531712434528687,\"table_ratio\":[46.69852032754724,46.662915987181904,45.01989071504859,56.69730724239206,84.73642847507091,93.54653792686413,105.41124278330238,131.52605995645357,133.52328008341007,144.44077386319503]},{\"scenario\":\"I8D\",\"record\":\"RSN1484\",\"station\":\"TCU042\",\"pga_goal\":1.96133,\"alpha\":0.45,\"tg\":0.35,\"pga_table\":2.094308174,\"k_table\":0.9365049634763064,\"table_ratio\":[137.85182374383004,136.73056400476483,144.84256177150138,158.5502184819653,141.70746473717085,145.94058621998732,145.91216642297493,100.78057187799945,122.84629066325019,118.44696057997545]},{\"scenario\":\"I8R\",\"record\":\"RSN1510\",\"station\":\"TCU075\",\"pga_goal\":4,\"alpha\":0.9,\"tg\":0.4,\"pga_table\":2.9551359109999997,\"k_table\":1.353575646084726,\"table_ratio\":[135.50259157933922,135.15902275290588,156.38535237428334,122.38467227275032,104.9912789838313,112.05339216818464,95.98968794882106,108.54131978479901,95.75363459827183,125.22098319636217]}]")
+          source='https://figshare.com/ndownloader/files/35391776'
+          r=requests.get(source,timeout=(20,180));r.raise_for_status()
+          digest=hashlib.sha256(r.content).hexdigest()
+          assert digest=='82c6c4c90ef687d12ecac9faf14acdbd3bed08cdc5a04baff7d002f381ed91df'
+          z=zipfile.ZipFile(io.BytesIO(r.content))
+          angles=np.radians(np.arange(180))
+          def rotd(a,b,dt):
+              # exact oscillator discretization for linearly interpolated acceleration
+              out=[]
+              for T in P:
+                  w=2*np.pi/T; A=np.array([[0,1],[-w*w,-.1*w]])
+                  B=np.array([[0],[-1.]])
+                  M=np.zeros((4,4));M[:2,:2]=A;M[:2,2:3]=B;M[2,3]=1
+                  F=expm(M*dt); Phi=F[:2,:2]; G1=F[:2,3]/dt; G0=F[:2,2]-G1
+                  # Append two free-decay cycles, conservatively allowing end response.
+                  v=np.column_stack([a,b]);v=np.vstack([v,np.zeros((int(np.ceil(2*T/dt)),2))])
+                  state=np.zeros((2,2));res=np.zeros((len(v),2))
+                  for i in range(len(v)-1):
+                      state=Phi@state+G0[:,None]*v[i]+G1[:,None]*v[i+1];res[i+1]=state[0]
+                  out.append(float(np.median(np.max(np.abs(res@np.stack([np.cos(angles),np.sin(angles)])),axis=0))*w*w))
+              return out
+          def target(t,a,tg):
+              if t<=tg: y=1
+              elif t<=5*tg: y=(tg/t)**.9
+              elif t<=6: y=5**(-.9)-.02*(t-5*tg)
+              else: y=(5**(-.9)-.02*(6-5*tg))*(6/t)**2
+              return y*a*9.80665
+          results=[]
+          for p in selected:
+              sta=p['station']
+              names={pathlib.PurePosixPath(n).name:n for n in z.namelist()}
+              en,nn=sta+'_E.txt',sta+'_N.txt'
+              if en not in names or nn not in names:
+                  results.append(dict(**p,status='source station unavailable'));continue
+              try:
+                  e=pd.read_csv(z.open(names[en]));n=pd.read_csv(z.open(names[nn]))
+                  te=e.iloc[:,0].to_numpy(float);tn=n.iloc[:,0].to_numpy(float);dt=float(np.median(np.diff(te)))
+                  assert len(te)==len(tn) and np.allclose(te,tn,rtol=0,atol=1e-8) and np.allclose(np.diff(te),dt,atol=1e-7) and dt>0
+                  a=e.iloc[:,1].to_numpy(float)/100;b=n.iloc[:,1].to_numpy(float)/100
+                  assert np.isfinite(a).all() and np.isfinite(b).all()
+                  pE=float(np.max(abs(a)));pN=float(np.max(abs(b)));k=p['pga_goal']/max(pE,pN)
+                  sa=np.array(rotd(a,b,dt));goal=np.array([target(t,p['alpha'],p['tg']) for t in P])
+                  v=np.maximum(abs(a),abs(b));ix=np.where(v>=v.max()*.1)[0]
+                  cum=np.cumsum(a*a+b*b);cum=cum/cum[-1];d595=float(np.interp(.95,cum,te)-np.interp(.05,cum,te))
+                  folder=R/p['record'];folder.mkdir(exist_ok=True)
+                  (folder/en).write_bytes(z.read(names[en]));(folder/nn).write_bytes(z.read(names[nn]))
+                  pd.DataFrame(dict(time_s=te-te[0],east_mps2=a*k,north_mps2=b*k)).to_csv(folder/(p['scenario']+'_scaled_DIAGNOSTIC.csv'),index=False)
+                  newrat=sa*k/goal*100
+                  row={**p,'status':'actual independent processing verified; not PEER AT2','source':source,'source_sha256':digest,'npts':len(te),'dt_s':dt,'duration_s':float(te[-1]-te[0]),'effective_10pct_duration_s':float(te[ix[-1]]-te[ix[0]]),'D5_95_s':d595,'raw_pga_E':pE,'raw_pga_N':pN,'k_actual_larger_component':k,'scaled_pga_E':pE*k,'scaled_pga_N':pN*k,'rotd50_raw':sa.tolist(),'actual_modal_ratio_pct':newrat.tolist(),'max_individual_error_pct':float(max(abs(newrat-100))),'max_delta_of_table_ratio_pctpoints':float(max(abs(newrat-np.array(p['table_ratio']))))}
+                  results.append(row);print('ACTUAL',json.dumps(row),flush=True)
+              except Exception as ex:results.append(dict(**p,status='verification failed',error=str(ex)));print('FAILED',sta,str(ex),flush=True)
+          (R/'actual_report.json').write_text(json.dumps(results,indent=2))
+          print('actual pairs verified',sum(r['status'].startswith('actual independent') for r in results),'out of',len(results))
+          PY
+          OPENBLAS_NUM_THREADS=1 python verify.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: peer-nine-open-actual-waveforms-20261224
+          path: |
+            evidence/
+            verify.py
