@@ -1,4 +1,4 @@
-name: ESM actual nine-suite earthquake check
+name: ESM actual nine-suite earthquake check v2
 on:
   workflow_dispatch:
   push:
@@ -55,7 +55,9 @@ jobs:
           new=[];counts={}
           for _,q in df.iterrows():
               q=q.to_dict()
-              pga=max(abs(num(q['u_pga'])),abs(num(q['v_pga'])))/100
+              pgas_raw=np.array([num(q['u_pga']),num(q['v_pga'])])
+              if not np.all(np.isfinite(pgas_raw)&(pgas_raw>0)):continue
+              pga=float(max(abs(pgas_raw)))/100
               hp=[num(q['u_hp']),num(q['v_hp'])]
               inc=[num(q['u_inclination_deg']),num(q['v_inclination_deg'])]
               az=[num(q['u_azimuth_deg']),num(q['v_azimuth_deg'])]
@@ -68,6 +70,7 @@ jobs:
               rec='.'.join(q[k] for k in ('esm_event_id','network_code','station_code','location_code','channel_code','processing_type'))
               new.append(dict(event=q['esm_event_id'],record=rec,station=q['station_code'],pga_table_mps2=pga,spec=spec,**q))
           new=list({x['record']:x for x in new}.values())
+          print('METADATA_SAMPLE',df.head(2).to_json(orient='records'),flush=True)
           print('ELIGIBLE',len(new),'events',len({x['event'] for x in new}),'example',str(new[:1])[:1000],flush=True)
           from scipy.sparse import csr_matrix
           reports=[]
