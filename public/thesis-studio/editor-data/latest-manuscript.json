@@ -40,7 +40,7 @@
           "id": "b0002",
           "kind": "text",
           "style": "Normal",
-          "text": "风与地震荷载作用下钢—混凝土混合式风力机塔筒动力响应及结构性能研究",
+          "text": "风与地震荷载作用下钢—混凝土混合塔筒动力响应及结构性能研究",
           "has_media": false,
           "has_math": false,
           "word_body_index": 2
@@ -12631,17 +12631,17 @@
     }
   ],
   "online_revision": {
-    "version": "V31-R52-09",
-    "date": "2026-12-20",
-    "base_commit": "ccb72348544e2dd3bb34187df6e80ae150199cda",
-    "base_sha256": "cfa8a08c13ad154fb6b2f98ecfd06011abfb08ea17a242da072ff51bb1ad837a",
-    "scope": "在BF8降阶模型中比较三档风速、两种湍流和七组地震记录的42项组合，核对同窗响应峰值与各指标的控制工况。"
+    "version": "V31-R52-09-T1",
+    "date": "2026-12-24",
+    "base_commit": "6ec0844130715ab4b42d97f6236642701b8affde",
+    "base_sha256": "c095582e09daf116f99e8b5ebed8f60dcfe7893a3d9623e9a9d2da4362afd7be",
+    "scope": "题名修订；沿用V31-R52-09正文及原有计算证据，未新增求解、未整合12月24日新结果。"
   },
   "publication_state": {
     "status": "anonymous_research_review",
     "current_text": "editor-data/manuscript-advisor-v31.json",
     "historical_downloads_are_current": false,
-    "label_zh": "匿名审阅稿 V31-R52-09，原生模型与代表工况的研究结论。正式提交前须完成师生核定。",
+    "label_zh": "匿名审阅稿 V31-R52-09-T1（仅题名修订；Word/PDF仍为12月20日旧题名排印件）",
     "evidence": "research/wind-tower/manuscript-history/2026-12-20-multispeed/v09"
   }
 }

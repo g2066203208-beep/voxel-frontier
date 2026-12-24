@@ -11,13 +11,13 @@
     const res = await fetch("./review-status.json", {cache:"no-store"});
     if (!res.ok) throw Error("HTTP " + res.status);
     const data = await res.json();
-    if (data.revision !== "V31-R52-09" || !data.current_docx_pdf_verified || data.downloads?.length !== 5)
+    if (data.revision !== "V31-R52-09-T1" || data.download_revision !== "V31-R52-09" || !data.download_set_verified || data.downloads?.length !== 5)
       throw Error("Version mismatch");
     box.dataset.revision = data.revision;
     const nav = el("nav");
     nav.setAttribute("aria-label","论文及汇报材料");
     for (const file of data.downloads) {
-      if (!file.href.startsWith("./downloads/" + data.revision + "/")) throw Error("Path mismatch");
+      if (!file.href.startsWith("./downloads/" + data.download_revision + "/")) throw Error("Path mismatch");
       const a = el("a", file.label);
       a.href = file.href;
       a.title = file.detail + " · " + (file.bytes/1048576).toFixed(2) + " MB";
@@ -38,7 +38,7 @@
       const a = el("a", title);
       a.href=href;a.rel="noopener";a.target="_blank";detail.append(a);
     }
-    box.replaceChildren(nav,detail);
+    box.replaceChildren(el("p","当前在线稿已修订题名；下列为2026年12月20日 V31-R52-09 旧题名排印件。"),nav,detail);
   } catch (err) {
     box.dataset.status="unavailable";
     const a=el("a","查看 GitHub 交付记录");

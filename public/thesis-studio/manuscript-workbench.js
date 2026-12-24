@@ -6,8 +6,8 @@
 (()=>{
 const $=id=>document.getElementById(id);
 const LEGACY=new URLSearchParams(location.search).get('version')==='legacy';
-const titleParts=['风与地震荷载作用下','钢—混凝土混合式风力机塔筒','动力响应及结构性能研究'];
-const RELEASE='V31-R52-09';
+const titleParts=['风与地震荷载作用下','钢—混凝土混合塔筒','动力响应及结构性能研究'];
+const RELEASE='V31-R52-09-T1';
 const sourceIsCurrent=()=>!LEGACY&&paperVersion()===RELEASE;
 const draftKey=()=>'draft:'+state.baseSha;
 const dongID='ch1-integrated-20261206-012';
@@ -232,7 +232,7 @@ async function resetToPublished(){
 
 function asMarkdown(ch){const lines=[];if(ch.id!=='front'&&!ch.blocks.some(b=>b.kind==='h1'))lines.push('# '+chapterTitle(ch),'');for(const b of ch.blocks){const v=valueFor(b);if(ch.id==='front'&&b.id==='b0010'){lines.push('# '+v,'');for(const c of state.source.chapters.filter(c=>c.id!=='front'))for(const h of c.blocks.filter(x=>['h1','h2','h3'].includes(x.kind)))lines.push(' '.repeat(h.kind==='h1'?0:h.kind==='h2'?2:4)+'- '+valueFor(h));lines.push('');break;}if(b.kind==='table'){if(!v.length)continue;const esc=c=>String(c).replace(/\|/g,'\\|').replace(/\n/g,' ');lines.push('| '+v[0].map(esc).join(' | ')+' |','| '+v[0].map(()=>'---').join(' | ')+' |');v.slice(1).forEach(row=>lines.push('| '+row.map(esc).join(' | ')+' |'));lines.push('');}else{const mark=b.kind==='h1'?'# ':b.kind==='h2'?'## ':b.kind==='h3'?'### ':'';if(b.figure_asset)lines.push('!['+v+']('+new URL(figurePath(b),location.href).href+')','');if(b.equation_latex)lines.push('$$',b.equation_latex,'$$','');lines.push(mark+v,'');if((b.has_math||b.has_media)&&!b.figure_asset&&!b.equation_latex)lines.push('<!-- 该段原Word包含非文字对象：须参照原稿 -->','');}}return lines.join('\n');}
 function exportMarkdown(all=false){const cs=all?state.source.chapters:[getChapter(state.chapter)];saveBlob('10MW混塔论文_'+(all?'全部章节':'章节'+state.chapter)+'_编辑稿.md',new Blob([cs.map(asMarkdown).join('\n\n---\n\n')],{type:'text/markdown;charset=utf-8'}));toast('已下载Markdown编辑稿');}
-function exportHTML(){saveBlob('混合式风力机塔筒论文_'+paperVersion()+'_当前全文.html',new Blob([paperHTML()],{type:'text/html;charset=utf-8'}));toast('已导出当前全文；浏览器打开后可打印为PDF');}
+function exportHTML(){saveBlob('钢—混凝土混合塔筒论文_'+paperVersion()+'_当前全文.html',new Blob([paperHTML()],{type:'text/html;charset=utf-8'}));toast('已导出当前全文；浏览器打开后可打印为PDF');}
 async function snapshot(){
  if(!state.baseSha)return false;
  await persist();
@@ -278,9 +278,9 @@ async function viewHistory(){
 }
 function releaseLinks(body){
  if(!sourceIsCurrent())return;
- paragraph(body,'匿名审阅稿 '+RELEASE+' · 排印件不含本机修改。');
- link(body,'查看论文 PDF · 157 页','./downloads/V31-R52-09/Thesis.pdf');
- link(body,'下载论文 Word','./downloads/V31-R52-09/Thesis.docx',true);
+ paragraph(body,'当前在线稿 '+RELEASE+' · 下列 Word/PDF 为2026年12月20日 V31-R52-09 旧题名排印件；新版请导出当前全文 HTML 或打印。');
+ link(body,'查看旧版 PDF · 157 页','./downloads/V31-R52-09/Thesis.pdf');
+ link(body,'下载旧版 Word','./downloads/V31-R52-09/Thesis.docx',true);
 }
 function viewExport(){
  const body=modal('导出与下载 · '+paperVersion());
@@ -336,7 +336,7 @@ async function exportOffline(e){
   const output=html.replace('<link rel="stylesheet" href="'+cssURL+'">',()=>'<style>'+embedded+'</style>')
    .replace(/<img src="([^"]+)"/g,(_,url)=>'<img src="'+files.get(url.replaceAll('&amp;','&'))+'"');
   if(!fonts.length||output.includes('src="undefined"'))throw Error('存在未嵌入的图件或公式字体');
-  saveBlob('混合式风力机塔筒论文_'+paperVersion()+'_离线全文.html',new Blob([output],{type:'text/html;charset=utf-8'}));
+  saveBlob('钢—混凝土混合塔筒论文_'+paperVersion()+'_离线全文.html',new Blob([output],{type:'text/html;charset=utf-8'}));
   toast('离线全文已导出。');
  }catch(err){toast('导出未完成。'+err.message);}
  finally{trigger.disabled=false;trigger.textContent=label;}
@@ -456,7 +456,7 @@ async function init(){
   if(location.hash==='#front'||!getChapter(state.chapter))state.chapter='front';
   navigate(state.chapter);
   $('release-files').hidden=!sourceIsCurrent();
-  $('release-note').textContent=sourceIsCurrent()?'匿名审阅稿 · 157 页。下载文件不含本机修改。':'本机草稿独立保存。';
+  $('release-note').textContent=sourceIsCurrent()?'题名已修订；固定 PDF/Word 仍为旧题名版。可导出当前全文。':'本机草稿独立保存。';
   $('source-status').textContent=paperVersion()+' · 正文指纹 '+state.baseSha.slice(0,16)+'… · '+state.source.chapters.length+' 部分';
   status(dirtyCount()?'已恢复本机草稿':'已载入 · 本机保存');
   $('autosave-time').textContent=state.lastSaved?'上次保存 '+fmt(state.lastSaved):'尚未修改';
