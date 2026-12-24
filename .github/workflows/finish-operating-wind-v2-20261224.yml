@@ -1,0 +1,168 @@
+name: Finish remaining operating wind Abaqus V2 input preparation
+on:
+  push:
+    branches: [research/advisor-highwind-prep-20261215]
+    paths: ['.github/workflows/finish-operating-wind-v2-20261224.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+jobs:
+  prep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        speed: ["9.343881","10","11.4","15","19.20214","24"]
+    name: Verify operating wind V2 / ${{ matrix.speed }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 25ef1f0220faf9ffb966a0ea498b445a8593edd3
+          path: audit-code
+          sparse-checkout: |
+            research/wind-tower/cloud-completion-20261223/native-output-v2
+            research/wind-tower/cloud-completion-20261223/native-remaining-prep/prepare_native.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        if: matrix.speed != '15' && matrix.speed != '24'
+        with:
+          ref: 58c0aa136c9c15f8ee569a5fb2bb82ec12abad22
+          path: history
+          sparse-checkout: |
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/results/wind_transfer.json
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/baseline/rated_channel_checks.csv
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/assets/R52_native-full-${{ matrix.speed }}-NTM_20261220.zip.volumes.json
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/assets/R52_native-full-${{ matrix.speed }}-1ETM_20261220.zip.volumes.json
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/windcheck/native-full-${{ matrix.speed }}-NTM/fast.json
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/windcheck/native-full-${{ matrix.speed }}-NTM/openfast.log
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/windcheck/native-full-${{ matrix.speed }}-1ETM/fast.json
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/windcheck/native-full-${{ matrix.speed }}-1ETM/openfast.log
+            research/wind-tower/manuscript-history/2026-12-20-multispeed/new21/wind/native-full-${{ matrix.speed }}-NTM/
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        if: matrix.speed == '11.4'
+        with:
+          ref: dea05aa3ca8a7ade34670c1ecc3e3353f89190da
+          path: rated-archive
+          lfs: true
+          sparse-checkout: research/wind-tower/manuscript-history/2026-12-19-advisor-scope/wind_readback/archives
+      - uses: actions/checkout@v4
+        if: matrix.speed == '9.343881' || matrix.speed == '19.20214' || matrix.speed == '11.4'
+        with:
+          ref: 617f15d48c15bbdc6d715b50490b20ae61ecf6b2
+          path: source
+          lfs: true
+          sparse-checkout: |
+            public/thesis-studio/wind-figures/tower-drag/calculate_tower_drag.py
+            public/thesis-studio/wind-figures/tower-drag/geometry.csv
+            public/thesis-studio/wind-figures/tower-drag/timeseries/native-full-${{ matrix.speed }}-NTM_endpoint_loads.npz
+            public/thesis-studio/wind-figures/tower-drag/timeseries/native-full-${{ matrix.speed }}-1ETM_endpoint_loads.npz
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        if: matrix.speed == '10'
+        with:
+          ref: 7daccd85317ffcabc7fded8472d7dc9ad80730bc
+          path: current
+          lfs: true
+          sparse-checkout: |
+            research/wind-tower/cloud-completion-20261223/openfast/iec-expanded/recovery-results/51293221161/
+            research/wind-tower/etm-transfer-20261223/
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy==2.4.6 matplotlib requests
+      - uses: actions/download-artifact@v4
+        with:
+          name: remaining-native-cores
+          run-id: 51378446909
+          github-token: ${{ github.token }}
+          path: cores
+      - uses: actions/download-artifact@v4
+        if: matrix.speed == '15'
+        with:
+          name: U15-native-inputs
+          run-id: 51502414156
+          github-token: ${{ github.token }}
+          path: incoming
+      - uses: actions/download-artifact@v4
+        if: matrix.speed == '24'
+        with:
+          name: U24-native-inputs
+          run-id: 51493547816
+          github-token: ${{ github.token }}
+          path: incoming
+      - name: Export actual accepted historical wind arrays without running a solver
+        if: matrix.speed != '15' && matrix.speed != '24'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SPEED: ${{ matrix.speed }}
+        run: |
+          python - <<'PY'
+          from pathlib import Path as P
+          import os,sys,subprocess
+          root=P.cwd();out=root/'exported';out.mkdir()
+          for kind in ('NTM','ETM'):
+              cid='U'+os.environ['SPEED']+'_'+kind
+              scratch=root/('scratch-'+kind);scratch.mkdir()
+              subprocess.run([sys.executable,'-B',str(root/'audit-code/research/wind-tower/cloud-completion-20261223/native-output-v2/export_historical_wind.py'),cid,str(root/'history'),str(root/'rated-archive'),str(root/'source'),str(root/'current'),str(out)],cwd=scratch,check=True)
+              assert (out/(cid+'.npz')).is_file(), 'Historical load export not verified'
+          PY
+      - name: Rebuild and hash V2 input candidates, materialize one actual deck
+        env:
+          SPEED: ${{ matrix.speed }}
+        run: |
+          cp audit-code/research/wind-tower/cloud-completion-20261223/native-remaining-prep/prepare_native.py audit-code/research/wind-tower/cloud-completion-20261223/native-output-v2/prepare_native.py
+          python audit-code/research/wind-tower/cloud-completion-20261223/native-output-v2/extract_full_v2.py --self-test
+          python audit-code/research/wind-tower/cloud-completion-20261223/native-output-v2/finish_operating_wind_v2.py "$SPEED" cores exported incoming output
+      - uses: actions/upload-artifact@v4
+        with:
+          name: operating-wind-v2-${{ matrix.speed }}
+          path: operating-wind-v2.zip
+          compression-level: 0
+          retention-days: 90
+      - uses: actions/upload-artifact@v4
+        with:
+          name: operating-v2-receipts-${{ matrix.speed }}
+          path: receipts/
+          retention-days: 90
+  archive:
+    needs: prep
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: research/advisor-highwind-prep-20261215
+          sparse-checkout: research/wind-tower/cloud-completion-20261223/native-output-v2
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          pattern: operating-v2-receipts-*
+          path: received
+      - name: Persist actual receipts, count only verified output
+        run: |
+          python - <<'PY'
+          from pathlib import Path as P
+          import json,os,shutil
+          root=P('research/wind-tower/cloud-completion-20261223/native-output-v2/operating-results')/os.environ['GITHUB_RUN_ID'];root.mkdir(parents=True,exist_ok=False)
+          ok={}
+          for s in ('9.343881','10','11.4','15','19.20214','24'):
+              p=P('received')/('operating-v2-receipts-'+s)
+              if (p/'completion.json').is_file() and (p/'package_receipt.json').is_file():
+                  r=json.loads((p/'completion.json').read_text());assert r['verified_candidates']==4 and r['verified_wind_cases']==2
+                  shutil.copytree(p,root/s);ok[s]=r
+          (root/'completion.json').write_text(json.dumps(dict(verified_speeds=ok,verified_candidates=4*len(ok),complete=len(ok)==6,native_datacheck=False,native_solve=False),indent=2)+'\n')
+          print((root/'completion.json').read_text())
+          PY
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add research/wind-tower/cloud-completion-20261223/native-output-v2/operating-results/
+          git commit -m "Archive verified operating wind V2 preparation receipts"
+          git pull --rebase origin research/advisor-highwind-prep-20261215
+          git push origin HEAD:research/advisor-highwind-prep-20261215
+      - name: Require all six completed speed pairs
+        run: python -c "import json,os; assert json.load(open('research/wind-tower/cloud-completion-20261223/native-output-v2/operating-results/'+os.environ['GITHUB_RUN_ID']+'/completion.json'))['complete']"
