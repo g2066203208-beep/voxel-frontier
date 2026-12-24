@@ -29,7 +29,7 @@ def readcsv(p,delim=','):
     with p.open(encoding='utf-8-sig',newline='') as f:return list(csv.DictReader(f,delimiter=delim))
 def parse(raw):
     h={};a=[]
-    for line in raw.decode('ascii','strict').splitlines():
+    for line in raw.decode('utf-8','strict').splitlines():
         if ':' in line:
             k,v=line.split(':',1);h[k.strip()]=v.strip()
         elif line.strip():
@@ -117,7 +117,7 @@ def retrieve(key,rec,meta,oldroot,old,periods,rawroot):
         assert hd['LOCATION']==q['location_code'] and hd['STREAM']==q['channel_code']+q[('u_channel_code','v_channel_code')[i]]
         assert float(hd['SAMPLING_INTERVAL_S'])==DT and len(x)==int(rec['n'])
         assert abs(float(hd['LOW_CUT_FREQUENCY_HZ'])-hp[i])<1e-9
-        assert abs(float(hd['PGA_CM/S^2'])/100-np.max(abs(x)))<2e-7
+        assert abs(abs(float(hd['PGA_CM/S^2']))/100-np.max(abs(x)))<2e-7
     assert h[0]['DATE_TIME_FIRST_SAMPLE_YYYYMMDD_HHMMSS']==h[1]['DATE_TIME_FIRST_SAMPLE_YYYYMMDD_HHMMSS']
     assert h[0]['DATE_TIME_FIRST_SAMPLE_PRECISION']==h[1]['DATE_TIME_FIRST_SAMPLE_PRECISION']
     a=np.stack(arr,axis=1)
