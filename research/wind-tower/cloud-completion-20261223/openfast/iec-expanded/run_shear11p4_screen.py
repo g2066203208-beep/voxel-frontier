@@ -106,6 +106,7 @@ def run(prepared,method,data,work,caseid,base,alpha):
     key='native-full-'+row['speed_mps']+'-'+row['model'];w=Path(key);w.mkdir();case=w/'case'
     shutil.copyfile(inp,w/'case.inp');bts=w/'case.bts'
     shutil.copyfile(base/'TurbSim.log',w/'TurbSim.log')
+    shutil.copyfile(base/'case.sum',w/'case.sum') # Original base generation summary; not a derived-field claim.
     assert 'TurbSim terminated normally' in (w/'TurbSim.log').read_text(errors='replace')
     tr=shear_transform(base/'case.bts',bts,alpha);dump(w/'shear_transform.json',tr)
     pre=field_stats(bts,expected);pre['shear_transform']=tr
