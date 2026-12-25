@@ -1,0 +1,1865 @@
+{
+  "schema": "wind-tower-turbulence-screening-v1",
+  "scope": "Existing calculated loads only; no new solve or queue change. Seven nominal operating wind speed groups, 24 cases = 12 paired comparisons, each NTM/ETM same nominal seed. The 25m/s cases are conditional continuous generation at cutout boundary, not validated cut-out/shutdown; extreme EWM 40/50 excluded. 10,25m/s+8° upflow vs historical groups 0°; do not causally infer pure wind speed effect across differing conditions. The native longitudinal wind component stat uses audited 12001 100–700s points for the 9.343881,11.4,19.20214 groups, versus 12000 100–699.95s points in newer receipts; exact mapped peaks uniformly 12000 points, 0.05s, 10s cubic ramp. All component peaks independent per-channel, not simultaneous vector resultants.",
+  "coordinate": "Mapped RNA FE (x,y,z)=(inertial y,z,x), axes X transverse, Y vertical, Z longitudinal, moments transferred from hub to RNA reference (0,160,0), Nm. Mx/Mz horizontal bending axes; My vertical torsional moment. Native mean Fxi is raw global inertial longitudinal rotor air force, not mapped peak or tower section shear.",
+  "rows": [
+    {
+      "v": 9.343881,
+      "model": "NTM",
+      "seed": 20261124,
+      "source": {
+        "ref": "58c0aa136c9c15f8ee569a5fb2bb82ec12abad22",
+        "path": "research/wind-tower/manuscript-history/2026-12-20-multispeed/results/wind_transfer.json",
+        "sha": "ed30de211fea46a58b3c39be04c85dab48fd07f5"
+      },
+      "stats_source": "historical native_statistics 12001 samples 100–700 s (includes shutdown? no)",
+      "wind_mean": 9.427065074255708,
+      "wind_std": 1.9197171014857302,
+      "Fmean": 1076393.819016601,
+      "Rpm_mean": 7.747451312426124,
+      "Pitch_mean": 0.2991072298461178,
+      "Power_mean": 6351.8210271204225,
+      "rawNativeStats": [
+        {
+          "mean": 1076393.819016601,
+          "std": 205723.47530700613,
+          "minimum": 566296.3784487528,
+          "maximum": 1509133.835605508,
+          "peak_abs": 1509133.835605508
+        },
+        {
+          "mean": -4490.724741454942,
+          "std": 17806.348075577625,
+          "minimum": -87279.52757982734,
+          "maximum": 55844.21653402654,
+          "peak_abs": 87279.52757982734
+        },
+        {
+          "mean": -111960.62040371263,
+          "std": 30400.187524406014,
+          "minimum": -187215.86210269015,
+          "maximum": -24140.126519776197,
+          "peak_abs": 187215.86210269015
+        },
+        {
+          "mean": 7804877.40871494,
+          "std": 1941901.5628777621,
+          "minimum": 2339223.772263766,
+          "maximum": 12680348.221366467,
+          "peak_abs": 12680348.221366467
+        },
+        {
+          "mean": 1637012.6852096075,
+          "std": 2971297.110407134,
+          "minimum": -6349160.025206916,
+          "maximum": 13343441.204142384,
+          "peak_abs": 13343441.204142384
+        },
+        {
+          "mean": 353751.0059489308,
+          "std": 3173862.9568591584,
+          "minimum": -9021269.830318956,
+          "maximum": 11191042.720871275,
+          "peak_abs": 11191042.720871275
+        }
+      ],
+      "F": [
+        87279.52757983,
+        187215.8621027,
+        1509133.835606
+      ],
+      "M": [
+        13778314.326643297,
+        11400339.76854137,
+        12681120.869383538
+      ],
+      "bts": "61cda188390e308fa446bdcefc125e17018ac48531b1b16159cfc70683451ef2",
+      "loads": "14986b90a17487342ce274ecd0c26c3f69aa6e9dbeee9570422df3688f417653",
+      "upflow_deg": 0,
+      "seed_scope": "same nominal RNG seed; different NTM/ETM field identity"
+    },
+    {
+      "v": 9.343881,
+      "model": "ETM",
+      "seed": 20261124,
+      "source": {
+        "ref": "58c0aa136c9c15f8ee569a5fb2bb82ec12abad22",
+        "path": "research/wind-tower/manuscript-history/2026-12-20-multispeed/results/wind_transfer.json",
+        "sha": "ed30de211fea46a58b3c39be04c85dab48fd07f5"
+      },
+      "stats_source": "historical native_statistics 12001 samples 100–700 s (includes shutdown? no)",
+      "wind_mean": 9.480943361796024,
+      "wind_std": 3.16312499234327,
+      "Fmean": 1026794.9824828501,
+      "Rpm_mean": 8.08144783997282,
+      "Pitch_mean": 1.3681922263214328,
+      "Power_mean": 6753.547564079596,
+      "rawNativeStats": [
+        {
+          "mean": 1026794.9824828501,
+          "std": 266378.9326424749,
+          "minimum": 338476.81874522136,
+          "maximum": 1763767.5685600713,
+          "peak_abs": 1763767.5685600713
+        },
+        {
+          "mean": -2349.3264959412004,
+          "std": 27034.388315941836,
+          "minimum": -116278.75472576643,
+          "maximum": 106791.85563135213,
+          "peak_abs": 116278.75472576643
+        },
+        {
+          "mean": -107421.52964970458,
+          "std": 43794.76034853782,
+          "minimum": -243787.4169447379,
+          "maximum": -929.483524126983,
+          "peak_abs": 243787.4169447379
+        },
+        {
+          "mean": 7882237.55851466,
+          "std": 2848057.5715571535,
+          "minimum": 522278.41770609416,
+          "maximum": 16599377.57977979,
+          "peak_abs": 16599377.57977979
+        },
+        {
+          "mean": 1520290.9343657847,
+          "std": 4731265.019686676,
+          "minimum": -12305939.312492173,
+          "maximum": 19823051.38891851,
+          "peak_abs": 19823051.38891851
+        },
+        {
+          "mean": 501440.86315026326,
+          "std": 5128576.281077484,
+          "minimum": -14138454.299933953,
+          "maximum": 17629083.96879753,
+          "peak_abs": 17629083.96879753
+        }
+      ],
+      "F": [
+        116278.7547258,
+        243787.4169447,
+        1763767.56856
+      ],
+      "M": [
+        20628016.917474084,
+        17440648.041499026,
+        16576263.586760767
+      ],
+      "bts": "8daf39fbb0c7aa225f32032b5b66a63969077638aee8e95cb2629af63e66d4dc",
+      "loads": "6c94d8a3dc1427f56a3be2072ae553fc2d9b4021b6e96a44ed22ce8a7e2051f1",
+      "upflow_deg": 0,
+      "seed_scope": "same nominal RNG seed; different NTM/ETM field identity"
+    },
+    {
+      "v": 10,
+      "model": "NTM",
+      "seed": 20261124,
+      "source": {
+        "run": "51293221161",
+        "artifact": 17645392115,
+        "identity": "ae7008436cd142798c6709433820632a5c6617fdd9356111b649668f8afb4100"
+      },
+      "stats_source": "12000 samples 100–699.95 s raw native controller",
+      "wind_mean": 10.001500777178238,
+      "wind_std": 2.1433268318050884,
+      "Fmean": 1124448.740856209,
+      "Rpm_mean": 8.080911682005196,
+      "Pitch_mean": 0.8037089238821169,
+      "Power_mean": 7121.966671555899,
+      "rawNativeStats": [
+        {
+          "mean": 1124460.6538647723,
+          "std": 200290.15704734094,
+          "minimum": 599573.7456313882,
+          "maximum": 1611646.626321175,
+          "peak_abs": 1611646.626321175
+        },
+        {
+          "mean": 1232.8914435915383,
+          "std": 20231.20907983036,
+          "minimum": -90605.72389122762,
+          "maximum": 78396.85274688114,
+          "peak_abs": 90605.72389122762
+        },
+        {
+          "mean": -110148.93000615461,
+          "std": 30953.1982585768,
+          "minimum": -200223.30785081044,
+          "maximum": -15566.992640752185,
+          "peak_abs": 200223.30785081044
+        },
+        {
+          "mean": 8428937.93544951,
+          "std": 2024695.781989806,
+          "minimum": 2685107.222744411,
+          "maximum": 14312112.449508261,
+          "peak_abs": 14312112.449508261
+        },
+        {
+          "mean": 552957.9278423964,
+          "std": 3306597.6743686814,
+          "minimum": -9014281.974145923,
+          "maximum": 14012826.147576515,
+          "peak_abs": 14012826.147576515
+        },
+        {
+          "mean": 688143.016298993,
+          "std": 3549587.747405146,
+          "minimum": -9199235.90022356,
+          "maximum": 12716229.001159422,
+          "peak_abs": 12716229.001159422
+        }
+      ],
+      "F": [
+        90605.72389123,
+        200223.3078508,
+        1611646.626321
+      ],
+      "M": [
+        14417129.245537162,
+        12594617.135081153,
+        14285905.264220415
+      ],
+      "bts": "4856b4d91f072b6b81c511aec0d5e5041ef732a9047ae090ae74797a4adb7040",
+      "loads": "5bafa8efdb28dd4eb41afd005528c081744b139ee4d50b7727420e691823a5c3",
+      "upflow_deg": 8,
+      "seed_scope": "same nominal RNG seed; different NTM/ETM field identity"
+    },
+    {
+      "v": 10,
+      "model": "ETM",
+      "seed": 20261124,
+      "source": {
+        "run": "51293221161",
+        "artifact": 17646120755,
+        "identity": "9bde29b05c21c647ebf9cdb871fc0861b1f66268a7aa3eefee78c4cff155dfcf"
+      },
+      "stats_source": "12000 samples 100–699.95 s raw native controller",
+      "wind_mean": 10.062237461987294,
+      "wind_std": 3.460735993330423,
+      "Fmean": 1027869.8362385487,
+      "Rpm_mean": 8.320381564863126,
+      "Pitch_mean": 2.1185506253177917,
+      "Power_mean": 7277.91600985958,
+      "rawNativeStats": [
+        {
+          "mean": 1027869.9536489496,
+          "std": 257926.48820077794,
+          "minimum": 366506.3500566,
+          "maximum": 1849530.033779243,
+          "peak_abs": 1849530.033779243
+        },
+        {
+          "mean": 1966.3386028699024,
+          "std": 29614.47003910292,
+          "minimum": -122102.76000563812,
+          "maximum": 129688.00296516786,
+          "peak_abs": 129688.00296516786
+        },
+        {
+          "mean": -100755.6277958872,
+          "std": 45351.67274387327,
+          "minimum": -245587.1064097029,
+          "maximum": 10107.259499601805,
+          "peak_abs": 245587.1064097029
+        },
+        {
+          "mean": 8294525.998739358,
+          "std": 2872242.6378225763,
+          "minimum": 819836.8782179679,
+          "maximum": 17545383.705675773,
+          "peak_abs": 17545383.705675773
+        },
+        {
+          "mean": 637092.3705116306,
+          "std": 5116043.265747557,
+          "minimum": -14353643.702901449,
+          "maximum": 19729349.188009143,
+          "peak_abs": 19729349.188009143
+        },
+        {
+          "mean": 771288.2502306082,
+          "std": 5589210.176045556,
+          "minimum": -14524381.927832833,
+          "maximum": 18770828.27239336,
+          "peak_abs": 18770828.27239336
+        }
+      ],
+      "F": [
+        129688.0029652,
+        245587.1064097,
+        1849530.033779
+      ],
+      "M": [
+        20280713.510951836,
+        18456614.237982247,
+        17504833.03789786
+      ],
+      "bts": "3e226f4fa01eed818523b7ab358dafe6aac9f51d60860105a1394b5c2d90fb60",
+      "loads": "2b437cc1ab04c19e1718d4a0932f7faa29d44f4f1c388a71e5c57a4f829b3eb7",
+      "upflow_deg": 8,
+      "seed_scope": "same nominal RNG seed; different NTM/ETM field identity"
+    },
+    {
+      "v": 11.4,
+      "model": "NTM",
+      "seed": 20261124,
+      "source": {
+        "ref": "58c0aa136c9c15f8ee569a5fb2bb82ec12abad22",
+        "path": "research/wind-tower/manuscript-history/2026-12-20-multispeed/results/wind_transfer.json",
+        "sha": "ed30de211fea46a58b3c39be04c85dab48fd07f5"
+      },
+      "stats_source": "historical native_statistics 12001 samples 100–700 s (includes shutdown? no)",
+      "wind_mean": 11.49533072920771,
+      "wind_std": 2.1764697165997817,
+      "Fmean": 1132883.790098386,
+      "Rpm_mean": 9.10760753741671,
+      "Pitch_mean": 3.922567731306973,
+      "Power_mean": 9134.580793268784,
+      "rawNativeStats": [
+        {
+          "mean": 1132883.790098386,
+          "std": 167475.22953541295,
+          "minimum": 697431.3175797579,
+          "maximum": 1729850.0520157905,
+          "peak_abs": 1729850.0520157905
+        },
+        {
+          "mean": -7266.187446785716,
+          "std": 21322.659681280948,
+          "minimum": -109846.69238795777,
+          "maximum": 59155.13091277628,
+          "peak_abs": 109846.69238795777
+        },
+        {
+          "mean": -118247.94939820825,
+          "std": 32166.18325260955,
+          "minimum": -230128.4435370338,
+          "maximum": -28411.233940313257,
+          "peak_abs": 230128.4435370338
+        },
+        {
+          "mean": 9642100.86719931,
+          "std": 1547646.5134863087,
+          "minimum": 4442742.71967939,
+          "maximum": 15852638.839625252,
+          "peak_abs": 15852638.839625252
+        },
+        {
+          "mean": 2286718.165750074,
+          "std": 3566057.429894276,
+          "minimum": -7242291.777511315,
+          "maximum": 17559701.76531187,
+          "peak_abs": 17559701.76531187
+        },
+        {
+          "mean": 246581.15612149285,
+          "std": 3721455.382254905,
+          "minimum": -10826862.208949905,
+          "maximum": 12922795.36744505,
+          "peak_abs": 12922795.36744505
+        }
+      ],
+      "F": [
+        109846.692388,
+        230128.443537,
+        1729850.052016
+      ],
+      "M": [
+        17924002.010209788,
+        12829681.204644812,
+        15884852.550091373
+      ],
+      "loads": null,
+      "upflow_deg": 0,
+      "seed_scope": "same nominal RNG seed; different NTM/ETM field identity"
+    },
+    {
+      "v": 11.4,
+      "model": "ETM",
+      "seed": 20261124,
+      "source": {
+        "ref": "58c0aa136c9c15f8ee569a5fb2bb82ec12abad22",
+        "path": "research/wind-tower/manuscript-history/2026-12-20-multispeed/results/wind_transfer.json",
+        "sha": "ed30de211fea46a58b3c39be04c85dab48fd07f5"
+      },
+      "stats_source": "historical native_statistics 12001 samples 100–700 s (includes shutdown? no)",
+      "wind_mean": 11.54791591558611,
+      "wind_std": 3.377591399794925,
+      "Fmean": 1028484.1344087394,
+      "Rpm_mean": 9.018113190404971,
+      "Pitch_mean": 4.689883100698715,
+      "Power_mean": 8788.089949294805,
+      "rawNativeStats": [
+        {
+          "mean": 1028484.1344087394,
+          "std": 218895.3221454753,
+          "minimum": 432864.5457004771,
+          "maximum": 1945306.6679060634,
+          "peak_abs": 1945306.6679060634
+        },
+        {
+          "mean": -7116.721705088111,
+          "std": 31539.987860537793,
+          "minimum": -153205.29052199592,
+          "maximum": 92864.45162278664,
+          "peak_abs": 153205.29052199592
+        },
+        {
+          "mean": -106057.41792540085,
+          "std": 45213.92648214602,
+          "minimum": -269856.4062228786,
+          "maximum": 22450.295410869632,
+          "peak_abs": 269856.4062228786
+        },
+        {
+          "mean": 9336511.645573564,
+          "std": 2265956.9982664366,
+          "minimum": 2015216.0235580027,
+          "maximum": 18442615.796839774,
+          "peak_abs": 18442615.796839774
+        },
+        {
+          "mean": 2274815.3218054064,
+          "std": 5382160.195195205,
+          "minimum": -12543576.872172182,
+          "maximum": 24571979.217431862,
+          "peak_abs": 24571979.217431862
+        },
+        {
+          "mean": 382061.1393129056,
+          "std": 5623868.179917236,
+          "minimum": -15853056.631870406,
+          "maximum": 19169288.36437534,
+          "peak_abs": 19169288.36437534
+        }
+      ],
+      "F": [
+        153205.290522,
+        269856.4062229,
+        1945306.667906
+      ],
+      "M": [
+        24937981.91510681,
+        19082968.339011442,
+        18473724.04474241
+      ],
+      "loads": null,
+      "upflow_deg": 0,
+      "seed_scope": "same nominal RNG seed; different NTM/ETM field identity"
+    },
+    {
+      "v": 15,
+      "model": "NTM",
+      "seed": 20261124,
+      "source": {
+        "ref": "02d3660564e786b6e538b05e88e76325063cd169",
+        "path": "research/wind-tower/cloud-completion-20261223/native-remaining-prep/U15-completion-results/51502414156/completion.json",
+        "sha": "f4f990442e11b269c60ebebdca9a7db81d67324b"
+      },
+      "stats_source": "12000 samples 100–699.95 s raw native controller",
+      "wind_mean": 15.11131524199386,
+      "wind_std": 2.621809536814457,
+      "Fmean": 809766.6465846897,
+      "Rpm_mean": 9.631155352328461,
+      "Pitch_mean": 11.143054925995676,
+      "Power_mean": 10005.25225688201,
+      "rawNativeStats": null,
+      "F": [
+        151837.3179932,
+        189604.5919005,
+        1358269.854005
+      ],
+      "M": [
+        22384671.59974358,
+        13927598.525722621,
+        15606041.92079597
+      ],
+      "bts": "2dbac6d4351be2753467ad6032a8e69e6a50645963e41cd6bf065815192ed5b8",
+      "loads": "4c0b2c158b1870037d70bfd8da37e9e6a360ac5afc7cc34597dfca169b320697",
+      "upflow_deg": 0,
+      "seed_scope": "same nominal RNG seed; different NTM/ETM field identity"
+    },
+    {
+      "v": 15,
+      "model": "ETM",
+      "seed": 20261124,
+      "source": {
+        "ref": "c6a480cd63c6cedd1745c79cf024b636f49412f0",
+        "path": "research/wind-tower/etm-transfer-20261223/verified_reports.json",
+        "sha": "68dd39dd1dfa7fb5723ebaa0a2da4537a47123c6"
+      },
+      "stats_source": "12000 samples 100–699.95 s raw native controller",
+      "wind_mean": 15.158710014665079,
+      "wind_std": 3.7393824920123233,
+      "Fmean": 786656.3046700093,
+      "Rpm_mean": 9.645131418119165,
+      "Pitch_mean": 11.280340361096037,
+      "Power_mean": 9919.442888559377,
+      "rawNativeStats": [
+        {
+          "mean": 786642.7610132338,
+          "std": 208415.2406213486,
+          "minimum": 205184.57459091555,
+          "maximum": 1517872.104393472,
+          "peak_abs": 1517872.104393472
+        },
+        {
+          "mean": -19142.997853545356,
+          "std": 40433.88250025307,
+          "minimum": -206402.31649869282,
+          "maximum": 103923.23983656112,
+          "peak_abs": 206402.31649869282
+        },
+        {
+          "mean": -74733.21397625822,
+          "std": 51655.6557842297,
+          "minimum": -256290.52958818126,
+          "maximum": 87850.65082472592,
+          "peak_abs": 256290.52958818126
+        },
+        {
+          "mean": 9863796.285054391,
+          "std": 2298357.7474904074,
+          "minimum": 1620788.0270401663,
+          "maximum": 17730800.005401164,
+          "peak_abs": 17730800.005401164
+        },
+        {
+          "mean": 3773961.048881052,
+          "std": 6035371.889622062,
+          "minimum": -14078376.214455767,
+          "maximum": 29426621.932078455,
+          "peak_abs": 29426621.932078455
+        },
+        {
+          "mean": 173271.78013392785,
+          "std": 6355761.171373327,
+          "minimum": -19718901.54332229,
+          "maximum": 21057622.5446929,
+          "peak_abs": 21057622.5446929
+        }
+      ],
+      "F": [
+        206402.3164987,
+        256119.2634418027,
+        1517872.104393
+      ],
+      "M": [
+        29434740.11318011,
+        21278181.657280743,
+        17787445.411565315
+      ],
+      "bts": "ba8ea44bb37e7d2a81b7d44d28386fd63e2b0f0793366f1856ba39c268521f08",
+      "loads": "a0dd0fb7d7b23c8b33dcfa35d7389d2025b8a8fc68f2a67ec96fd41351c04e5d",
+      "upflow_deg": 0,
+      "seed_scope": "same nominal RNG seed; different NTM/ETM field identity"
+    },
+    {
+      "v": 19.20214,
+      "model": "NTM",
+      "seed": 20261124,
+      "source": {
+        "ref": "58c0aa136c9c15f8ee569a5fb2bb82ec12abad22",
+        "path": "research/wind-tower/manuscript-history/2026-12-20-multispeed/results/wind_transfer.json",
+        "sha": "ed30de211fea46a58b3c39be04c85dab48fd07f5"
+      },
+      "stats_source": "historical native_statistics 12001 samples 100–700 s (includes shutdown? no)",
+      "wind_mean": 19.32886592207427,
+      "wind_std": 3.1405783807202603,
+      "Fmean": 621884.3155340295,
+      "Rpm_mean": 9.626047817980767,
+      "Pitch_mean": 16.689156761765734,
+      "Power_mean": 10026.988966332525,
+      "rawNativeStats": [
+        {
+          "mean": 621884.3155340295,
+          "std": 145452.0112074884,
+          "minimum": 132792.90896096991,
+          "maximum": 1161625.7214984724,
+          "peak_abs": 1161625.7214984724
+        },
+        {
+          "mean": -35396.21771551807,
+          "std": 42614.03729831967,
+          "minimum": -232836.53826118566,
+          "maximum": 97600.14376632562,
+          "peak_abs": 232836.53826118566
+        },
+        {
+          "mean": -46548.88202546387,
+          "std": 48130.45115714897,
+          "minimum": -219469.16032768338,
+          "maximum": 115602.85818897982,
+          "peak_abs": 219469.16032768338
+        },
+        {
+          "mean": 9964146.28873142,
+          "std": 2486221.233326026,
+          "minimum": 427347.08154663735,
+          "maximum": 18815848.84028854,
+          "peak_abs": 18815848.84028854
+        },
+        {
+          "mean": 5466284.035454247,
+          "std": 5113627.342984158,
+          "minimum": -10058006.837682523,
+          "maximum": 26114799.693192836,
+          "peak_abs": 26114799.693192836
+        },
+        {
+          "mean": -158599.7869708965,
+          "std": 5392335.128008253,
+          "minimum": -16678549.060178649,
+          "maximum": 17840240.682289876,
+          "peak_abs": 17840240.682289876
+        }
+      ],
+      "F": [
+        232836.5382612,
+        219469.1603277,
+        1161625.721498
+      ],
+      "M": [
+        27070823.251267865,
+        18343449.246796574,
+        19067658.552276146
+      ],
+      "bts": "4f350cc5093f27706aa3bda1dc849c7f59eaeab4833dbfcbb11f757567c9b67a",
+      "loads": "2b7f7770622c01bd0537b22ee790f590927f0e666f324659a0985bc91f44a544",
+      "upflow_deg": 0,
+      "seed_scope": "same nominal RNG seed; different NTM/ETM field identity"
+    },
+    {
+      "v": 19.20214,
+      "model": "ETM",
+      "seed": 20261124,
+      "source": {
+        "ref": "58c0aa136c9c15f8ee569a5fb2bb82ec12abad22",
+        "path": "research/wind-tower/manuscript-history/2026-12-20-multispeed/results/wind_transfer.json",
+        "sha": "ed30de211fea46a58b3c39be04c85dab48fd07f5"
+      },
+      "stats_source": "historical native_statistics 12001 samples 100–700 s (includes shutdown? no)",
+      "wind_mean": 19.369738363961428,
+      "wind_std": 4.1534650031814015,
+      "Fmean": 604290.8373633159,
+      "Rpm_mean": 9.632187942901442,
+      "Pitch_mean": 16.796724663983333,
+      "Power_mean": 9991.739556215975,
+      "rawNativeStats": [
+        {
+          "mean": 604290.8373633159,
+          "std": 187612.90585183227,
+          "minimum": 38613.63162164183,
+          "maximum": 1244195.3812653008,
+          "peak_abs": 1244195.3812653008
+        },
+        {
+          "mean": -35218.324336980295,
+          "std": 55550.36831531157,
+          "minimum": -297534.69278213795,
+          "maximum": 138249.5870675901,
+          "peak_abs": 297534.69278213795
+        },
+        {
+          "mean": -44935.80428870887,
+          "std": 63350.7221976316,
+          "minimum": -275977.72492474463,
+          "maximum": 172523.7451267813,
+          "peak_abs": 275977.72492474463
+        },
+        {
+          "mean": 9924403.756793443,
+          "std": 3219310.374168656,
+          "minimum": -1087218.593324503,
+          "maximum": 20809899.643620614,
+          "peak_abs": 20809899.643620614
+        },
+        {
+          "mean": 5409202.283395273,
+          "std": 6740416.402025081,
+          "minimum": -15572312.676337462,
+          "maximum": 32134044.827151693,
+          "peak_abs": 32134044.827151693
+        },
+        {
+          "mean": -76034.91505586913,
+          "std": 7097841.564100885,
+          "minimum": -23710215.978451967,
+          "maximum": 24226454.317763645,
+          "peak_abs": 24226454.317763645
+        }
+      ],
+      "F": [
+        297534.6927821,
+        275977.7249247,
+        1244195.381265
+      ],
+      "M": [
+        33171968.9208275,
+        24813445.7035471,
+        20797197.423033327
+      ],
+      "bts": "c0f3c5c67eb2b3d13883f7e14af7f164c1e964ca14b6bc69ddec686001e11a3f",
+      "loads": "9053f1aa62b0280b1be82a36500e85fd31586c9e835b7189f7cdc1c02a17936c",
+      "upflow_deg": 0,
+      "seed_scope": "same nominal RNG seed; different NTM/ETM field identity"
+    },
+    {
+      "v": 24,
+      "model": "NTM",
+      "seed": 20261124,
+      "source": {
+        "ref": "5434cd48d3f778a74a62bfa3e7372e3690cb79f2",
+        "path": "research/wind-tower/cloud-completion-20261223/native-remaining-prep/U24-completion-results/51493547816/completion.json",
+        "sha": "5a3f35ce67866aeba9c00cf1078c1ac914ed777b"
+      },
+      "stats_source": "12000 samples 100–699.95 s raw native controller",
+      "wind_mean": 24.14060965917697,
+      "wind_std": 3.732680019924025,
+      "Fmean": 516327.4621037151,
+      "Rpm_mean": 9.62073776971305,
+      "Pitch_mean": 21.852236111320686,
+      "Power_mean": 10021.602263481307,
+      "rawNativeStats": null,
+      "F": [
+        356116.4337017,
+        259412.3574373,
+        1014813.196332
+      ],
+      "M": [
+        33002732.794427175,
+        21921138.058509976,
+        21142991.458082132
+      ],
+      "bts": "d358a541baa8c43c2f564649e0737ffc4db6342f177d99f42858ddc95eb4f5c4",
+      "loads": "ad1a47525bc734f629f909f55d3805e375b38214f566a321b56fbf7fb3eeee2c",
+      "upflow_deg": 0,
+      "seed_scope": "same nominal RNG seed; different NTM/ETM field identity"
+    },
+    {
+      "v": 24,
+      "model": "ETM",
+      "seed": 20261124,
+      "source": {
+        "ref": "c6a480cd63c6cedd1745c79cf024b636f49412f0",
+        "path": "research/wind-tower/etm-transfer-20261223/verified_reports.json",
+        "sha": "68dd39dd1dfa7fb5723ebaa0a2da4537a47123c6"
+      },
+      "stats_source": "12000 samples 100–699.95 s raw native controller",
+      "wind_mean": 24.174048177750382,
+      "wind_std": 4.620827030911024,
+      "Fmean": 503547.64005864237,
+      "Rpm_mean": 9.622677724061626,
+      "Pitch_mean": 21.928890673193887,
+      "Power_mean": 10018.379289304581,
+      "rawNativeStats": [
+        {
+          "mean": 503536.7882229762,
+          "std": 188182.41636223803,
+          "minimum": -99390.84970327298,
+          "maximum": 1186782.1199467191,
+          "peak_abs": 1186782.1199467191
+        },
+        {
+          "mean": -56793.26094998877,
+          "std": 75543.20336389705,
+          "minimum": -417880.94185338815,
+          "maximum": 187156.63204188342,
+          "peak_abs": 417880.94185338815
+        },
+        {
+          "mean": -17780.13065782373,
+          "std": 82150.83351150982,
+          "minimum": -317871.09502023004,
+          "maximum": 255333.77216615956,
+          "peak_abs": 317871.09502023004
+        },
+        {
+          "mean": 9933903.740908453,
+          "std": 4323709.600425643,
+          "minimum": -4844297.099322282,
+          "maximum": 25011530.558429167,
+          "peak_abs": 25011530.558429167
+        },
+        {
+          "mean": 7309884.209216142,
+          "std": 7450137.540048753,
+          "minimum": -16953154.25669516,
+          "maximum": 35829455.3610655,
+          "peak_abs": 35829455.3610655
+        },
+        {
+          "mean": -403836.12849904766,
+          "std": 7881484.638552362,
+          "minimum": -27194124.6536437,
+          "maximum": 25624320.331972327,
+          "peak_abs": 27194124.6536437
+        }
+      ],
+      "F": [
+        417880.9418534,
+        317871.0950202,
+        1186782.119947
+      ],
+      "M": [
+        37396190.68883468,
+        27553816.372365076,
+        25031977.795401838
+      ],
+      "bts": "4f75376d252601b8604a4d31c32829514603602c151be8f487819314e371a760",
+      "loads": "474e05a767a6f85385a154ae957a97380083c95212df711229cfe8fffdd13731",
+      "upflow_deg": 0,
+      "seed_scope": "same nominal RNG seed; different NTM/ETM field identity"
+    },
+    {
+      "v": 25,
+      "model": "ETM",
+      "seed": 181081,
+      "case_id": "U25_1ETM_S05",
+      "source": {
+        "run": "51293370428",
+        "receipt": "074dd9a88acd99cfb74d064c1a9326be21a10ff4edcd833d05097ac3f81d29e9"
+      },
+      "stats_source": "12000 samples 100–699.95 s raw native controller",
+      "wind_mean": 24.570054462647462,
+      "wind_std": 4.753058170093865,
+      "Fmean": 472465.880049501,
+      "Rpm_mean": 9.51649465624446,
+      "Pitch_mean": 22.267583850729633,
+      "Power_mean": 9913.015934700068,
+      "tower_peak": 260995.85955912017,
+      "F": [
+        474915.4437205,
+        398455.4394681,
+        1212098.946743
+      ],
+      "M": [
+        41757675.895141974,
+        35192174.70600843,
+        27423747.65615827
+      ],
+      "bts": "2b48832beef44c7df403ae6ccefccb4cddbf69f96637e10e660a7261cd130279",
+      "loads": "997c0f0842286bf432c1b59da437a3a925703938b8e7e818169cf2815282e885",
+      "upflow_deg": 8,
+      "seed_scope": "matched RandSeed1 by seed, separate NTM/ETM BTS"
+    },
+    {
+      "v": 25,
+      "model": "ETM",
+      "seed": 155921,
+      "case_id": "U25_1ETM_S04",
+      "source": {
+        "run": "51293370428",
+        "receipt": "0009c5d84ba6a86d21a47d28dd14873e100e68047d81fe08246ad805d28fa819"
+      },
+      "stats_source": "12000 samples 100–699.95 s raw native controller",
+      "wind_mean": 24.707653657637433,
+      "wind_std": 4.907452396952229,
+      "Fmean": 490744.3152721672,
+      "Rpm_mean": 9.58666237776979,
+      "Pitch_mean": 21.988440741672676,
+      "Power_mean": 9986.108916359413,
+      "tower_peak": 230023.29212406237,
+      "F": [
+        380906.7002249,
+        358926.3679009,
+        1093771.355563
+      ],
+      "M": [
+        40652330.369809695,
+        25536077.49895614,
+        23306212.614730027
+      ],
+      "bts": "b6dab5ac24a2dd8861f6e6dc322bb315e8c9c03008da9fe0ca64003dfc2317a7",
+      "loads": "d91c6b632856237abeef32d62b0b4e047dddfc2f16eee76f82dc961a8700dfdd",
+      "upflow_deg": 8,
+      "seed_scope": "matched RandSeed1 by seed, separate NTM/ETM BTS"
+    },
+    {
+      "v": 25,
+      "model": "ETM",
+      "seed": 206369,
+      "case_id": "U25_1ETM_S06",
+      "source": {
+        "run": "51293370428",
+        "receipt": "56b970de8d1bb260fdd8f0e0af69a063b1a5172cc231382e60e5f4a8a151dc66"
+      },
+      "stats_source": "12000 samples 100–699.95 s raw native controller",
+      "wind_mean": 25.07178812612172,
+      "wind_std": 4.6478728060769745,
+      "Fmean": 488027.12052807095,
+      "Rpm_mean": 9.589273756417585,
+      "Pitch_mean": 22.334440275537382,
+      "Power_mean": 9969.221016506135,
+      "tower_peak": 235713.268835865,
+      "F": [
+        398469.7082241,
+        338308.7870837,
+        1309888.119346
+      ],
+      "M": [
+        39265639.62707049,
+        31653728.769259598,
+        29310556.1800712
+      ],
+      "bts": "c1541d358c5ca95060476bd1bf1051599fafbedfe42c0659c37e7d6ce2acd14e",
+      "loads": "6a872dd94de7cbaeee38ecb73c925336043ae9d1713a5fcd4a769a74cbdc81a9",
+      "upflow_deg": 8,
+      "seed_scope": "matched RandSeed1 by seed, separate NTM/ETM BTS"
+    },
+    {
+      "v": 25,
+      "model": "NTM",
+      "seed": 155921,
+      "case_id": "U25_NTM_S04",
+      "source": {
+        "run": "51293370428",
+        "receipt": "50b872c27be7c03af0d8796c80d117954f328bad337c1d3b819c6c0ed1eb7d6d"
+      },
+      "stats_source": "12000 samples 100–699.95 s raw native controller",
+      "wind_mean": 24.716625887745643,
+      "wind_std": 4.01102398877405,
+      "Fmean": 503029.05294928484,
+      "Rpm_mean": 9.590431538159445,
+      "Pitch_mean": 21.96315521131423,
+      "Power_mean": 9990.036497620775,
+      "tower_peak": 206225.4695286217,
+      "F": [
+        321630.754184,
+        302624.7036223,
+        998572.9217109
+      ],
+      "M": [
+        34961522.502550215,
+        21807015.89964931,
+        20844109.500939738
+      ],
+      "bts": "35eba1f0f1e82c4e89c532dae7c56f680c0c0cc2fe705df44bd7acc6b0091b07",
+      "loads": "5cb3cdbc54dc14b763e77d733f5fb0239cdb696492b615e339522bcc3866084f",
+      "upflow_deg": 8,
+      "seed_scope": "matched RandSeed1 by seed, separate NTM/ETM BTS"
+    },
+    {
+      "v": 25,
+      "model": "NTM",
+      "seed": 181081,
+      "case_id": "U25_NTM_S05",
+      "source": {
+        "run": "51293370428",
+        "receipt": "ca3f014cf0e6c00f6eb60ed574bc90140466f7a89da6063f6726d33a121926d3"
+      },
+      "stats_source": "12000 samples 100–699.95 s raw native controller",
+      "wind_mean": 24.60413170651038,
+      "wind_std": 3.884836371058931,
+      "Fmean": 490230.73895967816,
+      "Rpm_mean": 9.53285988974636,
+      "Pitch_mean": 22.174120830024652,
+      "Power_mean": 9930.057503989974,
+      "tower_peak": 229979.91350738038,
+      "F": [
+        397393.6369666,
+        320264.414263,
+        1114795.995094
+      ],
+      "M": [
+        36614446.517874785,
+        28559488.532911684,
+        23566769.220096234
+      ],
+      "bts": "fa3509bad727f7a0ba89a95cde4885c240ab4dc790f1aef652f5720e8d2bee32",
+      "loads": "e1e91291714952b15254046a7277900b25baeb2c208aee3971fa228d916879cd",
+      "upflow_deg": 8,
+      "seed_scope": "matched RandSeed1 by seed, separate NTM/ETM BTS"
+    },
+    {
+      "v": 25,
+      "model": "NTM",
+      "seed": 206369,
+      "case_id": "U25_NTM_S06",
+      "source": {
+        "run": "51293370428",
+        "receipt": "6b5cdb77acd49e6b1904e1403446762e9c19846fb8fe1ce543c4d2d55a30a5c9"
+      },
+      "stats_source": "12000 samples 100–699.95 s raw native controller",
+      "wind_mean": 25.014250330769496,
+      "wind_std": 3.7988628417531185,
+      "Fmean": 502516.31309517607,
+      "Rpm_mean": 9.591963200212298,
+      "Pitch_mean": 22.23657063762177,
+      "Power_mean": 9987.888881942306,
+      "tower_peak": 210342.4586382969,
+      "F": [
+        383662.7428901,
+        280391.2085713,
+        1192592.853572
+      ],
+      "M": [
+        36917787.944421045,
+        28000410.636851877,
+        25988365.29270656
+      ],
+      "bts": "ff2e7af2d91e7bf18ad1642435e0c6c514759634de9f25c2b7fffe6184fbfdde",
+      "loads": "714ab5a00b37b1a4e6a8afe9911139b6819dbb1d0b71478122e5f4f9c5a4af6a",
+      "upflow_deg": 8,
+      "seed_scope": "matched RandSeed1 by seed, separate NTM/ETM BTS"
+    },
+    {
+      "v": 25,
+      "model": "NTM",
+      "seed": 20261124,
+      "case_id": "U25_NTM_S01",
+      "source": {
+        "run": "51293370428",
+        "receipt": "84f93134c373670bb7212d584fdf20bf6f012d9c6abc9e12ccf2f9f1f6613f3d"
+      },
+      "stats_source": "12000 samples 100–699.95 s raw native controller",
+      "wind_mean": 24.91176266070348,
+      "wind_std": 4.00480187014339,
+      "Fmean": 502834.4381857225,
+      "Rpm_mean": 9.621589564682191,
+      "Pitch_mean": 22.199129506500167,
+      "Power_mean": 10022.488701949756,
+      "tower_peak": 210506.83016134953,
+      "F": [
+        372031.7985919,
+        288220.4518717,
+        1048719.050854
+      ],
+      "M": [
+        35637132.788835526,
+        26851742.57581619,
+        21248216.39357409
+      ],
+      "bts": "d16cde30a62c706c88273fcbdf19904e33fbe0a78a312bf4225f7b5b994f5bb4",
+      "loads": "be08940e8b6fd318d18390c20dec613d4ec7726c1eec7ddaa1cfd591ce527c28",
+      "upflow_deg": 8,
+      "seed_scope": "matched RandSeed1 by seed, separate NTM/ETM BTS"
+    },
+    {
+      "v": 25,
+      "model": "NTM",
+      "seed": 104729,
+      "case_id": "U25_NTM_S02",
+      "source": {
+        "run": "51293370428",
+        "receipt": "de166e290ed65255954f4bd23e53ee46b9d8dad6325b5654a4095f0716ec27ab"
+      },
+      "stats_source": "12000 samples 100–699.95 s raw native controller",
+      "wind_mean": 24.871404789778268,
+      "wind_std": 3.769981956885582,
+      "Fmean": 492292.38778672187,
+      "Rpm_mean": 9.587732573660046,
+      "Pitch_mean": 22.286695476879235,
+      "Power_mean": 9987.221328350208,
+      "tower_peak": 257011.20555742222,
+      "F": [
+        377452.6366642,
+        314409.3223316,
+        1129677.270084
+      ],
+      "M": [
+        37383448.28822657,
+        32039024.447362114,
+        28982137.82028113
+      ],
+      "bts": "5ad7fe645d8297345952c49fddf897eba173ecc50e13fd07528403449873c221",
+      "loads": "fe63feedd3f162afe6e3433c24dfda66d65610cdd00ab269decd604284865034",
+      "upflow_deg": 8,
+      "seed_scope": "matched RandSeed1 by seed, separate NTM/ETM BTS"
+    },
+    {
+      "v": 25,
+      "model": "NTM",
+      "seed": 130363,
+      "case_id": "U25_NTM_S03",
+      "source": {
+        "run": "51293370428",
+        "receipt": "144bc43fc02c5c790105947a1e086f8855c08a492ec95b9100002c55f71e59e1"
+      },
+      "stats_source": "12000 samples 100–699.95 s raw native controller",
+      "wind_mean": 24.693016791598474,
+      "wind_std": 3.8367085161013175,
+      "Fmean": 495484.47202228673,
+      "Rpm_mean": 9.593163473426925,
+      "Pitch_mean": 22.16545832194411,
+      "Power_mean": 9992.876497501364,
+      "tower_peak": 215186.98373467516,
+      "F": [
+        365831.8648742,
+        345831.8201348,
+        1014963.570155
+      ],
+      "M": [
+        37628350.846430704,
+        27321083.544637736,
+        22254276.823945522
+      ],
+      "bts": "e5c028b48c384bda45328171c4b9bd668b5d7bab0fc2cd05d2a7f5960dd9653f",
+      "loads": "b1033776728f230479e9d6cc02c3eb756ff5d591e3582bb3afb87d437b934d02",
+      "upflow_deg": 8,
+      "seed_scope": "matched RandSeed1 by seed, separate NTM/ETM BTS"
+    },
+    {
+      "v": 25,
+      "model": "ETM",
+      "seed": 20261124,
+      "case_id": "U25_1ETM_S01",
+      "source": {
+        "run": "51293370428",
+        "receipt": "2527dc5fb491fb4451ba4f1b9a2daa04cd2545c348a1149f11f177f66251378f"
+      },
+      "stats_source": "12000 samples 100–699.95 s raw native controller",
+      "wind_mean": 24.946418178015165,
+      "wind_std": 4.8998364114583515,
+      "Fmean": 490425.6604410565,
+      "Rpm_mean": 9.623296167513391,
+      "Pitch_mean": 22.278592819253227,
+      "Power_mean": 10018.749518200044,
+      "tower_peak": 236289.47050490705,
+      "F": [
+        440792.642707,
+        334124.8254526,
+        1236055.456604
+      ],
+      "M": [
+        40151208.67952807,
+        33050843.95709136,
+        25996460.910194147
+      ],
+      "bts": "5d4f48d5300e50812abe7641ff12e78b1caadecf4101d6027a93baa5c46afad6",
+      "loads": "1cea16228b70d1b92d73c8f8488db455044646ce46896fa214e18ed7e15545d5",
+      "upflow_deg": 8,
+      "seed_scope": "matched RandSeed1 by seed, separate NTM/ETM BTS"
+    },
+    {
+      "v": 25,
+      "model": "ETM",
+      "seed": 130363,
+      "case_id": "U25_1ETM_S03",
+      "source": {
+        "run": "51293370428",
+        "receipt": "bfd6622e318495812368e7e009b7dee4da0adf497900d73944ba51fee35ad7cf"
+      },
+      "stats_source": "12000 samples 100–699.95 s raw native controller",
+      "wind_mean": 24.678786793868507,
+      "wind_std": 4.694180731621884,
+      "Fmean": 481480.643192976,
+      "Rpm_mean": 9.589880605007416,
+      "Pitch_mean": 22.241481555252694,
+      "Power_mean": 9989.450634973864,
+      "tower_peak": 243119.9023182491,
+      "F": [
+        449748.3916931,
+        415458.1737327,
+        1099178.600621
+      ],
+      "M": [
+        42531405.99585324,
+        33140209.200615276,
+        26836614.746568095
+      ],
+      "bts": "79d35146dcf3a5df168e5f49c346382f579cc7624a0a9d75193a71b3987421ea",
+      "loads": "c82a11146839a05b306456c19909f08b2aceea82b22014167c9051054dc0c26f",
+      "upflow_deg": 8,
+      "seed_scope": "matched RandSeed1 by seed, separate NTM/ETM BTS"
+    },
+    {
+      "v": 25,
+      "model": "ETM",
+      "seed": 104729,
+      "case_id": "U25_1ETM_S02",
+      "source": {
+        "run": "51293370428",
+        "receipt": "cdf12b0c7cf6b5d969973d17ec00d61a98a1b33cfe91f71d29c7559eb20eafa1"
+      },
+      "stats_source": "12000 samples 100–699.95 s raw native controller",
+      "wind_mean": 24.897042234587843,
+      "wind_std": 4.61254168383419,
+      "Fmean": 475550.7041359467,
+      "Rpm_mean": 9.582897656661789,
+      "Pitch_mean": 22.404399247859924,
+      "Power_mean": 9982.181532128545,
+      "tower_peak": 296755.7315404377,
+      "F": [
+        428731.4326751,
+        389110.2943016,
+        1273979.449727
+      ],
+      "M": [
+        42627992.76365602,
+        38919905.6994467,
+        33967390.96648917
+      ],
+      "bts": "f42af4c17979ca9df5109e17dc79fe057222b8c5cf9bbb02c4be05cc24f798ce",
+      "loads": "4e4a577e8ed271e86b0ad7242968ff7d6e2a520b2af5da42214aa8c356877ade",
+      "upflow_deg": 8,
+      "seed_scope": "matched RandSeed1 by seed, separate NTM/ETM BTS"
+    }
+  ],
+  "stats": [
+    {
+      "v": 9.343881,
+      "n": 1,
+      "wind_std_n": 1.9197171014857302,
+      "wind_std_e": 3.16312499234327,
+      "FmeanN": 1076393.819016601,
+      "FmeanE": 1026794.9824828501,
+      "comp": [
+        {
+          "k": "Fx",
+          "n": 87279.52757983,
+          "e": 116278.7547258,
+          "pct": 33.22569215265967,
+          "range": [
+            33.22569215265967,
+            33.22569215265967
+          ],
+          "positive": 1
+        },
+        {
+          "k": "Fy",
+          "n": 187215.8621027,
+          "e": 243787.4169447,
+          "pct": 30.21728725687083,
+          "range": [
+            30.21728725687083,
+            30.21728725687083
+          ],
+          "positive": 1
+        },
+        {
+          "k": "Fz",
+          "n": 1509133.835606,
+          "e": 1763767.56856,
+          "pct": 16.872839700910337,
+          "range": [
+            16.872839700910337,
+            16.872839700910337
+          ],
+          "positive": 1
+        },
+        {
+          "k": "Mx",
+          "n": 13778314.326643297,
+          "e": 20628016.917474084,
+          "pct": 49.71364731885548,
+          "range": [
+            49.71364731885548,
+            49.71364731885548
+          ],
+          "positive": 1
+        },
+        {
+          "k": "My",
+          "n": 11400339.76854137,
+          "e": 17440648.041499026,
+          "pct": 52.98358115277901,
+          "range": [
+            52.98358115277901,
+            52.98358115277901
+          ],
+          "positive": 1
+        },
+        {
+          "k": "Mz",
+          "n": 12681120.869383538,
+          "e": 16576263.586760767,
+          "pct": 30.71607594862853,
+          "range": [
+            30.71607594862853,
+            30.71607594862853
+          ],
+          "positive": 1
+        }
+      ]
+    },
+    {
+      "v": 10,
+      "n": 1,
+      "wind_std_n": 2.1433268318050884,
+      "wind_std_e": 3.460735993330423,
+      "FmeanN": 1124448.740856209,
+      "FmeanE": 1027869.8362385487,
+      "comp": [
+        {
+          "k": "Fx",
+          "n": 90605.72389123,
+          "e": 129688.0029652,
+          "pct": 43.13444823959174,
+          "range": [
+            43.13444823959174,
+            43.13444823959174
+          ],
+          "positive": 1
+        },
+        {
+          "k": "Fy",
+          "n": 200223.3078508,
+          "e": 245587.1064097,
+          "pct": 22.656602293626914,
+          "range": [
+            22.656602293626914,
+            22.656602293626914
+          ],
+          "positive": 1
+        },
+        {
+          "k": "Fz",
+          "n": 1611646.626321,
+          "e": 1849530.033779,
+          "pct": 14.760270866637203,
+          "range": [
+            14.760270866637203,
+            14.760270866637203
+          ],
+          "positive": 1
+        },
+        {
+          "k": "Mx",
+          "n": 14417129.245537162,
+          "e": 20280713.510951836,
+          "pct": 40.67095581618479,
+          "range": [
+            40.67095581618479,
+            40.67095581618479
+          ],
+          "positive": 1
+        },
+        {
+          "k": "My",
+          "n": 12594617.135081153,
+          "e": 18456614.237982247,
+          "pct": 46.54367052233004,
+          "range": [
+            46.54367052233004,
+            46.54367052233004
+          ],
+          "positive": 1
+        },
+        {
+          "k": "Mz",
+          "n": 14285905.264220415,
+          "e": 17504833.03789786,
+          "pct": 22.532193194220397,
+          "range": [
+            22.532193194220397,
+            22.532193194220397
+          ],
+          "positive": 1
+        }
+      ]
+    },
+    {
+      "v": 11.4,
+      "n": 1,
+      "wind_std_n": 2.1764697165997817,
+      "wind_std_e": 3.377591399794925,
+      "FmeanN": 1132883.790098386,
+      "FmeanE": 1028484.1344087394,
+      "comp": [
+        {
+          "k": "Fx",
+          "n": 109846.692388,
+          "e": 153205.290522,
+          "pct": 39.471919628539155,
+          "range": [
+            39.471919628539155,
+            39.471919628539155
+          ],
+          "positive": 1
+        },
+        {
+          "k": "Fy",
+          "n": 230128.443537,
+          "e": 269856.4062229,
+          "pct": 17.26338651376338,
+          "range": [
+            17.26338651376338,
+            17.26338651376338
+          ],
+          "positive": 1
+        },
+        {
+          "k": "Fz",
+          "n": 1729850.052016,
+          "e": 1945306.667906,
+          "pct": 12.455219204630064,
+          "range": [
+            12.455219204630064,
+            12.455219204630064
+          ],
+          "positive": 1
+        },
+        {
+          "k": "Mx",
+          "n": 17924002.010209788,
+          "e": 24937981.91510681,
+          "pct": 39.13177370155254,
+          "range": [
+            39.13177370155254,
+            39.13177370155254
+          ],
+          "positive": 1
+        },
+        {
+          "k": "My",
+          "n": 12829681.204644812,
+          "e": 19082968.339011442,
+          "pct": 48.74078345845969,
+          "range": [
+            48.74078345845969,
+            48.74078345845969
+          ],
+          "positive": 1
+        },
+        {
+          "k": "Mz",
+          "n": 15884852.550091373,
+          "e": 18473724.04474241,
+          "pct": 16.2977370201409,
+          "range": [
+            16.2977370201409,
+            16.2977370201409
+          ],
+          "positive": 1
+        }
+      ]
+    },
+    {
+      "v": 15,
+      "n": 1,
+      "wind_std_n": 2.621809536814457,
+      "wind_std_e": 3.7393824920123233,
+      "FmeanN": 809766.6465846897,
+      "FmeanE": 786656.3046700093,
+      "comp": [
+        {
+          "k": "Fx",
+          "n": 151837.3179932,
+          "e": 206402.3164987,
+          "pct": 35.93648730540912,
+          "range": [
+            35.93648730540912,
+            35.93648730540912
+          ],
+          "positive": 1
+        },
+        {
+          "k": "Fy",
+          "n": 189604.5919005,
+          "e": 256119.2634418027,
+          "pct": 35.08072820103851,
+          "range": [
+            35.08072820103851,
+            35.08072820103851
+          ],
+          "positive": 1
+        },
+        {
+          "k": "Fz",
+          "n": 1358269.854005,
+          "e": 1517872.104393,
+          "pct": 11.750408059002115,
+          "range": [
+            11.750408059002115,
+            11.750408059002115
+          ],
+          "positive": 1
+        },
+        {
+          "k": "Mx",
+          "n": 22384671.59974358,
+          "e": 29434740.11318011,
+          "pct": 31.495072340115506,
+          "range": [
+            31.495072340115506,
+            31.495072340115506
+          ],
+          "positive": 1
+        },
+        {
+          "k": "My",
+          "n": 13927598.525722621,
+          "e": 21278181.657280743,
+          "pct": 52.777103805673796,
+          "range": [
+            52.777103805673796,
+            52.777103805673796
+          ],
+          "positive": 1
+        },
+        {
+          "k": "Mz",
+          "n": 15606041.92079597,
+          "e": 17787445.411565315,
+          "pct": 13.977942016562817,
+          "range": [
+            13.977942016562817,
+            13.977942016562817
+          ],
+          "positive": 1
+        }
+      ]
+    },
+    {
+      "v": 19.20214,
+      "n": 1,
+      "wind_std_n": 3.1405783807202603,
+      "wind_std_e": 4.1534650031814015,
+      "FmeanN": 621884.3155340295,
+      "FmeanE": 604290.8373633159,
+      "comp": [
+        {
+          "k": "Fx",
+          "n": 232836.5382612,
+          "e": 297534.6927821,
+          "pct": 27.786942291815244,
+          "range": [
+            27.786942291815244,
+            27.786942291815244
+          ],
+          "positive": 1
+        },
+        {
+          "k": "Fy",
+          "n": 219469.1603277,
+          "e": 275977.7249247,
+          "pct": 25.74783833529246,
+          "range": [
+            25.74783833529246,
+            25.74783833529246
+          ],
+          "positive": 1
+        },
+        {
+          "k": "Fz",
+          "n": 1161625.721498,
+          "e": 1244195.381265,
+          "pct": 7.108112211954154,
+          "range": [
+            7.108112211954154,
+            7.108112211954154
+          ],
+          "positive": 1
+        },
+        {
+          "k": "Mx",
+          "n": 27070823.251267865,
+          "e": 33171968.9208275,
+          "pct": 22.53771750097733,
+          "range": [
+            22.53771750097733,
+            22.53771750097733
+          ],
+          "positive": 1
+        },
+        {
+          "k": "My",
+          "n": 18343449.246796574,
+          "e": 24813445.7035471,
+          "pct": 35.27142779802126,
+          "range": [
+            35.27142779802126,
+            35.27142779802126
+          ],
+          "positive": 1
+        },
+        {
+          "k": "Mz",
+          "n": 19067658.552276146,
+          "e": 20797197.423033327,
+          "pct": 9.070536196226996,
+          "range": [
+            9.070536196226996,
+            9.070536196226996
+          ],
+          "positive": 1
+        }
+      ]
+    },
+    {
+      "v": 24,
+      "n": 1,
+      "wind_std_n": 3.732680019924025,
+      "wind_std_e": 4.620827030911024,
+      "FmeanN": 516327.4621037151,
+      "FmeanE": 503547.64005864237,
+      "comp": [
+        {
+          "k": "Fx",
+          "n": 356116.4337017,
+          "e": 417880.9418534,
+          "pct": 17.34390842615168,
+          "range": [
+            17.34390842615168,
+            17.34390842615168
+          ],
+          "positive": 1
+        },
+        {
+          "k": "Fy",
+          "n": 259412.3574373,
+          "e": 317871.0950202,
+          "pct": 22.53506277048867,
+          "range": [
+            22.53506277048867,
+            22.53506277048867
+          ],
+          "positive": 1
+        },
+        {
+          "k": "Fz",
+          "n": 1014813.196332,
+          "e": 1186782.119947,
+          "pct": 16.94586986418529,
+          "range": [
+            16.94586986418529,
+            16.94586986418529
+          ],
+          "positive": 1
+        },
+        {
+          "k": "Mx",
+          "n": 33002732.794427175,
+          "e": 37396190.68883468,
+          "pct": 13.312406344572114,
+          "range": [
+            13.312406344572114,
+            13.312406344572114
+          ],
+          "positive": 1
+        },
+        {
+          "k": "My",
+          "n": 21921138.058509976,
+          "e": 27553816.372365076,
+          "pct": 25.695191092820323,
+          "range": [
+            25.695191092820323,
+            25.695191092820323
+          ],
+          "positive": 1
+        },
+        {
+          "k": "Mz",
+          "n": 21142991.458082132,
+          "e": 25031977.795401838,
+          "pct": 18.393737447371006,
+          "range": [
+            18.393737447371006,
+            18.393737447371006
+          ],
+          "positive": 1
+        }
+      ]
+    },
+    {
+      "v": 25,
+      "n": 6,
+      "wind_std_n": 3.884369257452731,
+      "wind_std_e": 4.752490366672916,
+      "FmeanN": 497731.23383314506,
+      "FmeanE": 483115.72060328635,
+      "comp": [
+        {
+          "k": "Fx",
+          "n": 369667.2390285,
+          "e": 428927.38654078334,
+          "pct": 16.03067333421846,
+          "range": [
+            3.8593701391123725,
+            22.938550431564142
+          ],
+          "positive": 6
+        },
+        {
+          "k": "Fy",
+          "n": 308623.6534657834,
+          "e": 372397.31465660007,
+          "pct": 20.663892891763446,
+          "range": [
+            15.926827288902512,
+            24.414521789763953
+          ],
+          "positive": 6
+        },
+        {
+          "k": "Fz",
+          "n": 1083220.27691165,
+          "e": 1204161.9881006668,
+          "pct": 11.165015442088233,
+          "range": [
+            8.29734514049003,
+            17.863354880169947
+          ],
+          "positive": 6
+        },
+        {
+          "k": "Mx",
+          "n": 36523781.481389806,
+          "e": 41164375.55517658,
+          "pct": 12.705678014614463,
+          "range": [
+            6.359675953998334,
+            16.27734566434964
+          ],
+          "positive": 6
+        },
+        {
+          "k": "My",
+          "n": 27429794.272871483,
+          "e": 32915489.97189625,
+          "pct": 19.99904062149751,
+          "range": [
+            13.04737341101534,
+            23.224106991458537
+          ],
+          "positive": 6
+        },
+        {
+          "k": "Mz",
+          "n": 23813979.175257217,
+          "e": 27806830.512368485,
+          "pct": 16.766838115235494,
+          "range": [
+            11.811985125482515,
+            22.346555723406645
+          ],
+          "positive": 6
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "historic_inputs_ref": "617f15d48c15bbdc6d715b50490b20ae61ecf6b2",
+    "histWindInputs": [
+      {
+        "case": "9.343881-NTM",
+        "sha": "482c9eb9b9295d065d9b5783e8763018332a03c3",
+        "lines": [
+          "20261124        RandSeed1       - First random seed  (-2147483648 to 2147483647)\r",
+          "\"RanLux\"        RandSeed2       - Second random seed (-2147483648 to 2147483647) for intrinsic pRNG, or an alternative pRNG: \"RanLux\" or \"RNSNLW\"\r",
+          "0               VFlowAng        - Vertical mean flow (uptilt) angle [degrees]\r",
+          "0               HFlowAng        - Horizontal mean flow (skew) angle [degrees]\r",
+          "\"1-Ed3\"         IECstandard     - Number of IEC 61400-x standard (x=1,2, or 3 with optional 61400-1 edition number (i.e. \"1-Ed2\") )\r",
+          "\"A\"             IECturbc        - IEC turbulence characteristic (\"A\", \"B\", \"C\" or the turbulence intensity in percent) (\"KHTEST\" option with NWTCUP model, not used for other models)\r",
+          "\"NTM\"           IEC_WindType    - IEC turbulence type (\"NTM\"=normal, \"xETM\"=extreme turbulence, \"xEWM1\"=extreme 1-year wind, \"xEWM50\"=extreme 50-year wind, where x=wind turbine class 1, 2, or 3)\r",
+          "161.368806      RefHt           - Height of the reference velocity (URef) [m]\r",
+          "9.343881        URef            - Mean (total) velocity at the reference height [m/s] (or \"default\" for JET velocity profile) [must be 1-hr mean for API model; otherwise is the mean over AnalysisTime seconds]\r",
+          "\"default\"       PLExp           - Power law exponent [-] (or \"default\")\r"
+        ]
+      },
+      {
+        "case": "9.343881-1ETM",
+        "sha": "20952a509ddaf02336b5835ace6a9f1ea38aceac",
+        "lines": [
+          "20261124        RandSeed1       - First random seed  (-2147483648 to 2147483647)\r",
+          "\"RanLux\"        RandSeed2       - Second random seed (-2147483648 to 2147483647) for intrinsic pRNG, or an alternative pRNG: \"RanLux\" or \"RNSNLW\"\r",
+          "0               VFlowAng        - Vertical mean flow (uptilt) angle [degrees]\r",
+          "0               HFlowAng        - Horizontal mean flow (skew) angle [degrees]\r",
+          "\"1-Ed3\"         IECstandard     - Number of IEC 61400-x standard (x=1,2, or 3 with optional 61400-1 edition number (i.e. \"1-Ed2\") )\r",
+          "\"A\"             IECturbc        - IEC turbulence characteristic (\"A\", \"B\", \"C\" or the turbulence intensity in percent) (\"KHTEST\" option with NWTCUP model, not used for other models)\r",
+          "\"1ETM\"          IEC_WindType    - IEC turbulence type (\"NTM\"=normal, \"xETM\"=extreme turbulence, \"xEWM1\"=extreme 1-year wind, \"xEWM50\"=extreme 50-year wind, where x=wind turbine class 1, 2, or 3)\r",
+          "161.368806      RefHt           - Height of the reference velocity (URef) [m]\r",
+          "9.343881        URef            - Mean (total) velocity at the reference height [m/s] (or \"default\" for JET velocity profile) [must be 1-hr mean for API model; otherwise is the mean over AnalysisTime seconds]\r",
+          "\"default\"       PLExp           - Power law exponent [-] (or \"default\")\r"
+        ]
+      },
+      {
+        "case": "11.4-NTM",
+        "sha": "66d0c77b701d7780eb433721f9d61ac403c7dcfb",
+        "lines": [
+          "20261124        RandSeed1       - First random seed  (-2147483648 to 2147483647)\r",
+          "\"RanLux\"        RandSeed2       - Second random seed (-2147483648 to 2147483647) for intrinsic pRNG, or an alternative pRNG: \"RanLux\" or \"RNSNLW\"\r",
+          "0               VFlowAng        - Vertical mean flow (uptilt) angle [degrees]\r",
+          "0               HFlowAng        - Horizontal mean flow (skew) angle [degrees]\r",
+          "\"1-Ed3\"         IECstandard     - Number of IEC 61400-x standard (x=1,2, or 3 with optional 61400-1 edition number (i.e. \"1-Ed2\") )\r",
+          "\"A\"             IECturbc        - IEC turbulence characteristic (\"A\", \"B\", \"C\" or the turbulence intensity in percent) (\"KHTEST\" option with NWTCUP model, not used for other models)\r",
+          "\"NTM\"           IEC_WindType    - IEC turbulence type (\"NTM\"=normal, \"xETM\"=extreme turbulence, \"xEWM1\"=extreme 1-year wind, \"xEWM50\"=extreme 50-year wind, where x=wind turbine class 1, 2, or 3)\r",
+          "161.368806      RefHt           - Height of the reference velocity (URef) [m]\r",
+          "11.4            URef            - Mean (total) velocity at the reference height [m/s] (or \"default\" for JET velocity profile) [must be 1-hr mean for API model; otherwise is the mean over AnalysisTime seconds]\r",
+          "\"default\"       PLExp           - Power law exponent [-] (or \"default\")\r"
+        ]
+      },
+      {
+        "case": "11.4-1ETM",
+        "sha": "d348df2d9a052454812a85bb8a6d8fd10c69721e",
+        "lines": [
+          "20261124        RandSeed1       - First random seed  (-2147483648 to 2147483647)\r",
+          "\"RanLux\"        RandSeed2       - Second random seed (-2147483648 to 2147483647) for intrinsic pRNG, or an alternative pRNG: \"RanLux\" or \"RNSNLW\"\r",
+          "0               VFlowAng        - Vertical mean flow (uptilt) angle [degrees]\r",
+          "0               HFlowAng        - Horizontal mean flow (skew) angle [degrees]\r",
+          "\"1-Ed3\"         IECstandard     - Number of IEC 61400-x standard (x=1,2, or 3 with optional 61400-1 edition number (i.e. \"1-Ed2\") )\r",
+          "\"A\"             IECturbc        - IEC turbulence characteristic (\"A\", \"B\", \"C\" or the turbulence intensity in percent) (\"KHTEST\" option with NWTCUP model, not used for other models)\r",
+          "\"1ETM\"          IEC_WindType    - IEC turbulence type (\"NTM\"=normal, \"xETM\"=extreme turbulence, \"xEWM1\"=extreme 1-year wind, \"xEWM50\"=extreme 50-year wind, where x=wind turbine class 1, 2, or 3)\r",
+          "161.368806      RefHt           - Height of the reference velocity (URef) [m]\r",
+          "11.4            URef            - Mean (total) velocity at the reference height [m/s] (or \"default\" for JET velocity profile) [must be 1-hr mean for API model; otherwise is the mean over AnalysisTime seconds]\r",
+          "\"default\"       PLExp           - Power law exponent [-] (or \"default\")\r"
+        ]
+      },
+      {
+        "case": "19.20214-NTM",
+        "sha": "bfe1bdb8fa4d2a990fa7bfce030e64f7f84a4b1e",
+        "lines": [
+          "20261124        RandSeed1       - First random seed  (-2147483648 to 2147483647)\r",
+          "\"RanLux\"        RandSeed2       - Second random seed (-2147483648 to 2147483647) for intrinsic pRNG, or an alternative pRNG: \"RanLux\" or \"RNSNLW\"\r",
+          "0               VFlowAng        - Vertical mean flow (uptilt) angle [degrees]\r",
+          "0               HFlowAng        - Horizontal mean flow (skew) angle [degrees]\r",
+          "\"1-Ed3\"         IECstandard     - Number of IEC 61400-x standard (x=1,2, or 3 with optional 61400-1 edition number (i.e. \"1-Ed2\") )\r",
+          "\"A\"             IECturbc        - IEC turbulence characteristic (\"A\", \"B\", \"C\" or the turbulence intensity in percent) (\"KHTEST\" option with NWTCUP model, not used for other models)\r",
+          "\"NTM\"           IEC_WindType    - IEC turbulence type (\"NTM\"=normal, \"xETM\"=extreme turbulence, \"xEWM1\"=extreme 1-year wind, \"xEWM50\"=extreme 50-year wind, where x=wind turbine class 1, 2, or 3)\r",
+          "161.368806      RefHt           - Height of the reference velocity (URef) [m]\r",
+          "19.20214        URef            - Mean (total) velocity at the reference height [m/s] (or \"default\" for JET velocity profile) [must be 1-hr mean for API model; otherwise is the mean over AnalysisTime seconds]\r",
+          "\"default\"       PLExp           - Power law exponent [-] (or \"default\")\r"
+        ]
+      },
+      {
+        "case": "19.20214-1ETM",
+        "sha": "9c4d2ace1b7195ee7db50161cca3d04521ab3d1d",
+        "lines": [
+          "20261124        RandSeed1       - First random seed  (-2147483648 to 2147483647)\r",
+          "\"RanLux\"        RandSeed2       - Second random seed (-2147483648 to 2147483647) for intrinsic pRNG, or an alternative pRNG: \"RanLux\" or \"RNSNLW\"\r",
+          "0               VFlowAng        - Vertical mean flow (uptilt) angle [degrees]\r",
+          "0               HFlowAng        - Horizontal mean flow (skew) angle [degrees]\r",
+          "\"1-Ed3\"         IECstandard     - Number of IEC 61400-x standard (x=1,2, or 3 with optional 61400-1 edition number (i.e. \"1-Ed2\") )\r",
+          "\"A\"             IECturbc        - IEC turbulence characteristic (\"A\", \"B\", \"C\" or the turbulence intensity in percent) (\"KHTEST\" option with NWTCUP model, not used for other models)\r",
+          "\"1ETM\"          IEC_WindType    - IEC turbulence type (\"NTM\"=normal, \"xETM\"=extreme turbulence, \"xEWM1\"=extreme 1-year wind, \"xEWM50\"=extreme 50-year wind, where x=wind turbine class 1, 2, or 3)\r",
+          "161.368806      RefHt           - Height of the reference velocity (URef) [m]\r",
+          "19.20214        URef            - Mean (total) velocity at the reference height [m/s] (or \"default\" for JET velocity profile) [must be 1-hr mean for API model; otherwise is the mean over AnalysisTime seconds]\r",
+          "\"default\"       PLExp           - Power law exponent [-] (or \"default\")\r"
+        ]
+      },
+      {
+        "case": "15-NTM"
+      },
+      {
+        "case": "15-1ETM"
+      },
+      {
+        "case": "24-NTM"
+      },
+      {
+        "case": "24-1ETM"
+      }
+    ],
+    "ten_artifact_ids": [
+      17645392115,
+      17646120755
+    ],
+    "twentyfive_receipt_artifact_ids": [
+      17656306976,
+      17655906659,
+      17653291084,
+      17651604483
+    ],
+    "new15_run": "51502414156",
+    "new24_run": "51493547816",
+    "source_25": "51293370428",
+    "historical_independent_audit_run": "51298239550",
+    "note": "Historical audit native_statistics array raw inertial channels and order first Fx,Fy,Fz,Mx,My,Mz; historical old 15/24 NTM raw statistics intentionally excluded (formal replaced). Missing raw full six-component means/std not interpolated. New15/new24 mapped loads are formal replaced inputs with verified receipt hashes."
+  }
+}
