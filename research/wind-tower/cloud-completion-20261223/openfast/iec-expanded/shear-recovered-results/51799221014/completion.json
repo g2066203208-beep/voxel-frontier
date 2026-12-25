@@ -1,0 +1,16 @@
+{
+  "new_verified_count": 9,
+  "expected": 9,
+  "states": {
+    "U11p4_NTM_S01_A10": "VERIFIED_TRANSFER",
+    "U11p4_NTM_S01_A20": "VERIFIED_TRANSFER",
+    "U11p4_NTM_S01_A30": "VERIFIED_TRANSFER",
+    "U11p4_NTM_S02_A10": "VERIFIED_TRANSFER",
+    "U11p4_NTM_S02_A20": "VERIFIED_TRANSFER",
+    "U11p4_NTM_S02_A30": "VERIFIED_TRANSFER",
+    "U11p4_NTM_S03_A10": "VERIFIED_TRANSFER",
+    "U11p4_NTM_S03_A20": "VERIFIED_TRANSFER",
+    "U11p4_NTM_S03_A30": "VERIFIED_TRANSFER"
+  },
+  "scope": "Recovery of original actual OpenFAST 51790914326 outputs, no new solver; 11.4 m/s NTM paired shear exponent screen, three seeds and three shear exponents, 8 deg inflow, not full IEC DLC or global ranking."
+}
