@@ -80,3 +80,6 @@ Robertson等（2019，§3.2式2、§3.3式4–5、§3.4）及Wiley等（2025，�
 [数值及SHA证据](chapter3-loading-ee-evidence-20261225.json)；[六分量湍流曲线](chapter3-turbulence-absolute-20261225.svg)；[偏航五档图](chapter3-yaw50-absolute-and-ee-20261225.svg)；[NTM/ETM原报告](turbulence-ntm-etm-screening-20261225.md)；[12对端点复算](yaw-endpoint-paired-analysis-20261225.md)；[S01补算](https://github.com/g2066203208-beep/voxel-frontier/actions/runs/51769581673)；[S02–03补算](https://github.com/g2066203208-beep/voxel-frontier/actions/runs/51772271686)。
 
 参考：[Robertson et al., Wind Energy Science 4,479–513 (2019), §3.2–3.4](https://doi.org/10.5194/wes-4-479-2019)；[Wiley et al., Wind Energy Science 10,941–970 (2025), §2.4](https://doi.org/10.5194/wes-10-941-2025)。[IEA参考报告表6-1](https://orbit.dtu.dk/files/238027930/75698.pdf#page=43)。未变更正式正文、队列或主分支。
+
+## 工况控制性与参数敏感性区分（规范复核后）
+本节仅为50m/s停驻工况内偏航角响应；NTM/ETM为运行风况类别差，不是同一参数连续改变。本研究可按统一RNA六分量物理尺度筛选不同DLC型荷载的控制工况；但没有Wiley等式1/3/5所需的完整名义基准及全局采样，不能把各敏感度混为一个排序。标准EWM的σ由IEC式17固定，故不人为改变50m/s的5.5m/s。详见[规范核查、跨工况控制性结果及图](chapter3-cross-dlc-control-screen-20261225.md)，每个组的实际DLC适配条件、样本数及PSF限制均已列明。后续只把候选真实风荷载作为结构分析工况筛选依据，先验证完整结构响应和结合部机制。
