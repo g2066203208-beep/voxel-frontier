@@ -1,0 +1,1893 @@
+{
+  "schema": "wind-speed-screen-20261225",
+  "scope": "Only existing physical mapped peaks, same 0deg historic upflow, same nominal RNG seed 20261124, same NTM or ETM class, continuous generation reference 9.343881 to 24, explicitly not strict independent wind speed because sigma and controller change; historical PLExp default. 10 and 25 are separate 8deg and 25 is cutoff conditional.",
+  "speeds": [
+    9.343881,
+    11.4,
+    15,
+    19.20214,
+    24
+  ],
+  "range": 14.656119,
+  "referenceSpeed": 11.4,
+  "coords": [
+    "Fx(kN)",
+    "Fy(kN)",
+    "Fz(kN)",
+    "Mx(MNm)",
+    "My(MNm)",
+    "Mz(MNm)"
+  ],
+  "verifiedInputParams": [
+    {
+      "v": 9.343881,
+      "m": "NTM",
+      "path": "public/thesis-studio/wind-figures/native/native-full-9.343881-NTM/case.inp",
+      "ref": "617f15d48c15bbdc6d715b50490b20ae61ecf6b2",
+      "sha": "482c9eb9b9295d065d9b5783e8763018332a03c3",
+      "params": {
+        "RandSeed1": "20261124",
+        "RandSeed2": "\"RanLux\"",
+        "VFlowAng": "0",
+        "HFlowAng": "0",
+        "IECstandard": "\"1-Ed3\"",
+        "IECturbc": "\"A\"",
+        "IEC_WindType": "\"NTM\"",
+        "WindProfileType": "\"default\"",
+        "PLExp": "\"default\"",
+        "RefHt": "161.368806",
+        "URef": "9.343881",
+        "TurbModel": "\"IECKAI\"",
+        "ScaleIEC": "0",
+        "NumGrid_Z": "51",
+        "NumGrid_Y": "51",
+        "TimeStep": "0.05",
+        "AnalysisTime": "700",
+        "UsableTime": "\"ALL\"",
+        "GridHeight": "200",
+        "GridWidth": "200"
+      }
+    },
+    {
+      "v": 9.343881,
+      "m": "1ETM",
+      "path": "public/thesis-studio/wind-figures/native/native-full-9.343881-1ETM/case.inp",
+      "ref": "617f15d48c15bbdc6d715b50490b20ae61ecf6b2",
+      "sha": "20952a509ddaf02336b5835ace6a9f1ea38aceac",
+      "params": {
+        "RandSeed1": "20261124",
+        "RandSeed2": "\"RanLux\"",
+        "VFlowAng": "0",
+        "HFlowAng": "0",
+        "IECstandard": "\"1-Ed3\"",
+        "IECturbc": "\"A\"",
+        "IEC_WindType": "\"1ETM\"",
+        "WindProfileType": "\"default\"",
+        "PLExp": "\"default\"",
+        "RefHt": "161.368806",
+        "URef": "9.343881",
+        "TurbModel": "\"IECKAI\"",
+        "ScaleIEC": "0",
+        "NumGrid_Z": "51",
+        "NumGrid_Y": "51",
+        "TimeStep": "0.05",
+        "AnalysisTime": "700",
+        "UsableTime": "\"ALL\"",
+        "GridHeight": "200",
+        "GridWidth": "200"
+      }
+    },
+    {
+      "v": 11.4,
+      "m": "NTM",
+      "path": "public/thesis-studio/wind-figures/native/native-full-11.4-NTM/case.inp",
+      "ref": "617f15d48c15bbdc6d715b50490b20ae61ecf6b2",
+      "sha": "66d0c77b701d7780eb433721f9d61ac403c7dcfb",
+      "params": {
+        "RandSeed1": "20261124",
+        "RandSeed2": "\"RanLux\"",
+        "VFlowAng": "0",
+        "HFlowAng": "0",
+        "IECstandard": "\"1-Ed3\"",
+        "IECturbc": "\"A\"",
+        "IEC_WindType": "\"NTM\"",
+        "WindProfileType": "\"default\"",
+        "PLExp": "\"default\"",
+        "RefHt": "161.368806",
+        "URef": "11.4",
+        "TurbModel": "\"IECKAI\"",
+        "ScaleIEC": "0",
+        "NumGrid_Z": "51",
+        "NumGrid_Y": "51",
+        "TimeStep": "0.05",
+        "AnalysisTime": "700",
+        "UsableTime": "\"ALL\"",
+        "GridHeight": "200",
+        "GridWidth": "200"
+      }
+    },
+    {
+      "v": 11.4,
+      "m": "1ETM",
+      "path": "public/thesis-studio/wind-figures/native/native-full-11.4-1ETM/case.inp",
+      "ref": "617f15d48c15bbdc6d715b50490b20ae61ecf6b2",
+      "sha": "d348df2d9a052454812a85bb8a6d8fd10c69721e",
+      "params": {
+        "RandSeed1": "20261124",
+        "RandSeed2": "\"RanLux\"",
+        "VFlowAng": "0",
+        "HFlowAng": "0",
+        "IECstandard": "\"1-Ed3\"",
+        "IECturbc": "\"A\"",
+        "IEC_WindType": "\"1ETM\"",
+        "WindProfileType": "\"default\"",
+        "PLExp": "\"default\"",
+        "RefHt": "161.368806",
+        "URef": "11.4",
+        "TurbModel": "\"IECKAI\"",
+        "ScaleIEC": "0",
+        "NumGrid_Z": "51",
+        "NumGrid_Y": "51",
+        "TimeStep": "0.05",
+        "AnalysisTime": "700",
+        "UsableTime": "\"ALL\"",
+        "GridHeight": "200",
+        "GridWidth": "200"
+      }
+    },
+    {
+      "v": 15,
+      "m": "NTM",
+      "path": "research/wind-tower/manuscript-history/2026-12-20-multispeed/new21/wind/native-full-15-NTM/case.inp",
+      "ref": "58c0aa136c9c15f8ee569a5fb2bb82ec12abad22",
+      "sha": "f68ee4fd068a753cd3268bb1d843717aeab5fd0d",
+      "params": {
+        "RandSeed1": "20261124",
+        "RandSeed2": "\"RanLux\"",
+        "VFlowAng": "0",
+        "HFlowAng": "0",
+        "IECstandard": "\"1-Ed3\"",
+        "IECturbc": "\"A\"",
+        "IEC_WindType": "\"NTM\"",
+        "WindProfileType": "\"default\"",
+        "PLExp": "\"default\"",
+        "RefHt": "161.368806",
+        "URef": "15",
+        "TurbModel": "\"IECKAI\"",
+        "ScaleIEC": "0",
+        "NumGrid_Z": "51",
+        "NumGrid_Y": "51",
+        "TimeStep": "0.05",
+        "AnalysisTime": "700",
+        "UsableTime": "\"ALL\"",
+        "GridHeight": "200",
+        "GridWidth": "200"
+      }
+    },
+    {
+      "v": 19.20214,
+      "m": "NTM",
+      "path": "public/thesis-studio/wind-figures/native/native-full-19.20214-NTM/case.inp",
+      "ref": "617f15d48c15bbdc6d715b50490b20ae61ecf6b2",
+      "sha": "bfe1bdb8fa4d2a990fa7bfce030e64f7f84a4b1e",
+      "params": {
+        "RandSeed1": "20261124",
+        "RandSeed2": "\"RanLux\"",
+        "VFlowAng": "0",
+        "HFlowAng": "0",
+        "IECstandard": "\"1-Ed3\"",
+        "IECturbc": "\"A\"",
+        "IEC_WindType": "\"NTM\"",
+        "WindProfileType": "\"default\"",
+        "PLExp": "\"default\"",
+        "RefHt": "161.368806",
+        "URef": "19.20214",
+        "TurbModel": "\"IECKAI\"",
+        "ScaleIEC": "0",
+        "NumGrid_Z": "51",
+        "NumGrid_Y": "51",
+        "TimeStep": "0.05",
+        "AnalysisTime": "700",
+        "UsableTime": "\"ALL\"",
+        "GridHeight": "200",
+        "GridWidth": "200"
+      }
+    },
+    {
+      "v": 19.20214,
+      "m": "1ETM",
+      "path": "public/thesis-studio/wind-figures/native/native-full-19.20214-1ETM/case.inp",
+      "ref": "617f15d48c15bbdc6d715b50490b20ae61ecf6b2",
+      "sha": "9c4d2ace1b7195ee7db50161cca3d04521ab3d1d",
+      "params": {
+        "RandSeed1": "20261124",
+        "RandSeed2": "\"RanLux\"",
+        "VFlowAng": "0",
+        "HFlowAng": "0",
+        "IECstandard": "\"1-Ed3\"",
+        "IECturbc": "\"A\"",
+        "IEC_WindType": "\"1ETM\"",
+        "WindProfileType": "\"default\"",
+        "PLExp": "\"default\"",
+        "RefHt": "161.368806",
+        "URef": "19.20214",
+        "TurbModel": "\"IECKAI\"",
+        "ScaleIEC": "0",
+        "NumGrid_Z": "51",
+        "NumGrid_Y": "51",
+        "TimeStep": "0.05",
+        "AnalysisTime": "700",
+        "UsableTime": "\"ALL\"",
+        "GridHeight": "200",
+        "GridWidth": "200"
+      }
+    },
+    {
+      "v": 24,
+      "m": "NTM",
+      "path": "research/wind-tower/manuscript-history/2026-12-20-multispeed/new21/wind/native-full-24-NTM/case.inp",
+      "ref": "58c0aa136c9c15f8ee569a5fb2bb82ec12abad22",
+      "sha": "6a81c5f5ffdd9873082d4a9c58e7614b2a7bad98",
+      "params": {
+        "RandSeed1": "20261124",
+        "RandSeed2": "\"RanLux\"",
+        "VFlowAng": "0",
+        "HFlowAng": "0",
+        "IECstandard": "\"1-Ed3\"",
+        "IECturbc": "\"A\"",
+        "IEC_WindType": "\"NTM\"",
+        "WindProfileType": "\"default\"",
+        "PLExp": "\"default\"",
+        "RefHt": "161.368806",
+        "URef": "24",
+        "TurbModel": "\"IECKAI\"",
+        "ScaleIEC": "0",
+        "NumGrid_Z": "51",
+        "NumGrid_Y": "51",
+        "TimeStep": "0.05",
+        "AnalysisTime": "700",
+        "UsableTime": "\"ALL\"",
+        "GridHeight": "200",
+        "GridWidth": "200"
+      }
+    },
+    {
+      "v": 15,
+      "m": "1ETM",
+      "path": "public/thesis-studio/wind-figures/native/native-full-19.20214-1ETM/case.inp",
+      "ref": "617f15d48c15bbdc6d715b50490b20ae61ecf6b2",
+      "sha": "9c4d2ace1b7195ee7db50161cca3d04521ab3d1d",
+      "params": {
+        "RandSeed1": "20261124",
+        "RandSeed2": "\"RanLux\"",
+        "VFlowAng": "0",
+        "HFlowAng": "0",
+        "IECstandard": "\"1-Ed3\"",
+        "IECturbc": "\"A\"",
+        "IEC_WindType": "\"1ETM\"",
+        "WindProfileType": "\"default\"",
+        "PLExp": "\"default\"",
+        "RefHt": "161.368806",
+        "URef": "15",
+        "TurbModel": "\"IECKAI\"",
+        "ScaleIEC": "0",
+        "NumGrid_Z": "51",
+        "NumGrid_Y": "51",
+        "TimeStep": "0.05",
+        "AnalysisTime": "700",
+        "UsableTime": "\"ALL\"",
+        "GridHeight": "200",
+        "GridWidth": "200"
+      },
+      "input_sha256": "c4ccf4c74692e189e2b342f15367dcf4476b8a0a938718dea52672e088cfe1c1",
+      "proof": "Verified archived template source SHA256 a9ee56...; replace only URef 19.20214 with target speed and exact CRLF bytes reproduce actual input SHA256."
+    },
+    {
+      "v": 24,
+      "m": "1ETM",
+      "path": "public/thesis-studio/wind-figures/native/native-full-19.20214-1ETM/case.inp",
+      "ref": "617f15d48c15bbdc6d715b50490b20ae61ecf6b2",
+      "sha": "9c4d2ace1b7195ee7db50161cca3d04521ab3d1d",
+      "params": {
+        "RandSeed1": "20261124",
+        "RandSeed2": "\"RanLux\"",
+        "VFlowAng": "0",
+        "HFlowAng": "0",
+        "IECstandard": "\"1-Ed3\"",
+        "IECturbc": "\"A\"",
+        "IEC_WindType": "\"1ETM\"",
+        "WindProfileType": "\"default\"",
+        "PLExp": "\"default\"",
+        "RefHt": "161.368806",
+        "URef": "24",
+        "TurbModel": "\"IECKAI\"",
+        "ScaleIEC": "0",
+        "NumGrid_Z": "51",
+        "NumGrid_Y": "51",
+        "TimeStep": "0.05",
+        "AnalysisTime": "700",
+        "UsableTime": "\"ALL\"",
+        "GridHeight": "200",
+        "GridWidth": "200"
+      },
+      "input_sha256": "63c884594b15f39a366e783e319a372cf5127f3201c6ad0701d9104a1942bb3d",
+      "proof": "Verified archived template source SHA256 a9ee56...; replace only URef 19.20214 with target speed and exact CRLF bytes reproduce actual input SHA256."
+    }
+  ],
+  "models": [
+    {
+      "model": "NTM",
+      "rows": [
+        {
+          "v": 9.343881,
+          "model": "NTM",
+          "seed": 20261124,
+          "source": {
+            "ref": "58c0aa136c9c15f8ee569a5fb2bb82ec12abad22",
+            "path": "research/wind-tower/manuscript-history/2026-12-20-multispeed/results/wind_transfer.json",
+            "sha": "ed30de211fea46a58b3c39be04c85dab48fd07f5"
+          },
+          "stats_source": "historical native_statistics 12001 samples 100–700 s (includes shutdown? no)",
+          "wind_mean": 9.427065074255708,
+          "wind_std": 1.9197171014857302,
+          "Fmean": 1076393.819016601,
+          "Rpm_mean": 7.747451312426124,
+          "Pitch_mean": 0.2991072298461178,
+          "Power_mean": 6351.8210271204225,
+          "rawNativeStats": [
+            {
+              "mean": 1076393.819016601,
+              "std": 205723.47530700613,
+              "minimum": 566296.3784487528,
+              "maximum": 1509133.835605508,
+              "peak_abs": 1509133.835605508
+            },
+            {
+              "mean": -4490.724741454942,
+              "std": 17806.348075577625,
+              "minimum": -87279.52757982734,
+              "maximum": 55844.21653402654,
+              "peak_abs": 87279.52757982734
+            },
+            {
+              "mean": -111960.62040371263,
+              "std": 30400.187524406014,
+              "minimum": -187215.86210269015,
+              "maximum": -24140.126519776197,
+              "peak_abs": 187215.86210269015
+            },
+            {
+              "mean": 7804877.40871494,
+              "std": 1941901.5628777621,
+              "minimum": 2339223.772263766,
+              "maximum": 12680348.221366467,
+              "peak_abs": 12680348.221366467
+            },
+            {
+              "mean": 1637012.6852096075,
+              "std": 2971297.110407134,
+              "minimum": -6349160.025206916,
+              "maximum": 13343441.204142384,
+              "peak_abs": 13343441.204142384
+            },
+            {
+              "mean": 353751.0059489308,
+              "std": 3173862.9568591584,
+              "minimum": -9021269.830318956,
+              "maximum": 11191042.720871275,
+              "peak_abs": 11191042.720871275
+            }
+          ],
+          "F": [
+            87279.52757983,
+            187215.8621027,
+            1509133.835606
+          ],
+          "M": [
+            13778314.326643297,
+            11400339.76854137,
+            12681120.869383538
+          ],
+          "bts": "61cda188390e308fa446bdcefc125e17018ac48531b1b16159cfc70683451ef2",
+          "loads": "14986b90a17487342ce274ecd0c26c3f69aa6e9dbeee9570422df3688f417653",
+          "upflow_deg": 0,
+          "seed_scope": "same nominal RNG seed; different NTM/ETM field identity"
+        },
+        {
+          "v": 11.4,
+          "model": "NTM",
+          "seed": 20261124,
+          "source": {
+            "ref": "58c0aa136c9c15f8ee569a5fb2bb82ec12abad22",
+            "path": "research/wind-tower/manuscript-history/2026-12-20-multispeed/results/wind_transfer.json",
+            "sha": "ed30de211fea46a58b3c39be04c85dab48fd07f5"
+          },
+          "stats_source": "historical native_statistics 12001 samples 100–700 s (includes shutdown? no)",
+          "wind_mean": 11.49533072920771,
+          "wind_std": 2.1764697165997817,
+          "Fmean": 1132883.790098386,
+          "Rpm_mean": 9.10760753741671,
+          "Pitch_mean": 3.922567731306973,
+          "Power_mean": 9134.580793268784,
+          "rawNativeStats": [
+            {
+              "mean": 1132883.790098386,
+              "std": 167475.22953541295,
+              "minimum": 697431.3175797579,
+              "maximum": 1729850.0520157905,
+              "peak_abs": 1729850.0520157905
+            },
+            {
+              "mean": -7266.187446785716,
+              "std": 21322.659681280948,
+              "minimum": -109846.69238795777,
+              "maximum": 59155.13091277628,
+              "peak_abs": 109846.69238795777
+            },
+            {
+              "mean": -118247.94939820825,
+              "std": 32166.18325260955,
+              "minimum": -230128.4435370338,
+              "maximum": -28411.233940313257,
+              "peak_abs": 230128.4435370338
+            },
+            {
+              "mean": 9642100.86719931,
+              "std": 1547646.5134863087,
+              "minimum": 4442742.71967939,
+              "maximum": 15852638.839625252,
+              "peak_abs": 15852638.839625252
+            },
+            {
+              "mean": 2286718.165750074,
+              "std": 3566057.429894276,
+              "minimum": -7242291.777511315,
+              "maximum": 17559701.76531187,
+              "peak_abs": 17559701.76531187
+            },
+            {
+              "mean": 246581.15612149285,
+              "std": 3721455.382254905,
+              "minimum": -10826862.208949905,
+              "maximum": 12922795.36744505,
+              "peak_abs": 12922795.36744505
+            }
+          ],
+          "F": [
+            109846.692388,
+            230128.443537,
+            1729850.052016
+          ],
+          "M": [
+            17924002.010209788,
+            12829681.204644812,
+            15884852.550091373
+          ],
+          "loads": null,
+          "upflow_deg": 0,
+          "seed_scope": "same nominal RNG seed; different NTM/ETM field identity"
+        },
+        {
+          "v": 15,
+          "model": "NTM",
+          "seed": 20261124,
+          "source": {
+            "ref": "02d3660564e786b6e538b05e88e76325063cd169",
+            "path": "research/wind-tower/cloud-completion-20261223/native-remaining-prep/U15-completion-results/51502414156/completion.json",
+            "sha": "f4f990442e11b269c60ebebdca9a7db81d67324b"
+          },
+          "stats_source": "12000 samples 100–699.95 s raw native controller",
+          "wind_mean": 15.11131524199386,
+          "wind_std": 2.621809536814457,
+          "Fmean": 809766.6465846897,
+          "Rpm_mean": 9.631155352328461,
+          "Pitch_mean": 11.143054925995676,
+          "Power_mean": 10005.25225688201,
+          "rawNativeStats": null,
+          "F": [
+            151837.3179932,
+            189604.5919005,
+            1358269.854005
+          ],
+          "M": [
+            22384671.59974358,
+            13927598.525722621,
+            15606041.92079597
+          ],
+          "bts": "2dbac6d4351be2753467ad6032a8e69e6a50645963e41cd6bf065815192ed5b8",
+          "loads": "4c0b2c158b1870037d70bfd8da37e9e6a360ac5afc7cc34597dfca169b320697",
+          "upflow_deg": 0,
+          "seed_scope": "same nominal RNG seed; different NTM/ETM field identity"
+        },
+        {
+          "v": 19.20214,
+          "model": "NTM",
+          "seed": 20261124,
+          "source": {
+            "ref": "58c0aa136c9c15f8ee569a5fb2bb82ec12abad22",
+            "path": "research/wind-tower/manuscript-history/2026-12-20-multispeed/results/wind_transfer.json",
+            "sha": "ed30de211fea46a58b3c39be04c85dab48fd07f5"
+          },
+          "stats_source": "historical native_statistics 12001 samples 100–700 s (includes shutdown? no)",
+          "wind_mean": 19.32886592207427,
+          "wind_std": 3.1405783807202603,
+          "Fmean": 621884.3155340295,
+          "Rpm_mean": 9.626047817980767,
+          "Pitch_mean": 16.689156761765734,
+          "Power_mean": 10026.988966332525,
+          "rawNativeStats": [
+            {
+              "mean": 621884.3155340295,
+              "std": 145452.0112074884,
+              "minimum": 132792.90896096991,
+              "maximum": 1161625.7214984724,
+              "peak_abs": 1161625.7214984724
+            },
+            {
+              "mean": -35396.21771551807,
+              "std": 42614.03729831967,
+              "minimum": -232836.53826118566,
+              "maximum": 97600.14376632562,
+              "peak_abs": 232836.53826118566
+            },
+            {
+              "mean": -46548.88202546387,
+              "std": 48130.45115714897,
+              "minimum": -219469.16032768338,
+              "maximum": 115602.85818897982,
+              "peak_abs": 219469.16032768338
+            },
+            {
+              "mean": 9964146.28873142,
+              "std": 2486221.233326026,
+              "minimum": 427347.08154663735,
+              "maximum": 18815848.84028854,
+              "peak_abs": 18815848.84028854
+            },
+            {
+              "mean": 5466284.035454247,
+              "std": 5113627.342984158,
+              "minimum": -10058006.837682523,
+              "maximum": 26114799.693192836,
+              "peak_abs": 26114799.693192836
+            },
+            {
+              "mean": -158599.7869708965,
+              "std": 5392335.128008253,
+              "minimum": -16678549.060178649,
+              "maximum": 17840240.682289876,
+              "peak_abs": 17840240.682289876
+            }
+          ],
+          "F": [
+            232836.5382612,
+            219469.1603277,
+            1161625.721498
+          ],
+          "M": [
+            27070823.251267865,
+            18343449.246796574,
+            19067658.552276146
+          ],
+          "bts": "4f350cc5093f27706aa3bda1dc849c7f59eaeab4833dbfcbb11f757567c9b67a",
+          "loads": "2b7f7770622c01bd0537b22ee790f590927f0e666f324659a0985bc91f44a544",
+          "upflow_deg": 0,
+          "seed_scope": "same nominal RNG seed; different NTM/ETM field identity"
+        },
+        {
+          "v": 24,
+          "model": "NTM",
+          "seed": 20261124,
+          "source": {
+            "ref": "5434cd48d3f778a74a62bfa3e7372e3690cb79f2",
+            "path": "research/wind-tower/cloud-completion-20261223/native-remaining-prep/U24-completion-results/51493547816/completion.json",
+            "sha": "5a3f35ce67866aeba9c00cf1078c1ac914ed777b"
+          },
+          "stats_source": "12000 samples 100–699.95 s raw native controller",
+          "wind_mean": 24.14060965917697,
+          "wind_std": 3.732680019924025,
+          "Fmean": 516327.4621037151,
+          "Rpm_mean": 9.62073776971305,
+          "Pitch_mean": 21.852236111320686,
+          "Power_mean": 10021.602263481307,
+          "rawNativeStats": null,
+          "F": [
+            356116.4337017,
+            259412.3574373,
+            1014813.196332
+          ],
+          "M": [
+            33002732.794427175,
+            21921138.058509976,
+            21142991.458082132
+          ],
+          "bts": "d358a541baa8c43c2f564649e0737ffc4db6342f177d99f42858ddc95eb4f5c4",
+          "loads": "ad1a47525bc734f629f909f55d3805e375b38214f566a321b56fbf7fb3eeee2c",
+          "upflow_deg": 0,
+          "seed_scope": "same nominal RNG seed; different NTM/ETM field identity"
+        }
+      ],
+      "peak": [
+        [
+          87.27952757983,
+          187.2158621027,
+          1509.1338356059998,
+          13.778314326643297,
+          11.40033976854137,
+          12.681120869383538
+        ],
+        [
+          109.846692388,
+          230.128443537,
+          1729.850052016,
+          17.924002010209787,
+          12.829681204644812,
+          15.884852550091372
+        ],
+        [
+          151.8373179932,
+          189.6045919005,
+          1358.269854005,
+          22.38467159974358,
+          13.92759852572262,
+          15.60604192079597
+        ],
+        [
+          232.83653826120002,
+          219.4691603277,
+          1161.625721498,
+          27.070823251267864,
+          18.343449246796574,
+          19.067658552276146
+        ],
+        [
+          356.11643370170003,
+          259.4123574373,
+          1014.813196332,
+          33.002732794427175,
+          21.921138058509975,
+          21.142991458082133
+        ]
+      ],
+      "dim": [
+        [
+          160.85987869435158,
+          305.88302530072025,
+          1573.2762223075197,
+          29.55066901632872,
+          10.188417197235637,
+          22.836359547537867
+        ],
+        [
+          170.949890487294,
+          -164.97844220080248,
+          -1512.7565555813278,
+          18.160028978857902,
+          4.469779697188215,
+          -1.1350782670606367
+        ],
+        [
+          282.5070585832505,
+          104.16089629395643,
+          -685.8504968121863,
+          16.34424275649703,
+          15.401493918407208,
+          12.073340079900385
+        ],
+        [
+          376.58556479003676,
+          122.01528391381858,
+          -448.4711599595221,
+          18.12032284430527,
+          10.928837642082135,
+          6.3395609776250925
+        ]
+      ],
+      "normalized": [
+        [
+          1.4644034808637025,
+          1.3291839139890607,
+          0.9094870509001597,
+          1.6486646787640509,
+          0.7941286330284698,
+          1.437618603982982
+        ],
+        [
+          1.5562588801806208,
+          -0.7168972234163539,
+          -0.8745015522116109,
+          1.0131682069949373,
+          0.3483936682362763,
+          -0.07145664484333583
+        ],
+        [
+          2.571830361403877,
+          0.4526206960471162,
+          -0.39647973881486615,
+          0.9118634748638781,
+          1.2004580373229623,
+          0.7600536449317521
+        ],
+        [
+          3.4282831517572045,
+          0.5302051412614754,
+          -0.25925435527597623,
+          1.0109529576030876,
+          0.8518401562562207,
+          0.39909473239577703
+        ]
+      ],
+      "mean_abs": [
+        2.2551939685513513,
+        0.7572267436785015,
+        0.6099306743006532,
+        1.1461623295564887,
+        0.7987051237109822,
+        0.6670559065384617
+      ],
+      "endpoint_pct": [
+        308.0182874225334,
+        38.563236321821684,
+        -32.755255207402,
+        139.52663592968975,
+        92.28495381339587,
+        66.72809663953585
+      ]
+    },
+    {
+      "model": "ETM",
+      "rows": [
+        {
+          "v": 9.343881,
+          "model": "ETM",
+          "seed": 20261124,
+          "source": {
+            "ref": "58c0aa136c9c15f8ee569a5fb2bb82ec12abad22",
+            "path": "research/wind-tower/manuscript-history/2026-12-20-multispeed/results/wind_transfer.json",
+            "sha": "ed30de211fea46a58b3c39be04c85dab48fd07f5"
+          },
+          "stats_source": "historical native_statistics 12001 samples 100–700 s (includes shutdown? no)",
+          "wind_mean": 9.480943361796024,
+          "wind_std": 3.16312499234327,
+          "Fmean": 1026794.9824828501,
+          "Rpm_mean": 8.08144783997282,
+          "Pitch_mean": 1.3681922263214328,
+          "Power_mean": 6753.547564079596,
+          "rawNativeStats": [
+            {
+              "mean": 1026794.9824828501,
+              "std": 266378.9326424749,
+              "minimum": 338476.81874522136,
+              "maximum": 1763767.5685600713,
+              "peak_abs": 1763767.5685600713
+            },
+            {
+              "mean": -2349.3264959412004,
+              "std": 27034.388315941836,
+              "minimum": -116278.75472576643,
+              "maximum": 106791.85563135213,
+              "peak_abs": 116278.75472576643
+            },
+            {
+              "mean": -107421.52964970458,
+              "std": 43794.76034853782,
+              "minimum": -243787.4169447379,
+              "maximum": -929.483524126983,
+              "peak_abs": 243787.4169447379
+            },
+            {
+              "mean": 7882237.55851466,
+              "std": 2848057.5715571535,
+              "minimum": 522278.41770609416,
+              "maximum": 16599377.57977979,
+              "peak_abs": 16599377.57977979
+            },
+            {
+              "mean": 1520290.9343657847,
+              "std": 4731265.019686676,
+              "minimum": -12305939.312492173,
+              "maximum": 19823051.38891851,
+              "peak_abs": 19823051.38891851
+            },
+            {
+              "mean": 501440.86315026326,
+              "std": 5128576.281077484,
+              "minimum": -14138454.299933953,
+              "maximum": 17629083.96879753,
+              "peak_abs": 17629083.96879753
+            }
+          ],
+          "F": [
+            116278.7547258,
+            243787.4169447,
+            1763767.56856
+          ],
+          "M": [
+            20628016.917474084,
+            17440648.041499026,
+            16576263.586760767
+          ],
+          "bts": "8daf39fbb0c7aa225f32032b5b66a63969077638aee8e95cb2629af63e66d4dc",
+          "loads": "6c94d8a3dc1427f56a3be2072ae553fc2d9b4021b6e96a44ed22ce8a7e2051f1",
+          "upflow_deg": 0,
+          "seed_scope": "same nominal RNG seed; different NTM/ETM field identity"
+        },
+        {
+          "v": 11.4,
+          "model": "ETM",
+          "seed": 20261124,
+          "source": {
+            "ref": "58c0aa136c9c15f8ee569a5fb2bb82ec12abad22",
+            "path": "research/wind-tower/manuscript-history/2026-12-20-multispeed/results/wind_transfer.json",
+            "sha": "ed30de211fea46a58b3c39be04c85dab48fd07f5"
+          },
+          "stats_source": "historical native_statistics 12001 samples 100–700 s (includes shutdown? no)",
+          "wind_mean": 11.54791591558611,
+          "wind_std": 3.377591399794925,
+          "Fmean": 1028484.1344087394,
+          "Rpm_mean": 9.018113190404971,
+          "Pitch_mean": 4.689883100698715,
+          "Power_mean": 8788.089949294805,
+          "rawNativeStats": [
+            {
+              "mean": 1028484.1344087394,
+              "std": 218895.3221454753,
+              "minimum": 432864.5457004771,
+              "maximum": 1945306.6679060634,
+              "peak_abs": 1945306.6679060634
+            },
+            {
+              "mean": -7116.721705088111,
+              "std": 31539.987860537793,
+              "minimum": -153205.29052199592,
+              "maximum": 92864.45162278664,
+              "peak_abs": 153205.29052199592
+            },
+            {
+              "mean": -106057.41792540085,
+              "std": 45213.92648214602,
+              "minimum": -269856.4062228786,
+              "maximum": 22450.295410869632,
+              "peak_abs": 269856.4062228786
+            },
+            {
+              "mean": 9336511.645573564,
+              "std": 2265956.9982664366,
+              "minimum": 2015216.0235580027,
+              "maximum": 18442615.796839774,
+              "peak_abs": 18442615.796839774
+            },
+            {
+              "mean": 2274815.3218054064,
+              "std": 5382160.195195205,
+              "minimum": -12543576.872172182,
+              "maximum": 24571979.217431862,
+              "peak_abs": 24571979.217431862
+            },
+            {
+              "mean": 382061.1393129056,
+              "std": 5623868.179917236,
+              "minimum": -15853056.631870406,
+              "maximum": 19169288.36437534,
+              "peak_abs": 19169288.36437534
+            }
+          ],
+          "F": [
+            153205.290522,
+            269856.4062229,
+            1945306.667906
+          ],
+          "M": [
+            24937981.91510681,
+            19082968.339011442,
+            18473724.04474241
+          ],
+          "loads": null,
+          "upflow_deg": 0,
+          "seed_scope": "same nominal RNG seed; different NTM/ETM field identity"
+        },
+        {
+          "v": 15,
+          "model": "ETM",
+          "seed": 20261124,
+          "source": {
+            "ref": "c6a480cd63c6cedd1745c79cf024b636f49412f0",
+            "path": "research/wind-tower/etm-transfer-20261223/verified_reports.json",
+            "sha": "68dd39dd1dfa7fb5723ebaa0a2da4537a47123c6"
+          },
+          "stats_source": "12000 samples 100–699.95 s raw native controller",
+          "wind_mean": 15.158710014665079,
+          "wind_std": 3.7393824920123233,
+          "Fmean": 786656.3046700093,
+          "Rpm_mean": 9.645131418119165,
+          "Pitch_mean": 11.280340361096037,
+          "Power_mean": 9919.442888559377,
+          "rawNativeStats": [
+            {
+              "mean": 786642.7610132338,
+              "std": 208415.2406213486,
+              "minimum": 205184.57459091555,
+              "maximum": 1517872.104393472,
+              "peak_abs": 1517872.104393472
+            },
+            {
+              "mean": -19142.997853545356,
+              "std": 40433.88250025307,
+              "minimum": -206402.31649869282,
+              "maximum": 103923.23983656112,
+              "peak_abs": 206402.31649869282
+            },
+            {
+              "mean": -74733.21397625822,
+              "std": 51655.6557842297,
+              "minimum": -256290.52958818126,
+              "maximum": 87850.65082472592,
+              "peak_abs": 256290.52958818126
+            },
+            {
+              "mean": 9863796.285054391,
+              "std": 2298357.7474904074,
+              "minimum": 1620788.0270401663,
+              "maximum": 17730800.005401164,
+              "peak_abs": 17730800.005401164
+            },
+            {
+              "mean": 3773961.048881052,
+              "std": 6035371.889622062,
+              "minimum": -14078376.214455767,
+              "maximum": 29426621.932078455,
+              "peak_abs": 29426621.932078455
+            },
+            {
+              "mean": 173271.78013392785,
+              "std": 6355761.171373327,
+              "minimum": -19718901.54332229,
+              "maximum": 21057622.5446929,
+              "peak_abs": 21057622.5446929
+            }
+          ],
+          "F": [
+            206402.3164987,
+            256119.2634418027,
+            1517872.104393
+          ],
+          "M": [
+            29434740.11318011,
+            21278181.657280743,
+            17787445.411565315
+          ],
+          "bts": "ba8ea44bb37e7d2a81b7d44d28386fd63e2b0f0793366f1856ba39c268521f08",
+          "loads": "a0dd0fb7d7b23c8b33dcfa35d7389d2025b8a8fc68f2a67ec96fd41351c04e5d",
+          "upflow_deg": 0,
+          "seed_scope": "same nominal RNG seed; different NTM/ETM field identity"
+        },
+        {
+          "v": 19.20214,
+          "model": "ETM",
+          "seed": 20261124,
+          "source": {
+            "ref": "58c0aa136c9c15f8ee569a5fb2bb82ec12abad22",
+            "path": "research/wind-tower/manuscript-history/2026-12-20-multispeed/results/wind_transfer.json",
+            "sha": "ed30de211fea46a58b3c39be04c85dab48fd07f5"
+          },
+          "stats_source": "historical native_statistics 12001 samples 100–700 s (includes shutdown? no)",
+          "wind_mean": 19.369738363961428,
+          "wind_std": 4.1534650031814015,
+          "Fmean": 604290.8373633159,
+          "Rpm_mean": 9.632187942901442,
+          "Pitch_mean": 16.796724663983333,
+          "Power_mean": 9991.739556215975,
+          "rawNativeStats": [
+            {
+              "mean": 604290.8373633159,
+              "std": 187612.90585183227,
+              "minimum": 38613.63162164183,
+              "maximum": 1244195.3812653008,
+              "peak_abs": 1244195.3812653008
+            },
+            {
+              "mean": -35218.324336980295,
+              "std": 55550.36831531157,
+              "minimum": -297534.69278213795,
+              "maximum": 138249.5870675901,
+              "peak_abs": 297534.69278213795
+            },
+            {
+              "mean": -44935.80428870887,
+              "std": 63350.7221976316,
+              "minimum": -275977.72492474463,
+              "maximum": 172523.7451267813,
+              "peak_abs": 275977.72492474463
+            },
+            {
+              "mean": 9924403.756793443,
+              "std": 3219310.374168656,
+              "minimum": -1087218.593324503,
+              "maximum": 20809899.643620614,
+              "peak_abs": 20809899.643620614
+            },
+            {
+              "mean": 5409202.283395273,
+              "std": 6740416.402025081,
+              "minimum": -15572312.676337462,
+              "maximum": 32134044.827151693,
+              "peak_abs": 32134044.827151693
+            },
+            {
+              "mean": -76034.91505586913,
+              "std": 7097841.564100885,
+              "minimum": -23710215.978451967,
+              "maximum": 24226454.317763645,
+              "peak_abs": 24226454.317763645
+            }
+          ],
+          "F": [
+            297534.6927821,
+            275977.7249247,
+            1244195.381265
+          ],
+          "M": [
+            33171968.9208275,
+            24813445.7035471,
+            20797197.423033327
+          ],
+          "bts": "c0f3c5c67eb2b3d13883f7e14af7f164c1e964ca14b6bc69ddec686001e11a3f",
+          "loads": "9053f1aa62b0280b1be82a36500e85fd31586c9e835b7189f7cdc1c02a17936c",
+          "upflow_deg": 0,
+          "seed_scope": "same nominal RNG seed; different NTM/ETM field identity"
+        },
+        {
+          "v": 24,
+          "model": "ETM",
+          "seed": 20261124,
+          "source": {
+            "ref": "c6a480cd63c6cedd1745c79cf024b636f49412f0",
+            "path": "research/wind-tower/etm-transfer-20261223/verified_reports.json",
+            "sha": "68dd39dd1dfa7fb5723ebaa0a2da4537a47123c6"
+          },
+          "stats_source": "12000 samples 100–699.95 s raw native controller",
+          "wind_mean": 24.174048177750382,
+          "wind_std": 4.620827030911024,
+          "Fmean": 503547.64005864237,
+          "Rpm_mean": 9.622677724061626,
+          "Pitch_mean": 21.928890673193887,
+          "Power_mean": 10018.379289304581,
+          "rawNativeStats": [
+            {
+              "mean": 503536.7882229762,
+              "std": 188182.41636223803,
+              "minimum": -99390.84970327298,
+              "maximum": 1186782.1199467191,
+              "peak_abs": 1186782.1199467191
+            },
+            {
+              "mean": -56793.26094998877,
+              "std": 75543.20336389705,
+              "minimum": -417880.94185338815,
+              "maximum": 187156.63204188342,
+              "peak_abs": 417880.94185338815
+            },
+            {
+              "mean": -17780.13065782373,
+              "std": 82150.83351150982,
+              "minimum": -317871.09502023004,
+              "maximum": 255333.77216615956,
+              "peak_abs": 317871.09502023004
+            },
+            {
+              "mean": 9933903.740908453,
+              "std": 4323709.600425643,
+              "minimum": -4844297.099322282,
+              "maximum": 25011530.558429167,
+              "peak_abs": 25011530.558429167
+            },
+            {
+              "mean": 7309884.209216142,
+              "std": 7450137.540048753,
+              "minimum": -16953154.25669516,
+              "maximum": 35829455.3610655,
+              "peak_abs": 35829455.3610655
+            },
+            {
+              "mean": -403836.12849904766,
+              "std": 7881484.638552362,
+              "minimum": -27194124.6536437,
+              "maximum": 25624320.331972327,
+              "peak_abs": 27194124.6536437
+            }
+          ],
+          "F": [
+            417880.9418534,
+            317871.0950202,
+            1186782.119947
+          ],
+          "M": [
+            37396190.68883468,
+            27553816.372365076,
+            25031977.795401838
+          ],
+          "bts": "4f75376d252601b8604a4d31c32829514603602c151be8f487819314e371a760",
+          "loads": "474e05a767a6f85385a154ae957a97380083c95212df711229cfe8fffdd13731",
+          "upflow_deg": 0,
+          "seed_scope": "same nominal RNG seed; different NTM/ETM field identity"
+        }
+      ],
+      "peak": [
+        [
+          116.2787547258,
+          243.7874169447,
+          1763.76756856,
+          20.628016917474085,
+          17.440648041499028,
+          16.576263586760767
+        ],
+        [
+          153.20529052199998,
+          269.85640622290003,
+          1945.306667906,
+          24.93798191510681,
+          19.08296833901144,
+          18.473724044742408
+        ],
+        [
+          206.4023164987,
+          256.1192634418027,
+          1517.872104393,
+          29.43474011318011,
+          21.278181657280744,
+          17.787445411565315
+        ],
+        [
+          297.5346927821,
+          275.9777249247,
+          1244.195381265,
+          33.1719689208275,
+          24.813445703547103,
+          20.797197423033328
+        ],
+        [
+          417.88094185340003,
+          317.8710950202,
+          1186.782119947,
+          37.39619068883468,
+          27.553816372365077,
+          25.031977795401836
+        ]
+      ],
+      "dim": [
+        [
+          263.21419280054636,
+          185.8210585433157,
+          1294.0197737425694,
+          30.72164592182647,
+          11.706541166370876,
+          13.525192982494406
+        ],
+        [
+          216.57276198905745,
+          -55.92588869993164,
+          -1740.1477298776633,
+          18.30695090699662,
+          8.937029895261052,
+          -2.7939392541668946
+        ],
+        [
+          317.8492271943078,
+          69.26184626172846,
+          -954.5228435259228,
+          13.034613348224552,
+          12.330205694836742,
+          10.497337937471043
+        ],
+        [
+          367.62409649148003,
+          127.972516378279,
+          -175.38143881953712,
+          12.903814807915104,
+          8.371065147025094,
+          12.936068388051584
+        ]
+      ],
+      "normalized": [
+        [
+          1.7180489779675676,
+          0.6885923560022083,
+          0.6652009141239926,
+          1.2319218943380523,
+          0.6134549383724079,
+          0.7321313747968242
+        ],
+        [
+          1.4136115094403872,
+          -0.20724313898161506,
+          -0.8945364546304787,
+          0.7340991331743136,
+          0.46832493438617834,
+          -0.15123855089532126
+        ],
+        [
+          2.074662213761249,
+          0.2566618566932168,
+          -0.4906798805935346,
+          0.5226811613143607,
+          0.6461366741163648,
+          0.5682307428673846
+        ],
+        [
+          2.3995522298147396,
+          0.47422448912542897,
+          -0.09015619064747471,
+          0.5174362084246398,
+          0.43866682574283106,
+          0.7002415082482066
+        ]
+      ],
+      "mean_abs": [
+        1.901468732745986,
+        0.40668046020061727,
+        0.5351433599988701,
+        0.7515345993128416,
+        0.5416458431544455,
+        0.5379605442019342
+      ],
+      "endpoint_pct": [
+        259.37858367920785,
+        30.3886390052301,
+        -32.713236080424736,
+        81.2883460317322,
+        57.98619585007587,
+        51.01097822427565
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "label": "10.00 NTM",
+      "speed": 10,
+      "dlc": "1.1-like",
+      "psf": 1.25,
+      "n": 1,
+      "upflow": 8,
+      "peak": [
+        90.60572389123,
+        200.22330785079998,
+        1611.646626321,
+        14.417129245537161,
+        12.594617135081153,
+        14.285905264220414
+      ],
+      "sampleMax": [
+        90.60572389123,
+        200.22330785079998,
+        1611.646626321,
+        14.417129245537161,
+        12.594617135081153,
+        14.285905264220414
+      ],
+      "samples": [
+        [
+          90.60572389123,
+          200.22330785079998,
+          1611.646626321,
+          14.417129245537161,
+          12.594617135081153,
+          14.285905264220414
+        ]
+      ],
+      "scope": "operating representative; partial sample only",
+      "controlRatio": [
+        0.09705246731248127,
+        0.14189612000404075,
+        0.8284794644002511,
+        0.3502331579453329,
+        0.3826349583686778,
+        0.3913369406148093
+      ],
+      "illustrativeWeighted": [
+        113.2571548640375,
+        250.27913481349998,
+        2014.55828290125,
+        18.02141155692145,
+        15.74327141885144,
+        17.85738158027552
+      ]
+    },
+    {
+      "label": "10.00 ETM",
+      "speed": 10,
+      "dlc": "1.3-like",
+      "psf": 1.35,
+      "n": 1,
+      "upflow": 8,
+      "peak": [
+        129.68800296519998,
+        245.5871064097,
+        1849.530033779,
+        20.280713510951834,
+        18.456614237982247,
+        17.50483303789786
+      ],
+      "sampleMax": [
+        129.68800296519998,
+        245.5871064097,
+        1849.530033779,
+        20.280713510951834,
+        18.456614237982247,
+        17.50483303789786
+      ],
+      "samples": [
+        [
+          129.68800296519998,
+          245.5871064097,
+          1849.530033779,
+          20.280713510951834,
+          18.456614237982247,
+          17.50483303789786
+        ]
+      ],
+      "scope": "operating representative; partial sample only",
+      "controlRatio": [
+        0.13891551359063017,
+        0.17404495958344385,
+        0.9507652774201933,
+        0.49267633086690793,
+        0.5607273126950499,
+        0.47951373611448966
+      ],
+      "illustrativeWeighted": [
+        175.07880400302,
+        331.542593653095,
+        2496.86554560165,
+        27.378963239784976,
+        24.916429221276037,
+        23.631524601162113
+      ]
+    },
+    {
+      "label": "25.00 NTM",
+      "speed": 25,
+      "dlc": "1.1-like",
+      "psf": 1.25,
+      "n": 6,
+      "upflow": 8,
+      "peak": [
+        369.66723902850003,
+        308.6236534657833,
+        1083.22027691165,
+        36.5237814813898,
+        27.429794272871487,
+        23.813979175257213
+      ],
+      "sampleMax": [
+        397.3936369666,
+        345.8318201348,
+        1192.592853572,
+        37.628350846430706,
+        32.03902444736212,
+        28.982137820281128
+      ],
+      "samples": [
+        [
+          321.630754184,
+          302.6247036223,
+          998.5729217109,
+          34.96152250255022,
+          21.80701589964931,
+          20.844109500939737
+        ],
+        [
+          397.3936369666,
+          320.264414263,
+          1114.7959950939999,
+          36.61444651787478,
+          28.559488532911683,
+          23.566769220096234
+        ],
+        [
+          383.6627428901,
+          280.3912085713,
+          1192.592853572,
+          36.91778794442104,
+          28.00041063685188,
+          25.98836529270656
+        ],
+        [
+          372.0317985919,
+          288.2204518717,
+          1048.719050854,
+          35.63713278883552,
+          26.851742575816193,
+          21.24821639357409
+        ],
+        [
+          377.4526366642,
+          314.4093223316,
+          1129.677270084,
+          37.38344828822657,
+          32.03902444736212,
+          28.982137820281128
+        ],
+        [
+          365.83186487420005,
+          345.8318201348,
+          1014.963570155,
+          37.628350846430706,
+          27.321083544637737,
+          22.25427682394552
+        ]
+      ],
+      "scope": "cutout conditional continuous generation",
+      "controlRatio": [
+        0.3959696594376126,
+        0.21871828728800669,
+        0.5568377956971012,
+        0.88726674433415,
+        0.8333399957373099,
+        0.6523415619765062
+      ],
+      "illustrativeWeighted": [
+        462.08404878562504,
+        385.77956683222914,
+        1354.0253461395625,
+        45.654726851737244,
+        34.28724284108936,
+        29.767473969071517
+      ]
+    },
+    {
+      "label": "25.00 ETM",
+      "speed": 25,
+      "dlc": "1.3-like",
+      "psf": 1.35,
+      "n": 6,
+      "upflow": 8,
+      "peak": [
+        428.9273865407833,
+        372.39731465660003,
+        1204.1619881006666,
+        41.16437555517658,
+        32.91548997189625,
+        27.80683051236849
+      ],
+      "sampleMax": [
+        474.9154437205,
+        415.4581737327,
+        1309.888119346,
+        42.62799276365602,
+        38.9199056994467,
+        33.96739096648918
+      ],
+      "samples": [
+        [
+          474.9154437205,
+          398.45543946810005,
+          1212.0989467430002,
+          41.75767589514197,
+          35.19217470600843,
+          27.42374765615827
+        ],
+        [
+          380.90670022489996,
+          358.9263679009,
+          1093.771355563,
+          40.6523303698097,
+          25.53607749895614,
+          23.306212614730025
+        ],
+        [
+          398.4697082241,
+          338.3087870837,
+          1309.888119346,
+          39.265639627070485,
+          31.653728769259597,
+          29.310556180071202
+        ],
+        [
+          440.792642707,
+          334.1248254526,
+          1236.055456604,
+          40.151208679528075,
+          33.05084395709136,
+          25.99646091019415
+        ],
+        [
+          449.74839169309996,
+          415.4581737327,
+          1099.178600621,
+          42.53140599585324,
+          33.140209200615274,
+          26.836614746568095
+        ],
+        [
+          428.7314326751,
+          389.1102943016,
+          1273.979449727,
+          42.62799276365602,
+          38.9199056994467,
+          33.96739096648918
+        ]
+      ],
+      "scope": "cutout conditional continuous generation",
+      "controlRatio": [
+        0.4594462620446735,
+        0.26391399990789993,
+        0.6190088215740662,
+        1,
+        1,
+        0.7617186156315057
+      ],
+      "illustrativeWeighted": [
+        579.0519718300575,
+        502.73637478641007,
+        1625.6186839359,
+        55.57190699948839,
+        44.43591146205994,
+        37.539221191697465
+      ]
+    },
+    {
+      "label": "40 EWM -20°",
+      "speed": 40,
+      "dlc": "6.3-like",
+      "psf": 1.35,
+      "n": 6,
+      "upflow": 8,
+      "peak": [
+        912.2908888043266,
+        735.3698829516935,
+        182.11726291174037,
+        5.826060281714413,
+        10.13383263751662,
+        31.711723876927262
+      ],
+      "sampleMax": [
+        949.9460762676947,
+        818.7800637295103,
+        212.84566749606006,
+        6.280454183369318,
+        10.89579521399324,
+        36.03938913060374
+      ],
+      "samples": [
+        [
+          949.9460762676947,
+          818.7800637295103,
+          180.31656483422552,
+          6.248104060066986,
+          9.786624054833354,
+          36.03938913060374
+        ],
+        [
+          894.7233157243209,
+          703.1287413298999,
+          212.84566749606006,
+          5.11278389877331,
+          10.21422050080778,
+          26.73856403405778
+        ],
+        [
+          934.4799019636596,
+          711.9852620021659,
+          170.63689459748392,
+          6.142958658934932,
+          9.928561366711579,
+          31.312254003072038
+        ],
+        [
+          906.1555374422938,
+          718.0523701851863,
+          183.38983163958713,
+          5.370515606296855,
+          9.91204411508658,
+          29.832559999591627
+        ],
+        [
+          927.6543146422475,
+          694.7061303842664,
+          177.06152010258273,
+          5.801545282845075,
+          10.89579521399324,
+          31.79370318757377
+        ],
+        [
+          860.7861867857433,
+          765.5667300791329,
+          168.45309880050277,
+          6.280454183369318,
+          10.065750573667199,
+          34.55387290666462
+        ]
+      ],
+      "scope": "locked rotor, fixed yaw; restraints not verified",
+      "controlRatio": [
+        0.9772018572628661,
+        0.5211487827202731,
+        0.09361879333286721,
+        0.1415316084147853,
+        0.30787427579443727,
+        0.8686862172255577
+      ],
+      "illustrativeWeighted": [
+        1231.592699885841,
+        992.7493419847863,
+        245.85830493084953,
+        7.865181380314458,
+        13.680674060647439,
+        42.81082723385181
+      ]
+    },
+    {
+      "label": "40 EWM +20°",
+      "speed": 40,
+      "dlc": "6.3-like",
+      "psf": 1.35,
+      "n": 6,
+      "upflow": 8,
+      "peak": [
+        933.5746570924921,
+        654.6007117549393,
+        184.0389453355257,
+        16.46109237243051,
+        7.4783102427705614,
+        35.31539957893975
+      ],
+      "sampleMax": [
+        951.2216489154864,
+        698.9137829531041,
+        192.62865075337814,
+        18.43052379982489,
+        8.359315642223073,
+        37.3740627118702
+      ],
+      "samples": [
+        [
+          929.7668894926156,
+          698.9137829531041,
+          179.8439684229956,
+          18.43052379982489,
+          8.359315642223073,
+          34.75236118487312
+        ],
+        [
+          927.3724668402857,
+          663.7692623688188,
+          181.05431364316735,
+          16.512916317130156,
+          7.390104368415553,
+          37.28685590955885
+        ],
+        [
+          942.0420237373547,
+          638.8404528895184,
+          192.62865075337814,
+          15.445052750193346,
+          7.153748903751663,
+          33.57444708401505
+        ],
+        [
+          951.2216489154864,
+          595.1195260237025,
+          177.20562954254257,
+          16.07116921856972,
+          7.282554599940319,
+          37.3740627118702
+        ],
+        [
+          929.0522947938639,
+          649.3544747194609,
+          191.70220746615885,
+          15.851874667183836,
+          6.989174071238879,
+          34.92142509706169
+        ],
+        [
+          921.9926187753459,
+          681.6067715750312,
+          181.79890218491184,
+          16.4550174816811,
+          7.694963871053877,
+          33.98324548625955
+        ]
+      ],
+      "scope": "locked rotor, fixed yaw; restraints not verified",
+      "controlRatio": [
+        1,
+        0.46390853366144824,
+        0.09460664910670975,
+        0.3998868475574498,
+        0.2271972937105192,
+        0.967402497230964
+      ],
+      "illustrativeWeighted": [
+        1260.3257870748644,
+        883.7109608691682,
+        248.45257620295973,
+        22.22247470278119,
+        10.095718827740258,
+        47.67578943156866
+      ]
+    },
+    {
+      "label": "50 EWM -8°",
+      "speed": 50,
+      "dlc": "6.1-like",
+      "psf": 1.35,
+      "n": 6,
+      "upflow": 8,
+      "peak": [
+        689.8760799791634,
+        1411.0555513787006,
+        138.42256573769498,
+        6.288912427844219,
+        4.362400710912372,
+        36.505383932773036
+      ],
+      "sampleMax": [
+        749.7729441834804,
+        1687.7171048299929,
+        154.5809805912543,
+        7.797783774069047,
+        4.681465420146615,
+        45.52243441763686
+      ],
+      "samples": [
+        [
+          666.0505081209396,
+          1365.5197139735446,
+          135.69149377678096,
+          5.769744977465175,
+          4.494645481993071,
+          45.52243441763686
+        ],
+        [
+          662.9788323264133,
+          1387.4730013385363,
+          154.5809805912543,
+          7.797783774069047,
+          3.9688672256169664,
+          29.16100932959383
+        ],
+        [
+          688.1897996924354,
+          1352.602587300631,
+          132.4581068455237,
+          6.0775802994299974,
+          4.28069485247748,
+          30.654304909700432
+        ],
+        [
+          697.4217439533211,
+          1342.469328635917,
+          131.25101924548275,
+          6.460670890213867,
+          4.3074001763682475,
+          32.28638460902459
+        ],
+        [
+          749.7729441834804,
+          1330.5515721935826,
+          137.8433037093618,
+          5.778745707974445,
+          4.681465420146615,
+          36.50978564125334
+        ],
+        [
+          674.8426515983905,
+          1687.7171048299929,
+          138.71049025776645,
+          5.848948917912789,
+          4.441331108871852,
+          44.898384689429214
+        ]
+      ],
+      "scope": "locked rotor, fixed yaw; restraints not verified",
+      "controlRatio": [
+        0.7389618759871877,
+        1,
+        0.0711571949150301,
+        0.15277560616496133,
+        0.13253336695388876,
+        1
+      ],
+      "illustrativeWeighted": [
+        931.3327079718706,
+        1904.9249943612458,
+        186.87046374588823,
+        8.490031777589698,
+        5.889240959731702,
+        49.282268309243605
+      ]
+    },
+    {
+      "label": "50 EWM +8°",
+      "speed": 50,
+      "dlc": "6.1-like",
+      "psf": 1.35,
+      "n": 6,
+      "upflow": 8,
+      "peak": [
+        673.3265107892381,
+        1344.9351340672963,
+        137.91329069417796,
+        19.05753724082581,
+        12.490183956414704,
+        35.40378918680601
+      ],
+      "sampleMax": [
+        704.0564949059074,
+        1507.71651725013,
+        158.66051213129015,
+        21.85228798676671,
+        13.513491762907732,
+        38.77055330617346
+      ],
+      "samples": [
+        [
+          704.0564949059074,
+          1353.6961648481567,
+          137.8863415208802,
+          19.623822635277836,
+          12.691548609542131,
+          37.08885997857618
+        ],
+        [
+          619.8863398755271,
+          1289.043604472369,
+          136.00550358492336,
+          17.766283102548606,
+          11.891326864439266,
+          34.73675907478119
+        ],
+        [
+          673.8550486202382,
+          1334.5557753987507,
+          124.28304058701545,
+          18.637259335298083,
+          12.81214059867802,
+          34.082678698703184
+        ],
+        [
+          695.0055124393235,
+          1292.4284720683906,
+          129.85671084397183,
+          18.387425278341375,
+          11.79398736050825,
+          35.13985401500959
+        ],
+        [
+          692.9884663903199,
+          1292.1702703659812,
+          140.78763549698664,
+          18.078145106722236,
+          12.238608542412829,
+          32.60403004759245
+        ],
+        [
+          654.1672025041123,
+          1507.71651725013,
+          158.66051213129015,
+          21.85228798676671,
+          13.513491762907732,
+          38.77055330617346
+        ]
+      ],
+      "scope": "locked rotor, fixed yaw; restraints not verified",
+      "controlRatio": [
+        0.7212347782514084,
+        0.9531411663794527,
+        0.07089539812385104,
+        0.46296189323414255,
+        0.37946219142048365,
+        0.9698237731728645
+      ],
+      "illustrativeWeighted": [
+        908.9907895654715,
+        1815.6624309908502,
+        186.18294243714027,
+        25.727675275114844,
+        16.861748341159853,
+        47.79511540218812
+      ]
+    }
+  ]
+}
