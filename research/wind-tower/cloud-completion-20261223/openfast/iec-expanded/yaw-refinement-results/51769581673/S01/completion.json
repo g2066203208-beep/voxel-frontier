@@ -1,0 +1,16 @@
+{
+  "seed_index": 1,
+  "old_field_sha256": "c3202535d3dd36f764b178368e95139beeb20d72f140ddd81aaca6c2a9ca6222",
+  "new_cases": [
+    "U50_1EWM50_S01_YM4",
+    "U50_1EWM50_S01_Y0",
+    "U50_1EWM50_S01_YP4"
+  ],
+  "states": {
+    "U50_1EWM50_S01_YM4": "VERIFIED_TRANSFER",
+    "U50_1EWM50_S01_Y0": "VERIFIED_TRANSFER",
+    "U50_1EWM50_S01_YP4": "VERIFIED_TRANSFER"
+  },
+  "verified_count": 3,
+  "scope": "Only fixed-yaw OpenFAST; no Abaqus; direct rotor loads and rotor-driven tower response."
+}

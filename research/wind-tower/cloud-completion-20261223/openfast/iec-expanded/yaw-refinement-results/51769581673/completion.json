@@ -1,0 +1,16 @@
+{
+  "new_verified_count": 3,
+  "expected": 9,
+  "states": {
+    "U50_1EWM50_S01_YM4": "VERIFIED_TRANSFER",
+    "U50_1EWM50_S01_Y0": "VERIFIED_TRANSFER",
+    "U50_1EWM50_S01_YP4": "VERIFIED_TRANSFER",
+    "U50_1EWM50_S02_YM4": "FAILED_OR_HELD",
+    "U50_1EWM50_S02_Y0": "FAILED_OR_HELD",
+    "U50_1EWM50_S02_YP4": "FAILED_OR_HELD",
+    "U50_1EWM50_S03_YM4": "FAILED_OR_HELD",
+    "U50_1EWM50_S03_Y0": "FAILED_OR_HELD",
+    "U50_1EWM50_S03_YP4": "FAILED_OR_HELD"
+  },
+  "scope": "OpenFAST only; fixed yaw -4,0,+4; archived endpoints retained"
+}

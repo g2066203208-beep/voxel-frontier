@@ -1,0 +1,8 @@
+{
+  "case_id": "U50_1EWM50_S02_Y0",
+  "state": "FAILED_OR_HELD",
+  "error": "RuntimeError(\"Shared field held: AssertionError('HOLD: regenerated field does not match original entire BTS; no mixed-field comparison')\")",
+  "traceback": "Traceback (most recent call last):\n  File \"D:\\a\\voxel-frontier\\voxel-frontier\\research-code\\research\\wind-tower\\cloud-completion-20261223\\openfast\\iec-expanded\\run_batch_shard.py\", line 237, in run\n    if field_exc is not None:raise RuntimeError('Shared field held: '+repr(field_exc))\n                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Shared field held: AssertionError('HOLD: regenerated field does not match original entire BTS; no mixed-field comparison')\n",
+  "diagnostic_sha256": "3f3c528bb7bfe901555e3b162c11dadd4aba47b67294678ddb46e8bdd66e4e8d",
+  "source_run_id": "51769581673"
+}
