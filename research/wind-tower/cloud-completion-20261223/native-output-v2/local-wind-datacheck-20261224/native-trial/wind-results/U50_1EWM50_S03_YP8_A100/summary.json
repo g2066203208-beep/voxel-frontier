@@ -1,0 +1,92 @@
+{
+  "status": "EXTRACTED",
+  "case_id": "U50_1EWM50_S03_YP8",
+  "model": "A100",
+  "step": "W_U50_1EWM50_S03_YP8",
+  "field_frames": 2401,
+  "field_last_s": 599.9500122070312,
+  "expected_field_interval_s": 0.25,
+  "ring_count": 72,
+  "region_count": 37,
+  "reference_cut_count": 143,
+  "RNA": {
+    "history_region": "Node ASSEMBLY.1",
+    "samples": 119991,
+    "last_s": 599.9500122070312,
+    "U_peak_m": 2.1585583948245475,
+    "A_peak_mps2": 1.1196431312576844,
+    "U_peak_s": 179.25999450683594,
+    "A_peak_s": 179.2949981689453,
+    "event_onset_s": 0.0,
+    "event_U_peak_m": 2.1585583948245475,
+    "event_A_peak_mps2": 1.1196431312576844
+  },
+  "missing_RF_frames": 0,
+  "missing_strain_frames": 0,
+  "missing_RF_examples": [],
+  "missing_strain_examples": [],
+  "initial": {
+    "modal_frequencies_Hz": [
+      0.14917,
+      0.14969,
+      0.52572,
+      0.57454,
+      0.61623,
+      0.67218,
+      0.85739,
+      0.9174,
+      0.95115,
+      1.069,
+      1.2955,
+      1.658,
+      1.7723,
+      2.2522,
+      2.3504,
+      2.4155,
+      2.7815,
+      2.8476,
+      2.9233,
+      3.4322,
+      3.5969,
+      4.048,
+      4.6268,
+      4.8667,
+      5.3037,
+      5.7299,
+      5.8487,
+      5.8665,
+      6.034,
+      6.1017
+    ],
+    "gravity_reactions_N_Nm": [
+      [
+        -2.6767083909362555e-06,
+        73108012.875,
+        -0.010986328125,
+        6163481.408762654,
+        -5.311449058353901e-10,
+        -3.259629011154175e-09
+      ],
+      [
+        0.0,
+        -48726662.875,
+        0.0,
+        78555.59986021585,
+        0.0,
+        1.3969838619232178e-09
+      ]
+    ],
+    "total_gravity_reactions_N_Nm": [
+      -2.6767083909362555e-06,
+      24381350.0,
+      -0.010986328125,
+      6242037.00862287,
+      -5.311449058353901e-10,
+      -1.862645149230957e-09
+    ],
+    "initial_PT_force_MN": 48.90069682176
+  },
+  "source_deck_sha256": "2870de52ea22b4ecc0bf024ec1d1b6d6e705da7dfb3888026966033f22919900",
+  "scope": "Native perturbation stress plus gravity tensor once; peak over saved frames; reference section solid mean IP traction + crossing PT, not exact equilibrium. Ring differences across tied sampled regions are not crack/slip. No damage or collapse assertion. Keep original ODB for contour snapshots."
+}
+
