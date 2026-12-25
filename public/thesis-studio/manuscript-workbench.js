@@ -7,7 +7,7 @@
 const $=id=>document.getElementById(id);
 const LEGACY=new URLSearchParams(location.search).get('version')==='legacy';
 const titleParts=['风与地震荷载作用下','钢—混凝土混合塔筒','动力响应及结构性能研究'];
-const RELEASE='V31-R52-09-T1';
+const RELEASE='V31-R52-09-T2';
 const sourceIsCurrent=()=>!LEGACY&&paperVersion()===RELEASE;
 const draftKey=()=>'draft:'+state.baseSha;
 const dongID='ch1-integrated-20261206-012';
@@ -456,7 +456,7 @@ async function init(){
   if(location.hash==='#front'||!getChapter(state.chapter))state.chapter='front';
   navigate(state.chapter);
   $('release-files').hidden=!sourceIsCurrent();
-  $('release-note').textContent=sourceIsCurrent()?'题名已修订；固定 PDF/Word 仍为旧题名版。可导出当前全文。':'本机草稿独立保存。';
+  $('release-note').textContent=sourceIsCurrent()?'正文及表图显示精度已统一；固定 PDF/Word 仍为旧版。可导出当前全文。':'本机草稿独立保存。';
   $('source-status').textContent=paperVersion()+' · 正文指纹 '+state.baseSha.slice(0,16)+'… · '+state.source.chapters.length+' 部分';
   status(dirtyCount()?'已恢复本机草稿':'已载入 · 本机保存');
   $('autosave-time').textContent=state.lastSaved?'上次保存 '+fmt(state.lastSaved):'尚未修改';
