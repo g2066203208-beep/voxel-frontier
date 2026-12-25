@@ -1,0 +1,98 @@
+{
+  "source_heads": {
+    "wind": "c6a480cd63c6cedd1745c79cf024b636f49412f0",
+    "earthquake": "b0550a5ec24b4c16ab19cc50edb588bb15acf507"
+  },
+  "counts": {
+    "records": 58,
+    "native_numeric": 54,
+    "native_report_only": 2,
+    "reconstructed": 2,
+    "pairs": 26,
+    "controls": 40,
+    "sources": 28
+  },
+  "pair_statistics": [
+    {
+      "batch": "STATIC56_70",
+      "pairs": 4,
+      "native_pairs": 4,
+      "flange_down": 4,
+      "outer_up": 4,
+      "nominal_ratio_up": 3,
+      "flange_pct_range": [
+        -6.38569423939458,
+        -6.048646818245729
+      ],
+      "outer_pct_range": [
+        3.718889125825542,
+        9.018496871156788
+      ],
+      "nominal_ratio_pct_range": [
+        -0.038961645455237726,
+        0.3209364483138799
+      ]
+    },
+    {
+      "batch": "WIND50",
+      "pairs": 3,
+      "native_pairs": 3,
+      "flange_down": 3,
+      "outer_up": 3,
+      "nominal_ratio_up": 3,
+      "flange_pct_range": [
+        -6.27594776593261,
+        -6.16135954454855
+      ],
+      "outer_pct_range": [
+        6.062101469888592,
+        7.961892316656405
+      ],
+      "nominal_ratio_pct_range": [
+        0.07822526688552323,
+        0.20058218124476834
+      ]
+    },
+    {
+      "batch": "HIST_I7R",
+      "pairs": 7,
+      "native_pairs": 7,
+      "flange_down": 7,
+      "outer_up": 7,
+      "nominal_ratio_up": 2,
+      "flange_pct_range": [
+        -8.063177248719821,
+        -5.732767525339955
+      ],
+      "outer_pct_range": [
+        0.5646253814060698,
+        12.169363388692567
+      ],
+      "nominal_ratio_pct_range": [
+        -1.8301723164296346,
+        0.6582312865013984
+      ]
+    },
+    {
+      "batch": "HIST_3LOAD",
+      "pairs": 12,
+      "native_pairs": 11,
+      "flange_down": 12,
+      "outer_up": 12,
+      "nominal_ratio_up": 12,
+      "flange_pct_range": [
+        -6.313568750325771,
+        -6.175857924690975
+      ],
+      "outer_pct_range": [
+        5.338629916719051,
+        9.193751394599147
+      ],
+      "nominal_ratio_pct_range": [
+        0.03805370727925084,
+        0.18510086007572646
+      ]
+    }
+  ],
+  "scope": "Consolidated archived result tables only; no new solver or full-frame archive verification."
+}
