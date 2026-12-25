@@ -1,0 +1,13 @@
+{
+  "new_verified_count": 6,
+  "expected": 6,
+  "states": {
+    "U11p4_NTM_S01_A183": "VERIFIED_TRANSFER",
+    "U11p4_NTM_S01_A217": "VERIFIED_TRANSFER",
+    "U11p4_NTM_S02_A183": "VERIFIED_TRANSFER",
+    "U11p4_NTM_S02_A217": "VERIFIED_TRANSFER",
+    "U11p4_NTM_S03_A183": "VERIFIED_TRANSFER",
+    "U11p4_NTM_S03_A217": "VERIFIED_TRANSFER"
+  },
+  "scope": "Six new OpenFAST side cases with three original baseline outputs reused; ERA5 10-100 m proxy, 11.4 m/s NTM, 8 deg inflow; no full IEC certification or global Morris ranking."
+}
