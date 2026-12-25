@@ -1,0 +1,474 @@
+{
+  "status": "REANALYSIS_OF_ARCHIVED_NATIVE_DATA_NOT_NEW_SOLVE",
+  "source_commit": "58c0aa136c9c15f8ee569a5fb2bb82ec12abad22",
+  "sources": {
+    "W": {
+      "path": "research/wind-tower/manuscript-history/2026-12-19-advisor-scope/global/data/W_cuts.csv",
+      "blob_sha": "33092f676c0322e080a08416f6fd02392e1274c4",
+      "rows": 2480
+    },
+    "E": {
+      "path": "research/wind-tower/manuscript-history/2026-12-19-advisor-scope/global/data/E_cuts.csv",
+      "blob_sha": "0daf92e3a89d6007d7042bb3eb0ce8b115f837b0",
+      "rows": 2480
+    },
+    "C": {
+      "path": "research/wind-tower/manuscript-history/2026-12-19-advisor-scope/global/data/C_cuts.csv",
+      "blob_sha": "c834d4c26db2893912daafc3c8ef5603e92c2629",
+      "rows": 2480
+    }
+  },
+  "scope": "Historical IR120 11.4 m/s NTM and historical EQ04 separate and combined loads. Concrete-only approximate perturbation bending-moment vectors from section stress integration. Not full sectional forces, not NEW21, not continuous time peaks, not validated damage or material-induced causal mechanism.",
+  "paired_sections": 31,
+  "paired_saved_phases": 80,
+  "paired_rows": 2480,
+  "method": "Compute Euclidean norm of signed dM1,dM3 components, verify C-W-E for each aligned cut and phase; compare each cut's saved-frame maximum with its value at lowest cut's combined saved-frame maximum. Dot product measures vector alignment; negative dot alone does not guarantee a negative net change because the earthquake norm squared also contributes.",
+  "max_vector_residual_MNm": 0.000003623822253073615,
+  "residual_over_global_max_saved_combined": 1.2544851765237903e-8,
+  "lowest_cut_peak": {
+    "phase_s": 30,
+    "wind_time_s": 60,
+    "quake_time_s": 30,
+    "combined_time_s": 60,
+    "z_m": 0.455,
+    "segment": "CSEG_01-1",
+    "wind_vector_MNm": [
+      294.4685585464267,
+      3.7618925929815807
+    ],
+    "quake_vector_MNm": [
+      -5.643622758895715,
+      -8.822961365574479
+    ],
+    "combined_vector_MNm": [
+      288.8249374230865,
+      -5.0610691811937984
+    ],
+    "wind_MNm": 294.4925870175538,
+    "quake_MNm": 10.473544056485633,
+    "combined_MNm": 288.86927648801054,
+    "dot_MNm_squared": -1695.0604918011466,
+    "cosine": -0.5495626011824905,
+    "superposition_residual_MNm": 0.0000016858222041144872
+  },
+  "upper_cut_peak": {
+    "phase_s": 27,
+    "wind_time_s": 57,
+    "quake_time_s": 27,
+    "combined_time_s": 57,
+    "z_m": 109.55,
+    "segment": "CSEG_31-1",
+    "wind_vector_MNm": [
+      79.07388560725568,
+      14.299067885895928
+    ],
+    "quake_vector_MNm": [
+      4.624252118705279,
+      -1.3936123070531683
+    ],
+    "combined_vector_MNm": [
+      83.69813728411954,
+      12.9054558481774
+    ],
+    "wind_MNm": 80.35634839534968,
+    "quake_MNm": 4.829685592222367,
+    "combined_MNm": 84.6872421057657,
+    "dot_MNm_squared": 345.7302260684376,
+    "cosine": 0.8908371043630318,
+    "superposition_residual_MNm": 5.174601284360859e-7
+  },
+  "upper_cut_at_lowest_cut_peak": {
+    "phase_s": 30,
+    "wind_time_s": 60,
+    "quake_time_s": 30,
+    "combined_time_s": 60,
+    "z_m": 109.55,
+    "segment": "CSEG_31-1",
+    "wind_vector_MNm": [
+      52.94403801854349,
+      14.800138050130217
+    ],
+    "quake_vector_MNm": [
+      -3.544677990448139,
+      1.6184740359343202
+    ],
+    "combined_vector_MNm": [
+      49.39936038193607,
+      16.418612082807712
+    ],
+    "wind_MNm": 54.97376872665627,
+    "quake_MNm": 3.8966909373160434,
+    "combined_MNm": 52.05638893421358,
+    "dot_MNm_squared": -163.71592712740127,
+    "cosine": -0.7642570600815933,
+    "superposition_residual_MNm": 3.5385570954655237e-7
+  },
+  "same_phase_27": {
+    "lowest": {
+      "phase_s": 27,
+      "wind_time_s": 57,
+      "quake_time_s": 27,
+      "combined_time_s": 57,
+      "z_m": 0.455,
+      "segment": "CSEG_01-1",
+      "wind_vector_MNm": [
+        185.80152877507487,
+        10.831991701229935
+      ],
+      "quake_vector_MNm": [
+        -18.117318940736283,
+        -12.926908944173332
+      ],
+      "combined_vector_MNm": [
+        167.68420886073903,
+        -2.0949164462000907
+      ],
+      "wind_MNm": 186.11700658287648,
+      "quake_MNm": 22.25628496518029,
+      "combined_MNm": 167.69729448076527,
+      "dot_MNm_squared": -3506.2497269002615,
+      "cosine": -0.8464554635369259,
+      "superposition_residual_MNm": 0.0000012580524586318707
+    },
+    "upper": {
+      "phase_s": 27,
+      "wind_time_s": 57,
+      "quake_time_s": 27,
+      "combined_time_s": 57,
+      "z_m": 109.55,
+      "segment": "CSEG_31-1",
+      "wind_vector_MNm": [
+        79.07388560725568,
+        14.299067885895928
+      ],
+      "quake_vector_MNm": [
+        4.624252118705279,
+        -1.3936123070531683
+      ],
+      "combined_vector_MNm": [
+        83.69813728411954,
+        12.9054558481774
+      ],
+      "wind_MNm": 80.35634839534968,
+      "quake_MNm": 4.829685592222367,
+      "combined_MNm": 84.6872421057657,
+      "dot_MNm_squared": 345.7302260684376,
+      "cosine": 0.8908371043630318,
+      "superposition_residual_MNm": 5.174601284360859e-7
+    }
+  },
+  "saved_peak_increase_sections": 14,
+  "saved_peak_decrease_sections": 17,
+  "profile": [
+    {
+      "z_m": 0.455,
+      "segment": "CSEG_01-1",
+      "wind_saved_peak_MNm": 294.4925870175538,
+      "combined_saved_peak_MNm": 288.86927648801054,
+      "combined_peak_phase_s": 30,
+      "combined_peak_change_pct": -1.9094913683542214,
+      "at_lowest_cut_peak_MNm": 288.86927648801054,
+      "missed_fraction_pct": 0
+    },
+    {
+      "z_m": 4.095,
+      "segment": "CSEG_02-1",
+      "wind_saved_peak_MNm": 285.28757388623734,
+      "combined_saved_peak_MNm": 279.97631849419383,
+      "combined_peak_phase_s": 30,
+      "combined_peak_change_pct": -1.8617198497966947,
+      "at_lowest_cut_peak_MNm": 279.97631849419383,
+      "missed_fraction_pct": 0
+    },
+    {
+      "z_m": 7.735,
+      "segment": "CSEG_03-1",
+      "wind_saved_peak_MNm": 276.0857685556353,
+      "combined_saved_peak_MNm": 271.09633307312396,
+      "combined_peak_phase_s": 30,
+      "combined_peak_change_pct": -1.807204880068236,
+      "at_lowest_cut_peak_MNm": 271.09633307312396,
+      "missed_fraction_pct": 0
+    },
+    {
+      "z_m": 11.375,
+      "segment": "CSEG_04-1",
+      "wind_saved_peak_MNm": 266.8890937872629,
+      "combined_saved_peak_MNm": 262.2297784709545,
+      "combined_peak_phase_s": 30,
+      "combined_peak_change_pct": -1.7457870796407704,
+      "at_lowest_cut_peak_MNm": 262.2297784709545,
+      "missed_fraction_pct": 0
+    },
+    {
+      "z_m": 15.015,
+      "segment": "CSEG_05-1",
+      "wind_saved_peak_MNm": 257.6994893514813,
+      "combined_saved_peak_MNm": 253.37595002882088,
+      "combined_peak_phase_s": 30,
+      "combined_peak_change_pct": -1.6777446216680203,
+      "at_lowest_cut_peak_MNm": 253.37595002882088,
+      "missed_fraction_pct": 0
+    },
+    {
+      "z_m": 18.655,
+      "segment": "CSEG_06-1",
+      "wind_saved_peak_MNm": 248.52059436071653,
+      "combined_saved_peak_MNm": 244.53445729569478,
+      "combined_peak_phase_s": 30,
+      "combined_peak_change_pct": -1.6039463752593686,
+      "at_lowest_cut_peak_MNm": 244.53445729569478,
+      "missed_fraction_pct": 0
+    },
+    {
+      "z_m": 22.295,
+      "segment": "CSEG_07-1",
+      "wind_saved_peak_MNm": 239.35682626796213,
+      "combined_saved_peak_MNm": 235.7043848712341,
+      "combined_peak_phase_s": 30,
+      "combined_peak_change_pct": -1.5259399339791924,
+      "at_lowest_cut_peak_MNm": 235.7043848712341,
+      "missed_fraction_pct": 0
+    },
+    {
+      "z_m": 25.935,
+      "segment": "CSEG_08-1",
+      "wind_saved_peak_MNm": 230.2153700244041,
+      "combined_saved_peak_MNm": 226.88650274998662,
+      "combined_peak_phase_s": 30,
+      "combined_peak_change_pct": -1.4459795947006526,
+      "at_lowest_cut_peak_MNm": 226.88650274998662,
+      "missed_fraction_pct": 0
+    },
+    {
+      "z_m": 29.575,
+      "segment": "CSEG_09-1",
+      "wind_saved_peak_MNm": 221.1048400547723,
+      "combined_saved_peak_MNm": 218.0821329809079,
+      "combined_peak_phase_s": 30,
+      "combined_peak_change_pct": -1.367092223361377,
+      "at_lowest_cut_peak_MNm": 218.0821329809079,
+      "missed_fraction_pct": 0
+    },
+    {
+      "z_m": 33.215,
+      "segment": "CSEG_10-1",
+      "wind_saved_peak_MNm": 212.03338506665014,
+      "combined_saved_peak_MNm": 209.2921432353198,
+      "combined_peak_phase_s": 30,
+      "combined_peak_change_pct": -1.2928350082552664,
+      "at_lowest_cut_peak_MNm": 209.2921432353198,
+      "missed_fraction_pct": 0
+    },
+    {
+      "z_m": 36.855,
+      "segment": "CSEG_11-1",
+      "wind_saved_peak_MNm": 203.00996361446076,
+      "combined_saved_peak_MNm": 200.51857636042755,
+      "combined_peak_phase_s": 30,
+      "combined_peak_change_pct": -1.22722412716878,
+      "at_lowest_cut_peak_MNm": 200.51857636042755,
+      "missed_fraction_pct": 0
+    },
+    {
+      "z_m": 40.495,
+      "segment": "CSEG_12-1",
+      "wind_saved_peak_MNm": 194.04724994304397,
+      "combined_saved_peak_MNm": 191.76786341300587,
+      "combined_peak_phase_s": 30,
+      "combined_peak_change_pct": -1.1746554154759337,
+      "at_lowest_cut_peak_MNm": 191.76786341300587,
+      "missed_fraction_pct": 0
+    },
+    {
+      "z_m": 44.135,
+      "segment": "CSEG_13-1",
+      "wind_saved_peak_MNm": 185.16008892095144,
+      "combined_saved_peak_MNm": 183.0500235200481,
+      "combined_peak_phase_s": 30,
+      "combined_peak_change_pct": -1.139589753493897,
+      "at_lowest_cut_peak_MNm": 183.0500235200481,
+      "missed_fraction_pct": 0
+    },
+    {
+      "z_m": 47.775,
+      "segment": "CSEG_14-1",
+      "wind_saved_peak_MNm": 176.36234746506847,
+      "combined_saved_peak_MNm": 174.37622185722947,
+      "combined_peak_phase_s": 30,
+      "combined_peak_change_pct": -1.12616192536924,
+      "at_lowest_cut_peak_MNm": 174.37622185722947,
+      "missed_fraction_pct": 0
+    },
+    {
+      "z_m": 51.415,
+      "segment": "CSEG_15-1",
+      "wind_saved_peak_MNm": 167.66854325733848,
+      "combined_saved_peak_MNm": 165.7603326194061,
+      "combined_peak_phase_s": 30,
+      "combined_peak_change_pct": -1.138085058092042,
+      "at_lowest_cut_peak_MNm": 165.7603326194061,
+      "missed_fraction_pct": 0
+    },
+    {
+      "z_m": 55.055,
+      "segment": "CSEG_16-1",
+      "wind_saved_peak_MNm": 159.09665060715784,
+      "combined_saved_peak_MNm": 157.22153246201245,
+      "combined_peak_phase_s": 30,
+      "combined_peak_change_pct": -1.178603155999458,
+      "at_lowest_cut_peak_MNm": 157.22153246201245,
+      "missed_fraction_pct": 0
+    },
+    {
+      "z_m": 58.695,
+      "segment": "CSEG_17-1",
+      "wind_saved_peak_MNm": 150.66613028679043,
+      "combined_saved_peak_MNm": 149.1825101850542,
+      "combined_peak_phase_s": 32,
+      "combined_peak_change_pct": -0.9847071129471363,
+      "at_lowest_cut_peak_MNm": 148.78245699508304,
+      "missed_fraction_pct": 0.2681636000593679
+    },
+    {
+      "z_m": 62.335,
+      "segment": "CSEG_18-1",
+      "wind_saved_peak_MNm": 142.39645594269575,
+      "combined_saved_peak_MNm": 143.64810539330372,
+      "combined_peak_phase_s": 27,
+      "combined_peak_change_pct": 0.8789891871407773,
+      "at_lowest_cut_peak_MNm": 140.46731783714569,
+      "missed_fraction_pct": 2.214291338858354
+    },
+    {
+      "z_m": 65.975,
+      "segment": "CSEG_19-1",
+      "wind_saved_peak_MNm": 134.53952192634964,
+      "combined_saved_peak_MNm": 140.32835892039333,
+      "combined_peak_phase_s": 27,
+      "combined_peak_change_pct": 4.302703704575861,
+      "at_lowest_cut_peak_MNm": 132.29755793509187,
+      "missed_fraction_pct": 5.722863893717478
+    },
+    {
+      "z_m": 69.6125,
+      "segment": "CSEG_20-1",
+      "wind_saved_peak_MNm": 129.3814439570637,
+      "combined_saved_peak_MNm": 136.7681967096116,
+      "combined_peak_phase_s": 27,
+      "combined_peak_change_pct": 5.709282974921237,
+      "at_lowest_cut_peak_MNm": 124.30109386515205,
+      "missed_fraction_pct": 9.11549844510262
+    },
+    {
+      "z_m": 73.2375,
+      "segment": "CSEG_21-1",
+      "wind_saved_peak_MNm": 125.50511667819984,
+      "combined_saved_peak_MNm": 132.9974969533674,
+      "combined_peak_phase_s": 27,
+      "combined_peak_change_pct": 5.969780733624064,
+      "at_lowest_cut_peak_MNm": 116.52905108524223,
+      "missed_fraction_pct": 12.382523164251324
+    },
+    {
+      "z_m": 76.895,
+      "segment": "CSEG_22-1",
+      "wind_saved_peak_MNm": 121.49507475875355,
+      "combined_saved_peak_MNm": 128.98053055273488,
+      "combined_peak_phase_s": 27,
+      "combined_peak_change_pct": 6.161118719293612,
+      "at_lowest_cut_peak_MNm": 108.89513735209006,
+      "missed_fraction_pct": 15.57242253119181
+    },
+    {
+      "z_m": 80.535,
+      "segment": "CSEG_23-1",
+      "wind_saved_peak_MNm": 117.40108108527701,
+      "combined_saved_peak_MNm": 124.78083381567748,
+      "combined_peak_phase_s": 27,
+      "combined_peak_change_pct": 6.285932516277271,
+      "at_lowest_cut_peak_MNm": 101.51171237503998,
+      "missed_fraction_pct": 18.647993228679617
+    },
+    {
+      "z_m": 84.175,
+      "segment": "CSEG_24-1",
+      "wind_saved_peak_MNm": 113.20447696476816,
+      "combined_saved_peak_MNm": 120.39081929256741,
+      "combined_peak_phase_s": 27,
+      "combined_peak_change_pct": 6.348107884492782,
+      "at_lowest_cut_peak_MNm": 94.36710854791195,
+      "missed_fraction_pct": 21.616025954116992
+    },
+    {
+      "z_m": 87.815,
+      "segment": "CSEG_25-1",
+      "wind_saved_peak_MNm": 108.89547879911356,
+      "combined_saved_peak_MNm": 115.81056661575374,
+      "combined_peak_phase_s": 27,
+      "combined_peak_change_pct": 6.350206540160297,
+      "at_lowest_cut_peak_MNm": 87.47906811118534,
+      "missed_fraction_pct": 24.463655892962755
+    },
+    {
+      "z_m": 91.455,
+      "segment": "CSEG_26-1",
+      "wind_saved_peak_MNm": 104.47335091864147,
+      "combined_saved_peak_MNm": 111.05129355358854,
+      "combined_peak_phase_s": 27,
+      "combined_peak_change_pct": 6.296287595934036,
+      "at_lowest_cut_peak_MNm": 80.86984527178998,
+      "missed_fraction_pct": 27.17793491278361
+    },
+    {
+      "z_m": 95.095,
+      "segment": "CSEG_27-1",
+      "wind_saved_peak_MNm": 99.9293888639104,
+      "combined_saved_peak_MNm": 106.11817697084992,
+      "combined_peak_phase_s": 27,
+      "combined_peak_change_pct": 6.193161168400385,
+      "at_lowest_cut_peak_MNm": 74.53067119081506,
+      "missed_fraction_pct": 29.766347935577308
+    },
+    {
+      "z_m": 98.735,
+      "segment": "CSEG_28-1",
+      "wind_saved_peak_MNm": 95.25268921750167,
+      "combined_saved_peak_MNm": 101.01197024757519,
+      "combined_peak_phase_s": 27,
+      "combined_peak_change_pct": 6.0463185631669525,
+      "at_lowest_cut_peak_MNm": 68.44918249097985,
+      "missed_fraction_pct": 32.23656332688651
+    },
+    {
+      "z_m": 102.375,
+      "segment": "CSEG_29-1",
+      "wind_saved_peak_MNm": 90.44076681671426,
+      "combined_saved_peak_MNm": 95.74034238806776,
+      "combined_peak_phase_s": 27,
+      "combined_peak_change_pct": 5.859719856305001,
+      "at_lowest_cut_peak_MNm": 62.645341567718155,
+      "missed_fraction_pct": 34.567456095158356
+    },
+    {
+      "z_m": 106.015,
+      "segment": "CSEG_30-1",
+      "wind_saved_peak_MNm": 85.43376233688846,
+      "combined_saved_peak_MNm": 90.24850705713496,
+      "combined_peak_phase_s": 27,
+      "combined_peak_change_pct": 5.635646363390445,
+      "at_lowest_cut_peak_MNm": 57.10901955386322,
+      "missed_fraction_pct": 36.72026118093192
+    },
+    {
+      "z_m": 109.55,
+      "segment": "CSEG_31-1",
+      "wind_saved_peak_MNm": 80.35634839534968,
+      "combined_saved_peak_MNm": 84.6872421057657,
+      "combined_peak_phase_s": 27,
+      "combined_peak_change_pct": 5.389609902516002,
+      "at_lowest_cut_peak_MNm": 52.05638893421358,
+      "missed_fraction_pct": 38.531014070336035
+    }
+  ]
+}
