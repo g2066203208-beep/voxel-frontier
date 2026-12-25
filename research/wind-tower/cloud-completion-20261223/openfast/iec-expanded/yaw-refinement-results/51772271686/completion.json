@@ -1,0 +1,13 @@
+{
+  "new_verified_count": 6,
+  "expected": 6,
+  "states": {
+    "U50_1EWM50_S02_YM4": "VERIFIED_TRANSFER",
+    "U50_1EWM50_S02_Y0": "VERIFIED_TRANSFER",
+    "U50_1EWM50_S02_YP4": "VERIFIED_TRANSFER",
+    "U50_1EWM50_S03_YM4": "VERIFIED_TRANSFER",
+    "U50_1EWM50_S03_Y0": "VERIFIED_TRANSFER",
+    "U50_1EWM50_S03_YP4": "VERIFIED_TRANSFER"
+  },
+  "scope": "OpenFAST only; fixed yaw -4,0,+4; archived endpoints retained"
+}
