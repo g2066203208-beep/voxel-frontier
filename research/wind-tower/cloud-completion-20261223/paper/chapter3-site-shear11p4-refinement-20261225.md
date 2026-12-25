@@ -1,7 +1,7 @@
 # 第三章：嘉鱼场址ERA5代理风切变局部精化（已提交，计算中）
 
 ## 数据依据
-使用研究项目已保存的2005–2025逐小时嘉鱼ERA5派生序列（源提交0f0c3dd9），原文件 `hourly_site_series.npz` 字节SHA256为 `c230432b2dafc92de4e0c03da3b4359c356393dc323aaf1ce5090bca08478ac1`。独立读取184080个逐小时时刻（2005-01-01 00:00—2025-12-31 23:00 UTC），180768个有效α；同一有效数据掩码下α=ln(U100/U10)/ln(100/10)，由U100按幂律外推实际轮毂高度161.369 m风速。分别与原数据回算值独立逐点比较，最大残差为5.551×10⁻¹⁷和3.553×10⁻¹⁵ m/s。筛选轮毂**外推**风速10≤Uhub<14 m/s，得到5532小时；此为Robertson 2019近额定研究分箱的本地代理应用，非现场实测轮毂数据。
+使用研究项目已保存的2005–2025逐小时嘉鱼ERA5派生序列（源固定提交 [0f0c3dd9dea49cdfe103a15e579c0b40c53a55c9](https://github.com/g2066203208-beep/voxel-frontier/tree/0f0c3dd9dea49cdfe103a15e579c0b40c53a55c9/public/thesis-studio/figure-audit/R53)，样本位置113.925°E、30.200°N，对ERA5的u/v分量先双线性插值再取模长，参见[原归档receipt.json](https://github.com/g2066203208-beep/voxel-frontier/blob/0f0c3dd9dea49cdfe103a15e579c0b40c53a55c9/public/thesis-studio/figure-audit/R53/receipt.json)），原文件 [hourly_site_series.npz](https://g2066203208-beep.github.io/voxel-frontier/thesis-studio/figure-audit/R53/hourly_site_series.npz) 字节SHA256为 `c230432b2dafc92de4e0c03da3b4359c356393dc323aaf1ce5090bca08478ac1`。独立读取184080个逐小时时刻（2005-01-01 00:00—2025-12-31 23:00 UTC），180768个有效α；同一有效数据掩码下α=ln(U100/U10)/ln(100/10)，由U100按幂律外推实际轮毂高度161.369 m风速。分别与原数据回算值独立逐点比较，最大残差为5.551×10⁻¹⁷和3.553×10⁻¹⁵ m/s。筛选轮毂**外推**风速10≤Uhub<14 m/s，得到5532小时；此为Robertson 2019近额定研究分箱的本地代理应用，非现场实测轮毂数据。
 
 | 分位 | α（显示三位小数） |
 |---|---:|
