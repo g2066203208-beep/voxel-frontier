@@ -1,0 +1,1060 @@
+{
+  "scope": "50 m/s six exact same-field pairs; force/moment transfer decomposition, not internal Abaqus moment or validated aerodynamic truth",
+  "source_runs": [
+    51240342314,
+    51299767705,
+    51336939541
+  ],
+  "source_artifacts": [
+    17626588654,
+    17651735789,
+    17671146105,
+    17670539535,
+    17667594284,
+    17668508502,
+    17668739464
+  ],
+  "axis": "OpenFAST inertial (x,y,z) mapped to FE (y,z,x), FE Y vertical, Z mean downstream. Rotor external moments translated to 112 m via M + r×F. Upper tower endpoint loads recovered signed; all six matched original reported moment peaks within 1e-5 relative.",
+  "six_pairs": {
+    "S01": {
+      "-8.0": {
+        "at_own_peak": {
+          "time": 109.4,
+          "total": 36.52207543161576,
+          "force": 685.8978944301664,
+          "rm_xy": [
+            -3.336195367796422,
+            -3.950437111805921
+          ],
+          "rm_proj": 2.86901007584552,
+          "lever_xy": [
+            10.166163823409883,
+            -31.15355338627536
+          ],
+          "lever_proj": 32.75125336139978,
+          "tower_xy": [
+            3.3088384147282137,
+            0.017431973789619682
+          ],
+          "tower_proj": 0.901811994370451,
+          "total_xy": [
+            10.138806870341675,
+            -35.08655852429166
+          ]
+        },
+        "at_other_peak": {
+          "time": 559.8,
+          "total": 22.873857724443972,
+          "force": 466.49337967247595,
+          "rm_xy": [
+            -5.765715430538027,
+            41.04623271594592
+          ],
+          "rm_proj": 36.31418727945802,
+          "lever_xy": [
+            9.372890985772942,
+            -19.812108665934257
+          ],
+          "lever_proj": -15.185021927759482,
+          "tower_xy": [
+            4.525594695190204,
+            0.14510454345973797
+          ],
+          "tower_proj": 1.7446923727454364,
+          "total_xy": [
+            8.132770250425121,
+            21.379228593471403
+          ]
+        },
+        "rm_peak": 45.26829966258398,
+        "lever_peak": 34.08870410985904,
+        "tower_peak": 6.6648831763083365
+      },
+      "8.0": {
+        "at_own_peak": {
+          "time": 559.8,
+          "total": 62.95831483448508,
+          "force": 485.6288489294248,
+          "rm_xy": [
+            10.193826054051545,
+            37.410614492863665
+          ],
+          "rm_proj": 38.472235162858844,
+          "lever_xy": [
+            9.274118137627642,
+            20.65132090286635
+          ],
+          "lever_proj": 22.62721260109799,
+          "tower_xy": [
+            4.525594695190203,
+            0.14510454345973794
+          ],
+          "tower_proj": 1.8588670705282546,
+          "total_xy": [
+            23.99353888686939,
+            58.20703993918975
+          ]
+        },
+        "at_other_peak": {
+          "time": 109.4,
+          "total": 39.5794358506163,
+          "force": 461.5208959159299,
+          "rm_xy": [
+            6.2382185482886,
+            15.506008417769369
+          ],
+          "rm_proj": 16.586107431048273,
+          "lever_xy": [
+            9.643138019613419,
+            19.092569759550056
+          ],
+          "lever_proj": 21.373783361668753,
+          "tower_xy": [
+            3.3088384147282133,
+            0.017431973789619668
+          ],
+          "tower_proj": 1.6195450578992714,
+          "total_xy": [
+            19.19019498263023,
+            34.61601015110904
+          ]
+        },
+        "rm_peak": 39.061071281718746,
+        "lever_peak": 36.14870873957073,
+        "tower_peak": 6.664883176308335
+      }
+    },
+    "S02": {
+      "-8.0": {
+        "at_own_peak": {
+          "time": 384.6,
+          "total": 38.60082380902135,
+          "force": 674.2475069183162,
+          "rm_xy": [
+            -1.6609540270462109,
+            -6.302537180472056
+          ],
+          "rm_proj": 5.590721658282841,
+          "lever_xy": [
+            9.398990363529363,
+            -30.609091058914302
+          ],
+          "lever_proj": 32.01568194364532,
+          "tower_xy": [
+            3.0110503086148146,
+            -0.16236176750776787
+          ],
+          "tower_proj": 0.9944202070931776,
+          "total_xy": [
+            10.749086645097965,
+            -37.07399000689413
+          ]
+        },
+        "at_other_peak": {
+          "time": 359.5,
+          "total": 14.02201066530678,
+          "force": 685.0278825991553,
+          "rm_xy": [
+            -5.203263427647637,
+            25.872712735365003
+          ],
+          "rm_proj": -11.542263666449255,
+          "lever_xy": [
+            13.714774545559342,
+            -29.47207979863008
+          ],
+          "lever_proj": 20.685390753500098,
+          "tower_xy": [
+            5.059904205853078,
+            0.07325458521512862
+          ],
+          "tower_proj": 4.87888357825594,
+          "total_xy": [
+            13.571415323764782,
+            -3.5261124780499493
+          ]
+        },
+        "rm_peak": 44.65197258019156,
+        "lever_peak": 35.09404136238911,
+        "tower_peak": 6.09299191438463
+      },
+      "8.0": {
+        "at_own_peak": {
+          "time": 359.5,
+          "total": 71.22558488251096,
+          "force": 611.3647191841201,
+          "rm_xy": [
+            11.094079407121905,
+            39.46939471909404
+          ],
+          "rm_proj": 40.587254579911416,
+          "lever_xy": [
+            12.618195668765969,
+            25.612900276943925
+          ],
+          "lever_proj": 28.527327438020777,
+          "tower_xy": [
+            5.059904205853078,
+            0.07325458521512862
+          ],
+          "tower_proj": 2.1110028645787606,
+          "total_xy": [
+            28.772179281740954,
+            65.15554958125308
+          ]
+        },
+        "at_other_peak": {
+          "time": 384.6,
+          "total": 24.032806954843288,
+          "force": 292.3234928048468,
+          "rm_xy": [
+            4.356521218233903,
+            8.164042199439706
+          ],
+          "rm_proj": 9.026196696174747,
+          "lever_xy": [
+            8.34116884260263,
+            10.186537901207057
+          ],
+          "lever_proj": 13.161351968851351,
+          "tower_xy": [
+            3.0110503086148146,
+            -0.16236176750776787
+          ],
+          "tower_proj": 1.8452582898171919,
+          "total_xy": [
+            15.708740369451347,
+            18.188218333138995
+          ]
+        },
+        "rm_peak": 40.99892336858585,
+        "lever_peak": 33.42021171736916,
+        "tower_peak": 6.09299191438463
+      }
+    },
+    "S03": {
+      "-8.0": {
+        "at_own_peak": {
+          "time": 171.60000000000002,
+          "total": 37.48062471362689,
+          "force": 708.7242568098384,
+          "rm_xy": [
+            -1.5755154472377582,
+            -3.1759043091707135
+          ],
+          "rm_proj": 1.969002955919432,
+          "lever_xy": [
+            15.464941379051918,
+            -29.304917393601954
+          ],
+          "lever_proj": 33.11390636573046,
+          "tower_xy": [
+            4.781014345439189,
+            -0.018591965434558464
+          ],
+          "tower_proj": 2.397715391976997,
+          "total_xy": [
+            18.67044027725335,
+            -32.499413668207225
+          ]
+        },
+        "at_other_peak": {
+          "time": 521.9000000000001,
+          "total": 22.492769132452885,
+          "force": 579.787090740382,
+          "rm_xy": [
+            -2.5382394879915884,
+            6.2134379853700725
+          ],
+          "rm_proj": -6.555299764452992,
+          "lever_xy": [
+            11.39882411347117,
+            -24.71290177535218
+          ],
+          "lever_proj": 26.813124603736703,
+          "tower_xy": [
+            3.918612006468188,
+            -0.010446979328483211
+          ],
+          "tower_proj": 2.2349442931691774,
+          "total_xy": [
+            12.77919663194777,
+            -18.50991076931059
+          ]
+        },
+        "rm_peak": 28.871456089355124,
+        "lever_peak": 34.252174703742035,
+        "tower_peak": 5.863486215501726
+      },
+      "8.0": {
+        "at_own_peak": {
+          "time": 521.9000000000001,
+          "total": 59.31473708600974,
+          "force": 588.6554592955049,
+          "rm_xy": [
+            7.92501991961072,
+            29.554231614648383
+          ],
+          "rm_proj": 30.385699727179166,
+          "lever_xy": [
+            10.154697721887644,
+            25.540800579437366
+          ],
+          "lever_proj": 27.485425613008527,
+          "tower_xy": [
+            3.918612006468188,
+            -0.010446979328483211
+          ],
+          "tower_proj": 1.443611745822046,
+          "total_xy": [
+            21.998329647966553,
+            55.08458521475726
+          ]
+        },
+        "at_other_peak": {
+          "time": 171.60000000000002,
+          "total": 43.63606940548818,
+          "force": 535.0862843818942,
+          "rm_xy": [
+            7.01888735777978,
+            15.177815470715085
+          ],
+          "rm_proj": 16.44681735467784,
+          "lever_xy": [
+            13.371893121850844,
+            20.484672163475572
+          ],
+          "lever_proj": 24.44647471743687,
+          "tower_xy": [
+            4.781014345439189,
+            -0.018591965434558464
+          ],
+          "tower_proj": 2.742777333373463,
+          "total_xy": [
+            25.171794825069814,
+            35.643895668756095
+          ]
+        },
+        "rm_peak": 36.00087932009623,
+        "lever_peak": 32.39597261347283,
+        "tower_peak": 5.863486215501726
+      }
+    },
+    "S04": {
+      "-8.0": {
+        "at_own_peak": {
+          "time": 577.85,
+          "total": 30.42973263247716,
+          "force": 716.7636459461501,
+          "rm_xy": [
+            -2.419914578241383,
+            4.26136567783694
+          ],
+          "rm_proj": -4.892589655334617,
+          "lever_xy": [
+            11.927102471428753,
+            -31.48464031389146
+          ],
+          "lever_proj": 33.50849109698752,
+          "tower_xy": [
+            3.9888573579009092,
+            -0.04988782568839597
+          ],
+          "tower_proj": 1.8138311908242586,
+          "total_xy": [
+            13.49604525108828,
+            -27.273162461742917
+          ]
+        },
+        "at_other_peak": {
+          "time": 123.25,
+          "total": 10.791806819709944,
+          "force": 464.18822804889845,
+          "rm_xy": [
+            -3.7213745307853197,
+            19.09717162281903
+          ],
+          "rm_proj": -3.7773737848193463,
+          "lever_xy": [
+            10.619125299325546,
+            -19.032237773949568
+          ],
+          "lever_proj": 10.674904418874663,
+          "tower_xy": [
+            3.894009627469878,
+            -0.09658805942464989
+          ],
+          "tower_proj": 3.8942761856546273,
+          "total_xy": [
+            10.791760396010105,
+            -0.03165421055518833
+          ]
+        },
+        "rm_peak": 30.43294855194875,
+        "lever_peak": 35.15417502113336,
+        "tower_peak": 5.782769472427847
+      },
+      "8.0": {
+        "at_own_peak": {
+          "time": 123.25,
+          "total": 60.64396999941382,
+          "force": 534.0711459773163,
+          "rm_xy": [
+            8.908594774448025,
+            33.37135363721874
+          ],
+          "rm_proj": 34.25934726923253,
+          "lever_xy": [
+            10.165508811327763,
+            22.85149273962213
+          ],
+          "lever_proj": 24.999210007294536,
+          "tower_xy": [
+            3.894009627469878,
+            -0.09658805942464989
+          ],
+          "tower_proj": 1.3854127228867599,
+          "total_xy": [
+            22.968113213245665,
+            56.12625831741622
+          ]
+        },
+        "at_other_peak": {
+          "time": 577.85,
+          "total": 38.89449820098186,
+          "force": 547.8910918916075,
+          "rm_xy": [
+            6.627920017787731,
+            9.7683912093087
+          ],
+          "rm_proj": 11.804631197881562,
+          "lever_xy": [
+            11.325635602642853,
+            22.395551218602225
+          ],
+          "lever_proj": 24.88073565869832,
+          "tower_xy": [
+            3.9888573579009092,
+            -0.04988782568839597
+          ],
+          "tower_proj": 2.2091313444019605,
+          "total_xy": [
+            21.942412978331497,
+            32.11405460222253
+          ]
+        },
+        "rm_peak": 35.67867578929065,
+        "lever_peak": 34.53328611947611,
+        "tower_peak": 5.782769472427847
+      }
+    },
+    "S05": {
+      "-8.0": {
+        "at_own_peak": {
+          "time": 181.7,
+          "total": 37.77699518045548,
+          "force": 615.6672325488297,
+          "rm_xy": [
+            -1.6255016172517527,
+            -9.023052444132883
+          ],
+          "rm_proj": 7.898111146929652,
+          "lever_xy": [
+            10.547384145937182,
+            -26.516485670816824
+          ],
+          "lever_proj": 28.52886601651066,
+          "tower_xy": [
+            4.188607098681725,
+            0.11050444770364394
+          ],
+          "tower_proj": 1.3500180170151759,
+          "total_xy": [
+            13.110489627367155,
+            -35.42903366724606
+          ]
+        },
+        "at_other_peak": {
+          "time": 199.2,
+          "total": 19.636014321518925,
+          "force": 640.5692908658104,
+          "rm_xy": [
+            -3.5528471318997825,
+            13.110565779921115
+          ],
+          "rm_proj": -11.70338788506097,
+          "lever_xy": [
+            12.15204995632936,
+            -27.110023620686054
+          ],
+          "lever_proj": 27.637547204535206,
+          "tower_xy": [
+            5.4461527944025026,
+            0.2771750869575975
+          ],
+          "tower_proj": 3.7018550020446876,
+          "total_xy": [
+            14.045355618832081,
+            -13.72228275380734
+          ]
+        },
+        "rm_peak": 31.94749834355708,
+        "lever_peak": 35.51923778593446,
+        "tower_peak": 6.357003474613432
+      },
+      "8.0": {
+        "at_own_peak": {
+          "time": 199.2,
+          "total": 60.25509381572815,
+          "force": 634.971523514119,
+          "rm_xy": [
+            8.382415183537043,
+            28.698137235527373
+          ],
+          "rm_proj": 29.50284148673259,
+          "lever_xy": [
+            12.20673492426312,
+            25.36472203095245
+          ],
+          "lever_proj": 28.149087493158962,
+          "tower_xy": [
+            5.4461527944025026,
+            0.2771750869575975
+          ],
+          "tower_proj": 2.6031648358366097,
+          "total_xy": [
+            26.035302902202666,
+            54.34003435343742
+          ]
+        },
+        "at_other_peak": {
+          "time": 181.7,
+          "total": 39.338994874480534,
+          "force": 545.2034204719861,
+          "rm_xy": [
+            6.0095761590956025,
+            11.455418190059037
+          ],
+          "rm_proj": 12.920359595470291,
+          "lever_xy": [
+            9.770698877759806,
+            22.328033519514552
+          ],
+          "lever_proj": 24.197245671824575,
+          "tower_xy": [
+            4.188607098681725,
+            0.11050444770364394
+          ],
+          "tower_proj": 2.221389607185659,
+          "total_xy": [
+            19.968882135537132,
+            33.89395615727723
+          ]
+        },
+        "rm_peak": 36.66581610423272,
+        "lever_peak": 34.861560491543216,
+        "tower_peak": 6.357003474613432
+      }
+    },
+    "S06": {
+      "-8.0": {
+        "at_own_peak": {
+          "time": 699.5500000000001,
+          "total": 32.75686819721885,
+          "force": 749.3753797702876,
+          "rm_xy": [
+            -3.278861903955934,
+            3.6390916514643186
+          ],
+          "rm_proj": -4.643105259566117,
+          "lever_xy": [
+            12.035072154414085,
+            -33.97388737403542
+          ],
+          "lever_proj": 35.9576336285194,
+          "tower_xy": [
+            4.274639937973694,
+            0.28135403186597263
+          ],
+          "tower_proj": 1.4423398282655535,
+          "total_xy": [
+            13.030850188431844,
+            -30.053441690705128
+          ]
+        },
+        "at_other_peak": {
+          "time": 452.55,
+          "total": 14.267007178114605,
+          "force": 534.0606133735986,
+          "rm_xy": [
+            -3.6364177264975113,
+            13.323010994694771
+          ],
+          "rm_proj": -11.811319868513102,
+          "lever_xy": [
+            10.01345747692907,
+            -23.174667493121465
+          ],
+          "lever_proj": 23.21949427963835,
+          "tower_xy": [
+            3.968314078044744,
+            0.027138801155009405
+          ],
+          "tower_proj": 2.8588327669893614,
+          "total_xy": [
+            10.3453538284763,
+            -9.824517697271682
+          ]
+        },
+        "rm_peak": 36.291437989199025,
+        "lever_peak": 37.901636127670834,
+        "tower_peak": 6.169137754154061
+      },
+      "8.0": {
+        "at_own_peak": {
+          "time": 452.55,
+          "total": 58.43735176360434,
+          "force": 520.4265864079589,
+          "rm_xy": [
+            9.00143292283219,
+            31.157748546286935
+          ],
+          "rm_proj": 32.250345924415036,
+          "lever_xy": [
+            9.091439349115724,
+            22.928217700911446
+          ],
+          "lever_proj": 24.663762939187272,
+          "tower_xy": [
+            3.968314078044744,
+            0.027138801155009405
+          ],
+          "tower_proj": 1.5232429000020362,
+          "total_xy": [
+            22.061186349992656,
+            54.1131050483534
+          ]
+        },
+        "at_other_peak": {
+          "time": 699.5500000000001,
+          "total": 45.18532100481864,
+          "force": 531.1697636066167,
+          "rm_xy": [
+            7.746385730573538,
+            17.094901449216955
+          ],
+          "rm_proj": 18.654382747788425,
+          "lever_xy": [
+            11.039919058151211,
+            21.48125425153715
+          ],
+          "lever_proj": 24.107364628859806,
+          "tower_xy": [
+            4.274639937973694,
+            0.28135403186597263
+          ],
+          "tower_proj": 2.42357362817041,
+          "total_xy": [
+            23.060944726698445,
+            38.85750973262007
+          ]
+        },
+        "rm_peak": 34.409403185053,
+        "lever_peak": 35.317205910485065,
+        "tower_peak": 6.169137754154061
+      }
+    }
+  },
+  "steady_control_diagnostic": {
+    "run": 51775923038,
+    "commit": "3f67addf21155463f449b0f4d0f484128f474cb9",
+    "results": [
+      {
+        "scope": "rigid static uniform inflow diagnostic only, not IEC design or replacement of previous turbulent cases",
+        "test": "rigid_up8_az30",
+        "yaw": 8,
+        "mean_native_channels_SI": {
+          "Wind1VelX": 49.51,
+          "Wind1VelY": 0,
+          "Wind1VelZ": 6.959,
+          "RotSpeed": 0,
+          "NacYaw": 8,
+          "Azimuth": 30,
+          "RtAeroFxi": 57460,
+          "RtAeroFyi": -395500,
+          "RtAeroFzi": 873600,
+          "RtAeroMxi": 13250000,
+          "RtAeroMyi": 6607000,
+          "RtAeroMzi": 4995000,
+          "RtAeroFxh": -74290,
+          "RtAeroFyh": 89110,
+          "RtAeroFzh": 953700,
+          "RtAeroMxh": 13550000,
+          "RtAeroMyh": 7169000,
+          "RtAeroMzh": 3020000
+        }
+      },
+      {
+        "scope": "rigid static uniform inflow diagnostic only, not IEC design or replacement of previous turbulent cases",
+        "test": "rigid_up0_az30_tilt0",
+        "yaw": -8,
+        "mean_native_channels_SI": {
+          "Wind1VelX": 50,
+          "Wind1VelY": 0,
+          "Wind1VelZ": 0,
+          "RotSpeed": 0,
+          "NacYaw": -8,
+          "Azimuth": 30,
+          "RtAeroFxi": 158400,
+          "RtAeroFyi": 577900,
+          "RtAeroFzi": -45940,
+          "RtAeroMxi": 7294000,
+          "RtAeroMyi": -51380,
+          "RtAeroMzi": -2969000,
+          "RtAeroFxh": 76450,
+          "RtAeroFyh": 491700,
+          "RtAeroFzh": -336900,
+          "RtAeroMxh": 7230000,
+          "RtAeroMyh": -649400,
+          "RtAeroMzh": -3053000
+        }
+      },
+      {
+        "scope": "rigid static uniform inflow diagnostic only, not IEC design or replacement of previous turbulent cases",
+        "test": "rigid_up0_az30",
+        "yaw": 8,
+        "mean_native_channels_SI": {
+          "Wind1VelX": 50,
+          "Wind1VelY": 0,
+          "Wind1VelZ": 0,
+          "RotSpeed": 0,
+          "NacYaw": 8,
+          "Azimuth": 30,
+          "RtAeroFxi": 162600,
+          "RtAeroFyi": -515800,
+          "RtAeroFzi": 329200,
+          "RtAeroMxi": 9241000,
+          "RtAeroMyi": 2921000,
+          "RtAeroMzi": -101000,
+          "RtAeroFxh": 60160,
+          "RtAeroFyh": -294100,
+          "RtAeroFzh": 557400,
+          "RtAeroMxh": 9530000,
+          "RtAeroMyh": 1757000,
+          "RtAeroMzh": -168700
+        }
+      },
+      {
+        "scope": "rigid static uniform inflow diagnostic only, not IEC design or replacement of previous turbulent cases",
+        "test": "rigid_up0_az30_tilt0",
+        "yaw": 8,
+        "mean_native_channels_SI": {
+          "Wind1VelX": 50,
+          "Wind1VelY": 0,
+          "Wind1VelZ": 0,
+          "RotSpeed": 0,
+          "NacYaw": 8,
+          "Azimuth": 30,
+          "RtAeroFxi": 158500,
+          "RtAeroFyi": -578700,
+          "RtAeroFzi": -48170,
+          "RtAeroMxi": 7318000,
+          "RtAeroMyi": -82140,
+          "RtAeroMzi": -679500,
+          "RtAeroFxh": 76390,
+          "RtAeroFyh": -539500,
+          "RtAeroFzh": 255900,
+          "RtAeroMxh": 7235000,
+          "RtAeroMyh": -1292000,
+          "RtAeroMzh": -38550
+        }
+      },
+      {
+        "scope": "rigid static uniform inflow diagnostic only, not IEC design or replacement of previous turbulent cases",
+        "test": "rigid_up0_az30",
+        "yaw": -8,
+        "mean_native_channels_SI": {
+          "Wind1VelX": 50,
+          "Wind1VelY": 0,
+          "Wind1VelZ": 0,
+          "RotSpeed": 0,
+          "NacYaw": -8,
+          "Azimuth": 30,
+          "RtAeroFxi": 162600,
+          "RtAeroFyi": 513800,
+          "RtAeroFzi": 332500,
+          "RtAeroMxi": 9243000,
+          "RtAeroMyi": -1587000,
+          "RtAeroMzi": -2179000,
+          "RtAeroFxh": 60160,
+          "RtAeroFyh": 629700,
+          "RtAeroFzh": 27950,
+          "RtAeroMxh": 9528000,
+          "RtAeroMyh": -923900,
+          "RtAeroMzh": -1030000
+        }
+      },
+      {
+        "scope": "rigid static uniform inflow diagnostic only, not IEC design or replacement of previous turbulent cases",
+        "test": "rigid_up8_az30",
+        "yaw": -8,
+        "mean_native_channels_SI": {
+          "Wind1VelX": 49.51,
+          "Wind1VelY": 0,
+          "Wind1VelZ": 6.959,
+          "RotSpeed": 0,
+          "NacYaw": -8,
+          "Azimuth": 30,
+          "RtAeroFxi": 56640,
+          "RtAeroFyi": 391100,
+          "RtAeroFzi": 882300,
+          "RtAeroMxi": 13650000,
+          "RtAeroMyi": -3278000,
+          "RtAeroMzi": 3519000,
+          "RtAeroFxh": -75240,
+          "RtAeroFyh": 781700,
+          "RtAeroFzh": 563700,
+          "RtAeroMxh": 13610000,
+          "RtAeroMyh": 1196000,
+          "RtAeroMzh": 4764000
+        }
+      },
+      {
+        "scope": "rigid static uniform inflow diagnostic only, not IEC design or replacement of previous turbulent cases",
+        "test": "rigid_up0_az330",
+        "yaw": -8,
+        "mean_native_channels_SI": {
+          "Wind1VelX": 50,
+          "Wind1VelY": 0,
+          "Wind1VelZ": 0,
+          "RotSpeed": 0,
+          "NacYaw": -8,
+          "Azimuth": 330,
+          "RtAeroFxi": 159700,
+          "RtAeroFyi": 610100,
+          "RtAeroFzi": 377500,
+          "RtAeroMxi": 7315000,
+          "RtAeroMyi": 2985000,
+          "RtAeroMzi": -40680,
+          "RtAeroFxh": 40080,
+          "RtAeroFyh": 351300,
+          "RtAeroFzh": 644400,
+          "RtAeroMxh": 6806000,
+          "RtAeroMyh": 3164000,
+          "RtAeroMzh": 2467000
+        }
+      },
+      {
+        "scope": "rigid static uniform inflow diagnostic only, not IEC design or replacement of previous turbulent cases",
+        "test": "rigid_up0_az330",
+        "yaw": 8,
+        "mean_native_channels_SI": {
+          "Wind1VelX": 50,
+          "Wind1VelY": 0,
+          "Wind1VelZ": 0,
+          "RotSpeed": 0,
+          "NacYaw": 8,
+          "Azimuth": 330,
+          "RtAeroFxi": 159700,
+          "RtAeroFyi": -611100,
+          "RtAeroFzi": 376300,
+          "RtAeroMxi": 7319000,
+          "RtAeroMyi": -1518000,
+          "RtAeroMzi": 2326000,
+          "RtAeroFxh": 40070,
+          "RtAeroFyh": -733900,
+          "RtAeroFzh": 16490,
+          "RtAeroMxh": 6807000,
+          "RtAeroMyh": -3649000,
+          "RtAeroMzh": 1277000
+        }
+      }
+    ],
+    "summary": [
+      {
+        "test": "rigid_up8_az30",
+        "yaw": 8,
+        "Fy": -395.5,
+        "shaftTorque": 13.55,
+        "Mx": 13.25,
+        "leverZ": 18.665418023229904,
+        "sumZ": 31.915418023229904,
+        "rotorOnlyMomentH": 35.507563277910954
+      },
+      {
+        "test": "rigid_up0_az30_tilt0",
+        "yaw": -8,
+        "Fy": 577.9,
+        "shaftTorque": 7.23,
+        "Mx": 7.294,
+        "leverZ": -28.21801964703255,
+        "sumZ": -20.924019647032548,
+        "rotorOnlyMomentH": 22.176612056526412
+      },
+      {
+        "test": "rigid_up0_az30",
+        "yaw": 8,
+        "Fy": -515.8,
+        "shaftTorque": 9.53,
+        "Mx": 9.241,
+        "leverZ": 25.140375780183238,
+        "sumZ": 34.38137578018324,
+        "rotorOnlyMomentH": 36.8476736876247
+      },
+      {
+        "test": "rigid_up0_az30_tilt0",
+        "yaw": 8,
+        "Fy": -578.7,
+        "shaftTorque": 7.235,
+        "Mx": 7.318,
+        "leverZ": 28.25922317474005,
+        "sumZ": 35.57722317474005,
+        "rotorOnlyMomentH": 36.31965402889827
+      },
+      {
+        "test": "rigid_up0_az30",
+        "yaw": -8,
+        "Fy": 513.8,
+        "shaftTorque": 9.528,
+        "Mx": 9.243,
+        "leverZ": -25.038389751307196,
+        "sumZ": -15.795389751307196,
+        "rotorOnlyMomentH": 18.06637855852984
+      },
+      {
+        "test": "rigid_up8_az30",
+        "yaw": -8,
+        "Fy": 391.1,
+        "shaftTorque": 13.61,
+        "Mx": 13.65,
+        "leverZ": -18.43963126850449,
+        "sumZ": -4.789631268504489,
+        "rotorOnlyMomentH": 7.443646913788522
+      },
+      {
+        "test": "rigid_up0_az330",
+        "yaw": -8,
+        "Fy": 610.1,
+        "shaftTorque": 6.806,
+        "Mx": 7.315,
+        "leverZ": -29.748309147354806,
+        "sumZ": -22.43330914735481,
+        "rotorOnlyMomentH": 26.188960904245583
+      },
+      {
+        "test": "rigid_up0_az330",
+        "yaw": 8,
+        "Fy": -611.1,
+        "shaftTorque": 6.807,
+        "Mx": 7.319,
+        "leverZ": 29.79885919579342,
+        "sumZ": 37.11785919579342,
+        "rotorOnlyMomentH": 38.193833845181324
+      }
+    ],
+    "scope": "Rigid rotor, no turbulent design replacement. Native shaft torque same sign even when flow and shaft tilt set to zero. Do not infer real-world parked aerodynamic accuracy without validation."
+  },
+  "other_speed_pairs": [
+    {
+      "speed": 56,
+      "yaw": 7.5,
+      "n": 4,
+      "negative": 30.858685559906213,
+      "positive": 48.8712827072144,
+      "negF": 765.4240753675889,
+      "posF": 780.1829089326592,
+      "positiveLarger": 4,
+      "range": [
+        68.08971988814989,
+        78.33478353264877,
+        49.012398785409175,
+        43.276482345007736
+      ]
+    },
+    {
+      "speed": 56,
+      "yaw": 15,
+      "n": 4,
+      "negative": 46.540731950096195,
+      "positive": 80.73181634482941,
+      "negF": 1206.8594765556045,
+      "posF": 1238.2853554259477,
+      "positiveLarger": 4,
+      "range": [
+        124.02640658112847,
+        126.0444435432695,
+        41.62783518795259,
+        37.381814948747746
+      ]
+    },
+    {
+      "speed": 56,
+      "yaw": 22.5,
+      "n": 4,
+      "negative": 55.824105621326666,
+      "positive": 92.52340481841543,
+      "negF": 1418.642048971261,
+      "posF": 1452.1301229197002,
+      "positiveLarger": 4,
+      "range": [
+        104.92326079532587,
+        128.16668435341532,
+        45.717150932607396,
+        20.559796055564217
+      ]
+    },
+    {
+      "speed": 56,
+      "yaw": 30,
+      "n": 4,
+      "negative": 63.22905637483682,
+      "positive": 92.35665421343678,
+      "negF": 1513.170573675726,
+      "posF": 1536.4424303579838,
+      "positiveLarger": 4,
+      "range": [
+        72.25177193142058,
+        80.78923812521957,
+        41.9495461408534,
+        7.786842982364828
+      ]
+    },
+    {
+      "speed": 70,
+      "yaw": 7.5,
+      "n": 4,
+      "negative": 48.21669862670308,
+      "positive": 76.36136924906708,
+      "negF": 1195.9751929843485,
+      "posF": 1219.0357413201143,
+      "positiveLarger": 4,
+      "range": [
+        68.08970896923758,
+        78.33482374488725,
+        49.01235704272371,
+        43.2763981833799
+      ]
+    },
+    {
+      "speed": 70,
+      "yaw": 15,
+      "n": 4,
+      "negative": 72.7198950555009,
+      "positive": 126.14346547640463,
+      "negF": 1885.718001641471,
+      "posF": 1934.8208663834002,
+      "positiveLarger": 4,
+      "range": [
+        124.02636998941081,
+        126.04441144840597,
+        41.627856565285136,
+        37.38183601728156
+      ]
+    }
+  ],
+  "limitations": [
+    "Fixed feathered parked rotor, blade orientation/geometry not mirrored. Same-sign torque is measured in the OpenFAST native hub channels, not yet demonstrated experimentally or independently via blade-section aerodynamic integration.",
+    "Results are not certification, no full nonlinear local structural check.",
+    "User fixed 3 seeds for five-angle main study; do not extend to six."
+  ]
+}
