@@ -20,7 +20,7 @@ with np.load(p,allow_pickle=False) as f:
  alphas=np.round([nominal-raw,nominal,nominal+raw],3)
  assert np.array_equal(alphas,[.183,.2,.217])
  d=(alphas[2]-alphas[1])/(p95-p5)
- result=dict(source_sha256=sha,source_ref='0f0c3dd9',total_hours=len(t),valid_alpha_hours=int(v.sum()),near_rated_bin_hours=int(mask.sum()),
+ result=dict(source_sha256=sha,source_ref='0f0c3dd9dea49cdfe103a15e579c0b40c53a55c9',source_path='public/thesis-studio/figure-audit/R53/hourly_site_series.npz',site_lon_lat=[113.925,30.2],total_hours=len(t),valid_alpha_hours=int(v.sum()),near_rated_bin_hours=int(mask.sum()),
    bin='10<= extrapolated Uhub <14 m/s',P05=float(p5),P50=float(med),P95=float(p95),raw_step=float(raw),
    rounded_alpha=alphas.tolist(),actual_normalized_step=float(d),profile_ref_height_m=100.,hub_height_m=161.368806,
    independent_max_alpha_reconstruction_error=err_alpha,independent_max_hub_velocity_reconstruction_error_mps=err_U,
