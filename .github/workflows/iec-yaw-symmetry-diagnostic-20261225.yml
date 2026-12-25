@@ -28,6 +28,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+      - run: python -m pip install requests
       - name: Recover original parked model and run controlled steady inflow
         shell: pwsh
         env:
