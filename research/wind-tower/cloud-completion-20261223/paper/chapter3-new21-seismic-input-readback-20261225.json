@@ -1,0 +1,846 @@
+{
+  "schema": "NEW21-v3-independent-waveform-readback-20261225",
+  "archive_sha256": "521cd4f4c81060dfbd280e81b8dbb0c30f9830843aeeb4cd54fa0a6bbda55f91",
+  "source_run": 51583382256,
+  "artifact_id": 17767700935,
+  "source_commit": "226fcb19465344fc59c317d9628628472450004a",
+  "max_waveform_residual_mps2": 0,
+  "raw_npz_SHA_verified": 21,
+  "input_SHA_verified": 63,
+  "native_datacheck": false,
+  "native_solve": false,
+  "formal_release": false,
+  "rows": [
+    {
+      "case": "NEW21_I8R_R01",
+      "scenario": "I8R",
+      "record": "R01",
+      "source": "EMSC-20161026_0000077.3A.MZ01..HN.manual (Paolucci et al 2011)",
+      "k": 1.796009041612398,
+      "PGA_X": 1.953699784911753,
+      "PGA_Z": 4,
+      "input_residual": 0,
+      "sha": "6dfaa9f8cafc7d1c6a9031b3d6aa30f4c6044a01ae15f2c366723af9c208e82d"
+    },
+    {
+      "case": "NEW21_I8R_R02",
+      "scenario": "I8R",
+      "record": "R02",
+      "source": "EMSC-20161030_0000029.3A.MZ27..HN.manual (Paolucci et al 2011)",
+      "k": 1.9760432031020085,
+      "PGA_X": 3.948779695507946,
+      "PGA_Z": 4,
+      "input_residual": 0,
+      "sha": "9d3db1c9e0c6f8edddb4a6128fd4b6641ef82e9fbdfe97784cfe0503bd57df89"
+    },
+    {
+      "case": "NEW21_I8R_R03",
+      "scenario": "I8R",
+      "record": "R03",
+      "source": "INT-20230206_0000008.TK.2714..HN.manual (Paolucci et al 2011)",
+      "k": 2.592469296673191,
+      "PGA_X": 2.8810032223615623,
+      "PGA_Z": 4,
+      "input_residual": 0,
+      "sha": "53987c0a2136d60328ab24e7f431ac815a825792156faed388fa5fb6b8b080e4"
+    },
+    {
+      "case": "NEW21_I8R_R04",
+      "scenario": "I8R",
+      "record": "R04",
+      "source": "INT-20230206_0000222.TK.4412..HN.manual (Paolucci et al 2011)",
+      "k": 2.5158235394576702,
+      "PGA_X": 3.1777214919565697,
+      "PGA_Z": 4,
+      "input_residual": 0,
+      "sha": "ef085d8329b5ed040d2c5c89656ab721eca306eaf3ba9ce6159d631a9420a45a"
+    },
+    {
+      "case": "NEW21_I8R_R05",
+      "scenario": "I8R",
+      "record": "R05",
+      "source": "INT-UT19990920_174715.A.C104.00.HN.manual (Paolucci et al 2011)",
+      "k": 2.2552736077643476,
+      "PGA_X": 3.2221384513369915,
+      "PGA_Z": 4,
+      "input_residual": 0,
+      "sha": "61abc171d74bbdab02183d23203f0e63d913b0e8a0c366d2a95c28e17e04507c"
+    },
+    {
+      "case": "NEW21_I8R_R06",
+      "scenario": "I8R",
+      "record": "R06",
+      "source": "IT-2009-0009.IT.GSA..HN.manual (Paolucci et al 2011)",
+      "k": 2.728265462466675,
+      "PGA_X": 3.9999999999999996,
+      "PGA_Z": 3.888185286656703,
+      "input_residual": 0,
+      "sha": "e057cd269bfcb2f540cd3c5ea3c430497f038090f2995a9da70d1e3e2aa7421b"
+    },
+    {
+      "case": "NEW21_I8R_R07",
+      "scenario": "I8R",
+      "record": "R07",
+      "source": "TK-1999-0077.A.ATK.00.HN.manual (Paolucci et al 2011)",
+      "k": 2.4354221484340726,
+      "PGA_X": 4,
+      "PGA_Z": 2.442157113551795,
+      "input_residual": 0,
+      "sha": "1ca90fd9e6d1cde73b3f9365fd3b56dc49489a00460f042b3d5359e8a0cfcbcb"
+    },
+    {
+      "case": "NEW21_I7R_R01",
+      "scenario": "I7R",
+      "record": "R01",
+      "source": "EMSC-20161026_0000077.3A.MZ01..HN.manual (Paolucci et al 2011)",
+      "k": 0.9878049728868189,
+      "PGA_X": 1.0745348817014642,
+      "PGA_Z": 2.2,
+      "input_residual": 0,
+      "sha": "727a477a70431f0a541c211fd6214cdd0defed2134105ef007f53b41dd46066c"
+    },
+    {
+      "case": "NEW21_I7R_R02",
+      "scenario": "I7R",
+      "record": "R02",
+      "source": "EMSC-20161030_0000029.3A.MZ27..HN.manual (Paolucci et al 2011)",
+      "k": 1.086823761706105,
+      "PGA_X": 2.171828832529371,
+      "PGA_Z": 2.2000000000000006,
+      "input_residual": 0,
+      "sha": "400440fb126a87bec5862b5bd8b05ed6a9d26a4601a529a216dacedfd6931d88"
+    },
+    {
+      "case": "NEW21_I7R_R03",
+      "scenario": "I7R",
+      "record": "R03",
+      "source": "INT-20230206_0000008.TK.2714..HN.manual (Paolucci et al 2011)",
+      "k": 1.425858113170255,
+      "PGA_X": 1.5845517722988594,
+      "PGA_Z": 2.2,
+      "input_residual": 0,
+      "sha": "dbe81bd0d8c78a1dfd2e6abb541ee381f4c7cf5353ef547bf313b1e40c8d04e1"
+    },
+    {
+      "case": "NEW21_I7R_R04",
+      "scenario": "I7R",
+      "record": "R04",
+      "source": "INT-20230206_0000222.TK.4412..HN.manual (Paolucci et al 2011)",
+      "k": 1.3837029467017188,
+      "PGA_X": 1.7477468205761135,
+      "PGA_Z": 2.2,
+      "input_residual": 0,
+      "sha": "ec39d6bf00437930f659582728cad4b797f1838c02c4107af33026b65c498a96"
+    },
+    {
+      "case": "NEW21_I7R_R05",
+      "scenario": "I7R",
+      "record": "R05",
+      "source": "INT-UT19990920_174715.A.C104.00.HN.manual (Paolucci et al 2011)",
+      "k": 1.2404004842703913,
+      "PGA_X": 1.7721761482353453,
+      "PGA_Z": 2.2,
+      "input_residual": 0,
+      "sha": "56b5a8c663cbe1f8d6dbecf03735d198a73bb591ba94dc38af37718a3c9c1885"
+    },
+    {
+      "case": "NEW21_I7R_R06",
+      "scenario": "I7R",
+      "record": "R06",
+      "source": "IT-2009-0009.IT.GSA..HN.manual (Paolucci et al 2011)",
+      "k": 1.5005460043566716,
+      "PGA_X": 2.2,
+      "PGA_Z": 2.138501907661187,
+      "input_residual": 0,
+      "sha": "21d3989b45c734f0af420f1d024888322841dbd3ea2cfc160156a3c618f6ea61"
+    },
+    {
+      "case": "NEW21_I7R_R07",
+      "scenario": "I7R",
+      "record": "R07",
+      "source": "TK-1999-0077.A.ATK.00.HN.manual (Paolucci et al 2011)",
+      "k": 1.33948218163874,
+      "PGA_X": 2.2,
+      "PGA_Z": 1.3431864124534876,
+      "input_residual": 0,
+      "sha": "9c9ccc4ac0a10dd1bb53a6b3674c0bd851d3bb24c4bdc52c9da16cdd158e076d"
+    },
+    {
+      "case": "NEW21_I6R_R01",
+      "scenario": "I6R",
+      "record": "R01",
+      "source": "EMSC-20161026_0000077.3A.MZ01..HN.manual (Paolucci et al 2011)",
+      "k": 0.5612528255038743,
+      "PGA_X": 0.6105311827849228,
+      "PGA_Z": 1.25,
+      "input_residual": 0,
+      "sha": "56db1b6e9f38aa1d79ee395a89b1d4e0178ba9d30ee3df5c1a37982559017f17"
+    },
+    {
+      "case": "NEW21_I6R_R02",
+      "scenario": "I6R",
+      "record": "R02",
+      "source": "EMSC-20161030_0000029.3A.MZ27..HN.manual (Paolucci et al 2011)",
+      "k": 0.6175135009693777,
+      "PGA_X": 1.2339936548462334,
+      "PGA_Z": 1.25,
+      "input_residual": 0,
+      "sha": "52c1d1c49ad5a9ac527b5939807fb649c77c167cae30538eede46eecf2ff4cef"
+    },
+    {
+      "case": "NEW21_I6R_R03",
+      "scenario": "I6R",
+      "record": "R03",
+      "source": "INT-20230206_0000008.TK.2714..HN.manual (Paolucci et al 2011)",
+      "k": 0.8101466552103721,
+      "PGA_X": 0.9003135069879882,
+      "PGA_Z": 1.25,
+      "input_residual": 0,
+      "sha": "d5ad6f910832695ecfbe600bf81415088da8f6a1e4aa58a04d1b92bb0666d81e"
+    },
+    {
+      "case": "NEW21_I6R_R04",
+      "scenario": "I6R",
+      "record": "R04",
+      "source": "INT-20230206_0000222.TK.4412..HN.manual (Paolucci et al 2011)",
+      "k": 0.7861948560805219,
+      "PGA_X": 0.9930379662364279,
+      "PGA_Z": 1.25,
+      "input_residual": 0,
+      "sha": "736fde98086cee9c930f3be1c4810812d04d15ce61fd1436068287808b863bc5"
+    },
+    {
+      "case": "NEW21_I6R_R05",
+      "scenario": "I6R",
+      "record": "R05",
+      "source": "INT-UT19990920_174715.A.C104.00.HN.manual (Paolucci et al 2011)",
+      "k": 0.7047730024263587,
+      "PGA_X": 1.0069182660428098,
+      "PGA_Z": 1.25,
+      "input_residual": 0,
+      "sha": "f4a4b812dfb86d68412d17cd3b962da8de85ab5a861a8916a7e593dab67d4fb3"
+    },
+    {
+      "case": "NEW21_I6R_R06",
+      "scenario": "I6R",
+      "record": "R06",
+      "source": "IT-2009-0009.IT.GSA..HN.manual (Paolucci et al 2011)",
+      "k": 0.8525829570208361,
+      "PGA_X": 1.25,
+      "PGA_Z": 1.21505790208022,
+      "input_residual": 0,
+      "sha": "e14c76966dff8628782e8a0ff737871398e8bbe20a4ae17019bd3e1fc8e1cd77"
+    },
+    {
+      "case": "NEW21_I6R_R07",
+      "scenario": "I6R",
+      "record": "R07",
+      "source": "TK-1999-0077.A.ATK.00.HN.manual (Paolucci et al 2011)",
+      "k": 0.7610694213856477,
+      "PGA_X": 1.25,
+      "PGA_Z": 0.763174097984936,
+      "input_residual": 0,
+      "sha": "b8222e791a1dae5871231fadd5c6c516b03f3db8f64458518bce7a5abab7e230"
+    },
+    {
+      "case": "NEW21_I8D_D01",
+      "scenario": "I8D",
+      "record": "D01",
+      "source": "EMSC-20140524_0000026.HI.THS1..HN.manual (Paolucci et al 2011)",
+      "k": 2.310335276904225,
+      "PGA_X": 0.9307720736658801,
+      "PGA_Z": 1.9613300000000002,
+      "input_residual": 0,
+      "sha": "032adbf3be68352d3e0f54b8a34a13ca78984524131f7652fe9b1225b0391c6f"
+    },
+    {
+      "case": "NEW21_I8D_D02",
+      "scenario": "I8D",
+      "record": "D02",
+      "source": "EMSC-20151117_0000025.HL.LXRA.00.HN.manual (Paolucci et al 2011)",
+      "k": 2.109382925827571,
+      "PGA_X": 2.0845010196300353,
+      "PGA_Z": 1.7454199013276266,
+      "input_residual": 0,
+      "sha": "de2548473898e683405039c27a0255c0f2bb5fd7ac17e899440676247cddb6fc"
+    },
+    {
+      "case": "NEW21_I8D_D03",
+      "scenario": "I8D",
+      "record": "D03",
+      "source": "EMSC-20161026_0000077.3A.MZ24..HN.manual (Paolucci et al 2011)",
+      "k": 1.9522276410123978,
+      "PGA_X": 1.4300471386314741,
+      "PGA_Z": 1.96133,
+      "input_residual": 0,
+      "sha": "1826726123c0853e30e171b79d455397721f1603a7de0de35d97d3258ea0403f"
+    },
+    {
+      "case": "NEW21_I8D_D04",
+      "scenario": "I8D",
+      "record": "D04",
+      "source": "INT-20230206_0000008.TK.1215..HN.manual (Paolucci et al 2011)",
+      "k": 2.934418200158372,
+      "PGA_X": 1.7787374120809734,
+      "PGA_Z": 1.96133,
+      "input_residual": 0,
+      "sha": "26b28e836887eb64b35632603178be0d7bd5d7b83cfc3fafb8d709b6f17f2fd2"
+    },
+    {
+      "case": "NEW21_I8D_D05",
+      "scenario": "I8D",
+      "record": "D05",
+      "source": "INT-20230206_0000222.TK.5807..HN.manual (Paolucci et al 2011)",
+      "k": 2.1314205344670683,
+      "PGA_X": 1.3651900280403628,
+      "PGA_Z": 1.96133,
+      "input_residual": 0,
+      "sha": "08aa594bdeaccf1595a3144a9274ee0cf113c9027a833ad4a5439e4002171663"
+    },
+    {
+      "case": "NEW21_I8D_D06",
+      "scenario": "I8D",
+      "record": "D06",
+      "source": "INT-20250423_0000104.KO.BOTS..HN.manual (Paolucci et al 2011)",
+      "k": 2.1339313747828372,
+      "PGA_X": 1.6076098127270753,
+      "PGA_Z": 1.9613299999999998,
+      "input_residual": 0,
+      "sha": "847ca08f8b2d49252e3b213fc0efbe18c5faab6e2fef4171130fdb84ddb9fa3c"
+    },
+    {
+      "case": "NEW21_I8D_D07",
+      "scenario": "I8D",
+      "record": "D07",
+      "source": "INT-UT19990920_174715.A.C026.00.HN.manual (Paolucci et al 2011)",
+      "k": 2.5819087932323406,
+      "PGA_X": 1.9613300000000002,
+      "PGA_Z": 1.693551073277658,
+      "input_residual": 0,
+      "sha": "8180be9627bba703e77c127641c046cfa11b8996e2ecdc394ff1b89e35ae3132"
+    },
+    {
+      "case": "NEW21_I7D_D01",
+      "scenario": "I7D",
+      "record": "D01",
+      "source": "EMSC-20140524_0000026.HI.THS1..HN.manual (Paolucci et al 2011)",
+      "k": 1.1551676384521126,
+      "PGA_X": 0.46538603683294005,
+      "PGA_Z": 0.9806650000000001,
+      "input_residual": 0,
+      "sha": "804bf01e1d259668cbbd4ad104a9d7fd1cc35a0289d38ba93abc4d1ec4ad162d"
+    },
+    {
+      "case": "NEW21_I7D_D02",
+      "scenario": "I7D",
+      "record": "D02",
+      "source": "EMSC-20151117_0000025.HL.LXRA.00.HN.manual (Paolucci et al 2011)",
+      "k": 1.0546914629137856,
+      "PGA_X": 1.0422505098150177,
+      "PGA_Z": 0.8727099506638133,
+      "input_residual": 0,
+      "sha": "3192d9ab45719524d763b239baf6b1db679cd1b5af38bcfcd473e5bdde2fb753"
+    },
+    {
+      "case": "NEW21_I7D_D03",
+      "scenario": "I7D",
+      "record": "D03",
+      "source": "EMSC-20161026_0000077.3A.MZ24..HN.manual (Paolucci et al 2011)",
+      "k": 0.9761138205061989,
+      "PGA_X": 0.7150235693157371,
+      "PGA_Z": 0.980665,
+      "input_residual": 0,
+      "sha": "67ad8ebfcd8d12c2715507a51aa14c8c104c8ea7106ecb597af902658a7d59a9"
+    },
+    {
+      "case": "NEW21_I7D_D04",
+      "scenario": "I7D",
+      "record": "D04",
+      "source": "INT-20230206_0000008.TK.1215..HN.manual (Paolucci et al 2011)",
+      "k": 1.467209100079186,
+      "PGA_X": 0.8893687060404867,
+      "PGA_Z": 0.980665,
+      "input_residual": 0,
+      "sha": "97fa383f3760f08153a34fee8bb2390ce1ba42997fa33d49ba3bd4d3d7c54892"
+    },
+    {
+      "case": "NEW21_I7D_D05",
+      "scenario": "I7D",
+      "record": "D05",
+      "source": "INT-20230206_0000222.TK.5807..HN.manual (Paolucci et al 2011)",
+      "k": 1.0657102672335341,
+      "PGA_X": 0.6825950140201814,
+      "PGA_Z": 0.980665,
+      "input_residual": 0,
+      "sha": "dc8572724c0dba8fe649eda0ef0fa66a6485afa4521765006f652c3764d5eed7"
+    },
+    {
+      "case": "NEW21_I7D_D06",
+      "scenario": "I7D",
+      "record": "D06",
+      "source": "INT-20250423_0000104.KO.BOTS..HN.manual (Paolucci et al 2011)",
+      "k": 1.0669656873914186,
+      "PGA_X": 0.8038049063635376,
+      "PGA_Z": 0.9806649999999999,
+      "input_residual": 0,
+      "sha": "bc263490ce02a53e18bc844e8ec0a94e26906c9b683e928bbd4c238de9e5c248"
+    },
+    {
+      "case": "NEW21_I7D_D07",
+      "scenario": "I7D",
+      "record": "D07",
+      "source": "INT-UT19990920_174715.A.C026.00.HN.manual (Paolucci et al 2011)",
+      "k": 1.2909543966161703,
+      "PGA_X": 0.9806650000000001,
+      "PGA_Z": 0.846775536638829,
+      "input_residual": 0,
+      "sha": "b4ad743df8813e704dbee9ecad6a76c30ca781f1d899bca19e75ac00d3ee366a"
+    },
+    {
+      "case": "NEW21_I6D_D01",
+      "scenario": "I6D",
+      "record": "D01",
+      "source": "EMSC-20140524_0000026.HI.THS1..HN.manual (Paolucci et al 2011)",
+      "k": 0.5775838192260563,
+      "PGA_X": 0.23269301841647003,
+      "PGA_Z": 0.49033250000000006,
+      "input_residual": 0,
+      "sha": "b4a6728959a4c999bb369b6e5e0b2239e6ece2d419a44f8dc7171c5e980642c7"
+    },
+    {
+      "case": "NEW21_I6D_D02",
+      "scenario": "I6D",
+      "record": "D02",
+      "source": "EMSC-20151117_0000025.HL.LXRA.00.HN.manual (Paolucci et al 2011)",
+      "k": 0.5273457314568928,
+      "PGA_X": 0.5211252549075088,
+      "PGA_Z": 0.43635497533190665,
+      "input_residual": 0,
+      "sha": "bf854e3f385f72cdeb187e424de1bd7b21600b735c02e6fbfafd29fc314f4fc2"
+    },
+    {
+      "case": "NEW21_I6D_D03",
+      "scenario": "I6D",
+      "record": "D03",
+      "source": "EMSC-20161026_0000077.3A.MZ24..HN.manual (Paolucci et al 2011)",
+      "k": 0.48805691025309944,
+      "PGA_X": 0.35751178465786854,
+      "PGA_Z": 0.4903325,
+      "input_residual": 0,
+      "sha": "38449c846dd6581b242c290e770a78bf350d2698eee51e0d6956bea576bffd20"
+    },
+    {
+      "case": "NEW21_I6D_D04",
+      "scenario": "I6D",
+      "record": "D04",
+      "source": "INT-20230206_0000008.TK.1215..HN.manual (Paolucci et al 2011)",
+      "k": 0.733604550039593,
+      "PGA_X": 0.44468435302024334,
+      "PGA_Z": 0.4903325,
+      "input_residual": 0,
+      "sha": "08081d2f6de5d032bc532af4e54603a658587b42e3666081b40710941861d225"
+    },
+    {
+      "case": "NEW21_I6D_D05",
+      "scenario": "I6D",
+      "record": "D05",
+      "source": "INT-20230206_0000222.TK.5807..HN.manual (Paolucci et al 2011)",
+      "k": 0.5328551336167671,
+      "PGA_X": 0.3412975070100907,
+      "PGA_Z": 0.4903325,
+      "input_residual": 0,
+      "sha": "4b1bc446b2b37feececdb5c3fe549124714dfbf9480f841095e4028123999c06"
+    },
+    {
+      "case": "NEW21_I6D_D06",
+      "scenario": "I6D",
+      "record": "D06",
+      "source": "INT-20250423_0000104.KO.BOTS..HN.manual (Paolucci et al 2011)",
+      "k": 0.5334828436957093,
+      "PGA_X": 0.4019024531817688,
+      "PGA_Z": 0.49033249999999995,
+      "input_residual": 0,
+      "sha": "470e0a5cd8b8d22dca8987fdd80fc527f2e887f3f82fae2a9d703e7ed11424b9"
+    },
+    {
+      "case": "NEW21_I6D_D07",
+      "scenario": "I6D",
+      "record": "D07",
+      "source": "INT-UT19990920_174715.A.C026.00.HN.manual (Paolucci et al 2011)",
+      "k": 0.6454771983080851,
+      "PGA_X": 0.49033250000000006,
+      "PGA_Z": 0.4233877683194145,
+      "input_residual": 0,
+      "sha": "064f7c58205b2832371290a79440f4f807d25f1f98a33c5351050fdad4709feb"
+    },
+    {
+      "case": "NEW21_I8F_F01",
+      "scenario": "I8F",
+      "record": "F01",
+      "source": "EMSC-20161030_0000029.IT.SRL..HG.manual (Paolucci et al 2011)",
+      "k": 2.1076638028132373,
+      "PGA_X": 0.6658432425648847,
+      "PGA_Z": 0.7,
+      "input_residual": 0,
+      "sha": "f37577dd5605d2c2e50538b5c5f30fc761cef0e7bf5173b55b85f5012b80801e"
+    },
+    {
+      "case": "NEW21_I8F_F02",
+      "scenario": "I8F",
+      "record": "F02",
+      "source": "EMSC-20170720_0000091.KO.CAME..HN.manual (Paolucci et al 2011)",
+      "k": 2.207209414416621,
+      "PGA_X": 0.7,
+      "PGA_Z": 0.644382781319718,
+      "input_residual": 0,
+      "sha": "adfcf35e5d2594162e215e332ff980791e22938c57506ad91c17f516d0c0610a"
+    },
+    {
+      "case": "NEW21_I8F_F03",
+      "scenario": "I8F",
+      "record": "F03",
+      "source": "EMSC-20190808_0000070.KO.KHL..HN.manual (Paolucci et al 2011)",
+      "k": 1.5363195713264561,
+      "PGA_X": 0.5835531524981313,
+      "PGA_Z": 0.7,
+      "input_residual": 0,
+      "sha": "13fee15fb5a020787c57c2a2284a818066174973e9e9414e89e947206c82bc52"
+    },
+    {
+      "case": "NEW21_I8F_F04",
+      "scenario": "I8F",
+      "record": "F04",
+      "source": "EMSC-20201030_0000082.HL.TNSA.00.HN.manual (Paolucci et al 2011)",
+      "k": 2.779145845405248,
+      "PGA_X": 0.7,
+      "PGA_Z": 0.5439848107768923,
+      "input_residual": 0,
+      "sha": "acfd25a3d7090e2ae62ee947ba3d572113c59a55186c7b62e66436b428a8bd3f"
+    },
+    {
+      "case": "NEW21_I8F_F05",
+      "scenario": "I8F",
+      "record": "F05",
+      "source": "INT-20230206_0000008.TK.0123..HN.manual (Paolucci et al 2011)",
+      "k": 1.694997705820605,
+      "PGA_X": 0.6712946375527079,
+      "PGA_Z": 0.7,
+      "input_residual": 0,
+      "sha": "64caf914ecdd28ff69fd9c27a1f4286b2c3d35de2416f03a855c1b83d8a68f5e"
+    },
+    {
+      "case": "NEW21_I8F_F06",
+      "scenario": "I8F",
+      "record": "F06",
+      "source": "INT-20230206_0000222.TK.6302..HN.manual (Paolucci et al 2011)",
+      "k": 2.5840861637690447,
+      "PGA_X": 0.5020345285593203,
+      "PGA_Z": 0.7,
+      "input_residual": 0,
+      "sha": "40a964e98e5b05da108a39aa4983ba8bfdaaa7ca00e5dec04ec249632084cd3b"
+    },
+    {
+      "case": "NEW21_I8F_F07",
+      "scenario": "I8F",
+      "record": "F07",
+      "source": "INT-20260516_0000181.RA.LIQF.00.HN.manual (Paolucci et al 2011)",
+      "k": 1.9382869912450067,
+      "PGA_X": 0.6383382686094458,
+      "PGA_Z": 0.57786911969615,
+      "input_residual": 0,
+      "sha": "b71f1f84d0e7180618be1cce29e2f83faca22d2cae676f9465ffa45869e5ce1d"
+    },
+    {
+      "case": "NEW21_I7F_F01",
+      "scenario": "I7F",
+      "record": "F01",
+      "source": "EMSC-20161030_0000029.IT.SRL..HG.manual (Paolucci et al 2011)",
+      "k": 1.0538319014066186,
+      "PGA_X": 0.33292162128244235,
+      "PGA_Z": 0.35,
+      "input_residual": 0,
+      "sha": "7584ca0c9117a41ac0681041d04b5b561f4e9bea00f346d8502480d1a61c7753"
+    },
+    {
+      "case": "NEW21_I7F_F02",
+      "scenario": "I7F",
+      "record": "F02",
+      "source": "EMSC-20170720_0000091.KO.CAME..HN.manual (Paolucci et al 2011)",
+      "k": 1.1036047072083106,
+      "PGA_X": 0.35,
+      "PGA_Z": 0.322191390659859,
+      "input_residual": 0,
+      "sha": "0064f930bb2729138d98826512634a6d0bb30cbacc1bb35cb77e1c693845dc42"
+    },
+    {
+      "case": "NEW21_I7F_F03",
+      "scenario": "I7F",
+      "record": "F03",
+      "source": "EMSC-20190808_0000070.KO.KHL..HN.manual (Paolucci et al 2011)",
+      "k": 0.7681597856632281,
+      "PGA_X": 0.29177657624906567,
+      "PGA_Z": 0.35,
+      "input_residual": 0,
+      "sha": "fdae0804f6c6fcdb5328038fd5497eaee0bf01063d19cf13c38c60cc3413560d"
+    },
+    {
+      "case": "NEW21_I7F_F04",
+      "scenario": "I7F",
+      "record": "F04",
+      "source": "EMSC-20201030_0000082.HL.TNSA.00.HN.manual (Paolucci et al 2011)",
+      "k": 1.389572922702624,
+      "PGA_X": 0.35,
+      "PGA_Z": 0.27199240538844616,
+      "input_residual": 0,
+      "sha": "d5e66b844533a4963cfd4ce8cbf8ab158d99753f5b16ae4c0538f3fe2580c757"
+    },
+    {
+      "case": "NEW21_I7F_F05",
+      "scenario": "I7F",
+      "record": "F05",
+      "source": "INT-20230206_0000008.TK.0123..HN.manual (Paolucci et al 2011)",
+      "k": 0.8474988529103025,
+      "PGA_X": 0.33564731877635395,
+      "PGA_Z": 0.35,
+      "input_residual": 0,
+      "sha": "dcefe1a881f6c1b5ef334387af6539c14f6e30fd2e73349d8018bc47a188360f"
+    },
+    {
+      "case": "NEW21_I7F_F06",
+      "scenario": "I7F",
+      "record": "F06",
+      "source": "INT-20230206_0000222.TK.6302..HN.manual (Paolucci et al 2011)",
+      "k": 1.2920430818845223,
+      "PGA_X": 0.25101726427966015,
+      "PGA_Z": 0.35,
+      "input_residual": 0,
+      "sha": "d0a7f329604f9aa94c2a5dc3aa9716bcbd1a3663c11c55434ac126e04c5085f8"
+    },
+    {
+      "case": "NEW21_I7F_F07",
+      "scenario": "I7F",
+      "record": "F07",
+      "source": "INT-20260516_0000181.RA.LIQF.00.HN.manual (Paolucci et al 2011)",
+      "k": 0.9691434956225033,
+      "PGA_X": 0.3191691343047229,
+      "PGA_Z": 0.288934559848075,
+      "input_residual": 0,
+      "sha": "9d8624f91b0b689bf95ebe929d67e35569ea190a3671b17bc4ab63b5c5e83574"
+    },
+    {
+      "case": "NEW21_I6F_F01",
+      "scenario": "I6F",
+      "record": "F01",
+      "source": "EMSC-20161030_0000029.IT.SRL..HG.manual (Paolucci et al 2011)",
+      "k": 0.5419706921519752,
+      "PGA_X": 0.1712168338023989,
+      "PGA_Z": 0.18,
+      "input_residual": 0,
+      "sha": "49dd2832f41d6ae4500d9a222be0a90338b2522488195484d7fdb6f2279334c3"
+    },
+    {
+      "case": "NEW21_I6F_F02",
+      "scenario": "I6F",
+      "record": "F02",
+      "source": "EMSC-20170720_0000091.KO.CAME..HN.manual (Paolucci et al 2011)",
+      "k": 0.5675681351357026,
+      "PGA_X": 0.18,
+      "PGA_Z": 0.16569842948221322,
+      "input_residual": 0,
+      "sha": "428a25678e492a7933bb1357e2d40ec4540090324562e7e652e90062324166c1"
+    },
+    {
+      "case": "NEW21_I6F_F03",
+      "scenario": "I6F",
+      "record": "F03",
+      "source": "EMSC-20190808_0000070.KO.KHL..HN.manual (Paolucci et al 2011)",
+      "k": 0.3950536040553745,
+      "PGA_X": 0.15005652492809093,
+      "PGA_Z": 0.18,
+      "input_residual": 0,
+      "sha": "11a403469b7feedfe999a9112fcb7432d3298e453730181d4d2968d38ea17732"
+    },
+    {
+      "case": "NEW21_I6F_F04",
+      "scenario": "I6F",
+      "record": "F04",
+      "source": "EMSC-20201030_0000082.HL.TNSA.00.HN.manual (Paolucci et al 2011)",
+      "k": 0.7146375031042066,
+      "PGA_X": 0.18,
+      "PGA_Z": 0.1398818084854866,
+      "input_residual": 0,
+      "sha": "26df05870bab0304a91ffb7c6796c4d271097e5b8d4d32ff071b188e02fd2f86"
+    },
+    {
+      "case": "NEW21_I6F_F05",
+      "scenario": "I6F",
+      "record": "F05",
+      "source": "INT-20230206_0000008.TK.0123..HN.manual (Paolucci et al 2011)",
+      "k": 0.43585655292529846,
+      "PGA_X": 0.17261862108498205,
+      "PGA_Z": 0.18,
+      "input_residual": 0,
+      "sha": "c2bf5efd2adbc68d3bcf96ac4b82dc3215d299d0314f9ee4cda3ae53a17e1957"
+    },
+    {
+      "case": "NEW21_I6F_F06",
+      "scenario": "I6F",
+      "record": "F06",
+      "source": "INT-20230206_0000222.TK.6302..HN.manual (Paolucci et al 2011)",
+      "k": 0.6644792992548972,
+      "PGA_X": 0.12909459305811094,
+      "PGA_Z": 0.18,
+      "input_residual": 0,
+      "sha": "6ca2c04d9af37e5e4fe82cbabf02517f63c149deb86fe62f025762a3c1fa3cc8"
+    },
+    {
+      "case": "NEW21_I6F_F07",
+      "scenario": "I6F",
+      "record": "F07",
+      "source": "INT-20260516_0000181.RA.LIQF.00.HN.manual (Paolucci et al 2011)",
+      "k": 0.49841665489157316,
+      "PGA_X": 0.1641441262138575,
+      "PGA_Z": 0.1485949164932957,
+      "input_residual": 0,
+      "sha": "70d79520110757bbe6ac9f7fa2a6855291cf55b4b94aeaddc91be3fde794bf77"
+    }
+  ],
+  "groups": [
+    {
+      "level": "F",
+      "counts": [
+        7,
+        7,
+        7
+      ],
+      "source_count": 7,
+      "k67": [
+        1.9444444444444442,
+        1.9444444444444446
+      ],
+      "k78": [
+        2,
+        2
+      ],
+      "pga_x": [
+        [
+          0.12909459305811094,
+          0.18
+        ],
+        [
+          0.25101726427966015,
+          0.35
+        ],
+        [
+          0.5020345285593203,
+          0.7
+        ]
+      ],
+      "pga_z": [
+        [
+          0.1398818084854866,
+          0.18
+        ],
+        [
+          0.27199240538844616,
+          0.35
+        ],
+        [
+          0.5439848107768923,
+          0.7
+        ]
+      ]
+    },
+    {
+      "level": "D",
+      "counts": [
+        7,
+        7,
+        7
+      ],
+      "source_count": 7,
+      "k67": [
+        2,
+        2
+      ],
+      "k78": [
+        2,
+        2
+      ],
+      "pga_x": [
+        [
+          0.23269301841647003,
+          0.5211252549075088
+        ],
+        [
+          0.46538603683294005,
+          1.0422505098150177
+        ],
+        [
+          0.9307720736658801,
+          2.0845010196300353
+        ]
+      ],
+      "pga_z": [
+        [
+          0.4233877683194145,
+          0.49033250000000006
+        ],
+        [
+          0.846775536638829,
+          0.9806650000000001
+        ],
+        [
+          1.693551073277658,
+          1.9613300000000002
+        ]
+      ]
+    },
+    {
+      "level": "R",
+      "counts": [
+        7,
+        7,
+        7
+      ],
+      "source_count": 7,
+      "k67": [
+        1.76,
+        1.7600000000000005
+      ],
+      "k78": [
+        1.8181818181818177,
+        1.8181818181818181
+      ],
+      "pga_x": [
+        [
+          0.6105311827849228,
+          1.25
+        ],
+        [
+          1.0745348817014642,
+          2.2
+        ],
+        [
+          1.953699784911753,
+          4
+        ]
+      ],
+      "pga_z": [
+        [
+          0.763174097984936,
+          1.25
+        ],
+        [
+          1.3431864124534876,
+          2.2000000000000006
+        ],
+        [
+          2.442157113551795,
+          4
+        ]
+      ]
+    }
+  ],
+  "diagnostics_csv": "scenario,records,target_instrument_PGA_mps2,old_report_error_pct,recomputed_instrument_error_pct,global_RotD50_error_pct,X_error_pct,Z_error_pct,global_RotD50_reference_error_pct,X_reference_error_pct,Z_reference_error_pct,instrument_screen_20pct,global_rotD50_screen_20pct,both_directions_screen_20pct,source_record_D10_lt_5T1,formal_release\nI8R,7,4.0,17.588467177323817,17.588467177323874,17.588467177323896,39.39547772512735,24.194581906465285,17.588467177323896,40.32722834771435,24.194581906465285,True,True,False,3,HOLD\nI7R,7,2.2,18.412582505550578,18.412582505550624,18.412582505550635,40.00152294787607,23.3962700084103,18.412582505550635,40.9239560642372,23.3962700084103,True,True,False,3,HOLD\nI6R,7,1.25,17.220558548651166,17.220558548651223,17.220558548651233,39.124921822114544,24.749022004261988,17.220558548651233,40.060832045695236,24.749022004261988,True,True,False,3,HOLD\nI8D,7,1.96133,11.504181173261308,11.504181173260598,11.50418117326064,20.109532261431152,22.53504448108401,11.50418117326064,20.109532261431152,22.53504448108401,True,True,False,3,HOLD\nI7D,7,0.980665,9.080177234712128,9.080177234711439,9.080177234711462,17.498455473139174,19.87123916627782,9.080177234711462,17.498455473139174,19.87123916627782,True,True,True,3,HOLD\nI6D,7,0.4903325,11.624009492266174,11.624009492171151,11.624009492208787,19.353106673581966,20.179451576129825,12.706379956098868,19.54176458222896,20.179451576129825,True,True,False,3,HOLD\nI8F,7,0.7,7.5250446677885385,7.525044667788827,7.522535270200326,19.955454352437563,14.567475648558059,7.522535270200326,19.955454352437563,14.567475648558059,True,True,True,1,HOLD\nI7F,7,0.35,7.5250446677885385,7.525044667788827,7.522535270200326,19.955454352437563,14.567475648558059,7.522535270200326,19.955454352437563,14.567475648558059,True,True,True,1,HOLD\nI6F,7,0.18,4.882903086868207,4.882903086868506,4.880321992206071,17.668467333935777,12.12654638137398,4.880321992206071,17.668467333935777,12.12654638137398,True,True,True,1,HOLD\n"
+}
