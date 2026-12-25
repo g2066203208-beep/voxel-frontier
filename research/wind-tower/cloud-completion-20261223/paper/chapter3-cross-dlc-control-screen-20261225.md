@@ -85,3 +85,6 @@ Wiley等（2025）§2.4式1使用同一输出QOI，每个输入组合先统计�
 当前先把不同方向及不同运行状态的候选控制荷载列为结构求解选样依据。不能仅用一个最大风速替代所有工况，亦不能用RNA单轴峰认定结合部某个应力控制。40/50m/s停驻另有112m以上真实同步外合弯矩：40m/s +20°六种子均值79.77 MN·m，50m/s +8°六种子62.14 MN·m，证明40m/s极端偏航可产生更大外合弯矩；这不是纯风速或全局偏航敏感性。后续仍依已定论文主线：完整荷载工况→整塔结构响应→结合部机制→改进，不为了勉强复刻Wiley另造非标准EWM湍流工况。
 
 [图：统一物理参照控制性筛查](chapter3-cross-dlc-control-screen-20261225.svg)；[完整数值证据](chapter3-cross-dlc-control-screen-20261225.json)。规范：[IEC61400-1:2019原文（授权预览）](https://elstandard.se/documents/preview/2101001)，[AMD1:2025](https://cdn.standards.iteh.ai/samples/iec/iec-61400-1-2019-amd1-2025/2a23b556c269493a914c817cf8e4eca4/iec-61400-1-2019-amd1-2025.pdf)；文献：[Wiley, Jonkman & Robertson (2025), §2.4](https://doi.org/10.5194/wes-10-941-2025)，[Robertson et al. (2019), §3.2–3.4](https://doi.org/10.5194/wes-4-479-2019)。
+
+## 新版地震矩阵（NEW21 v3）复核更新
+最新21条真实双水平源波已按多遇/设防/罕遇各7条组织，6/7/8度在同一类别内共用完全相同源波并按PGA同比递增，63个输入和126原改候选完成文本核验。63个实际双水平输入的独立逐点重读与原始地理坐标波×倍率最大残差0，所有输入及21源NPZ SHA核验通过。九档RotD50≤20%，但X/Z同目标方向诊断仅4/9通过，正式场址/专项规范及Data Check、求解HOLD保留。旧EQ05只是历史证据，不再代表新版。见[NEW21 v3核查记录](chapter3-new21-seismic-input-readback-20261225.md)；[六项荷载因素最新进度](chapter3-loading-six-factor-status-20261225.md)。前3风荷载因素已获得阶段量化；风切变先查证陆上范围再定OpenFAST受控试验；地震强度与方向可进行前处理，但真实结构响应需要Abaqus。
