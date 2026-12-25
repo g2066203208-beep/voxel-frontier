@@ -465,7 +465,8 @@
           ],
           "loads": null,
           "upflow_deg": 0,
-          "seed_scope": "same nominal RNG seed; different NTM/ETM field identity"
+          "seed_scope": "same nominal RNG seed; different NTM/ETM field identity",
+          "bts": "548695c6f8f4241643291624eef4ced091b1b4186d43faad4ea9cb98df3121e1"
         },
         {
           "v": 15,
@@ -884,7 +885,8 @@
           ],
           "loads": null,
           "upflow_deg": 0,
-          "seed_scope": "same nominal RNG seed; different NTM/ETM field identity"
+          "seed_scope": "same nominal RNG seed; different NTM/ETM field identity",
+          "bts": "235d1224cc3f0d0b282e9fb94647ca5b507c8c37b6256bf056f02dbabfb3b04e"
         },
         {
           "v": 15,
@@ -1889,5 +1891,13 @@
         47.79511540218812
       ]
     }
-  ]
+  ],
+  "historical11BtsAudit": {
+    "ref": "617f15d48c15bbdc6d715b50490b20ae61ecf6b2",
+    "path": "public/thesis-studio/wind-figures/native/native-full-11.4-{NTM,1ETM}/audit.json",
+    "hashes": {
+      "NTM": "548695c6f8f4241643291624eef4ced091b1b4186d43faad4ea9cb98df3121e1",
+      "ETM": "235d1224cc3f0d0b282e9fb94647ca5b507c8c37b6256bf056f02dbabfb3b04e"
+    }
+  }
 }
