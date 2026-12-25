@@ -1,0 +1,110 @@
+{
+  "source_commit": "c6a480cd63c6cedd1745c79cf024b636f49412f0",
+  "source_cases": [
+    {
+      "case_id": "U50_1EWM50_S01_YM8",
+      "model": "A100",
+      "source_blob": "7fd1ca905a278e3d5e8878f469a9b8313cda4ac5",
+      "rows": 188
+    },
+    {
+      "case_id": "U50_1EWM50_S01_YM8",
+      "model": "IR120",
+      "source_blob": "cafc61d7efbed5cbd12ea3cf70b9d5fa044952ae",
+      "rows": 188
+    },
+    {
+      "case_id": "U50_1EWM50_S01_YP8",
+      "model": "A100",
+      "source_blob": "793a2f0b020e12cd96df33135601b9608bdfff88",
+      "rows": 188
+    },
+    {
+      "case_id": "U50_1EWM50_S01_YP8",
+      "model": "IR120",
+      "source_blob": "af0b261d6dd2ac0fc8d1905f59f9a884a7e34a8e",
+      "rows": 188
+    },
+    {
+      "case_id": "U50_1EWM50_S02_YM8",
+      "model": "A100",
+      "source_blob": "5e9188dc028332418280d924f7099d20ace93a9a",
+      "rows": 188
+    },
+    {
+      "case_id": "U50_1EWM50_S02_YM8",
+      "model": "IR120",
+      "source_blob": "b646e69a0cad2532ce7eb3dd499c43ee68153baa",
+      "rows": 188
+    },
+    {
+      "case_id": "U50_1EWM50_S02_YP8",
+      "model": "A100",
+      "source_blob": "04c710be2514bd4c3bd76bac6503dbc9eb9fe7f6",
+      "rows": 188
+    },
+    {
+      "case_id": "U50_1EWM50_S06_YM8",
+      "model": "A100",
+      "source_blob": "323c62d796c6e7634db35ebbdf3592753fa3b65d",
+      "rows": 188
+    },
+    {
+      "case_id": "U50_1EWM50_S03_YM8",
+      "model": "A100",
+      "source_blob": "064cd066f79f27fe1d49a05e53a52dd6a33c831a",
+      "rows": 188
+    },
+    {
+      "case_id": "U50_1EWM50_S03_YP8",
+      "model": "A100",
+      "source_blob": "92c9b7fc187a842acb6fa6ea6dcf1405a05c05f2",
+      "rows": 188
+    }
+  ],
+  "regional_peak_rows": 1880,
+  "original_cases": 7,
+  "concrete_segments": 31,
+  "steel_segments": 4,
+  "concrete_max": {
+    "segment": 31,
+    "region": "CSEG_31",
+    "n_cases": 7,
+    "S1_max_MPa": 27.671595440214176,
+    "S1_max_MPa_case": "U50_1EWM50_S02_YP8",
+    "S1_max_MPa_time_s": 260.5,
+    "S1_max_MPa_element": "114",
+    "S1_max_MPa_ip": "1",
+    "S3_min_MPa": -29.988520337991474,
+    "S3_min_MPa_case": "U50_1EWM50_S03_YP8",
+    "S3_min_MPa_time_s": 179.25,
+    "S3_min_MPa_element": "113",
+    "S3_min_MPa_ip": "1"
+  },
+  "other_concrete_max": {
+    "segment": 1,
+    "region": "CSEG_01",
+    "n_cases": 7,
+    "S1_max_MPa": 11.054016867819682,
+    "S1_max_MPa_case": "U50_1EWM50_S06_YM8",
+    "S1_max_MPa_time_s": 255.75,
+    "S1_max_MPa_element": "223",
+    "S1_max_MPa_ip": "1",
+    "S3_min_MPa": -32.70223181904071,
+    "S3_min_MPa_case": "U50_1EWM50_S06_YM8",
+    "S3_min_MPa_time_s": 255.75,
+    "S3_min_MPa_element": "367",
+    "S3_min_MPa_ip": "1"
+  },
+  "steel_max": {
+    "segment": 1,
+    "region": "SSEG_01",
+    "n_cases": 7,
+    "VM_max_MPa": 141.980311363575,
+    "VM_max_MPa_case": "U50_1EWM50_S02_YP8",
+    "VM_max_MPa_time_s": 260.25,
+    "VM_max_MPa_element": "54",
+    "VM_max_MPa_ip": "3"
+  },
+  "scope": "Archived regional saved-frame peaks. Not synchronous spatial stress field; no new solve, no nonlinear inference."
+}

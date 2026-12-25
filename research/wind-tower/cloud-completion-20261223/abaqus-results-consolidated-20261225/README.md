@@ -54,3 +54,12 @@ TCU068控制位移与法兰峰值；EQ05在135m处的环平均绝对加速度峰
 
 ## 论文研究
 第四章：沿高动力响应及整体控制指标差异。历史三类荷载31截面×80时刻有符号内力复核见[已有结果](../paper/mechanism-study-20261225/section_control_reanalysis.json)。第五章：过渡法兰、钢塔底节、混凝土顶节、预应力体系；优先复用[增强数据](https://drive.google.com/file/d/1YrZQBWZQwupz4QgAbx0uql5539Uvwcd5/view)。当前不从线性应力推断真实开裂、屈服、损伤或接触滑移。待补八度数值、逐帧空间/模态分析及适用非线性验证。原始计算、模型、现行队列、论文正文均未修改。
+
+## 补充：50 m/s各塔段应力峰值分布
+已逐案回读全部10个动力风工况原始峰值表，共1880条记录，来源blob SHA与前次审计一致。原构造7组中，C31主应力包络最大27.67 MPa；其余30段包络最大11.05 MPa（CSEG_01）。S01等效应力包络最大141.98 MPa。该图按塔节编号表示各自区域峰值，不是同一时刻的应力分布，不能据此判断真实开裂或屈服。
+
+![混凝土塔节主应力](wind50_concrete_profiles.svg)
+
+![钢塔节等效应力](wind50_steel_profiles.svg)
+
+原始峰值与定位：[wind50_region_peaks.csv](wind50_region_peaks.csv)；[31段混凝土应力包络](wind50_concrete_envelope.csv)；[4段钢塔应力包络](wind50_steel_envelope.csv)；[回读校验](profile_verification.json)。
