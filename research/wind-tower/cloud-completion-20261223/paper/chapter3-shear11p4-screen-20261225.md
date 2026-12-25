@@ -24,3 +24,8 @@
 - [GitHub Actions #51790914326](https://github.com/g2066203208-beep/voxel-frontier/actions/runs/51790914326)，提交 c5459635c0853910d459542061e4b03e17fe43d7。
 - 独立分支 research/shear11p4-screen-20261225，无Abaqus任务或正式队列改动。
 - 结果自动归档至 `openfast/iec-expanded/shear-screen-results/51790914326/`，completion.json、每工况receipt、metrics.csv、normalized_effects.json；求解器原生输出、映射NPZ、BTS基准及转换校验随Actions附件归档。结果未齐，暂无数值结论。
+
+### 求解归档补救
+S02三个工况已完成原生求解，OUTB通过 `native.audit`。仅在最后复制TurbSim说明文件 `case.sum` 时出错：配对试验从共享原始基准复制了BTS、输入和求解日志，漏复制基准的说明文件，而既有映射程序在数值计算和独立闭合校核之后还要求归档该文件。此为归档错误，不是模型或求解失败。原诊断附件17852099795、基准完整BTS附件17852064800已上传；原其余任务继续，不取消。
+
+[恢复工作流 #51799221014](https://github.com/g2066203208-beep/voxel-frontier/actions/runs/51799221014) 将直接使用原始OUTB，核对诊断ZIP、BTS/源输入/日志及模型关键文件的SHA256，逐字节复现派生BTS并与原记录相等、重新解码及独立物理映射，补归档基准case.sum（不代表派生场由TurbSim直接生成）。不会重新启动TurbSim或OpenFAST。全部恢复证据见 `openfast/iec-expanded/shear-recovered-results/51799221014/`。最终只有九档均VERIFIED_TRANSFER方可发表数值。
