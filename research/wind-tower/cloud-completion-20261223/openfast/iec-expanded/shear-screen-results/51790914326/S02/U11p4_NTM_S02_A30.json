@@ -1,0 +1,8 @@
+{
+  "case_id": "U11p4_NTM_S02_A30",
+  "state": "FAILED_OR_HELD",
+  "error": "FileNotFoundError(2, 'No such file or directory')",
+  "traceback": "Traceback (most recent call last):\n  File \"D:\\a\\voxel-frontier\\voxel-frontier\\new-code\\research\\wind-tower\\cloud-completion-20261223\\openfast\\iec-expanded\\run_shear11p4_screen.py\", line 178, in main\n    run(prepared,method,data,root,row['id'],base,alpha)\n  File \"D:\\a\\voxel-frontier\\voxel-frontier\\new-code\\research\\wind-tower\\cloud-completion-20261223\\openfast\\iec-expanded\\run_shear11p4_screen.py\", line 130, in run\n    transfer.compute(data,work,key)\n  File \"D:\\a\\voxel-frontier\\voxel-frontier\\method-repo\\research\\wind-tower\\manuscript-history\\2026-12-20-multispeed\\new21\\wind\\transfer_new_wind.py\", line 118, in compute\n    shutil.copyfile(w/f,dest/f)\n  File \"C:\\hostedtoolcache\\windows\\Python\\3.11.9\\x64\\Lib\\shutil.py\", line 256, in copyfile\n    with open(src, 'rb') as fsrc:\n         ^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'D:\\\\a\\\\voxel-frontier\\\\voxel-frontier\\\\shard-output\\\\scratch\\\\U11p4_NTM_S02_A30\\\\native-full-11.4-NTM\\\\case.sum'\n",
+  "diagnostic_sha256": "989a6b0e3b592f8d4167fa6a0059be3b0384681298b57e761dbd84cffe647dea",
+  "source_run_id": "51790914326"
+}

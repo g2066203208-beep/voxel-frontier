@@ -1,0 +1,16 @@
+{
+  "new_verified_count": 0,
+  "expected": 9,
+  "states": {
+    "U11p4_NTM_S01_A10": "FAILED_OR_HELD",
+    "U11p4_NTM_S01_A20": "FAILED_OR_HELD",
+    "U11p4_NTM_S01_A30": "FAILED_OR_HELD",
+    "U11p4_NTM_S02_A10": "FAILED_OR_HELD",
+    "U11p4_NTM_S02_A20": "FAILED_OR_HELD",
+    "U11p4_NTM_S02_A30": "FAILED_OR_HELD",
+    "U11p4_NTM_S03_A10": "FAILED_OR_HELD",
+    "U11p4_NTM_S03_A20": "FAILED_OR_HELD",
+    "U11p4_NTM_S03_A30": "FAILED_OR_HELD"
+  },
+  "scope": "OpenFAST only; 11.4 m/s NTM paired shear exponent screen, three seeds and three shear exponents, 8 deg inflow, not full IEC DLC or global ranking."
+}
