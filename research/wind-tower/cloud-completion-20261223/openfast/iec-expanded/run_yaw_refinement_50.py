@@ -25,15 +25,22 @@ def restore_field(*args):
         assert 0<n<1000, n
         fresh=raw[70:70+n]
         print('Generated BTS metadata:',fresh,flush=True)
+        # Rebuild the COMPLETE metadata string, not the substring starting at
+        # TurbSim.  Preserve the exact newly generated version/prefix, and
+        # recover the old date/time from the original archived solver output.
+        stamp=rb'\d{1,2}-[A-Za-z]{3}-\d{4}\s+at\s+\d{2}:\d{2}:\d{2}'
+        m_fresh=re.search(stamp,fresh)
+        assert m_fresh, fresh
+        flat=re.sub(rb'\s+',b' ',original_log)
         candidates=[]
-        for m in re.finditer(rb'TurbSim\s*\([^\r\n]+?\)\s+on\s+[^\r\n]+',original_log):
-            x=m.group(0).strip()
-            candidates.extend([x,x.rstrip(b'.'),x+b'.'])
-        # Some OpenFAST consoles wrap the descriptive line at whitespace; use
-        # the exact original captured substring including the version/date/time.
-        for x in list(candidates):
-            if len(x)>=n:candidates.append(x[:n])
-            if len(x)<n:candidates.append(x.ljust(n))
+        for m in re.finditer(stamp,flat):
+            date=re.sub(rb'\s+',b' ',m.group())
+            candidates.append(fresh[:m_fresh.start()]+date+fresh[m_fresh.end():])
+            # Fortran may blank-pad the single-digit day.
+            if re.match(rb'\d-',date):
+                for pad in (b'0',b' '):
+                    candidates.append(fresh[:m_fresh.start()]+pad+date+fresh[m_fresh.end():])
+        print('Archived timestamp candidates:',len(set(candidates)),flush=True)
         found=None
         for x in dict.fromkeys(candidates):
             candidate=raw[:66]+struct.pack('<i',len(x))+x+raw[70+n:]
