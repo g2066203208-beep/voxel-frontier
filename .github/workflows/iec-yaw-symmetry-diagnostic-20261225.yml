@@ -1,0 +1,93 @@
+name: 50 m/s fixed-yaw symmetry diagnostic (not design cases)
+on:
+  push:
+    branches: [research/sensitivity-screening-20261225]
+    paths: ['.github/workflows/iec-yaw-symmetry-diagnostic-20261225.yml']
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  diagnose:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        yaw: [-8, 8]
+        test: [rigid_up8_az30, rigid_up0_az30, rigid_up0_az330, rigid_up0_az30_tilt0]
+    name: ${{ matrix.test }} yaw ${{ matrix.yaw }}
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: sixseed-ewm-ewm-50-s02-data
+          run-id: 51336939541
+          github-token: ${{ github.token }}
+          path: old
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Recover original parked model and run controlled steady inflow
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TEST: ${{ matrix.test }}
+          YAW: ${{ matrix.yaw }}
+        run: |
+          @'
+          import os, pathlib, zipfile, hashlib, requests, re, subprocess, json, csv, statistics, math
+          P=pathlib.Path
+          test=os.environ['TEST']; yaw=int(os.environ['YAW'])
+          src=next(P('old').rglob('U50_1EWM50_S02_YM8.zip'))
+          assert hashlib.sha256(src.read_bytes()).hexdigest()=='073a314f510bc379779e678ea86b7c94546810f12bfdbb99bcfdd242c92caddf'
+          root=P('diagnostic'); root.mkdir()
+          with zipfile.ZipFile(src) as z:
+              for n in z.namelist():
+                  if n.startswith('native/case/') and not n.endswith(('.out','.outb','.sum')):
+                      p=root/n.removeprefix('native/case/')
+                      p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(z.read(n))
+          def setval(file,key,value):
+              p=root/file;s=p.read_text()
+              pat=r'(?m)^(\s*)\S+(\s+'+re.escape(key)+r'(?=\s|$))'
+              s,n=re.subn(pat,lambda m:m[1]+str(value)+m[2],s);assert n==1,(file,key,n)
+              p.write_text(s)
+          fst='DTU_10MW_RWT.fst';ed='DTU_10MW_RWT_ElastoDyn.dat';iw='DTU_10MW_InflowWind.dat'
+          for k,v in [('TMax',2),('TStart',0),('DT_Out',.05),('OutFileFmt',3)]:setval(fst,k,v)
+          for k,v in [('WindType',1),('HWindSpeed',50),('PLexp',0),('PropagationDir',0),('VFlowAng',8 if 'up8' in test else 0)]:setval(iw,k,v)
+          for k,v in [('NacYaw',yaw),('Azimuth',330 if 'az330' in test else 30),('RotSpeed',0)]:setval(ed,k,v)
+          if 'tilt0' in test:setval(ed,'ShftTilt',0)
+          for k in ('FlapDOF1','FlapDOF2','EdgeDOF','TwFADOF1','TwFADOF2','TwSSDOF1','TwSSDOF2'):setval(ed,k,'False')
+          exe=P('openfast.exe').resolve()
+          r=requests.get('https://api.github.com/repos/OpenFAST/openfast/releases/assets/161786442',headers={'Accept':'application/octet-stream','Authorization':'Bearer '+os.environ['GH_TOKEN']},timeout=180)
+          assert r.ok and hashlib.sha256(r.content).hexdigest()=='0cc8147fdda188365b8eacda8a831e74fafef59440d71185d66c3272af9e176a'
+          exe.write_bytes(r.content)
+          res=subprocess.run([str(exe),fst],cwd=root,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,timeout=900)
+          (root/'diagnostic.log').write_bytes(res.stdout)
+          assert res.returncode==0 and b'OpenFAST terminated normally' in res.stdout,res.stdout[-3000:]
+          lines=(root/'DTU_10MW_RWT.out').read_text().splitlines()
+          i=next(i for i,l in enumerate(lines) if l.split()[:1]==['Time'])
+          names=lines[i].split();a=[list(map(float,l.split())) for l in lines[i+2:] if l.strip()]
+          assert a[-1][0]>=1.99 and all(math.isfinite(x) for row in a for x in row)
+          rows=[x for x in a if x[0]>=1]
+          channels=['Wind1VelX','Wind1VelY','Wind1VelZ','RotSpeed','NacYaw','Azimuth']+['RtAero'+k+j+s for s in 'ih' for k in 'FM' for j in 'xyz']
+          m={k:statistics.mean(x[names.index(k)] for x in rows) for k in channels}
+          assert abs(m['NacYaw']-yaw)<.01 and abs(m['RotSpeed'])<.01
+          result={'scope':'rigid static uniform inflow diagnostic only, not IEC design or replacement of previous turbulent cases','test':test,'yaw':yaw,'mean_native_channels_SI':m}
+          (root/'result.json').write_text(json.dumps(result,indent=2))
+          print(json.dumps(result,indent=2))
+          '@ | Set-Content -Encoding utf8 diag.py
+          python diag.py
+          if ($LASTEXITCODE -ne 0) {throw "Diagnostic failed"}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: symmetry-${{ matrix.test }}-${{ matrix.yaw }}
+          path: |
+            diagnostic/result.json
+            diagnostic/diagnostic.log
+            diagnostic/DTU_10MW_RWT.out
+            diagnostic/DTU_10MW_RWT.fst
+            diagnostic/DTU_10MW_RWT_ElastoDyn.dat
+            diagnostic/DTU_10MW_InflowWind.dat
+          retention-days: 90
