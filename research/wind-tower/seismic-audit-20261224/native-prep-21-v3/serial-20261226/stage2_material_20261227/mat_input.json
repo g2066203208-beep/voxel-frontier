@@ -1,0 +1,23 @@
+{
+  "base_sha256": "5b650a41fc013712024e51d50e030fb96a6232293e33d6ffcb366c7e9cabebf7",
+  "input_sha256": "c5633eb77c7c1ce9acd0f19269508dafcd6aba056e6d0d5e9faca498574563c3",
+  "prior_initial_normalized_sha256": "25b69aa64aba40c5776bae9052ee2880a5f683c34e9b5250792adc914e5afcbd",
+  "before": "Q355_FLANGE_PLATE_T100",
+  "after": "Q420N_TEST_100",
+  "nominal_plate_mm": 100,
+  "fy_MPa": [
+    315,
+    360
+  ],
+  "only_other_changes": "three dynamic field blocks and monitoring labels 6150,6576",
+  "common_steps": [
+    "E_D05",
+    "W_114",
+    "WE_114_D05"
+  ],
+  "extra_labels": [
+    6150,
+    6576
+  ],
+  "input_reversible": true
+}
