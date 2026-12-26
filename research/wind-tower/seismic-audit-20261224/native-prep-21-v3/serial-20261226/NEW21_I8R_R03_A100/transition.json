@@ -1,0 +1,254 @@
+{
+  "case": "NEW21_I8R_R03_A100",
+  "frame_count": 1,
+  "frames": [
+    {
+      "frame": 218,
+      "time_s": 54.5,
+      "controls": [
+        {
+          "region": "FLANGE_R_GE_2P35",
+          "metric": "VM_max_MPa",
+          "element": 6672,
+          "ip": 8,
+          "value_MPa": 178.0301448667055,
+          "angle_deg": 319.89622891379213
+        },
+        {
+          "region": "FLANGE_R_LT_2P35",
+          "metric": "VM_max_MPa",
+          "element": 4908,
+          "ip": 8,
+          "value_MPa": 362.92144564184105,
+          "angle_deg": 139.89621581067615
+        },
+        {
+          "region": "CSEG_31",
+          "metric": "S1_max_MPa",
+          "element": 276,
+          "ip": 1,
+          "value_MPa": 30.209853634527732,
+          "angle_deg": 138.7499996790163
+        },
+        {
+          "region": "CSEG_31",
+          "metric": "S3_min_MPa",
+          "element": 275,
+          "ip": 1,
+          "value_MPa": -30.06181649580028,
+          "angle_deg": 138.7499993281482
+        },
+        {
+          "region": "SSEG_01",
+          "metric": "VM_max_MPa",
+          "element": 10,
+          "ip": 7,
+          "value_MPa": 157.81208165550598,
+          "angle_deg": 318.15332830189885
+        }
+      ],
+      "cuts": [
+        {
+          "cut": "CUT120",
+          "part": "CSEG_31",
+          "height_m": 109.549999994,
+          "dMx_MNm": -64.44861399330222,
+          "dMz_MNm": -76.42875136316235,
+          "dM_horizontal_MNm": 99.97488624944647
+        },
+        {
+          "cut": "CUT121",
+          "part": "CSEG_31",
+          "height_m": 110.249999984,
+          "dMx_MNm": -63.59308151762529,
+          "dMz_MNm": -75.76380055394858,
+          "dM_horizontal_MNm": 98.91528441694861
+        },
+        {
+          "cut": "CUT122",
+          "part": "CSEG_31",
+          "height_m": 110.94999994,
+          "dMx_MNm": -62.71290673005762,
+          "dMz_MNm": -75.06067891900486,
+          "dM_horizontal_MNm": 97.81111486081143
+        },
+        {
+          "cut": "CUT123",
+          "part": "CSEG_31",
+          "height_m": 111.649999925,
+          "dMx_MNm": -61.80925143086696,
+          "dMz_MNm": -74.31957409422051,
+          "dM_horizontal_MNm": 96.66324356233068
+        },
+        {
+          "cut": "CUT124",
+          "part": "FLANGE_SOLID",
+          "height_m": 112.0200001,
+          "dMx_MNm": -60.97171800337584,
+          "dMz_MNm": -73.48260986487617,
+          "dM_horizontal_MNm": 95.4842623097481
+        },
+        {
+          "cut": "CUT125",
+          "part": "FLANGE_SOLID",
+          "height_m": 112.0500001,
+          "dMx_MNm": -60.84115589609601,
+          "dMz_MNm": -73.34852178618267,
+          "dM_horizontal_MNm": 95.29770143603241
+        },
+        {
+          "cut": "CUT126",
+          "part": "FLANGE_SOLID",
+          "height_m": 112.0800001,
+          "dMx_MNm": -60.69000873188681,
+          "dMz_MNm": -73.18965694029333,
+          "dM_horizontal_MNm": 95.07893059408234
+        },
+        {
+          "cut": "CUT127",
+          "part": "SSEG_01",
+          "height_m": 113.4875000005,
+          "dMx_MNm": -59.17982846675315,
+          "dMz_MNm": -71.9759593622691,
+          "dM_horizontal_MNm": 93.18149399678747
+        },
+        {
+          "cut": "CUT128",
+          "part": "SSEG_01",
+          "height_m": 116.3125,
+          "dMx_MNm": -55.571860910033855,
+          "dMz_MNm": -68.81578504714578,
+          "dM_horizontal_MNm": 88.45249570622144
+        },
+        {
+          "cut": "CUT129",
+          "part": "SSEG_01",
+          "height_m": 119.1875,
+          "dMx_MNm": -51.904326614385866,
+          "dMz_MNm": -65.53765422661458,
+          "dM_horizontal_MNm": 83.60169401884232
+        },
+        {
+          "cut": "CUT130",
+          "part": "SSEG_01",
+          "height_m": 122.0625,
+          "dMx_MNm": -48.197673817077856,
+          "dMz_MNm": -62.1340543276533,
+          "dM_horizontal_MNm": 78.63622872804369
+        }
+      ],
+      "PT_total_MN": 48.885339538560004,
+      "rotation_differences_rad": {
+        "C31U_to_FL_L": 5.297190298031283e-06,
+        "FL_U_to_S01L": 7.929483558108541e-06
+      }
+    }
+  ],
+  "PT_envelope_MN": [
+    48.874378277095,
+    48.92706466615843
+  ],
+  "ring_rotation_differences": {
+    "C31U_to_FL_L": {
+      "rad": 5.297190298031283e-06,
+      "t_s": 54.5
+    },
+    "FL_U_to_S01L": {
+      "rad": 7.929483558108541e-06,
+      "t_s": 54.5
+    }
+  },
+  "scope": "Each event contains concurrent bending increments at distinct heights using approximate section integration with intersecting tendons. Independent peaks are not combined. Fitted rotations between tied sampling rings do not measure slip or opening.",
+  "frame": 218,
+  "time_s": 54.5,
+  "cuts": [
+    {
+      "cut": "CUT120",
+      "part": "CSEG_31",
+      "height_m": 109.549999994,
+      "dMx_MNm": -64.44861399330222,
+      "dMz_MNm": -76.42875136316235,
+      "dM_horizontal_MNm": 99.97488624944647
+    },
+    {
+      "cut": "CUT121",
+      "part": "CSEG_31",
+      "height_m": 110.249999984,
+      "dMx_MNm": -63.59308151762529,
+      "dMz_MNm": -75.76380055394858,
+      "dM_horizontal_MNm": 98.91528441694861
+    },
+    {
+      "cut": "CUT122",
+      "part": "CSEG_31",
+      "height_m": 110.94999994,
+      "dMx_MNm": -62.71290673005762,
+      "dMz_MNm": -75.06067891900486,
+      "dM_horizontal_MNm": 97.81111486081143
+    },
+    {
+      "cut": "CUT123",
+      "part": "CSEG_31",
+      "height_m": 111.649999925,
+      "dMx_MNm": -61.80925143086696,
+      "dMz_MNm": -74.31957409422051,
+      "dM_horizontal_MNm": 96.66324356233068
+    },
+    {
+      "cut": "CUT124",
+      "part": "FLANGE_SOLID",
+      "height_m": 112.0200001,
+      "dMx_MNm": -60.97171800337584,
+      "dMz_MNm": -73.48260986487617,
+      "dM_horizontal_MNm": 95.4842623097481
+    },
+    {
+      "cut": "CUT125",
+      "part": "FLANGE_SOLID",
+      "height_m": 112.0500001,
+      "dMx_MNm": -60.84115589609601,
+      "dMz_MNm": -73.34852178618267,
+      "dM_horizontal_MNm": 95.29770143603241
+    },
+    {
+      "cut": "CUT126",
+      "part": "FLANGE_SOLID",
+      "height_m": 112.0800001,
+      "dMx_MNm": -60.69000873188681,
+      "dMz_MNm": -73.18965694029333,
+      "dM_horizontal_MNm": 95.07893059408234
+    },
+    {
+      "cut": "CUT127",
+      "part": "SSEG_01",
+      "height_m": 113.4875000005,
+      "dMx_MNm": -59.17982846675315,
+      "dMz_MNm": -71.9759593622691,
+      "dM_horizontal_MNm": 93.18149399678747
+    },
+    {
+      "cut": "CUT128",
+      "part": "SSEG_01",
+      "height_m": 116.3125,
+      "dMx_MNm": -55.571860910033855,
+      "dMz_MNm": -68.81578504714578,
+      "dM_horizontal_MNm": 88.45249570622144
+    },
+    {
+      "cut": "CUT129",
+      "part": "SSEG_01",
+      "height_m": 119.1875,
+      "dMx_MNm": -51.904326614385866,
+      "dMz_MNm": -65.53765422661458,
+      "dM_horizontal_MNm": 83.60169401884232
+    },
+    {
+      "cut": "CUT130",
+      "part": "SSEG_01",
+      "height_m": 122.0625,
+      "dMx_MNm": -48.197673817077856,
+      "dMz_MNm": -62.1340543276533,
+      "dM_horizontal_MNm": 78.63622872804369
+    }
+  ]
+}
