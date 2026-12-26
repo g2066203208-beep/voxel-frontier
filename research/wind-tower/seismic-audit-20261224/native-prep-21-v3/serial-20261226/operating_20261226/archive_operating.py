@@ -39,7 +39,7 @@ if sys.argv[1]=='logs':
 else:
  for step in sys.argv[1:]:
   if step=='report':
-   pack('report',sorted([x for x in P().iterdir() if x.is_file() and (x.suffix in ('.py','.svg','.md','.pdf') or x.name.startswith('native_') and x.suffix in ('.json','.csv') or x.name=='history_exact.npz')]))
+   pack('report',sorted([x for x in P().iterdir() if x.is_file() and (x.suffix in ('.py','.svg','.md','.pdf') or x.name.startswith('native_') and x.suffix in ('.json','.csv') or x.name in ('history_exact.npz','whole_frames.npz','key.out','readok.out','read0.out','read1.out','read2.out'))]))
   else:
    folder=P(step)
    assert step in ('WE_114_D05','E_D05','W_114') and (folder/'critical.npz').exists()
