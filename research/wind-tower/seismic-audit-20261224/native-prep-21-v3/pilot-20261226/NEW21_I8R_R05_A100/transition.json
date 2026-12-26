@@ -1,0 +1,110 @@
+{
+  "case": "NEW21_I8R_R05_A100",
+  "frame": 234,
+  "time_s": 58.5,
+  "cuts": [
+    {
+      "cut": "CUT120",
+      "part": "CSEG_31",
+      "height_m": 109.549999994,
+      "dMx_MNm": -356.47775592789964,
+      "dMz_MNm": -66.02167211451811,
+      "dM_horizontal_MNm": 362.5400000830089
+    },
+    {
+      "cut": "CUT121",
+      "part": "CSEG_31",
+      "height_m": 110.249999984,
+      "dMx_MNm": -351.63377857522204,
+      "dMz_MNm": -65.48015283280564,
+      "dM_horizontal_MNm": 357.6785772870607
+    },
+    {
+      "cut": "CUT122",
+      "part": "CSEG_31",
+      "height_m": 110.94999994,
+      "dMx_MNm": -346.68391399346984,
+      "dMz_MNm": -64.90460884216093,
+      "dM_horizontal_MNm": 352.7071653238498
+    },
+    {
+      "cut": "CUT123",
+      "part": "CSEG_31",
+      "height_m": 111.649999925,
+      "dMx_MNm": -341.635034819851,
+      "dMz_MNm": -64.29514593213977,
+      "dM_horizontal_MNm": 347.63251114761397
+    },
+    {
+      "cut": "CUT124",
+      "part": "FLANGE_SOLID",
+      "height_m": 112.0200001,
+      "dMx_MNm": -336.98893364524645,
+      "dMz_MNm": -63.57451455941842,
+      "dM_horizontal_MNm": 342.9333175718364
+    },
+    {
+      "cut": "CUT125",
+      "part": "FLANGE_SOLID",
+      "height_m": 112.0500001,
+      "dMx_MNm": -336.2638305267371,
+      "dMz_MNm": -63.47439701795758,
+      "dM_horizontal_MNm": 342.20222500344363
+    },
+    {
+      "cut": "CUT126",
+      "part": "FLANGE_SOLID",
+      "height_m": 112.0800001,
+      "dMx_MNm": -335.42464538459643,
+      "dMz_MNm": -63.35320618130548,
+      "dM_horizontal_MNm": 341.35512514803884
+    },
+    {
+      "cut": "CUT127",
+      "part": "SSEG_01",
+      "height_m": 113.4875000005,
+      "dMx_MNm": -327.2092783883742,
+      "dMz_MNm": -62.343684699654524,
+      "dM_horizontal_MNm": 333.09555218491056
+    },
+    {
+      "cut": "CUT128",
+      "part": "SSEG_01",
+      "height_m": 116.3125,
+      "dMx_MNm": -307.5908029489005,
+      "dMz_MNm": -59.73977126559953,
+      "dM_horizontal_MNm": 313.33838310940376
+    },
+    {
+      "cut": "CUT129",
+      "part": "SSEG_01",
+      "height_m": 119.1875,
+      "dMx_MNm": -287.77469942572907,
+      "dMz_MNm": -57.05019038940463,
+      "dM_horizontal_MNm": 293.37518956625496
+    },
+    {
+      "cut": "CUT130",
+      "part": "SSEG_01",
+      "height_m": 122.0625,
+      "dMx_MNm": -267.85454924273995,
+      "dMz_MNm": -54.273785257481705,
+      "dM_horizontal_MNm": 273.29782896358074
+    }
+  ],
+  "PT_envelope_MN": [
+    48.877372778079994,
+    48.928034098999994
+  ],
+  "ring_rotation_differences": {
+    "C31U_to_FL_L": {
+      "rad": 1.886346111056436e-05,
+      "t_s": 58.5
+    },
+    "FL_U_to_S01L": {
+      "rad": 2.8588849981904063e-05,
+      "t_s": 58.5
+    }
+  },
+  "scope": "Simultaneous bending increments at distinct heights, approximate integration with intersecting tendons. No equality of cuts implied. Rotation differences are fitted from nodal displacements across tied sampling rings and do not measure opening or slip."
+}
