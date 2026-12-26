@@ -1,0 +1,119 @@
+{
+  "case": "NEW21_I8R_R03_A100",
+  "analysis": "single linear modal research screen, not code approval",
+  "input_sha256": "53987c0a2136d60328ab24e7f431ac815a825792156faed388fa5fb6b8b080e4",
+  "inp_sha256": "d9af0d7e0a882dfa5cd76c38f41ce8f9966a51475c49aa320a77afa0c3e84053",
+  "odb_sha256": "23ef71210496b3c3327b6cc90c4880522e4c08d30427b1e20b86fa54aace9880",
+  "odb_retained": true,
+  "solver": "Abaqus 2025",
+  "time_s": 239.995,
+  "field_frames": 961,
+  "counts": {
+    "section_resultants": 137423,
+    "ring_history": 69192,
+    "joint_ring_differences": 1922,
+    "base_reactions": 2883,
+    "region_stress_frames": 34596,
+    "PT_stress_frames": 961
+  },
+  "rna": {
+    "history_region": "Node ASSEMBLY.1",
+    "samples": 48000,
+    "last_s": 239.9949951171875,
+    "U_peak_m": 2.1946082135336056,
+    "A_peak_mps2": 2.870345651070505,
+    "U_peak_s": 54.45000076293945,
+    "A_peak_s": 54.529998779296875,
+    "event_onset_s": 0.0,
+    "event_U_peak_m": 2.1946082135336056,
+    "event_A_peak_mps2": 2.870345651070505
+  },
+  "sampled_base_horizontal_delta_shear_MN": {
+    "value": 3.3545451050855486,
+    "time_s": 67.75
+  },
+  "sampled_base_horizontal_delta_moment_MNm": {
+    "value": 329.255996185468,
+    "time_s": 54.0
+  },
+  "max_time_grid_error_s": {
+    "RNA": 7.2999999929379555e-06,
+    "field": 4.8828125045474735e-06,
+    "plate_history": 6.103515630684342e-06
+  },
+  "flange_sampling": {
+    "history_frames": 4801,
+    "selected_IP": 48,
+    "shared_frames": 961,
+    "max_abs_tensor_difference_MPa_at_joint_events": 0.0,
+    "total_VM_peak_MPa_at_0p05s": {
+      "value": 354.0848598014797,
+      "time_s": 77.0999984741211
+    },
+    "total_VM_peak_MPa_at_0p25s": {
+      "value": 353.0066144512106,
+      "time_s": 77.0
+    },
+    "selected_48_envelope_gap_pct": 0.3045160843289368,
+    "worst_individual_gap_pct": 3.814881167443802,
+    "worst_individual_element_ip": [
+      6546,
+      4
+    ],
+    "limit": "Same 48 points sampled at 0.05 s and common field instants only. No bound on other points or continuous-time peaks."
+  },
+  "critical_fields": [
+    [
+      "FLANGE_R_GE_2P35",
+      "VM_max_MPa",
+      218,
+      54.5,
+      6672,
+      8,
+      178.0301448667055,
+      319.89622891379213
+    ],
+    [
+      "FLANGE_R_LT_2P35",
+      "VM_max_MPa",
+      218,
+      54.5,
+      4908,
+      8,
+      362.92144564184105,
+      139.89621581067615
+    ],
+    [
+      "CSEG_31",
+      "S1_max_MPa",
+      218,
+      54.5,
+      276,
+      1,
+      30.209853634527732,
+      138.7499996790163
+    ],
+    [
+      "CSEG_31",
+      "S3_min_MPa",
+      218,
+      54.5,
+      275,
+      1,
+      -30.06181649580028,
+      138.7499993281482
+    ],
+    [
+      "SSEG_01",
+      "VM_max_MPa",
+      218,
+      54.5,
+      10,
+      7,
+      157.81208165550598,
+      318.15332830189885
+    ]
+  ],
+  "joint_file_sha256": "2a240c9fc8cbdb4c8407a4c6192bfd407f2710548cb4ae9776116b443dfd1b18",
+  "note": "Stress = gravity tensor + modal increment once. No linear exceedance interpreted as cracking, yielding, or contact opening."
+}
