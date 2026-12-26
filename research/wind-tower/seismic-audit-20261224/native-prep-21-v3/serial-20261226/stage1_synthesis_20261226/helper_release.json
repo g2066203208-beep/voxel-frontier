@@ -1,0 +1,31 @@
+{
+  "when": "2026-12-26T21:26:31.0247900+08:00",
+  "bytes_released": 3751312128.0,
+  "files": [
+    {
+      "batch": "stage1_synthesis_20261226",
+      "name": "run.sim",
+      "bytes": 1854636518,
+      "sha256": "d845a2af60706c978bfc69ef145f088b798017ce68ce2ffcde1f0b116e36d7d8"
+    },
+    {
+      "batch": "stage1_synthesis_20261226",
+      "name": "run_dc.odb",
+      "bytes": 47913616,
+      "sha256": "2aae9ca471e8c752d499779b5b2dc33a1beeebec08bccf699037c359a911eb91"
+    },
+    {
+      "batch": "mesh_20261226",
+      "name": "run.sim",
+      "bytes": 1801135706,
+      "sha256": "a533c69a928c5121f113a56b3a9d397776cd06b97e0e9818943c284c2d3286b4"
+    },
+    {
+      "batch": "mesh_20261226",
+      "name": "run_dc.odb",
+      "bytes": 47626288,
+      "sha256": "04f0ad4da5cee9ae9185d73c3c1527ee6733f69316b7517134a7767302a19ed6"
+    }
+  ],
+  "retained": "Both production run.odb retained."
+}
