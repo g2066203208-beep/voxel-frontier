@@ -1,0 +1,41 @@
+{
+  "source_sha256": "5b650a41fc013712024e51d50e030fb96a6232293e33d6ffcb366c7e9cabebf7",
+  "refined_sha256": "8ab1d5e0b41feef7b76d86917f24855029f011f8552e96ad72bbcd3819f1559b",
+  "same_combination_step_sha256": "7779d612015b97775490b1a6b8c874ac92012e29eb0ee462b5778c8e7398d34c",
+  "same_amplitudes_prestress_gravity_modal_sha256": "2e5e4eaaf2381151ac5a7885d731a2eb29b6c196fbd2589055313de961640e08",
+  "plate_elements": [
+    6912,
+    13824
+  ],
+  "plate_nodes": [
+    10368,
+    18144
+  ],
+  "volume_m3": [
+    1.1271757070806823,
+    1.1271757070806823
+  ],
+  "layers": [
+    3,
+    6
+  ],
+  "original_top_samples": [
+    4849,
+    4992,
+    6082,
+    6114,
+    6546,
+    6756
+  ],
+  "refined_top_samples": [
+    11761,
+    11904,
+    12994,
+    13026,
+    13458,
+    13668
+  ],
+  "lower_child_offset": 0,
+  "upper_child_offset": 6912,
+  "top_bottom_connectivity_unchanged": true
+}
