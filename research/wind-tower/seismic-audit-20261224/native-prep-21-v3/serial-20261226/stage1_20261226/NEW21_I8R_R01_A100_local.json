@@ -1,0 +1,476 @@
+{
+  "pilot_results.json": {
+    "case": "NEW21_I8R_R01_A100",
+    "analysis": "single linear modal research screen, not code approval",
+    "input_sha256": "6dfaa9f8cafc7d1c6a9031b3d6aa30f4c6044a01ae15f2c366723af9c208e82d",
+    "inp_sha256": "1526fccff703fe2d0f53d0c8a65ad073ed432bcb691a20e8b2f7d03830bcda2c",
+    "odb_sha256": "ffe86792053673925129797091e357e2790c05559b9a20e25bb11e6c2a22794a",
+    "odb_retained": true,
+    "solver": "Abaqus 2025",
+    "time_s": 71.895,
+    "field_frames": 289,
+    "counts": {
+      "section_resultants": 41327,
+      "ring_history": 20808,
+      "joint_ring_differences": 578,
+      "base_reactions": 867,
+      "region_stress_frames": 10404,
+      "PT_stress_frames": 289
+    },
+    "rna": {
+      "history_region": "Node ASSEMBLY.1",
+      "samples": 14380,
+      "last_s": 71.8949966430664,
+      "U_peak_m": 0.025294751539815728,
+      "A_peak_mps2": 1.1474203188028425,
+      "U_peak_s": 24.545000076293945,
+      "A_peak_s": 21.46500015258789,
+      "event_onset_s": 0,
+      "event_U_peak_m": 0.025294751539815728,
+      "event_A_peak_mps2": 1.1474203188028425
+    },
+    "sampled_base_horizontal_delta_shear_MN": {
+      "value": 2.3613344986246303,
+      "time_s": 22.5
+    },
+    "sampled_base_horizontal_delta_moment_MNm": {
+      "value": 61.22581607357578,
+      "time_s": 22.5
+    },
+    "max_time_grid_error_s": {
+      "RNA": 0.000003660000004401809,
+      "field": 0.0000033569335897709607,
+      "plate_history": 0.0000033569335897709607
+    },
+    "flange_sampling": {
+      "history_frames": 1439,
+      "selected_IP": 48,
+      "shared_frames": 289,
+      "max_abs_tensor_difference_MPa_at_joint_events": 0,
+      "total_VM_peak_MPa_at_0p05s": {
+        "value": 322.5369548908009,
+        "time_s": 20.799999237060547
+      },
+      "total_VM_peak_MPa_at_0p25s": {
+        "value": 322.0978630028254,
+        "time_s": 22.5
+      },
+      "selected_48_envelope_gap_pct": 0.13613692363536078,
+      "worst_individual_gap_pct": 9.617870556134681,
+      "worst_individual_element_ip": [
+        6756,
+        8
+      ],
+      "limit": "Same 48 points sampled at 0.05 s and common field instants only. No bound on other points or continuous-time peaks."
+    },
+    "critical_fields": [
+      [
+        "FLANGE_R_GE_2P35",
+        "VM_max_MPa",
+        86,
+        21.5,
+        6648,
+        8,
+        87.90907267595938,
+        279.8961978255031
+      ],
+      [
+        "FLANGE_R_LT_2P35",
+        "VM_max_MPa",
+        90,
+        22.5,
+        6064,
+        6,
+        323.20468921644255,
+        26.971763922295217
+      ],
+      [
+        "CSEG_31",
+        "S1_max_MPa",
+        86,
+        21.5,
+        294,
+        1,
+        11.595572301699182,
+        116.25000010341749
+      ],
+      [
+        "CSEG_31",
+        "S3_min_MPa",
+        86,
+        21.5,
+        311,
+        1,
+        -28.453442262016186,
+        93.75000027622056
+      ],
+      [
+        "SSEG_01",
+        "VM_max_MPa",
+        86,
+        21.5,
+        18,
+        3,
+        47.32122452713337,
+        296.8466721839985
+      ]
+    ],
+    "joint_file_sha256": "ccac84f91713e79a0d636302fdd7a2db71525d79c13a474ebcd1db270b2d8799",
+    "note": "Stress = gravity tensor + modal increment once. No linear exceedance interpreted as cracking, yielding, or contact opening."
+  },
+  "field_receipt.json": {
+    "key": "NEW21_I8R_R01_A100",
+    "inp": "1526fccff703fe2d0f53d0c8a65ad073ed432bcb691a20e8b2f7d03830bcda2c",
+    "source_odb": "ffe86792053673925129797091e357e2790c05559b9a20e25bb11e6c2a22794a",
+    "units": "SI; U,A relative; gravity state and separate dynamic stress increments. Mesh in run.inp. Only saved frames nearest RNA peaks.",
+    "frames": {
+      "gravity": 1,
+      "f0082": 20.5,
+      "f0084": 21,
+      "f0086": 21.5,
+      "f0090": 22.5,
+      "f0098": 24.5
+    },
+    "mapping": "Each dataset has IP or node IDs in corresponding *_ids at first appearance, separately for gravity and dynamic frames, with order checked thereafter. Use the original run.inp local node and element labels.",
+    "bytes": 14434649,
+    "sha256": "100b1457bb427371aea67181e2207f715f19f9b199ed9d838f903414f59deb1d",
+    "parts": [
+      {
+        "name": "NEW21_I8R_R01_A100_fields.zip",
+        "sha256": "100b1457bb427371aea67181e2207f715f19f9b199ed9d838f903414f59deb1d",
+        "bytes": 14434649
+      }
+    ]
+  },
+  "modal_checks.json": {
+    "solver": "Abaqus 2025",
+    "wallclock_seconds": 359,
+    "counts": {
+      "ERROR MESSAGES": 0,
+      "WARNING MESSAGES DURING ANALYSIS": 0,
+      "WARNING MESSAGES DURING USER INPUT PROCESSING": 12,
+      "CUTBACKS IN AUTOMATIC INCREMENTATION": 0
+    },
+    "total_model_mass_kg": 2485357,
+    "gravity_mps2": 9.81,
+    "weight_N": 24381352.17,
+    "support_Y_N": 24381350,
+    "abs_difference_N": 2.1700000017881393,
+    "mode_count": 30,
+    "first_four_Hz": [
+      0.14917,
+      0.14969,
+      0.52572,
+      0.57454
+    ],
+    "effective_mass_kg_XYZ": [
+      2183900,
+      1735600,
+      2163340
+    ],
+    "percent_of_printed_total_mass_XYZ": [
+      87.87067612419463,
+      69.83302599988653,
+      87.0434307827809
+    ],
+    "modal_note": "Denominator is the total mass printed by Abaqus. This ratio is a screening diagnostic. No effective mass limit or modal convergence is asserted.",
+    "material_damping_keywords": 7,
+    "damping_note": "Material-level coefficients are recorded as supplied. The composite modal damping column alone does not establish the effective damping of this SIM transient.",
+    "evidence": {
+      "run.sta": "92918adac01eb6056b081109d70e6c0d812cdd683fba3a2ec1f04eb8bf2344d2",
+      "run.msg": "f85381da8a78e6d01ee3e3456dc0d421705be9fd366bc47bd5b45c7996ff6f88",
+      "run.dat": "27934444fc58c68d982286d7de365c666ac163ff1c8e3efd394ecb9a22d8d303",
+      "solve_console.log": "4968a85f75b76d24cfd212003ec7a75694891f9f8a4d04fb08f39a170a246523",
+      "verified/initial.json": "a02793a8be41149b18477c84a6395ea715d670f62e85f470c195473c390836dc"
+    }
+  },
+  "transition.json": {
+    "case": "NEW21_I8R_R01_A100",
+    "frame_count": 2,
+    "frames": [
+      {
+        "frame": 86,
+        "time_s": 21.5,
+        "controls": [
+          {
+            "region": "FLANGE_R_GE_2P35",
+            "metric": "VM_max_MPa",
+            "element": 6648,
+            "ip": 8,
+            "value_MPa": 87.90907267595938,
+            "angle_deg": 279.8961978255031
+          },
+          {
+            "region": "CSEG_31",
+            "metric": "S1_max_MPa",
+            "element": 294,
+            "ip": 1,
+            "value_MPa": 11.595572301699182,
+            "angle_deg": 116.25000010341749
+          },
+          {
+            "region": "CSEG_31",
+            "metric": "S3_min_MPa",
+            "element": 311,
+            "ip": 1,
+            "value_MPa": -28.453442262016186,
+            "angle_deg": 93.75000027622056
+          },
+          {
+            "region": "SSEG_01",
+            "metric": "VM_max_MPa",
+            "element": 18,
+            "ip": 3,
+            "value_MPa": 47.32122452713337,
+            "angle_deg": 296.8466721839985
+          }
+        ],
+        "cuts": [
+          {
+            "cut": "CUT120",
+            "part": "CSEG_31",
+            "height_m": 109.549999994,
+            "dMx_MNm": -10.51849214088523,
+            "dMz_MNm": -8.896031394829992,
+            "dM_horizontal_MNm": 13.775995481113705
+          },
+          {
+            "cut": "CUT121",
+            "part": "CSEG_31",
+            "height_m": 110.249999984,
+            "dMx_MNm": -10.782518082681879,
+            "dMz_MNm": -8.909394019366,
+            "dM_horizontal_MNm": 13.987136876275871
+          },
+          {
+            "cut": "CUT122",
+            "part": "CSEG_31",
+            "height_m": 110.94999994,
+            "dMx_MNm": -11.023914963997754,
+            "dMz_MNm": -8.896630989413458,
+            "dM_horizontal_MNm": 14.166041934684701
+          },
+          {
+            "cut": "CUT123",
+            "part": "CSEG_31",
+            "height_m": 111.649999925,
+            "dMx_MNm": -11.241341323745882,
+            "dMz_MNm": -8.856822878716434,
+            "dM_horizontal_MNm": 14.311221690055383
+          },
+          {
+            "cut": "CUT124",
+            "part": "FLANGE_SOLID",
+            "height_m": 112.0200001,
+            "dMx_MNm": -11.274002281407164,
+            "dMz_MNm": -8.771628148935436,
+            "dM_horizontal_MNm": 14.284417657866577
+          },
+          {
+            "cut": "CUT125",
+            "part": "FLANGE_SOLID",
+            "height_m": 112.0500001,
+            "dMx_MNm": -11.27560943230402,
+            "dMz_MNm": -8.761808918893829,
+            "dM_horizontal_MNm": 14.279659085603928
+          },
+          {
+            "cut": "CUT126",
+            "part": "FLANGE_SOLID",
+            "height_m": 112.0800001,
+            "dMx_MNm": -11.273561666594533,
+            "dMz_MNm": -8.74936336592822,
+            "dM_horizontal_MNm": 14.27040826183878
+          },
+          {
+            "cut": "CUT127",
+            "part": "SSEG_01",
+            "height_m": 113.4875000005,
+            "dMx_MNm": -11.593334969315745,
+            "dMz_MNm": -8.516355920025918,
+            "dM_horizontal_MNm": 14.385191478298779
+          },
+          {
+            "cut": "CUT128",
+            "part": "SSEG_01",
+            "height_m": 116.3125,
+            "dMx_MNm": -12.076193214272944,
+            "dMz_MNm": -7.914636574829142,
+            "dM_horizontal_MNm": 14.438695046993516
+          },
+          {
+            "cut": "CUT129",
+            "part": "SSEG_01",
+            "height_m": 119.1875,
+            "dMx_MNm": -12.45242196048032,
+            "dMz_MNm": -7.18543113796522,
+            "dM_horizontal_MNm": 14.376829738168729
+          },
+          {
+            "cut": "CUT130",
+            "part": "SSEG_01",
+            "height_m": 122.0625,
+            "dMx_MNm": -12.694013724635333,
+            "dMz_MNm": -6.333975873164262,
+            "dM_horizontal_MNm": 14.186515950121692
+          }
+        ],
+        "PT_total_MN": 48.90080384265123,
+        "rotation_differences_rad": {
+          "C31U_to_FL_L": 8.712104578205455e-7,
+          "FL_U_to_S01L": 0.0000011456244913396654
+        }
+      },
+      {
+        "frame": 90,
+        "time_s": 22.5,
+        "controls": [
+          {
+            "region": "FLANGE_R_LT_2P35",
+            "metric": "VM_max_MPa",
+            "element": 6064,
+            "ip": 6,
+            "value_MPa": 323.20468921644255,
+            "angle_deg": 26.971763922295217
+          }
+        ],
+        "cuts": [
+          {
+            "cut": "CUT120",
+            "part": "CSEG_31",
+            "height_m": 109.549999994,
+            "dMx_MNm": 6.938409917305454,
+            "dMz_MNm": -15.522545434732637,
+            "dM_horizontal_MNm": 17.002674758810794
+          },
+          {
+            "cut": "CUT121",
+            "part": "CSEG_31",
+            "height_m": 110.249999984,
+            "dMx_MNm": 7.182885110289766,
+            "dMz_MNm": -15.680367285219392,
+            "dM_horizontal_MNm": 17.247253598964704
+          },
+          {
+            "cut": "CUT122",
+            "part": "CSEG_31",
+            "height_m": 110.94999994,
+            "dMx_MNm": 7.40422070206995,
+            "dMz_MNm": -15.79693950608603,
+            "dM_horizontal_MNm": 17.446082137944405
+          },
+          {
+            "cut": "CUT123",
+            "part": "CSEG_31",
+            "height_m": 111.649999925,
+            "dMx_MNm": 7.601398543726772,
+            "dMz_MNm": -15.870625217447225,
+            "dM_horizontal_MNm": 17.5971021652215
+          },
+          {
+            "cut": "CUT124",
+            "part": "FLANGE_SOLID",
+            "height_m": 112.0200001,
+            "dMx_MNm": 7.64598006616035,
+            "dMz_MNm": -15.793847164362365,
+            "dM_horizontal_MNm": 17.547268147018173
+          },
+          {
+            "cut": "CUT125",
+            "part": "FLANGE_SOLID",
+            "height_m": 112.0500001,
+            "dMx_MNm": 7.650281069606533,
+            "dMz_MNm": -15.784129684414347,
+            "dM_horizontal_MNm": 17.540397667624024
+          },
+          {
+            "cut": "CUT126",
+            "part": "FLANGE_SOLID",
+            "height_m": 112.0800001,
+            "dMx_MNm": 7.652152309445362,
+            "dMz_MNm": -15.769532504393794,
+            "dM_horizontal_MNm": 17.52808005384738
+          },
+          {
+            "cut": "CUT127",
+            "part": "SSEG_01",
+            "height_m": 113.4875000005,
+            "dMx_MNm": 7.907153770800267,
+            "dMz_MNm": -15.685821085372615,
+            "dM_horizontal_MNm": 17.566105540995732
+          },
+          {
+            "cut": "CUT128",
+            "part": "SSEG_01",
+            "height_m": 116.3125,
+            "dMx_MNm": 8.298316768714633,
+            "dMz_MNm": -15.287377223547779,
+            "dM_horizontal_MNm": 17.394423346836707
+          },
+          {
+            "cut": "CUT129",
+            "part": "SSEG_01",
+            "height_m": 119.1875,
+            "dMx_MNm": 8.589269723315766,
+            "dMz_MNm": -14.694706363759359,
+            "dM_horizontal_MNm": 17.020868059443345
+          },
+          {
+            "cut": "CUT130",
+            "part": "SSEG_01",
+            "height_m": 122.0625,
+            "dMx_MNm": 8.765655164134495,
+            "dMz_MNm": -13.900435760473838,
+            "dM_horizontal_MNm": 16.433466608953136
+          }
+        ],
+        "PT_total_MN": 48.899192929857804,
+        "rotation_differences_rad": {
+          "C31U_to_FL_L": 0.0000010809494966803473,
+          "FL_U_to_S01L": 0.000001412085902442787
+        }
+      }
+    ],
+    "PT_envelope_MN": [
+      48.885362759554994,
+      48.92034069546776
+    ],
+    "ring_rotation_differences": {
+      "C31U_to_FL_L": {
+        "rad": 0.0000010809494966803473,
+        "t_s": 22.5
+      },
+      "FL_U_to_S01L": {
+        "rad": 0.000001412085902442787,
+        "t_s": 22.5
+      }
+    },
+    "scope": "Each event contains concurrent bending increments at distinct heights using approximate section integration with intersecting tendons. Independent peaks are not combined. Fitted rotations between tied sampling rings do not measure slip or opening."
+  },
+  "local_archives.json": [
+    {
+      "name": "NEW21_I8R_R01_A100_pilot.zip",
+      "sha256": "e3a9e026cf83a67d0d46c14a734211abf858d625d2823c3236233be1398e65cb",
+      "bytes": 12909344,
+      "parts": [
+        {
+          "name": "NEW21_I8R_R01_A100_pilot.zip",
+          "sha256": "e3a9e026cf83a67d0d46c14a734211abf858d625d2823c3236233be1398e65cb",
+          "bytes": 12909344
+        }
+      ]
+    },
+    {
+      "name": "NEW21_I8R_R01_A100_joint.zip",
+      "sha256": "ccac84f91713e79a0d636302fdd7a2db71525d79c13a474ebcd1db270b2d8799",
+      "bytes": 14254950,
+      "parts": [
+        {
+          "name": "NEW21_I8R_R01_A100_joint.zip",
+          "sha256": "ccac84f91713e79a0d636302fdd7a2db71525d79c13a474ebcd1db270b2d8799",
+          "bytes": 14254950
+        }
+      ]
+    }
+  ]
+}
