@@ -1,0 +1,69 @@
+{
+  "phase": "RESEARCH_SCREEN_STARTED",
+  "captured_at": "2026-12-26T16:33:18.232385+08:00",
+  "workflow": "51583382256",
+  "artifact": "17767700935",
+  "model": "A100",
+  "case": "NEW21_I8R_R04",
+  "formal_code_or_site_acceptance": false,
+  "source_record": "INT-20230206_0000222.TK.4412..HN.manual (Paolucci et al 2011)",
+  "scale": 2.5158235394576702,
+  "samples": 22500,
+  "dt_s": 0.005,
+  "duration_s": 112.495,
+  "axis": [
+    "X east",
+    "Z south"
+  ],
+  "abs_component_peaks_mps2": [
+    3.1777214919565697,
+    4.0
+  ],
+  "max_base_motion_difference": 0,
+  "analysis": "PT_BALANCE / Gravity / MODAL_30 / linear modal transient. No vertical base input.",
+  "native_dc_completed": true,
+  "dc_errors": 0,
+  "dc_warning_count": 12,
+  "dc_warnings": [
+    " ***WARNING: in keyword *ROTARYINERTIA, file \"run.inp\", line 55725: Orientation \n             parameter is ignored while writing data to the output database. \n             However, this does NOT affect analysis results.",
+    " ***WARNING: FOR TWO-DIMENSIONAL MODELS, IF A NON-UNITY THICKNESS IS SPECIFIED \n             FOR TWO-DIMENSIONAL SOLID ELEMENTS AND THESE ELEMENTS ARE INVOLVED \n             IN AN INTERACTION SUCH AS CONTACT, THE SAME THICKNESS SHOULD BE \n             SPECIFIED FOR THE OUT-OF-PLANE THICKNESS OF THE CORRESPONDING \n             SURFACE UNDER *SURFACE INTERACTION.",
+    " ***WARNING: PLEASE MAKE SURE THAT THE MESH DENSITY OF THE SECONDARY SURFACE IN \n             THE TIE PAIR \n             (ASSEMBLY_CSEG_31-1_SURF_TOP,ASSEMBLY_FLANGE_SOLID-1_SURF_BEARING) \n             IS FINER THAN THE MAIN SURFACE.  THE ANALYSIS MAY RUN SLOWER, MAY \n             YIELD INACCURATE RESULTS, AND MAY REQUIRE MORE MEMORY IF THIS IS \n             NOT THE CASE.",
+    " ***WARNING: PLEASE MAKE SURE THAT THE MESH DENSITY OF THE SECONDARY SURFACE IN \n             THE TIE PAIR \n             (ASSEMBLY_SSEG_01-1_SURF_BOTTOM,ASSEMBLY_FLANGE_SOLID-1_SURF_TOP) \n             IS FINER THAN THE MAIN SURFACE.  THE ANALYSIS MAY RUN SLOWER, MAY \n             YIELD INACCURATE RESULTS, AND MAY REQUIRE MORE MEMORY IF THIS IS \n             NOT THE CASE.",
+    " ***WARNING: FOR *TIE PAIR \n             (ASSEMBLY_SSEG_02-1_SURF_BOTTOM-ASSEMBLY_SSEG_01-1_SURF_TOP), \n             ADJUSTED NODES WITH VERY SMALL ADJUSTMENTS WERE NOT PRINTED. \n             SPECIFY *PREPRINT,MODEL=YES FOR COMPLETE PRINTOUT.",
+    " ***WARNING: FOR *TIE PAIR \n             (ASSEMBLY_SSEG_03-1_SURF_BOTTOM-ASSEMBLY_SSEG_02-1_SURF_TOP), \n             ADJUSTED NODES WITH VERY SMALL ADJUSTMENTS WERE NOT PRINTED. \n             SPECIFY *PREPRINT,MODEL=YES FOR COMPLETE PRINTOUT.",
+    " ***WARNING: FOR *TIE PAIR \n             (ASSEMBLY_SSEG_04-1_SURF_BOTTOM-ASSEMBLY_SSEG_03-1_SURF_TOP), \n             ADJUSTED NODES WITH VERY SMALL ADJUSTMENTS WERE NOT PRINTED. \n             SPECIFY *PREPRINT,MODEL=YES FOR COMPLETE PRINTOUT.",
+    " ***WARNING: STRAIN OUTPUT REQUEST LE IS NOT VALID FOR SOME ELEMENTS IN THIS \n             ANALYSIS. THIS REQUEST IS SWITCHED TO THE STRAIN MEASURE, E.",
+    " ***WARNING: STRAIN OUTPUT REQUEST LE IS NOT VALID FOR SOME ELEMENTS IN THIS \n             ANALYSIS. THIS REQUEST IS SWITCHED TO THE STRAIN MEASURE, E.",
+    " ***WARNING: Interpretation of input data is new with this release: modal \n             dynamics step 4 is taking its velocity initial condition from the \n             initial conditions without the CONTINUE=YES parameter",
+    " ***WARNING: For 63 beam elements either the average curvature about the local \n             1-direction differs by more than 0.1 degrees per unit length as \n             compared to the default curvature or the approximate integrated \n             curvature for the entire beam differs by more than 5 degrees as \n             compared to the approximate integrated default curvature. This may \n             be due to a user-specified normal or due to the nodal averaging \n             routine used by Abaqus. This difference may cause unexpected \n             behavior of the beam and you may want to verify that the beam \n             normals are correct for your problem. The elements have been \n             identified in element set WarnBeamCurvature1.",
+    " ***WARNING: For 129 beam elements either the average curvature about the beam \n             tangent differs by more than 0.1 degrees per unit length as \n             compared to the default curvature or the approximate integrated \n             curvature for the entire beam differs by more than 5 degrees as \n             compared to the approximate integrated default curvature. This may \n             be due to a user-specified normal or due to the nodal averaging \n             routine used by Abaqus. This difference may cause unexpected \n             behavior of the beam and you may want to verify that the beam \n             normals are correct for your problem. The elements have been \n             identified in element set WarnBeamTwist."
+  ],
+  "unavailable_outputs": {
+    "OUTPUT REQUEST DAMAGEC IS NOT AVAILABLE FOR THE MATERIAL C70": 62,
+    "OUTPUT REQUEST DAMAGET IS NOT AVAILABLE FOR THE MATERIAL C70": 62,
+    "OUTPUT REQUEST PEEQ IS NOT AVAILABLE FOR THE MATERIAL C70": 62
+  },
+  "Abaqus_release": "2025",
+  "data_check_command": "./RUN_DC_ONLY.ps1 -CPUs 4 -MemoryMB 3200 -ReviewedRelease",
+  "pilot_start": [
+    "2026-12-26T16:23:11.1766354+08:00 I8R A100 linear research screen, no code acceptance. ./RUN_DC_ONLY.ps1 -CPUs 4 -MemoryMB 3200 -ReviewedRelease",
+    "2026-12-26T16:23:58.1920185+08:00 abaqus job=run input=run.inp cpus=4 memory=3200mb scratch=D:\\WT52\\I8R\\NEW21_pilot_20261226\\NEW21_I8R_R04_A100\\scratch interactive / base_motion_sha256=5E7D74BEC5BFA5E064798C06F621005313F2129D432E2286B6826A5D6E253657"
+  ],
+  "native_start": "\n12/26/2026 4:24:25 PM\nRun pre.exe\n12/26/2026 4:24:39 PM\nEnd Analysis Input File Processor\nBegin Abaqus/Standard Analysis\n12/26/2026 4:24:39 PM\nRun standard.exe",
+  "first_increment": "1     1   1     0     1     1  0.0500     0.0500     0.05000",
+  "sha256": {
+    "job.json": "63b6f213e76fc5e624df67f6e538e48e5232500b117dbd14e297545bcd33e0bf",
+    "run.inp": "37f4cdb2b3d3d59f2caffdf5f5f29548ee65b3fe83863b2e677b5921b2bfcb1a",
+    "base_motion.csv": "5e7d74bec5bfa5e064798c06f621005313f2129d432e2286b6826a5d6e253657",
+    "run_batch.ps1": "b9abca95964dd62dc4f44ec68c92529dbb1fb6a487485f7faf334706b3595a55",
+    "RUN_DC_ONLY.ps1": "9b869279a49850358a807d58ef8d98bad497864af5057cb4908225bee80e2d4d",
+    "datacheck_receipt.json": "41acdad070db240adc7d87751239a633aeb99483d763b48185f3defdccd3fc90",
+    "datacheck_console.log": "e03cd5fc0cd65ad8c089a76572db0a5963ec65d6bf5b10e04b54635cb6c6b900",
+    "run_dc.dat": "85c5e9f25780f6775effaf2f6b8d65e61f0a9ae31096591b81037f9a48c7b65b",
+    "run_dc.msg": "430a6630edd3152b980323501ff1901ae051f57037903e903028a38689702d49",
+    "geometry/geometry.json": "4f62757fe6529e80ae25e5fd9d39c163357fe424bc9db89c95d2051999dbac05",
+    "geometry/geometry.npz": "194889dc8192ab6361e81de2585e6050f0f7ac2584c6a74f74f692ec1547bc3e",
+    "wind_read.py": "b840b011e79a644f68dd1b26e6dee1ffafd13671dedd73565a3f2b7e7e2c3a5f",
+    "verify_start.py": "94a5e894aca6de21ca9f52963db820ca1860cb4b7b5eae21459032e1ae6b050a"
+  }
+}
