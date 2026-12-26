@@ -1,0 +1,22 @@
+[
+  {
+    "batch": "stage1_synthesis_20261226",
+    "zip": "stage1_synthesis_20261226_report.zip",
+    "bytes": 19015445,
+    "sha256": "b2041594dfdda4802240d7097c64ff138b51248e9bb5009d32d78b6daaf06c4f",
+    "parts": 1,
+    "github_manifest_sha": "5bda524dae3a642227d5c198a2c2a400e77ee72d",
+    "github_evidence_sha": "1f0dadfe6ba14c2190b5ef4c6ba0be6868e5d6c5",
+    "drive_remote_matches": true
+  },
+  {
+    "batch": "mesh_20261226",
+    "zip": "mesh_20261226_report.zip",
+    "bytes": 24433005,
+    "sha256": "c62be30160715070a625d60c18a8df79d93baa1c83f667641ebfa9c5b07189e4",
+    "parts": 2,
+    "github_manifest_sha": "9bc88b59d20f5590713102a921f65aaf5ba8a3db",
+    "github_evidence_sha": "b1cc64cb6208809f3c36238afe3ed907d80d49f3",
+    "drive_remote_matches": true
+  }
+]
