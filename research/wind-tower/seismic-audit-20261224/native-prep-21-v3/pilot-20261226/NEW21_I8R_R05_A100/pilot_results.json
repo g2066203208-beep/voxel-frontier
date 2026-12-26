@@ -1,0 +1,114 @@
+{
+  "case": "NEW21_I8R_R05_A100",
+  "analysis": "single linear modal research pilot, not code approval",
+  "input_sha256": "61abc171d74bbdab02183d23203f0e63d913b0e8a0c366d2a95c28e17e04507c",
+  "inp_sha256": "7b8a8fc83fdaa936cc4eedb439afd2be47d4bcd53ba8641612ebb91b25ab1e9e",
+  "odb_sha256": "ddf7f551abb7e61f9bfba0e26be600c7a893637163fbab4bc0e7aa194fd11d49",
+  "odb_retained": true,
+  "solver": "Abaqus 2025",
+  "time_s": 149.995,
+  "field_frames": 601,
+  "counts": {
+    "section_resultants": 85943,
+    "ring_history": 43272,
+    "joint_ring_differences": 1202,
+    "base_reactions": 1803,
+    "region_stress_frames": 21636,
+    "PT_stress_frames": 601
+  },
+  "rna": {
+    "history_region": "Node ASSEMBLY.1",
+    "samples": 30000,
+    "last_s": 149.9949951171875,
+    "U_peak_m": 8.445422710751592,
+    "A_peak_mps2": 9.65211032092362,
+    "U_peak_s": 58.560001373291016,
+    "A_peak_s": 58.525001525878906,
+    "event_onset_s": 0.0,
+    "event_U_peak_m": 8.445422710751592,
+    "event_A_peak_mps2": 9.65211032092362
+  },
+  "sampled_base_horizontal_delta_shear_MN": {
+    "value": 10.106655564651259,
+    "time_s": 62.0
+  },
+  "sampled_base_horizontal_delta_moment_MNm": {
+    "value": 1105.841407517883,
+    "time_s": 59.0
+  },
+  "flange_sampling": {
+    "history_frames": 3001,
+    "selected_IP": 48,
+    "shared_frames": 601,
+    "max_abs_tensor_difference_MPa_at_joint_events": 0.0,
+    "total_VM_peak_MPa_at_0p05s": {
+      "value": 537.0990593397903,
+      "time_s": 58.5
+    },
+    "total_VM_peak_MPa_at_0p25s": {
+      "value": 537.0990593397903,
+      "time_s": 58.5
+    },
+    "selected_48_envelope_gap_pct": 0.0,
+    "worst_individual_gap_pct": 2.146278811867532,
+    "worst_individual_element_ip": [
+      6546,
+      1
+    ],
+    "limit": "Same 48 points, full frequency compared with shared field instants only. Not a bound on other points or on continuous-time peaks."
+  },
+  "critical_fields": [
+    [
+      "FLANGE_R_GE_2P35",
+      "VM_max_MPa",
+      234,
+      58.5,
+      6756,
+      6,
+      537.0990593397903,
+      99.89619772276173
+    ],
+    [
+      "FLANGE_R_LT_2P35",
+      "VM_max_MPa",
+      234,
+      58.5,
+      4884,
+      8,
+      515.0036460620682,
+      99.89621603765265
+    ],
+    [
+      "CSEG_31",
+      "S1_max_MPa",
+      234,
+      58.5,
+      306,
+      1,
+      88.44299756875105,
+      101.25000007767598
+    ],
+    [
+      "CSEG_31",
+      "S3_min_MPa",
+      234,
+      58.5,
+      162,
+      1,
+      -74.30087060630996,
+      281.25000007767596
+    ],
+    [
+      "SSEG_01",
+      "VM_max_MPa",
+      234,
+      58.5,
+      22,
+      3,
+      501.8236694416932,
+      281.84667173310663
+    ]
+  ],
+  "joint_file_sha256": "7c0af12459a1bb4e2206c81c4842fc2500ce708f5d13ebc2a9c3cdc213a97cd0",
+  "note": "Stress = gravity tensor + modal increment once. No linear exceedance interpreted as cracking, yielding, or contact opening."
+}
