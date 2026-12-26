@@ -1,0 +1,47 @@
+{
+  "version": "Abaqus 2025",
+  "input_warnings": 12,
+  "analysis_warnings": 0,
+  "errors": 0,
+  "dc": "ANALYSIS DATACHECK COMPLETE",
+  "native": "THE ANALYSIS HAS COMPLETED SUCCESSFULLY",
+  "status": "HOLD_RESEARCH_CANDIDATE",
+  "wallclock_s": 491,
+  "steps": [
+    "PT_BALANCE",
+    "Gravity",
+    "MODAL_30",
+    "WE_114_D05"
+  ],
+  "transient_increments": 26999,
+  "field_frames": 541,
+  "compared_event_frames": 421,
+  "field_history_match_count": 155808,
+  "common_key_frames": [
+    237,
+    240,
+    242,
+    374
+  ],
+  "peak_mesh_layer_count": [
+    3,
+    6
+  ],
+  "hashes": {
+    "run.inp": "8ab1d5e0b41feef7b76d86917f24855029f011f8552e96ad72bbcd3819f1559b",
+    "run.odb": "5b84a7356d47b70646546bde6c8dff6fbf75bbe272713fb7b174e4ad1e16bdd7",
+    "run_dc.dat": "2c753241add557596959498d23fc2939f087d23788c26faf70b68e95404ca0ef",
+    "run_dc.msg": "9f2663eb7711d3ca819709bb63103825c8aba8f80a33b8c8b96c6fa9c9ec03e4",
+    "dc.log": "bb763596977e992a6ecca4d5d12048ea7cc34df4a3118a1470f60929f5a183ae",
+    "run.sta": "82fe1c1bb1c0165344e92e5f9fd09cd57b5b5d2e2a37d264c93c2374178ae7a6",
+    "run.msg": "10f3df593ea724ca2211b2bd46efccf2bf0badd4f498c70876e9dd93a52ad012",
+    "run.dat": "394bc9e5c075eb2da7198b1315c0d73aa85de8498295f5cfda723d1883b005fa",
+    "solve.log": "19980c182fde0d8c8e00b41105dc0049cd3fc07e5331aff44bd0b2bad326cce3",
+    "L3/initial.npz": "da5bdf687aae230e082cedd0e7b4fb4ced216c858a0b718af773daec5678b8bf",
+    "L6/initial.npz": "094538c800a88fbef1943944ff13d6848aaae9eda8411790ed519abf410e4c93",
+    "L6/critical.npz": "57e03fd6250d4bc5b0acb534c870f4f20fd61ff1046c73413f0e8d1bd48c16d6",
+    "mesh_peaks.csv": "55532abcf77d813075d8746a51a219f49636b4e4614951f1716abfe71a2638f1",
+    "mesh_static.csv": "68ed969d7a7150061797dd008f2e879f62abd55a1af56e887e1ef72a6cdbdb68",
+    "mesh_frames.csv": "e4d1da8c4d7cd57172a21d1db9b2547d401356dd99d0389c409ac2fbae97fc4e"
+  }
+}
