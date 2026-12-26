@@ -4,7 +4,7 @@
 
 （一）模型与模态核查
 
-为避免不同模型结果混用，已核实参考频率为模拟值，整理前四阶频率和振型，列明参考模型与本模型的差异及可比结果，并说明有效数字的保留依据。频率表、振型分析和模型条件说明已写入第二章，10、20、30阶模态截断对照也已有结果。这些都是已完成的工作，不再列为后续补充任务；文献对照与数值敏感性分别评价。
+针对频率精度和参考来源问题，采用先核实数据来源、再按可比阶次对照的办法。已核实参考论文中的Abaqus、OpenFAST频率均为数值模拟结果，现有对照仅涉及一阶频率，并已说明参考模型与本模型的差异及有效数字。本模型的前四阶频率和振型属于自身计算结果，不是Abaqus与OpenFAST的前四阶对照；参考资料没有提供同构型第二至第四阶结果，不能写成四阶验证已经完成。已有10、20、30阶模态截断比较属于数值敏感性分析，也不代替跨软件验证。
 
 （二）扩大风速范围
 
@@ -32,14 +32,18 @@
 
 资料核对说明（不作为提交老师的正文）
 
-本次纠正的是写作时态和完成状态，不是把所有事项一律改成已验收。已完成频率来源核查、前四阶频率与振型整理、模型差异及有效数字说明；论文中对同构型第二至第四阶独立外部数据的限制已记录，不能把资料整理完成表述为四阶均获独立实测验证。局部初态和完整非线性动力验证的限制仍保留。未新增计算、修改模型或改变求解队列。
+2026年12月26日本轮修订仅纠正模态对照范围，其他研究条目沿用上一版，未重新逐项验收。此前把“前四阶频率、振型已整理”与“前四阶跨软件对照已完成”混写，现明确撤回后者。已经完成来源核查和一阶频率对照，并不意味着四阶跨软件验证完成；同样，自身模态输出和模态截断研究不是独立验证。
+
+本轮直接回读research/wind-tower/cloud-completion-20261223/paper/v17/manuscript-advisor-v31.json中的v32b-native-modal、adv31-modal-p1及adv31-modal-p2：
+
+何泽瑜文献第25页表3-4的OpenFAST 0.1289 Hz、Abaqus 0.1361 Hz是不同模型的首弯频率，不是不同阶次。文稿明确指出参考资料未提供与本文整机构型相同的第二至第四阶结果。表2-9、表2-10的自身模态结果与这些参考数值必须分开说明。本轮未重新读取何泽瑜论文原件，所列页码和数值来自已归档论文中的文献核查记录；未运行OpenFAST或Abaqus，也未新增高阶对照。
 
 核查来源：
 
-1. research/wind-tower/cloud-completion-20261223/paper/v17/manuscript-advisor-v31.json：第二章表2-9、表2-10及第2.5.4节；块v32b-native-modal、adv31-modal-p1、adv31-modal-p2已有频率来源、模型差异和精度说明。模态截断、材料筛选及构造对照沿用相应章节归档。
+1. research/wind-tower/cloud-completion-20261223/paper/v17/manuscript-advisor-v31.json：第二章表2-9、表2-10及第2.5.4节；v32b-native-modal、adv31-modal-p1、adv31-modal-p2。模态截断、材料筛选及构造对照沿用相应章节归档。
 2. research/wind-tower/cloud-completion-20261223/abaqus-results-consolidated-20261225/README.md：已有高风速、单震及原改构造结果；其中阶段计数不冒充当前全部进度。
 3. research/wind-tower/cloud-completion-20261223/paper/paired-sensitivity-20261226/paired.json：50 m/s偏航和原改配对，六对偏航、三对构造；不同指标独立取峰，不作同刻状态。
 4. research/wind-tower/seismic-audit-20261224/native-prep-21-v3/：九类63组输入及2026-12-26新增原生结果，输入完成与结构求解分开。
 5. research/wind-tower/cloud-completion-20261223/iec-wind-audit/README.md、iec_clause_matrix.csv：风速定义、标准依据及覆盖范围。
 
-[详细参数、条款及来源存档](https://github.com/g2066203208-beep/voxel-frontier/blob/d32eda99ac3d60354e3210414f59814e32a154dc/research/wind-tower/cloud-completion-20261223/paper/advisor-report-20261226/02-research-approach.md)
+[详细参数、条款及来源历史存档（模态完成状态以本次更正为准）](https://github.com/g2066203208-beep/voxel-frontier/blob/d32eda99ac3d60354e3210414f59814e32a154dc/research/wind-tower/cloud-completion-20261223/paper/advisor-report-20261226/02-research-approach.md)
