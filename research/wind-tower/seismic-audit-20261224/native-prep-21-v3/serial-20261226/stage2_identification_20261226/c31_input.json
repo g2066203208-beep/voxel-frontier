@@ -1,0 +1,31 @@
+{
+  "source_sha256": "c9b35fe1c448093203e5ba92a5346bb8ad72710997e6057221b8bba3c5575a50",
+  "new_sha256": "6d53754d00ea3ecebe7314775ef0801274d5f0bc2d063062509137cbce99e9b4",
+  "unchanged_from_first_amplitude_sha256": "f8d4616cad35885b225297060d13bbbb82463f0a97bc1c289e1452bdc47dc7d8",
+  "mesh": "C31 only, bisected circumferentially along chords",
+  "plate_layers": 6,
+  "steel_sectors": 48,
+  "concrete_top_sectors": [
+    48,
+    96
+  ],
+  "nodes": [
+    720,
+    1440
+  ],
+  "elements": [
+    384,
+    768
+  ],
+  "volume_m3": [
+    19.01687219426725,
+    19.01687219426725
+  ],
+  "max_parent_vol_delta_m3": 6.591949208711867e-17,
+  "node_ids_old": true,
+  "lower_and_upper_face_nodes": [
+    144,
+    288
+  ],
+  "unchanged_tie_definitions": true
+}
