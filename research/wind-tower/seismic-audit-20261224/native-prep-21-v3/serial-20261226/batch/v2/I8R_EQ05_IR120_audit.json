@@ -1,0 +1,144 @@
+{
+  "verified": true,
+  "case": "I8R_EQ05_IR120",
+  "odb_sha256": "e1ee7d59d1dc25f55099d7309d936fb0c59511b864664bf94b71c74aefcf708a",
+  "deck_sha256": "43049c9e3ecfbf6bb8c881879ddc8aa2fbfd659ec7c00287b69a4e1b2e2687e3",
+  "RNA_U_m": 0.516248788436402,
+  "RNA_A_mps2": 2.5216568403991797,
+  "frequency_Hz": [
+    0.14916,
+    0.14967,
+    0.52572,
+    0.57451
+  ],
+  "historical": true,
+  "scope": "Legacy historical EQ05, independent of NEW21. Gravity stress added once to dynamic tensor before invariants. E is dynamic increment at the lowest band of each of 35 segments. Historical ODB has no dynamic RF, no whole-height lower rings or full dynamic displacement field, no modal coordinates or dynamic damage. Control frames preserve all originally requested field values; only summary/envelope histories retained outside these frames except PT, RNA and 48 plate IPs. Do not infer contact opening, yielding, cracking or damage.",
+  "PT_force_range_MN": [
+    48.961968200232505,
+    49.05833324197095
+  ],
+  "flange_PEEQ_Gravity_max": 0.0009812937350943685,
+  "joint": {
+    "C31_full_S1": {
+      "score": 17.897143892473316,
+      "frame": 426,
+      "time_s": 21.299999237060547,
+      "element": 324,
+      "ip": 1,
+      "MPa": 17.897143892473316
+    },
+    "C31_full_S3": {
+      "score": 27.79941192037758,
+      "frame": 708,
+      "time_s": 35.400001525878906,
+      "element": 311,
+      "ip": 1,
+      "MPa": -27.79941192037758
+    },
+    "S01_full_VM": {
+      "score": 89.16893455464819,
+      "frame": 426,
+      "time_s": 21.299999237060547,
+      "element": 26,
+      "ip": 3,
+      "MPa": 89.16893455464819
+    },
+    "FL_inner_VM": {
+      "score": 308.488699086883,
+      "frame": 569,
+      "time_s": 28.450000762939453,
+      "element": 4890,
+      "ip": 8,
+      "MPa": 308.488699086883
+    },
+    "FL_outer_VM": {
+      "score": 127.74368649410549,
+      "frame": 426,
+      "time_s": 21.299999237060547,
+      "element": 6630,
+      "ip": 8,
+      "MPa": 127.74368649410549
+    }
+  },
+  "selected_frames": [
+    {
+      "frame": 393,
+      "t_s": 19.649999618530273,
+      "events": [
+        "PTmin"
+      ]
+    },
+    {
+      "frame": 399,
+      "t_s": 19.950000762939453,
+      "events": [
+        "PTmax"
+      ]
+    },
+    {
+      "frame": 415,
+      "t_s": 20.75,
+      "events": [
+        "RNA_A"
+      ]
+    },
+    {
+      "frame": 426,
+      "t_s": 21.299999237060547,
+      "events": [
+        "C31_full_S1",
+        "S01_full_VM",
+        "S01_full_S1",
+        "S01_full_S3",
+        "FL_inner_S1",
+        "FL_outer_VM",
+        "FL_outer_S1",
+        "FL_outer_S3"
+      ]
+    },
+    {
+      "frame": 568,
+      "t_s": 28.399999618530273,
+      "events": [
+        "C31_full_VM"
+      ]
+    },
+    {
+      "frame": 569,
+      "t_s": 28.450000762939453,
+      "events": [
+        "FL_inner_VM",
+        "FL_inner_S3"
+      ]
+    },
+    {
+      "frame": 707,
+      "t_s": 35.349998474121094,
+      "events": [
+        "RNA_U"
+      ]
+    },
+    {
+      "frame": 708,
+      "t_s": 35.400001525878906,
+      "events": [
+        "C31_full_S3"
+      ]
+    }
+  ],
+  "max_critical_stress_difference_MPa": 5.773732186797886e-13,
+  "max_plate_tensor_difference_Pa": 0.0,
+  "max_48pt_VM_MPa_history": 304.0077279731673,
+  "max_48pt_VM_MPa_shared": 304.00720319998015,
+  "samples": {
+    "RNA": 17000,
+    "ring_count": 36,
+    "frames": 1701,
+    "full_joint_rows": 6804,
+    "bands": 35,
+    "band_rows": 59535,
+    "tendon_count": 36,
+    "plate_IPs": 48,
+    "plate_samples": 17000
+  }
+}
