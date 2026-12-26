@@ -1,0 +1,20 @@
+{
+  "key": "I8R_EQ05_IR120",
+  "time": "2026-12-26T16:44:17.2338666+08:00",
+  "removed": [
+    {
+      "name": "run.sim",
+      "bytes": 357338902,
+      "sha256": "C8C885A19A52EAFAA13A166FC54466184179681FC1A384F6CEAF36EC3AC6F5DB"
+    },
+    {
+      "name": "run.odb",
+      "bytes": 2984478908,
+      "sha256": "e1ee7d59d1dc25f55099d7309d936fb0c59511b864664bf94b71c74aefcf708a"
+    }
+  ],
+  "freed_bytes": 3341817810.0,
+  "issue": "https://github.com/g2066203208-beep/voxel-frontier/issues/52#issuecomment-8088890796",
+  "archive": "I8R_EQ05_IR120_legacy.zip",
+  "sha256": "032db3424834439fbd97cbb9cb6e1a228ef46b4971ac616f55d252fc2d4f8271"
+}
