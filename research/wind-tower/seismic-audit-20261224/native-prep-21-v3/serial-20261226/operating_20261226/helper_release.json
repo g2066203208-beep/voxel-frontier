@@ -1,0 +1,19 @@
+{
+  "commit": "3b5fb9feabcf8233942b617c8f8296dca202bb0f",
+  "auxiliary_only": [
+    {
+      "name": "run.sim",
+      "size": 4318548086,
+      "sha256": "d6f26edef7a96ccb1568f8a7730b798159a4cd666000367c09cf0bdedd7f3067"
+    },
+    {
+      "name": "run_dc.odb",
+      "size": 45053192,
+      "sha256": "43b5fb47a8e8f52b1fefdccbbecfc884b4a43c11ba6053860a70de35692f116d"
+    }
+  ],
+  "retained_native": "run.odb",
+  "bytes_retained": 4716338104,
+  "retained_odb_sha256": "421879240a994b666aeb3d2b8ebbabf52a1fb20155bd1e6f74404dbdc1754b07",
+  "when": "2026-12-26T20:12:02.1358536+08:00"
+}
