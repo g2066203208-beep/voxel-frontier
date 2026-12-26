@@ -1,0 +1,25 @@
+{
+  "diff": [
+    20089,
+    "CSEG_31-1.SURF_TOP, FLANGE_SOLID-1.SURF_BEARING",
+    "FLANGE_SOLID-1.SURF_BEARING, CSEG_31-1.SURF_TOP"
+  ],
+  "files": {
+    "A": {
+      "frames.json": "799256d8c2e1f9ee2182e3dee454737748efe2a303acbfed8ad43fa37c6e41bb",
+      "fields.npz": "a42a99725a6a55b83f9a1666c8ee9b6e5ea109187caf6c9298349def7c6dce64"
+    },
+    "B100": {
+      "frames.json": "3fd827368ec37e783f77c90b8fcdd756957dc7ff24a83e555a7b31935fce1023",
+      "fields.npz": "5f70e92268d81eb4474c4343495b5abe3f80e5a3352437fa966dea9b7e1cd406",
+      "run.inp": "7b9d279f99e9006299c0980e94bcdb57fe94349f18c7fea7a712b09755d2f59d"
+    },
+    "R100": {
+      "frames.json": "f74a774439208ba767f277e26ba45ed6c4a3a2adbd2eadae71cb9fdd7b8cb447",
+      "fields.npz": "544fbeae6a3fe6323b7f9466655abf592423cb2953f0c59b90e0a247238646a9",
+      "run.inp": "bcd5f176aef53190bc1ddc099dc836fd80316cc7c7316b455f279fbfe4748b06"
+    }
+  },
+  "PT_BALANCE_A_vs_L3_max_MPa": 7.629394525540158e-12,
+  "Gravity_A_vs_L3_max_MPa": 3.1249999976612486e-08
+}
