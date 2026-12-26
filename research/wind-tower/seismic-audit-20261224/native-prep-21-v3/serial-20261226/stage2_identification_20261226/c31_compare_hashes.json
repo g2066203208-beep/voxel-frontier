@@ -1,0 +1,48 @@
+{
+  "input": {
+    "source_sha256": "c9b35fe1c448093203e5ba92a5346bb8ad72710997e6057221b8bba3c5575a50",
+    "new_sha256": "6d53754d00ea3ecebe7314775ef0801274d5f0bc2d063062509137cbce99e9b4",
+    "unchanged_from_first_amplitude_sha256": "f8d4616cad35885b225297060d13bbbb82463f0a97bc1c289e1452bdc47dc7d8",
+    "mesh": "C31 only, bisected circumferentially along chords",
+    "plate_layers": 6,
+    "steel_sectors": 48,
+    "concrete_top_sectors": [
+      48,
+      96
+    ],
+    "nodes": [
+      720,
+      1440
+    ],
+    "elements": [
+      384,
+      768
+    ],
+    "volume_m3": [
+      19.01687219426725,
+      19.01687219426725
+    ],
+    "max_parent_vol_delta_m3": 6.591949208711867e-17,
+    "node_ids_old": true,
+    "lower_and_upper_face_nodes": [
+      144,
+      288
+    ],
+    "unchanged_tie_definitions": true
+  },
+  "used": {
+    "../package/inputs/NEW21_I7D_D05.inc": "dc8572724c0dba8fe649eda0ef0fa66a6485afa4521765006f652c3764d5eed7",
+    "../stage1_synthesis_20261226/circ_frames.csv": "1d21c0dcb3ffbb0741b823dd6f532b774641879d0fa754ffe69fa8324de66294",
+    "../stage1_synthesis_20261226/circ_peaks.csv": "e2792477a0f5da0b5666c608127897a470b461561b1f4e0fa244f156fd770ece",
+    "../stage1_synthesis_20261226/C48/initial.npz": "86e6f2d7ce39a3b498b24b708733294125c358a4a8cd10e2e8a153f32719fc66",
+    "../stage1_synthesis_20261226/C48/critical.npz": "2c5fb6e97eca98af4253be82e7f1b79fbf3f15329d6a4187c62ceada05444c05",
+    "../stage1_synthesis_20261226/C48/CSEG_31_dS.npy": "66a09064fedecbeeb27175405b33e4c540d537d4dde1604122cb744d1898cc66",
+    "../stage1_synthesis_20261226/C48/SSEG_01_dS.npy": "d450235dd3a28e4259e419ff028e086895b0b3a7011e11c42f63ce18ef40ab41",
+    "../stage1_synthesis_20261226/C48/PT_36X15P2_dS.npy": "b6ac30f8acc76940876a71976a0b1e7375b6055e0ae9bffb3371798a32758168",
+    "C96/initial.npz": "3443c1a657e5e7609524957b43ff2caaee5d1d9c0809922736fc8249d243d90e",
+    "C96/critical.npz": "e44dd85286ce3a78f6887955d40b2488bfa7452bc4aa5fde2d5e86d186cd5aff",
+    "C96/CSEG_31_dS.npy": "60510c4ac5809813e80ce08747991830e78b228697d349d128e3cff6a709e4b2",
+    "C96/SSEG_01_dS.npy": "3eb900756cf805228ffb386c8847c1ff8d5dd0f9b53817e0711c7ec62737f16c",
+    "C96/PT_36X15P2_dS.npy": "126cba37c83e381060f537d33768f37e033f5dbf195f504b38f76f9fbf76682b"
+  }
+}
