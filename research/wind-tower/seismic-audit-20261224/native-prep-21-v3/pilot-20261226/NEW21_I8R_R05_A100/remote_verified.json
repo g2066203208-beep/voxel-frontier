@@ -1,0 +1,38 @@
+{
+  "case_id": "NEW21_I8R_R05_A100",
+  "parent": "1KLYhKJuToivCLSHH_hEKr1tAwegO422w",
+  "archives": [
+    {
+      "name": "NEW21_I8R_R05_A100_pilot.zip",
+      "sha256": "757f902c9cb882406561281ffe39b9c481e347faa24b91229dc7eb0093f91b73",
+      "bytes": 25309972,
+      "parts": [
+        {
+          "name": "NEW21_I8R_R05_A100_pilot.zip.001",
+          "sha256": "4d3f04e7139821407dcadd88eb3fe845d60a8ab2b9e8efa143e6f4897d170c6d",
+          "bytes": 24000000,
+          "id": "1Z7EBDjL8hx1EqVTtJtkOAY17iHbRRNq_"
+        },
+        {
+          "name": "NEW21_I8R_R05_A100_pilot.zip.002",
+          "sha256": "e6de3e4c0fa4ea9d9a2bf9d3cf3db70a546228fdb104b07899d8668f7bd9dbcf",
+          "bytes": 1309972,
+          "id": "1cpxj0h_2p9B37aqrqZsnxUxCAl6zro8e"
+        }
+      ]
+    },
+    {
+      "name": "NEW21_I8R_R05_A100_joint.zip",
+      "sha256": "7c0af12459a1bb4e2206c81c4842fc2500ce708f5d13ebc2a9c3cdc213a97cd0",
+      "bytes": 8425726,
+      "parts": [
+        {
+          "name": "NEW21_I8R_R05_A100_joint.zip",
+          "sha256": "7c0af12459a1bb4e2206c81c4842fc2500ce708f5d13ebc2a9c3cdc213a97cd0",
+          "bytes": 8425726,
+          "id": "1R9Tn52OQwo3a0OJzALNCt4evziU3h8xj"
+        }
+      ]
+    }
+  ]
+}
