@@ -1,0 +1,96 @@
+{
+  "P99": {
+    "abaqus": "2025",
+    "native": "THE ANALYSIS HAS COMPLETED SUCCESSFULLY",
+    "dc": "ANALYSIS DATACHECK COMPLETE",
+    "warning_headers_normalized": [
+      "***WARNING: in keyword *ROTARYINERTIA, file \"run.inp\", line N: Orientation",
+      "***WARNING: FOR TWO-DIMENSIONAL MODELS, IF A NON-UNITY THICKNESS IS SPECIFIED",
+      "***WARNING: PLEASE MAKE SURE THAT THE MESH DENSITY OF THE SECONDARY SURFACE IN",
+      "***WARNING: PLEASE MAKE SURE THAT THE MESH DENSITY OF THE SECONDARY SURFACE IN",
+      "***WARNING: FOR *TIE PAIR",
+      "***WARNING: FOR *TIE PAIR",
+      "***WARNING: FOR *TIE PAIR",
+      "***WARNING: STRAIN OUTPUT REQUEST LE IS NOT VALID FOR SOME ELEMENTS IN THIS",
+      "***WARNING: STRAIN OUTPUT REQUEST LE IS NOT VALID FOR SOME ELEMENTS IN THIS",
+      "***WARNING: Interpretation of input data is new with this release: modal",
+      "***WARNING: For 63 beam elements either the average curvature about the local",
+      "***WARNING: For 129 beam elements either the average curvature about the beam"
+    ],
+    "analysis_warnings": 0,
+    "errors": 0,
+    "console_free_lists": true,
+    "wallclock_standard_s": 182,
+    "hashes": {
+      "run.inp": "178cc09a3b66d22e1d720d202045974ff659d48a8936832b1bd018a8b2a954a5",
+      "run.odb": "e9ca2df8ca3ee1b141ba54b4fa91cc4234b083b19d1dc0cbd2b491d273033c17",
+      "run_dc.dat": "5b3978193b086e76de68e1203bdc20d0842bec20895f3b1ca4667b3d8a281fd9",
+      "run_dc.msg": "ea17a74fd2a7240e0f9ba1485e01c9b9e4a00df1a72563be8ebda305d1dbbb23",
+      "dc.log": "c1ea6eb34a19af59d253e2292f20a7c2282963df4a7095f3747ac5c62fe0e6d6",
+      "run.sta": "8e1c39fd2855e5e77ada0f38591740c8f66b82a63a9aaa2e3f58a4e50481f5c2",
+      "run.msg": "19122719a3d5d9847bf9412adf8811f20db4c5e27e3fa0ad6d4b7f0028e05fcc",
+      "run.dat": "82910d1beb645bc1e33797abdd438efc466aabc3c890e5b05c9a71736513df2a",
+      "solve.log": "c0dba33d4fddd3f922ea10c2b37cd83285a7f3fe4a7865437b805e8cfc4d29a1",
+      "initial.npz": "8d936b785d9b2754e73f0a6ec42c3a90434ba75239d2edcbe62f863a1c94a071",
+      "local.npz": "610e7d391a6ec0253970b5c6fe3cc2ff3d7f067924baf9b29267d0f570f6beaa",
+      "extract.log": "b856bbbab1b02a43f3abcb8afb41bdeac3ee037668f303b029fd7f1dd3f64d09"
+    },
+    "auxiliary": {
+      "run.sim": {
+        "sha256": "276e725327d3ffb0806ecb04493508a113af980899732e4fc477ac7a4ecae89f",
+        "size": 152324950
+      },
+      "run_dc.odb": {
+        "sha256": "762f3ae259e0e78bf284f1d8dc8613a0c88087b13ca08473b1ec26629bbba62c",
+        "size": 47424512
+      }
+    }
+  },
+  "P101": {
+    "abaqus": "2025",
+    "native": "THE ANALYSIS HAS COMPLETED SUCCESSFULLY",
+    "dc": "ANALYSIS DATACHECK COMPLETE",
+    "warning_headers_normalized": [
+      "***WARNING: in keyword *ROTARYINERTIA, file \"run.inp\", line N: Orientation",
+      "***WARNING: FOR TWO-DIMENSIONAL MODELS, IF A NON-UNITY THICKNESS IS SPECIFIED",
+      "***WARNING: PLEASE MAKE SURE THAT THE MESH DENSITY OF THE SECONDARY SURFACE IN",
+      "***WARNING: PLEASE MAKE SURE THAT THE MESH DENSITY OF THE SECONDARY SURFACE IN",
+      "***WARNING: FOR *TIE PAIR",
+      "***WARNING: FOR *TIE PAIR",
+      "***WARNING: FOR *TIE PAIR",
+      "***WARNING: STRAIN OUTPUT REQUEST LE IS NOT VALID FOR SOME ELEMENTS IN THIS",
+      "***WARNING: STRAIN OUTPUT REQUEST LE IS NOT VALID FOR SOME ELEMENTS IN THIS",
+      "***WARNING: Interpretation of input data is new with this release: modal",
+      "***WARNING: For 63 beam elements either the average curvature about the local",
+      "***WARNING: For 129 beam elements either the average curvature about the beam"
+    ],
+    "analysis_warnings": 0,
+    "errors": 0,
+    "console_free_lists": true,
+    "wallclock_standard_s": 169,
+    "hashes": {
+      "run.inp": "8a6c5aeffba5c52ffdca278f0d88396dcb64e847e3955e4fca17e4fa93c6484f",
+      "run.odb": "e9ce4d17501493d78ea721c41bfcea0975baae475ada1c8ed3d9e8f2470d4648",
+      "run_dc.dat": "c1a142e12a0274afbfb6bac0e1be7da8a9ace0a4d1035308643229d593075993",
+      "run_dc.msg": "66e071a7cb176a732607587a2fe7de451967d8b4d4bf97711e15f8c1aac831ee",
+      "dc.log": "9e214c6cb0b226952de59eb9f2a5b2754323676ffa65bbcbea51245cd8a851e1",
+      "run.sta": "2b3771031c5c481872a07a880f254a09f8c9aefd899756411f6510c219cc1a6a",
+      "run.msg": "03fd2ab76dc6c1b59639be442a32a92587c28ba2f5b97a17b74fc1ddd74f5f22",
+      "run.dat": "a47859f1e8e8072fa715d752ac06c319c5e2c8b58bdf7338251a2a2beeb8c621",
+      "solve.log": "e56960d807d9cfc711d7cfa73713af02b35bcfa9c7e5818baa65e5294bbcf061",
+      "initial.npz": "3538dee7877a83a1985826e202554d8bcdb1031fddd9f8da444c9bdfdbbf241e",
+      "local.npz": "8b2e8f26574df05148ad8cfb75f8a1789a243b8cc92835ed95525f86d9ffdd73",
+      "extract.log": "496f9249076429975cf9b07e9936c38d036e0bc71ac38731d3f066626133d325"
+    },
+    "auxiliary": {
+      "run.sim": {
+        "sha256": "15b701b4d773e2ebf80bb334432d1895ae4f95af51758d2aebc23b7d1aae6ad1",
+        "size": 152324950
+      },
+      "run_dc.odb": {
+        "sha256": "7caf929a298a7c42320b10a8770131adf5e9df227aaba0cbd3aedc6d921f30d2",
+        "size": 47424512
+      }
+    }
+  }
+}
