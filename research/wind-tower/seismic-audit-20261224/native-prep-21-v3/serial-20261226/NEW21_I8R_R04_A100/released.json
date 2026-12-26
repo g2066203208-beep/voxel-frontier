@@ -1,0 +1,24 @@
+{
+  "key": "NEW21_I8R_R04_A100",
+  "released_at": "2026-12-26T16:47:20.0001414+08:00",
+  "removed": [
+    {
+      "name": "run_dc.odb",
+      "bytes": 14168108,
+      "sha256": "517D439D54F88DC7DB9E3AFFE4F8874646350E0CDE8043CC15BBDB929EFC9F56"
+    },
+    {
+      "name": "run.sim",
+      "bytes": 1346609070,
+      "sha256": "407FD28D5D50580BA12ECFFA76BA653797F6A0D657551B179F682AC6C07A813A"
+    },
+    {
+      "name": "run.odb",
+      "bytes": 1458673824,
+      "sha256": "07f88025e23ad18852653b3823b2626bab52873749b0ae9bbcc53d8d8fc3ca02"
+    }
+  ],
+  "freed_bytes": 2819451002.0,
+  "odb_retained": false,
+  "archive_scope": "verified inputs, histories, native logs, joint controls and selected field snapshots; not every ODB frame"
+}
