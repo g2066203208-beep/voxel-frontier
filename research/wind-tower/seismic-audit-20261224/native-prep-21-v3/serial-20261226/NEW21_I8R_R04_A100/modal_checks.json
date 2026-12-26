@@ -1,0 +1,42 @@
+{
+  "solver": "Abaqus 2025",
+  "wallclock_seconds": 480.0,
+  "counts": {
+    "ERROR MESSAGES": 0,
+    "WARNING MESSAGES DURING ANALYSIS": 0,
+    "WARNING MESSAGES DURING USER INPUT PROCESSING": 12,
+    "CUTBACKS IN AUTOMATIC INCREMENTATION": 0
+  },
+  "total_model_mass_kg": 2485357.0,
+  "gravity_mps2": 9.81,
+  "weight_N": 24381352.17,
+  "support_Y_N": 24381350.0,
+  "abs_difference_N": 2.1700000017881393,
+  "mode_count": 30,
+  "first_four_Hz": [
+    0.14917,
+    0.14969,
+    0.52572,
+    0.57454
+  ],
+  "effective_mass_kg_XYZ": [
+    2183900.0,
+    1735600.0,
+    2163340.0
+  ],
+  "percent_of_printed_total_mass_XYZ": [
+    87.87067612419463,
+    69.83302599988653,
+    87.0434307827809
+  ],
+  "modal_note": "Denominator is the total mass printed by Abaqus. This ratio is a screening diagnostic. No effective mass limit or modal convergence is asserted.",
+  "material_damping_keywords": 7,
+  "damping_note": "Material-level coefficients are recorded as supplied. The composite modal damping column alone does not establish the effective damping of this SIM transient.",
+  "evidence": {
+    "run.sta": "63eebe161e2cf261f756e09109fbbb08d988ca05cc6871c647d31acf8db9b4f0",
+    "run.msg": "507145acb30f4eee8073bec3981c407e6543cb2e899d5e27b84c36116a5b7053",
+    "run.dat": "ff2ea1ff58c320c7abae892c1cbf83325644ffa343ec055aaf2fc96116795159",
+    "solve_console.log": "4d0501a671bd0bb86f816df25918d0b8455db94e10073198cfdb5bf6c6eb1e13",
+    "verified/initial.json": "5aac933d59c1c7b052ff90587ab513ad31e767fbbfebce8042a0ef564cbbceed"
+  }
+}
