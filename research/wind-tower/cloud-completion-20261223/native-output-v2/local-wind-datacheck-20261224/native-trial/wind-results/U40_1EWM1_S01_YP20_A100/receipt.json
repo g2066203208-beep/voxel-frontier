@@ -1,0 +1,64 @@
+{
+  "key": "U40_1EWM1_S01_YP20_A100",
+  "deck": "db0ab18c9a2f30f47c2bd2ccfd6c4bab4a8ff1c45ce8632f042baff713e472a0",
+  "checks": [
+    [
+      "FLANGE_R_GE_2P35",
+      "VM_max_MPa",
+      1917,
+      479.25,
+      6582,
+      8,
+      174.33537734458315,
+      169.89622865176486
+    ],
+    [
+      "FLANGE_R_LT_2P35",
+      "VM_max_MPa",
+      1917,
+      479.25,
+      5029,
+      7,
+      362.56018784190525,
+      340.103783512137
+    ],
+    [
+      "CSEG_31",
+      "S3_min_MPa",
+      1916,
+      479.0,
+      107,
+      1,
+      -30.182061401064683,
+      348.7499999319883
+    ],
+    [
+      "CSEG_31",
+      "S1_max_MPa",
+      1917,
+      479.25,
+      114,
+      1,
+      29.790482730927803,
+      341.2499999151353
+    ],
+    [
+      "SSEG_01",
+      "VM_max_MPa",
+      1917,
+      479.25,
+      54,
+      3,
+      153.57128158999728,
+      161.84667109437652
+    ]
+  ],
+  "frame_count": 2,
+  "angle": "X toward Z, degrees; axial Y. Reference integration points, not extrapolated surfaces.",
+  "stress": "MPa, gravity plus perturbation once. Radius split 2.35 m. No slip or damage inference.",
+  "files": {
+    "joint.npz": "797366f13bba177e17ae106c27f4629fedbe7759e1c9c5b5f56cb01021cff47e",
+    "profiles.csv": "0b56aab7a921da16a6b5081037781e8923f150872181b9c9e65b1d6791ffbedf",
+    "tendons.csv": "619219fc17c45517f99029a45c6e8b34c557aef4004b87b611b6e367098fd471"
+  }
+}
