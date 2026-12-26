@@ -1,0 +1,170 @@
+{
+  "input_files_verified": 63,
+  "time_pairs": 1519674,
+  "record_series": 21,
+  "common_source_across_FDR": 0,
+  "max_input_residual_mps2": 4.440892098500626e-16,
+  "spectral_checks": {
+    "global_rotD50_screen_20pct": [
+      "I8R",
+      "I7R",
+      "I6R",
+      "I8D",
+      "I7D",
+      "I6D",
+      "I8F",
+      "I7F",
+      "I6F"
+    ],
+    "both_directions_screen_20pct": [
+      "I7D",
+      "I8F",
+      "I7F",
+      "I6F"
+    ]
+  },
+  "by_scenario": {
+    "I6D": {
+      "n": 7,
+      "target_component_peak_mps2": 0.4903325,
+      "ratio_to_I8": [
+        0.25
+      ]
+    },
+    "I6F": {
+      "n": 7,
+      "target_component_peak_mps2": 0.18,
+      "ratio_to_I8": [
+        0.25714285714
+      ]
+    },
+    "I6R": {
+      "n": 7,
+      "target_component_peak_mps2": 1.25,
+      "ratio_to_I8": [
+        0.3125
+      ]
+    },
+    "I7D": {
+      "n": 7,
+      "target_component_peak_mps2": 0.980665,
+      "ratio_to_I8": [
+        0.5
+      ]
+    },
+    "I7F": {
+      "n": 7,
+      "target_component_peak_mps2": 0.35,
+      "ratio_to_I8": [
+        0.5
+      ]
+    },
+    "I7R": {
+      "n": 7,
+      "target_component_peak_mps2": 2.2,
+      "ratio_to_I8": [
+        0.55
+      ]
+    },
+    "I8D": {
+      "n": 7,
+      "target_component_peak_mps2": 1.96133,
+      "ratio_to_I8": [
+        1.0
+      ]
+    },
+    "I8F": {
+      "n": 7,
+      "target_component_peak_mps2": 0.7,
+      "ratio_to_I8": [
+        1.0
+      ]
+    },
+    "I8R": {
+      "n": 7,
+      "target_component_peak_mps2": 4.0,
+      "ratio_to_I8": [
+        1.0
+      ]
+    }
+  },
+  "matched_A100_screen_decks": 63,
+  "XZ_larger_peak_differs_from_instrument": [
+    "NEW21_I6F_F07",
+    "NEW21_I7F_F07",
+    "NEW21_I8F_F07",
+    "NEW21_I6D_D02",
+    "NEW21_I7D_D02",
+    "NEW21_I8D_D02"
+  ],
+  "I8R_verified": 7,
+  "packages": 21,
+  "parts": 26,
+  "drive_recheck": "local hashes vs prior remote receipts; no new remote download",
+  "wind_dynamics": {
+    "40": {
+      "n": 3,
+      "yaw": [
+        -20,
+        20
+      ],
+      "same_field_opposite_yaw_pairs": 1
+    },
+    "50": {
+      "n": 12,
+      "yaw": [
+        -8,
+        8
+      ],
+      "same_field_opposite_yaw_pairs": 6
+    }
+  },
+  "static_speed_yaw_azimuth": {
+    "S56_F_CONTROL": [
+      "56",
+      "-30",
+      "0"
+    ],
+    "S56_M_CONTROL": [
+      "56",
+      "30",
+      "60"
+    ],
+    "S70_F_CONTROL": [
+      "70",
+      "15",
+      "0"
+    ],
+    "S70_M_CONTROL": [
+      "70",
+      "15",
+      "30"
+    ]
+  },
+  "wind_queue_A100_dynamic": {
+    "50": 12,
+    "40": 12,
+    "25": 12,
+    "24": 2,
+    "19.20214": 2,
+    "15": 2,
+    "11.4": 2,
+    "10": 2,
+    "9.343881": 2
+  },
+  "wind_DC_state": {
+    "DC_COMPLETED_REVIEW_REQUIRED": 98
+  },
+  "orientation_grid": 2520,
+  "onset_grid": 630,
+  "overlap": 210,
+  "union_before_refinement": 2940,
+  "R05_flange_subset": 360,
+  "monitors": {
+    "CSEG_31": 7,
+    "FLANGE_SOLID": 64,
+    "SSEG_01": 48
+  },
+  "overlap_max_csv_delta": 0.0,
+  "notes": "Counts apply to stated datasets, not all thesis versions. Union excludes 1-degree refinements. No new native solves or design acceptance."
+}
