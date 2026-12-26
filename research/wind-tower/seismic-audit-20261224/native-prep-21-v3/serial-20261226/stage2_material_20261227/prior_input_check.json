@@ -1,0 +1,23 @@
+{
+  "N100_DC": "completed",
+  "N100_solve": "completed",
+  "N100_input_warnings": 11,
+  "N100_analysis_warnings": 0,
+  "N100_errors": 0,
+  "N100_derived_from_operating_after_normalization": true,
+  "monitor_set_removed": "*Elset, elset=PLATE_CHECK, instance=FLANGE_SOLID-1\n4849,4992,6082,6114,6546,6756\n",
+  "normalized_LF_sha256": "25b69aa64aba40c5776bae9052ee2880a5f683c34e9b5250792adc914e5afcbd",
+  "archive_sha256": {
+    "../operating_20261226/run.inp": "5b650a41fc013712024e51d50e030fb96a6232293e33d6ffcb366c7e9cabebf7",
+    "../../../pt52/N100/run.inp": "25b69aa64aba40c5776bae9052ee2880a5f683c34e9b5250792adc914e5afcbd",
+    "../../../pt52/N100/source.json": "5092658f5b3295ddbf8a745a6de5be5c341e2a0e21498260ca691d5965b93930",
+    "../../../pt52/make_n.py": "c371cd650ac6baaf53c684a7d5fb600e0b23c2b38dd05de61637ef8d4b7bb43c",
+    "../../../pt52/N100/check.dat": "aa25e664afc10f410e86c38118456a6e748fb339202604f0b0d84000b4dfebf2",
+    "../../../pt52/N100/check.log": "cec49be33e8c04294f406eed70eb8b4ca4be0ede9dd6d95d6863425736515895",
+    "../../../pt52/N100/run.sta": "3aebd5034224ed159048d28a23a70743d0bb7fe2c5679c782e89279ef0ba167e",
+    "../../../pt52/N100/run.log": "f1dfbf1d418e07b5c27e94bb71aabf6cf24de1f6b3c96ba4d403d5cb600da9f0",
+    "../../../pt52/N100/run.msg": "67c1e1f7eef83a2c5c83dfb3887b7c6e76a4d3bc10d835aa339a1388ade7b504",
+    "../../../pt52/results/K05_native.csv": "04f632599e4d8455b40c31a373d2cfef293fe63fab0b3441defe44b85b8edbb2",
+    "../../../pt52/results/N100_native.csv": "b5dcb44f61f412140985395ea0316b0990e3f31700d20c9fa3a69f2eb7b9008f"
+  }
+}
