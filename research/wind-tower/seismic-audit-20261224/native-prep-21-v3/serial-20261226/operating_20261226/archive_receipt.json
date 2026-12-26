@@ -1,0 +1,97 @@
+{
+  "model": "A100",
+  "drive_folder": "WT52_NEW21_A100_20261226",
+  "sharing": "private",
+  "verification": "size, SHA-256, name, private parent and sharing checked for each part; full ZIP and member hashes checked locally; concatenate numbered parts in ascending order.",
+  "archives": [
+    {
+      "zip": "operating_20261226_E_D05.zip",
+      "sha256": "5e8aa685f872c70996c7cfcfdbdee0d43486aef56858344229e062f3aab5fe78",
+      "bytes": 21405490,
+      "members": 12,
+      "parts": [
+        {
+          "name": "operating_20261226_E_D05.zip",
+          "bytes": 21405490,
+          "sha256": "5e8aa685f872c70996c7cfcfdbdee0d43486aef56858344229e062f3aab5fe78",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "zip": "operating_20261226_logs.zip",
+      "sha256": "41966fbbbdf48acb1d28c11beb17b953d0ba3ea5ad0c768be8ee601628536389",
+      "bytes": 871581,
+      "members": 37,
+      "parts": [
+        {
+          "name": "operating_20261226_logs.zip",
+          "bytes": 871581,
+          "sha256": "41966fbbbdf48acb1d28c11beb17b953d0ba3ea5ad0c768be8ee601628536389",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "zip": "operating_20261226_report.zip",
+      "sha256": "cac400ec537e35b5a9f8ca1fb93594390a7cfc25d2ff59d6d5325d45820c9df7",
+      "bytes": 39922519,
+      "members": 31,
+      "parts": [
+        {
+          "name": "operating_20261226_report.zip.001",
+          "bytes": 23000000,
+          "sha256": "07d3a61b5c68ac556aaf6c3533f61457dc218f7375088468446a9245acfd1e69",
+          "verified": true
+        },
+        {
+          "name": "operating_20261226_report.zip.002",
+          "bytes": 16922519,
+          "sha256": "edce909e02c02460bf12a50118bf5552f7eb8dad8c05bccdda0477b540819ded",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "zip": "operating_20261226_W_114.zip",
+      "sha256": "51507def2454a1c0d68b0fd1f07eb7c2c3098ff6abceacd21f683710bad288f1",
+      "bytes": 24934962,
+      "members": 12,
+      "parts": [
+        {
+          "name": "operating_20261226_W_114.zip.001",
+          "bytes": 23000000,
+          "sha256": "65a49636cd4ea8fc5ad7330058176dacf0957592085adba1a155f13a43818c1e",
+          "verified": true
+        },
+        {
+          "name": "operating_20261226_W_114.zip.002",
+          "bytes": 1934962,
+          "sha256": "76d0a8dedea3883edd1bd3dac131b4c1cf76f15af4c1d2b5282c61a034d2e5aa",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "zip": "operating_20261226_WE_114_D05.zip",
+      "sha256": "f7a1cccfdf7eb43ed686aec272f96e7cad5ce32ad6eff560ae312d71abd6c7ba",
+      "bytes": 26765130,
+      "members": 12,
+      "parts": [
+        {
+          "name": "operating_20261226_WE_114_D05.zip.001",
+          "bytes": 23000000,
+          "sha256": "b425bc0fb5034dd0bc4e408fdb2def4f8355b31810e8de32eac2a8d0be3f9157",
+          "verified": true
+        },
+        {
+          "name": "operating_20261226_WE_114_D05.zip.002",
+          "bytes": 3765130,
+          "sha256": "a759233b3c50ab5059e52088f804a46eeeff268f35d95a98040003fc8b1920b1",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "bytes": 113899682
+}
