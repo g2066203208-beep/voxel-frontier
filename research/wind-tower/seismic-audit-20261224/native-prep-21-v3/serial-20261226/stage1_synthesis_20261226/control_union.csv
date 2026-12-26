@@ -1,0 +1,25 @@
+family,case,rotation_deg,onset_s,metrics,evidence,method
+wind_dynamic,U40_1EWM1_S01_YP20_A100,,,"C01_S3_MPa,C17_S3_MPa,C31_S1_MPa,C31_S3_MPa,C31_dM_MNm,FL_dM_MNm,PTmax_MPa,PTmin_MPa,S01_VM_MPa,S01_dM_MNm,U158_m,U160_m,base_dM_MNm,inner_VM_MPa,outer_VM_MPa",wind_controls.csv,native
+wind_dynamic,U50_1EWM50_S02_YM8_A100,,,PTsum_max_MN,wind_controls.csv,native
+wind_dynamic,U50_1EWM50_S06_YM8_A100,,,"A158_mps2,A160_mps2",wind_controls.csv,native
+wind_static,S70_F_CONTROL_A100,,,"C01_S3_MPa,C17_S3_MPa,C31_S1_MPa,C31_S3_MPa,PTmax_MPa,PTmin_MPa,PTsum_max_MN,U158_m,U160_m,base_dM_MNm,inner_VM_MPa",wind_controls.csv,native
+wind_static,S70_M_CONTROL_A100,,,"C31_dM_MNm,FL_dM_MNm,S01_VM_MPa,S01_dM_MNm,outer_VM_MPa",wind_controls.csv,native
+I8R,R02,,,all72_A_abs_mps2,eq_controls.csv,native
+I8R,R04,,,"PTforce_min_MN,PTforce_max_MN",eq_controls.csv,native
+I8R,R05,,,"RNA_U_m,RNA_A_abs_mps2,top158_U_m,top158_A_abs_mps2,all72_U_m,base_dV_MN,base_dM_MNm,C31U_to_FL_L_urad,FL_U_to_S01L_urad,all143_dM_MNm,C31_dM_MNm,flange_dM_MNm,S01_dM_MNm,in_VM_MPa,out_VM_MPa,S01_VM_MPa,Steel_MPa,C31_S1_MPa,C31_S3_MPa,C17_S1_MPa,C17_S3_MPa,other30_S1_MPa,other30_S3_MPa,all31_S1_MPa,all31_S3_MPa,PTmin_MPa,PTmax_MPa",eq_controls.csv,native
+9_levels_frequent,F05,,,"RNA,119_IP",../stage1_20261226/levels_summary.csv,pulse_screen
+9_levels_design,D07,,,"RNA,119_IP",../stage1_20261226/levels_summary.csv,pulse_screen
+operation_D05,W09 + D05,0,30,plate48_9v19,../operating_20261226/reuse_summary.csv,signed_reconstruction
+operation_D05,W11.4 + D05,0,30,"U160,plate48,full_joint",../operating_20261226/native_history.csv,native
+operation_D05,W19 + D05,0,30,A160,../operating_20261226/reuse_summary.csv,signed_reconstruction
+parked_time,U40_1EWM1_S01_YP20_A100 + R04,180,40,PT_low_MN,combo_controls.csv,signed_reconstruction
+parked_time,U50_1EWM50_S01_YM8_A100 + R05,180,50,base_dM,combo_controls.csv,signed_reconstruction
+parked_time,U50_1EWM50_S01_YP8_A100 + R05,180,50,"U158,PTmax,PTmin,inner,U160",combo_controls.csv,signed_reconstruction
+parked_time,U50_1EWM50_S02_YP8_A100 + R05,0,30,"A158,A160",combo_controls.csv,signed_reconstruction
+parked_time,U50_1EWM50_S03_YM8_A100 + R03,0,30,PT_high_MN,combo_controls.csv,signed_reconstruction
+parked_time,U50_1EWM50_S06_YP8_A100 + R02,180,50,A72,combo_controls.csv,signed_reconstruction
+parked_time,U50_1EWM50_S06_YP8_A100 + R05,180,30,"C31_dM,FL_dM,S01_dM,rot_lower,rot_upper,outer",combo_controls.csv,signed_reconstruction
+parked_angle,U50_1EWM50_S06_YP8_A100 + R05,229,30,U,../stage1_20261226/R05_refine.csv,pulse_screen
+parked_angle,U50_1EWM50_S02_YP8_A100 + R05,13,30,A,../stage1_20261226/R05_refine.csv,pulse_screen
+parked_angle,U50_1EWM50_S06_YP8_A100 + R05,182,30,inner,../stage1_20261226/plate_refine.csv,pulse_screen
+parked_angle,U50_1EWM50_S06_YP8_A100 + R05,189,30,outer,../stage1_20261226/plate_refine.csv,pulse_screen
