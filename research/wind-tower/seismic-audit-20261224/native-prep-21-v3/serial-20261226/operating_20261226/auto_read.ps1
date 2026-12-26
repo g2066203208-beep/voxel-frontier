@@ -15,7 +15,7 @@ while (!(Select-String -Path native.out -SimpleMatch 'verified native operating 
  if((Test-Path ../PAUSE_EQ) -or ((Get-Item native.err).Length -gt 0) -or (Get-Date) -gt $end){throw 'inspect native status'}
  Start-Sleep -Seconds 8
 }
-if ((Test-Path run.lck) -or !(Select-String run.sta -SimpleMatch 'THE ANALYSIS HAS COMPLETED SUCCESSFULLY' -Quiet)){throw 'lock or incomplete'}
+if ((Test-Path run.lck) -or !(Select-String -Path run.sta -SimpleMatch -Pattern 'THE ANALYSIS HAS COMPLETED SUCCESSFULLY' -Quiet)){throw 'lock or incomplete'}
 $children=@()
 foreach ($i in 2,0,1) {
  if (Test-Path "$($names[$i])/summary.json") {continue}
