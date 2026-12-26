@@ -1,0 +1,40 @@
+[
+  {
+    "case": "I8R_EQ05_A100",
+    "raw_step": "E_I8R_EQ05",
+    "rna_region": "Node ASSEMBLY.1",
+    "samples": 17000,
+    "frames": 1701,
+    "deck8_sha256": "1dcae9812cbca6810320f802d275f3249959eb5556bab97b51630d26ce6a9c3f",
+    "deck7_sha256": "a64cd679f834fc15dce5acb01226b20b5a4010e6bae04e2767a7bd985a6b19b6",
+    "odb7_sha256": "28019262b2457948917cc612adfaadf990bbd81eec78934fa0e27a11c519aa0d",
+    "factor_8_over_7": 0.9650692414634436,
+    "relative_L2_input": 1.2888067440628251e-10,
+    "relative_L2_U": 4.435759606566264e-08,
+    "U7_peak_m": 0.5349995758227736,
+    "U8_peak_m": 0.516311633773137,
+    "U8_peak_s": 35.35499954223633,
+    "U8_over_U7": 0.9650692395019259,
+    "scope": "Historical paired EQ05 only. Horizontal relative RNA displacement. Excluded from NEW21.",
+    "odb8_sha256": "d7bf3a83083a3ca00acc24aab555b50b88346ff13d38c898ae9e89a84084a047"
+  },
+  {
+    "case": "I8R_EQ05_IR120",
+    "raw_step": "E_I8R_EQ05",
+    "rna_region": "Node ASSEMBLY.1",
+    "samples": 17000,
+    "frames": 1701,
+    "deck8_sha256": "43049c9e3ecfbf6bb8c881879ddc8aa2fbfd659ec7c00287b69a4e1b2e2687e3",
+    "deck7_sha256": "a4c56b8dc3f96406abca66f9dcdf301fce75018eac728cc1d98a084cebc1a730",
+    "odb7_sha256": "749209f948a6936030ba8da303440831ff68c6a59f8d9c8663f2836f1f067ca1",
+    "factor_8_over_7": 0.9650692414634436,
+    "relative_L2_input": 1.2888067440628251e-10,
+    "relative_L2_U": 4.2304147867531075e-08,
+    "U7_peak_m": 0.5349344677278746,
+    "U8_peak_m": 0.516248788436402,
+    "U8_peak_s": 35.36000061035156,
+    "U8_over_U7": 0.9650692179719887,
+    "scope": "Historical paired EQ05 only. Horizontal relative RNA displacement. Excluded from NEW21.",
+    "odb8_sha256": "e1ee7d59d1dc25f55099d7309d936fb0c59511b864664bf94b71c74aefcf708a"
+  }
+]
