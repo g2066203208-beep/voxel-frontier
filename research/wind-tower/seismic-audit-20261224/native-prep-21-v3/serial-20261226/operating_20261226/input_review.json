@@ -1,0 +1,35 @@
+{
+  "model_sha256": "f20dcb42a3be510861cdaf20bddf62463a7a1e973747c183c33974f0249ab2fa",
+  "wind_sha256": "c1f40fee02f8a5193bd72d5476888b30eaa5ceebb843a7ddbd36584fc8b8ee7d",
+  "original_eq_template_sha256": "7b8a8fc83fdaa936cc4eedb439afd2be47d4bcd53ba8641612ebb91b25ab1e9e",
+  "ground_sha256": "dc8572724c0dba8fe649eda0ef0fa66a6485afa4521765006f652c3764d5eed7",
+  "delayed_sha256": "19af670646a6c97d0d59ce3840b31eb9a23f8c328961c22f88cbebd091b56f1f",
+  "output_sha256": "1062ae6089f0854d3682da855882b666786fbdc4f657c23c7a94a1529687d4b9",
+  "run_sha256": "5b650a41fc013712024e51d50e030fb96a6232293e33d6ffcb366c7e9cabebf7",
+  "T1_s": 6.703760809814306,
+  "RotD50_I7D": {
+    "D01": 0.013375184195497353,
+    "D02": 0.14414129474060244,
+    "D03": 0.005211325458528827,
+    "D04": 0.3641784080257722,
+    "D05": 0.2610273164278093,
+    "D06": 0.016922545738666087,
+    "D07": 1.1488873986192405
+  },
+  "target_Tminus1": 0.30265775069155837,
+  "steps": [
+    "E_D05",
+    "W_114",
+    "WE_114_D05"
+  ],
+  "end_s": [
+    104.995,
+    134.995,
+    134.995
+  ],
+  "dt_s": 0.005,
+  "field_dt_s": 0.25,
+  "plate_history_dt_s": 0.05,
+  "shift_s": 30,
+  "screen": "HOLD_RESEARCH_CANDIDATE"
+}
