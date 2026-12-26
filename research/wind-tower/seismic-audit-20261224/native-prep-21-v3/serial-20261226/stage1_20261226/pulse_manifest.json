@@ -1,0 +1,43 @@
+{
+  "authority": "research diagnostic only; linear pulse basis, not a hazard scenario",
+  "prefix_sha256": "e6cc1c4dc25aa55b7795c783344f3fd7ecc752aeaa075e7eb2de00b1f56c161a",
+  "balance_gravity_modes_sha256": "d1214b366cc7fd0684e76fdceea7b8cebcebe1b6c6353c1ef4b9bdd7babe134e",
+  "identical_cases": 7,
+  "pulse_deck_sha256": "0b2392aa0f1aa7ca934fdbbb252fe6dfbbdd36b43642ab7e57a17189808810ba",
+  "sets": {
+    "CSEG_31-1": [
+      294,
+      342,
+      276,
+      168,
+      306,
+      336,
+      162
+    ],
+    "SSEG_01-1": [
+      18,
+      34,
+      10,
+      70,
+      22,
+      2
+    ],
+    "FLANGE_SOLID-1": [
+      4849,
+      4992,
+      6082,
+      6114,
+      6546,
+      6756,
+      4884,
+      6541
+    ]
+  },
+  "dt": 0.005,
+  "peak_mps2": 100,
+  "zero_after_s": 0.01,
+  "independent_steps": [
+    "PULSE_X",
+    "PULSE_Z"
+  ]
+}
