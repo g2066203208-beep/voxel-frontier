@@ -1,0 +1,22 @@
+{
+  "time": "2026-12-26T18:35:13.0607440+08:00",
+  "removed": [
+    {
+      "name": "run_dc.odb",
+      "bytes": 13596396,
+      "sha256": "781DD9E3A1107FD813C0C1DFC35642B267016FF2EB0CE34368B26754C002C8A8"
+    },
+    {
+      "name": "run.sim",
+      "bytes": 82002398,
+      "sha256": "0BD67A13D52CC11A6B09622BF59D518F89A28F8555E84CB5236F930849FB8B8F"
+    },
+    {
+      "name": "run.odb",
+      "bytes": 544539264,
+      "sha256": "11BADE48746A4483709C105990847C59C455937C592E3270EDF4B04F611E78E2"
+    }
+  ],
+  "freed_bytes": 640138058.0,
+  "scope": "retain both normalized RNA and signed 119-IP histories plus logs, diagnostics and input. Not an ODB replica."
+}
