@@ -1,0 +1,33 @@
+{
+  "key": "I8R_EQ05_IR120",
+  "archive": "I8R_EQ05_IR120_legacy.zip",
+  "sha256": "032db3424834439fbd97cbb9cb6e1a228ef46b4971ac616f55d252fc2d4f8271",
+  "bytes": 58379624,
+  "parts": [
+    {
+      "name": "I8R_EQ05_IR120_legacy.zip.001",
+      "sha256": "dffbfdb0a2506319d6b07878488bc9acffe7a90afca39dfb3ff4668c1cdd8f45",
+      "bytes": 24000000,
+      "id": "1rRJfz4LZWGH9toUI7sVTIb7mbMsF0dcG"
+    },
+    {
+      "name": "I8R_EQ05_IR120_legacy.zip.002",
+      "sha256": "ec93298bfe4befe106e4747cbbf4a2045520ac4de832b73844f6eea6f4e2809f",
+      "bytes": 24000000,
+      "id": "14sLFQsfb3rRTSgV8ND26-J1-P0J-mbMk"
+    },
+    {
+      "name": "I8R_EQ05_IR120_legacy.zip.003",
+      "sha256": "a8ba47022653f0f282a44f8fe2408011078d1f7649190ae4d931a43522237451",
+      "bytes": 10379624,
+      "id": "10Pqd1XU-nAE3KgqNyTgsasqlzVm0hRYH"
+    }
+  ],
+  "odb_sha256": "e1ee7d59d1dc25f55099d7309d936fb0c59511b864664bf94b71c74aefcf708a",
+  "deck_sha256": "43049c9e3ecfbf6bb8c881879ddc8aa2fbfd659ec7c00287b69a4e1b2e2687e3",
+  "audit_sha256": "0d741c4df81390b4f8d762b41345d9a0ce01df4ccd135f6245aa503d5f61b184",
+  "verified_members": 35,
+  "local_verified": true,
+  "remote_verified": true,
+  "parent": "1KLYhKJuToivCLSHH_hEKr1tAwegO422w"
+}
