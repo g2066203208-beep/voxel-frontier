@@ -1,0 +1,28 @@
+{
+  "version": "Abaqus 2025",
+  "native": "THE ANALYSIS HAS COMPLETED SUCCESSFULLY",
+  "dc": "ANALYSIS DATACHECK COMPLETE",
+  "job": "A100 NTM 11.4 + I7D D05, 6 layers and 48 steel circumferential sectors",
+  "input_warnings": 12,
+  "analysis_warnings": 0,
+  "errors": 0,
+  "console_free_lists": true,
+  "wallclock_s": 379,
+  "field_frames": 541,
+  "event_frames": 421,
+  "history_match_fields": 155808,
+  "hashes": {
+    "run.inp": "c9b35fe1c448093203e5ba92a5346bb8ad72710997e6057221b8bba3c5575a50",
+    "run.odb": "a46454a98b1c286bd615dd3014e0531db2b003a94eca14bccfb0697dcacce7b0",
+    "run.msg": "dbcf87f2601f93bc7be483743786d7df50fb6130adeff90896456ba9a611f8af",
+    "run.sta": "db55927f09ffb4f0c88cede95e937057aa5ed5c86d58e55bde8f3ac13196f45b",
+    "run.dat": "a3f5a7f98b19bafccbf26a374399af6b2a95c1755a944cf06a5098c0551bf331",
+    "dc.log": "653f632e1e093fc62fffd5aa8df96a8c53e4a27f279012c0fb1a92040de896ad",
+    "run_dc.dat": "c7ffbb95e1b3aecd8fa57e6b7411195309dc6d7437d590ee82fc0b2dc027411d",
+    "run_dc.msg": "c4f28bca37525181d96cff74057e0a636370617d05575086630ad6be0bdba0a7",
+    "solve.log": "616d74fc37b24c9c8e5b9e4ebddba716012def4c7607c19b0dd34653880cd9ea",
+    "C48/initial.npz": "86e6f2d7ce39a3b498b24b708733294125c358a4a8cd10e2e8a153f32719fc66",
+    "C48/critical.npz": "2c5fb6e97eca98af4253be82e7f1b79fbf3f15329d6a4187c62ceada05444c05",
+    "circ_frames.csv": "1d21c0dcb3ffbb0741b823dd6f532b774641879d0fa754ffe69fa8324de66294"
+  }
+}
