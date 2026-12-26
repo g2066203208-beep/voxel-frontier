@@ -1,0 +1,23 @@
+{
+  "key": "NEW21_I8R_R05_A100",
+  "inp": "7b8a8fc83fdaa936cc4eedb439afd2be47d4bcd53ba8641612ebb91b25ab1e9e",
+  "source_odb": "ddf7f551abb7e61f9bfba0e26be600c7a893637163fbab4bc0e7aa194fd11d49",
+  "units": "SI; U,A relative; gravity state and separate dynamic stress increments. Mesh in run.inp. Only saved frames nearest RNA peaks.",
+  "frames": {
+    "gravity": 1.0,
+    "f0234": 58.5,
+    "f0236": 59.0,
+    "f0246": 61.5,
+    "f0248": 62.0
+  },
+  "mapping": "Each dataset has IP or node IDs in corresponding *_ids at first appearance, separately for gravity and dynamic frames, with order checked thereafter. Use the original run.inp local node and element labels.",
+  "bytes": 12080315,
+  "sha256": "6169e2f4a38001dec36d97d9c27d988c7678d6f2653d37b809fe523a6e8d6691",
+  "parts": [
+    {
+      "name": "NEW21_I8R_R05_A100_fields.zip",
+      "sha256": "6169e2f4a38001dec36d97d9c27d988c7678d6f2653d37b809fe523a6e8d6691",
+      "bytes": 12080315
+    }
+  ]
+}
