@@ -1,0 +1,48 @@
+{
+  "script_digests": [
+    {
+      "script": "serial_A100.ps1",
+      "before": "ea87832f07825497865e244e3faf89670e40dd3ee1e93f7a8ba3efce76f0d04d",
+      "after": "f301e46cd6534e4845fd8b6fd2a9f03456c95d2049020726bffbd86ee1d41173"
+    },
+    {
+      "script": "serial.ps1",
+      "before": "3e56ecd7ac16e31a62103ed7cc6b123904e4d300580f045f8171ecc07b636b35",
+      "after": "7b0e12d7154a9d81204cde9bb2d73e5739692eca9da2f3a39beb59adc0977b3b"
+    },
+    {
+      "script": "serial2.ps1",
+      "before": "395c0002e87500ba06f5855fa963f0a56463a3326fa951e77c84c5bb236f2c6a",
+      "after": "db5a526aadb752a83a6add01ecd37c1c8e82c17e99984e3a31d57d51de0e5226"
+    },
+    {
+      "script": "serial3.ps1",
+      "before": "789842a9c905f15ef87406a65cab86f8114bc3eb71e73bed3ee0c40546a6b8e6",
+      "after": "c60e17a313fbed00a319ebdcb7f32692ee47e44727264a3fc49eda3a166c99bd"
+    },
+    {
+      "script": "overlap_A100.ps1",
+      "before": "d7fa94636f87ca673b644adf3a9bb280e58b923b3a95e15ccbc4691ef712b1dc",
+      "after": "99d172517db52e99dc2769ab79b250792ca258c625b4753a6ab22fa0eca56e87"
+    },
+    {
+      "script": "overlap_v2.ps1",
+      "before": "9e85b29d19ef9653303ea01aacecd7cc6130c78ab59690441e6c06df6d107a67",
+      "after": "2eeff9579cea8c23fc7dd58f63f45bccbc2f87dee89d3124b8efce71ff8b1c1e"
+    },
+    {
+      "script": "overlap.ps1",
+      "before": "9ea7730cbf2fb39effc8205a1eddb592ebc03ad7c66ff3aa5607c7a156c5bcef",
+      "after": "b1dd8a5a887cd5f9b101b7ed9b8cd79542395ab702d00d696b141b906ce8f47b"
+    }
+  ],
+  "originals": "batch_before",
+  "case": "U40_1EWM1_S02_YP20_A100",
+  "added_lines": [
+    " if($key -eq \"U40_1EWM1_S02_YP20_A100\"){",
+    "  if(!(Test-Path -LiteralPath \"$d/matched_solution.json\") -or (Get-FileHash -LiteralPath \"$d/matched_solution.json\" -Algorithm SHA256).Hash -ne \"fbf2941d215aca153acf5f9ea7b30d382da5654c14e8b88021aa4606f2e66a62\"){throw \"Check matched wind evidence before resubmitting\"}",
+    "  continue",
+    " }"
+  ],
+  "only_change": "Skip exactly this verified match in existing queues. Stop on missing or changed pointer. No queue started and no pause flags changed."
+}

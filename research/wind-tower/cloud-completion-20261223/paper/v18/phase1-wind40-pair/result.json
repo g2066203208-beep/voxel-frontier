@@ -1,0 +1,50 @@
+{
+  "job": "U40_1EWM1_S02_YP20_A100",
+  "stage": "1_load",
+  "control": "same A100 1EWM1 seed 02 paired yaw",
+  "static_or_dynamic": "prescribed wind, linear transient modes about prestressed gravity state",
+  "deck": "2f2410497633b0777f79b435d6a73b17bd7b3eb855d4b611a9b861525081ba73",
+  "input_source": "d0d895639d60f54f1a03669f7806137770783e885769ea24f577227a8fb01cf9",
+  "version": "Abaqus 2025",
+  "data_check_seconds": 3,
+  "solver_wall_seconds": 1079,
+  "errors": 0,
+  "inherited_DAT_warning_count": 12,
+  "native_analysis_warnings": 0,
+  "steps": [
+    "prestress",
+    "gravity",
+    "30 modes",
+    "wind"
+  ],
+  "duration_s": 599.95,
+  "solver_dt_s": 0.005,
+  "step_increments": 119990,
+  "field_frames": 1201,
+  "reference_samples": 119991,
+  "ring_count": 72,
+  "sections": 143,
+  "stress_regions": 37,
+  "tendons": 36,
+  "flange_monitor_count": 48,
+  "total_signed_qa_components": 638552484,
+  "valid_nonzero_signed_groups": 215,
+  "fixed_base_exactly_zero": 2,
+  "failed_support_groups": 2,
+  "failed_support_error_pct": [
+    0.2937628054872347,
+    0.128432405117503
+  ],
+  "heldout_monitor_count": 345600,
+  "heldout_max_error_Pa": 4.08909609914,
+  "heldout_max_error_pct": 1.08948203273e-05,
+  "quarter_comparison_accepted": 17,
+  "quarter_not_available": [
+    "base_dM_MNm"
+  ],
+  "native_comparisons": 18,
+  "range_only": [
+    "outer_VM_MPa negative yaw recomputed on half-second, both seeds"
+  ],
+  "limit": "linear increments plus initial tensor once. No connection opening, plastic progression or code conformance claim."
+}
