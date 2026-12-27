@@ -1,0 +1,36 @@
+{
+  "legacy_FE21_pairs": 10,
+  "decrease_required_pct": -6.349206349206349,
+  "absolute_Mises_decrease_n": 10,
+  "normalized_increase_n": 10,
+  "normalized_increase_subset48_n": 10,
+  "d_ratio_pct": [
+    0.0380537082950827,
+    0.16449228043373676,
+    0.18510086115206548
+  ],
+  "d_ratio_48_pct": [
+    0.11602069920855218,
+    0.19133843700553932,
+    0.30061527586879855
+  ],
+  "older7_normalized_increase_n": 2,
+  "prior_gravity_mass_pct": 13.836115958263239,
+  "d_PE_IR120_pct": -35.49948620838912,
+  "d_PE_N100_pct": -37.07877622366254,
+  "I8R_input": "excluded from FE21 design inference",
+  "crossed_50_seed": [
+    1
+  ],
+  "source_sha256": {
+    "legacy_initial.csv": "e64b9411a7be1765388239465f0cde35640df0cf7271389ef362190b398a2528",
+    "legacy_paired.csv": "09ea78283ecac399fcbb8820f80b3bcf2d9bb4027dbf2bd4f58e158a239410e3",
+    "legacy_zones.csv": "458197a536e1d8bad7eaf52d51829a299c8d4533234cf06823420f60f824326c",
+    "legacy_I7R.csv": "c8a6bddf241853d86457c7c0ee648811d0b729384db271a78c02733a7e37d6b5",
+    "pt_sensitivity.csv": "fdff2851fa75196dea943ed26d3ef848ba7b077dd0b55df501aa40de80b1daca",
+    "mat_initial.csv": "ca0c05ac0e7fa07dce274b2139100b93d41ffcc3e5c76d1f1ab8e59ea5098a74",
+    "mat_ratios.csv": "e26a854acb0df362d2c7e5029e1933ba03d8a916adb3e5c331256594a5760deb",
+    "mat_peaks.csv": "f2826537ffb4125c36541e7459d7b9e895f2d69044fc8c0ea2e32bd58fb578a2",
+    "paired.json": "3e4bab014d02dca315f14967afebfb79f2a7f9903f831534784e0d110bb3e814"
+  }
+}

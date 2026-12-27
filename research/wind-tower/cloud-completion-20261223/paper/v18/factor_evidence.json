@@ -1,0 +1,56 @@
+{
+  "grids": {
+    "W50": {
+      "cells": 12,
+      "metrics": 18,
+      "axes": [
+        "seed",
+        "yaw"
+      ]
+    },
+    "EQ_24": {
+      "cells": 168,
+      "metrics": 7,
+      "axes": [
+        "eq",
+        "deg"
+      ]
+    },
+    "WE_24": {
+      "cells": 2016,
+      "metrics": 2,
+      "axes": [
+        "eq",
+        "seed",
+        "yaw",
+        "deg"
+      ]
+    },
+    "WE_3": {
+      "cells": 504,
+      "metrics": 17,
+      "axes": [
+        "eq",
+        "seed",
+        "yaw",
+        "polarity",
+        "onset"
+      ]
+    }
+  },
+  "metrics": 44,
+  "decomposed_terms": 632,
+  "max_reconstruction_error": 2.6852415256186807e-15,
+  "max_variance_error": 8.000969830461998e-13,
+  "equal_weight_scope": "Finite crossed grid only. No fitted site probability or significance test.",
+  "source_sha256": {
+    "wind_inputs.csv": "049235d475130960819435a8ad232b65888067ad20013d2fbf8ed256a0204615",
+    "wind_yaw.csv": "328402974847290d2b40b87a5656b5ea5431940ad2650260e7d2d710707c21dd",
+    "angles_rna7.csv": "d70ff64f28cb5bd7939feef1a96b58b8254c6969bafd0c54ee0002c02ae5e3c0",
+    "angles_local7.csv": "9a5643d8532d6f48d3f81f6b7c309ca49bf50c91cb3eff68c5858cdc7f49b940",
+    "angles_wind_eq.csv": "fb12eb79464e304d750e0720106ea32c4147712988ea80ada592e975afacaceb",
+    "combo_30.csv": "39bf2fe20c90ba345e86e094e2b1108f8b7cbdd993df946c631332c1eb05185f",
+    "combo_40.csv": "9edfd494e1e7749db76d1b491ed24b44083cf8cacf2f51f3103e8fbe4fc03fb6",
+    "combo_50.csv": "a28bed22625797e116d2f99d6c4defe2128d39c71fce9f94b628c4fbefa79938"
+  }
+}
