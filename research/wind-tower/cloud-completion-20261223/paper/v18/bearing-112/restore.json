@@ -1,0 +1,16 @@
+{
+  "target": "BEAR56/ramp/selected_tensors.npz",
+  "sha256": "16c8af8f512bfc918586755d4f03e3ac06e07bae38c3c1234011980303107a8f",
+  "blocks": [
+    {
+      "file": "bearing112_tensors_1.zip",
+      "sha256": "8318cbcc23c9e14e67b6e846dcafaaa235a0bdb8ad378eb902755271a64703f4",
+      "bytes": 30000000
+    },
+    {
+      "file": "bearing112_tensors_2.zip",
+      "sha256": "70fa98c9f00b2e4d375d858804d6ddcf5bb021235518c65b57438582d72394d9",
+      "bytes": 25723299
+    }
+  ]
+}

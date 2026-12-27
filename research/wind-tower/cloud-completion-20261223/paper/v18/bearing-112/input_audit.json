@@ -1,0 +1,29 @@
+{
+  "issue": 8120848530,
+  "source": "9eac03f16befef3d734a49fbc2bc4ea64ff90cf25eac0b1e1e60434da859876a",
+  "env": "6407cb1cc0ed420897ee856652120909f26b48a7291fe26acd942dadd8dd493a",
+  "secondary_nodes": 1296,
+  "main_nodes": 144,
+  "max_face_mismatch_m": 4.999999703159119e-08,
+  "hypothesis": "At 112 m only, contact replaces Tie and uses the denser flange as secondary; mu 0.57 dry reference, no site-specific calibration.",
+  "jobs": {
+    "BEAR56": {
+      "sha256": "ed8f6ea1fb7d1bbaa1ebad1cd52ce6cfff711ad90852821b40acbbca7e94d11a",
+      "reference_sha256": "1e4cb9910380d94e82e2570bc104bb8c0a3a530f9590e47cd5da1449f803b4b9",
+      "case": "S56_F_CONTROL",
+      "contact": true,
+      "wind_load_sha256": "7ab44fad485f42561e62b83dd1eb1531b7250ac3db14bdbd521e22ea9e4f899d",
+      "first_rotary_line": 55725,
+      "tie_count": 34
+    },
+    "BEAR70": {
+      "sha256": "00e77123ba1d91e3eb00fe6bd4165d96e397a5ec894715f90a0ff17cb50243ac",
+      "reference_sha256": "5256bc77d0866d79a9078a52317817437350a6bc6a7d9d5d45d10ad5337fabbd",
+      "case": "S70_F_CONTROL",
+      "contact": true,
+      "wind_load_sha256": "37875ea328b630844851b5d6b64d920c5ac9cd3c9e588368297b54c6a5f2227a",
+      "first_rotary_line": 55725,
+      "tie_count": 34
+    }
+  }
+}

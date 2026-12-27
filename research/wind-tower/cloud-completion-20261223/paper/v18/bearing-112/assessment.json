@@ -1,0 +1,83 @@
+{
+  "BEAR56": {
+    "load": {
+      "sha256": "ed8f6ea1fb7d1bbaa1ebad1cd52ce6cfff711ad90852821b40acbbca7e94d11a",
+      "reference_sha256": "1e4cb9910380d94e82e2570bc104bb8c0a3a530f9590e47cd5da1449f803b4b9",
+      "case": "S56_F_CONTROL",
+      "contact": true,
+      "wind_load_sha256": "7ab44fad485f42561e62b83dd1eb1531b7250ac3db14bdbd521e22ea9e4f899d",
+      "first_rotary_line": 55725,
+      "tie_count": 34
+    },
+    "dc_passed": true,
+    "dc_warnings": 13,
+    "dc_wall_s": 4,
+    "solver_terminated_normally": true,
+    "wind_load_fraction_as_printed": 1.0,
+    "status": "completed numerically, excluded from engineering inference",
+    "odb_sha256": "fbe79b24be5dcf8e352aa1987b5c2d505216b24549ce725728ab45c89823c844",
+    "wall_s": 532,
+    "summary": {
+      "WARNING MESSAGES DURING USER INPUT PROCESSING": 13,
+      "WARNING MESSAGES DURING ANALYSIS": 0,
+      "ANALYSIS WARNINGS ARE NEGATIVE EIGENVALUE MESSAGES": 0,
+      "ERROR MESSAGES": 0
+    },
+    "errors": [],
+    "warning_first_lines": {},
+    "sha256": {
+      "run.dat": "a2f91ae9c89dd7a477a86c54349e7ee05b388d5b0af7258078a4cc29d0d734f3",
+      "run.msg": "5c67e602052945dd1a1c4c2de7c68ecf847d938b5046f33749dbd01548579ff6",
+      "run.sta": "8af0edd9cff476a879feeaeac52f37f9aee2b2116c815b048c47997dc7fdfaf0",
+      "solve.log": "d051af31ec6ba09acf7ddc1245f220116e181afec099c4de2e2a0eed366272ed"
+    }
+  },
+  "BEAR70": {
+    "load": {
+      "sha256": "00e77123ba1d91e3eb00fe6bd4165d96e397a5ec894715f90a0ff17cb50243ac",
+      "reference_sha256": "5256bc77d0866d79a9078a52317817437350a6bc6a7d9d5d45d10ad5337fabbd",
+      "case": "S70_F_CONTROL",
+      "contact": true,
+      "wind_load_sha256": "37875ea328b630844851b5d6b64d920c5ac9cd3c9e588368297b54c6a5f2227a",
+      "first_rotary_line": 55725,
+      "tie_count": 34
+    },
+    "dc_passed": true,
+    "dc_warnings": 13,
+    "dc_wall_s": 4,
+    "solver_terminated_normally": false,
+    "wind_load_fraction_as_printed": 0.531,
+    "status": "incomplete, no end state, excluded from response and capacity comparisons",
+    "odb_sha256": "3147ec88c1697e3548d769a14444c3c4c8fd23f15ce86fe804d5c44ecbac96ef",
+    "wall_s": 918,
+    "summary": {
+      "WARNING MESSAGES DURING USER INPUT PROCESSING": 13,
+      "WARNING MESSAGES DURING ANALYSIS": 148,
+      "ANALYSIS WARNINGS ARE NEGATIVE EIGENVALUE MESSAGES": 53,
+      "ERROR MESSAGES": 2
+    },
+    "errors": [
+      "***ERROR: TIME INCREMENT REQUIRED IS LESS THAN THE MINIMUM SPECIFIED",
+      "***ERROR: THE ANALYSIS HAS BEEN TERMINATED DUE TO PREVIOUS ERRORS. ALL OUTPUT REQUESTS HAVE BEEN WRITTEN FOR THE LAST CONVERGED INCREMENT."
+    ],
+    "warning_first_lines": {
+      "THE STRAIN INCREMENT HAS EXCEEDED FIFTY TIMES THE STRAIN TO CAUSE ": 84,
+      "THE STRAIN INCREMENT IS SO LARGE THAT THE PROGRAM WILL NOT ATTEMPT ": 11,
+      "THE SYSTEM MATRIX HAS 1 NEGATIVE EIGENVALUES.": 13,
+      "THE SYSTEM MATRIX HAS 62 NEGATIVE EIGENVALUES.": 1,
+      "THE SYSTEM MATRIX HAS 6 NEGATIVE EIGENVALUES.": 4,
+      "THE SYSTEM MATRIX HAS 8 NEGATIVE EIGENVALUES.": 2,
+      "THE SYSTEM MATRIX HAS 2 NEGATIVE EIGENVALUES.": 19,
+      "THE SYSTEM MATRIX HAS 4 NEGATIVE EIGENVALUES.": 7,
+      "THE SYSTEM MATRIX HAS 3 NEGATIVE EIGENVALUES.": 5,
+      "THE SYSTEM MATRIX HAS 5 NEGATIVE EIGENVALUES.": 1,
+      "THE SYSTEM MATRIX HAS 7 NEGATIVE EIGENVALUES.": 1
+    },
+    "sha256": {
+      "run.dat": "314250f9ff3d5950a7a9a326c04a17e44efe84e8d09e22e5a7e213ec2e219ec1",
+      "run.msg": "acdc90b05f730a78fcaa6c5ef25db891485606414eb959e1a18d550f1cab0487",
+      "run.sta": "1d0b8a4a758db0dcf49e343005e4b12a80f0ae747987dca2a10a3bfa7403d5d8",
+      "solve.log": "d55bb5cd44100af85a6b021eec8ccce9b4b57277e6a86c96bd85f1549abf359c"
+    }
+  }
+}
