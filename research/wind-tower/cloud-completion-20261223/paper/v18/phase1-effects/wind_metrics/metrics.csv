@@ -1,0 +1,22 @@
+﻿metric,unit,name,statistic
+U160_m,m,机组参考点水平相对位移,max
+A160_mps2,m/s²,机组参考点水平绝对加速度,max
+U158_m,m,塔顶环平均水平相对位移,max
+A158_mps2,m/s²,塔顶环平均水平绝对加速度,max
+base_dM_MNm,MN·m,基底支反力矩增量水平合量,max
+inner_VM_MPa,MPa,法兰内区总等效应力,max
+outer_VM_MPa,MPa,法兰外区总等效应力,max
+S01_VM_MPa,MPa,钢塔底节总等效应力,max
+C31_S1_MPa,MPa,混凝土顶节最大主应力,max
+C31_S3_MPa,MPa,混凝土顶节最小主应力,min
+C17_S3_MPa,MPa,混凝土第17节最小主应力,min
+C01_S3_MPa,MPa,混凝土首节最小主应力,min
+PTmax_MPa,MPa,36根筋最高轴向总应力,max
+PTmin_MPa,MPa,36根筋最低轴向总应力,min
+PTsum_max_MN,MN,36根筋轴力合力最大值,max
+C31_dM_MNm,MN·m,混凝土顶节截面弯矩增量,max
+FL_dM_MNm,MN·m,法兰截面弯矩增量,max
+S01_dM_MNm,MN·m,钢塔底节截面弯矩增量,max
+M0ext,MN·m,基底外载合矩峰,max
+M112ext,MN·m,112 m以上外载对112 m合矩峰,max
+sigma,m/s,预检投影风速标准差,preflight
