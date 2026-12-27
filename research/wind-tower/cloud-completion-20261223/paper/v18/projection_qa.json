@@ -1,0 +1,16 @@
+{
+  "source_sha256": {
+    "..\\operating_20261226\\whole_frames.npz": "dbe0863497d19e8d2c703baf09321c555a7da4a4bc948ed094372af1dc20fc3b",
+    "..\\NEW21_I8R_R05_A100\\geometry\\geometry.npz": "194889dc8192ab6361e81de2585e6050f0f7ac2584c6a74f74f692ec1547bc3e",
+    "..\\NEW21_I8R_R05_A100\\geometry\\geometry.json": "4f62757fe6529e80ae25e5fd9d39c163357fe424bc9db89c95d2051999dbac05",
+    "..\\operating_20261226\\native_frames.csv": "e48900d6c2fe878259a4b799836a9f8ac153f115119f108b5ee8e5d2c46f15d1",
+    "..\\operating_20261226\\E_D05\\section_resultants.csv": "d9f8360948e81cc30b2b817c525a820ef9053a503fabd5a3b56c25292146aa55",
+    "..\\operating_20261226\\W_114\\section_resultants.csv": "be19730dcd5f6f9f381c322a70d81c4ba1058985ed87b8c904a58da95157c366",
+    "..\\operating_20261226\\WE_114_D05\\section_resultants.csv": "ea198347fede8ffbb492f40b612f05584cb52f92021b1b8e2aa24730d23677ea"
+  },
+  "reference_cut_count": 143,
+  "component_checks": 20592,
+  "states": 3575,
+  "max_ref_diff_MN_or_MNm": 2.2737367544323206e-13,
+  "max_orthogonality_MN_or_MNm": 3.267605370310678e-13
+}
