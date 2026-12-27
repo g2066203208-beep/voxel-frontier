@@ -1,0 +1,15 @@
+{
+  "source_sha256": "5b650a41fc013712024e51d50e030fb96a6232293e33d6ffcb366c7e9cabebf7",
+  "new_sha256": "4cff881160574353d039df5a09230ed1649d0cd4cfda8ec7a259f0b228a4cc29",
+  "old_modes": "*Step, name=MODAL_30, nlgeom=NO, perturbation\n*Frequency, eigensolver=Lanczos, sim, acoustic coupling=on, normalization=mass\n30, , , , , \n",
+  "new_modes": "*Step, name=MODAL_90, nlgeom=NO, perturbation\n*Frequency, eigensolver=Lanczos, sim, acoustic coupling=on, normalization=mass\n90, , , , , \n",
+  "steps": [
+    "E_D05",
+    "W_114",
+    "WE_114_D05"
+  ],
+  "base_field_block": "dc03baf408cf70b2c7c04e0f8d7524f0f2d469c6c1c4fcac41b53e0fe09939cc",
+  "new_field_block": "8d27c799f292735feb0b5c605340ae157579b27beaead52ef3df92493f63dda8",
+  "reverse_exact": true,
+  "observation": "72 rings U,A; S01 C31 and tendon S,E; RF; flange 6 elements S; 48 points 0.05 s; 3x24 ring nodes and RNA RP 0.005 s U1, U3, A1, A3"
+}
