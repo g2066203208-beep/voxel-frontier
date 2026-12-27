@@ -1,0 +1,18 @@
+{
+  "mode_rows": 75,
+  "sampling_rows": 24,
+  "paired_vectors": 24,
+  "max_vector_residual_mps2": 3.5064791558358725e-08,
+  "controls_250ms_then_5ms": [
+    "WE",
+    "E"
+  ],
+  "rejected_corruptions": [
+    "t250_eq_s",
+    "miss_pct",
+    "WE_X",
+    "theta_deg",
+    "global_s",
+    "pct_90_over_30"
+  ]
+}

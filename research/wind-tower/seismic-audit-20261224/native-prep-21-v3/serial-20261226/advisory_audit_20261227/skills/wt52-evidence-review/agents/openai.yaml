@@ -1,0 +1,4 @@
+interface:
+  display_name: "混塔论文证据复核"
+  short_description: "核查混合塔筒文献、原生有限元证据与风震时程，辨别模型、采样及结论边界"
+  default_prompt: "请用 $wt52-evidence-review 复核本次钢混塔论文的模型、证据和主要结论。"
