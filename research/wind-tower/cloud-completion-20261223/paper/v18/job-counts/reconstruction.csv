@@ -1,0 +1,10 @@
+﻿series,category,number,meaning,source,overlap,issue
+NEW21,E,63,30阶，六七八度×三水准×七条,I8R/NEW21_pilot_20261226/stage1_20261226/levels_peaks.csv,含7条I8R和1条I7D D05的同条件原生参照,https://github.com/g2066203208-beep/voxel-frontier/issues/52#issuecomment-8092196351
+NEW21_90,E,63,90阶同一63格，21条双水平记录各按三级幅值,I8R/NEW21_pilot_20261226/pulse90_20261227/peak72.csv,同一输入不增加样本,https://github.com/g2066203208-beep/voxel-frontier/issues/52#issuecomment-8112967125
+I8R_15deg,E,168,七波，各24方向,I8R/NEW21_pilot_20261226/stage1_20261226/angles_rna7.csv,含7条原方向,https://github.com/g2066203208-beep/voxel-frontier/issues/52#issuecomment-8090886907
+R05_1deg,E,360,R05单震加密,I8R/NEW21_pilot_20261226/stage1_20261226/R05_degree_local.csv,重合24；两方向表并集504，仍含7个原方向,https://github.com/g2066203208-beep/voxel-frontier/issues/52#issuecomment-8090886907
+NTM,WE,21,三档运行风×七度设防D01至D07,I8R/NEW21_pilot_20261226/paper_v18_20261227/ch4_revision/window_check/matrix21.csv,含11.4 m/s与D05原生参照，原18格被21格包含,https://github.com/g2066203208-beep/voxel-frontier/issues/52#issuecomment-8117191710
+EWM_15deg,WE,2520,15停驻风×7波×24方向，起震30 s,I8R/NEW21_pilot_20261226/stage1_20261226/angles_wind_eq.csv,40和50 m/s分别504、2016，均含在本表内,https://github.com/g2066203208-beep/voxel-frontier/issues/52#issuecomment-8091616813
+EWM_shift,WE,630,15停驻风×7波×2极性×3时移，另见同目录combo_40和combo_50,I8R/NEW21_pilot_20261226/stage1_synthesis_20261226/combo_30.csv,与方向表重合210，基础并集2940；本630格有截面结果,https://github.com/g2066203208-beep/voxel-frontier/issues/52#issuecomment-8091616813
+R05_WE_1deg,WE,5400,R05与15条停驻风加密，360方向，起震30 s,I8R/NEW21_pilot_20261226/stage1_20261226/R05_degree_local.csv,重合360，含全部加密并集7980，仅为筛查条件,https://github.com/g2066203208-beep/voxel-frontier/issues/52#issuecomment-8090886907
+W11,W,1,FE21 C11减E07恢复起震后248.995 s风增量,I8R/NEW21_pilot_20261226/paper_v18_20261227/ch4_revision/window_check/wind_channels.csv,与原生W_114有104.995 s重合；不算新风场或新作业,https://github.com/g2066203208-beep/voxel-frontier/issues/52#issuecomment-8117191710
