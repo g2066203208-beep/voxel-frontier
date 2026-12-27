@@ -1,0 +1,47 @@
+[
+ {
+  "file": "A100_C31_W_114.png",
+  "variant": "A100",
+  "source": "operating_20261226/run.odb",
+  "instance": "CSEG_31-1",
+  "step": "W_114",
+  "frame": 348,
+  "time": 87,
+  "field": "Gravity.S + modal S, Max. Principal",
+  "unit": "Pa",
+  "peak": 18936798,
+  "label": 162,
+  "ip": 1,
+  "count": 384
+ },
+ {
+  "file": "A100_C31_E_D05.png",
+  "variant": "A100",
+  "source": "operating_20261226/run.odb",
+  "instance": "CSEG_31-1",
+  "step": "E_D05",
+  "frame": 228,
+  "time": 57,
+  "field": "Gravity.S + modal S, Max. Principal",
+  "unit": "Pa",
+  "peak": 12575286,
+  "label": 120,
+  "ip": 1,
+  "count": 384
+ },
+ {
+  "file": "A100_C31_WE_114_D05.png",
+  "variant": "A100",
+  "source": "operating_20261226/run.odb",
+  "instance": "CSEG_31-1",
+  "step": "WE_114_D05",
+  "frame": 348,
+  "time": 87,
+  "field": "Gravity.S + modal S, Max. Principal",
+  "unit": "Pa",
+  "peak": 24032542,
+  "label": 150,
+  "ip": 1,
+  "count": 384
+ }
+]

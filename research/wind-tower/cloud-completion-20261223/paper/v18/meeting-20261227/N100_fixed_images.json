@@ -1,0 +1,62 @@
+[
+  {
+    "file": "N100_fixed_pt.png",
+    "variant": "N100",
+    "source": "stage2_material_20261227/run.odb",
+    "instance": "FLANGE_SOLID-1",
+    "step": "PT_BALANCE",
+    "frame": 2,
+    "time": 1.0,
+    "field": "PEEQ",
+    "unit": "1",
+    "peak": 0.0009572668350301683,
+    "label": 5016,
+    "ip": 8,
+    "count": 55296
+  },
+  {
+    "file": "N100_fixed_FL_W_114.png",
+    "variant": "N100",
+    "source": "stage2_material_20261227/run.odb",
+    "instance": "FLANGE_SOLID-1",
+    "step": "W_114",
+    "frame": 48,
+    "time": 60.0,
+    "field": "Gravity.S + modal S, Mises",
+    "unit": "Pa",
+    "peak": 389439904.0,
+    "label": 4992,
+    "ip": 8,
+    "count": 55296
+  },
+  {
+    "file": "N100_fixed_FL_E_D05.png",
+    "variant": "N100",
+    "source": "stage2_material_20261227/run.odb",
+    "instance": "FLANGE_SOLID-1",
+    "step": "E_D05",
+    "frame": 24,
+    "time": 30.0,
+    "field": "Gravity.S + modal S, Mises",
+    "unit": "Pa",
+    "peak": 360003776.0,
+    "label": 5998,
+    "ip": 8,
+    "count": 55296
+  },
+  {
+    "file": "N100_fixed_FL_WE_114_D05.png",
+    "variant": "N100",
+    "source": "stage2_material_20261227/run.odb",
+    "instance": "FLANGE_SOLID-1",
+    "step": "WE_114_D05",
+    "frame": 48,
+    "time": 60.0,
+    "field": "Gravity.S + modal S, Mises",
+    "unit": "Pa",
+    "peak": 389525120.0,
+    "label": 4992,
+    "ip": 8,
+    "count": 55296
+  }
+]

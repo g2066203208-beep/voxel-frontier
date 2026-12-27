@@ -1,0 +1,32 @@
+[
+  {
+    "file": "A100_static_S01.png",
+    "variant": "A100",
+    "source": "A100_EWM.odb",
+    "instance": "SSEG_01-1",
+    "step": "S70_F_CONTROL",
+    "frame": 1,
+    "time": "static",
+    "field": "Gravity + static, Mises",
+    "unit": "Pa",
+    "peak": 197128992.0,
+    "label": 50,
+    "ip": 3,
+    "count": 768
+  },
+  {
+    "file": "A100_static_C31.png",
+    "variant": "A100",
+    "source": "A100_EWM.odb",
+    "instance": "CSEG_31-1",
+    "step": "S70_F_CONTROL",
+    "frame": 1,
+    "time": "static",
+    "field": "Gravity + static, Max. Principal",
+    "unit": "Pa",
+    "peak": 37019276.0,
+    "label": 102,
+    "ip": 1,
+    "count": 384
+  }
+]

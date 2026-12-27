@@ -1,0 +1,17 @@
+[
+  {
+    "file": "A100_static.png",
+    "variant": "A100",
+    "source": "A100_EWM.odb",
+    "instance": "FLANGE_SOLID-1",
+    "step": "S70_F_CONTROL",
+    "frame": 1,
+    "time": "static",
+    "field": "Gravity + static, Mises",
+    "unit": "Pa",
+    "peak": 382330464.0,
+    "label": 5034,
+    "ip": 8,
+    "count": 55296
+  }
+]
