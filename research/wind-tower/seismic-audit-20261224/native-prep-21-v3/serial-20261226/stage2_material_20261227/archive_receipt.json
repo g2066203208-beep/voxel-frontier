@@ -1,0 +1,24 @@
+{
+  "folder": "WT52_NEW21_A100_20261226",
+  "verification": "Local SHA-256, remote checksum, size, folder and private visibility",
+  "files": [
+    {
+      "name": "stage2_material_20261227_logs.zip.001",
+      "bytes": 23000000,
+      "sha256": "cfb07943516fd4ab7aa4c2e3e4cf22b86d9d6c14f9630358591d406aeb783c9a",
+      "verified": true
+    },
+    {
+      "name": "stage2_material_20261227_logs.zip.002",
+      "bytes": 7207690,
+      "sha256": "09e62a93a85c42ec57fac799ce7af78450aa2ebf7571cdfbe73f5ba80a5f7459",
+      "verified": true
+    },
+    {
+      "name": "stage2_material_20261227_report.zip",
+      "bytes": 5107723,
+      "sha256": "0e67538c4c94788319bbc7ca3e2fc5e616ae71edd1ad43e021cdf09e5c24b559",
+      "verified": true
+    }
+  ]
+}
