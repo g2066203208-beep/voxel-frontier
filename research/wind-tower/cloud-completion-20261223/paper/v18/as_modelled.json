@@ -1,0 +1,53 @@
+{
+  "sha256": "5b650a41fc013712024e51d50e030fb96a6232293e33d6ffcb366c7e9cabebf7",
+  "counts": {
+    "C3D8R": 11904,
+    "C3D8I": 7296,
+    "T3D2": 36,
+    "B31": 150,
+    "MASS": 155,
+    "ROTARYI": 155
+  },
+  "materials_assigned": {
+    "C70": 2,
+    "C65": 29,
+    "Q355_FLANGE_PLATE_T100": 1,
+    "STRAND_1860": 1,
+    "Q355_TOWER_T16_40": 4
+  },
+  "materials_unused": [
+    "HPB300_TIE",
+    "HRB400",
+    "HRB500_R44_IDEAL"
+  ],
+  "ties": 35,
+  "pt_equations": 108,
+  "dynamic_steps": [
+    {
+      "step": "E_D05",
+      "wind": 0,
+      "motions": 2,
+      "dynamics": "0.005,104.995"
+    },
+    {
+      "step": "W_114",
+      "wind": 150,
+      "motions": 0,
+      "dynamics": "0.005,134.995"
+    },
+    {
+      "step": "WE_114_D05",
+      "wind": 150,
+      "motions": 2,
+      "dynamics": "0.005,134.995"
+    }
+  ],
+  "mass_kg_DAT": 2485357.0,
+  "point_mass_RNA_kg": 676727.2338445096,
+  "vertical_reaction_N": [
+    73108012.875,
+    -48726662.875
+  ],
+  "vertical_residual_N": -2.1700000017881393,
+  "force_in_PT_MN": 48.90069682176
+}
