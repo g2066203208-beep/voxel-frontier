@@ -1,0 +1,18 @@
+{
+  "max_rel_Linf": 1.0474649247973209e-07,
+  "max_rel_L2": 5.535971597179621e-08,
+  "max_t_shift_s": 0.0,
+  "peak_channels": 8,
+  "groups": 21,
+  "samples": 4350980,
+  "steps": "pulse X/Z and D05 pure E",
+  "sources": {
+    "basis90.npz": "ed26700d72ba1d15989aa9faea5a161b34bd35d950c0255991d772335dbbb6b6",
+    "basis90_X.npz": "0e596aa62562c4cf7da8f3f38852028ede0e30effbcb6180c89a2041900f3b54",
+    "basis90_Z.npz": "fcb38abdad945f8cdfb95e30152eb7a0965e06b7fbf5c3ce2574fb3bc497eff9",
+    "..\\mode90_20261227\\initial90.npz": "9e333f9ff3e5a57490881aabe03236b4d0657e2f2c0b786f9f833357a1281d0b",
+    "..\\mode90_20261227\\E_D05.npz": "2d81dec630d253c41f79db8162c32ce455711a5ef705c32d38f5b0667c89ea3f",
+    "..\\stage1_20261226\\pulse_history.json": "53611777de74bb8c484090c9594dfb81910b809a0fb8ef598ef1086751e576db",
+    "..\\stage1_20261226\\stress_R05.npz": "c3f9eb71cd484cfeabb9668635e007bcfcf525f4c1f9f19487b0a8d3b95a2b6b"
+  }
+}

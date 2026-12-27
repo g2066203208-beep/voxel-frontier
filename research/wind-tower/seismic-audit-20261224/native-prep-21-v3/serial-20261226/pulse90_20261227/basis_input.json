@@ -1,0 +1,22 @@
+{
+  "source_sha256": "0b2392aa0f1aa7ca934fdbbb252fe6dfbbdd36b43642ab7e57a17189808810ba",
+  "new_sha256": "6c491bf68b011303a195c90525c05c43e40b2718253e0348f1e6a054477450b6",
+  "reverse_exact": true,
+  "same_initial_steps_as_mode90": "e25f1c450e5e4f85b991c33633a6297209ca9eec68b671a062dc36b80da8ea3c",
+  "dt_s": 0.005,
+  "peak_mps2": 100,
+  "end_s": 240,
+  "directions": [
+    "X",
+    "Z"
+  ],
+  "steps": [
+    "PULSE_X",
+    "PULSE_Z"
+  ],
+  "modal_history": [
+    "GU",
+    "GA"
+  ],
+  "purpose": "Numerical transfer only. Motion sampled at dt, zero after 2dt. No physical event."
+}
