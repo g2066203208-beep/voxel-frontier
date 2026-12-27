@@ -1,0 +1,108 @@
+{
+  "restart_parent_match": [
+    "run.res",
+    "run.stt",
+    "run.mdl",
+    "run.prt",
+    "run.sim"
+  ],
+  "completion": {
+    "A": [
+      "5  WARNING MESSAGES DURING USER INPUT PROCESSING",
+      "0  WARNING MESSAGES DURING ANALYSIS",
+      "0  ERROR MESSAGES"
+    ],
+    "R": [
+      "1  WARNING MESSAGES DURING USER INPUT PROCESSING",
+      "0  WARNING MESSAGES DURING ANALYSIS",
+      "0  ERROR MESSAGES"
+    ],
+    "native_D05": [
+      "14  WARNING MESSAGES DURING USER INPUT PROCESSING",
+      "0  WARNING MESSAGES DURING ANALYSIS",
+      "0  ERROR MESSAGES"
+    ]
+  },
+  "common_A100_mesh_PT_gravity_modal_sha256": "f20dcb42a3be510861cdaf20bddf62463a7a1e973747c183c33974f0249ab2fa",
+  "shifted_FE21_EQ07": {
+    "channels": 2,
+    "points_per_axis": 49800,
+    "max_shifted_difference": 0,
+    "onset_s": 30,
+    "time_step_s": 0.005,
+    "input": "A/run.inp PE_X,PE_Z versus CE_X,CE_Z inherited from step 2. F11 and FE_X,FE_Z excluded."
+  },
+  "previous_pointwise_tolerance_exceptions": [
+    {
+      "channel": "R55_RNA_MX",
+      "t_s": 123.05,
+      "old": 431.655962386343,
+      "new": 431.65596239542356,
+      "diff": 9.080565632757498e-09
+    }
+  ],
+  "wind_channels": {
+    "n": 150,
+    "points": 837150,
+    "largest_abs_N_or_Nm": 6.146728992462158e-08,
+    "same_CLOAD": true
+  },
+  "PT_MN": 48.900696821759986,
+  "modes_Hz": [
+    0.14917,
+    0.14969,
+    0.52572,
+    0.57454,
+    0.61623,
+    0.67218,
+    0.85739,
+    0.9174,
+    0.95115,
+    1.069,
+    1.2955,
+    1.658,
+    1.7723,
+    2.2522,
+    2.3504,
+    2.4155,
+    2.7815,
+    2.8476,
+    2.9233,
+    3.4322,
+    3.5969,
+    4.048,
+    4.6268,
+    4.8667,
+    5.3037,
+    5.7299,
+    5.8487,
+    5.8665,
+    6.034,
+    6.1017
+  ],
+  "wind_input_duration_s": 599.95,
+  "wind_source_response_s": 278.995,
+  "wind_usable_after_30s": 248.995,
+  "W98_status": "DC_COMPLETED_REVIEW_REQUIRED",
+  "excluded": "F11 interrupted predecessor, H120/IR120 altered structure, other seeds, ETM, parked EWM winds and 90-mode results",
+  "sites": {
+    "inner": 32,
+    "outer": 16,
+    "coordinates": "radius / m, y / m, azimuth / deg",
+    "stress_order": [
+      "S11",
+      "S22",
+      "S33",
+      "S12",
+      "S13",
+      "S23"
+    ]
+  },
+  "old18": {
+    "conditions": 18,
+    "independent_W11_reconstructions": 4,
+    "metrics": 90,
+    "matched_numeric_or_label_values": 1656,
+    "all_passed": true
+  }
+}
