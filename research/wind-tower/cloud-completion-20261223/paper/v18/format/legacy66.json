@@ -1,0 +1,332 @@
+[
+ [
+  "b0193",
+  "2-1",
+  "d=1-\\sqrt{\\frac{\\sigma}{E_0\\varepsilon}}"
+ ],
+ [
+  "b0194",
+  "2-2",
+  "\\varepsilon^{\\mathrm{in}}=\\varepsilon-\\frac{\\sigma}{E_0}"
+ ],
+ [
+  "b0195",
+  "2-3",
+  "\\varepsilon^{\\mathrm{pl}}=\\varepsilon^{\\mathrm{in}}-\\frac{d}{1-d}\\frac{\\sigma}{E_0}"
+ ],
+ [
+  "v32a-rayleigh-matrix",
+  "2-4",
+  "\\mathbf C=\\alpha_R\\mathbf M+\\beta_R\\mathbf K"
+ ],
+ [
+  "v32a-rayleigh-modal",
+  "2-5",
+  "\\xi_j=\\frac{\\alpha_R}{2\\omega_j}+\\frac{\\beta_R\\omega_j}{2}"
+ ],
+ [
+  "s2-rayleigh",
+  "2-6",
+  "(2\\pi f)^2=\\frac{\\boldsymbol\\phi^{\\mathrm T}\\mathbf K_t\\boldsymbol\\phi}{\\boldsymbol\\phi^{\\mathrm T}\\mathbf M\\boldsymbol\\phi}"
+ ],
+ [
+  "ml18-equation",
+  "2-7",
+  "\\eta_{B,j}=\\frac{\\sum_{i\\in B}m_i\\lVert\\boldsymbol\\phi_{i,j}\\rVert^2}{\\sum_{i\\in R}m_i\\lVert\\boldsymbol\\phi_{i,j}\\rVert^2},\\qquad A_{B/T,j}=\\frac{\\sqrt{\\sum_{i\\in B}m_i\\lVert\\boldsymbol\\phi_{i,j}\\rVert^2/\\sum_{i\\in B}m_i}}{\\lVert\\overline{\\boldsymbol\\phi}_{T,j}\\rVert}"
+ ],
+ [
+  "v7-0317-01",
+  "3-1",
+  "U_{10}(t)=\\sqrt{u_{10}^{2}(t)+v_{10}^{2}(t)}"
+ ],
+ [
+  "v7-0317-02",
+  "3-2",
+  "U_{100}(t)=\\sqrt{u_{100}^{2}(t)+v_{100}^{2}(t)}"
+ ],
+ [
+  "v7-0317-03",
+  "3-3",
+  "\\alpha(t)=\\frac{\\ln[U_{100}(t)/U_{10}(t)]}{\\ln(100/10)}"
+ ],
+ [
+  "v7-0317-04",
+  "3-4",
+  "U_{\\mathrm{hub}}(t)=U_{100}(t)\\left(\\frac{z_{\\mathrm{hub}}}{100\\,\\mathrm{m}}\\right)^{\\alpha(t)}"
+ ],
+ [
+  "v7-0352-03",
+  "3-5",
+  "\\mathbf V(y,z,t)=[\\overline U(z)+u',\\,v',\\,w']^{\\mathsf T}"
+ ],
+ [
+  "v7-0352-05",
+  "3-6",
+  "\\overline U(z)=U_{\\mathrm{ref}}\\left(\\frac{z}{z_{\\mathrm{hub}}}\\right)^{\\alpha_p}"
+ ],
+ [
+  "v7-0352-09",
+  "3-7",
+  "\\sigma_{u,\\mathrm{NTM}}=I_{\\mathrm{ref}}(0.75U_{\\mathrm{ref}}+5.6\\,\\mathrm{m/s})"
+ ],
+ [
+  "v7-0352-10",
+  "3-8",
+  "\\sigma_{u,\\mathrm{ETM}}=cI_{\\mathrm{ref}}\\left[0.072\\left(\\frac{V_{\\mathrm{ave}}}{c}+3\\right)\\left(\\frac{U_{\\mathrm{ref}}}{c}-4\\right)+10\\right]"
+ ],
+ [
+  "v7-0352-14",
+  "3-9",
+  "S_k(f)=\\frac{4\\sigma_k^2L_k/U_{\\mathrm{ref}}}{(1+6fL_k/U_{\\mathrm{ref}})^{5/3}},\\quad k=u,v,w"
+ ],
+ [
+  "v7-0352-15",
+  "3-10",
+  "\\sigma_k^2=\\int_0^\\infty S_k(f)\\,\\mathrm df"
+ ],
+ [
+  "v7-0352-17",
+  "3-11",
+  "\\Lambda_u=0.7\\min(z_{\\mathrm{hub}},60\\,\\mathrm m)"
+ ],
+ [
+  "v7-0352-18",
+  "3-12",
+  "(L_u,L_v,L_w)=(8.1,2.7,0.66)\\Lambda_u"
+ ],
+ [
+  "v7-0352-19",
+  "3-13",
+  "(\\sigma_v,\\sigma_w)=(0.8,0.5)\\sigma_u"
+ ],
+ [
+  "v7-0352-22",
+  "3-14",
+  "r_{ij}=\\sqrt{(y_i-y_j)^2+(z_i-z_j)^2}"
+ ],
+ [
+  "v7-0352-24",
+  "3-15",
+  "\\gamma_{ij}(f)=\\exp\\left[-12\\sqrt{(fr_{ij}/U_{\\mathrm{ref}})^2+(0.12r_{ij}/L_c)^2}\\right]"
+ ],
+ [
+  "v7-0352-25",
+  "3-16",
+  "S_{ij}(f)=\\gamma_{ij}(f)\\sqrt{S_{ii}(f)S_{jj}(f)}"
+ ],
+ [
+  "v7-0352-29",
+  "3-17",
+  "\\mathbf S(f_n)=\\mathbf H(f_n)\\mathbf H^{\\mathsf H}(f_n)"
+ ],
+ [
+  "v7-0352-31",
+  "3-18",
+  "\\Delta y=\\frac{W}{N_y-1},\\quad\\Delta z=\\frac{H}{N_z-1}"
+ ],
+ [
+  "v8-005",
+  "3-19",
+  "U_d=U_\\infty(1-a),\\quad U_w=U_\\infty(1-2a)"
+ ],
+ [
+  "v8-015",
+  "3-20",
+  "V_{n,b}=\\mathbf e_n^{\\mathsf T}(\\mathbf v_w-\\mathbf v_s),\\quad V_{t,b}=\\mathbf e_t^{\\mathsf T}(\\mathbf v_w-\\mathbf v_s)"
+ ],
+ [
+  "v8-017",
+  "3-21",
+  "W_n=V_n(1-a),\\quad W_t=V_t(1+a')"
+ ],
+ [
+  "v8-018",
+  "3-22",
+  "W=\\sqrt{W_n^2+W_t^2},\\quad \\phi=\\operatorname{atan2}(W_n,W_t)"
+ ],
+ [
+  "v8-020",
+  "3-23",
+  "\\alpha_b(r,t)=\\phi_b(r,t)-\\theta(r)-\\beta_b(t)-\\theta_{\\mathrm{el},b}(r,t)"
+ ],
+ [
+  "v8-024",
+  "3-24",
+  "q_L=\\frac{1}{2}\\rho W^2cC_L,\\quad q_D=\\frac{1}{2}\\rho W^2cC_D"
+ ],
+ [
+  "v8-026",
+  "3-25",
+  "C_n=C_L\\cos\\phi+C_D\\sin\\phi,\\quad C_\\tau=C_L\\sin\\phi-C_D\\cos\\phi"
+ ],
+ [
+  "v8-028",
+  "3-26",
+  "q_n=\\frac{1}{2}\\rho W^2cC_n,\\quad q_\\tau=\\frac{1}{2}\\rho W^2cC_\\tau"
+ ],
+ [
+  "v8-029",
+  "3-27",
+  "m_a=\\frac{1}{2}\\rho W^2c^2C_m"
+ ],
+ [
+  "v8-031",
+  "3-28",
+  "\\mathrm dT=Bq_n\\,\\mathrm dr,\\quad \\mathrm dQ=Brq_\\tau\\,\\mathrm dr"
+ ],
+ [
+  "v8-034",
+  "3-29",
+  "\\sigma_r=\\frac{Bc}{2\\pi r}"
+ ],
+ [
+  "v8-036",
+  "3-30",
+  "F_{\\mathrm{tip}}=\\frac{2}{\\pi}\\arccos\\!\\left[\\exp\\!\\left(-\\frac{B(R-r)}{2r|\\sin\\phi|}\\right)\\right]"
+ ],
+ [
+  "v8-037",
+  "3-31",
+  "F_{\\mathrm{hub}}=\\frac{2}{\\pi}\\arccos\\!\\left[\\exp\\!\\left(-\\frac{B(r-R_h)}{2R_h|\\sin\\phi|}\\right)\\right]"
+ ],
+ [
+  "v8-038",
+  "3-32",
+  "F=F_{\\mathrm{tip}}F_{\\mathrm{hub}}"
+ ],
+ [
+  "v8-040",
+  "3-33",
+  "a=\\frac{\\sigma_r C_n}{4F\\sin^2\\phi+\\sigma_r C_n}"
+ ],
+ [
+  "v8-041",
+  "3-34",
+  "a'=\\frac{\\sigma_r C_\\tau}{4F\\sin\\phi\\cos\\phi-\\sigma_r C_\\tau}"
+ ],
+ [
+  "v8-043",
+  "3-35",
+  "C_{T,r}=\\frac{\\mathrm dT}{\\frac12\\rho U_\\infty^2(2\\pi r\\,\\mathrm dr)}=\\frac{\\sigma_r C_n(1-a)^2}{\\sin^2\\phi}"
+ ],
+ [
+  "v8-045",
+  "3-36",
+  "C_{T,r}=\\begin{cases}4Fa(1-a),&0\\le a\\le0.4\\\\(\\frac{50}{9}-4F)a^2-(\\frac{40}{9}-4F)a+\\frac89,&0.4<a<1\\end{cases}"
+ ],
+ [
+  "v8-049",
+  "3-37",
+  "\\mathcal R(\\phi)=\\frac{\\sin\\phi}{1-a(\\phi)}-\\frac{\\cos\\phi}{\\lambda_r[1+a'(\\phi)]}=0"
+ ],
+ [
+  "v8-058",
+  "3-38",
+  "\\mathbf F_O=\\sum_{b=1}^{B}\\int\\mathbf\\Phi_b\\mathbf f_b\\,\\mathrm ds"
+ ],
+ [
+  "v8-059",
+  "3-39",
+  "\\mathbf M_O=\\sum_{b=1}^{B}\\int[(\\mathbf x_b-\\mathbf x_O)\\times(\\mathbf\\Phi_b\\mathbf f_b)+\\mathbf\\Phi_b\\mathbf m_b]\\,\\mathrm ds"
+ ],
+ [
+  "v8-083",
+  "3-40",
+  "\\mathbf p_{\\mathrm t}(z,t)=\\frac12\\rho C_{D,\\mathrm t}(z)D(z)\\left\\|\\mathbf v_{\\mathrm{rel},\\perp}(z,t)\\right\\|\\mathbf v_{\\mathrm{rel},\\perp}(z,t)"
+ ],
+ [
+  "b0535",
+  "3-41",
+  "\\mathrm{DEL}_m=\\left(\\frac{\\sum_i n_i R_i^m}{N_{\\rm eq}}\\right)^{1/m},\\qquad m=4,\\quad N_{\\rm eq}=10^5"
+ ],
+ [
+  "v8-077",
+  "3-42",
+  "\\mathbf F_T^{\\mathrm a}=\\mathbf F_O,\\qquad\\mathbf M_T^{\\mathrm a}=\\mathbf M_O+(\\mathbf x_O-\\mathbf x_T)\\times\\mathbf F_O"
+ ],
+ [
+  "r55-rna-003",
+  "3-43",
+  "\\mathbf M_Q=\\mathbf M_P+(\\mathbf r_{P0}-\\mathbf r_{Q0})\\times\\mathbf F"
+ ],
+ [
+  "eq-r10-028",
+  "3-44",
+  "\\mathbf M\\ddot{\\mathbf u}+\\mathbf C\\dot{\\mathbf u}+\\mathbf f_{\\mathrm{int}}(\\mathbf u;\\mathbf z)-\\mathbf f_{\\mathrm{int}}(\\mathbf 0;\\mathbf z_0)=-\\mathbf M(\\mathbf r_X a_X+\\mathbf r_Z a_Z)"
+ ],
+ [
+  "v331-combined-equation",
+  "3-45",
+  "\\mathbf M\\ddot{\\mathbf u}+\\mathbf C\\dot{\\mathbf u}+\\mathbf f_{\\mathrm{int}}(\\mathbf u;\\mathbf z)-\\mathbf f_{\\mathrm{int}}(\\mathbf 0;\\mathbf z_0)=\\mathbf F_w(t)-\\mathbf M(\\mathbf r_X a_X+\\mathbf r_Z a_Z)"
+ ],
+ [
+  "acad31-prob1",
+  "3-46",
+  "P_n=1-\\left(1-\\frac{1}{T}\\right)^n"
+ ],
+ [
+  "acad31-prob3",
+  "3-47",
+  "P_{WE}(t)=1-\\exp(-\\lambda q t)"
+ ],
+ [
+  "ed10-eq-4-1",
+  "4-1",
+  "U_c=\\max_{t\\in W_c}\\sqrt{u_x^2(t)+u_z^2(t)},\\qquad A_c=\\max_{t\\in W_c}\\sqrt{a_{x,\\rm abs}^2(t)+a_{z,\\rm abs}^2(t)}"
+ ],
+ [
+  "ed10-eq-4-2",
+  "4-2",
+  "S_c=\\max_{\\substack{1\\le j\\le36\\\\t\\in W_c}}\\Delta\\sigma_j(t)"
+ ],
+ [
+  "ed10-eq-4-3",
+  "4-3",
+  "g=100\\frac{R_{(1)}-R_{(2)}}{R_{(1)}}\\,\\%"
+ ],
+ [
+  "s3-gross-formula",
+  "4-4",
+  "A=\\frac{\\pi}{4}(D^2-d^2),\\qquad Z=\\frac{\\pi(D^4-d^4)}{32D}"
+ ],
+ [
+  "s3-gross-stress",
+  "4-5",
+  "\\sigma_b=\\frac{M}{Z},\\qquad\\sigma_n=\\frac{M}{Z}-\\frac{N}{A}"
+ ],
+ [
+  "acad31-force",
+  "5-1",
+  "\\mathbf F=\\int_A\\boldsymbol\\sigma\\,\\mathbf n\\,\\mathrm dA"
+ ],
+ [
+  "acad31-moment",
+  "5-2",
+  "\\mathbf M_O=\\int_A\\mathbf r\\times(\\boldsymbol\\sigma\\,\\mathbf n)\\,\\mathrm dA"
+ ],
+ [
+  "acad31-stress",
+  "5-3",
+  "\\boldsymbol\\sigma(t)=\\boldsymbol\\sigma_0+\\Delta\\boldsymbol\\sigma(t)"
+ ],
+ [
+  "acad31-mises",
+  "5-4",
+  "\\mathbf s=\\boldsymbol\\sigma-\\frac{\\operatorname{tr}(\\boldsymbol\\sigma)}{3}\\mathbf I,\\qquad\\sigma_{\\mathrm{v}}=\\sqrt{\\frac{3}{2}\\mathbf s:\\mathbf s}"
+ ],
+ [
+  "s2-stress-bound",
+  "5-5",
+  "|m_W-m_E|\\leq m_{WE}\\leq m_W+m_E"
+ ],
+ [
+  "sec17-eq1",
+  "5-6",
+  "\\sigma_{ij}^{\\mathrm m}=\\frac{1}{t}\\int_{-t/2}^{t/2}\\sigma_{ij}(\\zeta)\\,\\mathrm d\\zeta,\\qquad \\sigma_{ij}^{\\mathrm b,+}=\\frac{6}{t^2}\\int_{-t/2}^{t/2}\\sigma_{ij}(\\zeta)\\,\\zeta\\,\\mathrm d\\zeta"
+ ],
+ [
+  "sec17-eq2",
+  "5-7",
+  "\\sigma_{ij}^{\\mathrm{lin}}(\\zeta)=\\sigma_{ij}^{\\mathrm m}+\\frac{2\\zeta}{t}\\sigma_{ij}^{\\mathrm b,+},\\qquad \\sigma_{ij}^{\\mathrm p}(\\zeta)=\\sigma_{ij}(\\zeta)-\\sigma_{ij}^{\\mathrm{lin}}(\\zeta)"
+ ]
+]
