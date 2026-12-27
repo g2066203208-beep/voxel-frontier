@@ -1,0 +1,78 @@
+{
+  "case_id": "NEW21_I7D_D07",
+  "deck": "5aab0a9156f6cc2ff8befc05c8df1fa4311952cb4be038f4943448adaf91a8b1",
+  "solver": "Abaqus 2025",
+  "wallclock_seconds": 442.0,
+  "counts": {
+    "ERROR MESSAGES": 0,
+    "WARNING MESSAGES DURING ANALYSIS": 0,
+    "WARNING MESSAGES DURING USER INPUT PROCESSING": 12,
+    "CUTBACKS IN AUTOMATIC INCREMENTATION": 0
+  },
+  "total_model_mass_kg": 2485357.0,
+  "gravity_mps2": 9.81,
+  "weight_N": 24381352.17,
+  "support_Y_N": 24381350.0,
+  "abs_difference_N": 2.1700000017881393,
+  "mode_count": 30,
+  "frequencies_Hz": [
+    0.14917,
+    0.14969,
+    0.52572,
+    0.57454,
+    0.61623,
+    0.67218,
+    0.85739,
+    0.9174,
+    0.95115,
+    1.069,
+    1.2955,
+    1.658,
+    1.7723,
+    2.2522,
+    2.3504,
+    2.4155,
+    2.7815,
+    2.8476,
+    2.9233,
+    3.4322,
+    3.5969,
+    4.048,
+    4.6268,
+    4.8667,
+    5.3037,
+    5.7299,
+    5.8487,
+    5.8665,
+    6.034,
+    6.1017
+  ],
+  "first_four_Hz": [
+    0.14917,
+    0.14969,
+    0.52572,
+    0.57454
+  ],
+  "effective_mass_kg_XYZ": [
+    2183900.0,
+    1735600.0,
+    2163340.0
+  ],
+  "percent_of_printed_total_mass_XYZ": [
+    87.87067612419463,
+    69.83302599988653,
+    87.0434307827809
+  ],
+  "modal_note": "Printed total mass as denominator, only a truncation diagnostic. No modal convergence or acceptance claim.",
+  "material_damping_keywords": 7,
+  "material_alpha_per_s": 0.014523,
+  "material_beta_s": 0.00342442,
+  "damping_note": "The composite damping column alone does not establish effective damping in SIM transients.",
+  "evidence": {
+    "run.sta": "5fc4eb870ed03b88f15b6f358e21ad4a57f3404211d574d78944e6d9121082fb",
+    "run.msg": "ba70785bd9223bf6807559c711966bb37414664a393575cb7f7b0150c30e9a2e",
+    "run.dat": "3c88a419c6fd4f928b0a375c74282b3903a4562d89b0c8ffdac1945f83742ff6",
+    "solve_console.log": "fd89444017d6259344aa3b7c62dbc7f270bc3bfc12163a6a32cec96406c30ade",
+    "verified/initial.json": "1ad5017b7f74b1ae58c4b9a0b553d64e5a8d7cd2568c4462e70c424b74f44e9a"
+  }
+}
