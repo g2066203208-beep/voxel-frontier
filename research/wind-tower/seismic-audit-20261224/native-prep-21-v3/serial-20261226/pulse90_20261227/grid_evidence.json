@@ -1,0 +1,49 @@
+{
+  "Aabs": {
+    "n": 21,
+    "peaks_by_height": {
+      "123.5": 15,
+      "135.0": 5,
+      "112.1": 1
+    },
+    "miss_pct_quantile": [
+      0.28834390547,
+      8.5400514946,
+      17.078925179,
+      23.299623103,
+      34.35948855
+    ],
+    "height_changed": 12,
+    "median_first2_signed_pct": 0.24076969245,
+    "all_over_top_median": 3.0653143904
+  },
+  "U": {
+    "n": 21,
+    "peaks_by_height": {
+      "158.0": 18,
+      "123.5": 2,
+      "112.0": 1
+    },
+    "miss_pct_quantile": [
+      0.028506806661,
+      0.10912070561,
+      0.18035287773,
+      0.24317953934,
+      6.5656849741
+    ],
+    "height_changed": 1,
+    "median_first2_signed_pct": 99.346215545,
+    "all_over_top_median": 1.0
+  },
+  "ties_1pct": [
+    "R05",
+    "D07",
+    "F07"
+  ],
+  "partial30_vs_independent30_max_abs_pct": {
+    "RNA_5ms_30kernels": 1.8462058141,
+    "RNA_5ms_native": 0.24333302226,
+    "rings_250ms_native": 1.4183547831999999,
+    "top158_250ms_native": 0.73722058488
+  }
+}

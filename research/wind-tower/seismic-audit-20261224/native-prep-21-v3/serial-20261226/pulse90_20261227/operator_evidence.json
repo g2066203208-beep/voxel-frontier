@@ -1,0 +1,12 @@
+{
+  "source_MSG_sha256": {
+    "..\\stage1_20261226\\run.msg": "594ba10de50f16734089f632dec09d2b6d6171a390a37f84864d9e99d75bacc7",
+    "..\\operating_20261226\\run.msg": "9d5fb82f32e45890fc9ee312c9a9040728493112d35dbd1446928accfcd20e0c",
+    "run.msg": "464fea4f171571806f844143d71d807351194b9095ec43b7e4ece4f945747b6a",
+    "..\\mode90_20261227\\run.msg": "e9a40e8529b8fc0e3913e1ab96fa05a7ca6740f52a43471aa72afc424bd7d542"
+  },
+  "input_30_vs_90_observed_shape_MAC_min": 0.9999999999999996,
+  "first4_max_ERA_MSG_diff_Hz": 5.734653285571767e-07,
+  "first4_max_ERA_MSG_damping_diff_pp": 8.08673526531134e-07,
+  "limit": "Empirical state space poles sorted by magnitude. Only the first four low-frequency pairs are interpreted. MAC is same-model fixed ring-RP projections without mass weights."
+}
