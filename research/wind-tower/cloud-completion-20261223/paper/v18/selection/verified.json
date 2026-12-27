@@ -1,0 +1,33 @@
+{
+  "sha256": "27ee40e0d0ed594a18c691b8b3af9c3321087d286cbbda2fe2bf9b3a3de6eded",
+  "streams": 25,
+  "frames": 41112,
+  "verified_scores": 1400,
+  "unique_peaks": true,
+  "counts": {
+    "cut60_C_at_K": 14,
+    "cut60_C_at_U": 5,
+    "cut60_D_at_K": 7,
+    "cut60_D_at_U": 7,
+    "cut60_F_at_K": 10,
+    "cut60_F_at_U": 6,
+    "cut60_M_K_same": 15,
+    "cut60_P_at_K": 4,
+    "cut60_P_at_U": 12,
+    "cut60_S_at_K": 14,
+    "cut60_S_at_U": 4,
+    "cut60_windows": 15,
+    "full_C_at_K": 22,
+    "full_C_at_U": 9,
+    "full_D_at_K": 15,
+    "full_D_at_U": 11,
+    "full_F_at_K": 18,
+    "full_F_at_U": 10,
+    "full_M_K_same": 25,
+    "full_P_at_K": 8,
+    "full_P_at_U": 17,
+    "full_S_at_K": 23,
+    "full_S_at_U": 8,
+    "full_windows": 25
+  }
+}
