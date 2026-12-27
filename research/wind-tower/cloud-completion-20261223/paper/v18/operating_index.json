@@ -1,0 +1,61 @@
+{
+  "source_hashes": {
+    "rna_X.npy": "cf52989451b1a25f9f77f4bb4d20dfed4acd63512bb4ff7d451676b554abc372",
+    "rna_Z.npy": "30e554f8c8d48254041e2a4f71c258ade44b6962d7465d6b5ab60a03cdcf3032",
+    "stress_X.npy": "106c569105d527f641614f2d74dd497194f323254976c792373ee307ec1634a6",
+    "stress_Z.npy": "e64d401a0d6e191fb59b0a9467a30a013b6c2db11e6bde4986850fd3e855a381",
+    "stress_R05.npz": "c3f9eb71cd484cfeabb9668635e007bcfcf525f4c1f9f19487b0a8d3b95a2b6b",
+    "pulse_history.json": "53611777de74bb8c484090c9594dfb81910b809a0fb8ef598ef1086751e576db",
+    "levels_wave.py": "843b011bbdb9d129608a9a30e43e4abcb04bbfeb5d17ab02b130e7ea67c0ee30",
+    "input_manifest63.csv": "b0d1cea4dd5034670203fc3a1a3ab21330de7d654c822dd4e89d410cfe89376d",
+    "monitors.csv": "5089e11aa14b009087d1425636585a012c9be5c79b0f95b2825426546cc130d4",
+    "FE21_gravity.npz": "3dcea0a110080648387442bdf4e31d15df8ad87cdc45110c4ae016fc032c433d",
+    "W09_reference.npz": "3354dc3636c2d2de5e3f0eae2c7c130d9da3f47ac0c6e7b7b7ba904e4c5b5a24",
+    "W09_hist.npz": "9dd6b1b1ff0a56a75650c16550ca005e16efea350c4649fcf1230331a6ec8a25",
+    "W19_reference.npz": "b2ee5aafaccbbb325b81228b61b0493e5244ad449c1de6545f50f6c165234200",
+    "W19_hist.npz": "f287cc3aa0a054bf2f286d28d52f47f2bced0367195ad911b8f6d156feaa1323",
+    "history_exact.npz": "579791e263a1a0fede3f8ab9cf105cbcf910c2f93526219ed309bf1a666a326f",
+    "reuse_summary.csv": "8bb22a732014cb4e814514066242513d29b83644f5fe618ce3acdba6fb4b12ad",
+    "NEW21_I7D_D01": "804bf01e1d259668cbbd4ad104a9d7fd1cc35a0289d38ba93abc4d1ec4ad162d",
+    "NEW21_I7D_D02": "3192d9ab45719524d763b239baf6b1db679cd1b5af38bcfcd473e5bdde2fb753",
+    "NEW21_I7D_D03": "67ad8ebfcd8d12c2715507a51aa14c8c104c8ea7106ecb597af902658a7d59a9",
+    "NEW21_I7D_D04": "97fa383f3760f08153a34fee8bb2390ce1ba42997fa33d49ba3bd4d3d7c54892",
+    "NEW21_I7D_D05": "dc8572724c0dba8fe649eda0ef0fa66a6485afa4521765006f652c3764d5eed7",
+    "NEW21_I7D_D06": "bc263490ce02a53e18bc844e8ec0a94e26906c9b683e928bbd4c238de9e5c248",
+    "NEW21_I7D_D07": "b4ad743df8813e704dbee9ecad6a76c30ca781f1d899bca19e75ac00d3ee366a"
+  },
+  "validation": {
+    "W09_U_m": 1.4810375148499588e-13,
+    "W09_A_abs_mps2": 4.3365311341858614e-13,
+    "W09_plate48_VM_MPa": 3.171862772433087e-11,
+    "W09_inner_VM_MPa": 3.171862772433087e-11,
+    "W09_outer_VM_MPa": 1.6825651982799172e-11,
+    "U_max_abs": 2.048973160029277e-07,
+    "U_relative_Linf": 1.01677213208632e-07,
+    "A_abs_max_abs": 6.26737360898133e-08,
+    "A_abs_relative_Linf": 6.6184156189285e-08,
+    "plate48_max_abs": 7.983838798963916e-06,
+    "plate48_relative_Linf": 1.952679018414007e-08,
+    "W19_U_m": 4.942712905631197e-13,
+    "W19_A_abs_mps2": 4.3365311341858614e-13,
+    "W19_plate48_VM_MPa": 4.6213699533836916e-11,
+    "W19_inner_VM_MPa": 4.6213699533836916e-11,
+    "W19_outer_VM_MPa": 4.7691628424217924e-11
+  },
+  "records3": [
+    "D02",
+    "D05",
+    "D06",
+    "D07"
+  ],
+  "records2": [
+    "D01",
+    "D02",
+    "D03",
+    "D04",
+    "D05",
+    "D06",
+    "D07"
+  ],
+  "scope": "30-mode signed replay. Whole I7D, original pairs, 30 s onset. All times relative to EQ onset except global."
+}
