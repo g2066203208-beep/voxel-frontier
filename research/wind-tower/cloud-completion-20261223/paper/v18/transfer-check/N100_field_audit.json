@@ -1,0 +1,69 @@
+{
+  "R46_31_L": {
+    "instance": "CSEG_31-1",
+    "n": 48,
+    "height_m": 109.19999694824219,
+    "max_coord_error_m": 3.051757815342171e-06
+  },
+  "R46_33_U": {
+    "instance": "SSEG_01-1",
+    "n": 24,
+    "height_m": 123.5,
+    "max_coord_error_m": 3.7060545743372586e-09
+  },
+  "R46_36_U": {
+    "instance": "SSEG_04-1",
+    "n": 24,
+    "height_m": 158.0,
+    "max_coord_error_m": 3.652343760762733e-09
+  },
+  "SUP0": {
+    "instance": "CSEG_01-1",
+    "n": 144,
+    "height_m": 0.0,
+    "max_coord_error_m": 4.76837147544984e-09
+  },
+  "SUP1": {
+    "instance": "PT_36X15P2-1",
+    "n": 36,
+    "height_m": 0.0,
+    "max_coord_error_m": 4.520263718887918e-09
+  },
+  "E_D05": {
+    "frames": 85,
+    "u_instances": [
+      "SSEG_04-1"
+    ],
+    "frames_with_ring_host": [
+      0,
+      0,
+      85
+    ],
+    "support_RF_nodes": 180
+  },
+  "W_114": {
+    "frames": 109,
+    "u_instances": [
+      "SSEG_04-1"
+    ],
+    "frames_with_ring_host": [
+      0,
+      0,
+      109
+    ],
+    "support_RF_nodes": 180
+  },
+  "WE_114_D05": {
+    "frames": 109,
+    "u_instances": [
+      "SSEG_04-1"
+    ],
+    "frames_with_ring_host": [
+      0,
+      0,
+      109
+    ],
+    "support_RF_nodes": 180
+  },
+  "odb_SHA256_before_and_after": "da342555857124ccc11fbd5d19c13d15930b4b35f5dcb41a11ee953967aa73d6"
+}
