@@ -1,0 +1,17 @@
+{
+  "job": "operating_20261226/run",
+  "step": "MODAL_30",
+  "version": "Abaqus/Standard 2025",
+  "frames": 30,
+  "sets": 73,
+  "RNA_nodes": 308,
+  "normalization": "mass",
+  "sha256": {
+    "run.inp": "5b650a41fc013712024e51d50e030fb96a6232293e33d6ffcb366c7e9cabebf7",
+    "run.dat": "4927920bedff27e074a6562514464fd70605c46ee390d0fc56fd2dbf0618b70a",
+    "run.odb": "421879240a994b666aeb3d2b8ebbabf52a1fb20155bd1e6f74404dbdc1754b07",
+    "run.sta": "7417a8d499f337a2801b41135735eaf3737c3386f79f496bbfd56fc0ba82dd02",
+    "run.msg": "9d5fb82f32e45890fc9ee312c9a9040728493112d35dbd1446928accfcd20e0c",
+    "modes_raw.npz": "995ebcf482688642d55eb915cdd06ba3abf9af151e042f75e635d330aa641398"
+  }
+}
