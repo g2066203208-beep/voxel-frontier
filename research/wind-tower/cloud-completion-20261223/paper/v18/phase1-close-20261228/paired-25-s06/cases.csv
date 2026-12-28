@@ -1,0 +1,37 @@
+﻿key,wind,speed_mps,seed,yaw,metric,unit,statistic,value,time_s,element,ip,grid_s,method,native_field_frames,status
+U25_1ETM_S06_A100,ETM,25.0,6,0,U160_m,m,max,2.49084377621,596.525,,,0.005,direct RNA 0.005 s history,1201,ARCHIVE_VERIFIED
+U25_1ETM_S06_A100,ETM,25.0,6,0,A160_mps2,m/s²,max,1.81413491009,236.5,,,0.005,direct RNA 0.005 s history,1201,ARCHIVE_VERIFIED
+U25_1ETM_S06_A100,ETM,25.0,6,0,U158_m,m,max,2.4279377996,243,,,0.25,"native 30-mode coordinates, recovered on 0.25 s + final",1201,ARCHIVE_VERIFIED
+U25_1ETM_S06_A100,ETM,25.0,6,0,A158_mps2,m/s²,max,1.83519336964,243.25,,,0.25,"native 30-mode coordinates, recovered on 0.25 s + final",1201,ARCHIVE_VERIFIED
+U25_1ETM_S06_A100,ETM,25.0,6,0,base_dM_MNm,MN·m,max,339.226698743,243,,,0.25,"native RF 0.05 s history, same 0.25 s+last grid",1201,ARCHIVE_VERIFIED
+U25_1ETM_S06_A100,ETM,25.0,6,0,PTmax_MPa,MPa,max,1275.15208994,243.25,,,0.25,"native 30-mode coordinates, recovered on 0.25 s + final",1201,ARCHIVE_VERIFIED
+U25_1ETM_S06_A100,ETM,25.0,6,0,PTmin_MPa,MPa,min,1149.7749277,243.25,,,0.25,"native 30-mode coordinates, recovered on 0.25 s + final",1201,ARCHIVE_VERIFIED
+U25_1ETM_S06_A100,ETM,25.0,6,0,PTsum_max_MN,MN,max,48.9331335339,30.25,,,0.25,"native 30-mode coordinates, recovered on 0.25 s + final",1201,ARCHIVE_VERIFIED
+U25_1ETM_S06_A100,ETM,25.0,6,0,S01_dM_MNm,MN·m,max,107.041005527,596.75,,,0.25,"native 30-mode coordinates, recovered on 0.25 s + final",1201,ARCHIVE_VERIFIED
+U25_1ETM_S06_A100,ETM,25.0,6,0,S01_VM_MPa,MPa,max,169.439693302,597,66,3,0.25,"native 30-mode coordinates, recovered on 0.25 s + final",1201,ARCHIVE_VERIFIED
+U25_1ETM_S06_A100,ETM,25.0,6,0,C31_dM_MNm,MN·m,max,110.572960569,596.75,,,0.25,"native 30-mode coordinates, recovered on 0.25 s + final",1201,ARCHIVE_VERIFIED
+U25_1ETM_S06_A100,ETM,25.0,6,0,C31_S1_MPa,MPa,max,31.158655551,596.75,156,1,0.25,"native 30-mode coordinates, recovered on 0.25 s + final",1201,ARCHIVE_VERIFIED
+U25_1ETM_S06_A100,ETM,25.0,6,0,C31_S3_MPa,MPa,min,-30.5134499393,597,173,1,0.25,"native 30-mode coordinates, recovered on 0.25 s + final",1201,ARCHIVE_VERIFIED
+U25_1ETM_S06_A100,ETM,25.0,6,0,C17_S3_MPa,MPa,min,-35.1455650629,243.25,289,1,0.25,"native 30-mode coordinates, recovered on 0.25 s + final",1201,ARCHIVE_VERIFIED
+U25_1ETM_S06_A100,ETM,25.0,6,0,C01_S3_MPa,MPa,min,-36.3019128616,243,289,1,0.25,"native 30-mode coordinates, recovered on 0.25 s + final",1201,ARCHIVE_VERIFIED
+U25_1ETM_S06_A100,ETM,25.0,6,0,FL_dM_MNm,MN·m,max,109.097654491,596.75,,,0.25,"native 30-mode coordinates, recovered on 0.25 s + final",1201,ARCHIVE_VERIFIED
+U25_1ETM_S06_A100,ETM,25.0,6,0,inner_VM_MPa,MPa,max,365.678831234,596.75,4998,8,0.25,"native 30-mode coordinates, recovered on 0.25 s + final",1201,ARCHIVE_VERIFIED
+U25_1ETM_S06_A100,ETM,25.0,6,0,outer_VM_MPa,MPa,max,185.148320274,596.75,6546,8,0.25,"native 30-mode coordinates, recovered on 0.25 s + final",1201,ARCHIVE_VERIFIED
+U25_NTM_S06_A100,NTM,25.0,6,0,U160_m,m,max,2.36511256302,242.94,,,0.005,direct RNA 0.005 s history,1201,ARCHIVE_VERIFIED
+U25_NTM_S06_A100,NTM,25.0,6,0,A160_mps2,m/s²,max,1.72236180544,243.015,,,0.005,direct RNA 0.005 s history,1201,ARCHIVE_VERIFIED
+U25_NTM_S06_A100,NTM,25.0,6,0,U158_m,m,max,2.30133380391,243,,,0.25,"native 30-mode coordinates, recovered on 0.25 s + final",1201,ARCHIVE_VERIFIED
+U25_NTM_S06_A100,NTM,25.0,6,0,A158_mps2,m/s²,max,1.45428837253,78.25,,,0.25,"native 30-mode coordinates, recovered on 0.25 s + final",1201,ARCHIVE_VERIFIED
+U25_NTM_S06_A100,NTM,25.0,6,0,base_dM_MNm,MN·m,max,325.340104988,242.5,,,0.25,"native RF 0.05 s history, same 0.25 s+last grid",1201,ARCHIVE_VERIFIED
+U25_NTM_S06_A100,NTM,25.0,6,0,PTmax_MPa,MPa,max,1271.92512224,242.75,,,0.25,"native 30-mode coordinates, recovered on 0.25 s + final",1201,ARCHIVE_VERIFIED
+U25_NTM_S06_A100,NTM,25.0,6,0,PTmin_MPa,MPa,min,1153.28564316,242.75,,,0.25,"native 30-mode coordinates, recovered on 0.25 s + final",1201,ARCHIVE_VERIFIED
+U25_NTM_S06_A100,NTM,25.0,6,0,PTsum_max_MN,MN,max,48.9249200268,268.5,,,0.25,"native 30-mode coordinates, recovered on 0.25 s + final",1201,ARCHIVE_VERIFIED
+U25_NTM_S06_A100,NTM,25.0,6,0,S01_dM_MNm,MN·m,max,102.834789021,243,,,0.25,"native 30-mode coordinates, recovered on 0.25 s + final",1201,ARCHIVE_VERIFIED
+U25_NTM_S06_A100,NTM,25.0,6,0,S01_VM_MPa,MPa,max,158.352160186,243,66,3,0.25,"native 30-mode coordinates, recovered on 0.25 s + final",1201,ARCHIVE_VERIFIED
+U25_NTM_S06_A100,NTM,25.0,6,0,C31_dM_MNm,MN·m,max,106.311530526,243,,,0.25,"native 30-mode coordinates, recovered on 0.25 s + final",1201,ARCHIVE_VERIFIED
+U25_NTM_S06_A100,NTM,25.0,6,0,C31_S1_MPa,MPa,max,30.2141580243,243,150,1,0.25,"native 30-mode coordinates, recovered on 0.25 s + final",1201,ARCHIVE_VERIFIED
+U25_NTM_S06_A100,NTM,25.0,6,0,C31_S3_MPa,MPa,min,-30.1836718999,243,161,1,0.25,"native 30-mode coordinates, recovered on 0.25 s + final",1201,ARCHIVE_VERIFIED
+U25_NTM_S06_A100,NTM,25.0,6,0,C17_S3_MPa,MPa,min,-34.0052784107,242.75,289,1,0.25,"native 30-mode coordinates, recovered on 0.25 s + final",1201,ARCHIVE_VERIFIED
+U25_NTM_S06_A100,NTM,25.0,6,0,C01_S3_MPa,MPa,min,-35.2251540229,242.5,295,1,0.25,"native 30-mode coordinates, recovered on 0.25 s + final",1201,ARCHIVE_VERIFIED
+U25_NTM_S06_A100,NTM,25.0,6,0,FL_dM_MNm,MN·m,max,104.885638915,243,,,0.25,"native 30-mode coordinates, recovered on 0.25 s + final",1201,ARCHIVE_VERIFIED
+U25_NTM_S06_A100,NTM,25.0,6,0,inner_VM_MPa,MPa,max,363.175690414,243,4999,7,0.25,"native 30-mode coordinates, recovered on 0.25 s + final",1201,ARCHIVE_VERIFIED
+U25_NTM_S06_A100,NTM,25.0,6,0,outer_VM_MPa,MPa,max,178.747122227,243,6546,8,0.25,"native 30-mode coordinates, recovered on 0.25 s + final",1201,ARCHIVE_VERIFIED
