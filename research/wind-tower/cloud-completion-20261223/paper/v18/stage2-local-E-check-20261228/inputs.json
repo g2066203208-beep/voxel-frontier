@@ -1,0 +1,47 @@
+{
+  "reference_sha256": "c9b35fe1c448093203e5ba92a5346bb8ad72710997e6057221b8bba3c5575a50",
+  "jobs": [
+    {
+      "job": "ES01_99",
+      "parameter": "ES01",
+      "level": 99,
+      "part": "SSEG_01",
+      "original": "Q355_TOWER_T16_40",
+      "E_Pa": 203940000000,
+      "sha256": "9f68e911b2ee4c82317d219103d265a0bafee64533ed8f39c453557f66e9967a",
+      "reverted_sha256": "c9b35fe1c448093203e5ba92a5346bb8ad72710997e6057221b8bba3c5575a50"
+    },
+    {
+      "job": "ES01_101",
+      "parameter": "ES01",
+      "level": 101,
+      "part": "SSEG_01",
+      "original": "Q355_TOWER_T16_40",
+      "E_Pa": 208060000000,
+      "sha256": "322c032e184ac1a24a0e3a2dcd65687900e2b251ccbfac219a9b49f8a6ad4fc8",
+      "reverted_sha256": "c9b35fe1c448093203e5ba92a5346bb8ad72710997e6057221b8bba3c5575a50"
+    },
+    {
+      "job": "EC31_99",
+      "parameter": "EC31",
+      "level": 99,
+      "part": "CSEG_31",
+      "original": "C65",
+      "E_Pa": 36135000000,
+      "sha256": "a597e75ab18d980ed8151da330806d0773d4413028f49188b8a53eccf7ac011c",
+      "reverted_sha256": "c9b35fe1c448093203e5ba92a5346bb8ad72710997e6057221b8bba3c5575a50"
+    },
+    {
+      "job": "EC31_101",
+      "parameter": "EC31",
+      "level": 101,
+      "part": "CSEG_31",
+      "original": "C65",
+      "E_Pa": 36865000000,
+      "sha256": "852ea34b48eb8359d1b7fa80d43dfcf3548de986acafe99b377d80b6371924eb",
+      "reverted_sha256": "c9b35fe1c448093203e5ba92a5346bb8ad72710997e6057221b8bba3c5575a50"
+    }
+  ],
+  "history_sha256": "2f618ba3e5163933bd876365ffbb4b4459a443dade713e6859557364e47b27bc",
+  "field_output": "*Output, field, op=NEW, frequency=50\n*Node Output, nset=R46_31_L\nU\n*Node Output, nset=R46_33_U\nU\n*Node Output, nset=R46_36_U\nU,A\n*Node Output, nset=SET_RNA_RP\nU,V,A\n*Node Output, nset=CSEG_01-1.FACE_BOTTOM\nRF\n*Node Output, nset=PT_36X15P2-1.SET_PT_BOTTOM_GEOM\nRF\n*Element Output, elset=CSEG_31-1.SET_ALL, directions=YES\nS,E\n*Element Output, elset=SSEG_01-1.SET_ALL, directions=YES\nS,E\n*Element Output, elset=PT_36X15P2-1.SET_PT_ALL_ELEMS, directions=YES\nS,E\n*Element Output, elset=PLATE_CHECK, directions=YES\nS\n"
+}
