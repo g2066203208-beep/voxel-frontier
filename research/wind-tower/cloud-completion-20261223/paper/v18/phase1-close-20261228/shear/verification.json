@@ -1,0 +1,32 @@
+{
+  "checked_conditions": 4,
+  "unique_seeds": 1,
+  "distinct_BTS": 4,
+  "contrast_checks": 128,
+  "component_mean_checks": 80,
+  "max_mean_error_ratio": 7.749955262806351e-15,
+  "common_peak_count": 8,
+  "max_decomposition_residual_pp": 2.515522512513968e-14,
+  "verified_tensor_rows": 952,
+  "primary": "0.118 to 0.297, alpha0=0.2",
+  "status": "REPLAY_OK",
+  "sha256": {
+    "check01/accuracy.csv": "ea3daaef03e7a40d70eccb0aca01765b74e81f0858586cb191ee49fe74e5bb14",
+    "check01/basis_static.json": "bb09c537b70460da12f1166fa25598d4f80e410c3a0b1d409e8d355b0b4eba2d",
+    "check01/basis_static.npz": "1361dc1a2be87b7e9445291b9d33546a9af2289a721a1eb99a3c9aa042d6574b",
+    "check01/contrast.csv": "6698f2ceaddd66d2ed7349965916baa1810caf159bdaf958afca19252609229c",
+    "check01/controls.csv": "1ea044259f629e6010890e0d08cff97ca8af94dc9de04a38aecabaa320cc9413",
+    "check01/inputs_qc.csv": "1ede42586881b7c4b0e8a252caac1f279007b042d4eb9af80fed5f65b8d9cc55",
+    "check01/mapping.csv": "1cfa45816b3ef6d0e486cab4bfd8cb415a7d1e68351a9ca19bb7e0165c695648",
+    "check01/mean_amplitude.csv": "b814319660be942d2705535bf7b9aa959daf38c8103063f89ba1532919acac3d",
+    "check01/metrics.csv": "26e6c90fa2f33a4b2a97dc6483c942fc3e7cc2528f6bb52c6cbc2259be137f8b",
+    "check01/sources.csv": "4f9ca247541d05f6cca62bd1d8f4cc48166fd5e036915190b2ae620450130a12",
+    "projection01/basis_test.csv": "03123f9823b8987443841570b53d621abb5d42489bdcec0fe9a58b84d861d074",
+    "projection01/delta_tensor.csv": "986494973e9d836b55b3333cf2c907f2d3960919c3ff851c4d44c956b2a73bca",
+    "projection01/height.csv": "3b7f8dd8a905a9ed7c2c5a4ac71ec0808df6bf59190e9565cb12b8d2b5073a18",
+    "projection01/projection_qc.csv": "069ac67b93b39938024937271c1e8b2aebdfcf589b40350eb7cd1838e39a2aae",
+    "projection01/provenance.json": "95f89524507e899486247cd4dd62daa2c7f71a50580febf1a4d99d2118d7e484",
+    "projection01/slices.csv": "78ef597ad9408c2c87f546dd5960bac57ac56ce50758e4f4c115b26998bb9160",
+    "projection01/tensor_test.csv": "242ccea47240c816b0bd5c5b0ddd03710a84aeade0fbcac84b30ba52ace89f20"
+  }
+}
