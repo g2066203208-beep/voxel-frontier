@@ -1,0 +1,558 @@
+{
+  "select6": "第 6 号风样中，按塔顶环位移峰时读取法兰弯矩增量，变化率为 −10.07%。按弯矩自身峰值比较，变化率为 +5.66%。",
+  "shear": "固定风轮六分量和风速脉动，将切变指数从 0.118 增至 0.297。四个风样中，塔身风阻在塔底和交界处的外力矩峰值分别降低 9.70%～12.06% 和 2.57%～3.27%。",
+  "index": "p13",
+  "date": "2026 年 12 月 28 日",
+  "tick": "12 月 28 日 09:16",
+  "generated": "2026-12-28T09:16:51+08:00",
+  "status": "A100 的 48 项长时动力风中，已完成原生求解 20 项，核验响应 20 项。56、70 m/s 另有 4 项稳态结果。",
+  "short": "原构造长时动力风已求解 20 项，核验 20 项。",
+  "detail": "已核验的结果中，50、40、25 m/s 分别有 12、4、4 项，六档较低风速待算。",
+  "n": 20,
+  "na": 20,
+  "wc": [
+    12,
+    4,
+    4,
+    0
+  ],
+  "ac": [
+    12,
+    4,
+    4,
+    0
+  ],
+  "pairs": 2,
+  "ok": true,
+  "table25": [
+    [
+      "响应指标",
+      "第 6 号 NTM",
+      "第 6 号 ETM",
+      "第 6 号变化率",
+      "2 对几何平均"
+    ],
+    [
+      "158 m 塔顶环水平位移 / m",
+      "2.304",
+      "2.428",
+      "+5.37%",
+      "+7.30%"
+    ],
+    [
+      "机组参考点绝对加速度 / m/s²",
+      "1.722",
+      "1.814",
+      "+5.33%",
+      "+5.13%"
+    ],
+    [
+      "基底支承弯矩增量 / (MN·m)",
+      "325.475",
+      "348.989",
+      "+7.22%",
+      "+12.29%"
+    ],
+    [
+      "法兰截面弯矩增量 / (MN·m)",
+      "105.990",
+      "111.987",
+      "+5.66%",
+      "+11.19%"
+    ],
+    [
+      "钢塔底节等效应力 / MPa",
+      "160.21",
+      "174.92",
+      "+9.18%",
+      "+10.30%"
+    ],
+    [
+      "法兰内区等效应力 / MPa",
+      "363.56",
+      "366.57",
+      "+0.83%",
+      "+1.76%"
+    ],
+    [
+      "法兰外区等效应力 / MPa",
+      "180.66",
+      "192.15",
+      "+6.36%",
+      "+8.46%"
+    ],
+    [
+      "混凝土顶节最大主应力 / MPa",
+      "30.52",
+      "32.15",
+      "+5.37%",
+      "+8.61%"
+    ],
+    [
+      "预应力筋最低轴向应力 / MPa",
+      "1152.92",
+      "1149.66",
+      "−0.28%",
+      "−0.37%"
+    ]
+  ],
+  "title25": "25 m/s 下，正常湍流和极端湍流的响应差异",
+  "note25": "第 6 号样本的法兰截面弯矩增量变化率为 +5.66%，法兰外区等效应力变化率为 +6.36%。",
+  "sub25": "以正常湍流（NTM）为基准。极端湍流（ETM）与其按随机种子编号配对，目前有 2 对通过核验。",
+  "tip25": "第 6 号的两种湍流输入均在各自 6 个样本中产生最大的外荷载合矩。",
+  "lim": "仅比较已核验配对。",
+  "ext": {
+    "M0ext": "+10.50%",
+    "M112ext": "+12.67%"
+  },
+  "table50": [
+    [
+      "响应指标",
+      "几何平均变化率",
+      "增大组数",
+      "逐对剔除后的变化率范围"
+    ],
+    [
+      "158 m 塔顶环水平位移",
+      "+6.75%",
+      "5/6",
+      "+4.29% ～ +11.57%"
+    ],
+    [
+      "机组参考点绝对加速度",
+      "−25.40%",
+      "0/6",
+      "−28.61% ～ −20.73%"
+    ],
+    [
+      "基底支承弯矩增量",
+      "−7.59%",
+      "1/6",
+      "−9.74% ～ −3.32%"
+    ],
+    [
+      "法兰截面弯矩增量",
+      "+32.06%",
+      "6/6",
+      "+29.64% ～ +35.72%"
+    ],
+    [
+      "钢塔底节等效应力",
+      "+29.90%",
+      "6/6",
+      "+27.47% ～ +32.86%"
+    ],
+    [
+      "法兰内区等效应力",
+      "+1.98%",
+      "5/6",
+      "+1.68% ～ +2.41%"
+    ],
+    [
+      "法兰外区等效应力",
+      "+19.80%",
+      "6/6",
+      "+18.10% ～ +22.27%"
+    ],
+    [
+      "混凝土顶节最大主应力",
+      "+19.81%",
+      "6/6",
+      "+18.13% ～ +22.24%"
+    ],
+    [
+      "预应力筋最低轴向应力",
+      "−0.11%",
+      "1/6",
+      "−0.31% ～ −0.01%"
+    ]
+  ],
+  "ext_cmp": [
+    [
+      "U11P4_1ETM_HIST_A100",
+      "97.298",
+      "511.85"
+    ],
+    [
+      "U25_1ETM_S06_A100",
+      "95.456",
+      "594.65"
+    ]
+  ],
+  "externalText": "在 112 m 处，11.4 m/s 的一个极端湍流样本的外荷载合矩峰值为 97.298 MN·m，高于 25 m/s 六个同类样本的最大值 95.456 MN·m。",
+  "tableEQ": [
+    [
+      "响应指标",
+      "多遇调幅",
+      "设防调幅",
+      "罕遇调幅",
+      "原方向漏估率中位数",
+      "最大漏估率"
+    ],
+    [
+      "机组参考点水平位移",
+      "1.000",
+      "1.000",
+      "1.000",
+      "1.75%",
+      "4.81%"
+    ],
+    [
+      "机组参考点绝对加速度",
+      "1.000",
+      "1.000",
+      "1.000",
+      "16.29%",
+      "33.04%"
+    ],
+    [
+      "钢塔底节等效应力",
+      "0.204",
+      "0.518",
+      "0.731",
+      "4.13%",
+      "17.15%"
+    ],
+    [
+      "法兰内区等效应力",
+      "0.006",
+      "0.024",
+      "0.078",
+      "1.22%",
+      "3.08%"
+    ],
+    [
+      "法兰外区等效应力",
+      "0.005",
+      "0.113",
+      "0.493",
+      "3.39%",
+      "5.36%"
+    ],
+    [
+      "混凝土顶节最大主应力",
+      "0.115",
+      "0.379",
+      "0.585",
+      "3.67%",
+      "15.96%"
+    ],
+    [
+      "混凝土顶节最小主应力幅值",
+      "0.014",
+      "0.071",
+      "0.957",
+      "3.96%",
+      "20.85%"
+    ]
+  ],
+  "tableCombo": [
+    [
+      "控制条件",
+      "放大率最高",
+      "弯矩增量最大"
+    ],
+    [
+      "风场及偏航角",
+      "第 2 号，+8°",
+      "第 6 号，+8°"
+    ],
+    [
+      "双水平地震及起震时刻",
+      "R07 原向，50 s",
+      "R05 反向，30 s"
+    ],
+    [
+      "单风弯矩增量峰值 / (MN·m)",
+      "82.744",
+      "67.192"
+    ],
+    [
+      "单震弯矩增量峰值 / (MN·m)",
+      "82.023",
+      "342.202"
+    ],
+    [
+      "组合弯矩增量峰值 / (MN·m)",
+      "143.389",
+      "384.740"
+    ],
+    [
+      "相对较大单项的放大率",
+      "+73.29%",
+      "+12.43%"
+    ]
+  ],
+  "accepted_extra": {
+    "U25_1ETM_S05_A100": {
+      "ipa": "7c3cb6ef32ce8685b24634c3e9ba8d3ba82980cf1d7fa4eb64cefc54e15781b8",
+      "observations": 18,
+      "frames": 241,
+      "local_passed": true,
+      "archive_verified": true
+    },
+    "U25_1ETM_S06_A100": {
+      "ipa": "f9ca3aa6ed1fe6ee8ce74f9e62357c41408323fdf4287efb3c795770c410c39d",
+      "observations": 18,
+      "frames": 1201,
+      "local_passed": true,
+      "archive_verified": true
+    },
+    "U25_NTM_S05_A100": {
+      "ipa": "b1f545e9893f81665f05a2dd0178b7228a0978fd6edab99fd4d2fdc7f8a448d9",
+      "observations": 18,
+      "frames": 241,
+      "local_passed": true,
+      "archive_verified": true
+    },
+    "U25_NTM_S06_A100": {
+      "ipa": "299627d65549a5bf09b0c19ddf82529f1603d089a7db8fb74468fab2c7d87cca",
+      "observations": 18,
+      "frames": 1201,
+      "local_passed": true,
+      "archive_verified": true
+    }
+  },
+  "state": [
+    {
+      "id": "U10_1ETM_HIST_A100",
+      "native": false,
+      "accepted": false
+    },
+    {
+      "id": "U10_NTM_HIST_A100",
+      "native": false,
+      "accepted": false
+    },
+    {
+      "id": "U11P4_1ETM_HIST_A100",
+      "native": false,
+      "accepted": false
+    },
+    {
+      "id": "U11P4_NTM_HIST_A100",
+      "native": false,
+      "accepted": false
+    },
+    {
+      "id": "U15_1ETM_S01_REUSE_A100",
+      "native": false,
+      "accepted": false
+    },
+    {
+      "id": "U15_NTM_S01_SYNC_A100",
+      "native": false,
+      "accepted": false
+    },
+    {
+      "id": "U19P20214_1ETM_HIST_A100",
+      "native": false,
+      "accepted": false
+    },
+    {
+      "id": "U19P20214_NTM_HIST_A100",
+      "native": false,
+      "accepted": false
+    },
+    {
+      "id": "U24_1ETM_S01_REUSE_A100",
+      "native": false,
+      "accepted": false
+    },
+    {
+      "id": "U24_NTM_S01_SYNC_A100",
+      "native": false,
+      "accepted": false
+    },
+    {
+      "id": "U25_1ETM_S01_A100",
+      "native": false,
+      "accepted": false
+    },
+    {
+      "id": "U25_1ETM_S02_A100",
+      "native": false,
+      "accepted": false
+    },
+    {
+      "id": "U25_1ETM_S03_A100",
+      "native": false,
+      "accepted": false
+    },
+    {
+      "id": "U25_1ETM_S04_A100",
+      "native": false,
+      "accepted": false
+    },
+    {
+      "id": "U25_1ETM_S05_A100",
+      "native": true,
+      "accepted": true
+    },
+    {
+      "id": "U25_1ETM_S06_A100",
+      "native": true,
+      "accepted": true
+    },
+    {
+      "id": "U25_NTM_S01_A100",
+      "native": false,
+      "accepted": false
+    },
+    {
+      "id": "U25_NTM_S02_A100",
+      "native": false,
+      "accepted": false
+    },
+    {
+      "id": "U25_NTM_S03_A100",
+      "native": false,
+      "accepted": false
+    },
+    {
+      "id": "U25_NTM_S04_A100",
+      "native": false,
+      "accepted": false
+    },
+    {
+      "id": "U25_NTM_S05_A100",
+      "native": true,
+      "accepted": true
+    },
+    {
+      "id": "U25_NTM_S06_A100",
+      "native": true,
+      "accepted": true
+    },
+    {
+      "id": "U40_1EWM1_S01_YM20_A100",
+      "native": true,
+      "accepted": true
+    },
+    {
+      "id": "U40_1EWM1_S01_YP20_A100",
+      "native": true,
+      "accepted": true
+    },
+    {
+      "id": "U40_1EWM1_S02_YM20_A100",
+      "native": true,
+      "accepted": true
+    },
+    {
+      "id": "U40_1EWM1_S02_YP20_A100",
+      "native": true,
+      "accepted": true
+    },
+    {
+      "id": "U40_1EWM1_S03_YM20_A100",
+      "native": false,
+      "accepted": false
+    },
+    {
+      "id": "U40_1EWM1_S03_YP20_A100",
+      "native": false,
+      "accepted": false
+    },
+    {
+      "id": "U40_1EWM1_S04_YM20_A100",
+      "native": false,
+      "accepted": false
+    },
+    {
+      "id": "U40_1EWM1_S04_YP20_A100",
+      "native": false,
+      "accepted": false
+    },
+    {
+      "id": "U40_1EWM1_S05_YM20_A100",
+      "native": false,
+      "accepted": false
+    },
+    {
+      "id": "U40_1EWM1_S05_YP20_A100",
+      "native": false,
+      "accepted": false
+    },
+    {
+      "id": "U40_1EWM1_S06_YM20_A100",
+      "native": false,
+      "accepted": false
+    },
+    {
+      "id": "U40_1EWM1_S06_YP20_A100",
+      "native": false,
+      "accepted": false
+    },
+    {
+      "id": "U50_1EWM50_S01_YM8_A100",
+      "native": true,
+      "accepted": true
+    },
+    {
+      "id": "U50_1EWM50_S01_YP8_A100",
+      "native": true,
+      "accepted": true
+    },
+    {
+      "id": "U50_1EWM50_S02_YM8_A100",
+      "native": true,
+      "accepted": true
+    },
+    {
+      "id": "U50_1EWM50_S02_YP8_A100",
+      "native": true,
+      "accepted": true
+    },
+    {
+      "id": "U50_1EWM50_S03_YM8_A100",
+      "native": true,
+      "accepted": true
+    },
+    {
+      "id": "U50_1EWM50_S03_YP8_A100",
+      "native": true,
+      "accepted": true
+    },
+    {
+      "id": "U50_1EWM50_S04_YM8_A100",
+      "native": true,
+      "accepted": true
+    },
+    {
+      "id": "U50_1EWM50_S04_YP8_A100",
+      "native": true,
+      "accepted": true
+    },
+    {
+      "id": "U50_1EWM50_S05_YM8_A100",
+      "native": true,
+      "accepted": true
+    },
+    {
+      "id": "U50_1EWM50_S05_YP8_A100",
+      "native": true,
+      "accepted": true
+    },
+    {
+      "id": "U50_1EWM50_S06_YM8_A100",
+      "native": true,
+      "accepted": true
+    },
+    {
+      "id": "U50_1EWM50_S06_YP8_A100",
+      "native": true,
+      "accepted": true
+    },
+    {
+      "id": "U9P343881_1ETM_HIST_A100",
+      "native": false,
+      "accepted": false
+    },
+    {
+      "id": "U9P343881_NTM_HIST_A100",
+      "native": false,
+      "accepted": false
+    }
+  ]
+}
