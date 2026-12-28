@@ -1,0 +1,31 @@
+{
+  "directions": 2520,
+  "direction_winds": 15,
+  "direction_step_deg": 15,
+  "direction_angles": 24,
+  "records": 7,
+  "timings": 630,
+  "added": 42,
+  "timings_final": 672,
+  "overlap": {
+    "n": 210,
+    "max_abs_U_m": 0.0,
+    "max_abs_A_mps2": 0.0
+  },
+  "equal_grid_reference": {
+    "n": 126,
+    "max_abs_U_m": 4.930003072445288e-10,
+    "max_abs_A_mps2": 4.910001294433641e-10
+  },
+  "union": 2982,
+  "local_quake": 168,
+  "local_monitors": 119,
+  "source": {
+    "angles_wind_eq.csv": "fb12eb79464e304d750e0720106ea32c4147712988ea80ada592e975afacaceb",
+    "polarity.csv": "f8fd545c2f12ddee69c42f420acf795e1a0d228825f4228ff4a3f715b502b69c",
+    "angles_rna7.csv": "d70ff64f28cb5bd7939feef1a96b58b8254c6969bafd0c54ee0002c02ae5e3c0",
+    "angles_local7.csv": "9a5643d8532d6f48d3f81f6b7c309ca49bf50c91cb3eff68c5858cdc7f49b940",
+    "matched_frames.csv": "de75f91c9a1067370b118655fc91baeff878058883c0394fe61dee3714e76b5a"
+  },
+  "index_sha256": "9abdb5d0158ba3f90fb3df7e61bd66f3c5849128aafa2b090967908755e4486e"
+}

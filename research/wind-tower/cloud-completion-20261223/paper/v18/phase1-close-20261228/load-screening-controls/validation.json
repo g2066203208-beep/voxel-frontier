@@ -1,0 +1,75 @@
+{
+  "groups": "wind_common: 28, wind25_fine: subset of 12; 4 static analyses separately",
+  "files": 36,
+  "source_digests": 76,
+  "observations": 1219,
+  "controls": 147,
+  "paired_40_alternate_groups": 24,
+  "archive_bytes": 460442,
+  "sha256": "a24b07170d6bb8c249b8e8c6685651aba23b53a49c6181693c1791fb412578fc",
+  "verified_replay": [
+    "Verified 6 matched 25 m/s seed pairs, 1219 observations, 147 controls. Source digests 76.",
+    "Checked 2982 reference-point identifiers, 210 common IDs, 147 fixed-scope controls, 24 separate comparisons, 12 newly checked wind records.\nUpdated 40 m/s maxima {'C31_dM': 'U40_1EWM1_S01_YP20_A100_R05_r180_t50', 'FL_dM': 'U40_1EWM1_S01_YP20_A100_R05_r180_t50', 'S01_dM': 'U40_1EWM1_S01_YP20_A100_R05_r180_t50'}\nControls changed by the additional 42 at common dt: [('40_paired_native_grid', 'A158'), ('40_paired_native_grid', 'A160'), ('40_paired_native_grid', 'A72'), ('40_paired_native_grid', 'PT_low_MN')]"
+  ],
+  "wind_peaks": [
+    {
+      "family": "wind25_fine",
+      "case": "U25_1ETM_S05_A100",
+      "value": "118.38637763308779",
+      "time_s": "257.89",
+      "metric": "FL_dM_MNm",
+      "dt": "0.005",
+      "unit": "MN·m"
+    },
+    {
+      "family": "wind25_fine",
+      "case": "U25_1ETM_S05_A100",
+      "value": "48.940207127992736",
+      "time_s": "556.055",
+      "metric": "PTsum_max_MN",
+      "dt": "0.005",
+      "unit": "MN"
+    },
+    {
+      "family": "wind25_fine",
+      "case": "U25_1ETM_S04_A100",
+      "value": "2.728612984314684",
+      "time_s": "397.075",
+      "metric": "U158_m",
+      "dt": "0.005",
+      "unit": "m"
+    },
+    {
+      "family": "wind_common",
+      "case": "U25_1ETM_S05_A100",
+      "value": "116.734335476",
+      "time_s": "258.0",
+      "metric": "FL_dM_MNm",
+      "dt": "0.25",
+      "unit": "MN·m"
+    },
+    {
+      "family": "wind_common",
+      "case": "U50_1EWM50_S02_YM8_A100",
+      "value": "48.9663319708",
+      "time_s": "260.0",
+      "metric": "PTsum_max_MN",
+      "dt": "0.25",
+      "unit": "MN"
+    },
+    {
+      "family": "wind_common",
+      "case": "U25_1ETM_S04_A100",
+      "value": "2.72367308578",
+      "time_s": "397.0",
+      "metric": "U158_m",
+      "dt": "0.25",
+      "unit": "m"
+    }
+  ],
+  "direct_25_files": 108,
+  "signed_monitor_comparisons": 41472000,
+  "recorded_dat_warnings": 144,
+  "analysis_warnings": 0,
+  "errors": 0
+}
