@@ -1,0 +1,66 @@
+{
+  "all_cases": [
+    "P100",
+    "P99",
+    "P101",
+    "ES01_99",
+    "ES01_101",
+    "EC31_99",
+    "EC31_101"
+  ],
+  "inputs": {
+    "PT": {
+      "99": "P99",
+      "101": "P101"
+    },
+    "ES01": {
+      "99": "ES01_99",
+      "101": "ES01_101"
+    },
+    "EC31": {
+      "99": "EC31_99",
+      "101": "EC31_101"
+    }
+  },
+  "field_rows_per_case": 421,
+  "field_comparison_window_s": [
+    30.0,
+    134.995
+  ],
+  "field_interval_s": 0.25,
+  "history_interval_s": 0.05,
+  "RNA_interval_s": 0.005,
+  "baseline_sha256": "c9b35fe1c448093203e5ba92a5346bb8ad72710997e6057221b8bba3c5575a50",
+  "matched_old_peaks": 156,
+  "matched_prior_sensitivity": 48,
+  "flange_dynamic_scope": "48 histories, no full field or middle-plane resultants",
+  "exclusions": "P100 lacks dynamic RF and support moment. P99/P101 lack kappa and support moment. Missing values are blank.",
+  "n_common": 52,
+  "n_sensitivity": 158,
+  "result_hashes": {
+    "P99": {
+      "initial": "8d936b785d9b2754e73f0a6ec42c3a90434ba75239d2edcbe62f863a1c94a071",
+      "local": "610e7d391a6ec0253970b5c6fe3cc2ff3d7f067924baf9b29267d0f570f6beaa"
+    },
+    "P101": {
+      "initial": "3538dee7877a83a1985826e202554d8bcdb1031fddd9f8da444c9bdfdbbf241e",
+      "local": "8b2e8f26574df05148ad8cfb75f8a1789a243b8cc92835ed95525f86d9ffdd73"
+    },
+    "ES01_99": {
+      "initial": "82e0b7de43f6e670eaf2be40e23592358e7ad8bf5b72205eb1a649eef2f2934d",
+      "local": "b574964d930e2379ca3122677a2ba8530b76f31f4be3293b83c273811df6cbe7"
+    },
+    "ES01_101": {
+      "initial": "06982a835bae9648428a1f5c345ed9acf07192de2d2c2b13d76bfc8629c965d8",
+      "local": "cb4f6efeb3d492991a07124444cebf9ed73567ca70f2c0ad665c5a2ae01607e3"
+    },
+    "EC31_99": {
+      "initial": "6cc6c637d28609d5c168cfba4e9c6e3f42c783d824bb39ea7a3be2761bf42a0e",
+      "local": "d0f69be5ed70bde5f6a3650423dfcca99a9c30be129592df27bf336ea5b3e755"
+    },
+    "EC31_101": {
+      "initial": "641b5c3c3092547a6b5c6028b5d01866562dc2b38855e257025be17c58b8cd26",
+      "local": "1ef88984a1e940cb6a9215fd2be03eaeb06c10427741804c3fae7d2e0202d583"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "folder": "https://drive.google.com/drive/folders/1OuPAD9DSyahZZcEx5fPEi9kP8gOYCv23",
+  "verification": "Each file name, folder ID, byte length and SHA-256 match Google Drive metadata. Each zip contains the native logs and initial state. The separate NPZ retains the sampled fields. No ODB was uploaded.",
+  "files": [
+    {
+      "path": "ES01_99_native.zip",
+      "name": "ES01_99_native.zip",
+      "bytes": 7772302,
+      "sha256": "93039195cae2d341391bc6a4227264733601e80f124aa2e58f36855b54ee142e",
+      "id": "1xjlHcIHAfN0HgYADRsJ3tFfRvRdCHY1R"
+    },
+    {
+      "path": "ES01_99/out/local.npz",
+      "name": "ES01_99_local.npz",
+      "bytes": 49612587,
+      "sha256": "b574964d930e2379ca3122677a2ba8530b76f31f4be3293b83c273811df6cbe7",
+      "id": "12tOc8U0T0A_tZWOgrPt_k-dAzDVl030t"
+    },
+    {
+      "path": "ES01_101_native.zip",
+      "name": "ES01_101_native.zip",
+      "bytes": 7776408,
+      "sha256": "0ca772f56494ae5002e6a174f7ce17cbd35385d3a2b10741cea2d62c1519b2ad",
+      "id": "1I-GjcOw46O7VcO_Vz0U5mtY_NY9siRUo"
+    },
+    {
+      "path": "ES01_101/out/local.npz",
+      "name": "ES01_101_local.npz",
+      "bytes": 49615661,
+      "sha256": "cb4f6efeb3d492991a07124444cebf9ed73567ca70f2c0ad665c5a2ae01607e3",
+      "id": "1UUJcJtDCkRxMk385mFDmmFKWFfMGPVlY"
+    },
+    {
+      "path": "EC31_99_native.zip",
+      "name": "EC31_99_native.zip",
+      "bytes": 7773206,
+      "sha256": "ac57601180c2fed5b3b859bcfa768473aab1e319e50420f5097b905b2a735ba0",
+      "id": "1wMFNnO85wMd-EL7LX4LohOKrUUSKELLb"
+    },
+    {
+      "path": "EC31_99/out/local.npz",
+      "name": "EC31_99_local.npz",
+      "bytes": 49612637,
+      "sha256": "d0f69be5ed70bde5f6a3650423dfcca99a9c30be129592df27bf336ea5b3e755",
+      "id": "17y4WmYKJGdl7E1fGwgk8OaTuDkViZkmE"
+    },
+    {
+      "path": "EC31_101_native.zip",
+      "name": "EC31_101_native.zip",
+      "bytes": 7774153,
+      "sha256": "04749812f58b9f0bfd3582fa2ef3a12d2ea125fdc09e45132363b963e1610fbe",
+      "id": "1U7nc0xKiweXvohgJB0bprMnRHVKYhbgM"
+    },
+    {
+      "path": "EC31_101/out/local.npz",
+      "name": "EC31_101_local.npz",
+      "bytes": 49614487,
+      "sha256": "1ef88984a1e940cb6a9215fd2be03eaeb06c10427741804c3fae7d2e0202d583",
+      "id": "1mer5CzRNlqkAgQSsZ71_YJesbQ8ccOHt"
+    }
+  ]
+}
