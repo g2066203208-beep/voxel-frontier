@@ -1,0 +1,31 @@
+{
+  "PT_BALANCE_max_E22_gap_microstrain": 2.488716745574493e-05,
+  "Gravity_max_E22_gap_microstrain": 5.400190116233716e-05,
+  "geometry3": {
+    "n_eq": 108,
+    "tendon_radius_m": 1.7499999862140392,
+    "top_inner_m": 1.9849999559459728,
+    "top_outer_m": 2.4849999850421454,
+    "max_planar_error_m": 5.2356200042069645e-08
+  },
+  "geometry6": {
+    "n_eq": 108,
+    "tendon_radius_m": 1.7499999862140392,
+    "top_inner_m": 1.9849999559459728,
+    "top_outer_m": 2.4849999850421454,
+    "max_planar_error_m": 5.2356200042069645e-08
+  },
+  "odb_sha256": "421879240a994b666aeb3d2b8ebbabf52a1fb20155bd1e6f74404dbdc1754b07",
+  "max_section_difference_MN_or_MNm": {
+    "W": 5.684341886080802e-14,
+    "E": 6.306066779870889e-14,
+    "WE": 5.861977570020827e-14
+  },
+  "peak_S22_increment_gap_MPa": 1.9492187528016847e-06,
+  "max_moment_superposition_ratio": 1.5756003187248607e-08,
+  "pt_net_at_C31_kN": -7.460716346344043,
+  "flange_net_over_pt": 0.01822829540744739,
+  "C31_interval_weight_kN": 336.0748142224526,
+  "delta_from_sections_kN": 330.05154270357906,
+  "relative_weight_gap": -0.017922412700901225
+}
