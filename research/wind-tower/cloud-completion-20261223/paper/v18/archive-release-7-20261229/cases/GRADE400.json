@@ -1,0 +1,140 @@
+{
+  "case": "GRADE400",
+  "original_analysis_status": "analysis_complete",
+  "input_sha256": "7c54fb55293d1a05ee6747b36e6746b0fb94ad43b1f5e807bee8f22bb1c67129",
+  "odb_sha256": "778eeceb9d489720c3b8024ef0226489167cfd51620497699be2f57e94bed62a",
+  "odb_bytes": 2708392660,
+  "odb_allocated": 2708392660,
+  "odb_removed": true,
+  "verified_at": "2026-12-29T18:24:32.177834+08:00",
+  "removal_verified_at": "2026-12-29T18:24:39.751029+08:00",
+  "retained_input_and_logs": true,
+  "native_png": 5,
+  "odb_step": "WE_114_D05",
+  "frame_count": 541,
+  "frame_min_s": 0.0,
+  "frame_max_s": 134.9949951171875,
+  "rna_samples": 27000,
+  "modal_count": 30,
+  "rings": 72,
+  "ring_nodes": 3264,
+  "support_nodes": 180,
+  "pt_members": 36,
+  "tower_segments_with_S": 35,
+  "matched_stress_values": 155808,
+  "worst_abs_diff_Pa": 0.0,
+  "verified_zones": [
+    "S01",
+    "inner",
+    "outer",
+    "C31",
+    "compression",
+    "strand"
+  ],
+  "flange_tensor_frames": [
+    237,
+    242,
+    374
+  ],
+  "drive_parts": [
+    {
+      "name": "GRADE400_native.zip",
+      "size": 25103067,
+      "sha256": "74e4d925fdf49d8da13e54b5fca2116be6ca7b981df3a4ed72afb6502082e946",
+      "url": "https://drive.google.com/file/d/1WCYuawJ7ECvNyi_6xUk3w8PL-oOfGwEW/view?usp=drivesdk"
+    },
+    {
+      "name": "GRADE400_structure.zip",
+      "size": 26035893,
+      "sha256": "9b01cc08f5fd130386f55b5e4514849fc7d9e1bb4d139df8778abb87674de314",
+      "url": "https://drive.google.com/file/d/1HfMKwzyrPdaunkW_qQ4TlOG6fVDDI1KQ/view?usp=drivesdk"
+    },
+    {
+      "name": "GRADE400_peaks.zip",
+      "size": 12022053,
+      "sha256": "a581e639310ebd8b0fd9c744c9f943591702079f06a0f83a02bca29a5eeb7adc",
+      "url": "https://drive.google.com/file/d/1Idt45tbwdMhu0AKO6xlKPTVEL7YVSyct/view?usp=drivesdk"
+    },
+    {
+      "name": "GRADE400_motion_000.zip",
+      "sha256": "fb61d7fa45577544ed2bc125b4c045e7a96e5a788dddaa360dc4b6a601adeb4c",
+      "size": 23159570,
+      "first": 0,
+      "stop": 541,
+      "group": "motion",
+      "url": "https://drive.google.com/file/d/1SgAgDh_gvIlYbNVgKOHdHP4_rF8uaP9B/view?usp=drivesdk"
+    },
+    {
+      "name": "GRADE400_solids_000.zip",
+      "sha256": "0c7bd3fa87f177bdc110f843e251cae42021bd5b4fd068eb95b588318c11507e",
+      "size": 56764443,
+      "first": 0,
+      "stop": 70,
+      "group": "solids",
+      "url": "https://drive.google.com/file/d/1OusfiO3ZLBzGTJZvBm_kHzr5_GWVVciG/view?usp=drivesdk"
+    },
+    {
+      "name": "GRADE400_solids_001.zip",
+      "sha256": "c13d368f818a180fe2f60f8b2f9bd36d48370539bebf84c10490dcd64d664d1f",
+      "size": 57568868,
+      "first": 70,
+      "stop": 140,
+      "group": "solids",
+      "url": "https://drive.google.com/file/d/1gpWBoUV9XNBMGvhS0shLcGKJsmHCjz9B/view?usp=drivesdk"
+    },
+    {
+      "name": "GRADE400_solids_002.zip",
+      "sha256": "63012eac28726cf1e6f76a227a99a4b9921da14ec0fb0e8db1125a7fb85d4135",
+      "size": 57557357,
+      "first": 140,
+      "stop": 210,
+      "group": "solids",
+      "url": "https://drive.google.com/file/d/1-2rdfB6o8ORRPqDSnsTpwpONS_hc5aSJ/view?usp=drivesdk"
+    },
+    {
+      "name": "GRADE400_solids_003.zip",
+      "sha256": "b081ac0f89e368b98858462fb9d0bccae06d68c43f0d4d212d13fd79cea4ee52",
+      "size": 57588702,
+      "first": 210,
+      "stop": 280,
+      "group": "solids",
+      "url": "https://drive.google.com/file/d/17APVT3tJnoPADbtEhLga6mU0Pa8vsX9s/view?usp=drivesdk"
+    },
+    {
+      "name": "GRADE400_solids_004.zip",
+      "sha256": "91083c3594805565b98b89d1f7d065d36f14726f8248303337405c40ca6d8ac1",
+      "size": 57604997,
+      "first": 280,
+      "stop": 350,
+      "group": "solids",
+      "url": "https://drive.google.com/file/d/1QC_-F0eZ-mPM3ZcxfsVh4CXdtmCNSJIg/view?usp=drivesdk"
+    },
+    {
+      "name": "GRADE400_solids_005.zip",
+      "sha256": "31dd3947d711b456b7d7bcf4547c467ea812aa6174bfc461c68cc87840c362c5",
+      "size": 57553395,
+      "first": 350,
+      "stop": 420,
+      "group": "solids",
+      "url": "https://drive.google.com/file/d/1e-jZ_MtIt_dzy5AjWBvKrsSS8GxbWJDW/view?usp=drivesdk"
+    },
+    {
+      "name": "GRADE400_solids_006.zip",
+      "sha256": "02009a84cb6914cf681df0e0b9abed0f4ac058a63043e7b8d846fd24eaca9e30",
+      "size": 57526329,
+      "first": 420,
+      "stop": 490,
+      "group": "solids",
+      "url": "https://drive.google.com/file/d/1N234GyYxUACU886fsFbJQ3kL0Dzpi7rv/view?usp=drivesdk"
+    },
+    {
+      "name": "GRADE400_solids_007.zip",
+      "sha256": "aa2049c27e05bfca7f4629520a9298fef77bc8b3da07b41be01f258c25344aea",
+      "size": 41946603,
+      "first": 490,
+      "stop": 541,
+      "group": "solids",
+      "url": "https://drive.google.com/file/d/1JEM_m3le-eDh9dYRDgJ9Ucjejp4OiMfT/view?usp=drivesdk"
+    }
+  ]
+}
