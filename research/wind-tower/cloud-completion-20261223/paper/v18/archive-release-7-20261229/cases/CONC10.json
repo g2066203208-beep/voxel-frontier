@@ -1,0 +1,140 @@
+{
+  "case": "CONC10",
+  "original_analysis_status": "analysis_complete",
+  "input_sha256": "e389a8b7768e63cf73ccea592cf9bb39e6c1d75891b3bab087a9a48562f3680c",
+  "odb_sha256": "d77521f4e919d8c321b3d094519cd21166f0b9969dc22d34dc6798475a4a31aa",
+  "odb_bytes": 2708391468,
+  "odb_allocated": 2708391468,
+  "odb_removed": true,
+  "verified_at": "2026-12-29T18:19:31.319633+08:00",
+  "removal_verified_at": "2026-12-29T18:24:05.858540+08:00",
+  "retained_input_and_logs": true,
+  "native_png": 5,
+  "odb_step": "WE_114_D05",
+  "frame_count": 541,
+  "frame_min_s": 0.0,
+  "frame_max_s": 134.9949951171875,
+  "rna_samples": 27000,
+  "modal_count": 30,
+  "rings": 72,
+  "ring_nodes": 3264,
+  "support_nodes": 180,
+  "pt_members": 36,
+  "tower_segments_with_S": 35,
+  "matched_stress_values": 155808,
+  "worst_abs_diff_Pa": 0.0,
+  "verified_zones": [
+    "S01",
+    "inner",
+    "outer",
+    "C31",
+    "compression",
+    "strand"
+  ],
+  "flange_tensor_frames": [
+    237,
+    242,
+    374
+  ],
+  "drive_parts": [
+    {
+      "name": "CONC10_native.zip",
+      "size": 25143826,
+      "sha256": "8af4f3f3f7d71c0eaf06913dfdb12a307cb2b8f8f8b99dbc64a2bd21c387a1c1",
+      "url": "https://drive.google.com/file/d/17fR0cbG3AuTeKEKslENxyJd9XY6xqb-x/view?usp=drivesdk"
+    },
+    {
+      "name": "CONC10_structure.zip",
+      "size": 26033545,
+      "sha256": "cbbeb832018728299e39d897c45112ab15115b64d33d581cd4d38783cc1030f0",
+      "url": "https://drive.google.com/file/d/1jTQXgUuvzid-6DBTW2en4GDlUa1GYVPn/view?usp=drivesdk"
+    },
+    {
+      "name": "CONC10_peaks.zip",
+      "size": 12022928,
+      "sha256": "476d3534146e68af9ae9a170c6455e635d7d647933e1464bf62a1e962b4955d3",
+      "url": "https://drive.google.com/file/d/1zelrddvIvEFNDeXErcyfQfBfTmR_gGkt/view?usp=drivesdk"
+    },
+    {
+      "name": "CONC10_motion_000.zip",
+      "sha256": "b1d3f6e1cc8290d8e45cbfd81bc650b996dfd5d19a815cadef4d70a045037709",
+      "size": 23160349,
+      "first": 0,
+      "stop": 541,
+      "group": "motion",
+      "url": "https://drive.google.com/file/d/1f3-2R5tMc4xTIql4AyIJR6sH9GV9_YJH/view?usp=drivesdk"
+    },
+    {
+      "name": "CONC10_solids_000.zip",
+      "sha256": "c67c81fe6a91c368e1f1a0c97f6f1ae2dcf7eb2458f9d5faa735a2263411f8f5",
+      "size": 56764271,
+      "first": 0,
+      "stop": 70,
+      "group": "solids",
+      "url": "https://drive.google.com/file/d/1qBzvtk8EumEzTzirslaggVt04lDn6ZU3/view?usp=drivesdk"
+    },
+    {
+      "name": "CONC10_solids_001.zip",
+      "sha256": "6a84d63634dffd3ce4e3a4063466af95ee7cc47be2b3be5841944c5c7f4019d8",
+      "size": 57570228,
+      "first": 70,
+      "stop": 140,
+      "group": "solids",
+      "url": "https://drive.google.com/file/d/1fr7yS1RRk-KrhOWeU0hfSSThaqCKrPHR/view?usp=drivesdk"
+    },
+    {
+      "name": "CONC10_solids_002.zip",
+      "sha256": "5f252ccb020cb57ab0a19a3b63a96ab813c7097ee678182e1c71595d738cc367",
+      "size": 57557755,
+      "first": 140,
+      "stop": 210,
+      "group": "solids",
+      "url": "https://drive.google.com/file/d/1VzbT6EVgoyHH-JQBi4b8xjX-hYYBHJ-D/view?usp=drivesdk"
+    },
+    {
+      "name": "CONC10_solids_003.zip",
+      "sha256": "96f470b3fd1c491e719078177fd15d98e315545056af1f9160a660a747436542",
+      "size": 57589699,
+      "first": 210,
+      "stop": 280,
+      "group": "solids",
+      "url": "https://drive.google.com/file/d/1K_aFa-0RgM6Ut6v_VIGfbLzR3Gdr_hIa/view?usp=drivesdk"
+    },
+    {
+      "name": "CONC10_solids_004.zip",
+      "sha256": "ffd1f9e67d3c82f6d84dd64fedcae0bb869a96778e0f918043fdec9314d6761f",
+      "size": 57604047,
+      "first": 280,
+      "stop": 350,
+      "group": "solids",
+      "url": "https://drive.google.com/file/d/1scDlXBX8BGKqfI0i0vtosjhdmoe8dFBu/view?usp=drivesdk"
+    },
+    {
+      "name": "CONC10_solids_005.zip",
+      "sha256": "da866218cf3c32270dffc9b9aeffd74933a2c77c2c518af6f80010b1a66112cb",
+      "size": 57554027,
+      "first": 350,
+      "stop": 420,
+      "group": "solids",
+      "url": "https://drive.google.com/file/d/15zzG6qBmp7VXXPF4dWZAbmR20MmkaVcX/view?usp=drivesdk"
+    },
+    {
+      "name": "CONC10_solids_006.zip",
+      "sha256": "f7fbe28bc201e4b2e06de83b493b0f709f81524a25ef8939924f41dafa498812",
+      "size": 57525338,
+      "first": 420,
+      "stop": 490,
+      "group": "solids",
+      "url": "https://drive.google.com/file/d/1CJswdjRKaAcdgXJukaIlSv4X_JOhUE62/view?usp=drivesdk"
+    },
+    {
+      "name": "CONC10_solids_007.zip",
+      "sha256": "9bf84573cad34adf51414343aae90380299159c3443fa8fa1421af20a708d953",
+      "size": 41946845,
+      "first": 490,
+      "stop": 541,
+      "group": "solids",
+      "url": "https://drive.google.com/file/d/1a12c2-lR71t_4bRxmLtTNa-xKRyqkFXx/view?usp=drivesdk"
+    }
+  ]
+}
