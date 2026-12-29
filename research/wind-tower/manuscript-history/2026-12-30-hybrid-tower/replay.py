@@ -71,6 +71,7 @@ def run():
     if inputs:
         step("verify_mixed", *opt, workers=True)
         step("stress_operator", "--input", inputs / "monitor_transfer.npz")
+    step("pilot", *(["--extra", inputs / "monitor_transfer.npz"] if inputs else []))
     step("spatial")
     step("verify_spatial")
     spot = inputs / "fieldspot_full.npz" if inputs else None
@@ -89,7 +90,15 @@ def run():
 
         skip = {"direct_check", "direct_peaks", "spectra_open"}
         if not inputs:
-            skip |= {"verified_mixed_raw", "timing_detail", "tensor_transfer", "tensor_traces"}
+            skip |= {
+                "verified_mixed_raw",
+                "timing_detail",
+                "tensor_transfer",
+                "tensor_traces",
+                "pilot_three_scores",
+                "pilot_three_basis",
+                "pilot_three_series",
+            }
         count = 0
         for truth in sorted((ROOT / "results").glob("*.csv")):
             if truth.stem in skip:
@@ -105,7 +114,7 @@ def run():
                 atol=5e-9,
             )
             count += 1
-        if count < (46 if inputs else 42):
+        if count < (52 if inputs else 45):
             raise RuntimeError("incomplete reference set")
         print(f"Verified {count} reproduced tables.")
     print(f"Complete in {time.monotonic() - started:.1f} seconds.")
