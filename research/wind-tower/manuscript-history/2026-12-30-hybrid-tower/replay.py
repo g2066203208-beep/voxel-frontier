@@ -72,6 +72,7 @@ def run():
         step("verify_mixed", *opt, workers=True)
         step("stress_operator", "--input", inputs / "monitor_transfer.npz")
     step("pilot", *(["--extra", inputs / "monitor_transfer.npz"] if inputs else []))
+    step("calibration", *(["--extra", inputs / "monitor_transfer.npz"] if inputs else []))
     step("spatial")
     step("verify_spatial")
     spot = inputs / "fieldspot_full.npz" if inputs else None
@@ -95,6 +96,7 @@ def run():
                 "timing_detail",
                 "tensor_transfer",
                 "tensor_traces",
+                "calibration_three",
                 "pilot_three_scores",
                 "pilot_three_basis",
                 "pilot_three_series",
@@ -114,7 +116,7 @@ def run():
                 atol=5e-9,
             )
             count += 1
-        if count < (52 if inputs else 45):
+        if count != (57 if inputs else 49):
             raise RuntimeError("incomplete reference set")
         print(f"Verified {count} reproduced tables.")
     print(f"Complete in {time.monotonic() - started:.1f} seconds.")

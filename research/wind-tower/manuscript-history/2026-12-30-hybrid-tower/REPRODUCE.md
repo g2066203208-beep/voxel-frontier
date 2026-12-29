@@ -9,7 +9,7 @@ python -m pip install -r requirements.txt
 python -B replay.py --workers 3 --result-dir replayed --check
 ```
 
-运行单元测试、三类独立的最少性核查程序、周向配对及各项对照。逐个表格按行列比较，数值容差为相对 1×10⁻⁷、绝对 5×10⁻⁹。不得将 results 设为复算目录。发布的压缩系数文件可以重算 45 张表，核对过程不需要访问原始地震动。独立核查脚本不调用求选帧的函数。统计对比均以同一时程的原始存档为准，未接入任何在线模型。
+运行单元测试、三类独立的最少性核查程序、周向配对及各项对照。逐个表格按行列比较，数值容差为相对 1×10⁻⁷、绝对 5×10⁻⁹。不得将 results 设为复算目录。发布的压缩系数文件可以重算 49 张表，核对过程不需要访问原始地震动。独立核查脚本不调用求选帧的函数。统计对比均以同一时程的原始存档为准，未接入任何在线模型。
 
 ## 输入和数据约定
 
@@ -19,11 +19,12 @@ python -B replay.py --workers 3 --result-dir replayed --check
 - sections9216.npz 对应六层实体，每条线 12 个积分点。legacy_sections.npz 对应旧版三层实体，每条线 6 个积分点。前两层状态依次是预张拉平衡和重力平衡，后续各状态为重力平衡加相应的动力增量。每条线末维依次为环向膜应力、单位宽度环向板弯矩、上表面弯曲应力、该线等效应力最大值，单位 MPa、kN·m/m、MPa、MPa。角度从水平 X 轴指向 Z 轴，竖向为 Y。截线编号从零开始，原构造的投影面积作为权重。
 - line5018.csv 和 moment_driver.csv 是相同荷载下的时间检验。前者为局部六层模型的固定截线，后者为原塔三层网格的同步双向弯矩。后者的试验单独评价，不能当作全板投影的 421 次复核。分区 R1 至 R4 依次为恒厚加厚区、过渡斜面、内侧未改区、外区。历史 IR120 也沿用上述径向界限以便对比，不表示其斜面几何与本次试件相同。
 - site_support.npz 给出各时刻的全板最大值和 48 点最大值，时间单位 s，应力单位 MPa。endpoint.npz 用于两端极值限定的全板问题，包含各帧的端点极值、监测点的应力平方多项式。fieldspot.npz 为全场校核的上包络系数。单震的全场快照为既有存档，与按误差目标所求时刻并不一致。全板指标是所有积分点等效应力中的最大值。
+- three_coordinates.npz 含三层试算的两种二维坐标，C是一个600帧的校准窗，V排序为12 000、12 000、1 700帧的三个工况。仅存原塔的投影，公开包可单独复核跨荷载的时刻选择。全量模式从原塔应力重算坐标，并逐行核对后，再检验改型误差。索引从0计，如411为20.55 s。
 - 驱动程序不调用结构求解软件。研究对象、输出时刻、平衡状态或单位如有改变，应重新做数据校准。未存储时段没有补零或插值。若两输入在全域几乎完全相消，使用相对漏峰率前必须核定分母。
 
 ## 全量复核和附加检验
 
-持有补充响应数值的研究者可以将 response_005.npz 和 monitor_transfer.npz 置于同一目录，例如 supplement。二者只包含数值后处理所需的结构响应及其索引。此步从未经曲线筛选的 48 点时程重新提取系数并检查被舍弃部分，同时复算时间误差和旧版监测点的张量对照。另放入 fieldspot_full.npz 可用每帧完整的 55 296 条曲线复核精简后的全板极值。全量模式可重算 52 张表。
+持有补充响应数值的研究者可以将 response_005.npz 和 monitor_transfer.npz 置于同一目录，例如 supplement。二者只包含数值后处理所需的结构响应及其索引。此步从未经曲线筛选的 48 点时程重新提取系数并检查被舍弃部分，同时复算时间误差和旧版监测点的张量对照。另放入 fieldspot_full.npz 可用每帧完整的 55 296 条曲线复核精简后的全板极值。全量模式可重算 57 张表。
 
 ```bash
 python -B replay.py --workers 3 --result-dir replayed-full --full supplement --check
@@ -54,6 +55,7 @@ pilot_*_scores.csv 的 point_MAE 按时刻及点平均，peak_series_MAE 先求�
 |备选驱动与跨记录检验|line_driver.py、transfer_check.py|driven_line_scores、field_transfer、transfer_details|
 |旧版张量估计|stress_operator.py|tensor_transfer、tensor_traces|
 |两帧校准与多帧下界|pilot.py、design.py|pilot_six 与 pilot_three 的 scores、basis、series|
+|方向覆盖和固定校准帧下的补读|halfcycle.py、calibration.py|calibration_counts、calibration_edges、calibration_locked、calibration_six、calibration_three|
 |主表汇总|build_tables.py|selection_summary、method_summary、structure_summary|
 
 表内方位、时刻和频率按原始精度计算。录入正文时再按有效数字取舍。文件校验用 SHA-256，Git 对象标识另行记录，两者不混用。
