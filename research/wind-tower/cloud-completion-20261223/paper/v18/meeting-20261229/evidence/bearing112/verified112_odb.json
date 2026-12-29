@@ -1,0 +1,57 @@
+[
+  {
+    "name": "BEAR56/run.inp",
+    "sha256": "ed8f6ea1fb7d1bbaa1ebad1cd52ce6cfff711ad90852821b40acbbca7e94d11a",
+    "bytes": 3022866
+  },
+  {
+    "name": "BEAR56/run.odb",
+    "sha256": "fbe79b24be5dcf8e352aa1987b5c2d505216b24549ce725728ab45c89823c844",
+    "bytes": 186390468
+  },
+  {
+    "name": "BEAR70/run.inp",
+    "sha256": "00e77123ba1d91e3eb00fe6bd4165d96e397a5ec894715f90a0ff17cb50243ac",
+    "bytes": 3022866
+  },
+  {
+    "name": "BEAR70/run.odb",
+    "sha256": "3147ec88c1697e3548d769a14444c3c4c8fd23f15ce86fe804d5c44ecbac96ef",
+    "bytes": 219380568
+  },
+  {
+    "name": "BEAR56/run_dc.odb",
+    "sha256": "979a4b26e15231da0fbd5bb75a298735ec2590dcafdde79ddfb09da89479c7db",
+    "bytes": 13221584
+  },
+  {
+    "name": "elastic/check.odb",
+    "sha256": "59265906d76109356193ab949edeae17fd823b9c892ce369b51caf9ce81b3f63",
+    "bytes": 11276856
+  },
+  {
+    "name": "elastic/run.odb",
+    "sha256": "d612df806fc964e3cc0aec87addc5de04ad46a17bd71a704bc356d5495508db0",
+    "bytes": 118792172
+  },
+  {
+    "name": "finite/check.odb",
+    "sha256": "8e61af766e93455e395919b76eda93b7be5492618e02cbe525c8b6ca240dbef8",
+    "bytes": 11724268
+  },
+  {
+    "name": "finite/run.odb",
+    "sha256": "340130527214b9082cee1dbd2a438109ec8c89a78b59168a69c643d37f7eb465",
+    "bytes": 128293168
+  },
+  {
+    "name": "finite_elastic/check.odb",
+    "sha256": "99359e708e3c3dad6455a40ce3609811294e2f1d78f0b8af6ee0b484c01a0dcc",
+    "bytes": 11276868
+  },
+  {
+    "name": "finite_elastic/run.odb",
+    "sha256": "dade1e7e697b8eb995c31b7729ccc0c8c96bffd6bb1838d8e0618aaa6a5a9772",
+    "bytes": 118890388
+  }
+]

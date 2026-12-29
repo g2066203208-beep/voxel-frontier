@@ -1,0 +1,106 @@
+[
+  {
+    "case": "original",
+    "source": "run_dc.odb",
+    "step": "PT_BALANCE",
+    "inc": 0,
+    "step_fraction": 0.0,
+    "keys": [
+      "COPEN    ASSEMBLY_FLANGE_SOLID-1_SURF_BEARING/ASSEMBLY_CSEG_31-1_SURF_TOP"
+    ],
+    "n": 1296,
+    "min_mm": -0.0,
+    "max_mm": -0.0
+  },
+  {
+    "case": "original",
+    "source": "run.odb",
+    "step": "PT_BALANCE",
+    "inc": 0,
+    "step_fraction": 0.0,
+    "keys": [
+      "COPEN    ASSEMBLY_FLANGE_SOLID-1_SURF_BEARING/ASSEMBLY_CSEG_31-1_SURF_TOP"
+    ],
+    "n": 1296,
+    "min_mm": -0.0,
+    "max_mm": -0.0
+  },
+  {
+    "case": "finite",
+    "source": "check.odb",
+    "step": "PT_BALANCE",
+    "inc": 0,
+    "step_fraction": 0.0,
+    "keys": [
+      "COPEN    ASSEMBLY_FLANGE_SOLID-1_SURF_BEARING/ASSEMBLY_CSEG_31-1_SURF_TOP"
+    ],
+    "n": 1296,
+    "min_mm": -0.0,
+    "max_mm": -0.0
+  },
+  {
+    "case": "finite",
+    "source": "run.odb",
+    "step": "PT_BALANCE",
+    "inc": 0,
+    "step_fraction": 0.0,
+    "keys": [
+      "COPEN    ASSEMBLY_FLANGE_SOLID-1_SURF_BEARING/ASSEMBLY_CSEG_31-1_SURF_TOP"
+    ],
+    "n": 1296,
+    "min_mm": -0.0,
+    "max_mm": -0.0
+  },
+  {
+    "case": "elastic",
+    "source": "check.odb",
+    "step": "PT_BALANCE",
+    "inc": 0,
+    "step_fraction": 0.0,
+    "keys": [
+      "COPEN    ASSEMBLY_FLANGE_SOLID-1_SURF_BEARING/ASSEMBLY_CSEG_31-1_SURF_TOP"
+    ],
+    "n": 1296,
+    "min_mm": -0.0,
+    "max_mm": -0.0
+  },
+  {
+    "case": "elastic",
+    "source": "run.odb",
+    "step": "PT_BALANCE",
+    "inc": 0,
+    "step_fraction": 0.0,
+    "keys": [
+      "COPEN    ASSEMBLY_FLANGE_SOLID-1_SURF_BEARING/ASSEMBLY_CSEG_31-1_SURF_TOP"
+    ],
+    "n": 1296,
+    "min_mm": -0.0,
+    "max_mm": -0.0
+  },
+  {
+    "case": "finite_elastic",
+    "source": "check.odb",
+    "step": "PT_BALANCE",
+    "inc": 0,
+    "step_fraction": 0.0,
+    "keys": [
+      "COPEN    ASSEMBLY_FLANGE_SOLID-1_SURF_BEARING/ASSEMBLY_CSEG_31-1_SURF_TOP"
+    ],
+    "n": 1296,
+    "min_mm": -0.0,
+    "max_mm": -0.0
+  },
+  {
+    "case": "finite_elastic",
+    "source": "run.odb",
+    "step": "PT_BALANCE",
+    "inc": 0,
+    "step_fraction": 0.0,
+    "keys": [
+      "COPEN    ASSEMBLY_FLANGE_SOLID-1_SURF_BEARING/ASSEMBLY_CSEG_31-1_SURF_TOP"
+    ],
+    "n": 1296,
+    "min_mm": -0.0,
+    "max_mm": -0.0
+  }
+]

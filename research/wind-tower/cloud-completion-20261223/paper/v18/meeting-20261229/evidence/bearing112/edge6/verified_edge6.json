@@ -1,0 +1,25 @@
+{
+  "source_sha256": "cea14c538a3bdd258ac6c57851b1dcf7ce1d91d75c0acc0930266869d2bd7803",
+  "zip_checked": 100,
+  "changes": 36,
+  "paired": 25920,
+  "copen_mm": [
+    16.8122779578,
+    16.812287271
+  ],
+  "maximum_paired_delta_mm": 0.00251363962889,
+  "location": "4860/IP8",
+  "edge_local_peeq": [
+    0.004132118541747332,
+    0.009442423470318317
+  ],
+  "peak_change_pct": 128.51288933074608,
+  "mean_change_pct": 89.5168421959502,
+  "whole_change_pct": 0.007162146764061461,
+  "contact_reaction_balance_abs_N": [
+    0.62591552734375,
+    0.26025390625
+  ],
+  "peak_center_shift_um": 3.8065595640568526e-08,
+  "archived_sha256": "8b0b68dd8af2b12730d101764f7dc92fa4c40f728c87193ef444f7cafd9dc2b3"
+}
