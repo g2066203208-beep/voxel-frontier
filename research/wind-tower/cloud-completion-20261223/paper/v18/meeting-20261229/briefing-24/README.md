@@ -6,7 +6,7 @@
 
 打开下载的 HTML 文件可在第 5、7 对波间切换，选取单风、单震或组合峰时，并逐帧查看 X、Z 两个方向的有符号分量。页面下方的条件分位选项只影响统计风压比，不改动上方的实际仿真时程。
 
-第 2 页按 12 月讨论归纳八个主题。书面回复列出 36 条，分别注明发言时刻、转录段号、意见性质及对应页码。第 3 页的三阶段是本研究的组织方式。第 4 页只报告实际使用的 158 m 原塔及其一阶弯曲振型。四份 Abaqus DAT 的一阶频率均为 0.14917 Hz，显示为 0.149 Hz，对应周期 6.70 s。[原生数据行、行号与文件摘要](first_mode_dat.csv)。第 24 页列出拟提交日期和讨论安排。
+第 2 页按 12 月讨论归纳八个主题。书面回复列出 36 条，分别注明发言时刻、转录段号、意见性质及对应页码。第 3 页按研究阶段、对比对象和分析方法列出三阶段。第三阶段在同一输入下比较构造变化造成的应力峰值差异，再对比不同荷载下的改进效果。第 4 页只报告实际使用的 158 m 原塔及其一阶弯曲振型。四份 Abaqus DAT 的一阶频率均为 0.14917 Hz，显示为 0.149 Hz，对应周期 6.70 s。[原生数据行、行号与文件摘要](first_mode_dat.csv)。第 24 页列出拟提交日期和讨论安排。
 
 | 汇报页 | 对照与结果 | 复算资料 |
 | --- | --- | --- |
@@ -34,5 +34,5 @@
 
 - 解压 [comparison_24.zip](comparison_24.zip) 后直接运行 `python audit_combination.py`，使用标准库即可复算风速、概率、两组同步弯矩和三档运行风。提供原始研究目录作为参数时，还会读取完整导出和 INP，验证文件及荷载块摘要。已在独立目录重放，九份输出一致。
 - [evidence_24.zip](evidence_24.zip) 保存三项作业的原生回执摘录、输入和日志摘要、预处理警告全文、时程、峰值及 29 张原生图的字段信息。三项作业各有 12 项预处理警告，包括绑定面网格密度提醒。求解阶段均无报错和新增警告。未据此认定局部应力已经网格收敛。用 [verify_evidence24.py](verify_evidence24.py) 复核新作业时需提供原始计算目录和原塔目录。
-- [reproduce_24.zip](reproduce_24.zip) 提供编辑脚本、表格数据与原始 PNG。将[上一轮 31 页文件](https://github.com/g2066203208-beep/voxel-frontier/blob/f60af4e24a15ddbe2e660b82254b998994d4f544/research/wind-tower/cloud-completion-20261223/paper/v18/meeting-20261229/LiangYu_progress_20261229.pptx)以 `LiangYu_progress_20261229.pptx` 放入解压目录。使用 Node.js 24、工作区 @oai/artifact-tool 2.8.268 执行 `node model24.mjs`。已独立重建并比对 24 页图表、表格、图像数量及备注。书面回复脚本保留原转录稿的本地路径及哈希断言。共享材料不另行发布私人聊天全文。
+- [reproduce_24.zip](reproduce_24.zip) 提供编辑脚本、表格数据与原始 PNG。将[上一轮 31 页文件](https://github.com/g2066203208-beep/voxel-frontier/blob/f60af4e24a15ddbe2e660b82254b998994d4f544/research/wind-tower/cloud-completion-20261223/paper/v18/meeting-20261229/LiangYu_progress_20261229.pptx)以 `LiangYu_progress_20261229.pptx` 放入解压目录。使用 Node.js 24、工作区 @oai/artifact-tool 2.8.268 执行 `node stage24.mjs`。已独立重建并比对 24 页图表、表格、图像数量及备注。书面回复脚本保留原转录稿的本地路径及哈希断言。共享材料不另行发布私人聊天全文。
 - [SHA256.json](SHA256.json) 以 D 盘交付文件名记录摘要。本次更新没有改动此前的 15 页稿归档、已完成的七度罕遇结果或现存原始 ODB。
