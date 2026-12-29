@@ -1,0 +1,146 @@
+[
+  {
+    "source": "stage1_synthesis_20261226/run.odb",
+    "step": "WE_114_D05",
+    "frame": 237,
+    "field": "S22",
+    "units": "MPa",
+    "region": "CSEG_31-1",
+    "low": -30.0,
+    "high": 30.0,
+    "ipmax": [
+      26.341411590576172,
+      162,
+      1
+    ],
+    "ipcount": 384,
+    "name": "C65_S22.png",
+    "sha256": "d22c651348939cddd53b60d80a4d2a88dcc6048fe6182735c4bb4e189600305f"
+  },
+  {
+    "source": "stage1_synthesis_20261226/run.odb",
+    "step": "WE_114_D05",
+    "frame": 237,
+    "field": "Max. Principal",
+    "units": "MPa",
+    "region": "CSEG_31-1",
+    "low": -6.0,
+    "high": 30.0,
+    "ipmax": [
+      26.369234085083008,
+      162,
+      1
+    ],
+    "ipcount": 384,
+    "name": "C65_principal.png",
+    "sha256": "cd761c99dc749d7cc14f4525ede94bcc70250cafce9a1071714b1cd5ebee73c7"
+  },
+  {
+    "source": "stage1_synthesis_20261226/run.odb",
+    "step": "Gravity",
+    "frame": 3,
+    "field": "S22",
+    "units": "MPa",
+    "region": "CSEG_31-1",
+    "low": -30.0,
+    "high": 30.0,
+    "ipmax": [
+      8.585897445678711,
+      318,
+      1
+    ],
+    "ipcount": 384,
+    "name": "C65_gravity.png",
+    "sha256": "2974929a3600c2f80e94829c7b395028ce12770afbafe30cd21f189b6c8fa680"
+  },
+  {
+    "source": "stage2_isolation_20261229/concrete/C31C70/run.odb",
+    "step": "WE_114_D05",
+    "frame": 237,
+    "field": "S22",
+    "units": "MPa",
+    "region": "CSEG_31-1",
+    "low": -30.0,
+    "high": 30.0,
+    "ipmax": [
+      26.38411521911621,
+      162,
+      1
+    ],
+    "ipcount": 384,
+    "name": "C70_S22.png",
+    "sha256": "9cf113b189e0d74f5294ddba4b16548d4ed863641a211afb434b46581d27c667"
+  },
+  {
+    "source": "stage2_isolation_20261229/concrete/C31C70/run.odb",
+    "step": "WE_114_D05",
+    "frame": 237,
+    "field": "Max. Principal",
+    "units": "MPa",
+    "region": "CSEG_31-1",
+    "low": -6.0,
+    "high": 30.0,
+    "ipmax": [
+      26.411340713500977,
+      162,
+      1
+    ],
+    "ipcount": 384,
+    "name": "C70_principal.png",
+    "sha256": "7d597a409698f8ae54b7070e9b7969cec381ee395684c138ec0e7033941cb7ad"
+  },
+  {
+    "source": "stage2_transfer_20261229/R4/cont.odb",
+    "step": "WE_114_D05",
+    "frame": 237,
+    "field": "S22",
+    "units": "MPa",
+    "region": "CSEG_31-1",
+    "low": -30.0,
+    "high": 30.0,
+    "ipmax": [
+      31.88265037536621,
+      648,
+      1
+    ],
+    "ipcount": 1536,
+    "name": "R4_S22.png",
+    "sha256": "d7f85e3c2c8f62a5567fcf7e9d1bbed6a2d21dcfd9f27545a4d74ac1ad5b9561"
+  },
+  {
+    "source": "stage2_transfer_20261229/I2/cont.odb",
+    "step": "WE_114_D05",
+    "frame": 237,
+    "field": "S22",
+    "units": "MPa",
+    "region": "CSEG_31-1",
+    "low": -30.0,
+    "high": 30.0,
+    "ipmax": [
+      27.29045867919922,
+      162,
+      7
+    ],
+    "ipcount": 3072,
+    "name": "I2_S22.png",
+    "sha256": "086565f2c300ef01437d7e175e872066efdaa4a9c5730ca8e6a2f47c5fd50ccc"
+  },
+  {
+    "source": "stage2_transfer_20261229/I4/cont.odb",
+    "step": "WE_114_D05",
+    "frame": 237,
+    "field": "S22",
+    "units": "MPa",
+    "region": "CSEG_31-1",
+    "low": -30.0,
+    "high": 30.0,
+    "ipmax": [
+      34.960262298583984,
+      648,
+      7
+    ],
+    "ipcount": 12288,
+    "name": "I4_S22.png",
+    "sha256": "6bea2f6d1a3b5e42b8c3ad89a1de10239274572813ff007476f442bd0fa97bb5"
+  }
+]

@@ -1,0 +1,79 @@
+{
+  "result": [
+    {
+      "job": "GAP56",
+      "step": "S56_F_CONTROL",
+      "frame": 22,
+      "load_fraction": 1.0,
+      "history_rows": 9504,
+      "peak": {
+        "job": "GAP56",
+        "step": "S56_F_CONTROL",
+        "frame": 22,
+        "load_fraction": 1.0,
+        "node31": 487,
+        "node30": "495",
+        "theta_deg": "195.00000010415428",
+        "radius_m": "2.5179999147639403",
+        "COPEN_mm": 0.3317635855637491,
+        "CPRESS_MPa": 1.6555335,
+        "positive_gap": 1,
+        "positive_gap_zero_pressure": 0
+      },
+      "positive_gap": 20,
+      "positive_gap_zero_pressure": 0,
+      "onset_frame_fraction_count": []
+    },
+    {
+      "job": "GAP70",
+      "step": "S70_F_CONTROL",
+      "frame": 22,
+      "load_fraction": 1.0,
+      "history_rows": 9504,
+      "peak": {
+        "job": "GAP70",
+        "step": "S70_F_CONTROL",
+        "frame": 22,
+        "load_fraction": 1.0,
+        "node31": 10,
+        "node30": "12",
+        "theta_deg": "352.4999998109057",
+        "radius_m": "2.724999850198099",
+        "COPEN_mm": 32.315414398908615,
+        "CPRESS_MPa": 0.0,
+        "positive_gap": 1,
+        "positive_gap_zero_pressure": 1
+      },
+      "positive_gap": 102,
+      "positive_gap_zero_pressure": 91,
+      "onset_frame_fraction_count": [
+        [
+          13,
+          0.58749997616,
+          8
+        ]
+      ]
+    }
+  ],
+  "sha256": {
+    "native/pair_results/contact_summary.csv": "af9feeb385c742c6710c7dacd4d34e90d60283edf8f976a96f00b865ffd76a1b",
+    "native/pair_results/contact_history.csv": "c6433eac499a1fe4cf029ceace516d75338dd1f63815e30f9427e7877bea8679",
+    "viewer_receipt.txt": "d2c2445d2b1d33558426339f980d9840e2948927b1d5abd181f4751e3ab0eebe",
+    "native/GAP56/run.odb": "8f44274498b638ac7f1ef70f430d0a244caca98ba33c839e976282f100917435",
+    "native/GAP56/run.inp": "4578973a21fc931230433c609743fc0a20e173c6309821ae09d351ea7e4d4e22",
+    "native/GAP56/ramp/contact_nodes.csv": "9c1cd52732ab922d46e6fd244631fb438d87bd1ddd62f9b51eff2b7561d9fb08",
+    "GAP56_COPEN_022.png": "dcf6553b665fad6d278ace0ad1683379a3dc16e7d72321b54e867cd2d2dbc03b",
+    "GAP56_CPRESS_022.png": "8c62d4eb2b282f8a9d33590d1dd615b9dcf392398e92946c9648e72b587169e0",
+    "native/GAP70/run.odb": "9e7527fca02db562b98d2effdf074313c5430497e247c98eaaed8f18661d15ab",
+    "native/GAP70/run.inp": "285ff86eb04080508eaf2cb0e42d5a827128792055b5980835522d2682a6e5f1",
+    "native/GAP70/ramp/contact_nodes.csv": "1c427387953e5b9181948476623422ead016d1ffba3d85aa123354c9e9edb801",
+    "GAP70_COPEN_022.png": "12bc1fbcb23d89193074bf94441d882619965181fcacf0838652a264960b53ba",
+    "GAP70_CPRESS_022.png": "3a37d4cd3d6d7eafd914b9df290bcd1c87f1c2cd389165bb15a9a6314f6204e5",
+    "full_load_nodes.csv": "ef81cd392b9ff767faf16e072bd07bea669776444f5144592a88ac09feae827d",
+    "viewer_native.json": "e591a96d267cada52a3a6e5cf6bb85ea91fe314c823bdee35ed6e13dfd72efdc",
+    "viewer_run.json": "8b077872a0fa66b9277b6b7e17a6b827cd17777f4acff6f10b73e3bd5abac387",
+    "viewer_109.py": "c7ca21cc1732ef847666417649b26e0e980404f37c66f906951bdc2f6788d344",
+    "run_viewer.ps1": "09a6bd06f566e899cae1b290e3b7eb3b28bba7e2b05787cbc3387c9405cfeb31",
+    "verify_contact.py": "be694384b10456b5a970784bf178e0fd26766269c7342856a70768990391047f"
+  }
+}
