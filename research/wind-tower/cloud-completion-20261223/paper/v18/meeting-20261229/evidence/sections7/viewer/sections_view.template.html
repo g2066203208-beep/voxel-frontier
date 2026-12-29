@@ -1,0 +1,91 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline';script-src 'unsafe-inline'"><title>梁羽 · 钢混结合部剖面与传力对照</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fff;color:#152c42;font:16px/1.6 "Microsoft YaHei","PingFang SC",sans-serif;font-variant-numeric:tabular-nums}header{border-top:6px solid #074884}.wrap{max-width:1450px;width:94%;margin:auto}header .wrap{display:flex;align-items:center;justify-content:space-between;padding:17px 0 12px}h1{font-size:26px;letter-spacing:.03em;margin:0;color:#003f80}header span{font-size:14px;color:#4c637a}nav{border-bottom:1px solid #c6d1db}button{font:inherit;color:inherit;cursor:pointer;border:none;background:transparent;padding:0}button:focus-visible{outline:3px solid #0070aa;outline-offset:3px}nav .wrap{display:flex;gap:32px;overflow:auto}nav button{white-space:nowrap;font-size:16px;padding:6px 1px 11px;border-bottom:3px solid transparent;font-weight:600}nav [aria-pressed=true]{border-bottom-color:#00625e;color:#00625e}button:hover{color:#00625e}section{padding:16px 0 32px}h2{font-size:24px;margin:0 0 4px;line-height:1.45}p{margin:7px 0}p.small{font-size:15px;color:#415970}.controls{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:10px;margin:13px 0 15px}.controls div{display:flex;gap:1px;flex-wrap:wrap;border:1px solid #c5d2df}.controls button{padding:6px 16px;font-size:15px;background:#f6f9fb}.controls [aria-pressed=true]{background:#074884;color:white;font-weight:700}
+.figures{display:grid;gap:24px;align-items:start}.figures h3{font-size:17px;margin:7px auto;font-weight:600}.figures figure{margin:0;min-width:0;text-align:center}figure button{display:block;width:100%;cursor:zoom-in}figure img{width:100%;height:auto;display:block;object-fit:contain;max-height:min(36vh,420px);background:white}figcaption{font-size:15px;margin-top:6px;color:#345875}figcaption strong{color:#06467b;font-size:18px}.grid{overflow-x:auto;margin:16px 0 13px}table{width:100%;border-collapse:collapse;font-size:15px;white-space:nowrap}td,th{text-align:right;padding:7px 17px;border-bottom:1px solid #d2dce5}th{background:#e9f1f7;color:#133c64}td:first-child,th:first-child{text-align:left}tr.em td{background:#eef8f7;color:#005c59;font-weight:700}p.take{color:#003f80;font-weight:700;font-size:18px;margin:8px 0}
+details{border-top:1px solid #d1dae4;margin-top:18px;padding-top:12px;font-size:15px;color:#365870}summary{cursor:pointer;font-weight:700}dialog{margin:auto;border:none;max-width:98vw;width:1400px;max-height:98vh;padding:14px 18px;overflow:auto}dialog::backdrop{background:#102337c9}dialog .line{display:flex;justify-content:space-between;align-items:center;gap:12px}dialog img{display:block;margin:auto;max-width:100%;max-height:82vh}dialog a{color:#084777;text-decoration:underline}dialog button{padding:5px 10px}.muted{color:#456077;font-size:14px}
+@media(max-width:785px){header span{display:none}header .wrap{padding:10px 0}h1{font-size:21px}nav .wrap{gap:18px}h2{font-size:20px}.figures{grid-template-columns:1fr!important;gap:10px}.controls button{padding:7px 9px;font-size:14px}.grid{margin:12px 0}td,th{padding:6px 12px}.small{font-size:14px!important}section{padding-top:12px}p.take{font-size:16px}dialog .line{flex-wrap:wrap}figure img{max-height:315px}}
+@media print{header{border:none}nav,.controls,details,dialog{display:none!important}.figures{gap:10px}section{padding-top:8px}td,th{padding:4px 8px}p.small{font-size:12px}figure img{max-height:245px}h1{font-size:20px}h2{font-size:18px}.wrap{width:100%}figure,table{break-inside:avoid}@page{size:A4 landscape;margin:10mm}}
+</style></head>
+<body><header><div class="wrap"><h1>钢混结合部剖面与传力对照</h1><span>梁羽　　10 MW · 158 m 钢混塔筒　　Abaqus / Viewer 2025</span></div></header>
+<nav><div class="wrap" id="tabs"></div></nav>
+<main class="wrap"><section id="stage"></section></main>
+<dialog id="large"><div class="line"><strong id="label"></strong><div><button id="prev">上一张</button><button id="next">下一张</button>　<a id="save" download>下载原图</a>　<button id="stop">关闭 ×</button></div></div><img id="big" alt=""><div class="muted" id="origin"></div></dialog>
+<script>
+'use strict';
+const data=@@BUILD@@;
+const pages=['七组参数对照','112 m 承托面','四点与六点传力','109.20 m 节段缝','混凝土等级','法兰局部加厚','组合响应','张拉力对照'];
+const state={tab:0,pt:0,parameter:0,step:0,bear:0,hole:0,joint:0},node=id=>document.getElementById(id),fmt=(x,d=3)=>Number(x).toFixed(d);
+const order=[[0,1,2],[3,1,4],[5,1,6]],attrs=['筋束初应力','混凝土顶节弹性模量','钢塔底节弹性模量'],units=[' MPa',' GPa',' GPa'],changes=['降低 1%','原塔','提高 1%'];
+const group=(k,arr)=>'<div>'+arr.map((v,i)=>'<button type="button" data-key="'+k+'" data-v="'+i+'" aria-pressed="'+(state[k]===i)+'">'+v+'</button>').join('')+'</div>';
+const table=(header,body,hi=[])=>'<div class="grid"><table><thead><tr>'+header.map(v=>'<th>'+v+'</th>').join('')+'</tr></thead><tbody>'+body.map((rr,i)=>'<tr class="'+(hi.includes(i)?'em':'')+'">'+rr.map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+let figs=[],index=0;
+function draw(){
+ node('tabs').innerHTML=group('tab',pages).slice(5,-6);node('tabs').insertBefore(node('tabs').lastElementChild,node('tabs').children[2]);
+ let title='',sub='',control='',result='',notes='',grid='';figs=[];
+ const tab=state.tab;
+ if(tab===0){
+  const p=state.parameter,k=state.step?'b':'a',g=order[p],names=g.map((id,i)=>changes[i]+'　'+data.params[id][p]+units[p]);
+  title=['张拉后，法兰内缘比外缘下沉得多','混凝土顶节刚度对法兰弯曲的影响','钢塔底节刚度对法兰弯曲的影响'][p];
+  sub='同一剖面通过预应力筋孔。钢塔在右上，混凝土在右下，预应力筋位于左侧孔内。颜色表示竖向位移，单位为 m，变形倍率为 1。';
+  control=group('parameter',attrs)+group('step',['张拉平衡后','施加自重后']);
+  const v=g.map(id=>data.values[id+k]);
+  figs=g.map((id,i)=>[id+k,names[i],'内外缘高差 <strong>'+fmt(v[i][3])+' mm</strong>']);
+  grid=table(['板底同一条径向线',...names],[['内缘竖向位移（mm）',...v.map(z=>fmt(z[0]))],['承托内缘上方位移（mm）',...v.map(z=>fmt(z[1]))],['外缘竖向位移（mm）',...v.map(z=>fmt(z[2]))],['内外缘高差（mm）',...v.map(z=>fmt(z[3]))],['内缘与承托内缘上方的高差（mm）',...v.map(z=>fmt(z[4]))]],[3]);
+  result=['张拉力增大时，法兰内缘相对外缘下沉更多。','提高混凝土顶节弹性模量后，法兰内外缘高差减小。','钢塔底节弹性模量改变 1% 时，法兰内外缘高差的变化不足 0.001 mm。'][p];
+  notes='取半径 1.600、1.985、2.485 m 处的三个节点，编号分别为 1、1297 和 2377。负位移表示向下。两种高差都在同一块钢板上测量。此处法兰与塔段为绑定连接。';
+ }else if(tab===1){
+  const b=state.bear,ns=['弹塑性、小变形','纯弹性、小变形','弹塑性、大变形','纯弹性、大变形'];
+  title='钢混承托面在张拉时出现间隙';sub='只施加预应力。竖向白条为筋孔，右侧楔形白缝为法兰与混凝土之间的间隙。变形按 1∶1 显示。';
+  control=group('bear',ns);figs=[['first','初始装配','最大开距 <strong>0 mm</strong>'],['u'+['original','elastic','finite','finite_elastic'][b],ns[b]+'　预压末','最大开距 <strong>'+fmt(data.gaps[b])+' mm</strong>']];
+  grid=table(['预压末最大节点开距','纯弹性法兰','弹塑性法兰','差值'],[['小变形','10.980 mm','22.122 mm','11.142 mm'],['大变形','10.736 mm','16.812 mm','6.076 mm']],[b<2?0:1]);
+  result='法兰按纯弹性计算时仍有开距。计入塑性后，开距增大。';
+  notes='预应力筋半径约 1.750 m，承托内缘名义半径 1.985 m。两者相差约 235 mm。图中色标为竖向位移 U2，单位 m。下方读数为外缘节点的接触开距 COPEN。四组的最大开距均在同一外缘节点，其中只有弹塑性大变形模型能在该点作法向投影。改用四组都能投影的节点，四档开距的大小顺序相同。';
+ }else if(tab===7){
+  const sel=state.pt, keys=['承托面剖面','接触开距','接触压力','法兰塑性应变','钢塔底节','混凝土顶节'];
+  const heads=['节点最大开距','节点最大开距','最大接触压力','等效塑性应变峰值','最大等效应力','最大主拉应力'];
+  const u=[' mm',' mm',' MPa','',' MPa',' MPa'],names=['降低 1%　1267.2 MPa','基准　1280 MPa','提高 1%　1292.8 MPa'];
+  const lab=['竖向位移，m，变形 1∶1','接触开距，m，同一色标','接触压力，Pa，同一色标','等效塑性应变，无量纲','等效应力，Pa','最大主应力，Pa'];
+  const X=data.pt,V=data.ptdiff;
+  title='筋束初应力提高 1% 后，承托面最大开距增加 '+fmt(X[2][0]-X[1][0])+' mm';
+  sub='仅施加预应力。法兰采用弹塑性材料，考虑大变形，每束筋通过四点传力。图示'+lab[sel]+'。';
+  control=group('pt',keys);
+  figs=names.map((a,i)=>[i===1&&sel===0?'ufinite':'pt'+sel+'_'+i,a,heads[sel]+' <strong>'+fmt(X[i][sel],sel===3?6:3)+u[sel]+'</strong>']);
+  grid=table(['预压末指标','降低 1%','基准','提高 1%','提高 1% 时的增幅','无量纲灵敏度'],[1,2,3,4,5].map((k,i)=>[['最大节点开距（mm）','最大接触压力（MPa）','法兰最大等效塑性应变','钢塔底节最大等效应力（MPa）','混凝土顶节最大主拉应力（MPa）'][i],...X.map(z=>fmt(z[k],k===3?6:3)),'+'+fmt(V[k][0],2)+'%',fmt(V[k][1])]),[Math.max(0,sel-1)]);
+  result=['三组的开距峰值均在法兰外缘。内侧两排节点承担全部竖向支承力。','三组的最大开距都在外缘 2399 号节点。此处接触压力为零。','内侧第一排节点承担约 74.87% 的竖向支承力，第二排约占 25.13%。','三组最大等效塑性应变均在法兰 6714 号单元第 7 积分点。','三组最大等效应力均在钢塔底节 9 号单元第 5 积分点。','混凝土顶节局部拉应力增加，内外排的平均轴向应力仍为压应力。'][sel];
+  notes='增幅比较提高 1% 与基准两组。灵敏度用高低两组响应之差除以基准响应的 2%。'+(sel>=3?'图例按各组场值显示，表内峰值取积分点。':'三档初应力下，只统计三组都能作法向投影的节点，各组最大开距仍与表中一致。');
+ }else if(tab===2){
+  const which=state.hole;title='筋端传力从四点改为六点，孔边应变增大，最大开距几乎不变';sub='两组采用相同网格、预应力、接触设置和弹塑性法兰，均考虑大变形。各束预应力筋的作用中心保持不变。';
+  control=group('hole',['孔口塑性应变','承托面剖面']);
+  figs=[0,1].map((v,i)=>[(which?['ufinite','s6']:['four','six'])[i],['四点传力','六点传力'][i],which?'最大开距 <strong>'+fmt(data.edge[0][i],6)+' mm</strong>':'孔边峰值 <strong>'+fmt(data.edge[3][i],6)+'</strong>']);
+  let aa=['承托面最大开距（mm）','','','孔边等效塑性应变峰值','孔边等效塑性应变平均值','全法兰等效塑性应变峰值','钢塔底节等效应力（MPa）','混凝土顶节最大主应力（MPa）'];
+  grid=table(['预压末指标','四点传力','六点传力','变化率'],[0,3,4,5,6,7].map(i=>[aa[i],...data.edge[i].slice(0,2).map(x=>fmt(x,i===6?3:i===7?4:6)),(Math.abs(data.edge[i][2])<.001?'＜0.001':fmt(data.edge[i][2],Math.abs(data.edge[i][2])<.1?4:2))+'%']),[1,3]);
+  result='孔边峰值增加 128.51%，全法兰峰值仅增加约 0.007%。';notes='孔口图展示正 X 方向的一个孔。表中孔边峰值取 36 个孔上缘邻近单元的积分点最大值，控制位置均为 4860 号单元第 8 积分点。对照全过程同一时刻同一节点的开距，最大差为 0.002514 mm。两组最大开距节点均有法向投影。';
+ }else if(tab===3){
+  let q=state.joint;title='最上面两节混凝土之间的水平接缝';sub='接缝低于钢混承托面 2.80 m。两档稳态极端风均取满载时刻，观察方向、选取表面和色标一致。';
+  control=group('joint',['法向开距（m）','接触压力（Pa）']);
+  figs=['56','70'].map((v,i)=>[v+(q?'CPRESS':'COPEN'),v+' m/s 稳态风','分离节点 <strong>'+[0,91][i]+' / 144</strong>']);
+  grid=table(['稳态风速','有正间隙','其中仍受压','正间隙且零压力','最大接触压力'],[['56 m/s','20 个','20 个','0 个','19.06 MPa'],['70 m/s','102 个','11 个','91 个','42.85 MPa']],[1]);
+  result='70 m/s 下，接缝右侧最大开距为 32.32 mm，左侧集中受压。';notes='灰色内壁不属于接触面。按照同一节点 COPEN 大于零且 CPRESS 为零统计分离数量。接缝开距描述节段间的相对位移，节点比例不能换算为开裂面积。';
+ }else if(tab===4){
+  title='混凝土顶节由 C65 改为 C70';sub='两组仅改变混凝土顶节材料卡。图示 11.4 m/s 正常湍流风与七度设防第 5 对地震波组合，第 59.25 秒。';
+  figs=[['C65','C65　弹性模量 36.5 GPa','最大主应力 <strong>26.369 MPa</strong>'],['C70','C70　弹性模量 37 GPa','最大主应力 <strong>26.411 MPa</strong>']];
+  grid=table(['部位','原塔','更换顶节材料后'],[['混凝土顶节最大主应力（MPa）','26.369','26.411'],['钢塔底节等效应力（MPa）','132.161','132.211'],['塔顶位移峰值（m）','2.06318','2.06284']],[0]);
+  result='两组在同一时刻、同一位置出现主拉应力峰值，幅值相差 0.16%。';notes='原塔下部两节已使用 C70 材料卡。两张材料卡在本次模型中仅弹性模量不同。两图色标相同，表中应力取积分点值。';
+ }else if(tab===5){
+  title='法兰内悬臂加厚后，原位置的弯矩也随之改变';sub='在同一风震组合的第 59.25 秒比较。上表面和筋端标高固定，内侧板底下移。下图均保留原始网格。';
+  figs=[['normal','原厚度　100 mm','孔边等效应力 <strong>359.913 MPa</strong>'],['trial','数值试验　内侧加厚 3.84%','孔边等效应力 <strong>359.420 MPa</strong>']];
+  grid=table(['同一截线','原厚度','局部加厚','变化率'],[['单位宽度弯矩绝对值（kN·m/m）','528.439','568.498','+7.58%'],['名义弯曲应力绝对值（MPa）','317.063','316.313','−0.24%']]);
+  result='计入弯矩重新分配后，截面名义弯曲应力仅下降 0.750 MPa。';
+  notes='试验增幅按单位宽度矩形截面的弯曲应力 6m/t² 计算。假定弯矩固定，要抵消相对重力平衡末的应力增量，所需厚度比为 √(528.439/490.040)。这个连续参数试验与内环 120 mm 构造对照分开评价。';
+ }else{
+  title='风震组合第 59.25 秒的同点对照';sub='11.4 m/s 正常湍流风，第 30 秒输入七度设防第 5 对波。应力取重力平衡末张量与动力增量相加后的结果。';
+  const g=[1,5,6,3,4,0,2];grid=table(['参数状态','钢塔底节','法兰内区','法兰外区','混凝土顶节','筋束合力（MN）'],g.map((k,i)=>[['原塔','钢塔底节弹性模量 −1%','钢塔底节弹性模量 +1%','混凝土顶节弹性模量 −1%','混凝土顶节弹性模量 +1%','筋束初应力 −1%','筋束初应力 +1%'][i],...data.eq[k].map((x,j)=>fmt(x,j===4?5:3))]),[0]);
+  figs=[['delta','原塔　竖向位移增量（m）','相对于自重平衡状态的动力增量']];result='钢塔和法兰列等效应力，混凝土列最大主应力，单位均为 MPa。';notes='本表取同一时刻和相同位置。法兰内外区的共同监测点分别为 32 个和 16 个。原塔有完整动力增量位移场，六组扰动工况只有部分节点输出，所以此页只展示原塔动力剖面。';
+ }
+ const body='<div class="figures" style="grid-template-columns:repeat('+figs.length+',minmax(0,1fr))">'+figs.map(([k,h,c],i)=>'<figure><h3>'+h+'</h3><button aria-label="放大 '+h+'" data-photo="'+i+'"><img src="'+data.images[k]+'" alt="'+h+'"></button><figcaption>'+c+'</figcaption></figure>').join('')+'</div>';
+ node('stage').innerHTML='<h2>'+title+'</h2><p class="small">'+sub+'</p><div class="controls">'+control+'</div>'+(tab===6?grid+body:body+grid)+'<p class="take">'+result+'</p><p class="small">'+notes+'</p><details><summary>图件来源与校验</summary>'+figs.map(([k,h])=>'<p>'+h+'　'+data.source[k].file+'</p><div style="word-break:break-all">SHA-256　'+data.source[k].sha256+'</div>').join('')+'</details>';
+}
+function zoom(i){index=(i+figs.length)%figs.length;const [k,h]=figs[index];node('label').textContent=h;node('big').src=data.images[k];node('big').alt=h;node('save').href=data.images[k];node('save').download=k+'_'+data.source[k].file;node('origin').textContent=data.source[k].file;node('next').hidden=node('prev').hidden=figs.length===1;if(!node('large').open)node('large').showModal()}
+document.addEventListener('click',ev=>{let b=ev.target.closest('button');if(!b)return;let p=b.dataset;if(p.key){state[p.key]=Number(p.v);draw();document.querySelector('button[data-key="'+p.key+'"][data-v="'+p.v+'"]').focus({preventScroll:true})}else if(p.photo!=null)zoom(Number(p.photo))});
+node('prev').onclick=()=>zoom(index-1);node('next').onclick=()=>zoom(index+1);node('stop').onclick=()=>node('large').close();document.addEventListener('keydown',ev=>{if(node('large').open&&['ArrowRight','ArrowLeft'].includes(ev.key))zoom(index+(ev.key==='ArrowRight'?1:-1))});draw()
+</script></body></html>

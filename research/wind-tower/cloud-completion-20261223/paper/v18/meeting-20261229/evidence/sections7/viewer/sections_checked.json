@@ -1,0 +1,37 @@
+{
+  "cases": 7,
+  "common_static_sections": 14,
+  "dynamic_increment_sections": 1,
+  "dynamic_at_s": 59.25,
+  "complete_dynamic_model": "A100",
+  "flange_monitor_zones": [
+    32,
+    16
+  ],
+  "fixed_point_checks": 35,
+  "sensitivity_rows": 42,
+  "plate_delta_U2_mm_PT": [
+    7.9881157726049,
+    8.1283152103424,
+    8.271070197224596
+  ],
+  "input_warnings": [
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12
+  ],
+  "analysis_warnings": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "counterexamples_rejected": 12
+}
