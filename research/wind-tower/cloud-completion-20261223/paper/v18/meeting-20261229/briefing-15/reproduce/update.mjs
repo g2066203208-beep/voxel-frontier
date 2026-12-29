@@ -1,4 +1,4 @@
-import fs from "node:fs/promises";import {PresentationFile,FileBlob} from "@oai/artifact-tool";const presentation=await PresentationFile.importPptx(await FileBlob.load("梁羽_钢混塔筒论文进展_12月29日.pptx"));
+import fs from "node:fs/promises";import {PresentationFile,FileBlob} from "@oai/artifact-tool";const presentation=await PresentationFile.importPptx(await FileBlob.load("LiangYu_progress_20261229.pptx"));
 async function revise(presentation,specs,notes,isLive=false){
 const F='Microsoft Yahei',B='#00458E',Ink='#153655',Muted='#304D6B',Deep='#003F80',Teal='#005C59',pos=(x,y,w,h)=>({left:x,top:y,width:w,height:h});
 const style=(size,bold,color,alignment='center')=>({typeface:F,fontSize:(size*4/3),color,bold,alignment,verticalAlignment:'middle',wrap:'square',autoFit:'none',insets:{top:0,bottom:0,left:0,right:0}});
@@ -73,10 +73,10 @@ if (notes[1])p.slides.getItem(0).speakerNotes.text=notes[1];
 const keep=order.map(n=>rows[n-1].id);
 for(const row of [...rows].reverse())if(!keep.includes(row.id))p.delete(row.id);
 p.slides.reorder(keep);
-const img=[2,0,1,0,0,1,3,0,0,2,2,2,0,6,0];
+const img=[2,0,1,0,0,1,3,0,1,2,2,2,0,6,0];
 return p.slides.items.map((sl,i)=>{
  if(sl.id!==orderIds[i]||sl.images.items.length!==img[i])throw Error("order/images "+i+' '+sl.id+' '+sl.images.items.length);
  return [i+1,sl.id,sl.images.items.length,sl.tables.items.length,sl.charts.items.length];
 });
 }
-const d=JSON.parse(await fs.readFile("current15.data.json","utf8"));console.log(await concise(presentation,false,"fields/",d.spec,d.notes));const sig=()=>{const hash=a=>{let x=2166136261;for(const b of JSON.stringify(a))x=Math.imul(x^b.charCodeAt(0),16777619);return (x>>>0).toString(16)};return presentation.slides.items.map((s,i)=>[i+1,s.id,s.charts.items.map(c=>[c.chartType,hash(c.series.items.map(q=>[q.name,q.categories,q.values])),c.series.items[0]?.categories?.length]),s.tables.items.map(t=>[t.rows.length,t.columns.items?.length,hash(t.rows.map(r=>r.cells.map(c=>String(c.text))))]),s.images.items.length,hash(String(s.speakerNotes.text)),s.shapes.items.filter(el=>el.name==='Page number').length])};await fs.writeFile("current15.sig.json",JSON.stringify(sig()));await (await PresentationFile.exportPptx(presentation)).save("current15.pptx");
+const d=JSON.parse(await fs.readFile("current15.data.json","utf8"));console.log(await concise(presentation,false,"fields/",d.spec,d.notes));const sig=()=>{const hash=a=>{let x=2166136261;for(const b of JSON.stringify(a))x=Math.imul(x^b.charCodeAt(0),16777619);return (x>>>0).toString(16)};return presentation.slides.items.map((s,i)=>[i+1,s.id,s.charts.items.map(c=>[c.chartType,hash(c.series.items.map(q=>[q.name,q.categories,q.values])),c.series.items[0]?.categories?.length]),s.tables.items.map(t=>[t.rows.length,t.columns.items?.length,hash(t.rows.map(r=>r.cells.map(c=>String(c.text))))]),s.images.items.length,hash(String(s.speakerNotes.text)),s.shapes.items.filter(el=>el.name==='Page number').length])};await fs.writeFile("meeting_ready.sig.json",JSON.stringify(sig()));await (await PresentationFile.exportPptx(presentation)).save("meeting_ready.pptx");
