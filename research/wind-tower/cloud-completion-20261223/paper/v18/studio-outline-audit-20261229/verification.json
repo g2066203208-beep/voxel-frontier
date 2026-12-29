@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-29",
+  "verified_files_sha256": {
+    "12月会议原件": "3c888217c7f2712a597070d4657b88c649d5c37a2f50f675e64ab757c428f878",
+    "12月26日补充记录": "955187c84d82ea5724932c95f1d7db27c45ecbe92337b307f9abe6e8f54f432f",
+    "工作室在线正文": "6d5b79ed18a3876806fad570f4d33c98b486b5f77c57736071d4e15d3067915d",
+    "114页校阅稿Word": "2b3b6739d70466cc2df1817d02e3bd7463752c0cb782eea26b7f5f64e271e8b4",
+    "114页校阅稿PDF": "25953df8567e867bfa2294ee21f4b969501b391621a87a3b7aa40d9e10c7cdbf",
+    "核对的25页汇报": "832b21557db5125d5f133a696ef3f2d83ee08d13e32e6e6826c083daa61dba63",
+    "本地后续稿目录来源": "1c24d71419f049a00d40588530b4053fa470e882a00be901df6dc1811b30dfe1",
+    "一阶模态记录": "403fc7d49d0d6374d273e3c979cf300e99fd1e7d3f7d30ab92f1aa44dc48579d",
+    "组合分量表": "901b1533ced7b9d9a1f02c187febd9ce945c0144bae41e7f6ef93a6c6e6e370c",
+    "局部敏感性原始指标表": "6b49f85c7c0e20ca4150e6fbe898d67224deb7b873bcb2d161a34749661a021a",
+    "塔段参数结果表": "7a6ef85c2f7dcfc35c3bca7bc02a3b87fa05a263dcd29df323cffafc43abeaec"
+  },
+  "transcript": {
+    "paragraphs": 272,
+    "characters": 14316,
+    "range": [
+      "00:00:04",
+      "00:52:44"
+    ],
+    "exact_numbered_paragraph_match": true,
+    "verbatim_excerpts": 36
+  },
+  "headings": {
+    "studio_toc_body_each": 109,
+    "per_chapter_studio_last_includes_references": [
+      12,
+      19,
+      27,
+      23,
+      24,
+      4
+    ],
+    "draft04_json_docx_each": 93,
+    "per_chapter_draft04_last_includes_references": [
+      12,
+      17,
+      24,
+      15,
+      21,
+      4
+    ],
+    "same_number_and_title_normalized": 27,
+    "draft06_headings_equal_draft04": true
+  },
+  "checks": {
+    "112m_component_peak_MNm_and_time_s": [
+      [
+        "05",
+        [
+          87.59408157887835,
+          59.25
+        ],
+        [
+          87.26973811204664,
+          93.25
+        ]
+      ],
+      [
+        "07",
+        [
+          141.4161228816517,
+          95.75
+        ],
+        [
+          166.19550407125172,
+          95.75
+        ]
+      ]
+    ],
+    "C31_peak_tension_centered_normalized_sensitivity_ES_EC_PT": [
+      0.09595748481678042,
+      0.11775341803669044,
+      0.38051184945753336
+    ],
+    "matched_combined_sample_changes_percent": {
+      "STEEL40": {
+        "S01": -1.48491760682401,
+        "inner": -0.07500714472654657,
+        "outer": 0.29324226608262727,
+        "C31": -0.08728151627261926,
+        "compression": -0.18167861020772502,
+        "strand": -0.0011342591237140098,
+        "RNA": -0.07114602478660581
+      },
+      "GRADE400": {
+        "S01": 0.0,
+        "inner": 0.0,
+        "outer": -7.7195694281329e-09,
+        "C31": 0.0,
+        "compression": 0.0,
+        "strand": 0.0,
+        "RNA": 0.0
+      },
+      "CONC10": {
+        "S01": -0.024825162987140992,
+        "inner": 0.032861503230785516,
+        "outer": 0.3550694741824012,
+        "C31": -0.6787760386919306,
+        "compression": -0.9657123570026016,
+        "strand": 0.005479144727660312,
+        "RNA": 0.007232523203892782
+      },
+      "C70": {
+        "S01": 0.038250836143793876,
+        "inner": -0.039309979023560704,
+        "outer": -0.0365315944906075,
+        "C31": 0.15967972447974432,
+        "compression": 0.1480785214359015,
+        "strand": 0.003832272536619108,
+        "RNA": -0.016346377882403562
+      }
+    }
+  }
+}
