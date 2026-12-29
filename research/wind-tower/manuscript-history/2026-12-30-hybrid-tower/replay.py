@@ -17,7 +17,7 @@ def run():
     parser.add_argument(
         "--full",
         type=Path,
-        help="Directory with response_005.npz and monitor_transfer.npz, optionally fieldspot_full.npz",
+        help="Directory with response_005.npz and monitor_transfer.npz, optionally fieldspot_full.npz and height_response.npz",
     )
     parser.add_argument(
         "--check", action="store_true", help="Compare all recomputed CSVs to the published tables"
@@ -73,6 +73,8 @@ def run():
         step("stress_operator", "--input", inputs / "monitor_transfer.npz")
     step("pilot", *(["--extra", inputs / "monitor_transfer.npz"] if inputs else []))
     step("calibration", *(["--extra", inputs / "monitor_transfer.npz"] if inputs else []))
+    raw_height = inputs / "height_response.npz" if inputs else None
+    step("kinematics", *(["--extra", raw_height] if raw_height and raw_height.is_file() else []))
     step("spatial")
     step("verify_spatial")
     spot = inputs / "fieldspot_full.npz" if inputs else None
@@ -116,7 +118,7 @@ def run():
                 atol=5e-9,
             )
             count += 1
-        if count != (57 if inputs else 49):
+        if count != (60 if inputs else 52):
             raise RuntimeError("incomplete reference set")
         print(f"Verified {count} reproduced tables.")
     print(f"Complete in {time.monotonic() - started:.1f} seconds.")
