@@ -1,0 +1,140 @@
+{
+  "case": "F103844",
+  "original_analysis_status": "analysis_complete",
+  "input_sha256": "8dbae12827e947b6296a69733162d632938b54f0b7e438b3eba875e471b93306",
+  "odb_sha256": "aff58c29b2819db0d873acd7fd78e7bdd6fa18ca880fb67ef072f9e16328072f",
+  "odb_bytes": 2708391468,
+  "odb_allocated": 2708391468,
+  "odb_removed": true,
+  "verified_at": "2026-12-29T18:02:57.555275+08:00",
+  "removal_verified_at": "2026-12-29T18:03:01.318514+08:00",
+  "retained_input_and_logs": true,
+  "native_png": 5,
+  "odb_step": "WE_114_D05",
+  "frame_count": 541,
+  "frame_min_s": 0.0,
+  "frame_max_s": 134.9949951171875,
+  "rna_samples": 27000,
+  "modal_count": 30,
+  "rings": 72,
+  "ring_nodes": 3264,
+  "support_nodes": 180,
+  "pt_members": 36,
+  "tower_segments_with_S": 35,
+  "matched_stress_values": 155808,
+  "worst_abs_diff_Pa": 0.0,
+  "verified_zones": [
+    "S01",
+    "inner",
+    "outer",
+    "C31",
+    "compression",
+    "strand"
+  ],
+  "flange_tensor_frames": [
+    237,
+    242,
+    374
+  ],
+  "drive_parts": [
+    {
+      "name": "F103844_native.zip",
+      "size": 25105004,
+      "sha256": "c2070bff6c49801960167b3b911173ef47c26dd491b3615c158274bb719d4a6b",
+      "url": "https://drive.google.com/file/d/1aRkHuuf6dGbqZ7k2l_RBZvLCjbmWsJvu/view?usp=drivesdk"
+    },
+    {
+      "name": "F103844_structure.zip",
+      "size": 26037608,
+      "sha256": "d5cbdbc0ab7e0c556e3df2bf9359f27554d65ccb22a9b8bd201da2625b44de2d",
+      "url": "https://drive.google.com/file/d/189uu4HYntF3VwWRnQ5oEovGUBhIAr0TM/view?usp=drivesdk"
+    },
+    {
+      "name": "F103844_peaks.zip",
+      "size": 12022026,
+      "sha256": "53791b4ee72d11ea97f23fd5865dbd3c67c9fadcc465ca5554bb08b1e8391cb8",
+      "url": "https://drive.google.com/file/d/1pdInHIPtYCeJONj8YNP3ulWMV_BB4y7b/view?usp=drivesdk"
+    },
+    {
+      "name": "F103844_motion_000.zip",
+      "sha256": "42a5ae605af5391b4fea56919ac573a33b978d13395285212e93ac4656b7c2bb",
+      "size": 23161802,
+      "first": 0,
+      "stop": 541,
+      "group": "motion",
+      "url": "https://drive.google.com/file/d/1B87ot2GUe2ov0UnRkV4viMASiCuB-goS/view?usp=drivesdk"
+    },
+    {
+      "name": "F103844_solids_000.zip",
+      "sha256": "76b36eb6ec8fc823fa07c634b17dc5fe8ab93b1dc8bd15cde3c20868b5599bc3",
+      "size": 56763924,
+      "first": 0,
+      "stop": 70,
+      "group": "solids",
+      "url": "https://drive.google.com/file/d/1MCyq05304530NqTDfiyFgdGWsDjK5Omf/view?usp=drivesdk"
+    },
+    {
+      "name": "F103844_solids_001.zip",
+      "sha256": "9e9b29f865b09672970cd26fcebcfa2c941f04509e4a5d6abfde05dccc4ad9cd",
+      "size": 57569713,
+      "first": 70,
+      "stop": 140,
+      "group": "solids",
+      "url": "https://drive.google.com/file/d/1vDYp3BJAkCjZU7bSA8XXBiP0a75W9_2t/view?usp=drivesdk"
+    },
+    {
+      "name": "F103844_solids_002.zip",
+      "sha256": "5ca395bee226409fd6ef32f56f11d7a4e49ed5ec178e8e38e4366db23a4c25eb",
+      "size": 57557128,
+      "first": 140,
+      "stop": 210,
+      "group": "solids",
+      "url": "https://drive.google.com/file/d/1xKbbMZePnq_d8jgdgBVPJY-2cZEd8KMT/view?usp=drivesdk"
+    },
+    {
+      "name": "F103844_solids_003.zip",
+      "sha256": "2f085f56aec0426ea7a69b333ca36c0a1c4c92169a2d2604952afe22bf61a150",
+      "size": 57587766,
+      "first": 210,
+      "stop": 280,
+      "group": "solids",
+      "url": "https://drive.google.com/file/d/11cemODjEl7g8rq8QMHAXNwjLeVataZKd/view?usp=drivesdk"
+    },
+    {
+      "name": "F103844_solids_004.zip",
+      "sha256": "92339311814bf97a86a30dde5057d8fedf061b6ece14c07b0dafa9e5debe74de",
+      "size": 57605386,
+      "first": 280,
+      "stop": 350,
+      "group": "solids",
+      "url": "https://drive.google.com/file/d/1osfcjGxzlB4jwvA1NXhg15RpaCZfN5pw/view?usp=drivesdk"
+    },
+    {
+      "name": "F103844_solids_005.zip",
+      "sha256": "d0f75725a870905aafbf03fb944081e5772b1a9a91f87183144026dceea69d56",
+      "size": 57553664,
+      "first": 350,
+      "stop": 420,
+      "group": "solids",
+      "url": "https://drive.google.com/file/d/1pX7SlOrG9USQ5bpx_DyphHkV0oUHmWE1/view?usp=drivesdk"
+    },
+    {
+      "name": "F103844_solids_006.zip",
+      "sha256": "29f6557f37e9976917ad90faa00a268d902e84d9cab09df271014e115ac93c5c",
+      "size": 57525710,
+      "first": 420,
+      "stop": 490,
+      "group": "solids",
+      "url": "https://drive.google.com/file/d/1mgVfwT_engp2AUrZiLoPjGA5Ebu_PXr-/view?usp=drivesdk"
+    },
+    {
+      "name": "F103844_solids_007.zip",
+      "sha256": "921e009cab1c4454090141ba203c546ad2e015b3ee470c858a06657b63b03260",
+      "size": 41946741,
+      "first": 490,
+      "stop": 541,
+      "group": "solids",
+      "url": "https://drive.google.com/file/d/1inyiPUYhJkmjBs4AyEFIE8EKIO87E_5s/view?usp=drivesdk"
+    }
+  ]
+}
