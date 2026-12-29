@@ -1,0 +1,36 @@
+{
+  "generated_at": "2026-12-29T19:26:54.323674+08:00",
+  "cases": 7,
+  "before": 10450526208,
+  "after": 54024273920,
+  "deleted_files": 90,
+  "deleted_logical_bytes": 65541163007,
+  "groups": {
+    "production_odb": {
+      "files": 7,
+      "logical_bytes": 31741259780
+    },
+    "data_check_odb": {
+      "files": 7,
+      "logical_bytes": 325761320
+    },
+    "failed_job": {
+      "files": 6,
+      "logical_bytes": 457408729
+    },
+    "intermediate": {
+      "files": 70,
+      "logical_bytes": 33016733178
+    }
+  },
+  "drive_parts": 85,
+  "archive_bytes": 3512234427,
+  "total_frames": 10307,
+  "total_figures": 45,
+  "total_point_checks": 2968416,
+  "max_error_Pa": 0.0,
+  "n_tensor_checks": 216,
+  "max_archive_error_MPa": 2.61712434621586e-05,
+  "original_peaks_checked": 54,
+  "change": 43573747712
+}

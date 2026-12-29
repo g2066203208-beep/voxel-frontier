@@ -1,0 +1,8 @@
+﻿case,independent_tensor_checks,max_error_MPa,stored_fields,original_peaks_checked,source_intervals,results
+F103844,36,2.6295543165133495e-06,3,6,['post_onset'],PASS
+C31C70,36,3.1496043533252305e-06,3,6,['post_onset'],PASS
+STEEL40,36,3.2255583732876403e-06,3,6,['post_onset'],PASS
+CONC10,36,3.8806672080227145e-06,3,6,['post_onset'],PASS
+GRADE400,36,3.411749645465534e-06,3,6,['post_onset'],PASS
+W06,12,2.61712434621586e-05,1,12,"['from_start', 'post_onset']",PASS
+W01,24,1.8230967611998494e-05,2,12,"['from_start', 'post_onset']",PASS
