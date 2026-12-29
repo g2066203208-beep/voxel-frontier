@@ -2,6 +2,10 @@
 
 [下载 24 页汇报](LiangYu_progress_24.pptx)　[放映 PDF](LiangYu_progress_24.pdf)　[逐项书面回复](Advisor_responses_36.docx)　[回复 PDF](Advisor_responses_36.pdf)　[逐条在线阅读](Advisor_responses_36.md)
 
+[下载离线弯矩时程对照](joint_time_review.html)　[查看第 7 对波的组合峰值](joint_time_preview.png)
+
+打开下载的 HTML 文件可在第 5、7 对波间切换，选取单风、单震或组合峰时，并逐帧查看 X、Z 两个方向的有符号分量。页面下方的条件分位选项只影响统计风压比，不改动上方的实际仿真时程。
+
 第 2 页按 12 月讨论归纳八个主题。书面回复列出 36 条，分别注明发言时刻、转录段号、意见性质及对应页码。第 3 页的三阶段是本研究的组织方式。第 4 页文献一阶模拟值与本文原塔分开列出，频率显示三位小数。第 24 页列出拟提交日期和讨论安排。
 
 | 汇报页 | 对照与结果 | 复算资料 |
