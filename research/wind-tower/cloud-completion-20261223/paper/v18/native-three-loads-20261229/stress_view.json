@@ -1,0 +1,135 @@
+[
+  {
+    "part": "FLANGE_SOLID",
+    "file": "stress_W_FLANGE_SOLID_237.png",
+    "step": "W_114",
+    "load": "W",
+    "frame": 237,
+    "t_s": 59.25,
+    "common_s": 59.25,
+    "limits_Pa": [
+      0.0,
+      420000000.0
+    ],
+    "field": "Gravity[-1].S + modal increment S",
+    "invariant": "Mises",
+    "ip_peak_Pa": 353968800.0,
+    "element": 4992,
+    "integration_point": 8,
+    "ip_count": 55296
+  },
+  {
+    "part": "FLANGE_SOLID",
+    "file": "stress_WE_FLANGE_SOLID_242.png",
+    "step": "WE_114_D05",
+    "load": "WE",
+    "frame": 242,
+    "t_s": 60.5,
+    "common_s": 60.5,
+    "limits_Pa": [
+      0.0,
+      420000000.0
+    ],
+    "field": "Gravity[-1].S + modal increment S",
+    "invariant": "Mises",
+    "ip_peak_Pa": 354027840.0,
+    "element": 4992,
+    "integration_point": 8,
+    "ip_count": 55296
+  },
+  {
+    "part": "FLANGE_SOLID",
+    "file": "stress_E_FLANGE_SOLID_254.png",
+    "step": "E_D05",
+    "load": "E",
+    "frame": 254,
+    "t_s": 63.5,
+    "common_s": 93.5,
+    "limits_Pa": [
+      0.0,
+      420000000.0
+    ],
+    "field": "Gravity[-1].S + modal increment S",
+    "invariant": "Mises",
+    "ip_peak_Pa": 325186144.0,
+    "element": 6150,
+    "integration_point": 5,
+    "ip_count": 55296
+  },
+  {
+    "part": "SSEG_01",
+    "file": "stress_W_SSEG_01_237.png",
+    "step": "W_114",
+    "load": "W",
+    "frame": 237,
+    "t_s": 59.25,
+    "common_s": 59.25,
+    "limits_Pa": [
+      0.0,
+      144000000.0
+    ],
+    "field": "Gravity[-1].S + modal increment S",
+    "invariant": "Mises",
+    "ip_peak_Pa": 131226000.0,
+    "element": 70,
+    "integration_point": 3,
+    "ip_count": 768
+  },
+  {
+    "part": "SSEG_01",
+    "file": "stress_E_SSEG_01_254.png",
+    "step": "E_D05",
+    "load": "E",
+    "frame": 254,
+    "t_s": 63.5,
+    "common_s": 93.5,
+    "limits_Pa": [
+      0.0,
+      144000000.0
+    ],
+    "field": "Gravity[-1].S + modal increment S",
+    "invariant": "Mises",
+    "ip_peak_Pa": 62665064.0,
+    "element": 50,
+    "integration_point": 3,
+    "ip_count": 768
+  },
+  {
+    "part": "CSEG_31",
+    "file": "stress_W_CSEG_31_237.png",
+    "step": "W_114",
+    "load": "W",
+    "frame": 237,
+    "t_s": 59.25,
+    "common_s": 59.25,
+    "limits_Pa": [
+      -6000000.0,
+      30000000.0
+    ],
+    "field": "Gravity[-1].S + modal increment S",
+    "invariant": "Max. Principal",
+    "ip_peak_Pa": 26142616.0,
+    "element": 162,
+    "integration_point": 1,
+    "ip_count": 384
+  },
+  {
+    "part": "CSEG_31",
+    "file": "stress_E_CSEG_31_254.png",
+    "step": "E_D05",
+    "load": "E",
+    "frame": 254,
+    "t_s": 63.5,
+    "common_s": 93.5,
+    "limits_Pa": [
+      -6000000.0,
+      30000000.0
+    ],
+    "field": "Gravity[-1].S + modal increment S",
+    "invariant": "Max. Principal",
+    "ip_peak_Pa": 14683038.0,
+    "element": 102,
+    "integration_point": 1,
+    "ip_count": 384
+  }
+]
