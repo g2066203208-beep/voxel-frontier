@@ -1,0 +1,140 @@
+{
+  "case": "STEEL40",
+  "original_analysis_status": "analysis_complete",
+  "input_sha256": "6136752d380505bc380b22fce359a91c60e08cf31ed0a26e06f2ec8abea116e5",
+  "odb_sha256": "b20b9b32b8a5a51f717100af1456e5c86b68ce0f1ccec63bdec711ffb3b96da0",
+  "odb_bytes": 2708391468,
+  "odb_allocated": 2708391468,
+  "odb_removed": true,
+  "verified_at": "2026-12-29T18:24:05.138270+08:00",
+  "removal_verified_at": "2026-12-29T18:24:30.784121+08:00",
+  "retained_input_and_logs": true,
+  "native_png": 5,
+  "odb_step": "WE_114_D05",
+  "frame_count": 541,
+  "frame_min_s": 0.0,
+  "frame_max_s": 134.9949951171875,
+  "rna_samples": 27000,
+  "modal_count": 30,
+  "rings": 72,
+  "ring_nodes": 3264,
+  "support_nodes": 180,
+  "pt_members": 36,
+  "tower_segments_with_S": 35,
+  "matched_stress_values": 155808,
+  "worst_abs_diff_Pa": 0.0,
+  "verified_zones": [
+    "S01",
+    "inner",
+    "outer",
+    "C31",
+    "compression",
+    "strand"
+  ],
+  "flange_tensor_frames": [
+    237,
+    242,
+    374
+  ],
+  "drive_parts": [
+    {
+      "name": "STEEL40_native.zip",
+      "size": 25105535,
+      "sha256": "30b0640f4c05ec52383a147973f4e60876762086b5d2a0e4b02f630bc4aa94fd",
+      "url": "https://drive.google.com/file/d/1ZWKW4nt4nksK3VY22FMXvWG_aWh1lNjU/view?usp=drivesdk"
+    },
+    {
+      "name": "STEEL40_structure.zip",
+      "size": 26035256,
+      "sha256": "5d5c569167dcb3cef7f04b4bffef46687f16a5b21cfb4336271972260839aaff",
+      "url": "https://drive.google.com/file/d/16p6_pMdKh-agkATU29CmOtXwLaLdgiuA/view?usp=drivesdk"
+    },
+    {
+      "name": "STEEL40_peaks.zip",
+      "size": 12022736,
+      "sha256": "025e997d52714d791d98a12a94271b951e508156911e12ab67e23ad34c02dc87",
+      "url": "https://drive.google.com/file/d/1T-JaWVq2X4uZ_jb9_T3j2jc1Ayraz3ak/view?usp=drivesdk"
+    },
+    {
+      "name": "STEEL40_motion_000.zip",
+      "sha256": "0a8139d9740366ac60e17e7da511991a6f75e18d7b800e153299961244602d41",
+      "size": 23158886,
+      "first": 0,
+      "stop": 541,
+      "group": "motion",
+      "url": "https://drive.google.com/file/d/1a7moZeU7ru9JuFG4hz6ZdG6VTIoZ91yQ/view?usp=drivesdk"
+    },
+    {
+      "name": "STEEL40_solids_000.zip",
+      "sha256": "3a2519a297170abd398b0da651f76275abf6c9671bcd6f634f311f0ca4421bcf",
+      "size": 56763903,
+      "first": 0,
+      "stop": 70,
+      "group": "solids",
+      "url": "https://drive.google.com/file/d/1tIJuAtzKHhGlRsUVIvlGNFNklzNNSwG7/view?usp=drivesdk"
+    },
+    {
+      "name": "STEEL40_solids_001.zip",
+      "sha256": "2aec1d1c97a5976f80763cb61203dda7e16a70d53a4f58286b1d33ca3d3095c9",
+      "size": 57569390,
+      "first": 70,
+      "stop": 140,
+      "group": "solids",
+      "url": "https://drive.google.com/file/d/1xJ4fkfq53PStUL6-r03H1C8R4wWGqJ31/view?usp=drivesdk"
+    },
+    {
+      "name": "STEEL40_solids_002.zip",
+      "sha256": "33ac03c6324d4c19f31985fd3d4eb6f8ff772d83285fce1f5a5d8a54ba25e98a",
+      "size": 57557980,
+      "first": 140,
+      "stop": 210,
+      "group": "solids",
+      "url": "https://drive.google.com/file/d/13BLTl2RS2OX0c-Vkc9fTR_dEVagaPfUD/view?usp=drivesdk"
+    },
+    {
+      "name": "STEEL40_solids_003.zip",
+      "sha256": "8807a8721290fe116f7116b0b2dd15915fd6c32700cace708ba75dc9fdd43401",
+      "size": 57588641,
+      "first": 210,
+      "stop": 280,
+      "group": "solids",
+      "url": "https://drive.google.com/file/d/1OcZTKWFRqV39mvMqbGgmeTAhl0B7YV1h/view?usp=drivesdk"
+    },
+    {
+      "name": "STEEL40_solids_004.zip",
+      "sha256": "0f26470d2203e2d1d2a2064f8f199b662079fc62e78595e9d9aa303531b4a12b",
+      "size": 57606015,
+      "first": 280,
+      "stop": 350,
+      "group": "solids",
+      "url": "https://drive.google.com/file/d/1gXlsjUgUATGseD4LmQT_JoGyo7KSAR0Q/view?usp=drivesdk"
+    },
+    {
+      "name": "STEEL40_solids_005.zip",
+      "sha256": "f01d9b20dc291d1d90cc42d69190203b8c3cadd96a3d1cef6b0c49dc52b37663",
+      "size": 57554111,
+      "first": 350,
+      "stop": 420,
+      "group": "solids",
+      "url": "https://drive.google.com/file/d/1jlhGj3A3u_x3JEZQ38n8nFF-LRAdW34F/view?usp=drivesdk"
+    },
+    {
+      "name": "STEEL40_solids_006.zip",
+      "sha256": "c4b7aac3d56d35a77daed1a743235c550f80e1074badcbaa1c24c290bdebeb80",
+      "size": 57526733,
+      "first": 420,
+      "stop": 490,
+      "group": "solids",
+      "url": "https://drive.google.com/file/d/1UplTHYxeqxXgInLciBGw0hLQ4JA-upbU/view?usp=drivesdk"
+    },
+    {
+      "name": "STEEL40_solids_007.zip",
+      "sha256": "66806924279c57dfe7300acab9750892357a932452a251fb999da01b805827eb",
+      "size": 41947194,
+      "first": 490,
+      "stop": 541,
+      "group": "solids",
+      "url": "https://drive.google.com/file/d/1zc5FkSxUUxXJ-FDl6ahlfPpj9iITEbKT/view?usp=drivesdk"
+    }
+  ]
+}
