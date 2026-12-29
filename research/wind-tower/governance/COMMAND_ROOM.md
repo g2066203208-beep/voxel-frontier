@@ -1,3 +1,7 @@
+## 2026-12-30 00:30（北京时间）｜六章学位论文合稿与研究贡献检验 · 开工
+- 云端 Codex；read_base_sha=14881b3db4ea3367d0a446a0aca44e6ba9cdf999，main=0ea88380ec8889825d11259fbee9cb8e0ed2822c，研究实物基线=5600203f6f872e37c807d47071847f4726f9f829。已读根与研究 AGENTS、指挥室本版近期记录、白皮书 12 月 15 日条目、#52 至 12 月 29 日七案回执、12 月导师意见对照、V31-R52-09-T1 六章正文、12 月 28 日校阅稿及新增荷载和结合部数据。
+- 继承现有计算。本次以文献对照、既有时程与构造对照的独立后处理、适用范围核查、六章文字和图表、可编辑文稿及匿名工作室入口为限。先比较多个候选方法，保留反例。拟在 research/thesis-joint-response-20261230 的 research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/ 保存版本和复算材料，另行核对公开入口。禁止覆盖旧成果或公开私人原件。无新增原生求解，不合并 PR #42。完成情况和数值以收尾回读为准。
+
 ## 2026-12-15｜导师18项专项：运行荷载组合与逐节研究证据 · END
 - main提交 f9db21925191ba29bf35b6b26fac28e7c2f67891、edbcd042f983485567c9e7ea69329dbed5516da7；正文blob 5b17f8b2ae31292cb88fb7e4b758bac662d7eed3 → e9e5edc79df41c5242e69cd22d6c4ff47e33f1ad；真实结果 a4a4df3a65c1a520b3acbccf9e9bc04d3cb5e58c、逐节矩阵 d81b7b56e795e564e0ea56d70b3ebf0a00237a6c、18项验收 f3ae30dd8e64d68b6b126e04b631f26a65d8f902、两SVG bbc40d73df58d995d56b2cac87bb27a66f0c30a0/ab37724375e176e53216054f2fe72e80b879ca95、既有工作室阅读页 e59da19b06c6f4e08e509f45bed503c6de5e5f59。回读核查：{"unique":true,"toc":true,"matrix":true,"requirements":true,"cases":true,"figures":true,"embed":true,"tables":true}。Git blob非独立SHA256。
 - 36例源统计和包络按case连接，六种子等权，额定NTM的平均弯矩矢量模组均值193.45964 MN·m、样本SD6.19543、CV3.2024%，同组峰值合弯矩均值290.48279 MN·m。不是外部风载或逐时合量均值。新增表3-25、图3-35。独立35/70单元梁有效质量达到85/90/95/97%分别需4/5/9/12阶，非详细空间模型配对验证，新增图2-8。
