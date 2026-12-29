@@ -15,7 +15,9 @@ def run():
     parser.add_argument("--workers", type=int, default=2)
     parser.add_argument("--result-dir", type=Path, default=ROOT / "replayed")
     parser.add_argument(
-        "--full", type=Path, help="Directory with response_005.npz and monitor_transfer.npz"
+        "--full",
+        type=Path,
+        help="Directory with response_005.npz and monitor_transfer.npz, optionally fieldspot_full.npz",
     )
     parser.add_argument(
         "--check", action="store_true", help="Compare all recomputed CSVs to the published tables"
@@ -69,7 +71,18 @@ def run():
     if inputs:
         step("verify_mixed", *opt, workers=True)
         step("stress_operator", "--input", inputs / "monitor_transfer.npz")
-    for script in ("plate_study", "circumference", "line_driver", "transfer_check", "build_tables"):
+    step("spatial")
+    step("verify_spatial")
+    spot = inputs / "fieldspot_full.npz" if inputs else None
+    step("fieldspot", *(["--full", spot] if spot and spot.is_file() else []))
+    for script in (
+        "plate_study",
+        "circumference",
+        "line_driver",
+        "transfer_check",
+        "secant",
+        "build_tables",
+    ):
         step(script)
     if args.check:
         import pandas as pd
@@ -92,7 +105,7 @@ def run():
                 atol=5e-9,
             )
             count += 1
-        if count < 35:
+        if count < (46 if inputs else 42):
             raise RuntimeError("incomplete reference set")
         print(f"Verified {count} reproduced tables.")
     print(f"Complete in {time.monotonic() - started:.1f} seconds.")

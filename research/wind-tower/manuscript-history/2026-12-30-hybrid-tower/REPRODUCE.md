@@ -9,7 +9,7 @@ python -m pip install -r requirements.txt
 python -B replay.py --workers 3 --result-dir replayed --check
 ```
 
-运行单元测试、两个独立的最少性核查程序、周向配对及各项对照。逐个表格按行列比较，数值容差为相对 1×10⁻⁷、绝对 5×10⁻⁹。不得将 results 设为复算目录。发布的压缩系数文件可以重算 35 张表，核对过程不需要访问原始地震动。独立核查脚本不调用求选帧的函数。统计对比均以同一时程的原始存档为准，未接入任何在线模型。
+运行单元测试、三类独立的最少性核查程序、周向配对及各项对照。逐个表格按行列比较，数值容差为相对 1×10⁻⁷、绝对 5×10⁻⁹。不得将 results 设为复算目录。发布的压缩系数文件可以重算 42 张表，核对过程不需要访问原始地震动。独立核查脚本不调用求选帧的函数。统计对比均以同一时程的原始存档为准，未接入任何在线模型。
 
 ## 输入和数据约定
 
@@ -18,11 +18,12 @@ python -B replay.py --workers 3 --result-dir replayed --check
 - stress_coarse.npz 与 stress_frontier.npz 只保留可能满足 1% 容差的局部应力平方曲线和对照组所需的其余曲线。每个通道内按各自端点最大幅值平方归一化，区间变量为 (r−0.3125)/0.6875。frontier 中每行依次为段号、细帧号×48 加点序号、常数项、一次项和二次项。附加 info 数组列出原幅值尺度、剔除曲线的最大归一化差及原曲线数。各区内按点和时间取最大值，禁止把各分量的单独最大值组合。压缩包独立检验只覆盖保留的系数。原始全量比对的下界及上界详见 results/verified_mixed_raw.csv。
 - sections9216.npz 对应六层实体，每条线 12 个积分点。legacy_sections.npz 对应旧版三层实体，每条线 6 个积分点。前两层状态依次是预张拉平衡和重力平衡，后续各状态为重力平衡加相应的动力增量。每条线末维依次为环向膜应力、单位宽度环向板弯矩、上表面弯曲应力、该线等效应力最大值，单位 MPa、kN·m/m、MPa、MPa。角度从水平 X 轴指向 Z 轴，竖向为 Y。截线编号从零开始，原构造的投影面积作为权重。
 - line5018.csv 和 moment_driver.csv 是相同荷载下的时间检验。前者为局部六层模型的固定截线，后者为原塔三层网格的同步双向弯矩。后者的试验单独评价，不能当作全板投影的 421 次复核。分区 R1 至 R4 依次为恒厚加厚区、过渡斜面、内侧未改区、外区。历史 IR120 也沿用上述径向界限以便对比，不表示其斜面几何与本次试件相同。
+- site_support.npz 给出各时刻的全板最大值和 48 点最大值，时间单位 s，应力单位 MPa。endpoint.npz 用于两端极值限定的全板问题，包含各帧的端点极值、监测点的应力平方多项式。fieldspot.npz 为全场校核的上包络系数。单震的全场快照为既有存档，与按误差目标所求时刻并不一致。全板指标是所有积分点等效应力中的最大值。
 - 驱动程序不调用结构求解软件。研究对象、输出时刻、平衡状态或单位如有改变，应重新做数据校准。未存储时段没有补零或插值。若两输入在全域几乎完全相消，使用相对漏峰率前必须核定分母。
 
 ## 全量复核和附加检验
 
-持有补充响应数值的研究者可以将 response_005.npz 和 monitor_transfer.npz 置于同一目录，例如 supplement。二者只包含数值后处理所需的结构响应及其索引。此步从未经曲线筛选的 48 点时程重新提取系数并检查被舍弃部分，同时复算时间误差和旧版监测点的张量对照。在有 16 GB 内存的测试机上采用 3 个工作进程。
+持有补充响应数值的研究者可以将 response_005.npz 和 monitor_transfer.npz 置于同一目录，例如 supplement。二者只包含数值后处理所需的结构响应及其索引。此步从未经曲线筛选的 48 点时程重新提取系数并检查被舍弃部分，同时复算时间误差和旧版监测点的张量对照。另放入 fieldspot_full.npz 可用每帧完整的 55 296 条曲线复核精简后的全板极值。全量模式可重算 46 张表。
 
 ```bash
 python -B replay.py --workers 3 --result-dir replayed-full --full supplement --check
@@ -39,6 +40,9 @@ direct_check.csv 和 direct_peaks.csv 为两组独立存档对照，需原有各
 |连续域独立核查|verify_certificate.py|verification|
 |粗细间隔共用时段|coarse.py、mixed.py、joint_channels.py|joint、mixed_blocks、mixed_witness|
 |多间隔独立核查|verify_mixed.py|verified_mixed、verified_mixed_raw|
+|空间遗漏和全板误差上限|spatial.py、verify_spatial.py|site_support、whole_plate、whole_plate_witness、whole_plate_verification|
+|已存全场的逐帧核对|fieldspot.py|fieldspot、fieldspot_proof|
+|最小改动与误差正交分解|secant.py|secant_error|
 |板厚、预压和动力重分配|plate_study.py|line_terms、plate_margin、spatial_measures、uniform_lines|
 |周向模板与角度划分|circumference.py|cyclic_scores、cyclic_quality、cyclic_locations|
 |备选驱动与跨记录检验|line_driver.py、transfer_check.py|driven_line_scores、field_transfer、transfer_details|
