@@ -3,10 +3,24 @@ const fs = require('node:fs');
 const assert = require('node:assert/strict');
 const path = require('node:path');
 const SITE = 'https://g2066203208-beep.github.io/voxel-frontier/thesis-studio/manuscript-workbench.html';
-const sourceBytes=fs.readFileSync(path.join(__dirname,'../public/thesis-studio/editor-data/manuscript-advisor-v31.json'));
+const studio=path.join(__dirname,'../public/thesis-studio');
+const metadata=JSON.parse(fs.readFileSync(path.join(studio,'review-status.json'),'utf8'));
+assert.match(metadata.current_text,/^editor-data\/manuscript-advisor-v[0-9]+\.json$/);
+const sourceBytes=fs.readFileSync(path.join(studio,metadata.current_text));
+assert.ok(sourceBytes.equals(fs.readFileSync(path.join(studio,'editor-data/latest-manuscript.json'))),'Latest manuscript must match the named edition');
 const source=JSON.parse(sourceBytes.toString('utf8'));
 const sourceSha=require('node:crypto').createHash('sha256').update(sourceBytes).digest('hex');
 const version = source.online_revision?.version || '当前文稿';
+assert.equal(metadata.revision,version,'Current manuscript and reader edition must agree');
+assert.equal(metadata.source_sha256,sourceSha,'Current manuscript SHA-256 mismatch');
+assert.equal(metadata.download_revision,version,'Word and PDF must match the reader edition');
+for(const ext of ['pdf','docx']){
+ const file=metadata.downloads.find(f=>f.href.endsWith('Thesis.'+ext));
+ assert.equal(file?.href,'./downloads/'+version+'/Thesis.'+ext);
+ const bytes=fs.readFileSync(path.join(studio,file.href));
+ assert.equal(bytes.length,file.bytes);
+ assert.equal(require('node:crypto').createHash('sha256').update(bytes).digest('hex'),file.sha256);
+}
 const allBlocks = source.chapters.flatMap(c=>c.blocks);
 const titleBlock = allBlocks.find(b=>b.id==='b0002');
 const delay = n => new Promise(resolve=>setTimeout(resolve,n));
@@ -38,6 +52,22 @@ const count = (s,re)=>(s.match(re)||[]).length;
   }
   assert.ok(online,'Expected manuscript version/live-preview deployment not loaded');
   checks.current_version_and_chapter_count=true;
+  // Independently verify the downloads shown in the deployed workbench.
+  for(const file of metadata.downloads.filter(f=>/\/Thesis\.(pdf|docx)$/.test(f.href))){
+   const url=new URL(file.href,SITE).href;
+   const href=await page.locator('#release-files a[href="'+file.href+'"]').evaluate(a=>a.href);
+   assert.equal(href,url);
+   const downloaded=await page.evaluate(async href=>{
+    const res=await fetch(href,{cache:'no-store',signal:AbortSignal.timeout(90000)});
+    if(!res.ok)throw Error('Download failed: '+href+' HTTP '+res.status);
+    const bytes=await res.arrayBuffer();
+    const digest=await crypto.subtle.digest('SHA-256',bytes);
+    return {length:bytes.byteLength,hash:Array.from(new Uint8Array(digest),x=>x.toString(16).padStart(2,'0')).join('')};
+   },href);
+   assert.equal(downloaded.length,file.bytes);
+   assert.equal(downloaded.hash,file.sha256);
+  }
+  checks.deployed_word_pdf_sha256=true;
   assert.ok(!(await page.locator('#pdf-frame').getAttribute('src')||'').includes('.pdf'));
   assert.ok((await page.locator('#preview-version').innerText()).includes(version));
   const edit=page.locator('.editable[data-block="b0002"]');
@@ -50,6 +80,7 @@ const count = (s,re)=>(s.match(re)||[]).length;
   assert.equal(await preview.locator('figure img').count(),allBlocks.filter(b=>b.figure_asset).length);
   assert.equal(await preview.locator('table').count(),allBlocks.filter(b=>b.kind==='table').length);
   assert.equal(await preview.locator('.equation').count(),allBlocks.filter(b=>b.equation_latex).length);
+  assert.equal(await preview.locator('.equation-math .katex').count(),allBlocks.filter(b=>b.equation_latex).length);
   checks.full_preview_includes_every_chapter_figure_table_equation=true;
   assert.equal(await page.locator('.live-toc .toc-line').count(),source.chapters.filter(c=>c.id!=='front').flatMap(c=>c.blocks.filter(b=>['h1','h2','h3'].includes(b.kind))).length);
   checks.live_toc_from_chapter_headings=true;
