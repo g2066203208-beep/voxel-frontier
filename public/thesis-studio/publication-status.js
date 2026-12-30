@@ -26,7 +26,7 @@
   const more=node("details");more.append(node("summary","版本说明与历史稿件"));
   more.append(node("p",v+"　"+data.label_zh+data.limitations.join("")));
   for(const file of [pdf,word])more.append(node("p",file.label+" SHA-256　"+file.sha256));
-  link(more,"图件登记","https://github.com/g2066203208-beep/voxel-frontier/blob/5869f608968a1d620f4877f4279d0acc9042dc7b/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/source/evidence/figures.csv");link(more,"图源许可","https://github.com/g2066203208-beep/voxel-frontier/blob/5869f608968a1d620f4877f4279d0acc9042dc7b/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/source/evidence/illustrations.md");link(more,"引文对照","https://github.com/g2066203208-beep/voxel-frontier/blob/5869f608968a1d620f4877f4279d0acc9042dc7b/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/source/evidence/citations.csv");
+  link(more,"图件登记","https://github.com/g2066203208-beep/voxel-frontier/blob/6f2d190434a652b4a2ca68ef72d0c3c71cf538b0/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/source/evidence/figures.csv");link(more,"图源许可","https://github.com/g2066203208-beep/voxel-frontier/blob/6f2d190434a652b4a2ca68ef72d0c3c71cf538b0/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/source/evidence/illustrations.md");link(more,"引文对照","https://github.com/g2066203208-beep/voxel-frontier/blob/6f2d190434a652b4a2ca68ef72d0c3c71cf538b0/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/source/evidence/citations.csv");
   more.append(node("p","2026 年 12 月 24 日 V31 在线稿与 12 月 20 日排印件"));
   link(more,"打开 V31","./manuscript-workbench.html?version=v31");
   for(const f of data.historical_downloads)link(more,f.label,f.href,!f.href.endsWith(".pdf"));

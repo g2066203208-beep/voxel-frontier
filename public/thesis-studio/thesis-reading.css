@@ -154,3 +154,5 @@
  #thesis-view .evidence-strip b{width:100%}
 }
 @media print{.citation-audit,#thesis-view .evidence-strip{display:none}}
+#thesis-view var.inline-variable{white-space:nowrap;font-style:italic}
+#thesis-view var.inline-variable sub{font-size:.76em;line-height:0;vertical-align:sub}

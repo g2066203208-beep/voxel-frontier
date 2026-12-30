@@ -10,6 +10,8 @@ const titleParts=['风与地震荷载作用下','钢—混凝土混合塔筒','�
 const PREV=new URLSearchParams(location.search).get('version')==='v31';
 const RELEASE=PREV?'V31-R52-09-T1':'V32-20261230';
 const CURRENT=!PREV&&!LEGACY;
+const compatibleBase=CURRENT?'f5a42e7f93cbae6e23b705b2c3f6715ff778c4c1fa855217b5acdf6c9c45cddd':'';
+function matchesEdition(hash){return hash===state.baseSha||Boolean(compatibleBase&&hash===compatibleBase);}
 function enTitle(b){
  if(!b.en)return '';
  const no=b.text.match(/[0-9]+-[0-9]+/);
@@ -114,7 +116,28 @@ function button(parent,label,callback,cls=''){const b=E('button',cls,label);b.ty
 function saveBlob(fileName,blob){const url=URL.createObjectURL(blob),a=E('a');a.href=url;a.download=fileName;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),5000);}
 function exportJSON(){saveBlob('10MW混塔论文_在线修订备份_'+new Date().toISOString().slice(0,10)+'.json',new Blob([JSON.stringify({schema:1,base_sha256:state.baseSha,manuscript_version:paperVersion(),historical_source:state.source.source,patches:state.patches,exported_at:new Date().toISOString()},null,2)],{type:'application/json'}));toast('已导出可恢复的修改备份');}
 
+// The source keeps typed indices for editing. Present the same subscripts as in Word.
+ function scholarlyRuns(text,plain,indexed){
+  const re=/[adkgK]_[gABJ]|[A-Za-zα-ω][̃̄]?[ᵢᵣᵤᵥᵦ₀₁₂₅ₓₕₖₗₘₙₚₜⱼ𝓏∥⊥ᴮ]+/gu;
+  let start=0;
+  for(const m of String(text).matchAll(re)){
+   const x=m[0],sp="_̃̄".includes(x[1])?2:1;
+   const base=x.slice(0,sp).replace("_","");
+   const suffix=x.slice(sp).replace(/ᵦ/g,"b").normalize("NFKC").replace(/∥/g,"‖");
+   if(m.index>start)plain(text.slice(start,m.index));
+   indexed(base,suffix);start=m.index+x.length;
+  }
+  if(start<text.length)plain(text.slice(start));
+ }
+
 function renderPaper(source,patches,chapterId,assetURL,mathHTML){
+ function scholarlyText(b,v){
+  if(!CURRENT||b.kind!=="text"||patches[b.id])return txt(v);
+  let out="";
+  scholarlyRuns(String(v??""),t=>out+=txt(t),(base,suffix)=>{
+   out+='<var class="inline-variable">'+esc(base)+'<sub>'+esc(suffix)+'</sub></var>';
+  });return out;
+ }
  const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
  const val=b=>patches[b.id]?.value??(b.kind==="table"?b.rows:b.text);
  const txt=v=>esc(v).replace(/\n/g,"<br>");
@@ -131,7 +154,7 @@ figure{margin:10pt 0 12pt;text-align:center;break-inside:avoid;page-break-inside
 @media screen and (min-width:770px){body{padding:35mm 32mm;min-height:297mm;box-shadow:0 0 10px #0002}}@media screen and (max-width:500px){body{padding:16px;font-size:10.5pt;line-height:17pt}h1{font-size:16pt}h2{font-size:14pt}h3{font-size:12pt}table{font-size:9pt;line-height:13pt}td,th{padding:2pt}.wide-table{font-size:8pt;line-height:11pt}.table-wrap{overflow-x:auto}.cover{min-height:70vh}}
 figure .dong-crop{position:relative;display:block;overflow:hidden;aspect-ratio:796.18 / 672.52;width:min(100%,108.5mm);margin:auto}
 figure .dong-crop img{position:absolute;top:-73.913%;left:-12.987%;width:129.870%;height:auto;max-width:none;max-height:none}
-.equation-math .katex-display{width:max-content;margin:auto}
+.equation-math .katex-display{width:max-content;margin:auto} .inline-variable{white-space:nowrap}.inline-variable sub{font-size:.76em;line-height:0;vertical-align:sub}
 .ref{line-height:17pt;text-indent:-17.45pt;padding-left:17.45pt;margin-top:3pt;break-inside:avoid}
 .cover .school{font-size:14pt;font-weight:400}.cover .degree{font-size:17pt}
 .cover .paper-title{text-wrap:balance;width:min(100%,15em);margin-inline:auto}.cover .paper-title span{white-space:nowrap}
@@ -161,7 +184,7 @@ figure .dong-crop img{position:absolute;top:-73.913%;left:-12.987%;width:129.870
   if(["h1","h2","h3"].includes(b.kind))return '<'+b.kind+attr(b)+'>'+txt(v)+'</'+b.kind+'>';
   const cls=b.kind==="caption"||b.kind==="figure"?'caption':(b.style==="参考文献"||/^\[\d+\]/.test(String(v)))?'ref':/^(关键词|Keywords)\s*[:：]/i.test(String(v))?'keywords':'';
   if(['b0139','b0142'].includes(b.id))return '<div'+attr(b)+'>'+String(v).split('\n').map(line=>'<p>'+txt(line)+'</p>').join('')+'</div>';
-  return '<p'+attr(b)+(cls?' class="'+cls+'"':'')+'>'+txt(v)+(b.en?'<br><span lang="en">'+txt(enTitle(b))+'</span>':'')+'</p>';
+  return '<p'+attr(b)+(cls?' class="'+cls+'"':'')+'>'+scholarlyText(b,v)+(b.en?'<br><span lang="en">'+txt(enTitle(b))+'</span>':'')+'</p>';
  }
  function front(c){
   let out='<section class="cover" id="front">';
@@ -372,7 +395,7 @@ async function publishDialog(){const body=modal('GitHub 授权发布与读取');
  const res=await fetch(REMOTE,{method:'PUT',headers:{...headers,'Content-Type':'application/json'},body:JSON.stringify(payload)});const result=await res.json();if(!res.ok)throw Error('GitHub拒绝发布 '+res.status+': '+(result.message||'未知错误'));
  state.remoteSha=result.content.sha;closeModal();status('已提交GitHub公开草稿');toast('GitHub提交成功；网站部署仍须等待Pages完成');}
  catch(e){toast(e.message);btn.disabled=false;btn.textContent='重试发布（先核对权限与冲突）';}
- },'primary');button(body,'读取网站现有公开草稿',async()=>{try{const r=await fetch(REMOTE_PUBLIC+'?v='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error('当前网站尚无已发布草稿');const data=await r.json();if(data.base_sha256!==state.baseSha||(data.manuscript_version&&data.manuscript_version!==paperVersion()))throw Error('公开稿与当前母本版本不同，已拒绝覆盖');if(!confirm('读取公开稿会覆盖本机当前未发布的编辑，请先导出备份。继续？'))return;state.patches=validatedPatches(data);await persist();closeModal();navigate(state.chapter);toast('已读取网站已发布版本');}catch(e){toast(e.message);}});}
+ },'primary');button(body,'读取网站现有公开草稿',async()=>{try{const r=await fetch(REMOTE_PUBLIC+'?v='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error('当前网站尚无已发布草稿');const data=await r.json();if(!matchesEdition(data.base_sha256)||(data.manuscript_version&&data.manuscript_version!==paperVersion()))throw Error('公开稿与当前母本版本不同，已拒绝覆盖');if(!confirm('读取公开稿会覆盖本机当前未发布的编辑，请先导出备份。继续？'))return;state.patches=validatedPatches(data);await persist();closeModal();navigate(state.chapter);toast('已读取网站已发布版本');}catch(e){toast(e.message);}});}
 function base64Unicode(s){const bytes=new TextEncoder().encode(s);let result='';const step=4096;for(let i=0;i<bytes.length;i+=step){result+=String.fromCharCode(...bytes.subarray(i,i+step));}return btoa(result);}
 async function loadZip(){if(window.JSZip)return window.JSZip;await new Promise((resolve,reject)=>{const scr=E('script');scr.src='./vendor/jszip.min.js';scr.onload=resolve;scr.onerror=()=>reject(Error('Word导出组件无法加载，请使用JSON备份导出'));document.head.append(scr);});return window.JSZip;}
 const W_NS='http://schemas.openxmlformats.org/wordprocessingml/2006/main';
@@ -426,7 +449,7 @@ function readLocal(key){
  try{return JSON.parse(localStorage.getItem(STORE_KEY+':'+key)||'null');}catch{return null;}
 }
 function validatedPatches(data){
- if(data?.base_sha256!==state.baseSha||(data.manuscript_version&&data.manuscript_version!==paperVersion()))throw Error('备份的版本或编辑源不同，已保留当前修改。');
+ if(!matchesEdition(data?.base_sha256)||(data.manuscript_version&&data.manuscript_version!==paperVersion()))throw Error('备份的版本或编辑源不同，已保留当前修改。');
  if(!data.patches||Array.isArray(data.patches)||typeof data.patches!=='object')throw Error('备份缺少修订内容。');
  const result={};
  for(const [id,p] of Object.entries(data.patches)){
@@ -467,14 +490,18 @@ async function init(){
   // Never write to the former shared key. On quick tab close, a local fallback can be newer than IndexedDB.
   const key=draftKey();
   const candidates=[await readStore(key),readLocal(key),await readStore('draft'),readLocal('draft')];
-  const saved=candidates.filter(d=>d?.base_sha256===state.baseSha&&(!d.manuscript_version||d.manuscript_version===paperVersion())).sort((a,b)=>(b.saved_at||0)-(a.saved_at||0))[0];
+  if(compatibleBase){
+   const before='draft:'+compatibleBase;
+   candidates.push(await readStore(before),readLocal(before));
+  }
+  const saved=candidates.filter(d=>d&&matchesEdition(d.base_sha256)&&(!d.manuscript_version||d.manuscript_version===paperVersion())).sort((a,b)=>(b.saved_at||0)-(a.saved_at||0))[0];
   if(saved){
    state.patches=validatedPatches(saved);
    state.chapter=saved.chapter||'front';state.lastSaved=saved.saved_at||0;
   }else if(candidates.some(v=>v?.patches&&Object.keys(v.patches).length)){
    toast('旧版草稿已隔离保留，可在历史版本中下载。');
   }
-  state.versions=await readStore('versions:'+state.baseSha)||[];
+  state.versions=await readStore('versions:'+state.baseSha)||(compatibleBase&&await readStore('versions:'+compatibleBase))||[];
   const m=location.hash.match(/^#chapter-(\d\d)$/);
   if(m&&getChapter(m[1]))state.chapter=m[1];
   if(location.hash==='#front'||!getChapter(state.chapter))state.chapter='front';

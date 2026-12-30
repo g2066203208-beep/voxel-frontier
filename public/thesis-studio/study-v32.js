@@ -1,6 +1,6 @@
 "use strict";
 (async () => {
- const base="https://github.com/g2066203208-beep/voxel-frontier/blob/5869f608968a1d620f4877f4279d0acc9042dc7b/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/", pdf="./downloads/V32-20261230/Thesis.pdf";
+ const base="https://github.com/g2066203208-beep/voxel-frontier/blob/6f2d190434a652b4a2ca68ef72d0c3c71cf538b0/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/", pdf="./downloads/V32-20261230/Thesis.pdf";
  const kinds={figure:["图","figures","图件登记"],table:["表","tables","表格登记"],equation:["式","equations","公式登记"],reference:["文献","bibliography","参考文献登记"]};
  const $=id=>document.getElementById(id);
  const e=(tag,text="",cls="")=>{

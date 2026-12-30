@@ -4,6 +4,20 @@
  const api=window.JYThesisInline;
  if(!api||api.showCurrent)return;
  const legacyShow=api.show;
+// The source keeps typed indices for editing. Present the same subscripts as in Word.
+ function scholarlyRuns(text,plain,indexed){
+  const re=/[adkgK]_[gABJ]|[A-Za-zα-ω][̃̄]?[ᵢᵣᵤᵥᵦ₀₁₂₅ₓₕₖₗₘₙₚₜⱼ𝓏∥⊥ᴮ]+/gu;
+  let start=0;
+  for(const m of String(text).matchAll(re)){
+   const x=m[0],sp="_̃̄".includes(x[1])?2:1;
+   const base=x.slice(0,sp).replace("_","");
+   const suffix=x.slice(sp).replace(/ᵦ/g,"b").normalize("NFKC").replace(/∥/g,"‖");
+   if(m.index>start)plain(text.slice(start,m.index));
+   indexed(base,suffix);start=m.index+x.length;
+  }
+  if(start<text.length)plain(text.slice(start));
+ }
+
  const SOURCE="./editor-data/manuscript-advisor-v32.json";
  const edition="V32-20261230";
  const destination=(name,value)=>{
@@ -96,10 +110,10 @@
  function evidenceNav(body,headings){
   const notes=[
    ["v32-6-end-015","选时与误差",[
-    ["等帧数对照","4.6.3"],["联合选段","4.6.4"],["空间遗漏","4.6.5"],["图 4-10","./study-v32.html?figure=4-10#index"],["复算结果","https://github.com/g2066203208-beep/voxel-frontier/blob/5869f608968a1d620f4877f4279d0acc9042dc7b/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/results/allocation_verified.csv"]
+    ["等帧数对照","4.6.3"],["联合选段","4.6.4"],["空间遗漏","4.6.5"],["图 4-10","./study-v32.html?figure=4-10#index"],["复算结果","https://github.com/g2066203208-beep/voxel-frontier/blob/6f2d190434a652b4a2ca68ef72d0c3c71cf538b0/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/results/allocation_verified.csv"]
    ]],
    ["v32-6-end-019","改型与校准",[
-    ["加厚区分布","5.4.6"],["校准帧数","5.5.5"],["跨荷载反例","5.5.6"],["表 5-22","./study-v32.html?table=5-22#index"],["文献对照","https://github.com/g2066203208-beep/voxel-frontier/blob/5869f608968a1d620f4877f4279d0acc9042dc7b/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/source/evidence/claims.md"]
+    ["加厚区分布","5.4.6"],["校准帧数","5.5.5"],["跨荷载反例","5.5.6"],["表 5-22","./study-v32.html?table=5-22#index"],["文献对照","https://github.com/g2066203208-beep/voxel-frontier/blob/6f2d190434a652b4a2ca68ef72d0c3c71cf538b0/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/source/evidence/claims.md"]
    ]]
   ];
   for(const [id,topic,refs] of notes){
@@ -114,6 +128,21 @@
     }else subnav.append(ext(label,key,"evidence-anchor"));
    }
    target.append(subnav);
+  }
+ }
+
+ function inlineIndices(body){
+  for(const p of body.querySelectorAll('[data-block-kind="text"] > p:not(.reference-row)')){
+   for(const text of [...p.childNodes]){
+    if(text.nodeType!==3)continue;
+    const nodes=document.createDocumentFragment();
+    let found=false;
+    scholarlyRuns(text.data,t=>nodes.append(t),(base,suffix)=>{
+     const v=E("var","inline-variable",base);
+     v.append(E("sub","",suffix));nodes.append(v);found=true;
+    });
+    if(found)text.replaceWith(nodes);
+   }
   }
  }
  const chapterIds=["01","02","03","04","05","06"];
@@ -244,6 +273,7 @@
    section.append(article);body.append(section);
   }
   crosslinks(body,chapters.flatMap(c=>c.blocks));
+  inlineIndices(body);
   evidenceNav(body,headings);
   content.replaceChildren(title,toolbar,abstracts,body);
   content.dataset.manuscriptSource=SOURCE;

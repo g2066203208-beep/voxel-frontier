@@ -3,11 +3,11 @@
   "revision": "V32-20261230",
   "status": "anonymous_research_review",
   "current_text": "editor-data/manuscript-advisor-v32.json",
-  "source_sha256": "f5a42e7f93cbae6e23b705b2c3f6715ff778c4c1fa855217b5acdf6c9c45cddd",
+  "source_sha256": "f12398062309db315a19802cd34913c5e25a518e0d6df8c2acf639dc9e5be4b4",
   "historical_downloads_are_current": false,
   "current_docx_pdf_verified": true,
   "issue": "https://github.com/g2066203208-beep/voxel-frontier/issues/52",
-  "evidence": "https://github.com/g2066203208-beep/voxel-frontier/blob/5869f608968a1d620f4877f4279d0acc9042dc7b/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/PUBLICATION.md",
+  "evidence": "https://github.com/g2066203208-beep/voxel-frontier/blob/6f2d190434a652b4a2ca68ef72d0c3c71cf538b0/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/PUBLICATION.md",
   "label_zh": "六章学术校阅稿。正文、Word 和 PDF 同版。",
   "limitations": [
     "连续比例下的漏峰限值针对给定时刻、截面和监测点。",
@@ -19,22 +19,22 @@
       "href": "./downloads/V32-20261230/Thesis.pdf",
       "label": "排印版 PDF",
       "detail": "177 页",
-      "bytes": 20529557,
-      "sha256": "dbff23ce423cedc4fad5cae8bacc2e4a3a3f0529145119889f775ff168de5ea5"
+      "bytes": 20530584,
+      "sha256": "34320d11e3697b95f307984ce5e1fc852dfcc0630b01c69ed06376cb86c7c884"
     },
     {
       "href": "./downloads/V32-20261230/Thesis.docx",
       "label": "可编辑 Word",
       "detail": "原生公式和三线表",
-      "bytes": 14895668,
-      "sha256": "dc91c5f4439d9e9b222490839b340ad1b93c35e73b4952535b7d6486958157e0"
+      "bytes": 14895902,
+      "sha256": "a00535f1eacc8344a976c47737cb35f41b474951822f4cfcf52a7bb5ac86908a"
     }
   ],
   "previous_ledger": "https://github.com/g2066203208-beep/voxel-frontier/blob/ccb72348544e2dd3bb34187df6e80ae150199cda/research/wind-tower/manuscript-history/2026-12-19-advisor-scope/v08/ADVISOR_REQUIREMENTS_MASTER.csv",
   "previous_pdf": "./downloads/V31-R52-08/Thesis.pdf",
   "download_revision": "V32-20261230",
   "download_set_verified": true,
-  "research": "https://github.com/g2066203208-beep/voxel-frontier/tree/5869f608968a1d620f4877f4279d0acc9042dc7b/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/",
+  "research": "https://github.com/g2066203208-beep/voxel-frontier/tree/6f2d190434a652b4a2ca68ef72d0c3c71cf538b0/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/",
   "historical_downloads": [
     {
       "href": "./downloads/V31-R52-09/Thesis.pdf",
@@ -89,12 +89,22 @@
     "vectorEquations": 104,
     "tables": 72,
     "references": 125,
-    "docxSHA256": "dc91c5f4439d9e9b222490839b340ad1b93c35e73b4952535b7d6486958157e0",
-    "pdfSHA256": "dbff23ce423cedc4fad5cae8bacc2e4a3a3f0529145119889f775ff168de5ea5",
+    "docxSHA256": "a00535f1eacc8344a976c47737cb35f41b474951822f4cfcf52a7bb5ac86908a",
+    "pdfSHA256": "34320d11e3697b95f307984ce5e1fc852dfcc0630b01c69ed06376cb86c7c884",
     "manuscriptSHA256": "146579fadb782f878fa312786609eb01db2054ec6e531de9d5d54f877080ebda",
     "cacheErrors": 0,
     "outsideChangedPages": 0,
     "missingGlyphs": 0,
+    "checkedPunctuation": {
+      "）": 207,
+      "。": 2529,
+      "，": 2635,
+      "、": 733,
+      "：": 2,
+      "？": 11,
+      "“": 2,
+      "”": 2
+    },
     "minMaxPlotInkRatio": [
       0.89449,
       1.01239
