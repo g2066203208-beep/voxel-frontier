@@ -73,6 +73,14 @@ def verify(word,standard,final,layout,aux=None):
         if b['vector']:assert h(src/b['vector'])==b['vector_sha256']
         assert float(b['docx_ppi'])>=300,b['number']
     a=fitz.open(standard);d=fitz.open(final)
+    # Check punctuation separately from font substitution. Certain layout engines can
+    # omit a line-end mark while exporting an otherwise valid PDF without .notdef.
+    marks=lambda txt:collections.Counter(t for t in txt if t in '。？！、，；：）【《》】“”')
+    word_marks=marks(''.join(node.text or '' for node in x.xpath('//w:t')))
+    for check_doc in (a,d):
+        pdf_marks=marks(''.join(p.get_text() for p in check_doc))
+        assert word_marks==pdf_marks,('Punctuation mismatch',word_marks-pdf_marks,pdf_marks-word_marks)
+    print('Word, intermediate PDF and vector PDF punctuation counts agree.',dict(word_marks),flush=True)
     assert len(a)==len(d) and len(a.get_toc())==123 and d.get_toc()==a.get_toc()
     assert a[0].rect.width>594 and all(abs(p.rect.width-595.28)<.1 and abs(p.rect.height-841.89)<.1 for p in d)
     if aux:
@@ -146,7 +154,7 @@ def verify(word,standard,final,layout,aux=None):
             'wordMinFigurePpi':min(float(z['docx_ppi']) for z in imgs),
             'figures':len(imgs),'pdfVectorFigures':len(sc),'vectorEquations':len(dirs),'tables':len(doc.tables),'references':len(refs),
             'docxSHA256':h(word),'pdfSHA256':h(final),'manuscriptSHA256':h(src/'manuscript.json'),
-            'cacheErrors':0,'outsideChangedPages':0,'missingGlyphs':0,
+            'cacheErrors':0,'outsideChangedPages':0,'missingGlyphs':0,'checkedPunctuation':dict(word_marks),
             'minMaxPlotInkRatio':[round(min(sc),5),round(max(sc),5)],'minMaxMathInkRatio':[round(min(dirs),5),round(max(dirs),5)]}
     print(json.dumps(report,ensure_ascii=False))
     return report

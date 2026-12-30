@@ -374,7 +374,7 @@ for i,b in enumerate(B):
             if nxt.get('equation_latex') and len(tx)<150 or b['id']=='adv31-ch1-route-text':
                 pp.paragraph_format.keep_with_next=True
 
-# Twentieths of a point, only for paragraphs with broken units or cross-references.
+# Twentieths of a point, for broken units, references or dropped line-end punctuation in Writer.
 # Track whole paragraphs. No forced line breaks, glyph substitutions or invisible spacers.
 tracking=json.loads(P(__file__).with_name('wrap_adjustments.json').read_text('utf8'))
 for para in d.paragraphs:
