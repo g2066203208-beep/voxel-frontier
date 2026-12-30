@@ -57,6 +57,8 @@ def run():
     step("study", workers=True)
     step("sensitivity", workers=True)
     step("verify_certificate")
+    step("allocation", workers=True)
+    step("verify_allocation")
     opt = ["--response", inputs / "response_005.npz"] if inputs else []
     step("coarse", *opt, *(["--archive", out / "stress_coarse.npz"] if inputs else []), workers=True)
     step(
@@ -73,6 +75,9 @@ def run():
         step("stress_operator", "--input", inputs / "monitor_transfer.npz")
     step("pilot", *(["--extra", inputs / "monitor_transfer.npz"] if inputs else []))
     step("calibration", *(["--extra", inputs / "monitor_transfer.npz"] if inputs else []))
+    if inputs:
+        step("transfer_test", "--extra", inputs / "monitor_transfer.npz")
+    step("check_exclusion", *(["--extra", inputs / "monitor_transfer.npz"] if inputs else []))
     raw_height = inputs / "height_response.npz" if inputs else None
     step("kinematics", *(["--extra", raw_height] if raw_height and raw_height.is_file() else []))
     step("spatial")
@@ -94,6 +99,8 @@ def run():
         skip = {"direct_check", "direct_peaks", "spectra_open"}
         if not inputs:
             skip |= {
+                "excluded_load",
+                "residual_terms",
                 "verified_mixed_raw",
                 "timing_detail",
                 "tensor_transfer",
@@ -118,7 +125,7 @@ def run():
                 atol=5e-9,
             )
             count += 1
-        if count != (60 if inputs else 52):
+        if count != (68 if inputs else 58):
             raise RuntimeError("incomplete reference set")
         print(f"Verified {count} reproduced tables.")
     print(f"Complete in {time.monotonic() - started:.1f} seconds.")
