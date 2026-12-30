@@ -177,3 +177,7 @@ if __name__=='__main__':
 if __name__=='__main__':
     import input_figures
     run(input_figures.INPUTS,vars(input_figures))
+
+if __name__=='__main__':
+    import wind_figures
+    run(wind_figures.WIND,vars(wind_figures))
