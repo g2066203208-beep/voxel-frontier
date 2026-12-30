@@ -1,0 +1,210 @@
+{
+  "research": "6f2d190434a652b4a2ca68ef72d0c3c71cf538b0",
+  "studio": "a6f766aca66578fe08197e95b9aef0d3539145e4",
+  "contract": "c36cb253ac5689f5ef8da3a7ee07b281fccce653",
+  "navigation": [
+    {
+      "width": 1360,
+      "source": "f12398062309db315a19802cd34913c5e25a518e0d6df8c2acf639dc9e5be4b4",
+      "unique": 1257,
+      "ids": 1257,
+      "contents": 123,
+      "targets": 557,
+      "crosslinks": 547,
+      "figures": 54,
+      "svg": 26,
+      "reference_notes": 125,
+      "bad": []
+    },
+    {
+      "width": 390,
+      "source": "f12398062309db315a19802cd34913c5e25a518e0d6df8c2acf639dc9e5be4b4",
+      "unique": 1257,
+      "ids": 1257,
+      "contents": 123,
+      "targets": 557,
+      "crosslinks": 547,
+      "figures": 54,
+      "svg": 26,
+      "reference_notes": 125,
+      "bad": []
+    }
+  ],
+  "unit_tests": 36,
+  "compact_replay": {
+    "tables": 58,
+    "byte_matches": 58,
+    "rows": 109837
+  },
+  "archive_replay": {
+    "tables": 68,
+    "byte_matches": 68,
+    "rows": 174693
+  },
+  "version": "V32-20261230",
+  "source": "f12398062309db315a19802cd34913c5e25a518e0d6df8c2acf639dc9e5be4b4",
+  "checks": {
+    "current_version_and_chapter_count": true,
+    "deployed_word_pdf_sha256": true,
+    "title_and_cover_synced": true,
+    "full_preview_includes_every_chapter_figure_table_equation": true,
+    "live_toc_from_chapter_headings": true,
+    "live_edit_and_autosave": true,
+    "reload_retains_edit_and_preview": true,
+    "snapshot_created": true,
+    "chapter_navigation_retains_full_document_and_scrolls": true,
+    "chapter_navigation_figures_tables_math": true,
+    "sample_local_image_loaded": true,
+    "json_contains_edit": true,
+    "html_contains_edit_and_all_figure_table_equation_blocks": true,
+    "local_test_reverted": true,
+    "no_browser_errors": true
+  },
+  "reader": [
+    "READER 1360 ['V32-20261230', 'f12398062309db315a19802cd34913c5e25a518e0d6df8c2acf639dc9e5be4b4', 1257, 104, 72, 125, 54, 123, 6, 0, 547, 99, 126, 38]",
+    "variables 104",
+    "decoded images 54",
+    "download Thesis.pdf 20530584 34320d11e3697b95f307984ce5e1fc852dfcc0630b01c69ed06376cb86c7c884",
+    "download Thesis.docx 14895902 a00535f1eacc8344a976c47737cb35f41b474951822f4cfcf52a7bb5ac86908a",
+    "loaded 6 historical chapters",
+    "decoded images 54",
+    "EDITOR 第五章 钢—混凝土过渡连接区受力性能及结构改进 V32-20261230 · 正文指纹 f12398062309db31… · 7 部分 38 17",
+    "decoded images 17",
+    "V32 prior draft recovered 1360",
+    "decoded images 13",
+    "EDITOR V31 independent V31-R52-09-T1 · 正文指纹 6d5b79ed18a38768… · 7 部分",
+    "READER 390 ['V32-20261230', 'f12398062309db315a19802cd34913c5e25a518e0d6df8c2acf639dc9e5be4b4', 1257, 104, 72, 125, 54, 123, 6, 0, 547, 99, 126, 38]",
+    "variables 104",
+    "loaded 6 historical chapters",
+    "EDITOR 第五章 钢—混凝土过渡连接区受力性能及结构改进 V32-20261230 · 正文指纹 f12398062309db31… · 7 部分 38 17",
+    "decoded images 17",
+    "V32 prior draft recovered 390",
+    "EDITOR V31 independent V31-R52-09-T1 · 正文指纹 6d5b79ed18a38768… · 7 部分",
+    "missing 0 []",
+    "final [] []"
+  ],
+  "http": {
+    "objects": 96,
+    "bytes": 62355179,
+    "matches": 96
+  },
+  "checksums": {
+    "archived_tables": "7ae38a76ff4d09791b03b1ccfa920c269e295ad93207c3d9b6e67e0b8f3d36b2",
+    "publication": "03f0d66be4069db8d9734331a87b908c2645d42535ed43a7d1ce03431c394705",
+    "editor_test": "166204c6dec4a91be9e48e60493d334c924ae8968958f415b17da3ce46ca7c8b"
+  },
+  "workflows": [
+    {
+      "id": 52668791772,
+      "head": "ea8eb421a76b0246fb159ba572a067c241587a9c",
+      "name": "Paper Studio CI",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/g2066203208-beep/voxel-frontier/actions/runs/52668791772"
+    },
+    {
+      "id": 52668791882,
+      "head": "ea8eb421a76b0246fb159ba572a067c241587a9c",
+      "name": "Verify live thesis editor",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/g2066203208-beep/voxel-frontier/actions/runs/52668791882"
+    },
+    {
+      "id": 52668791792,
+      "head": "ea8eb421a76b0246fb159ba572a067c241587a9c",
+      "name": "Jiayu Research Library QA",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/g2066203208-beep/voxel-frontier/actions/runs/52668791792"
+    },
+    {
+      "id": 52668791871,
+      "head": "ea8eb421a76b0246fb159ba572a067c241587a9c",
+      "name": "Verify Published Research Studio",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/g2066203208-beep/voxel-frontier/actions/runs/52668791871"
+    },
+    {
+      "id": 52668791785,
+      "head": "ea8eb421a76b0246fb159ba572a067c241587a9c",
+      "name": "Deploy Paper Studio to Pages",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/g2066203208-beep/voxel-frontier/actions/runs/52668791785"
+    },
+    {
+      "id": 52669730630,
+      "head": "c36cb253ac5689f5ef8da3a7ee07b281fccce653",
+      "name": "Paper Studio CI",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/g2066203208-beep/voxel-frontier/actions/runs/52669730630"
+    },
+    {
+      "id": 52669730649,
+      "head": "c36cb253ac5689f5ef8da3a7ee07b281fccce653",
+      "name": "Verify Published Research Studio",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/g2066203208-beep/voxel-frontier/actions/runs/52669730649"
+    },
+    {
+      "id": 52669730595,
+      "head": "c36cb253ac5689f5ef8da3a7ee07b281fccce653",
+      "name": "Verify live thesis editor",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/g2066203208-beep/voxel-frontier/actions/runs/52669730595"
+    },
+    {
+      "id": 52669730570,
+      "head": "c36cb253ac5689f5ef8da3a7ee07b281fccce653",
+      "name": "Deploy Paper Studio to Pages",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/g2066203208-beep/voxel-frontier/actions/runs/52669730570"
+    },
+    {
+      "id": 52671292177,
+      "head": "a6f766aca66578fe08197e95b9aef0d3539145e4",
+      "name": "Verify Published Research Studio",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/g2066203208-beep/voxel-frontier/actions/runs/52671292177"
+    },
+    {
+      "id": 52671292144,
+      "head": "a6f766aca66578fe08197e95b9aef0d3539145e4",
+      "name": "Jiayu Research Library QA",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/g2066203208-beep/voxel-frontier/actions/runs/52671292144"
+    },
+    {
+      "id": 52671292204,
+      "head": "a6f766aca66578fe08197e95b9aef0d3539145e4",
+      "name": "Paper Studio CI",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/g2066203208-beep/voxel-frontier/actions/runs/52671292204"
+    },
+    {
+      "id": 52671292191,
+      "head": "a6f766aca66578fe08197e95b9aef0d3539145e4",
+      "name": "Deploy Paper Studio to Pages",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/g2066203208-beep/voxel-frontier/actions/runs/52671292191"
+    },
+    {
+      "id": 52671292211,
+      "head": "a6f766aca66578fe08197e95b9aef0d3539145e4",
+      "name": "Verify live thesis editor",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/g2066203208-beep/voxel-frontier/actions/runs/52671292211"
+    }
+  ]
+}

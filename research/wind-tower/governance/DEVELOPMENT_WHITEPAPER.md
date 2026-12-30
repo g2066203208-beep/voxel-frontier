@@ -1,3 +1,68 @@
+## 2026-12-30｜V32 六章学位论文与两项研究检验
+
+[工作室在线稿](https://g2066203208-beep.github.io/voxel-frontier/thesis-studio/#thesis) · [主要创新点](https://g2066203208-beep.github.io/voxel-frontier/thesis-studio/?section=6.2#thesis) · [图、表、公式与文献](https://g2066203208-beep.github.io/voxel-frontier/thesis-studio/study-v32.html) · [Word](https://g2066203208-beep.github.io/voxel-frontier/thesis-studio/downloads/V32-20261230/Thesis.docx) · [PDF](https://g2066203208-beep.github.io/voxel-frontier/thesis-studio/downloads/V32-20261230/Thesis.pdf) · [研究正文与复算指引](https://github.com/g2066203208-beep/voxel-frontier/blob/6f2d190434a652b4a2ca68ef72d0c3c71cf538b0/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/PUBLICATION.md)
+
+**对象与版本。** 10 MW 参考机组，158 m 钢—混凝土混合塔筒。题名为《风与地震荷载作用下钢—混凝土混合塔筒动力响应及结构性能研究》。保留原有题名、旧稿及早期六章入口。以 12 月 24 日工作室、12 月 28 日校阅稿、12 月 29 日归档资料和相应来源为底稿，重新组织问题、推导、对照与限制。把工况控制时刻和改型前后可比的局部应力列为两条研究主线。稿件身份为匿名学术校阅稿。没有新增原生求解、现场测量或实际机位验收，未合并 PR #42。
+
+|文件或记录|前版与本版|SHA-256|
+|---|---|---|
+|在线稿基线|V31-R52-09-T1|6d5b79ed18a3876806fad570f4d33c98b486b5f77c57736071d4e15d3067915d|
+|原题名 Word|V31-R52-09，保留|8eb6ef9cb7c07409533fb217388a864bee8ff5ddd842d8aa04aee7215029aed3|
+|原题名 PDF|V31-R52-09，157 页，保留|88f7ac37c84664c10a1bd8ba3f0c1230a186d59f5917492e9eb17e21674b8693|
+|结构稿|[V32 排印来源](https://github.com/g2066203208-beep/voxel-frontier/blob/6f2d190434a652b4a2ca68ef72d0c3c71cf538b0/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/source/manuscript.json)|146579fadb782f878fa312786609eb01db2054ec6e531de9d5d54f877080ebda|
+|在线稿|V32-20261230。含显示用目录、图源、页次和下载元数据|f12398062309db315a19802cd34913c5e25a518e0d6df8c2acf639dc9e5be4b4|
+|Word|14895902 字节，原生公式和目录域|a00535f1eacc8344a976c47737cb35f41b474951822f4cfcf52a7bb5ac86908a|
+|PDF|20530584 字节，177 页，其中正文及文献 170 页|34320d11e3697b95f307984ce5e1fc852dfcc0630b01c69ed06376cb86c7c884|
+|数值清单|[SHA256SUMS](https://github.com/g2066203208-beep/voxel-frontier/blob/6f2d190434a652b4a2ca68ef72d0c3c71cf538b0/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/SHA256SUMS)|7ae38a76ff4d09791b03b1ccfa920c269e295ad93207c3d9b6e67e0b8f3d36b2|
+|排印清单|[PUBLICATION.sha256](https://github.com/g2066203208-beep/voxel-frontier/blob/6f2d190434a652b4a2ca68ef72d0c3c71cf538b0/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/PUBLICATION.sha256)|03f0d66be4069db8d9734331a87b908c2645d42535ed43a7d1ce03431c394705|
+
+Git 版本按提交号定位。工作室基线 0ea88380ec8889825d11259fbee9cb8e0ed2822c，资料基线 5600203f6f872e37c807d47071847f4726f9f829。研究分支 6f2d190434a652b4a2ca68ef72d0c3c71cf538b0，工作室文件 a6f766aca66578fe08197e95b9aef0d3539145e4，编辑器自动核对 c36cb253ac5689f5ef8da3a7ee07b281fccce653。研究分支目录 research/wind-tower/manuscript-history/2026-12-30-hybrid-tower。复算输入范围、时钟和误差容差见[计算记录](https://github.com/g2066203208-beep/voxel-frontier/blob/6f2d190434a652b4a2ca68ef72d0c3c71cf538b0/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/REPRODUCE.md)。[研究流程](https://github.com/g2066203208-beep/voxel-frontier/blob/6f2d190434a652b4a2ca68ef72d0c3c71cf538b0/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/source/evidence/claims.md)列出已有方法、本研究增加的约束和适用边界。
+
+### 一、风震比例与多间隔读取
+
+在给定平衡态和存档时刻上，式（4-19）至（4-25）保留风、震两个弯矩向量的内积。对每个组合和每一截面，以 $q_i(s)=\lVert(1-s)\mathbf w_i+s\mathbf e_i\rVert^2$ 表示时刻 $i$ 的增量模平方。低估率上限为 $\varepsilon$ 时，保留时刻 $h$ 在给定比例区间上应满足 $(1-\varepsilon)^2q_i(s)-q_h(s)\le0$。通过二次函数的交点、端点及区间极值核查。对各工况最少用量求和，得到给定总帧数 $K$ 的最小最坏低估率 $d^\ast(K)=\min\{\varepsilon:\sum_g k_g(\varepsilon)\le K\}$。连续变化限于比例参数，时间上不外推到两个存档点之间。
+
+- [逐组对照](https://github.com/g2066203208-beep/voxel-frontier/blob/6f2d190434a652b4a2ca68ef72d0c3c71cf538b0/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/results/selection_summary.csv)、[等总量分配](https://github.com/g2066203208-beep/voxel-frontier/blob/6f2d190434a652b4a2ca68ef72d0c3c71cf538b0/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/results/allocation_summary.csv)、[独立复核](evidence/V32-20261230/allocation_verified.csv)。先登记补充比较方案再计算，属已知逐组结果后的事后研究。40 m/s 有 126 组，50 m/s 有 504 组。等距九点法共 2 179 帧，150 组超过 1%，最坏为 15.187686%。每组预算固定时重选，117 组超过 1%，最坏为 12.758135%。跨组调配 109 帧后仍读 2 179 帧，39 组超过 1%。复核 11 557 个区间，最优值夹在 1.27587734% 和 1.27590681% 之间。每组均不超过 1% 至少需 2 218 帧，逐组下界之和相同。
+- 三截面弯矩与两区监测应力按时段共同计数。应力采用含平衡态的偏应力内积，见式（4-26）。地震倍数为 0.3125～1。0.25 s 截面时刻与段内 0.05 s 应力时刻分开评估。仅据粗时刻选 1 483 段再补读时，191 组超过 1%。选取时同时计入两种间隔，从 344 430 个候选段选 1 555 段，最坏低估率 0.99686848%。630 组均达到各自的段数下界。[逐组记录](https://github.com/g2066203208-beep/voxel-frontier/blob/6f2d190434a652b4a2ca68ef72d0c3c71cf538b0/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/results/mixed_blocks.csv) · [原始时程核查](https://github.com/g2066203208-beep/voxel-frontier/blob/6f2d190434a652b4a2ca68ef72d0c3c71cf538b0/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/results/verified_mixed_raw.csv) · [空间漏峰的附加条件](https://github.com/g2066203208-beep/voxel-frontier/blob/6f2d190434a652b4a2ca68ef72d0c3c71cf538b0/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/results/whole_plate_verification.csv)。不得把段数当成帧数、求解加速比或全板所有未测位置的误差界。
+
+![图4-10　相同总量下的截面峰值低估率及帧数变化](evidence/V32-20261230/share.png)
+![图4-11　两个时间间隔下的联合选段](evidence/V32-20261230/mixed.png)
+
+### 二、法兰局部加厚及校准方向
+
+对同一厚向截线，式（5-17）取 $b=6m/h^2$。把改型引起的变化分成截面模量项、重力平衡态弯矩重分配和动力弯矩增量变化。以 59.25 s 截线 5018 为例，板厚由 100 mm 调至 103.844 mm。三项分别为 +23.039332、−20.535381 和 −1.753733 MPa。后两项抵消前一项的 96.74375%，负弯曲应力的绝对值下降 0.750219 MPa。[截线逐时量](https://github.com/g2066203208-beep/voxel-frontier/blob/6f2d190434a652b4a2ca68ef72d0c3c71cf538b0/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/results/line_terms.csv)和[面积权重](https://github.com/g2066203208-beep/voxel-frontier/blob/6f2d190434a652b4a2ca68ef72d0c3c71cf538b0/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/results/spatial_measures.csv)分别记录局部及空间变化。9 216 条截线中恒厚加厚区含 3 168 条。该时刻弯曲项幅值增大的面积占 96.19%，厚向最大等效应力增大的面积占 28.32%。
+
+- [全板改型预测](https://github.com/g2066203208-beep/voxel-frontier/blob/6f2d190434a652b4a2ca68ef72d0c3c71cf538b0/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/results/field_transfer.csv)。六层板 F103844 在 59.25、60.50、93.50 s 三个存档时刻的线性化环向应力空间均方根误差均值，直接沿用原增量为 0.156916 MPa，联合修正为 0.031869 MPa，逐分量修正为 0.027715 MPa。该组数值不支持把联合修正称为所有构造的最优方法。
+- [重选](evidence/V32-20261230/calibration_counts.csv)与[保留旧时刻](evidence/V32-20261230/calibration_locked.csv)。式（5-34）以 $V_0\subseteq L\,\mathrm{conv}\{\pm\mathbf q(i):i\in J\}$ 约束校准方向，正负方向共用同一时刻。另一组三层联动改型中，600 候选时刻的放大下界为 3.85754743。重选 20.55、21.05 和 22.80 s 三帧可达到下界。锁定原来的 9.90 和 20.85 s 时，最优补一帧仍为 3.89001056，需补 20.55 和 21.05 s 两帧。
+- [反例原表](https://github.com/g2066203208-beep/voxel-frontier/blob/6f2d190434a652b4a2ca68ef72d0c3c71cf538b0/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/results/calibration_three.csv)与[整条荷载留出](https://github.com/g2066203208-beep/voxel-frontier/blob/6f2d190434a652b4a2ca68ef72d0c3c71cf538b0/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/results/excluded_verified.csv)。两帧改为重选三帧，EQ05 内区等效应力平均绝对误差由 0.154334 降至 0.141284 MPa，两组风输入 S01_YP8 和 S02_YM8 分别由 0.108176 升至 0.150089 MPa、由 0.098901 升至 0.106273 MPa。式（5-37）和（5-38）中预测误差为传播残差与目标残差之差。两者的内积项改变，方向覆盖改善并不保证实际误差下降。见[残差分解](https://github.com/g2066203208-beep/voxel-frontier/blob/6f2d190434a652b4a2ca68ef72d0c3c71cf538b0/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/results/residual_terms.csv)。
+
+![图5-10　配对截线上的弯曲项及等效应力](evidence/V32-20261230/map.png)
+![图5-14　校准帧的凸包与方向覆盖](evidence/V32-20261230/coverage.png)
+![图5-15　误差变化分项](evidence/V32-20261230/residual.png)
+
+### 三、文献原图与核查边界
+
+35 组检索返回 1 026 条记录，按 Consensus ID 去重后 612 条，查看 144 条详情，其中有摘要 116 条。71 份 PDF 有核读位置，61 份对应文后著录。共 125 项参考文献，241 条引用与段落的对应记录。原文、作者版、摘要、题录、标准目录分开列示。[检索式](https://github.com/g2066203208-beep/voxel-frontier/blob/6f2d190434a652b4a2ca68ef72d0c3c71cf538b0/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/source/evidence/searches.csv) · [文献登记](https://github.com/g2066203208-beep/voxel-frontier/blob/6f2d190434a652b4a2ca68ef72d0c3c71cf538b0/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/source/evidence/bibliography.csv) · [逐处引用](https://github.com/g2066203208-beep/voxel-frontier/blob/6f2d190434a652b4a2ca68ef72d0c3c71cf538b0/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/source/evidence/citations.csv) · [核读页段](https://github.com/g2066203208-beep/voxel-frontier/blob/6f2d190434a652b4a2ca68ef72d0c3c71cf538b0/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/source/evidence/passages.csv) · [标准及条款](https://github.com/g2066203208-beep/voxel-frontier/blob/6f2d190434a652b4a2ca68ef72d0c3c71cf538b0/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/source/evidence/standards.csv)
+
+IEC 61400-1:2019 §11.6 印刷页 79、附录 D 印刷页 106–110 继承既有摘核记录。IEC 61400-1 和 IEC 61400-6 的 2025 合并版只核出版信息。GB 55002—2021 §4.2.1 及表 4.2.2-1、4.2.2-2 见印刷页 11、12。NB/T 11600—2024、NB/T 10907—2021 只按目录或登记范围使用。地震方向检验限于 21 对记录与给定目标谱，未据此认定场地选波合格。文献[113]中文全文和仅沿用书目的项目仍须据原文核对。未将无公开授权的全文、标准原页、私人资料和原始地震波移入公开库。
+
+图 1-2 引自 Dong、He、Zeng 等，Buildings，2025，15(20)，3786，原图 2。[DOI](https://doi.org/10.3390/buildings15203786) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。仅另拟图题及调整排印尺寸。
+
+![文献5原图2，节段混塔与过渡区](evidence/V32-20261230/dong.png)
+
+图 1-3 引自 Xing、Zhang、Tang 等，Frontiers in Built Environment，卷 11，1728006，原图 9。[DOI](https://doi.org/10.3389/fbuil.2025.1728006) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原 WebP 无损转存 PNG，另拟图题。两幅文献图只表示相应文献的模型。
+
+![文献17原图9，在役塔筒模型](evidence/V32-20261230/xing.png)
+
+### 四、计算与交付复核
+
+- 36 个 TurbSim 输入风场与 36 组 OpenFAST 输出逐项核对。12 条单边谱通过积分核对。[源记录](https://github.com/g2066203208-beep/voxel-frontier/blob/6f2d190434a652b4a2ca68ef72d0c3c71cf538b0/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/paper/data/wind_sources.csv) · [同种子配对](https://github.com/g2066203208-beep/voxel-frontier/blob/6f2d190434a652b4a2ca68ef72d0c3c71cf538b0/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/paper/data/wind_pairs.csv)。核对 36 项自动测试，简化输入重算 58 张数值表，采用全量存档时重算 68 张，不能将两数相加。表格数值相对容差为 1×10⁻⁷、绝对容差为 5×10⁻⁹。单独比对重算结果与发布表格，58 张表的 109 837 行数据、68 张表的 174 693 行数据分别对应的 CSV 文件逐字节相同，行数不含表头。完整记录及三维应力场的附加复核需具备对应归档权限。
+- 共 54 幅图。26 幅对应既有原件，26 幅由数据或确定的分析及几何步骤绘制，另有上列 2 幅获许可的文献图。未采用生成式图像。26 组矢量及位图按同一数据复绘并核验 SHA-256。72 张表，38 处表注。Word 有 104 个可编辑数学对象、123 条目录页码、478 个书签。两轮导出均为 177 页。将式（4-15）的子集约束改为等价的非隶属条件和阶乘权重，消除了原预览的符号解析错误。PDF 以原版面嵌入 104 个矢量公式和 26 幅矢量图，替换范围外像素变化为零。Word 图像最低有效分辨率 301 ppi。[排印检查](https://github.com/g2066203208-beep/voxel-frontier/blob/6f2d190434a652b4a2ca68ef72d0c3c71cf538b0/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/source/evidence/book.json) · [逐图的像素、单位、文件摘要及复绘程序](https://github.com/g2066203208-beep/voxel-frontier/blob/6f2d190434a652b4a2ca68ef72d0c3c71cf538b0/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/source/evidence/figures.csv) · [表格与表注](https://github.com/g2066203208-beep/voxel-frontier/blob/6f2d190434a652b4a2ca68ef72d0c3c71cf538b0/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/source/evidence/tables.csv) · [公式原式](https://github.com/g2066203208-beep/voxel-frontier/blob/6f2d190434a652b4a2ca68ef72d0c3c71cf538b0/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/source/evidence/equations.csv)
+- 当前稿是给定模型、实测地震记录及既有计算下的研究。未覆盖任意场地、独立实塔或全部接触状态。112 m 承托面既有资料说明原文件的软件授权标识有异常，正式学位归档前由作者与学校核实授权记录。作者、导师及学校审定信息须按学校要求补全。保留过往失败和既有研究状态。
+- 排印复查。V32 初版研究提交 5869f608968a1d620f4877f4279d0acc9042dc7b，工作室提交 ea8eb421a76b0246fb159ba572a067c241587a9c。初版 Word 的 SHA-256 为 dc91c5f4439d9e9b222490839b340ad1b93c35e73b4952535b7d6486958157e0，PDF 为 dbff23ce423cedc4fad5cae8bacc2e4a3a3f0529145119889f775ff168de5ea5。逐段对照发现 Writer 导出漏掉行末 11 个逗号、6 个句号和 2 个顿号。调整 18 段字距后复核，导出稿的这三类标点分别为 2 635、2 529 和 733 个，与 Word 逐项相符。两次 Word 的文档 XML 只有字距不同，插图、目录及图表公式页码不变。网页版 104 处行内变量按排印源标注下标。两次 V32 在线稿的章节与编辑块完全相同，桌面和手机端均测试读取初版编辑备份。
+- 公开站验收。由 GitHub 研究分支下载的两份排印件与本地逐字节相同。320 个研究及排印文件的 Git 对象身份核对一致。工作室 96 个更新文件合计 62 355 179 字节，源仓库和公开站均逐一按 SHA-256 核对。[逐文件前后值](evidence/V32-20261230/studio.csv) · [在线验收](evidence/V32-20261230/acceptance.json) · [本节证据清单](evidence/V32-20261230/SHA256SUMS)。
+- 在桌面 1 360 px 与手机 390 px 宽度下，从首页进入六章、6.2、图 4-10 与跨荷载反例，检查图表、公式、文献检索和引文返回。历史六章与 V31 编辑器独立保留。读取 V32 全文 1 257 个区块，定位码无重复，图、表、公式、文献数量与排印件相同。两种宽度分别依次触发 123 个目录按钮，焦点均到达对应标题。547 个正文交叉引用的目标均存在，54 幅插图的下载地址与显示图件相符。临时编辑仅在独立浏览器测试快照、恢复与导出，未写入公用稿。原站检查固定以 V31 为准，已改为按当前版本清单校验，并独立核对 Word 及 PDF 长度和摘要值。一次联网检查中 Node 直连 IPv6 不通，已改用页面同源下载校验，正式网址通过。新检查脚本 SHA-256 为 166204c6dec4a91be9e48e60493d334c924ae8968958f415b17da3ce46ca7c8b。
+
 ## 2026-12-15｜导师18项专项：运行荷载组合与逐节研究证据
 - main提交 f9db21925191ba29bf35b6b26fac28e7c2f67891、edbcd042f983485567c9e7ea69329dbed5516da7；正文blob 5b17f8b2ae31292cb88fb7e4b758bac662d7eed3 → e9e5edc79df41c5242e69cd22d6c4ff47e33f1ad；真实结果 a4a4df3a65c1a520b3acbccf9e9bc04d3cb5e58c、逐节矩阵 d81b7b56e795e564e0ea56d70b3ebf0a00237a6c、18项验收 f3ae30dd8e64d68b6b126e04b631f26a65d8f902、两SVG bbc40d73df58d995d56b2cac87bb27a66f0c30a0/ab37724375e176e53216054f2fe72e80b879ca95、既有工作室阅读页 e59da19b06c6f4e08e509f45bed503c6de5e5f59。回读核查：{"unique":true,"toc":true,"matrix":true,"requirements":true,"cases":true,"figures":true,"embed":true,"tables":true}。Git blob非独立SHA256。
 - 36例源统计和包络按case连接，六种子等权，额定NTM的平均弯矩矢量模组均值193.45964 MN·m、样本SD6.19543、CV3.2024%，同组峰值合弯矩均值290.48279 MN·m。不是外部风载或逐时合量均值。新增表3-25、图3-35。独立35/70单元梁有效质量达到85/90/95/97%分别需4/5/9/12阶，非详细空间模型配对验证，新增图2-8。
