@@ -225,3 +225,6 @@ body.focus .app {grid-template-columns:minmax(0,1fr)}
  .table-wrap td {min-width:0!important;padding:2pt;font-size:9pt}
  .paper-block:has(.thesis-inline-figure),tr,.v7-equation {break-inside:avoid}
 }
+
+.workbench-english{font:15px/1.65 "Times New Roman",serif;text-align:center;color:#425651;padding:.1em 2em .6em}
+.kind-reference .editable{font-size:.92em;overflow-wrap:anywhere;line-height:1.75}

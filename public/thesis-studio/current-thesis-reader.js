@@ -4,98 +4,118 @@
  const api=window.JYThesisInline;
  if(!api||api.showCurrent)return;
  const legacyShow=api.show;
- const SOURCE="./editor-data/manuscript-advisor-v31.json";
- // Intrinsic width / height reserves the figure before lazy loading on chapter jumps.
- const aspect={
-  "ch1-integrated-20261206-004": 1.9230769,
-  "ch1-integrated-20261206-012": 0.7072503,
-  "ch1-integrated-20261206-018": 1.1468591,
-  "adv31-ch1-route-fig": 1.34,
-  "r57-dimensioned-front-elevation": 0.4014337,
-  "r16-cdp-figure": 1.6153846,
-  "r57-prestress-anchorage-detail": 1.794702,
-  "v11-mesh": 1.5483871,
-  "b0219": 1.6089494,
-  "b0237": 2.6428571,
-  "b0240": 1.4927798,
-  "ml18-fig9": 1.0483871,
-  "ml18-fig10": 2.1134503,
-  "a18-modal-fig": 1.6744186,
-  "r53-mode-profile": 2.1372119,
-  "reset-m-fit": 0.7310632,
-  "reset-m-odb": 0.728972,
-  "b0332": 1.8847943,
-  "b0335": 1.7188953,
-  "b0341": 1.7188953,
-  "b0344": 0.8821605,
-  "b0346": 0.9534609,
-  "b0349": 1.7188953,
-  "b0351": 1.673172,
-  "b0354": 1.7188953,
-  "wind36-v9-freq": 2.4634146,
-  "wind-r11-006": 0.831143,
-  "wind-r11-002": 1.834188,
-  "wind-r11-004": 2.5623529,
-  "wind-r21-fig6": 2.1124744,
-  "wind36-v9-uvw": 1.6666667,
-  "wind36-v9-kaimal": 2.5,
-  "v8-012": 2.407767,
-  "v8-022": 2.679659,
-  "wind-r14-005": 1.9919192,
-  "wind-r14-007": 1.7941771,
-  "wind-r14-009": 2.0,
-  "wind-r11-008": 1.8837209,
-  "wind36-v9-sync": 1.4705882,
-  "wind36-v9-stat": 2.8947368,
-  "wind36-v9-psd": 3.0,
-  "r55-rna-009": 1.4666667,
-  "b0384": 1.9535135,
-  "v11-validation": 1.5497896,
-  "v25-wind-load-interface": 1.8,
-  "eq-r10-010": 0.9571734,
-  "eq-r10-012": 0.9571734,
-  "eq-r10-016": 1.7621551,
-  "eq-r10-024": 1.5938544,
-  "s2-wind-fig": 2.4418605,
-  "s2-seis-fig": 2.043956,
-  "a18-moment-fig": 1.8888889,
-  "v32-highwind-fig": 2.9090909,
-  "v33-tower-fig": 1.5081967,
-  "v33-seismic-fig": 1.5081967,
-  "v34-rna-map-fig": 2.4761905,
-  "v35-contribution-fig": 1.6666667,
-  "r53-spectrum-fig": 2.286578,
-  "deg26-8": 2.8947368,
-  "results-4-2": 1.2301656,
-  "v11-displacement1": 1.1268618,
-  "v11-displacement2": 1.5017112,
-  "v11-acceleration1": 1.1268618,
-  "v11-acceleration2": 1.5017112,
-  "ed10-fig-5-1": 2.0421456,
-  "v17-designfig": 2.3076923,
-  "v18-phasefig": 1.2857143,
-  "v20-intensity": 2.4242424,
-  "s3-height-fig": 1.7288136,
-  "ar18-strength-fig": 2.1621622,
-  "r52-spectrum": 1.8640674,
-  "r53-wind-native": 1.5372218,
-  "r53-eq-native": 1.5372218,
-  "r54-height-fig": 1.2020922,
-  "pairwind-plot": 1.1626617,
-  "reuse17-flange-fig1": 2.4510638,
-  "reuse17-flange-fig2": 2.4510638,
-  "reuse17-flange-fig3": 2.4510638,
-  "ret17-profile-fig": 1.4772727,
-  "ret17-plastic-fig": 1.4772727,
-  "ir17-fig6": 1.9574468,
-  "ir17-fig7": 1.9574468,
-  "ir17-fig8": 1.9574468,
-  "native18-6": 1.2857143,
-  "r52-anchor": 1.7222222,
-  "r53-flange-history": 1.5877414,
-  "r53-joint-native": 1.2857143,
-  "r53-anchor-peeq": 2.6121134
-};
+ const SOURCE="./editor-data/manuscript-advisor-v32.json";
+ const edition="V32-20261230";
+ const destination=(name,value)=>{
+  const u=new URL(location.href);
+  u.searchParams.delete("section");u.searchParams.delete("block");
+  if(value)u.searchParams.set(name,value);
+  u.hash="thesis";return u.href;
+ };
+ const localFile=path=>{
+  const url=new URL(path,location.href);
+  if(url.origin!==location.origin || !["http:","https:"].includes(url.protocol))throw Error("图件地址无效");
+  return url.href;
+ };
+ function ext(label,url,cls="original-credit"){
+  const a=E("a",cls,label);
+  a.href=url;a.rel="noopener";a.target="_blank";return a;
+ }
+ function figureBlock(b,wrap){
+  const fig=E("figure","thesis-inline-figure"),img=E("img"),caption=E("figcaption");
+  const number=b.text.match(/^图(\d+-\d+)/)[1],url=localFile(b.figure_asset);
+  const full=b.vector_asset?localFile(b.vector_asset):url;
+  img.width=b.width;img.height=b.height;
+  img.style.aspectRatio=b.width+" / "+b.height;
+  img.alt=b.text;img.loading="lazy";img.decoding="async";
+  img.addEventListener("error",()=>{wrap.dataset.figureStatus="failed";caption.append("　图件加载失败，请重新载入或查看排印版。");});
+  img.addEventListener("load",()=>{wrap.dataset.figureStatus="loaded";});
+  img.src=url;
+  const link=ext("",full,"original-figure");
+  link.title=b.vector_asset?"放大查看矢量图":"放大查看原图";
+  link.append(img);
+  caption.append(E("span","fig-title",b.text));
+  if(b.en){const english=E("span","en-caption","Fig. "+number+"  "+b.en);english.lang="en";caption.append(english);}
+  const links=E("span","fig-links");
+  links.append(ext(b.vector_asset?"矢量图":"查看原图",full));
+  const dl=E("a","original-credit","下载 "+b.figure_asset.split(".").pop().toUpperCase());
+  dl.href=url;dl.download="Fig-"+number+"."+b.figure_asset.split(".").pop();links.append(dl);
+  links.append(ext("图源与说明","./study-v32.html?figure="+number));
+  if(b.credit_source){
+   links.append(ext("原文",b.credit_source),ext("出版方原图",b.publisher_image),ext("CC BY 4.0","https://creativecommons.org/licenses/by/4.0/"));
+  }
+  caption.append(links);fig.append(link,caption);wrap.append(fig);return wrap;
+ }
+ function reference(b,wrap){
+  const p=E("p","reference-row");
+  const m=b.text.match(/https?:\/\/\S+|(?<=DOI: )10\.\d{4,9}\/\S+/);
+  if(!m)p.textContent=b.text;
+  else{
+   const v=m[0].replace(/[.。]+$/,"");
+   p.append(b.text.slice(0,m.index),ext(v,v.startsWith("http")?v:"https://doi.org/"+v,"ref-source"),b.text.slice(m.index+v.length));
+  }
+  const number=b.text.match(/^\[(\d+)\]/);
+  if(number)p.append("　",ext("引文与依据","./study-v32.html?reference="+number[1]+"#index","citation-audit"));
+  wrap.append(p);return wrap;
+ }
+ function crosslinks(body,blocks){
+  const index=new Map();
+  const elements=new Map([...body.querySelectorAll("[data-block-id]")].map(n=>[n.dataset.blockId,n]));
+  for(const b of blocks){
+   if(b.kind==="figure"||b.kind==="caption")index.set(b.text.split("　")[0],b.id);
+   if(b.kind==="reference")index.set(b.text.split("]")[0]+"]",b.id);
+   if(b.equation_label)index.set("式（"+b.equation_label+"）",b.id);
+   if(b.kind==="h2"||b.kind==="h3")index.set("第"+b.text.split(" ")[0]+"节",b.id);
+  }
+  const match=/\[\d+(?:[,\-–]\d+)*\]|(?:图|表)\d+-\d+|式（\d+-\d+）|第\d+(?:\.\d+)+节/g;
+  function point(label,id){
+   if(!id)return label;
+   const a=E("a","thesis-crosslink",label);
+   a.href=destination("block",id);a.dataset.target=id;
+   a.title="转至"+(elements.get(id)?.innerText?.trim().slice(0,38)||label);
+   return a;
+  }
+  for(const node of body.querySelectorAll('[data-block-kind="text"] > p:not(.reference-row),td,.fig-title')){
+   let v=node.textContent,o=0;
+   const frag=document.createDocumentFragment();
+   for(const m of v.matchAll(match)){
+    const label=m[0],prefix=v.slice(0,m.index);
+    if(prefix.endsWith("原")||node.classList.contains("fig-title")&&!m.index)continue;
+    frag.append(v.slice(o,m.index));
+    if(label[0]==="["){
+     const s=E(/(?:文献|见|资料|式)$/.test(prefix)||node.tagName==="TD"?"span":"sup");
+     for(const token of label.split(/(\d+)/))if(token)s.append(point(token,index.get("["+token+"]")));
+     frag.append(s);
+    }else frag.append(point(label,index.get(label)));
+    o=m.index+label.length;
+   }
+   if(o){frag.append(v.slice(o));node.replaceChildren(frag);}
+  }
+ }
+
+ function evidenceNav(body,headings){
+  const notes=[
+   ["v32-6-end-015","选时与误差",[
+    ["等帧数对照","4.6.3"],["联合选段","4.6.4"],["空间遗漏","4.6.5"],["图 4-10","./study-v32.html?figure=4-10#index"],["复算结果","https://github.com/g2066203208-beep/voxel-frontier/blob/5869f608968a1d620f4877f4279d0acc9042dc7b/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/results/allocation_verified.csv"]
+   ]],
+   ["v32-6-end-019","改型与校准",[
+    ["加厚区分布","5.4.6"],["校准帧数","5.5.5"],["跨荷载反例","5.5.6"],["表 5-22","./study-v32.html?table=5-22#index"],["文献对照","https://github.com/g2066203208-beep/voxel-frontier/blob/5869f608968a1d620f4877f4279d0acc9042dc7b/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/source/evidence/claims.md"]
+   ]]
+  ];
+  for(const [id,topic,refs] of notes){
+   const target=body.querySelector("#current-"+id);if(!target)continue;
+   const subnav=E("nav","evidence-strip");subnav.setAttribute("aria-label",topic+"的对照材料");
+   subnav.append(E("b","",topic));
+   for(const [label,key] of refs){
+    if(/^[0-9]/.test(key)){
+     const link=E("a","",label);
+     link.href=destination("section",key);link.dataset.target=headings.find(h=>h.text.startsWith(key+" ")).id;
+     subnav.append(link);
+    }else subnav.append(ext(label,key,"evidence-anchor"));
+   }
+   target.append(subnav);
+  }
+ }
  const chapterIds=["01","02","03","04","05","06"];
  function E(tag,cls,text){const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=String(text);return n;}
  function currentBlock(b){
@@ -116,38 +136,24 @@
   if(b.equation_latex){
    const line=E("div","current-equation"),formula=E("div","current-equation-formula"),label=E("span","current-equation-label",b.equation_label?"（"+b.equation_label+"）":"");
    formula.dataset.latex=b.equation_latex;
-   if(window.katex){try{window.katex.render(b.equation_latex,formula,{throwOnError:true,displayMode:true,output:"htmlAndMathml",trust:false});}catch(error){formula.textContent=b.equation_latex;formula.classList.add("equation-render-error");console.error("CURRENT_EQUATION_ERROR",b.id,error.message);}}
+   if(window.katex){try{window.katex.render(b.equation_latex,formula,{throwOnError:true,displayMode:true,output:"htmlAndMathml",trust:false,strict:"ignore"});}catch(error){formula.textContent=b.equation_latex;formula.classList.add("equation-render-error");console.error("CURRENT_EQUATION_ERROR",b.id,error.message);}}
    else{formula.textContent=b.equation_latex;formula.classList.add("equation-render-error");}
    line.append(formula,label);wrap.append(line);return wrap;
   }
-  if(b.figure_asset){
-   const fig=E("figure","thesis-inline-figure"),img=E("img"),caption=E("figcaption","",b.text||b.figure_caption_match||"");
-   const mirrors={"ch1-integrated-20261206-012":"dong-fig2.jpg","ch1-integrated-20261206-018":"xing-fig9.png"};
-   const local=mirrors[b.id];
-   const url=new URL(local?"./thesis-figures/V31-R52-06/"+local:b.figure_asset,location.href);
-   if(!["http:","https:"].includes(url.protocol))throw Error("Unsafe figure source: "+b.id);
-   if(aspect[b.id])img.style.aspectRatio=String(aspect[b.id]);
-   img.src=url.href;img.alt=b.text||b.figure_caption_match||b.id;img.loading="lazy";img.decoding="async";
-   img.addEventListener("error",()=>{wrap.dataset.figureStatus="failed";caption.append(document.createTextNode("［原图加载失败，未使用替代图］"));});
-   img.addEventListener("load",()=>{wrap.dataset.figureStatus="loaded";});
-   const link=E("a","original-figure");
-   link.href=url.href;link.target="_blank";link.rel="noopener";
-   link.title="在新窗口放大查看原图";
-   if(local==="dong-fig2.jpg")link.classList.add("word-crop");
-   link.append(img);
-   if(local){
-    const credit=E("a","original-credit","出版方原图 ↗");
-    credit.href=b.figure_asset;credit.rel="noopener";credit.target="_blank";caption.append("　",credit);
-   }
-   fig.append(link,caption);wrap.append(fig);return wrap;
-  }
+  if(b.figure_asset)return figureBlock(b,wrap);
+  if(b.kind==="reference")return reference(b,wrap);
   const kind={h1:"h2",h2:"h3",h3:"h4"}[b.kind];
   const node=E(kind||"p",kind?"thesis-"+kind:b.kind==="caption"?"caption":"",b.text||"");
+  if(b.kind==="caption" && b.en){
+   const english=E("span","en-caption","Table "+b.text.match(/\d+-\d+/)[0]+"  "+b.en);
+   english.lang="en";node.append(english);
+  }
+  if(b.role==="note"||/^注[　： ]/.test(b.text))wrap.classList.add("table-note");
   if(b.kind==="text" && /^\[\d+\]/.test(b.text))node.className="reference-row";
   if(b.kind==="text" && b.text?.includes("\n")){
    for(const part of b.text.split(/\n+/).filter(Boolean))wrap.append(E("p","",part));
   }else wrap.append(node);
-  if(b.has_math||b.has_media)wrap.append(E("small","thesis-source-line","此区块原稿含非文字对象；未取得独立图件或公式时不生成替代内容。"));
+
   return wrap;
  }
  async function loadCurrent(content){
@@ -158,7 +164,7 @@
   if(chapters.map(c=>c.id).join(",")!==chapterIds.join(","))throw Error("当前六章目录不完整");
   const digest=crypto.subtle?Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256",bytes)),x=>x.toString(16).padStart(2,"0")).join(""):null;
   const version=doc.online_revision?.version||"当前在线稿";
-  if(version!=="V31-R52-09-T1")throw Error("发布正在切换，请刷新后再读");
+  if(version!==edition)throw Error("发布正在切换，请刷新后再读");
 
   const front=doc.chapters.find(c=>c.id==="front").blocks;
   const headings=chapters.flatMap(c=>c.blocks.filter(b=>["h1","h2","h3"].includes(b.kind)));
@@ -172,13 +178,25 @@
   for(const i of [1,0,3])meta.append(stamp(E("span","",front[i].text),front[i]));
   meta.append(E("span","",version));
   title.append(meta,stamp(E("h1","",front[2].text),front[2]));
+  const zh=title.querySelector("h1");
+  const segments=["风与地震荷载作用下","钢—混凝土混合塔筒","动力响应及结构性能研究"];
+  if(zh.textContent===segments.join(""))zh.replaceChildren(...segments.map(t=>E("span","",t)));
+  const en=E("div","title-english",doc.title_en);en.lang="en";title.append(en);
+  const route=E("nav","result-links");
+  route.setAttribute("aria-label","研究内容定位");
+  const entriesToVisit=[["4.6","4.6　风震组合选时"],["5.4.6","5.4.6　加厚区应力"],["5.5","5.5　改型校准"],["6.2","6.2　两项创新"]];
+  for(const [section,label] of entriesToVisit){
+   const el=E("a","",label),target=headings.find(h=>h.text.startsWith(section+" "));
+   el.href=destination("section",section);el.dataset.target=target.id;route.append(el);
+  }
+  title.append(route);
   const toolbar=E("nav","reader-jump");
   toolbar.setAttribute("aria-label","论文阅读导航");
   const select=E("select");
   select.setAttribute("aria-label","跳转至章节或小节");
   const begin=E("button","","回到题名");begin.type="button";
   const go=node=>{
-   if(!node)return;
+   if(!node||!node.isConnected)return;
    node.scrollIntoView({block:"start",behavior:"instant"});
    node.tabIndex=-1;
    node.focus({preventScroll:true});
@@ -194,7 +212,7 @@
   select.onchange=()=>go(document.getElementById("current-"+select.value));
   entries.forEach((entry,i)=>{
    const target=headings[i],button=stamp(E("button","toc-"+target.kind,entry.text.trim()),entry);
-   button.type="button";
+   button.type="button";button.append(E("span","folio",target.folio));
    button.onclick=()=>{
     toc.open=false;select.value=target.id;
     go(document.getElementById("current-"+target.id));
@@ -225,6 +243,8 @@
    }
    section.append(article);body.append(section);
   }
+  crosslinks(body,chapters.flatMap(c=>c.blocks));
+  evidenceNav(body,headings);
   content.replaceChildren(title,toolbar,abstracts,body);
   content.dataset.manuscriptSource=SOURCE;
   content.dataset.manuscriptVersion=version;
@@ -234,6 +254,7 @@
   const scrollables=[...body.querySelectorAll(".thesis-table-wrap,.current-equation-formula")];
   const resize=new ResizeObserver(()=>{
    if(!body.isConnected){resize.disconnect();return;}
+   if(!body.offsetWidth)return;
    for(const element of scrollables){
     const overflow=element.scrollWidth>element.clientWidth+2;
     if(!element.closest(".current-manuscript-block").querySelector(".slide-note")){
@@ -245,19 +266,72 @@
    }
   });
   resize.observe(body);
-  const navItems=new Map([...select.options].map(o=>[o.value,document.getElementById("current-"+o.value)]));
+  const blocks=new Map([...content.querySelectorAll("[data-block-id]")].map(n=>[n.dataset.blockId,n]));
+  const sectionById=new Map();
+  const bySection=new Map();
+  for(const [i,c] of chapters.entries()){
+    for(const b of c.blocks){
+      let s=null;
+      if(b.kind==="h1")s=b.text==="参考文献"?"references":String(i+1);
+      else if(b.kind==="h2"||b.kind==="h3")s=b.text.split(" ")[0];
+      if(s){bySection.set(s,b.id);sectionById.set(b.id,s);}
+    }
+  }
+  function urlFor(id){const key=sectionById.get(id);return key?destination("section",key):destination("block",id);}
+  const jump=id=>{
+   if(!id)go(title);
+   const n=blocks.get(id);if(!n)return;
+   if(content.closest("[hidden]"))return;
+   go(n);
+   if(headingIds.has(id))select.value=id;
+  };
+  const headingIds=new Set([...select.options].map(item=>item.value));
+  const visit=(id,source)=>{
+    if(!document.contains(content))return;
+    if(source)history.replaceState(history.state,"",urlFor(source));
+    const url=id?urlFor(id):destination("block","");
+    if(url!==location.href)history.pushState(null,"",url);
+    toc.open=false;
+    jump(id);
+  };
+  const openLocation=()=>{
+   if(!toolbar.isConnected){window.removeEventListener("popstate",openLocation);return;}
+   if(location.hash!=="#thesis"||content.closest("[hidden]"))return;
+   const q=new URLSearchParams(location.search);
+   const id=q.get("block")||bySection.get(q.get("section"));
+   jump(id);
+  };
+  content.addEventListener("click",evt=>{
+   const a=evt.target.closest("a[data-target]");
+   if(!a||evt.button||evt.ctrlKey||evt.metaKey||evt.shiftKey||evt.altKey)return;
+   evt.preventDefault();
+   visit(a.dataset.target,a.closest(".current-manuscript-block")?.dataset.blockId);
+  });
+  begin.onclick=()=>visit(null);
+  select.onchange=()=>visit(select.value);
+  [...contents.children].forEach((item,i)=>{item.onclick=()=>visit(headings[i].id);});
+  window.addEventListener("popstate",openLocation);
+  const navItems=new Map([...select.options].map(o=>[o.value,blocks.get(o.value)]));
   let scheduled=false;
   const sync=()=>{
    if(!toolbar.isConnected){window.removeEventListener("scroll",sync);return;}
-   if(scheduled || toc.open || !toolbar.offsetWidth)return;
+   if(scheduled||toc.open||!toolbar.offsetWidth)return;
    scheduled=true;
    requestAnimationFrame(()=>{
     let value=front[4].id;
-    for(const [id,node] of navItems){if(!node||node.getBoundingClientRect().top>175)break;value=id;}
+    for(const [id,node] of navItems){if(!node||node.getBoundingClientRect().top>177)break;value=id;}
     select.value=value;scheduled=false;
    });
   };
   window.addEventListener("scroll",sync,{passive:true});
+  const query=new URLSearchParams(location.search);
+  if(location.hash==="#thesis" && (query.get("block")||query.get("section"))){
+   // Wait for the font metrics and the horizontal overflow hints before navigating.
+   const start=location.href;
+   requestAnimationFrame(()=>document.fonts.ready.then(()=>requestAnimationFrame(()=>{
+    if(start===location.href&&toolbar.isConnected)openLocation();
+   })));
+  }
   const dismiss=event=>{
     if(!toolbar.isConnected){document.removeEventListener("pointerdown",dismiss);return;}
     if(!toc.contains(event.target))toc.open=false;

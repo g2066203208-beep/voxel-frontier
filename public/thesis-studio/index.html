@@ -18,12 +18,12 @@
   <script defer src="./vendor/katex/katex.min.js"></script>
   <script defer src="./math-typeset.js"></script>
   <script defer src="./thesis-inline.js"></script>
-  <script defer src="./current-thesis-reader.js?v=20261224-title1"></script>
+  <script defer src="./current-thesis-reader.js?v=20261230-v32-1"></script>
   <script defer src="./source-inline.js"></script>
   <script defer src="./figures.js"></script>
   <script defer src="./module-reader.js"></script>
-  <script defer src="./app.js?v=20261224-title1"></script>
-  <link rel="stylesheet" href="./thesis-reading.css?v=20261224-title1">
+  <script defer src="./app.js?v=20261230-v32-1"></script>
+  <link rel="stylesheet" href="./thesis-reading.css?v=20261230-v32-1">
 </head>
 <body>
 <div class="app-shell">
@@ -36,8 +36,9 @@
     <div class="sidebar-meta">RESEARCH WORKSPACE <span class="sidebar-meta-chip">JY</span></div>
     <nav id="nav" class="sidebar-nav"></nav>
     <div class="sidebar-bottom edition-links">
-      <a href="#thesis" data-unified-view="thesis">学位论文 · 匿名审阅稿</a>
+      <a href="#thesis" data-unified-view="thesis">学位论文 · V32 校阅稿</a>
       <a href="./manuscript-workbench.html">在线编辑论文</a>
+      <a href="./study-v32.html">本版图表与证据检索</a>
       <details><summary>模型与原始资料</summary>
           <a href="./rebar-verification/">第二章 · 配筋规范与计算验证</a>
           <a href="./r57-model-plates/">R57 塔架三维模型图版</a>
@@ -47,6 +48,9 @@
           <a href="../wind-twin.html">混塔结构可视化</a>
       </details>
       <details><summary>历史稿件与研究记录</summary>
+          <a href="./manuscript-workbench.html?version=v31">12 月 24 日 V31 在线稿</a>
+          <a href="./downloads/V31-R52-09/Thesis.pdf">12 月 20 日 V31 排印件</a>
+          <a href="./research-scope-20261224.html">12 月 24 日研究方向与方法</a>
           <a href="./novelty-review-20261202/">论文创新性查新 · 第7.2节审阅</a>
           <a href="./simplified-study-20261203/">风震简化研究 · 七章审阅稿</a>
           <a href="./manuscript-workbench.html?version=legacy">历史疲劳版论文（保留）</a>
@@ -73,12 +77,23 @@
           <div class="academic-actions"><button type="button" id="start-modules" class="btn-home">研究专题</button><button type="button" data-unified-view="evidence" class="btn-home emphasis">ERA5与地震原始数据</button><button type="button" data-unified-view="thesis" class="btn-home">阅读论文</button><button type="button" data-unified-view="figures" class="btn-home emphasis">阅读原件</button><button type="button" data-unified-view="literature" class="btn-home">参考文献</button><button type="button" data-unified-view="library" class="btn-home">文件资料</button></div>
         </header>
         <section class="current-paper" aria-labelledby="edition-title">
-          <div><div class="edition-meta">硕士学位论文　/　匿名审阅稿　·　2026.12.24（题名修订）</div>
-          <h2 id="edition-title">风与地震荷载作用下钢—混凝土混合塔筒动力响应及结构性能研究</h2>
-          <nav aria-label="论文入口"><a class="read-edition" data-unified-view="thesis" href="#thesis">在线阅读全文 <span aria-hidden="true">→</span></a>
-          <a href="./downloads/V31-R52-09/Thesis.pdf">旧版 PDF · 157 页</a>
-          <a href="./manuscript-workbench.html">进入编辑器</a><a href="./research-scope-20261224.html">研究方向与方法</a>
-          <a href="https://github.com/g2066203208-beep/voxel-frontier/issues/52">GitHub 研究记录 ↗</a></nav></div>
+          <div>
+            <div class="edition-meta">硕士专业学位论文　/　学术校阅稿　·　2026.12.30</div>
+            <h2 id="edition-title"><span>风与地震荷载作用下</span><span>钢—混凝土混合塔筒</span><span>动力响应及结构性能研究</span></h2>
+            <p class="study-description">10 MW 参考机组 · 158 m 混合塔筒　/　六章　54 幅图　72 张表　104 个公式</p>
+            <nav aria-label="论文入口">
+              <a class="read-edition" data-unified-view="thesis" href="#thesis">在线阅读全文 <span aria-hidden="true">→</span></a>
+              <a href="./?section=6.2#thesis">两项创新</a>
+              <a href="./study-v32.html">图表、公式与文献</a>
+              <a href="./manuscript-workbench.html">在线编辑</a>
+            </nav>
+            <nav aria-label="获取论文" class="edition-files">
+              <a href="./downloads/V32-20261230/Thesis.pdf" target="_blank" rel="noopener">阅读 PDF · 177 页 ↗</a>
+              <a href="./downloads/V32-20261230/Thesis.pdf" download="Thesis.pdf">下载 PDF</a>
+              <a href="./downloads/V32-20261230/Thesis.docx" download="Thesis.docx">下载 Word</a>
+              <a href="https://github.com/g2066203208-beep/voxel-frontier/blob/5869f608968a1d620f4877f4279d0acc9042dc7b/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/PUBLICATION.md">复算材料 ↗</a>
+            </nav>
+          </div>
         </section>
         <section class="primary-docs">
           <div class="section-head compact"><div><span class="section-kicker">DOCUMENTS</span><h2>原始文献</h2></div></div>
@@ -181,7 +196,9 @@
         <div id="evidence-reader" class="evidence-reader" aria-live="off"></div>
       </section>
       <section id="thesis-view" class="view unified-panel" hidden aria-label="六章学位论文全文阅读">
-        <div id="publication-status-note" aria-label="论文下载与版本"></div>
+        <div id="publication-status-note" aria-label="论文下载与版本">
+          <nav aria-label="论文下载"><a href="./downloads/V32-20261230/Thesis.pdf" target="_blank" rel="noopener">阅读 PDF</a>
+          <a href="./downloads/V32-20261230/Thesis.pdf" download>下载 PDF</a><a href="./downloads/V32-20261230/Thesis.docx" download>下载 Word</a><a href="./study-v32.html">图表与文献</a></nav></div>
         <div id="thesis-reader" class="thesis-inline-reader"></div>
       </section>
       <section id="library-view" class="view unified-panel" hidden>
@@ -218,5 +235,5 @@
     <footer class="footer"><span><strong>JIAYU WIND RESEARCH STUDIO</strong> · 湖北嘉鱼风机工作室</span><span id="release-version">v1.7.1</span></footer>
   </div>
 </div>
-<script defer src="./publication-status.js?v=20261224-title1"></script>
+<script defer src="./publication-status.js?v=20261230-v32-1"></script>
 </body></html>

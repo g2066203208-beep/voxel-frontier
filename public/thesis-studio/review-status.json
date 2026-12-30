@@ -1,22 +1,41 @@
 {
-  "schema": 2,
-  "revision": "V31-R52-09-T1",
+  "schema": 3,
+  "revision": "V32-20261230",
   "status": "anonymous_research_review",
-  "current_text": "editor-data/manuscript-advisor-v31.json",
-  "source_sha256": "6d5b79ed18a3876806fad570f4d33c98b486b5f77c57736071d4e15d3067915d",
+  "current_text": "editor-data/manuscript-advisor-v32.json",
+  "source_sha256": "f5a42e7f93cbae6e23b705b2c3f6715ff778c4c1fa855217b5acdf6c9c45cddd",
   "historical_downloads_are_current": false,
-  "current_docx_pdf_verified": false,
+  "current_docx_pdf_verified": true,
   "issue": "https://github.com/g2066203208-beep/voxel-frontier/issues/52",
-  "evidence": "https://github.com/g2066203208-beep/voxel-frontier/blob/b1c28eeb6231ff76bdcdf601f3a890237ffddb3b/research/wind-tower/manuscript-history/2026-12-20-multispeed/README.md",
-  "label_zh": "2026年12月24日题名修订，正文研究内容沿用12月20日发布版。固定Word/PDF尚未重排。",
+  "evidence": "https://github.com/g2066203208-beep/voxel-frontier/blob/5869f608968a1d620f4877f4279d0acc9042dc7b/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/PUBLICATION.md",
+  "label_zh": "六章学术校阅稿。正文、Word 和 PDF 同版。",
   "limitations": [
-    "三档风速与两类湍流构成六种风况，每种取一条风时程。42 项风震组合用于同窗比较。",
-    "同构型第二至第四阶外部基准仍缺。",
-    "代表地震输入没有完成实际场址全谱验收。",
-    "IR120 的三类作用对照限于计算模型及保存时刻。",
-    "题名修订不代表最新计算成果已经写入正文。"
+    "连续比例下的漏峰限值针对给定时刻、截面和监测点。",
+    "改型残差放大限值用于判断方向覆盖，不能保证每条荷载的实际误差下降。",
+    "地震记录用于给定模型的响应比较，工程选波需另核实际场地。"
   ],
   "downloads": [
+    {
+      "href": "./downloads/V32-20261230/Thesis.pdf",
+      "label": "排印版 PDF",
+      "detail": "177 页",
+      "bytes": 20529557,
+      "sha256": "dbff23ce423cedc4fad5cae8bacc2e4a3a3f0529145119889f775ff168de5ea5"
+    },
+    {
+      "href": "./downloads/V32-20261230/Thesis.docx",
+      "label": "可编辑 Word",
+      "detail": "原生公式和三线表",
+      "bytes": 14895668,
+      "sha256": "dc91c5f4439d9e9b222490839b340ad1b93c35e73b4952535b7d6486958157e0"
+    }
+  ],
+  "previous_ledger": "https://github.com/g2066203208-beep/voxel-frontier/blob/ccb72348544e2dd3bb34187df6e80ae150199cda/research/wind-tower/manuscript-history/2026-12-19-advisor-scope/v08/ADVISOR_REQUIREMENTS_MASTER.csv",
+  "previous_pdf": "./downloads/V31-R52-08/Thesis.pdf",
+  "download_revision": "V32-20261230",
+  "download_set_verified": true,
+  "research": "https://github.com/g2066203208-beep/voxel-frontier/tree/5869f608968a1d620f4877f4279d0acc9042dc7b/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/",
+  "historical_downloads": [
     {
       "href": "./downloads/V31-R52-09/Thesis.pdf",
       "label": "旧版论文 PDF",
@@ -53,8 +72,36 @@
       "sha256": "0c6243bbc6eb20ab9fefa05844c3003c4aea640964401d315de356b81685e769"
     }
   ],
-  "previous_ledger": "https://github.com/g2066203208-beep/voxel-frontier/blob/ccb72348544e2dd3bb34187df6e80ae150199cda/research/wind-tower/manuscript-history/2026-12-19-advisor-scope/v08/ADVISOR_REQUIREMENTS_MASTER.csv",
-  "previous_pdf": "./downloads/V31-R52-08/Thesis.pdf",
-  "download_revision": "V31-R52-09",
-  "download_set_verified": true
+  "previous_revision": "V31-R52-09-T1",
+  "book": {
+    "pages": 177,
+    "numberedPages": 170,
+    "tocFields": 123,
+    "wordBookmarks": 478,
+    "wordInternalLinks": 670,
+    "wordExternalLinks": 100,
+    "pdfInternalLinkRects": 796,
+    "pdfExternalLinkRects": 109,
+    "externalDestinations": 100,
+    "wordMinFigurePpi": 301.0,
+    "figures": 54,
+    "pdfVectorFigures": 26,
+    "vectorEquations": 104,
+    "tables": 72,
+    "references": 125,
+    "docxSHA256": "dc91c5f4439d9e9b222490839b340ad1b93c35e73b4952535b7d6486958157e0",
+    "pdfSHA256": "dbff23ce423cedc4fad5cae8bacc2e4a3a3f0529145119889f775ff168de5ea5",
+    "manuscriptSHA256": "146579fadb782f878fa312786609eb01db2054ec6e531de9d5d54f877080ebda",
+    "cacheErrors": 0,
+    "outsideChangedPages": 0,
+    "missingGlyphs": 0,
+    "minMaxPlotInkRatio": [
+      0.89449,
+      1.01239
+    ],
+    "minMaxMathInkRatio": [
+      0.82272,
+      1.3437
+    ]
+  }
 }

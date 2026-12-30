@@ -1,48 +1,37 @@
 "use strict";
-(async function loadDownloads(){
-  const box = document.getElementById("publication-status-note");
-  if (!box) return;
-  const el = (tag, text) => {
-    const element = document.createElement(tag);
-    if (text) element.textContent = text;
-    return element;
-  };
-  try {
-    const res = await fetch("./review-status.json", {cache:"no-store"});
-    if (!res.ok) throw Error("HTTP " + res.status);
-    const data = await res.json();
-    if (data.revision !== "V31-R52-09-T1" || data.download_revision !== "V31-R52-09" || !data.download_set_verified || data.downloads?.length !== 5)
-      throw Error("Version mismatch");
-    box.dataset.revision = data.revision;
-    const nav = el("nav");
-    nav.setAttribute("aria-label","论文及汇报材料");
-    for (const file of data.downloads) {
-      if (!file.href.startsWith("./downloads/" + data.download_revision + "/")) throw Error("Path mismatch");
-      const a = el("a", file.label);
-      a.href = file.href;
-      a.title = file.detail + " · " + (file.bytes/1048576).toFixed(2) + " MB";
-      if (file.href.endsWith(".pdf")) {a.target="_blank";a.rel="noopener";}
-      else a.download = file.href.split("/").pop();
-      if (file.label === "论文 PDF") a.append(el("span", " · "+file.detail));
-      nav.append(a);
-    }
-    const detail = el("details");
-    detail.append(el("summary", "版本与核查记录"));
-    detail.append(el("p",data.revision+"　"+data.label_zh+" "+data.limitations.join("")));
-    for (const [href, title] of [
-      [data.evidence,"本次研究与论文材料"],
-      [data.previous_ledger,"原导师意见台账（V31-R52-08，46 条）"],
-      [data.previous_pdf,"上版论文 PDF（V31-R52-08）"],
-      [data.issue,"GitHub 讨论记录"]
-    ]) {
-      const a = el("a", title);
-      a.href=href;a.rel="noopener";a.target="_blank";detail.append(a);
-    }
-    box.replaceChildren(el("p","当前在线稿已修订题名；下列为2026年12月20日 V31-R52-09 旧题名排印件。"),nav,detail);
-  } catch (err) {
-    box.dataset.status="unavailable";
-    const a=el("a","查看 GitHub 交付记录");
-    a.href="https://github.com/g2066203208-beep/voxel-frontier/issues/52";
-    box.replaceChildren("版本信息暂未同步。",a);
+(async function registerEdition(){
+ const box=document.getElementById("publication-status-note");
+ if(!box)return;
+ const node=(type,text)=>{const e=document.createElement(type);if(text)e.textContent=text;return e;};
+ const link=(target,name,url,download=false)=>{
+  const a=node("a",name);a.href=url;
+  if(download)a.download=url.split("/").pop();
+  else if(/^(https:)|\.pdf$/.test(url)){a.target="_blank";a.rel="noopener";}
+  target.append(a);return a;
+ };
+ try{
+  const res=await fetch("./review-status.json?v=V32-20261230",{cache:"no-store"});
+  if(!res.ok)throw Error("HTTP "+res.status);
+  const data=await res.json(),v=data.revision;
+  if(v!=="V32-20261230"||v!==data.download_revision||!data.current_docx_pdf_verified||!data.download_set_verified)throw Error("版本待同步");
+  const [pdf,word]=data.downloads;
+  const nav=node("nav");nav.setAttribute("aria-label","本版论文阅读与下载");
+  for(const file of [pdf,word])if(!file.href.startsWith("./downloads/"+v+"/Thesis.")||file.bytes<=0||!/^[a-f0-9]{64}$/.test(file.sha256))throw Error("文件待同步");
+  link(nav,"阅读 PDF · "+data.book.pages+" 页 ↗",pdf.href);
+  for(const [file,label] of [[pdf,"下载 PDF"],[word,"下载 Word"]]){
+    const a=link(nav,label,file.href,true);a.title=file.detail+" · "+(file.bytes/1048576).toFixed(1)+" MiB";
   }
+  link(nav,"图表、公式与文献","./study-v32.html");
+  link(nav,"数据与程序 ↗",data.evidence);
+  const more=node("details");more.append(node("summary","版本说明与历史稿件"));
+  more.append(node("p",v+"　"+data.label_zh+data.limitations.join("")));
+  for(const file of [pdf,word])more.append(node("p",file.label+" SHA-256　"+file.sha256));
+  link(more,"图件登记","https://github.com/g2066203208-beep/voxel-frontier/blob/5869f608968a1d620f4877f4279d0acc9042dc7b/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/source/evidence/figures.csv");link(more,"图源许可","https://github.com/g2066203208-beep/voxel-frontier/blob/5869f608968a1d620f4877f4279d0acc9042dc7b/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/source/evidence/illustrations.md");link(more,"引文对照","https://github.com/g2066203208-beep/voxel-frontier/blob/5869f608968a1d620f4877f4279d0acc9042dc7b/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/source/evidence/citations.csv");
+  more.append(node("p","2026 年 12 月 24 日 V31 在线稿与 12 月 20 日排印件"));
+  link(more,"打开 V31","./manuscript-workbench.html?version=v31");
+  for(const f of data.historical_downloads)link(more,f.label,f.href,!f.href.endsWith(".pdf"));
+  more.append(node("p","旧版资料"));
+  link(more,"导师意见记录",data.previous_ledger);link(more,"V31-R52-08 排印版",data.previous_pdf);link(more,"GitHub 研究记录",data.issue);
+  box.replaceChildren(nav,more);box.dataset.revision=v;box.dataset.status="ready";
+ }catch(error){box.dataset.status="unavailable";box.append(node("p","版本说明暂未载入。"));}
 })();

@@ -7,25 +7,32 @@
 const $=id=>document.getElementById(id);
 const LEGACY=new URLSearchParams(location.search).get('version')==='legacy';
 const titleParts=['风与地震荷载作用下','钢—混凝土混合塔筒','动力响应及结构性能研究'];
-const RELEASE='V31-R52-09-T1';
+const PREV=new URLSearchParams(location.search).get('version')==='v31';
+const RELEASE=PREV?'V31-R52-09-T1':'V32-20261230';
+const CURRENT=!PREV&&!LEGACY;
+function enTitle(b){
+ if(!b.en)return '';
+ const no=b.text.match(/[0-9]+-[0-9]+/);
+ return (b.kind==='figure'?'Fig. ':'Table ')+(no?no[0]:'')+'  '+b.en;
+}
 const sourceIsCurrent=()=>!LEGACY&&paperVersion()===RELEASE;
 const draftKey=()=>'draft:'+state.baseSha;
 const dongID='ch1-integrated-20261206-012';
 function figurePath(b){
- if(sourceIsCurrent()){
+ if(PREV&&sourceIsCurrent()){
   if(b.id===dongID)return './thesis-figures/V31-R52-06/dong-fig2.jpg';
   if(b.id==='ch1-integrated-20261206-018')return './thesis-figures/V31-R52-06/xing-fig9.png';
  }
  return b.figure_asset;
 }
-const SOURCE=LEGACY?'./editor-data/manuscript-v8-bem.json':'./editor-data/manuscript-advisor-v31.json?v='+RELEASE;
+const SOURCE=LEGACY?'./editor-data/manuscript-v8-bem.json' :PREV?'./editor-data/manuscript-advisor-v31.json?v='+RELEASE:'./editor-data/manuscript-advisor-v32.json?v='+RELEASE;
 const PDF='./downloads/10MW-thesis-v8r9-he28-20261123.pdf';
 const WORD_PARTS=Array.from({length:15},(_,i)=>'./downloads/10MW-thesis-v8r9-he28-20261123.part'+String(i+1).padStart(2,'0')+'.bin');
 const DRIVE_WORD='https://docs.google.com/document/d/1KbJ-KUWdEdQsmjow1yFd4Vb40icm7bWL/edit';
-const REMOTE='https://api.github.com/repos/g2066203208-beep/voxel-frontier/contents/public/thesis-studio/editor-data/'+(LEGACY?'owner-published-draft.json':'owner-published-draft-advisor-v31.json');
-const REMOTE_PUBLIC='./editor-data/'+(LEGACY?'owner-published-draft.json':'owner-published-draft-advisor-v31.json');
-const STORE_KEY=LEGACY?'jy-thesis-word-editor-v1':'jy-thesis-advisor-v31';
-const DB_NAME=LEGACY?'jy-thesis-editor':'jy-thesis-editor-advisor-v31';
+const REMOTE='https://api.github.com/repos/g2066203208-beep/voxel-frontier/contents/public/thesis-studio/editor-data/'+(LEGACY?'owner-published-draft.json':PREV?'owner-published-draft-advisor-v31.json':'owner-published-draft-advisor-v32.json');
+const REMOTE_PUBLIC='./editor-data/'+(LEGACY?'owner-published-draft.json':PREV?'owner-published-draft-advisor-v31.json':'owner-published-draft-advisor-v32.json');
+const STORE_KEY=LEGACY?'jy-thesis-word-editor-v1':PREV?'jy-thesis-advisor-v31':'jy-thesis-advisor-v32';
+const DB_NAME=LEGACY?'jy-thesis-editor':PREV?'jy-thesis-editor-advisor-v31':'jy-thesis-editor-advisor-v32';
 const state={source:null,chapter:'front',patches:{},versions:[],baseSha:'',lastSaved:0,dirty:false,db:null,remoteSha:null,search:'',focusBlock:null};
 let saveTimer=null,toastTimer=null;
 const E=(tag,className,text)=>{const el=document.createElement(tag);if(className)el.className=className;if(text!==undefined)el.textContent=String(text);return el;};
@@ -67,10 +74,11 @@ function blockNode(b){const value=valueFor(b),changed=!!state.patches[b.id];if(b
 
  if(b.figure_asset){
   const fig=E('figure','thesis-inline-figure'),img=E('img'),open=E('a','figure-link');
+  if(b.width&&b.height){img.style.aspectRatio=b.width+' / '+b.height;}
   img.src=assetURL(figurePath(b));img.alt=String(value);img.loading='lazy';
   img.dataset.figure=(String(value).match(/^图\d+-\d+/)||[b.id])[0];
   open.href=img.src;open.title='放大查看 '+img.dataset.figure;
-  if(sourceIsCurrent()&&b.id===dongID)open.classList.add('dong-crop');
+  if(PREV&&sourceIsCurrent()&&b.id===dongID)open.classList.add('dong-crop');
   open.append(img);fig.append(open);wrap.append(fig);
   open.onclick=e=>{
    if(e.ctrlKey||e.metaKey)return;
@@ -84,6 +92,9 @@ function blockNode(b){const value=valueFor(b),changed=!!state.patches[b.id];if(b
  if(/^\[\d+\]/.test(String(value)))wrap.classList.add('reference');
  const edit=makeEditable(b,value,'editable',next=>{changeBlock(b.id,next);wrap.classList.toggle('edited',!!state.patches[b.id]);});if(b.id==='b0002'&&value===titleParts.join(''))edit.replaceChildren(...titleParts.map(t=>E('span','',t)));
  wrap.append(edit);
+ if(b.en){
+  const label=E('div','workbench-english',enTitle(b));label.lang='en';wrap.append(label);
+ }
  if((b.has_math||b.has_media)&&!b.figure_asset)wrap.append(E('div','media-note','本段含图件或公式，请与历史原稿核对。'));
  return wrap;
 }
@@ -146,11 +157,11 @@ figure .dong-crop img{position:absolute;top:-73.913%;left:-12.987%;width:129.870
    if(!rendered)rendered='<div class="equation-fallback">'+esc(b.equation_latex)+'（公式渲染不可用）</div>';
    return '<div class="equation"'+attr(b)+'><div class="equation-math">'+rendered+'</div><span class="equation-number">'+esc(b.equation_label?"（"+b.equation_label+"）":v)+'</span></div>';
   }
-  if(b.figure_asset){const url=assetURL(figurePath(b));return '<figure'+attr(b)+'>'+(url?'<span'+(sourceIsCurrent()&&b.id===dongID?' class="dong-crop"':'')+'><img src="'+esc(url)+'" alt="'+esc(v)+'"></span>':'<p class="note">图件地址不可用</p>')+'<figcaption>'+txt(v)+'</figcaption></figure>';}
+  if(b.figure_asset){const url=assetURL(figurePath(b));return '<figure'+attr(b)+'>'+(url?'<span'+(sourceIsCurrent()&&b.id===dongID?' class="dong-crop"':'')+'><img src="'+esc(url)+'" alt="'+esc(v)+'"></span>':'<p class="note">图件地址不可用</p>')+'<figcaption>'+txt(v)+(b.en?'<br><span lang="en">'+txt(enTitle(b))+'</span>':'')+'</figcaption></figure>';}
   if(["h1","h2","h3"].includes(b.kind))return '<'+b.kind+attr(b)+'>'+txt(v)+'</'+b.kind+'>';
   const cls=b.kind==="caption"||b.kind==="figure"?'caption':(b.style==="参考文献"||/^\[\d+\]/.test(String(v)))?'ref':/^(关键词|Keywords)\s*[:：]/i.test(String(v))?'keywords':'';
   if(['b0139','b0142'].includes(b.id))return '<div'+attr(b)+'>'+String(v).split('\n').map(line=>'<p>'+txt(line)+'</p>').join('')+'</div>';
-  return '<p'+attr(b)+(cls?' class="'+cls+'"':'')+'>'+txt(v)+'</p>';
+  return '<p'+attr(b)+(cls?' class="'+cls+'"':'')+'>'+txt(v)+(b.en?'<br><span lang="en">'+txt(enTitle(b))+'</span>':'')+'</p>';
  }
  function front(c){
   let out='<section class="cover" id="front">';
@@ -230,7 +241,7 @@ async function resetToPublished(){
  state.patches={};await persist();navigate(state.chapter);closeModal();toast('已保存快照并恢复正文。');
 }
 
-function asMarkdown(ch){const lines=[];if(ch.id!=='front'&&!ch.blocks.some(b=>b.kind==='h1'))lines.push('# '+chapterTitle(ch),'');for(const b of ch.blocks){const v=valueFor(b);if(ch.id==='front'&&b.id==='b0010'){lines.push('# '+v,'');for(const c of state.source.chapters.filter(c=>c.id!=='front'))for(const h of c.blocks.filter(x=>['h1','h2','h3'].includes(x.kind)))lines.push(' '.repeat(h.kind==='h1'?0:h.kind==='h2'?2:4)+'- '+valueFor(h));lines.push('');break;}if(b.kind==='table'){if(!v.length)continue;const esc=c=>String(c).replace(/\|/g,'\\|').replace(/\n/g,' ');lines.push('| '+v[0].map(esc).join(' | ')+' |','| '+v[0].map(()=>'---').join(' | ')+' |');v.slice(1).forEach(row=>lines.push('| '+row.map(esc).join(' | ')+' |'));lines.push('');}else{const mark=b.kind==='h1'?'# ':b.kind==='h2'?'## ':b.kind==='h3'?'### ':'';if(b.figure_asset)lines.push('!['+v+']('+new URL(figurePath(b),location.href).href+')','');if(b.equation_latex)lines.push('$$',b.equation_latex,'$$','');lines.push(mark+v,'');if((b.has_math||b.has_media)&&!b.figure_asset&&!b.equation_latex)lines.push('<!-- 该段原Word包含非文字对象：须参照原稿 -->','');}}return lines.join('\n');}
+function asMarkdown(ch){const lines=[];if(ch.id!=='front'&&!ch.blocks.some(b=>b.kind==='h1'))lines.push('# '+chapterTitle(ch),'');for(const b of ch.blocks){const v=valueFor(b);if(ch.id==='front'&&b.id==='b0010'){lines.push('# '+v,'');for(const c of state.source.chapters.filter(c=>c.id!=='front'))for(const h of c.blocks.filter(x=>['h1','h2','h3'].includes(x.kind)))lines.push(' '.repeat(h.kind==='h1'?0:h.kind==='h2'?2:4)+'- '+valueFor(h));lines.push('');break;}if(b.kind==='table'){if(!v.length)continue;const esc=c=>String(c).replace(/\|/g,'\\|').replace(/\n/g,' ');lines.push('| '+v[0].map(esc).join(' | ')+' |','| '+v[0].map(()=>'---').join(' | ')+' |');v.slice(1).forEach(row=>lines.push('| '+row.map(esc).join(' | ')+' |'));lines.push('');}else{const mark=b.kind==='h1'?'# ':b.kind==='h2'?'## ':b.kind==='h3'?'### ':'';if(b.figure_asset)lines.push('!['+v+']('+new URL(figurePath(b),location.href).href+')','');if(b.equation_latex)lines.push('$$',b.equation_latex,'$$','');lines.push(mark+v,'');if(b.en)lines.push(enTitle(b),'');if((b.has_math||b.has_media)&&!b.figure_asset&&!b.equation_latex)lines.push('<!-- 该段原Word包含非文字对象：须参照原稿 -->','');}}return lines.join('\n');}
 function exportMarkdown(all=false){const cs=all?state.source.chapters:[getChapter(state.chapter)];saveBlob('10MW混塔论文_'+(all?'全部章节':'章节'+state.chapter)+'_编辑稿.md',new Blob([cs.map(asMarkdown).join('\n\n---\n\n')],{type:'text/markdown;charset=utf-8'}));toast('已下载Markdown编辑稿');}
 function exportHTML(){saveBlob('钢—混凝土混合塔筒论文_'+paperVersion()+'_当前全文.html',new Blob([paperHTML()],{type:'text/html;charset=utf-8'}));toast('已导出当前全文；浏览器打开后可打印为PDF');}
 async function snapshot(){
@@ -278,6 +289,14 @@ async function viewHistory(){
 }
 function releaseLinks(body){
  if(!sourceIsCurrent())return;
+ if(CURRENT){
+  paragraph(body,RELEASE+' 学术校阅稿。固定下载件不包含本机后续修改。');
+  link(body,'阅读排印版 PDF · 177 页','./downloads/V32-20261230/Thesis.pdf');
+  link(body,'下载同版 PDF','./downloads/V32-20261230/Thesis.pdf',true);
+  link(body,'下载可编辑 Word','./downloads/V32-20261230/Thesis.docx',true);
+  link(body,'图表、公式与参考文献','./study-v32.html');
+  return;
+ }
  paragraph(body,'当前在线稿 '+RELEASE+' · 下列 Word/PDF 为2026年12月20日 V31-R52-09 旧题名排印件；新版请导出当前全文 HTML 或打印。');
  link(body,'查看旧版 PDF · 157 页','./downloads/V31-R52-09/Thesis.pdf');
  link(body,'下载旧版 Word','./downloads/V31-R52-09/Thesis.docx',true);
@@ -304,6 +323,11 @@ function viewSource(){
  paragraph(b,'编辑源 SHA-256');b.append(E('code','',state.baseSha));
  paragraph(b,'实时预览、HTML、Markdown 与修改备份均从本版正文和本机修改生成。');
  button(b,'保存快照并恢复当前发布正文',resetToPublished);
+ if(CURRENT){
+  paragraph(b,'排印来源 '+s.name+' · SHA-256');
+  b.append(E('code','',s.sha256));link(b,'阅读与复算指引',state.source.online_revision.evidence);
+  link(b,'V31 在线编辑稿','?version=v31#front');return;
+ }
  const old=E('details');old.append(E('summary','','历史 Word 来源'));b.append(old);
  paragraph(old,s.name);old.append(E('code','',s.sha256));link(old,'查看历史母本 PDF',PDF,true);
 }
@@ -456,7 +480,12 @@ async function init(){
   if(location.hash==='#front'||!getChapter(state.chapter))state.chapter='front';
   navigate(state.chapter);
   $('release-files').hidden=!sourceIsCurrent();
-  $('release-note').textContent=sourceIsCurrent()?'题名已修订；固定 PDF/Word 仍为旧题名版。可导出当前全文。':'本机草稿独立保存。';
+  if(PREV){
+   const files=$('release-files').querySelectorAll('a');
+   files[0].href='./downloads/V31-R52-09/Thesis.pdf';files[0].textContent='旧版 PDF ↗';files[0].title='V31 原题名排印件';
+   files[1].href='./downloads/V31-R52-09/Thesis.docx';files[1].textContent='旧版 Word ↓';files[1].title='V31 原题名排印件';
+  }
+  $('release-note').textContent=CURRENT?'V32 同版下载。本机编辑请用「导出与下载」保存。':sourceIsCurrent()?'题名已修订；固定 PDF/Word 仍为旧题名版。可导出当前全文。':'本机草稿独立保存。';
   $('source-status').textContent=paperVersion()+' · 正文指纹 '+state.baseSha.slice(0,16)+'… · '+state.source.chapters.length+' 部分';
   status(dirtyCount()?'已恢复本机草稿':'已载入 · 本机保存');
   $('autosave-time').textContent=state.lastSaved?'上次保存 '+fmt(state.lastSaved):'尚未修改';
