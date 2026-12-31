@@ -1,0 +1,17 @@
+n,test,order,cases,pool,blocks,failures,longer,shorter
+11,sampled,asc,630,2261,1544,13,0,11
+11,sampled,desc,630,2261,1546,13,2,11
+11,continuous,asc,630,2261,1555,0,0,0
+11,continuous,desc,630,2261,1556,0,1,0
+12,sampled,asc,630,2261,1545,11,0,9
+12,sampled,desc,630,2261,1547,9,1,8
+12,continuous,asc,630,2261,1555,0,0,0
+12,continuous,desc,630,2261,1556,0,1,0
+17,sampled,asc,630,2274,1546,11,0,9
+17,sampled,desc,630,2274,1548,10,2,9
+17,continuous,asc,630,2274,1555,0,0,0
+17,continuous,desc,630,2274,1556,0,1,0
+33,sampled,asc,630,2289,1549,8,0,6
+33,sampled,desc,630,2289,1551,7,2,6
+33,continuous,asc,630,2289,1555,0,0,0
+33,continuous,desc,630,2289,1556,0,1,0
