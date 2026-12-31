@@ -1,0 +1,23 @@
+{
+  "case": "G624",
+  "source": "mesh_20261226",
+  "old_sha256": "8ab1d5e0b41feef7b76d86917f24855029f011f8552e96ad72bbcd3819f1559b",
+  "new_sha256": "f3377d2fdbdf318815686165aca04c88c762294c67db5e356d4248083a9d7cb3",
+  "new_bytes": 62263509,
+  "reference_sha256": "c9b35fe1c448093203e5ba92a5346bb8ad72710997e6057221b8bba3c5575a50",
+  "reference_variant_sha256": "e389a8b7768e63cf73ccea592cf9bb39e6c1d75891b3bab087a9a48562f3680c",
+  "node_block_before": "7140d82683b6a6db6dc423a988d0c79e48be1e859cbf9ce2d84773c2ed7d66d0",
+  "node_block_after": "5883f8d14324ead7db1bd3f578b5805de00ddfe91c6aa8e1785cbb7bbf55062e",
+  "unchanged_prefix": "69ed17676191b78041ddebdb0cb493d0654dd0ff0e8814ff0d2f97ed3c1204da",
+  "unchanged_suffix": "859403ef3aa48e95ae28fc06ea821e68b944540d1b34ec79372f0d849c80528c",
+  "amplitudes": "d781423c3e6864079ba6437a0f8965bbac2633bd5503448571ba83e3d24cc47e",
+  "equilibrium_modes": "d1214b366cc7fd0684e76fdceea7b8cebcebe1b6c6353c1ef4b9bdd7babe134e",
+  "combination_step": "7779d612015b97775490b1a6b8c874ac92012e29eb0ee462b5778c8e7398d34c",
+  "n_nodes_modified": 288,
+  "steps": [
+    "PT_BALANCE",
+    "Gravity",
+    "MODAL_30",
+    "WE_114_D05"
+  ]
+}
