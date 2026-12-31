@@ -238,7 +238,7 @@ def u(v):
     return sum((1 if ord(x)>255 else (.5 if x.isdigit() else .29 if x in ' il.()' else .56)) for x in v)
 def is_note(b):return b.get('role')=='note' or b.get('text','').startswith(('注　','注：','注 '))
 overrides={
-    '1-1':[42,54,50],'1-2':[15,32,66,33],'2-9':[31,35,43,37],'3-11':[42,42,62],
+    '1-1':[42,54,50],'1-2':[15,32,66,33],'2-10':[31,35,43,37],'3-11':[42,42,62],
     '2-1':[28,66,52],'2-2':[15,26,22,23,30,30],'2-4':[19,13,23,14,25,52],
     '3-5':[24,16,23,40,43],'3-7':[12,20,43,17,18,18,18],
     '4-1':[27,45,74],'4-3':[23,21,24,24,27,27],'4-5':[56,23,23,22,22],
@@ -385,7 +385,7 @@ for para in d.paragraphs:
             sp=add(node,'w:spacing',val=tracking[key])
             node.remove(sp);node.insert_element_before(sp,'w:sz','w:szCs','w:vertAlign','w:lang')
 assert not (usedlinks.keys()-marknum.keys()),(usedlinks.keys()-marknum.keys())
-assert len(d.tables)==76 and len(d.inline_shapes)==60 and len(eqs)==107
+assert len(d.tables)==77 and len(d.inline_shapes)==62 and len(eqs)==107
 buf=io.BytesIO();d.save(buf)
 # Remove built-in Office thumbnails, timestamps and template properties.
 with zipfile.ZipFile(buf) as src,zipfile.ZipFile(dest,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=8) as out:

@@ -120,5 +120,47 @@ def zones19():
    value=float(q['C19',zz]['peak_'+a+'_MPa'])
    label(x+267.5,y+491,f'{value:.3f} MPa',fs=30,cn=False)
  export('flange19',False)
+def modes90():
+ start(1066,'有效质量较大或对塔身峰值贡献显著的整机振型')
+ d={int(v['mode']):v for v in rows('modal_heights')}
+ for i,k in enumerate([6,7,10,14,16,19]):
+  p=base64.b64encode((data/('m90_mode_%02d.png'%k)).read_bytes()).decode()
+  x=i%3*360;y=i//3*532
+  s.append(f'<image width="354" height="469.64" x="{x+3}" y="{y}" xlink:href="data:image/png;base64,'+p+'"/>')
+  label(x+180,y+508,'（'+'abcdef'[i]+'）第'+str(k)+'阶，'+num(float(d[k]['frequency_Hz']),3)+' Hz',fs=26)
+ export('modes90',False)
+def modecompare():
+ start(826,'地震作用下位移与加速度峰值的主导阶次和加速度控制高程')
+ d={(v['record'],v['metric']):v for v in rows('modal_sites')}
+ x=lambda j:92+j*47
+ vals=[1,2,7,14,16,19,23,28]
+ y=lambda v:338-35*vals.index(int(v))
+ yy=lambda h:733-3.62*(float(h)-98)
+ for q in [0,1]:
+  start_y,end_y=((73,356) if q==0 else (502,751))
+  for t in ([1,2,7,14,16,19,23,28]if not q else [100,110,120,130,140,150,160]):
+   a=(y if not q else yy)(t)
+   line(70,a,1054,a,grey,1.45)
+   label(56,a+8,t,'end',24,cn=False)
+  line(70,start_y,70,end_y);line(70,end_y,1054,end_y)
+  for v in [6.5,13.5]:line(x(v),start_y,x(v),end_y,g,1.5,'6,6')
+  for j in range(21):
+   t='FDR'[j//7]+str(j%7+1).zfill(2)
+   u,a=d[t,'U'],d[t,'Aabs']
+   top,bottom=(y(u['mode']),y(a['mode'])) if not q else (yy(a['modal_y_m']),yy(a['response_y_m']))
+   if q and abs(top-bottom)>1:line(x(j)-9,top,x(j)+9,bottom,'#9caeb4',2)
+   dot(x(j)-9,top,steel,7.5,'s');dot(x(j)+9,bottom,orange,8)
+   label(x(j),end_y+29,t,fs=21,cn=False)
+  if q==0:
+   label(12,38,'主导阶次','start',25)
+   dot(441,28,steel,7,'s');label(464,37,'相对位移','start')
+   dot(705,28,orange,8);label(728,37,'绝对加速度','start')
+   label(556,424,'（a）各记录在两个响应峰值处的最大正投影阶次',fs=25)
+  else:
+   label(12,478,'高程（m）','start',25)
+   dot(275,470,steel,7,'s');label(295,478,'主导振型最大振幅位置','start')
+   dot(710,470,orange,8);label(732,478,'绝对加速度最大位置','start')
+   label(556,818,'（b）最大环振幅与最大加速度所在高程',fs=25)
+ export('mode_compare')
 if __name__=='__main__':
- gap();native();profile();pairbars();zones19()
+ gap();native();profile();pairbars();zones19();modes90();modecompare()

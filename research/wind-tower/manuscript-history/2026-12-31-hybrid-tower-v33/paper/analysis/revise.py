@@ -14,7 +14,7 @@ def save(n,head,rows):
   w=csv.writer(f);w.writerow(head);w.writerows(rows)
 base=P(sys.argv[1]);assert hashlib.sha256(base.read_bytes()).hexdigest()=='146579fadb782f878fa312786609eb01db2054ec6e531de9d5d54f877080ebda'
 orig=json.loads(base.read_bytes());m=deepcopy(orig)
-m['online_revision']='v33-20261231';m['publication_state']='review_only'
+m['online_revision']='v33.1-20261231';m['publication_state']='review_only'
 cc=m['chapters'];B=[c['blocks'] for c in cc];add=collections.defaultdict(list)
 def b(k,tx,kind='text',**rest):
  ar=add[k];v=dict(id='v33-%s-%03d'%(k,len(ar)+1),kind=kind,text=tx,has_media=kind=='figure',has_math='equation_latex'in rest,**rest);ar.append(v);return v
@@ -186,6 +186,47 @@ for seq in B:
  for v in seq:
   if v['kind']!='reference':v['text']=re.sub(r'图5-(\d+)',lambda m:'图5-'+str(int(m[1])+(int(m[1])>=8)),v['text'])
 B[5][131:131]=add['p23']
+
+# Extract the table from physical mass fractions and actual peak projections.
+ht={int(t['mode']):t for t in read('modal_heights')}
+sites=read('modal_sites')
+assert len(sites)==42 and len(ht)==90
+u=[r for r in sites if r['metric']=='U'];a=[r for r in sites if r['metric']=='Aabs']
+assert len(u)==len(a)==21 and sum(int(r['mode'])<=2 for r in u)==19
+assert sum(int(r['mode']) in [14,16,19] for r in a)==17 and sum(int(r['same_height']) for r in a)==10
+leaders={int(t['mode']) for t in sites if int(t['mode'])>4}
+for d in 'XZ':leaders.update(sorted(range(5,91),key=lambda i:-float(ht[i]['mass_'+d+'_pct']))[:2])
+assert sorted(leaders)==[6,7,10,14,16,19,23,28]
+def pct3(x):return '<0.001' if float(x)<.001 else f'{float(x):.3f}'
+for seq in B:
+ for v in seq:
+  if v['kind']=='reference':continue
+  for field in ['text','figure_caption_match']:
+   if field in v:
+    v[field]=re.sub(r'图4-(\d+)',lambda m:'图4-'+str(int(m[1])+int(int(m[1])>=9)),v[field].replace('表2-9','表2-10'))
+k='contributors'
+para(k,'前四阶的X、Z向累计有效质量比分别为51.48%和55.54%。其中第1、2阶的塔身水平振幅在158 m处最大。图2-9中，第6、7和10阶的最大振幅出现在混凝土塔段，第14、16和19阶则分别出现在135.00、123.50和112.10 m处。这三处均位于钢塔段，最高与最低位置相差22.90 m。')
+fig(k,'2-9','原塔第6、7、10、14、16和19阶振型','Modes 6, 7, 10, 14, 16 and 19 of the original tower','modes90')
+para(k,'表2-9列出第5至90阶中各水平方向有效质量比最高的两阶，以及第4.5.3节地震响应峰值时沿峰值方向贡献最大的其余高阶振型。有效质量比表征给定方向基底运动对该阶振型的激励程度。该阶在某一高程的响应还取决于振型在当地的幅值和广义坐标的时程。')
+rows=[['阶次','频率 / Hz','周期 / s','X向占比 / %','Z向占比 / %','高程 / m']]
+for i in sorted(leaders):
+ r=ht[i];rows.append([str(i),f"{float(r['frequency_Hz']):.3f}",f"{float(r['period_s']):.3f}",pct3(r['mass_X_pct']),pct3(r['mass_Z_pct']),f"{float(r['height_m']):.2f}"])
+tbl(k,'2-9','部分高阶振型的有效质量比及塔身振幅最大处的高程','Effective mass ratios and elevations of peak tower amplitudes for selected modes',rows,[14,23,23,29,29,28],'占比为单阶有效质量与整机总质量之比。高程按72个取样环的水平振型分量合量确定。')
+B[2][86:86]=add[k]
+k='peakhigh'
+para(k,'在各阶振型中，取同一位置、同一时刻沿峰值方向正投影最大的一阶，比较21对地震记录的结果（图4-9）。位移峰值时，第1或第2阶在19对记录中贡献最大。绝对加速度峰值时，第16阶在9对记录中贡献最大，第14阶和第19阶各有4对。对给定振幅的简谐位移分量，加速度幅值与圆频率的平方成正比。因此，位移贡献较小的高频分量仍可能显著影响加速度。')
+fig(k,'4-9','21对地震记录下的峰时主导振型与加速度峰值高程','Leading modes and peak acceleration heights for 21 pairs of records','mode_compare')
+para(k,'以七度设防输入D05为例，63.440 s时，158 m处相对位移达到0.682 m，前两阶的投影之和占98.93%。48.675 s时，123.5 m处的绝对加速度达到2.734 m/s²，第16阶占55.70%，前两阶合计占3.54%，地面加速度项为−7.46%。按同一模型四个位置的双水平分量核对21 000个时刻，脉冲重建与原单震时程之间的相对二范数误差在相对位移和相对加速度中分别为2.73×10⁻⁸和1.88×10⁻⁸。计算绝对加速度时，地面项只计一次。','将各记录的加速度峰值高程与峰时主导振型的最大振幅高程逐一对照，21对记录中仅有10对一致。第19阶的塔身水平振幅在112.10 m处最大，但该阶贡献居首的F03、F04、R02和R07四对记录均在123.50 m处出现最大绝对加速度。各阶分量随高度改变幅值与方向，叠加后最大值所在的截面也会改变。')
+B[4][196:196]=add[k]
+B[6][3]['text']+='在21对地震记录中，塔身位移峰值时有19对以第1或第2阶的贡献最大，绝对加速度峰值时则有17对以第14、16或19阶的贡献最大。'
+
+for v in B[4]:
+ if v['text'].startswith('表4-19　'):v['en']='Sampling effects on peak absolute acceleration and its timing at 123.5 m'
+d5={r['metric']:r for r in read('modal_control')if r['case_id']=='NEW21_I7D_D05'}
+assert all(math.isclose(float(d5[y][q]),a,abs_tol=1e-5) for y,q,a in [('U','time_s',63.440),('U','height_m',158),('U','peak',.681988),('Aabs','time_s',48.675),('Aabs','height_m',123.50),('Aabs','peak',2.734147)])
+d5p={r['metric']:r for r in read('modal_summary') if r['record']=='D05'}
+assert all(f"{float(d5p[y][q]):.2f}"==r for y,q,r in [('U','mode_1_2_pct','98.93'),('Aabs','ground_pct','-7.46'),('Aabs','mode_1_2_pct','3.54'),('Aabs','projection_1_pct','55.70')])
+
 # Enforce sequential numbering at first use. Expand ranges before mapping to preserve their membership.
 pat=re.compile(r'\[(\d+(?:[,\-–]\d+)*)\]')
 def ids(statement):
@@ -232,8 +273,8 @@ for v in allb:
  for x,c,n in re.findall(r'(表|图|式)（?(\d+)-(\d+)',v['text']):
   if x+c+'-'+n=='表7-1' and '原表7-1'in v['text']:continue
   assert c+'-'+n in nums[x+c],(v['id'],x,c,n)
-assert sum(1 for v in allb if v['kind']=='table')==76
-assert sum(1 for v in allb if v['kind']=='figure')==59
+assert sum(1 for v in allb if v['kind']=='table')==77
+assert sum(1 for v in allb if v['kind']=='figure')==61
 assert sum(1 for v in allb if v.get('equation_label'))==107
 dump(src/'manuscript.json',m)
 print(m['online_revision'],len(allb),len(index),'Cross-references, table, figure and equation sequences verified.')

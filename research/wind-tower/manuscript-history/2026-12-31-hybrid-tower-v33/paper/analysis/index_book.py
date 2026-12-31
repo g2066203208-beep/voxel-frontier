@@ -29,13 +29,13 @@ with zipfile.ZipFile(dest/'Thesis.docx')as z:
  assert z.testzip() is None
  a=X.fromstring(z.read('word/document.xml'))
  wlist=[(int(e.attrib['cx'])/36000,int(e.attrib['cy'])/36000)for e in a.xpath('//*[local-name()="inline"]/*[local-name()="extent"]')][1:]
- assert len(wlist)==len(nm['fig'])==59
+ assert len(wlist)==len(nm['fig'])==61
  ns={'w':'http://schemas.openxmlformats.org/wordprocessingml/2006/main','m':'http://schemas.openxmlformats.org/officeDocument/2006/math','r':'http://schemas.openxmlformats.org/officeDocument/2006/relationships'}
  count=lambda expr:len(a.xpath(expr,namespaces=ns))
  targets=set(a.xpath('//w:bookmarkStart/@w:name',namespaces=ns))
  refs=a.xpath('//w:hyperlink/@w:anchor',namespaces=ns)
  assert not(set(refs)-targets)
- assert count('//w:tbl')==76 and count('//m:oMath')==107
+ assert count('//w:tbl')==77 and count('//m:oMath')==107
  wordlinks=count('//w:hyperlink[@r:id]')
  links=[l for pg in d for l in pg.get_links()]
  assert all(0<=l['page']<len(d)for l in links if l.get('kind')==fitz.LINK_GOTO)
@@ -56,6 +56,8 @@ def remap(x):
  return pat.sub(lambda t:'['+','.join(str(ids[v])for v in expand(t[1]))+']',x)
 def disp(tx):return pat.sub(lambda t:'\\'+t[0],tx)
 newinfo={
+ 'modes90':['Abaqus原生振型排版','归一振型','从原模型导出六阶振型，保留各自的图例及变形倍率。','m90_mode_06.png|m90_mode_07.png|m90_mode_10.png|m90_mode_14.png|m90_mode_16.png|m90_mode_19.png|modal_heights.csv'],
+ 'mode_compare':['按数据绘制','阶次与m','比较21对地震记录下峰时投影最大的阶次和高程，标出振型与加速度峰值位置的差异。','modal_sites.csv|modal_summary.csv|modal_control.csv|modal_crosscheck.csv'],
  'interval_check':['按数据绘制','倍率与相对低估率','比较网格内的条件响应及连续校核。','gap_curve.csv'],
  'flange19':['Abaqus原生云图排版','MPa','同一输入126 s。两行使用不同量程。峰值来自积分点。','p23_A100_C19_126_FLANGE_SOLID.png|p23_IR120_C19_126_FLANGE_SOLID.png|p23_A100_C19_126_FLANGE_SOLID_outer.png|p23_IR120_C19_126_FLANGE_SOLID_outer.png|p23_results.csv'],
  'joint_field':['Abaqus原生云图排版','MPa','平衡态与同点增量合成。下图在对应积分点上取最大主应力之差。','C96A_WE_C31.png|C96_WE_diff_C31.png'],
@@ -118,7 +120,7 @@ for c in cc:
    body.append('\n'.join([row(mtx[0]),'|'+'---|'*len(mtx[0])]+[row(r)for r in mtx[1:]]))
   else:body.append(disp(s))
 for key,rows in [('figures',fig),('tables',tab),('equations',eq)]:save(key+'.csv',rows)
-assert (len(fig),len(tab),len(eq))==(60,77,108)
+assert (len(fig),len(tab),len(eq))==(62,78,108)
 assert list(citmap)==list(range(1,128)),list(citmap)[:25]
 save('citations.csv',[read(oe/'citations.csv')[0]]+sorted(cit,key=lambda x:x[0]))
 (src/'manuscript.md').write_text('\n\n'.join(body)+'\n',encoding='utf8')
@@ -138,7 +140,7 @@ save('bibliography.csv',[bk[0]]+[bb[q]for q in sorted(bb)])
 save('passages.csv',[ph[0]]+[pr[q]for q in sorted(pr)]+extra)
 info.update(wordMinFigurePPI=min(v[18]for v in fig[1:]),vectorFigures=sum(bool(v[20])for v in fig[1:]),citationContexts=len(cit),references=len(bb),locatedPassages=len(pr),extraReading=len(extra))
 (ev/'book.json').write_text(json.dumps(info,indent=2)+'\n',encoding='utf8')
-s=(oe/'illustrations.md').read_text(encoding='utf-8-sig').replace('54幅图。26幅保留既有模型、云图与计算结果原图。26幅用脚本绘制','59幅图。28幅为既有模型、云图或计算结果及本次配对云图。29幅用脚本绘制')
-s+='\n新增图4-12和图5-13、5-14为响应数据图。图5-8、5-12保留原生Abaqus图及色标。图5-8对照同一时刻两个设计的全板及外区，积分点值另注。图5-12第二幅为同一时刻对应积分点最大主应力之差。见[排图脚本](../../paper/analysis/plots.py)。\n'
+s=(oe/'illustrations.md').read_text(encoding='utf-8-sig').replace('54幅图。26幅保留既有模型、云图与计算结果原图。26幅用脚本绘制','61幅图。29幅为既有模型、原生振型、云图及计算结果。30幅用脚本绘制')
+s+='\n新增图2-9为原生振型。图4-9、4-13和图5-13、5-14为响应数据图。图5-8、5-12保留原生Abaqus图及色标。图5-8对照同一时刻两个设计的全板及外区，积分点值另注。图5-12第二幅为同一时刻对应积分点最大主应力之差。见[排图脚本](../../paper/analysis/plots.py)。\n'
 (ev/'illustrations.md').write_text(s,encoding='utf8')
 print(info)

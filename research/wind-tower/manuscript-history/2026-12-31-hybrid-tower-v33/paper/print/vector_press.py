@@ -79,8 +79,8 @@ def drawn(name):
   c.restoreState()
  c.showPage();c.save()
  return (fitz.open(stream=buf.getvalue(),filetype='pdf'),0,'V33 SVG')
-for name in ['interval_check','joint_profile','flange_zone']:origin[name]=drawn(name)
-assert len(origin)==29
+for name in ['interval_check','joint_profile','flange_zone','mode_compare']:origin[name]=drawn(name)
+assert len(origin)==30
 figs=[v for ch in json.loads((data/'manuscript.json').read_bytes())['chapters']for v in ch['blocks']if v['kind']=='figure']
 doc=fitz.open(proof)
 ctr=0;seen=[];dropped=set()
@@ -108,7 +108,7 @@ for pn in range(1,len(doc)):
  doc.update_stream(ids[0],text)
  for _,rect,src,j in repl:
   page.show_pdf_page(rect,src,j,keep_proportion=True,overlay=True)
-assert len(seen)==len(dropped)==29 and ctr==59
+assert len(seen)==len(dropped)==30 and ctr==61
 # Remove unused thumbnail XObjects only from the original shared image dictionary.
 used={n.decode()for p in doc for n in re.findall(rb'/(Im\d+)\s+Do',p.read_contents())}
 assert not used & dropped
