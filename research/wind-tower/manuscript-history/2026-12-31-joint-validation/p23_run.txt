@@ -1,0 +1,32 @@
+open A Thu Dec 31 22:28:04 2026
+step A C19
+step A W19
+step A C09
+step A W09
+step A E07
+verified A 1250 12 0.0 0.0 Thu Dec 31 22:28:58 2026
+open A120 Thu Dec 31 22:28:58 2026
+step A120 C19
+step A120 W19
+step A120 C09
+step A120 W09
+step A120 E07
+verified A120 1250 12 0.0 0.0 Thu Dec 31 22:29:48 2026
+open B Thu Dec 31 22:29:49 2026
+step B C24
+step B C15
+step B W24
+step B W15
+verified B 1000 10 0.0 0.0 Thu Dec 31 22:30:33 2026
+open B120 Thu Dec 31 22:30:33 2026
+step B120 C24
+step B120 C15
+step B120 W24
+step B120 W15
+verified B120 1000 10 0.0 0.0 Thu Dec 31 22:31:15 2026
+open R Thu Dec 31 22:31:16 2026
+step R C11
+verified R 250 2 0.0 0.0 Thu Dec 31 22:31:31 2026
+open R120 Thu Dec 31 22:31:31 2026
+step R120 C11
+verified R120 250 2 0.0 0.0 Thu Dec 31 22:31:50 2026
