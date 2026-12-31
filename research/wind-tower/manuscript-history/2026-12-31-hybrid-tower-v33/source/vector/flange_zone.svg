@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="515" viewBox="0 0 1080 515"><title>同一时刻法兰外区最大等效应力与体积均值的变化</title><rect width="1080" height="515" fill="white"/>
+<line x1="330.33" y1="90.00" x2="330.33" y2="416.00" stroke="#d6dde1" stroke-width="1.3"/>
+<text x="330.3" y="450.0" fill="#151f28" font-family="Times New Roman" font-size="24" text-anchor="middle">−0.4</text>
+<line x1="457.00" y1="90.00" x2="457.00" y2="416.00" stroke="#d6dde1" stroke-width="1.3"/>
+<text x="457.0" y="450.0" fill="#151f28" font-family="Times New Roman" font-size="24" text-anchor="middle">−0.2</text>
+<line x1="583.67" y1="90.00" x2="583.67" y2="416.00" stroke="#151f28" stroke-width="2"/>
+<text x="583.7" y="450.0" fill="#151f28" font-family="Times New Roman" font-size="24" text-anchor="middle">0.0</text>
+<line x1="710.33" y1="90.00" x2="710.33" y2="416.00" stroke="#d6dde1" stroke-width="1.3"/>
+<text x="710.3" y="450.0" fill="#151f28" font-family="Times New Roman" font-size="24" text-anchor="middle">0.2</text>
+<line x1="837.00" y1="90.00" x2="837.00" y2="416.00" stroke="#d6dde1" stroke-width="1.3"/>
+<text x="837.0" y="450.0" fill="#151f28" font-family="Times New Roman" font-size="24" text-anchor="middle">0.4</text>
+<line x1="963.67" y1="90.00" x2="963.67" y2="416.00" stroke="#d6dde1" stroke-width="1.3"/>
+<text x="963.7" y="450.0" fill="#151f28" font-family="Times New Roman" font-size="24" text-anchor="middle">0.6</text>
+<text x="30.0" y="32.0" fill="#151f28" font-family="SimSun" font-size="24" text-anchor="start">法兰层数 / 钢塔周向 / 混凝土周向</text>
+<text x="102.0" y="74.0" fill="#151f28" font-family="SimSun" font-size="24" text-anchor="middle">网格划分</text>
+<text x="438.0" y="74.0" fill="#1e567f" font-family="SimSun" font-size="24" text-anchor="middle">体积均值</text>
+<text x="789.5" y="74.0" fill="#b34125" font-family="SimSun" font-size="24" text-anchor="middle">最大值</text>
+<text x="105.0" y="142.0" fill="#151f28" font-family="Times New Roman" font-size="28" text-anchor="middle">3 / 24 / 48</text>
+<line x1="583.67" y1="134.00" x2="384.48" y2="134.00" stroke="#1e567f" stroke-width="18"/>
+<text x="371.5" y="142.0" fill="#1e567f" font-family="Times New Roman" font-size="25" text-anchor="end">−0.315</text>
+<line x1="583.67" y1="134.00" x2="667.66" y2="134.00" stroke="#b34125" stroke-width="18"/>
+<text x="680.7" y="142.0" fill="#b34125" font-family="Times New Roman" font-size="25" text-anchor="start">+0.133</text>
+<text x="105.0" y="222.0" fill="#151f28" font-family="Times New Roman" font-size="28" text-anchor="middle">6 / 24 / 48</text>
+<line x1="583.67" y1="214.00" x2="379.07" y2="214.00" stroke="#1e567f" stroke-width="18"/>
+<text x="366.1" y="222.0" fill="#1e567f" font-family="Times New Roman" font-size="25" text-anchor="end">−0.323</text>
+<line x1="583.67" y1="214.00" x2="931.06" y2="214.00" stroke="#b34125" stroke-width="18"/>
+<text x="944.1" y="222.0" fill="#b34125" font-family="Times New Roman" font-size="25" text-anchor="start">+0.549</text>
+<text x="105.0" y="302.0" fill="#151f28" font-family="Times New Roman" font-size="28" text-anchor="middle">6 / 48 / 48</text>
+<line x1="583.67" y1="294.00" x2="376.04" y2="294.00" stroke="#1e567f" stroke-width="18"/>
+<text x="363.0" y="302.0" fill="#1e567f" font-family="Times New Roman" font-size="25" text-anchor="end">−0.328</text>
+<line x1="583.67" y1="294.00" x2="927.55" y2="294.00" stroke="#b34125" stroke-width="18"/>
+<text x="940.6" y="302.0" fill="#b34125" font-family="Times New Roman" font-size="25" text-anchor="start">+0.543</text>
+<text x="105.0" y="382.0" fill="#151f28" font-family="Times New Roman" font-size="28" text-anchor="middle">6 / 48 / 96</text>
+<line x1="583.67" y1="374.00" x2="377.53" y2="374.00" stroke="#1e567f" stroke-width="18"/>
+<text x="364.5" y="382.0" fill="#1e567f" font-family="Times New Roman" font-size="25" text-anchor="end">−0.325</text>
+<line x1="583.67" y1="374.00" x2="933.44" y2="374.00" stroke="#b34125" stroke-width="18"/>
+<text x="946.4" y="382.0" fill="#b34125" font-family="Times New Roman" font-size="25" text-anchor="start">+0.552</text>
+<line x1="267.00" y1="416.00" x2="1027.00" y2="416.00" stroke="#151f28" stroke-width="2"/>
+<text x="647.0" y="500.0" fill="#151f28" font-family="SimSun" font-size="25" text-anchor="middle">增厚后与原塔的差值（MPa）</text>
+</svg>
