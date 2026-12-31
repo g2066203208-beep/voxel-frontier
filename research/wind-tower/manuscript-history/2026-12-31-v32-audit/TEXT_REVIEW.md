@@ -2,6 +2,8 @@
 
 2026 年 12 月 31 日。对照[工作室 V32](https://github.com/g2066203208-beep/voxel-frontier/blob/a6f766aca66578fe08197e95b9aef0d3539145e4/public/thesis-studio/editor-data/manuscript-advisor-v32.json)、[旧稿 V31](https://github.com/g2066203208-beep/voxel-frontier/blob/0ea88380ec8889825d11259fbee9cb8e0ed2822c/public/thesis-studio/editor-data/latest-manuscript.json)与[固定研究包的证据表](https://github.com/g2066203208-beep/voxel-frontier/tree/6f2d190434a652b4a2ca68ef72d0c3c71cf538b0/research/wind-tower/manuscript-history/2026-12-30-hybrid-tower/source/evidence)。正文、文献著录与方法先例分开检查。未将未公开文稿传至商业查重网站。校方学位论文库和期刊库的正式检测结果仍为空。
 
+后续已补查中英文摘要、扫描页和跨页文本。扩展至 226 份资料的结果见[补查记录](TEXT_SUPPLEMENT.md)。本页保留首轮数据和方法。
+
 ## 一、文字比对
 
 范围为六章 573 个正文段落，规范化后 82 271 个汉字、字母和数字。跳过前置页、标题、独立公式与编号、表格、图题和书目。对旧稿同样提取，得到 445 段。外部资料取本地研究库的 PDF 及下载目录中按题名筛出的风电技术文件，含学位论文、期刊、报告、标准和其他技术资料，并非 224 篇已阅读全文的期刊论文。未把计算报告或学位论文旧稿当作外部对比论文。
