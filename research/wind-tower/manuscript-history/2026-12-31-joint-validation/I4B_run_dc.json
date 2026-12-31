@@ -1,0 +1,41 @@
+{
+  "native": {
+    "case": "I4B",
+    "job": "run_dc",
+    "start": "2026-12-31T20:56:49.9620944+08:00",
+    "end": "2026-12-31T20:57:52.2247062+08:00",
+    "seconds": 62.2626118,
+    "rc": 0,
+    "input": "523d019edb01c9737aff409613bc0d09f8cd9f92778e94fb9d60786da54b1e86",
+    "command": "abaqus job=run_dc input=run.inp cpus=4 memory=3200mb scratch=./scratch interactive datacheck"
+  },
+  "version": "Abaqus 2025",
+  "deck": "523d019edb01c9737aff409613bc0d09f8cd9f92778e94fb9d60786da54b1e86",
+  "DAT_warnings": 12,
+  "warning_text": [
+    "***WARNING: in keyword *ROTARYINERTIA, file \"run.inp\", line 73041: Orientation parameter is ignored while writing data to the output database. However, this does NOT affect analysis results.",
+    "***WARNING: FOR TWO-DIMENSIONAL MODELS, IF A NON-UNITY THICKNESS IS SPECIFIED FOR TWO-DIMENSIONAL SOLID ELEMENTS AND THESE ELEMENTS ARE INVOLVED IN AN INTERACTION SUCH AS CONTACT, THE SAME THICKNESS SHOULD BE SPECIFIED FOR THE OUT-OF-PLANE THICKNESS OF THE CORRESPONDING SURFACE UNDER *SURFACE INTERACTION.",
+    "***WARNING: PLEASE MAKE SURE THAT THE MESH DENSITY OF THE SECONDARY SURFACE IN THE TIE PAIR (ASSEMBLY_CSEG_31-1_SURF_TOP,ASSEMBLY_FLANGE_SOLID-1_SURF_BEARING) IS FINER THAN THE MAIN SURFACE. THE ANALYSIS MAY RUN SLOWER, MAY YIELD INACCURATE RESULTS, AND MAY REQUIRE MORE MEMORY IF THIS IS NOT THE CASE.",
+    "***WARNING: PLEASE MAKE SURE THAT THE MESH DENSITY OF THE SECONDARY SURFACE IN THE TIE PAIR (ASSEMBLY_SSEG_01-1_SURF_BOTTOM,ASSEMBLY_FLANGE_SOLID-1_SURF_TOP) IS FINER THAN THE MAIN SURFACE. THE ANALYSIS MAY RUN SLOWER, MAY YIELD INACCURATE RESULTS, AND MAY REQUIRE MORE MEMORY IF THIS IS NOT THE CASE.",
+    "***WARNING: FOR *TIE PAIR (ASSEMBLY_SSEG_02-1_SURF_BOTTOM-ASSEMBLY_SSEG_01-1_SURF_TOP), ADJUSTED NODES WITH VERY SMALL ADJUSTMENTS WERE NOT PRINTED. SPECIFY *PREPRINT,MODEL=YES FOR COMPLETE PRINTOUT.",
+    "***WARNING: FOR *TIE PAIR (ASSEMBLY_SSEG_03-1_SURF_BOTTOM-ASSEMBLY_SSEG_02-1_SURF_TOP), ADJUSTED NODES WITH VERY SMALL ADJUSTMENTS WERE NOT PRINTED. SPECIFY *PREPRINT,MODEL=YES FOR COMPLETE PRINTOUT.",
+    "***WARNING: FOR *TIE PAIR (ASSEMBLY_SSEG_04-1_SURF_BOTTOM-ASSEMBLY_SSEG_03-1_SURF_TOP), ADJUSTED NODES WITH VERY SMALL ADJUSTMENTS WERE NOT PRINTED. SPECIFY *PREPRINT,MODEL=YES FOR COMPLETE PRINTOUT.",
+    "***WARNING: STRAIN OUTPUT REQUEST LE IS NOT VALID FOR SOME ELEMENTS IN THIS ANALYSIS. THIS REQUEST IS SWITCHED TO THE STRAIN MEASURE, E.",
+    "***WARNING: STRAIN OUTPUT REQUEST LE IS NOT VALID FOR SOME ELEMENTS IN THIS ANALYSIS. THIS REQUEST IS SWITCHED TO THE STRAIN MEASURE, E.",
+    "***WARNING: Interpretation of input data is new with this release: modal dynamics step 4 is taking its velocity initial condition from the initial conditions without the CONTINUE=YES parameter",
+    "***WARNING: For 63 beam elements either the average curvature about the local 1-direction differs by more than 0.1 degrees per unit length as compared to the default curvature or the approximate integrated curvature for the entire beam differs by more than 5 degrees as compared to the approximate integrated default curvature. This may be due to a user-specified normal or due to the nodal averaging routine used by Abaqus. This difference may cause unexpected behavior of the beam and you may want to verify that the beam normals are correct for your problem. The elements have been identified in element set WarnBeamCurvature1.",
+    "***WARNING: For 129 beam elements either the average curvature about the beam tangent differs by more than 0.1 degrees per unit length as compared to the default curvature or the approximate integrated curvature for the entire beam differs by more than 5 degrees as compared to the approximate integrated default curvature. This may be due to a user-specified normal or due to the nodal averaging routine used by Abaqus. This difference may cause unexpected behavior of the beam and you may want to verify that the beam normals are correct for your problem. The elements have been identified in element set WarnBeamTwist."
+  ],
+  "matching_baseline": true,
+  "MSG_warnings": [],
+  "errors": [],
+  "dat_wall_seconds": 6,
+  "dat_sta_markers": true,
+  "log_marker": true,
+  "sha256": {
+    "dat": "4fba720ca709146894dc2bfc97be70561d047b11b75a024b02e79e0e445f9427",
+    "msg": "a672b5e547467abce0c8a8838c860c0bc933621a4cf5b2a5b5216a02c9b81f3a",
+    "log": "9397824cb53542497bdde4158ce0742b19a4f0910f11f52e46be0fc583950362"
+  },
+  "passed": true
+}

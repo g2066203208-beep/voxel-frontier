@@ -1,0 +1,22 @@
+{
+  "case": "R4B",
+  "job": "run.odb",
+  "sha256": "b81cee242bab193d4f03c8af2491b7c14d472fb5b6df1f25b60c446fa9c80087",
+  "version": "Abaqus/Standard 2025",
+  "read_only": true,
+  "unchanged": true,
+  "odb_bytes": 197328560,
+  "match_prior_arrays": false,
+  "frames": 541,
+  "element_type": "C3D8R",
+  "n_C31": 1536,
+  "plate": [
+    11761,
+    11904,
+    12994,
+    13026,
+    13458,
+    13668
+  ],
+  "archive_sha256": "c7fe76436bbdf4d30ea8d32aa1f5a59dad357f7545a25d8a610a3328f82526f3"
+}

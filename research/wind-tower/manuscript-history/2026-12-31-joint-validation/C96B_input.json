@@ -1,0 +1,32 @@
+{
+  "case": "C96B",
+  "source": "stage2_identification_20261226",
+  "old_sha256": "6d53754d00ea3ecebe7314775ef0801274d5f0bc2d063062509137cbce99e9b4",
+  "paired_unmodified_input_sha256": "6d53754d00ea3ecebe7314775ef0801274d5f0bc2d063062509137cbce99e9b4",
+  "new_sha256": "c3c273e76277d6a193549257d79de9d5f5fe8763073cdb6a79f198dc14f7649f",
+  "nodes": 1440,
+  "elements": 768,
+  "element_type": "*Element, type=C3D8R",
+  "nodes_changed": 576,
+  "common_unchanged_suffix": "072db944f78c5c7f89a901e26e1ab27b5ae6471a9c0b0e4eb82eb864ff70330b",
+  "unchanged_combination_load": "788d0e92fbc8ea4ac4eaaffb23fb4a649d41b7aea38cab297f5e9a18de867376",
+  "volume_m3": [
+    19.01687219426725,
+    19.251962917605574
+  ],
+  "mass_change_kg": 564.2177360119774,
+  "min_J": [
+    0.0027940274973855548,
+    0.0028029075449707897
+  ],
+  "max_parent_volume_residual_m3": [
+    6.938893903907228e-17,
+    8.326672684688674e-17
+  ],
+  "steps": [
+    "PT_BALANCE",
+    "Gravity",
+    "MODAL_30",
+    "WE_114_D05"
+  ]
+}

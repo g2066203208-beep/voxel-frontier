@@ -1,0 +1,17 @@
+case,model,part,coverage,peak_MPa,t_s,element,ip
+R4,A,C,full_component,32.0393033404806,59.25,648,1
+R4,A,S,full_component,129.14684142330987,59.25,70,3
+R4,A,F,six_monitored_elements_only,361.0123890177733,59.25,11904,8
+R4,A,P,full_component,1267.3262559999998,93.5,33,1
+R4,B,C,full_component,31.86081915022193,59.25,648,1
+R4,B,S,full_component,129.12075433051834,59.25,70,3
+R4,B,F,six_monitored_elements_only,361.0834259190661,60.5,11904,8
+R4,B,P,full_component,1267.397176,93.5,33,1
+I4,A,C,full_component,35.36414361005892,59.25,648,7
+I4,A,S,full_component,128.7285277073876,59.25,70,3
+I4,A,F,six_monitored_elements_only,360.11650417119785,59.25,11904,8
+I4,A,P,full_component,1268.054524,93.5,33,1
+I4,B,C,full_component,35.15772932435828,59.25,648,7
+I4,B,S,full_component,128.70712575680258,59.25,70,3
+I4,B,F,six_monitored_elements_only,360.1682622887496,59.25,11904,8
+I4,B,P,full_component,1268.127416,93.5,33,1

@@ -1,4 +1,4 @@
-param([Parameter(Mandatory)][ValidateSet('G624','G324','G648W','G648V','C96A','C96B')][string]$Case,
+param([Parameter(Mandatory)][ValidateSet('G624','G324','C96B','R4B','I4B')][string]$Case,
  [Parameter(Mandatory)][ValidateSet('run_dc','run')][string]$Job,
  [Parameter(Mandatory)][string]$Abaqus)
 $ErrorActionPreference='Stop'

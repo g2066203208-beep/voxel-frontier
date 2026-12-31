@@ -1,0 +1,35 @@
+{
+  "case": "I4B",
+  "source": "stage1_synthesis_20261226",
+  "old_sha256": "c9b35fe1c448093203e5ba92a5346bb8ad72710997e6057221b8bba3c5575a50",
+  "paired_unmodified_input_sha256": "1cc26b28046b1ee0d2bd2ed5ce24a722453a9e879b42de395f941093afe88cd3",
+  "new_sha256": "523d019edb01c9737aff409613bc0d09f8cd9f92778e94fb9d60786da54b1e86",
+  "nodes": 2160,
+  "elements": 1536,
+  "element_type": "*Element, type=C3D8I",
+  "nodes_changed": 1344,
+  "common_unchanged_suffix": "d3ccd29c9762fa0c359150efc7b61a5e6358f53f4df99f717b7f8eb07fa27d55",
+  "unchanged_combination_load": "788d0e92fbc8ea4ac4eaaffb23fb4a649d41b7aea38cab297f5e9a18de867376",
+  "volume_m3": [
+    19.01687219426725,
+    19.25196291760557
+  ],
+  "mass_change_kg": 564.2177360119689,
+  "min_J": [
+    0.0013813366954483538,
+    0.0013835194697658301
+  ],
+  "max_parent_volume_residual_m3": [
+    6.938893903907228e-17,
+    8.326672684688674e-17
+  ],
+  "steps": [
+    "PT_BALANCE",
+    "Gravity",
+    "MODAL_30",
+    "WE_114_D05"
+  ],
+  "parent_sha256": "745abf6ab2db575136ee1b27abe66d4c45abfe5df13c99c370be5c455ea62529",
+  "continuation_sha256": "7f2cfc88a8b7855b3b2ff428e2fc6c41092cc37592601ecf61b5c3599e7a219a",
+  "control_odb": "9d9f1dfda9a97b6c3459e76da10a1bdb4668e4422df97a2b8f01453707eae8c6"
+}
