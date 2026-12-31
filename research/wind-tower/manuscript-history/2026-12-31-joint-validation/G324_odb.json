@@ -1,0 +1,70 @@
+{
+  "sha256": "c41eab98aa51125ab94e1699633ef8a7e1eda7cec2b9766004b822ff6c898737",
+  "bytes": 4716338104,
+  "version": "Abaqus/Standard 2025",
+  "read_only": true,
+  "modes": 30,
+  "step": {
+    "E_D05": {
+      "frames": 421,
+      "start_s": 0.0,
+      "end_s": 104.99500274658203,
+      "increments": 20999
+    },
+    "W_114": {
+      "frames": 541,
+      "start_s": 0.0,
+      "end_s": 134.9949951171875,
+      "increments": 26999
+    },
+    "WE_114_D05": {
+      "frames": 541,
+      "start_s": 0.0,
+      "end_s": 134.9949951171875,
+      "increments": 26999
+    }
+  },
+  "part": {
+    "F": {
+      "name": "FLANGE_SOLID-1",
+      "node": 10368,
+      "element": 6912,
+      "type": [
+        "C3D8I"
+      ]
+    },
+    "C": {
+      "name": "CSEG_31-1",
+      "node": 720,
+      "element": 384,
+      "type": [
+        "C3D8R"
+      ]
+    },
+    "S": {
+      "name": "SSEG_01-1",
+      "node": 240,
+      "element": 96,
+      "type": [
+        "C3D8I"
+      ]
+    },
+    "P": {
+      "name": "PT_36X15P2-1",
+      "node": 72,
+      "element": 36,
+      "type": [
+        "T3D2"
+      ]
+    }
+  },
+  "stress": "Pa, signed increments; add Gravity once, then derive invariants",
+  "axes": "global, Y vertical",
+  "unchanged": true,
+  "integration_points": {
+    "C": 384,
+    "S": 768,
+    "F": 55296,
+    "P": 36
+  }
+}
