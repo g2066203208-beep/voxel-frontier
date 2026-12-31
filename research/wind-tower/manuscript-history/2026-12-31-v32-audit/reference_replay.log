@@ -1,0 +1,270 @@
+>>> -m unittest discover -s tests -v
+test_hidden_middle_peak (test_allocation.AllocationTest.test_hidden_middle_peak) ... ok
+test_interval_bound (test_allocation.AllocationTest.test_interval_bound) ... ok
+test_lower_no_pair_disjoint (test_allocation.AllocationTest.test_lower_no_pair_disjoint) ... ok
+test_pool_exhaustive (test_allocation.AllocationTest.test_pool_exhaustive) ... ok
+test_aligned (test_bounds.SharpBounds.test_aligned) ... ok
+test_ratio (test_bounds.SharpBounds.test_ratio) ... ok
+test_reject_inadequate (test_bounds.SharpBounds.test_reject_inadequate) ... ok
+test_robust (test_bounds.SharpBounds.test_robust) ... ok
+test_signed_energy (test_cross_load.TransferTest.test_signed_energy) ... ok
+test_target_free_pair_on_candidate_set (test_cross_load.TransferTest.test_target_free_pair_on_candidate_set) ... ok
+test_whole_load (test_cross_load.TransferTest.test_whole_load) ... ok
+test_zero_modelling_residual (test_cross_load.TransferTest.test_zero_modelling_residual) ... ok
+test_cover_lower_bound (test_envelope.TestEnvelope.test_cover_lower_bound) ... ok
+test_degenerate (test_envelope.TestEnvelope.test_degenerate) ... ok
+test_hidden_interval (test_envelope.TestEnvelope.test_hidden_interval) ... ok
+test_joint_optimality (test_envelope.TestEnvelope.test_joint_optimality) ... ok
+test_random_direct (test_envelope.TestEnvelope.test_random_direct) ... ok
+test_degenerate (test_halfcycle.MinimumRows.test_degenerate) ... ok
+test_enumerate (test_halfcycle.MinimumRows.test_enumerate) ... ok
+test_lp_and_transform (test_halfcycle.MinimumRows.test_lp_and_transform) ... ok
+test_many_directions (test_halfcycle.MinimumRows.test_many_directions) ... ok
+test_constant_curvature (test_kinematics.GeometricIdentity.test_constant_curvature) ... ok
+test_independent_quadrature (test_kinematics.GeometricIdentity.test_independent_quadrature) ... ok
+test_jump_and_tilt (test_kinematics.GeometricIdentity.test_jump_and_tilt) ... ok
+test_bending_scale (test_physics.ResponseChecks.test_bending_scale) ... ok
+test_projection_recovers_rotation (test_physics.ResponseChecks.test_projection_recovers_rotation) ... ok
+test_short_last_block (test_physics.ResponseChecks.test_short_last_block) ... ok
+test_template_prediction (test_physics.ResponseChecks.test_template_prediction) ... ok
+test_tensor_basis (test_physics.ResponseChecks.test_tensor_basis) ... ok
+test_against_every_basis_and_lp (test_pilot.DesignTests.test_against_every_basis_and_lp) ... ok
+test_coordinate_change (test_pilot.DesignTests.test_coordinate_change) ... ok
+test_exact_response_difference (test_pilot.DesignTests.test_exact_response_difference) ... ok
+test_obstruction_and_degeneracies (test_pilot.DesignTests.test_obstruction_and_degeneracies) ... ok
+test_guards (test_secant.TestSecant.test_guards) ... ok
+test_minimum (test_secant.TestSecant.test_minimum) ... ok
+test_recover_and_residual (test_secant.TestSecant.test_recover_and_residual) ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 13.097s
+
+OK
+>>> src/study.py --result-dir <AUDIT>\replayed --workers 2
+cases 50
+cases 100
+cases 150
+cases 200
+cases 250
+cases 300
+cases 350
+cases 400
+cases 450
+cases 500
+cases 550
+cases 600
+630 cases, 7261 arcs, 6308 certifying constraints
+>>> src/sensitivity.py --result-dir <AUDIT>\replayed --workers 2
+checked 50
+checked 100
+checked 150
+checked 200
+checked 250
+checked 300
+checked 350
+checked 400
+checked 450
+checked 500
+checked 550
+checked 600
+>>> src/verify_certificate.py --result-dir <AUDIT>\replayed
+Cases: 630 optimal total: 2218 lower margin: 3.684911332890728e-05 upper residual: -1.9068373938450918e-05
+>>> src/allocation.py --result-dir <AUDIT>\replayed --workers 2
+computed 100
+computed 200
+computed 300
+computed 400
+computed 500
+computed 600
+budget 1612 7.972602744795207 7.972627951366692 W50S05M_R03_000_50
+budget 2179 1.2758773388962867 1.2759068076128337 W40S01P_R01_180_40
+budget 2218 0.9974140366908556 0.9974392563297767 W50S05M_R03_180_40
+>>> src/verify_allocation.py --result-dir <AUDIT>\replayed
+{'budget': 1612, 'lower_pct': 7.972602744795207, 'upper_pct': 7.972627951366692, 'minimum_at_least': 1613, 'actual_frames': 1612, 'checked_intervals': 6193, 'max_normalized_residual': -9.202737486233983e-08}
+{'budget': 2179, 'lower_pct': 1.2758773388962867, 'upper_pct': 1.2759068076128337, 'minimum_at_least': 2181, 'actual_frames': 2179, 'checked_intervals': 11557, 'max_normalized_residual': -7.379499990751169e-08}
+{'budget': 2218, 'lower_pct': 0.9974140366908557, 'upper_pct': 0.9974392563297766, 'minimum_at_least': 2219, 'actual_frames': 2218, 'checked_intervals': 12030, 'max_normalized_residual': -3.716002653468644e-08}
+>>> src/coarse.py --result-dir <AUDIT>\replayed --workers 2
+100 checked
+200 checked
+300 checked
+400 checked
+500 checked
+600 checked
+630 0.25 s evaluations
+>>> src/mixed.py --result-dir <AUDIT>\replayed --workers 2 --reference <AUDIT>\replayed
+1 W40S01M_R01_000_30 2 639
+25 W40S01M_R05_000_30 2 21
+50 W40S01P_R02_000_40 3 18
+75 W40S01P_R06_000_50 3 209
+100 W40S02M_R03_180_30 4 74
+125 W40S02M_R07_180_40 3 52
+150 W50S01M_R04_180_50 2 15
+175 W50S01P_R02_000_30 4 81
+200 W50S01P_R06_000_40 1 105
+225 W50S02M_R03_000_50 2 100
+250 W50S02M_R07_180_30 4 92
+275 W50S02P_R04_180_40 1 11
+300 W50S03M_R01_180_50 2 76
+325 W50S03M_R06_000_30 2 185
+350 W50S03P_R03_000_40 5 80
+375 W50S03P_R07_000_50 3 54
+400 W50S04M_R04_180_30 2 16
+425 W50S04P_R01_180_40 2 538
+450 W50S04P_R05_180_50 1 13
+475 W50S05M_R03_000_30 4 45
+500 W50S05M_R07_000_40 6 238
+525 W50S05P_R04_000_50 1 9
+550 W50S06M_R01_180_30 3 557
+575 W50S06M_R05_180_40 1 12
+600 W50S06P_R02_180_50 4 168
+625 W50S06P_R07_000_30 3 345
+630 sets verified
+>>> src/verify_mixed.py --result-dir <AUDIT>\replayed --workers 2
+300
+600
+630 cases 1555 blocks 5.822482804007656e-06 -7.689479086803175e-08
+>>> src/pilot.py --result-dir <AUDIT>\replayed
+six 4 condition checks
+>>> src/calibration.py --result-dir <AUDIT>\replayed
+>>> src/check_exclusion.py --result-dir <AUDIT>\replayed
+>>> src/kinematics.py --result-dir <AUDIT>\replayed
+>>> src/spatial.py --result-dir <AUDIT>\replayed
+R01 0.3125 bounds 288 1 0 2
+R01 0.3125 sites 288 1 0 2
+R01 0.3125 scalar 288 288 288 1
+R01 0.55 bounds 288 1 0 2
+R01 0.55 sites 288 1 0 2
+R01 0.55 scalar 288 288 288 1
+R02 0.3125 bounds 596 2 2 1
+R02 0.3125 sites 596 2 2 1
+R02 0.3125 scalar 596 596 596 1
+R02 0.55 bounds 596 2 2 1
+R02 0.55 sites 596 2 2 1
+R02 0.55 scalar 596 596 596 1
+R03 0.3125 bounds 960 27 27 1
+R03 0.3125 sites 960 27 27 1
+R03 0.3125 scalar 960 960 960 1
+R03 0.55 bounds 960 19 19 1
+R03 0.55 sites 960 19 19 1
+R03 0.55 scalar 960 960 960 1
+R04 0.3125 bounds 450 3 3 1
+R04 0.3125 sites 450 3 3 1
+R04 0.3125 scalar 450 450 450 1
+R04 0.55 bounds 450 1 1 1
+R04 0.55 sites 450 1 1 1
+R04 0.55 scalar 450 450 450 1
+R05 0.3125 bounds 600 7 7 1
+R05 0.3125 sites 600 7 7 1
+R05 0.3125 scalar 600 600 600 1
+R05 0.55 bounds 600 5 5 1
+R05 0.55 sites 600 5 5 1
+R05 0.55 scalar 600 600 600 1
+R06 0.3125 bounds 401 1 0 3
+R06 0.3125 sites 401 1 0 3
+R06 0.3125 scalar 401 401 401 1
+R06 0.55 bounds 401 1 0 3
+R06 0.55 sites 401 1 0 3
+R06 0.55 scalar 401 401 401 1
+R07 0.3125 bounds 532 3 2 2
+R07 0.3125 sites 532 3 2 2
+R07 0.3125 scalar 532 532 532 1
+R07 0.55 bounds 532 3 2 2
+R07 0.55 sites 532 3 2 2
+R07 0.55 scalar 532 532 532 1
+W50S01P_R05_180_50 0.3125 bounds 600 1 1 1
+W50S01P_R05_180_50 0.3125 sites 600 1 1 1
+W50S01P_R05_180_50 0.3125 scalar 600 600 600 1
+W50S01P_R05_180_50 0.55 bounds 600 1 1 1
+W50S01P_R05_180_50 0.55 sites 600 1 1 1
+W50S01P_R05_180_50 0.55 scalar 600 600 600 1
+W50S06P_R05_180_30 0.3125 bounds 600 3 3 1
+W50S06P_R05_180_30 0.3125 sites 600 3 3 1
+W50S06P_R05_180_30 0.3125 scalar 600 600 600 1
+W50S06P_R05_180_30 0.55 bounds 600 1 1 1
+W50S06P_R05_180_30 0.55 sites 600 1 1 1
+W50S06P_R05_180_30 0.55 scalar 600 600 600 1
+wind monitor_miss_pct 15 4.858745714301493 7.0527140506643775 15
+wind time_miss_pct 15 1.0356812027708662 5.224588319516055 8
+earthquake monitor_miss_pct 7 0.6474331263195743 2.828949814968096 3
+earthquake time_miss_pct 7 0.5459873816033078 2.5939060731485886 3
+combination monitor_miss_pct 2 2.0148480107891165 2.531662719773853 2
+combination time_miss_pct 2 0.0 0 0
+>>> src/verify_spatial.py --result-dir <AUDIT>\replayed
+Certified 54 comparisons 0.9873033963538336
+>>> src/fieldspot.py --result-dir <AUDIT>\replayed
+Full-field intervals verified 44 snapshots 241 arcs.
+0.3125 ('spatial_pct', np.float64(0.48536437459159587), np.float64(7.65337714768809)) ('upper_excess_pct', np.float64(0.00712736727754848), np.float64(3.0314488706524534)) ('gap_pct', np.float64(0.6172159808080243), np.float64(10.68482601834055))
+0.55 ('spatial_pct', np.float64(0.8719066382438745), np.float64(11.864359124212188)) ('upper_excess_pct', np.float64(0.008074162237992066), np.float64(3.6623305918792814)) ('gap_pct', np.float64(1.065371035773139), np.float64(15.52668971609146))
+0.75 ('spatial_pct', np.float64(1.1353814994218836), np.float64(12.272449382891104)) ('upper_excess_pct', np.float64(0.006032112403842049), np.float64(4.007217729109791)) ('gap_pct', np.float64(1.1852828886825189), np.float64(16.279667112000887))
+1.0 ('spatial_pct', np.float64(1.3948304302833003), np.float64(13.880195371882397)) ('upper_excess_pct', np.float64(0.0), np.float64(4.440892098500626e-14)) ('gap_pct', np.float64(0.0), np.float64(0.0))
+>>> src/plate_study.py --result-dir <AUDIT>\replayed
+3168 uniform lines; 100 field checks
+>>> src/circumference.py --result-dir <AUDIT>\replayed
+tested 2880 comparisons
+>>> src/line_driver.py --result-dir <AUDIT>\replayed
+>>> src/transfer_check.py --result-dir <AUDIT>\replayed
+115 contexts, 920 estimates
+>>> src/secant.py --result-dir <AUDIT>\replayed
+115 spatial error partitions checked
+>>> src/build_tables.py --result-dir <AUDIT>\replayed
+Verified lower and upper bounds for both 630-case inventories.
+validating allocation_cases.csv
+validating allocation_frontiers.csv
+validating allocation_summary.csv
+validating allocation_verified.csv
+validating allocation_witnesses.csv
+validating arcs.csv
+validating calibration_counts.csv
+validating calibration_edges.csv
+validating calibration_locked.csv
+validating calibration_six.csv
+validating cyclic_change.csv
+validating cyclic_locations.csv
+validating cyclic_quality.csv
+validating cyclic_scores.csv
+validating driven_line_scores.csv
+validating driven_sector_scores.csv
+validating driven_series.csv
+validating excluded_verified.csv
+validating field_transfer.csv
+validating fieldspot.csv
+validating fieldspot_proof.csv
+validating height_diagnostic.csv
+validating height_shares.csv
+validating height_static.csv
+validating joint.csv
+validating joint_witness.csv
+validating line_predictions.csv
+validating line_terms.csv
+validating method_summary.csv
+validating mixed_blocks.csv
+validating mixed_witness.csv
+validating operating.csv
+validating operating_frame_sets.csv
+validating operating_segments.csv
+validating pilot_six_basis.csv
+validating pilot_six_scores.csv
+validating pilot_six_series.csv
+validating plate_margin.csv
+validating plate_zones.csv
+validating robustness.csv
+validating sampling.csv
+validating scenarios.csv
+validating secant_error.csv
+validating selection_summary.csv
+validating site_support.csv
+validating spatial_measures.csv
+validating spatial_prediction.csv
+validating strip_diagnostic.csv
+validating structure_summary.csv
+validating transfer_descriptors.csv
+validating transfer_details.csv
+validating uniform_lines.csv
+validating verification.csv
+validating verified_mixed.csv
+validating whole_plate.csv
+validating whole_plate_verification.csv
+validating whole_plate_witness.csv
+validating witnesses.csv
+Verified 58 reproduced tables.
+Complete in 472.3 seconds.
