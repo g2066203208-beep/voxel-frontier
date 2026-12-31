@@ -1,0 +1,29 @@
+<AUDIT>\spectra_lib\pyrotd\__init__.py:5: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import get_distribution
+R01 input steps 14380
+R02 input steps 29767
+R03 input steps 48000
+R04 input steps 22500
+R05 input steps 30000
+R06 input steps 20020
+R07 input steps 26584
+newmark_pct R06 19 -0.33604346226508985
+pyrotd_pct R01 19 0.07497582573021688
+tail_pct R01 1 0.0
+mode 70 0.0
+T_s 70 0.0
+n_record 70 0.0
+n_fft 70 0.0
+damping 70 0.0
+foh_50 70 0.0
+foh_100 70 1.7763568394002505e-15
+foh_X 70 0.0
+foh_Z 70 0.0
+newmark_50 70 2.220446049250313e-16
+pyrotd_50 70 3.552713678800501e-15
+newmark_pct 70 2.220446049250313e-14
+pyrotd_pct 70 4.440892098500626e-14
+tail_50 70 0.0
+fft_tail_50 70 3.552713678800501e-15
+tail_pct 70 0.0
+verified 70 record-period pairs

@@ -1,0 +1,9 @@
+direct_check absolute_error_max ('W01', 'increment_MPa') 1.697772478337356e-05 2.99999999811007e-05 1.302227519772714e-05
+direct_check relative_to_max_pct ('W01', 'increment_MPa') 4.069681357379092e-06 7.191213322295276e-06 3.121531964916184e-06
+direct_check sign_flipped_max ('W01', 'total_VM_MPa') 1142.6064149405802 1142.606432189508 1.7248927861146512e-05
+direct_peaks reconstructed_monitor ('W01', 'outer') 571.3032100564735 571.3032273054014 1.7248927861146512e-05
+Traceback (most recent call last):
+  File "<AUDIT>\direct_verify.py", line 168, in <module>
+    assert all(v['passed'] for v in audit)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
