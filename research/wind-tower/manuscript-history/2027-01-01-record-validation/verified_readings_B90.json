@@ -1,0 +1,19 @@
+{
+ "folder": "WT52_J31_20270101",
+ "checks": "Google Drive files.get -> title, parent, size, sha256Checksum, not shared. Ordered numbered parts concatenate to named file.",
+ "receipts": [
+  {
+   "name": "B90_readings.zip",
+   "verified": true,
+   "bytes": 12368955,
+   "sha256": "4c847c9503fac800bd3c46ed93968751e35e4651716f050931235be79879db41",
+   "parts": [
+    {
+     "name": "B90_readings.zip",
+     "bytes": 12368955,
+     "sha256": "4c847c9503fac800bd3c46ed93968751e35e4651716f050931235be79879db41"
+    }
+   ]
+  }
+ ]
+}
