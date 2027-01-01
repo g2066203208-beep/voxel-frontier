@@ -1,0 +1,48 @@
+{
+ "name": "WT52_UA9_native.zip",
+ "private": true,
+ "bytes": 276288121,
+ "sha256": "a221f8f0ef9a6200b71f8081b36daa94041dfc06d47db5c3b6ddde60e40e6e99",
+ "files": {
+  "UA9/run.inp": {
+   "bytes": 4886414,
+   "sha256": "d559f3390ab12bdb8a18a00543d9bd21f77acf43e9e50689cd3f35d0f7fb6d12"
+  },
+  "UA9_extract/ED07_field.npy": {
+   "bytes": 9264800,
+   "sha256": "37bc2ed4a74866a64cb8b5be9877f35e6085e2b020af302f5d317076dfc05628"
+  },
+  "UA9_extract/ED07_GA.npy": {
+   "bytes": 6472928,
+   "sha256": "2e5986f412182852f8368c59207896b3870ed5ba5c6906d1fbd38457cb813c9d"
+  },
+  "UA9_extract/ED07_GU.npy": {
+   "bytes": 6472928,
+   "sha256": "514a01a18137c4c234aaad0f7a385ecd8727109c661d591a7b4ba010dcca411a"
+  },
+  "UA9_extract/ED07_qa.npz": {
+   "bytes": 3391791,
+   "sha256": "838da92a85f3c25cfb6ad9122ecb98858e74c92d611720281e3dcaff7ad69dd1"
+  },
+  "UA9_extract/geom.npz": {
+   "bytes": 3863854,
+   "sha256": "0f9397cfd482a0587d37af4fd95ee185a098e51caf7afe8a104364cd3b768af3"
+  },
+  "UA9_extract/modal_S.npy": {
+   "bytes": 277940288,
+   "sha256": "89cdc0dfbdd98df661ee37641074d736e7f06198541627da53033eaffa722f9c"
+  },
+  "UA9_extract/receipt.json": {
+   "bytes": 6777,
+   "sha256": "50cb755c128d455ec77194eeafc551377c750089ebc3a38c86d2c17cc800244c"
+  },
+  "UA9_input.json": {
+   "bytes": 1197,
+   "sha256": "c662afddb51c493f9bed066439348149122b3356e1e7faeca0ac2b839e67482b"
+  },
+  "UA9_quality.json": {
+   "bytes": 234,
+   "sha256": "207c8edaa20239e484b034d148ef91dc5f7ef883046180917b066f9249c936fb"
+  }
+ }
+}

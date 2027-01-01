@@ -1,0 +1,24 @@
+{
+  "case": "UB9",
+  "source": "B90",
+  "parent_sha256": "902284d1e670e8ef9b8e88102c4d95aed179ad2c98dbb40303b76aa0ec1eec02",
+  "original_header": "5a30c6a3867a09b1f6cec206f1e920944240bf4dc1072ce447f65af40ca7bb62",
+  "modified_header": "f2186729c5774d34eb2da3521a7d0cc0cecaea03b410bbaa6d8e082831d04249",
+  "restored_header": "5a30c6a3867a09b1f6cec206f1e920944240bf4dc1072ce447f65af40ca7bb62",
+  "same_initial_modal_sha256": "aeb7e1ef410dab097e449c42515d744690730e2d907725602c75417334a967d0",
+  "original_tie": "CSEG_31-1.SURF_TOP, FLANGE_SOLID-1.SURF_BEARING",
+  "diagnostic_tie": "FLANGE_SOLID-1.SURF_BEARING, CSEG_31-1.SURF_TOP",
+  "node_count": 1296,
+  "max_distance_m": 2.523885889890745e-07,
+  "tolerance_m": 0.0001,
+  "faces_sha256": "85124340d9d91317b7a98f4dbe3a332d68e2abbc6f722b89cb16605f5829111f",
+  "input_requested": "8D07",
+  "accelerogram": "8180be9627bba703e77c127641c046cfa11b8996e2ecdc394ff1b89e35ae3132",
+  "actual_motion_sha256": "8180be9627bba703e77c127641c046cfa11b8996e2ecdc394ff1b89e35ae3132",
+  "increments": {
+    "ED07": 17979
+  },
+  "native_field_target_s": 62.995,
+  "new_sha256": "fdb0ec241358e5ef83963ca78f808012b378b8115bf1a91e30b333f38fb515a8",
+  "bytes": 4887014
+}
