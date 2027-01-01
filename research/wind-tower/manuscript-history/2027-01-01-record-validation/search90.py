@@ -1,14 +1,14 @@
 """Exact (to floating point) maxima over a specified discrete grid.
-MS/Windows: zig cc -O3 -ffast-math -march=haswell -shared -o interval.dll interval.c
-Unix: cc -O3 -march=native -shared -fPIC -o interval.so interval.c -lm
+MS/Windows: zig cc -O3 -ffast-math -march=haswell -shared -o interval_v2.dll interval_v2.c
+Unix: cc -O3 -march=native -shared -fPIC -o interval_v2.so interval_v2.c -lm
 Use double precision and test check90.py; all lengths in m and stresses in MPa.
 """
 from response import *
 import ctypes as ct,time
-DLL=ct.CDLL(str(P('interval.dll' if os.name=='nt'else 'interval.so').resolve()))
+DLL=ct.CDLL(str(P('interval_v2.dll' if os.name=='nt'else 'interval_v2.so').resolve()))
 p=ct.c_void_p;i=ct.c_int
 DLL.envelope.argtypes=[i,i,p,p];DLL.envelope.restype=None
-DLL.refine.argtypes=[i,i,i,i]+[p]*11+[ct.c_double];DLL.refine.restype=None
+DLL.refine.argtypes=[i,i,i,i]+[p]*12+[ct.c_double];DLL.refine.restype=None
 GUARD=2.e-6
 def addr(*arrays):
  assert all(a.flags.c_contiguous and a.dtype in [np.dtype(x)for x in ('d','i4','i8')] for a in arrays)
@@ -67,18 +67,22 @@ class Space:
   z=np.flatnonzero(bound+GUARD>=v[w,y])
   z=ids[z[np.argsort(-bound[z])]]
   stats=np.zeros(3,np.int64)
+  ub=np.array([best[0,0],best[0,0]],dtype=float)
   step=max(30,min(768,600000//len(t.a)))
   for b in range(0,len(z),step):
    ij=z[b:b+step]
    g,a,c,h=self.coarse(ij,t)
    radii=c@t.r50.T
-   DLL.refine(t.n,len(ij),len(t.a),self.kind,*addr(ij,t.q,g,a,c,t.r10,t.r50,h,radii,best,stats),GUARD)
+   DLL.refine(t.n,len(ij),len(t.a),self.kind,*addr(ij,t.q,g,a,c,t.r10,t.r50,h,radii,best,stats,ub),GUARD)
   assert np.isfinite(best).all() and np.all(np.diff(best[:,0])>=-2e-8)
   for row,k in zip(best,[50,10,1]):
    u,ii,jj=row;j=int(jj)
    assert int(ii)%k==0 or int(ii)==t.n-1
    chk=measure(self.g[j]+self.a[j]@t.q[int(ii)],self.kind)
    assert abs(chk-u)<GUARD,(chk,row)
+  ub=np.maximum(ub,best[:2,0])+GUARD
+  if ub[1]>ub[0]+1.e-7 or min(ub)<best[2,0]:raise ArithmeticError((ub,best))
+  self.last_bounds=ub
   return best,[len(z),*stats.tolist()]
 class Target:
  def __init__(self,code):
@@ -113,11 +117,12 @@ class Target:
     self.pt=(a[:,0],b[:,0])
  def examine(self,Q,debug=False):
   t0=time.perf_counter();t=Time(Q);res={};check={}
+  self.caps={}
   lim={sp:sp.base+sp.c@t.maxima for k,sp in self.x.items()}
   for key,(sp,ids) in self.sets.items():
    st=time.perf_counter()
    ans,stats=sp.peak(t,ids,lim[sp])
-   res[key]=ans
+   res[key]=ans;self.caps[key]=sp.last_bounds.copy()
    check[key]=stats
    if debug:print(key,len(ids),stats,np.round(ans[:,0],6),ans[2,1:],round(time.perf_counter()-st,3),flush=True)
   for base,sub in [('Fi','Fi6'),('Fo','Fo6'),('Fo','Fo7'),('Ct','Ct4'),('S','S2')]:
@@ -125,6 +130,7 @@ class Target:
   for key,i1,i2 in [('F','Fi','Fo'),('F6','Fi6','Fo6'),('F7','Fi6','Fo7')]:
    res[key]=np.where((res[i1][:,0]>=res[i2][:,0])[:,None],res[i1],res[i2])
    self.part[key]='F'
+   self.caps[key]=np.maximum(self.caps[i1],self.caps[i2])
   if debug:print('elapsed',time.perf_counter()-t0,flush=True)
   return res,check
 if __name__=='__main__':

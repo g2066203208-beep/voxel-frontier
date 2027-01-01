@@ -83,12 +83,13 @@ def calc(model,b,gp):
   q,qa=args[code]
   resp,stats=model.examine(q)
   profile=b.examine(q,qa,g)
+  caps=np.stack([model.caps[k]for k in kmain])
   val=np.array([resp[k]for k in kmain])
   cut=np.array([stats.get(k,[0]*4)for k in kmain])
   assert val.shape==(len(kmain),3,3) and np.isfinite(val).all()
   for x in profile.values():assert np.isfinite(x).all()and(x[:,1]>=0).all()and(x[:,1]<meta['n']).all()
   temp=dst.with_suffix('.work')
-  with temp.open('wb')as f:np.savez_compressed(f,local=val,cut=cut,case=key,code=code,**profile)
+  with temp.open('wb')as f:np.savez_compressed(f,local=val,cut=cut,upper=caps,case=key,code=code,**profile)
   with np.load(temp,allow_pickle=False)as z:assert np.array_equal(z['local'],val)
   temp.rename(dst)
   print(code,gp,it+1,len(total),key,'Ct.S.Fi.Fo',np.round(val[[0,3,4,5],2,0],5).tolist(),round(time.perf_counter()-s,2),'cumulative',round(time.perf_counter()-start),flush=True)
@@ -106,6 +107,9 @@ def summary(code,gps):
   dest=folder/(key+'.npz')
   with np.load(dest,allow_pickle=False)as z:entry=dict(z)
   assert entry.pop('code').item()==code and entry.pop('case').item()==key
+  if 'upper' not in entry:
+   entry['upper']=np.load(P(code+'_bounds')/(key+'.npy'))
+  assert entry['upper'].shape==(len(kmain),2) and np.min(entry['upper']-entry['local'][:,2,0,None])>=0
   meta=definition(key);start=meta['start_s'];base=dict(model=code,**meta)
   proof.append(dict(**base,sha256=filehash(dest)))
   for k,v in entry.items():data.setdefault(k,[]).append(v)
@@ -117,7 +121,7 @@ def summary(code,gps):
     peak,t,ii=entry['local'][j,h];i=int(ii);t=int(t)
     assert 0<=t<meta['n'] and (t%freq==0 or t==meta['n']-1)
     x,y,z=xyz[part][i];sec=start+.005*t
-    tab.append(dict(model=code,key=key,quantity=k,dt_s=.005*freq,peak_MPa=peak,absolute_s=sec,tick=t,part=part,element=i//nip+1,ip=i%nip+1,offset0=i,x_m=x,y_m=y,z_m=z,theta_deg=np.degrees(np.arctan2(z,x))%360,r_m=np.hypot(z,x)))
+    tab.append(dict(model=code,key=key,quantity=k,dt_s=.005*freq,peak_MPa=peak,upper_MPa=entry['upper'][j,h] if h<2 else peak+GUARD,absolute_s=sec,tick=t,part=part,element=i//nip+1,ip=i%nip+1,offset0=i,x_m=x,y_m=y,z_m=z,theta_deg=np.degrees(np.arctan2(z,x))%360,r_m=np.hypot(z,x)))
     if freq==1:row[k]=peak;row[k+'_s']=sec;row[k+'_ip0']=i
   for label,k,j in [('top_U_m','U',72),('top_A_mps2','A',72),('RNA_U_m','U',0),('RNA_A_mps2','A',0),('turn_109_123_rad','R',0),('turn_112_rad','R',1),('M_0455','M',0),('M_C','M',123),('M_F','M',146),('M_S','M',130),('PT_MN','Pt',0),('PTmin_MN','Pt',1)]:
    row[label]=entry[k][j,0];row[label+'_s']=start+.005*entry[k][j,1]

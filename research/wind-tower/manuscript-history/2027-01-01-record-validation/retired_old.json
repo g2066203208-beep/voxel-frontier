@@ -1,0 +1,90 @@
+{
+  "archive": "8b192ad6b2100190ec2aa8f9958bd2bb5467ea32",
+  "odb": [
+    {
+      "case": "G324",
+      "name": "run.odb",
+      "length": 4716338104,
+      "sha256": "c41eab98aa51125ab94e1699633ef8a7e1eda7cec2b9766004b822ff6c898737"
+    },
+    {
+      "case": "G624",
+      "name": "run.odb",
+      "length": 2613831372,
+      "sha256": "eb776a4c38a89f17414f0262fee094395dd3cd2557d1dc04c5da14d03ca7060c"
+    },
+    {
+      "case": "C96B",
+      "name": "run.odb",
+      "length": 2728723020,
+      "sha256": "1a59bd07aec503cd887051859c68006d9e8818c0877c8a44ae7f4a4a106d2fc3"
+    },
+    {
+      "case": "R4B",
+      "name": "run.odb",
+      "length": 197328560,
+      "sha256": "b81cee242bab193d4f03c8af2491b7c14d472fb5b6df1f25b60c446fa9c80087"
+    },
+    {
+      "case": "I4B",
+      "name": "run.odb",
+      "length": 341144372,
+      "sha256": "4e3b0d29b9023df1dff8178e812378a5b0cd7d35087a53202a33f7b1f4af8744"
+    }
+  ],
+  "verified_extra_transfer_parts": [
+    {
+      "name": "G324_states.zip.001",
+      "bytes": 98000000,
+      "sha256": "d87266cc4a31b29906682f8b50b6c867aa03f6dddd9f5ba2f3e0ffd2a3466d63"
+    },
+    {
+      "name": "G324_states.zip.002",
+      "bytes": 84457969,
+      "sha256": "666b034e6d091b72c5471052736d31569f71384a0156821d2b9e82e6cbedfbef"
+    },
+    {
+      "name": "G324_assets.zip.001",
+      "bytes": 98000000,
+      "sha256": "e22f4d4398a4ef95936ac05f8c45449e8befc175bffe4c984a08e93ef30849f2"
+    },
+    {
+      "name": "G324_assets.zip.002",
+      "bytes": 69453222,
+      "sha256": "a9be485b1f3e6cbc0373debbe7d3495637bdbad27aa24ea82148e8b70827de4f"
+    },
+    {
+      "name": "G624_states.zip.001",
+      "bytes": 98000000,
+      "sha256": "b85ea1139118afc7ab406e2d05abe838ddf1b5d9e843b23056dbdd9926cfd1ad"
+    },
+    {
+      "name": "G624_states.zip.002",
+      "bytes": 26744047,
+      "sha256": "e83f3d2b88df3d769cff1417db143102007da45b2b743dac3deebb7a2f43894a"
+    },
+    {
+      "name": "C96B_states.zip.001",
+      "bytes": 98000000,
+      "sha256": "5e28d11e1609679e8112b63550687482dc875d33b37a2e27c2e04ad6a25736f4"
+    },
+    {
+      "name": "C96B_states.zip.002",
+      "bytes": 33164750,
+      "sha256": "76b04872286126b4e49de42565e9cb802eb4d3d737f5d821693ad86c84ebe4c7"
+    },
+    {
+      "name": "I4B_local.npz.001",
+      "bytes": 98000000,
+      "sha256": "5ef49e4144498ab482da35e8e2296297da75e6e478bb973498af5e384785403f"
+    },
+    {
+      "name": "I4B_local.npz.002",
+      "bytes": 71101481,
+      "sha256": "9bbdd2b400dae856ea04ae78b6b948872d1bb585250e99c54221513bfd35f324"
+    }
+  ],
+  "odb_bytes": 10597365428.0,
+  "part_bytes": 774921469.0,
+  "removed": true
+}
