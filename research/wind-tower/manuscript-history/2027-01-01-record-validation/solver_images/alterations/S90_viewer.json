@@ -1,0 +1,50 @@
+[
+ {
+  "image": "W25D07_S90_minus_original_S.png",
+  "png_sha256": "67feccae208dc735ce3c21b55ef0242131cd7ab566bea91884049517e3450821",
+  "csv_sha256": "2c4a80adf9747fbcea2a5f465e6275fc0a202201d0dfd659694d6803bf471c5e",
+  "instance": "SSEG_01-1",
+  "region": "S",
+  "time_s": 77.63,
+  "points": 1536,
+  "limit": 4.2,
+  "readback_max_abs_MPa": 1.191793330690416e-07,
+  "interpretation": "Abaqus Viewer on the undeformed reference mesh. Signed scalar from integration points using matching element and Gauss labels, native GU and equilibrium S. Altered minus original at the original peak time. Nodal contours are for display only."
+ },
+ {
+  "image": "W25D07_S90_minus_original_Ct.png",
+  "png_sha256": "3b5e577f7a32893f6c3b096011b368276614ba2f9de950f963b071cb035bb89a",
+  "csv_sha256": "d5bc42cc81841da2366e7c23be8882e7ddeac5814a77d4faf48870e2433327f3",
+  "instance": "CSEG_31-1",
+  "region": "Ct",
+  "time_s": 77.645,
+  "points": 384,
+  "limit": 0.42,
+  "readback_max_abs_MPa": 2.8969324716854317e-09,
+  "interpretation": "Abaqus Viewer on the undeformed reference mesh. Signed scalar from integration points using matching element and Gauss labels, native GU and equilibrium S. Altered minus original at the original peak time. Nodal contours are for display only."
+ },
+ {
+  "image": "W25D07_S90_minus_original_Fi.png",
+  "png_sha256": "4b4a98d2d3715ba748217b5e0e972cdea08782e20576dfc0bcb4baef84b443b6",
+  "csv_sha256": "8d1f87d4b1224507e19b5b80eb1b5fca4c7ed3a9440630a43ca8801dc9366c78",
+  "instance": "FLANGE_SOLID-1",
+  "region": "Fi",
+  "time_s": 77.635,
+  "points": 89856,
+  "limit": 1.8,
+  "readback_max_abs_MPa": 5.948248826825875e-08,
+  "interpretation": "Abaqus Viewer on the undeformed reference mesh. Signed scalar from integration points using matching element and Gauss labels, native GU and equilibrium S. Altered minus original at the original peak time. Nodal contours are for display only."
+ },
+ {
+  "image": "W25D07_S90_minus_original_Fo.png",
+  "png_sha256": "a17a2edcbb1a51bd32389804a24d2b1ae83b9122564c5badd97a86b71cb6d4a8",
+  "csv_sha256": "7bd22a5c9ff20d17cc2e69e952f3ffc133f0c63c6b938ec660898629a159fc3c",
+  "instance": "FLANGE_SOLID-1",
+  "region": "Fo",
+  "time_s": 77.665,
+  "points": 20736,
+  "limit": 4.2,
+  "readback_max_abs_MPa": 1.1833998314614291e-07,
+  "interpretation": "Abaqus Viewer on the undeformed reference mesh. Signed scalar from integration points using matching element and Gauss labels, native GU and equilibrium S. Altered minus original at the original peak time. Nodal contours are for display only."
+ }
+]

@@ -1,0 +1,250 @@
+[
+ {
+  "reference": "AW90",
+  "design": "S90",
+  "component": "S",
+  "record": "W25D07",
+  "instance": "SSEG_01-1",
+  "time_s": 77.63,
+  "original_peak": 198.4237585149113,
+  "same_label": 195.58179002613085,
+  "same_time_max": 195.58179002613085,
+  "time_of_new_peak_s": 77.63,
+  "independent_peak": 195.58179002613088,
+  "delta_fixed": -2.841968488780452,
+  "difference_of_peaks": -2.8419684887804237,
+  "delta_min": -3.691506242206316,
+  "delta_max": 0.20100413822687813,
+  "original_position": [
+   -2.063538825543504,
+   115.4825589880399,
+   1.2681158662823275
+  ],
+  "original_element": 58,
+  "original_ip": 3,
+  "odb_base": "0d6e8a438d16fe4ee742c45bee2bf52e0e195f8303d8f27627abfa4d9c60381f",
+  "odb_altered": "9852a1fda7f079fa162c045746e303bef4402e451bec104272ea22e76f41e9e4",
+  "point_checks": [
+   {
+    "element": 58,
+    "ip": 3,
+    "axial_y": 115.4825589880399,
+    "radius_m": 2.4220467243309827,
+    "azimuth_deg": 148.4278388275503,
+    "original": 198.4237585149113,
+    "modified": 195.58179002613085,
+    "difference": -2.841968488780452
+   },
+   {
+    "element": 120,
+    "ip": 8,
+    "axial_y": 122.89244101196007,
+    "radius_m": 2.322632252602841,
+    "azimuth_deg": 271.5721605816922,
+    "original": 94.17886536490367,
+    "modified": 94.37986950313055,
+    "difference": 0.20100413822687813
+   },
+   {
+    "element": 149,
+    "ip": 8,
+    "axial_y": 114.28857317604444,
+    "radius_m": 2.438065782675111,
+    "azimuth_deg": 151.5721600916761,
+    "original": 187.33824037543997,
+    "modified": 183.64673413323365,
+    "difference": -3.691506242206316
+   }
+  ],
+  "stem": "W25D07_S90_minus_original_S",
+  "nip": 8,
+  "points": 1536,
+  "csv_sha256": "2c4a80adf9747fbcea2a5f465e6275fc0a202201d0dfd659694d6803bf471c5e"
+ },
+ {
+  "reference": "AW90",
+  "design": "S90",
+  "component": "Ct",
+  "record": "W25D07",
+  "instance": "CSEG_31-1",
+  "time_s": 77.645,
+  "original_peak": 36.9062117297951,
+  "same_label": 36.905412351178626,
+  "same_time_max": 36.905412351178626,
+  "time_of_new_peak_s": 77.645,
+  "independent_peak": 36.90541235117862,
+  "delta_fixed": -0.0007993786164774974,
+  "difference_of_peaks": -0.0007993786164846028,
+  "delta_min": -0.09727960793271606,
+  "delta_max": 0.061949465895054345,
+  "original_position": [
+   1.9851873517036438,
+   111.6500015258789,
+   -1.3264597803354263
+  ],
+  "original_element": 126,
+  "original_ip": 1,
+  "odb_base": "0d6e8a438d16fe4ee742c45bee2bf52e0e195f8303d8f27627abfa4d9c60381f",
+  "odb_altered": "9852a1fda7f079fa162c045746e303bef4402e451bec104272ea22e76f41e9e4",
+  "point_checks": [
+   {
+    "element": 126,
+    "ip": 1,
+    "axial_y": 111.6500015258789,
+    "radius_m": 2.3875645269210284,
+    "azimuth_deg": 326.2500000067948,
+    "original": 36.9062117297951,
+    "modified": 36.905412351178626,
+    "difference": -0.0007993786164774974
+   },
+   {
+    "element": 180,
+    "ip": 1,
+    "axial_y": 111.6500015258789,
+    "radius_m": 2.3875644791406527,
+    "azimuth_deg": 258.74999992232404,
+    "original": 18.795534092610126,
+    "modified": 18.85748355850518,
+    "difference": 0.061949465895054345
+   },
+   {
+    "element": 348,
+    "ip": 1,
+    "axial_y": 111.6500015258789,
+    "radius_m": 2.387564544465937,
+    "azimuth_deg": 48.74999967901629,
+    "original": 12.024110768286619,
+    "modified": 11.926831160353903,
+    "difference": -0.09727960793271606
+   }
+  ],
+  "stem": "W25D07_S90_minus_original_Ct",
+  "nip": 1,
+  "points": 384,
+  "csv_sha256": "d5bc42cc81841da2366e7c23be8882e7ddeac5814a77d4faf48870e2433327f3"
+ },
+ {
+  "reference": "AW90",
+  "design": "S90",
+  "component": "Fi",
+  "record": "W25D07",
+  "instance": "FLANGE_SOLID-1",
+  "time_s": 77.635,
+  "original_peak": 393.13918168887454,
+  "same_label": 392.82888387568136,
+  "same_time_max": 392.82888387568136,
+  "time_of_new_peak_s": 77.635,
+  "independent_peak": 392.8288838756814,
+  "delta_fixed": -0.3102978131931877,
+  "difference_of_peaks": -0.3102978131931309,
+  "delta_min": -1.6697412250477441,
+  "delta_max": 1.4531097917837883,
+  "original_position": [
+   1.4977016492603512,
+   112.09647792016702,
+   -0.8610850603513721
+  ],
+  "original_element": 11935,
+  "original_ip": 7,
+  "odb_base": "0d6e8a438d16fe4ee742c45bee2bf52e0e195f8303d8f27627abfa4d9c60381f",
+  "odb_altered": "9852a1fda7f079fa162c045746e303bef4402e451bec104272ea22e76f41e9e4",
+  "point_checks": [
+   {
+    "element": 1859,
+    "ip": 3,
+    "axial_y": 112.00352208127674,
+    "radius_m": 2.3135823775697526,
+    "azimuth_deg": 337.9239258753348,
+    "original": 87.98291429894176,
+    "modified": 89.43602409072555,
+    "difference": 1.4531097917837883
+   },
+   {
+    "element": 11935,
+    "ip": 7,
+    "axial_y": 112.09647792016702,
+    "radius_m": 1.727593039855597,
+    "azimuth_deg": 330.1037831614353,
+    "original": 393.13918168887454,
+    "modified": 392.82888387568136,
+    "difference": -0.3102978131931877
+   },
+   {
+    "element": 13271,
+    "ip": 5,
+    "axial_y": 112.09647792016702,
+    "radius_m": 2.244332010928697,
+    "azimuth_deg": 157.92392528844914,
+    "original": 264.39248080048975,
+    "modified": 262.722739575442,
+    "difference": -1.6697412250477441
+   }
+  ],
+  "stem": "W25D07_S90_minus_original_Fi",
+  "nip": 8,
+  "points": 89856,
+  "csv_sha256": "8d1f87d4b1224507e19b5b80eb1b5fca4c7ed3a9440630a43ca8801dc9366c78"
+ },
+ {
+  "reference": "AW90",
+  "design": "S90",
+  "component": "Fo",
+  "record": "W25D07",
+  "instance": "FLANGE_SOLID-1",
+  "time_s": 77.665,
+  "original_peak": 215.54432128753933,
+  "same_label": 216.54757877537182,
+  "same_time_max": 216.54757877537182,
+  "time_of_new_peak_s": 77.66,
+  "independent_peak": 216.5516675771685,
+  "delta_fixed": 1.0032574878324851,
+  "difference_of_peaks": 1.0073462896291687,
+  "delta_min": -2.932209961823389,
+  "delta_max": 3.6099995430468823,
+  "original_position": [
+   -1.8523175411432136,
+   112.08685541638296,
+   1.5485689849023547
+  ],
+  "original_element": 13477,
+  "original_ip": 3,
+  "odb_base": "0d6e8a438d16fe4ee742c45bee2bf52e0e195f8303d8f27627abfa4d9c60381f",
+  "odb_altered": "9852a1fda7f079fa162c045746e303bef4402e451bec104272ea22e76f41e9e4",
+  "point_checks": [
+   {
+    "element": 13477,
+    "ip": 3,
+    "axial_y": 112.08685541638296,
+    "radius_m": 2.4143624778040995,
+    "azimuth_deg": 140.10380278445723,
+    "original": 215.54432128753933,
+    "modified": 216.54757877537182,
+    "difference": 1.0032574878324851
+   },
+   {
+    "element": 13699,
+    "ip": 8,
+    "axial_y": 112.096477920167,
+    "radius_m": 2.4744505939629033,
+    "azimuth_deg": 150.38728555560985,
+    "original": 93.412115766957,
+    "modified": 90.47990580513361,
+    "difference": -2.932209961823389
+   },
+   {
+    "element": 13783,
+    "ip": 5,
+    "axial_y": 112.09647792016702,
+    "radius_m": 2.4449475508088185,
+    "azimuth_deg": 290.10380174228277,
+    "original": 174.79799936513112,
+    "modified": 178.407998908178,
+    "difference": 3.6099995430468823
+   }
+  ],
+  "stem": "W25D07_S90_minus_original_Fo",
+  "nip": 8,
+  "points": 20736,
+  "csv_sha256": "7bd22a5c9ff20d17cc2e69e952f3ffc133f0c63c6b938ec660898629a159fc3c"
+ }
+]
