@@ -4,6 +4,10 @@
 
 [汇报用 PowerPoint](release/Sanya_0103_briefing.pptx)　[同版 PDF](release/Sanya_0103_briefing.pdf)　[六章安排](../JAN03_FRAMEWORK.md)　[12月29日逐项回复](../../2026-12-31-joint-validation/DEC29.md)
 
+[书面讨论稿 Word](release/Sanya_discussion.docx)　[打印用 PDF](release/Sanya_discussion.pdf)　[原始意见36项回复](DECEMBER_REPLY.md)　[开场、追问与会议议题](DISCUSSION.md)　[目录、图片与正文读回核验](quality/Sanya_discussion_audit.json)
+
+书面稿第1至2页列出上次问题和框架，第3至6页对应方法、三类荷载与两项结果，第7和第8页为会后安排及章节修改建议，第9至11页保留论文工作室12月31日稿的六章、34节、86个三级标题。建议项尚未替换现稿。
+
 ## 汇报顺序
 
 - 第1至5页说明上次提出的问题、六章安排、技术路线和原塔频率。何泽瑜学位论文和本文的频率均为模拟结果。分别比较有限元模型和OpenFAST模型。
