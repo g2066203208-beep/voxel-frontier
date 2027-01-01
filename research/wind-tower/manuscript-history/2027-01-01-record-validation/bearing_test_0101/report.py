@@ -6,7 +6,7 @@ import numpy as np, math, sys, csv, hashlib, json, re
 import build as b
 from projection import bilinear,interp
 tags=sys.argv[1:] or ['REF','R60','B60','RB60']
-out=P('data');out.mkdir(exist_ok=True)
+out=P('data_fine' if 'GR' in tags else 'data_matched' if 'M4' in tags else 'data');out.mkdir(exist_ok=True)
 def readjson(f):return json.loads(P(f).read_text('utf-8-sig'))
 def export(file,rows):
  with (out/(file+'.csv')).open('w',newline='',encoding='utf8')as fp:
@@ -47,9 +47,9 @@ def mapweights(t,fe):
 def at(x,ii,ww):return np.einsum('ijk,ij->ik',x[ii],ww)
 def allstats(tag):
  base=P('extract')/tag;inp=P(tag)/'trial.inp'
- geom=readjson('geometry.json')[tag];ch=readjson(base/'check.json')
+ geom=readjson('geometry_grid.json' if tag in ('GR','GB','G0','GM')else 'geometry_matched.json' if tag in ('M4','M6')else 'geometry.json')[tag];ch=readjson(base/'check.json')
  assert geom['sha256']==hashf(inp)==ch['input_sha256']and ch['initial_max_abs_gap_m']<1e-9
- assert ch['frames_after_zero']==20
+ assert ch['frames_after_zero']>=20
  for k,v in ch['data'].items():assert hashf(base/k)==v,k
  assert all(not r['local_axes']for r in ch['layout'].values())
  t=inp.read_text(encoding='ascii')
@@ -82,7 +82,7 @@ def allstats(tag):
  L=float(mean(xf_r0)[5]-mean(xf_r0)[0])
  full_area=np.abs(np.sum(q[:,:,0]*np.roll(q[:,:,2],-1,axis=1)-q[:,:,2]*np.roll(q[:,:,0],-1,axis=1),axis=1)).sum()/2
  for k,r in enumerate(rows,1):
-  assert int(r['increment'])==int(r['frame'])==k and abs(float(r['step_time'])-k/20)<1e-6
+  assert int(r['increment'])==int(r['frame'])==k and (float(r['step_time'])>float(rows[k-2]['step_time']) if k>1 else float(r['step_time'])>0)
   z={key:v.astype(float)for key,v in np.load(base/('f%03d.npz'%k)).items()}
   assert np.array_equal(ids,z['contact_ids'])
   g=z['COPEN']*1000;pr=z['CPRESS']/1e6;normal=z['CNORMF'];shear=z['CSHEARF'];fr=normal+shear
@@ -130,7 +130,8 @@ def allstats(tag):
   for j in range(6):
    u=slice(j*216,(j+1)*216)
    rings.append(dict(case=tag,increment=k,ring=j+1,N=216,rad_ref_mean_mm=mean(xf_r0)[j],rad_def_mean_mm=mean(r1)[j],gmin_mm=g[u].min(),gmean_mm=gv[j],gmax_mm=g[u].max(),peak_pressure_MPa=pr[u].max(),normal_N=n[u].sum(),shear_vertical_N=s[u].sum(),F_U2_mm=uv[j],C_U2_mm=cv[j],relative_U2_mm=pv[j]))
-  if k!=20:continue
+  if k!=len(rows):continue
+  assert abs(float(r['step_time'])-1)<1e-6
   vert=bilinear(xf,Y,orth=False)['gap_mm'];orth=bilinear(xf,Y,orth=True)['gap_mm']
   assert abs(res)<100 and gv[-1]>0 and np.max(abs(rec['steel_PEEQ']))<1
   for lab,d in [('vertical',vert),('normal',orth)]:

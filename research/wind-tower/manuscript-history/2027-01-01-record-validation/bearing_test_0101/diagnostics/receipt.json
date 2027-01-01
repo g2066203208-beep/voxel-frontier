@@ -1,0 +1,64 @@
+{
+  "case": "RB606",
+  "input_sha256": "304d6ba0d668fe214ac303c9121684f3ce6e0e941d7fcb03f746cb97ed14aeca",
+  "odb_sha256": "7d53c9056875a6143772aec09030d43fc5d447f1ab9ecdde46232aa96c407a81",
+  "logs": {
+    "check.log": {
+      "original": "6e0c783be3ca1863bf143a3804d91f64951c370b1e2f40e1cc272a01e0a5240f",
+      "published": "1df72602926208855c820feb7e21662721c98e41cbd4dd5b43830af50fee5c44"
+    },
+    "check.dat": {
+      "original": "69b8a9bb27faa926526a38b36929a074ff84d68530b5c79968583adf57783231",
+      "published": "577b58b9f94d61cfb3a0b7b19955151ef4896b251f31d6b9f7bb5022130abcd9"
+    },
+    "check.msg": {
+      "original": "8f49c8536defef5b65e253f8943e38e3df2fb02e256a29b0e31e343ee8e34d1d",
+      "published": "c88c23c526dd2bc63ddd532c64206240b39cc6c003647db29d9a3ee20762ecdf"
+    },
+    "run.dat": {
+      "original": "f49856302251afa69b9e63825cf5f0dedff6c82dc7fdddcd95d7236dc07ec3b8",
+      "published": "8c703ff15bc93f36bbee8d7d146d897fa3024266009b4ba0eea0d07f1d676052"
+    },
+    "run.msg": {
+      "original": "8252c02c1e75a31ce3de4e47ead6d0bc84ba546aa25f7ff0bb96b21f61b47ebf",
+      "published": "f5ec40369daa516e2c49650d2e266a7c47ee86f4cebc180079f1085a823230f7"
+    },
+    "run.sta": {
+      "original": "ed7381e2eac422d0253a58eda0f16795301875576a8406b0e8496417a52bf849",
+      "published": "ed7381e2eac422d0253a58eda0f16795301875576a8406b0e8496417a52bf849"
+    },
+    "run.log": {
+      "original": "e670309336c6bcaf30b7b7bec65239a5d86919d70f4fe54c48c533802f93b07e",
+      "published": "bb46fa73cd4cf7c9aaed1d166e9f6f507cafe7a02c0dac8d08371e9aca24c7c9"
+    },
+    "run.exec.json": {
+      "original": "c54342025e8bbaeac6ef7447b22bbf528a7fbd1effe31062e6732d9ae85a746e",
+      "published": "f35841fc520ffe4a6e3d974195ba00f9e17a72cbf4a70f89d436e1236d09393f"
+    },
+    "approved.json": {
+      "original": "fd60ae8d0c1a2e861c5d99cd0def830c07d87e45d6405332469304b49c192447",
+      "published": "fd60ae8d0c1a2e861c5d99cd0def830c07d87e45d6405332469304b49c192447"
+    },
+    "diagnostic_stop.txt": {
+      "original": "dd073de22cdda4c8bed7d3ba04403afa60ad01dfa74c3243fc19d1902ad1da5d",
+      "published": "dd073de22cdda4c8bed7d3ba04403afa60ad01dfa74c3243fc19d1902ad1da5d"
+    },
+    "stop_cmd.log": {
+      "original": "e777327a19049ba14c936b05e972c860caebc424fb587cae42621d5c8a5d61b2",
+      "published": "65ecadc51ea2b98eb78c919bd236ac6f853feaf2972d0bfdd8378c9ad73f36c7"
+    }
+  },
+  "driver_returned_zero": true,
+  "full_step_complete": false,
+  "first_unaccepted_attempt": 15,
+  "last_accepted": 229,
+  "step_time": 0.7701926231384277,
+  "last_attempt": 230,
+  "cutbacks": 48,
+  "input_warnings": 8,
+  "analysis_warnings": 337,
+  "negative_eigenvalue_messages": 151,
+  "errors": 1,
+  "manual_stop": true,
+  "for_comparison": false
+}

@@ -23,15 +23,21 @@ def audit(tag,job):
  assert not (p/(job+'.lck')).exists()
  get=lambda k:text(p/(job+'.'+k))
  dat=get('dat');msg=get('msg');log=get('log')
- assert data['sha256']==H(p/'trial.inp')==J(P('geometry.json'))[tag]['sha256']
+ assert data['sha256']==H(p/'trial.inp')==J(P('geometry_grid.json' if tag in ('GR','GB','G0','GM')else 'geometry_matched.json' if tag in ('M4','M6') else 'geometry.json'))[tag]['sha256']
  assert ('Abaqus JOB '+job+' COMPLETED')in log and 'Abaqus 2025' in log
  assert 'End Analysis Input File Processor'in log and 'End Abaqus/Standard Analysis' in log
  assert 'JOB TIME SUMMARY'in msg and 'JOB TIME SUMMARY' in dat
  assert all('***ERROR'not in a and '***FATAL'not in a for a in (log,dat,msg))
  ws=warns(dat);orig=J(P('original_warnings.json'))
+ if tag in ('GR','GB','G0','GM'):
+  # Compare warning text with the original input, allowing only the renumbered input line for *ROTARYINERTIA.
+  def clean(q):return [re.sub(r'(?<=trial.inp", line )\d+', 'LINENO',x)for x in q]
+  assert clean(ws)==clean(orig),(ws,orig)
+  (p/'warnings.json').write_text(json.dumps(ws,indent=2)+'\n')
+  orig=ws
  assert len(ws)==8 and ws==orig and '8 WARNING MESSAGES ON THE DAT FILE'in dat,(ws,orig)
  assert not warns(msg)
- report=dict(case=tag,phase=job,hash=data['sha256'],dat=H(p/(job+'.dat')),msg=H(p/(job+'.msg')),console=H(p/(job+'.log')),version='Abaqus 2025',pre_warnings=len(ws),warning_transcript='original_warnings.json',errors=0,seconds=data['seconds'],end=data['end'],start=data['start'],command=data['command'],completed=True)
+ report=dict(case=tag,phase=job,hash=data['sha256'],dat=H(p/(job+'.dat')),msg=H(p/(job+'.msg')),console=H(p/(job+'.log')),version='Abaqus 2025',pre_warnings=len(ws),warning_transcript=tag+'/warnings.json' if tag in ('GR','GB','G0','GM')else 'original_warnings.json',errors=0,seconds=data['seconds'],end=data['end'],start=data['start'],command=data['command'],completed=True)
  if job=='check':
   assert 'ANALYSIS DATACHECK COMPLETE' in dat and 'Begin Abaqus/Standard Datacheck'in log
   report.update(approved=True,scope='prestress diagnostic only, upper tie density retained for comparison')

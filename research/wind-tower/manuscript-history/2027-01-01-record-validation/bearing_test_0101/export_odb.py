@@ -17,7 +17,7 @@ def main():
  tag=sys.argv[1];where=P(sys.argv[2]);original=tag in ('REF','REF6')
  dst=P('extract')/tag;dst.mkdir(exist_ok=True,parents=True)
  odb=where/'run.odb';assert not (where/'run.lck').exists()
- geom=json.loads(P('geometry.json').read_text())[tag]
+ geom=json.loads(P('geometry_grid.json' if tag in ('GR','GB','G0','GM')else 'geometry_matched.json' if tag in ('M4','M6')else 'geometry.json').read_text())[tag]
  assert geom['sha256']==H(where/'trial.inp')
  assert 'THE ANALYSIS HAS COMPLETED SUCCESSFULLY' in (where/'run.sta').read_text()
  assert 'Abaqus JOB run COMPLETED'in (where/'run.log').read_text()
