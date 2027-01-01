@@ -1,0 +1,60 @@
+{
+  "native": {
+    "case": "T90",
+    "job": "run",
+    "start": "2027-01-01T14:19:38.4098753+08:00",
+    "end": "2027-01-01T17:09:16.2550355+08:00",
+    "seconds": 10177.8451602,
+    "rc": 0,
+    "input": "05874f50b67786e75da05fa7f26f1cf37be5c15300169923a6497ac6c3a03cec",
+    "command": "abaqus job=run input=run.inp cpus=4 memory=3200mb scratch=./scratch interactive"
+  },
+  "version": "Abaqus 2025",
+  "deck": "05874f50b67786e75da05fa7f26f1cf37be5c15300169923a6497ac6c3a03cec",
+  "DAT_warnings": 18,
+  "warning_text": [
+    "***WARNING: in keyword *ROTARYINERTIA, file \"run.inp\", line 70413: Orientation parameter is ignored while writing data to the output database. However, this does NOT affect analysis results.",
+    "***WARNING: FOR TWO-DIMENSIONAL MODELS, IF A NON-UNITY THICKNESS IS SPECIFIED FOR TWO-DIMENSIONAL SOLID ELEMENTS AND THESE ELEMENTS ARE INVOLVED IN AN INTERACTION SUCH AS CONTACT, THE SAME THICKNESS SHOULD BE SPECIFIED FOR THE OUT-OF-PLANE THICKNESS OF THE CORRESPONDING SURFACE UNDER *SURFACE INTERACTION.",
+    "***WARNING: PLEASE MAKE SURE THAT THE MESH DENSITY OF THE SECONDARY SURFACE IN THE TIE PAIR (ASSEMBLY_CSEG_31-1_SURF_TOP,ASSEMBLY_FLANGE_SOLID-1_SURF_BEARING) IS FINER THAN THE MAIN SURFACE. THE ANALYSIS MAY RUN SLOWER, MAY YIELD INACCURATE RESULTS, AND MAY REQUIRE MORE MEMORY IF THIS IS NOT THE CASE.",
+    "***WARNING: PLEASE MAKE SURE THAT THE MESH DENSITY OF THE SECONDARY SURFACE IN THE TIE PAIR (ASSEMBLY_SSEG_01-1_SURF_BOTTOM,ASSEMBLY_FLANGE_SOLID-1_SURF_TOP) IS FINER THAN THE MAIN SURFACE. THE ANALYSIS MAY RUN SLOWER, MAY YIELD INACCURATE RESULTS, AND MAY REQUIRE MORE MEMORY IF THIS IS NOT THE CASE.",
+    "***WARNING: FOR *TIE PAIR (ASSEMBLY_SSEG_02-1_SURF_BOTTOM-ASSEMBLY_SSEG_01-1_SURF_TOP), ADJUSTED NODES WITH VERY SMALL ADJUSTMENTS WERE NOT PRINTED. SPECIFY *PREPRINT,MODEL=YES FOR COMPLETE PRINTOUT.",
+    "***WARNING: FOR *TIE PAIR (ASSEMBLY_SSEG_03-1_SURF_BOTTOM-ASSEMBLY_SSEG_02-1_SURF_TOP), ADJUSTED NODES WITH VERY SMALL ADJUSTMENTS WERE NOT PRINTED. SPECIFY *PREPRINT,MODEL=YES FOR COMPLETE PRINTOUT.",
+    "***WARNING: FOR *TIE PAIR (ASSEMBLY_SSEG_04-1_SURF_BOTTOM-ASSEMBLY_SSEG_03-1_SURF_TOP), ADJUSTED NODES WITH VERY SMALL ADJUSTMENTS WERE NOT PRINTED. SPECIFY *PREPRINT,MODEL=YES FOR COMPLETE PRINTOUT.",
+    "***WARNING: STRAIN OUTPUT REQUEST LE IS NOT VALID FOR SOME ELEMENTS IN THIS ANALYSIS. THIS REQUEST IS SWITCHED TO THE STRAIN MEASURE, E.",
+    "***WARNING: STRAIN OUTPUT REQUEST LE IS NOT VALID FOR SOME ELEMENTS IN THIS ANALYSIS. THIS REQUEST IS SWITCHED TO THE STRAIN MEASURE, E.",
+    "***WARNING: Interpretation of input data is new with this release: modal dynamics step 4 is taking its velocity initial condition from the initial conditions without the CONTINUE=YES parameter",
+    "***WARNING: Interpretation of input data is new with this release: modal dynamics step 5 is taking its velocity initial condition from the initial conditions without the CONTINUE=YES parameter",
+    "***WARNING: Interpretation of input data is new with this release: modal dynamics step 6 is taking its velocity initial condition from the initial conditions without the CONTINUE=YES parameter",
+    "***WARNING: Interpretation of input data is new with this release: modal dynamics step 7 is taking its velocity initial condition from the initial conditions without the CONTINUE=YES parameter",
+    "***WARNING: Interpretation of input data is new with this release: modal dynamics step 8 is taking its velocity initial condition from the initial conditions without the CONTINUE=YES parameter",
+    "***WARNING: Interpretation of input data is new with this release: modal dynamics step 9 is taking its velocity initial condition from the initial conditions without the CONTINUE=YES parameter",
+    "***WARNING: Interpretation of input data is new with this release: modal dynamics step 10 is taking its velocity initial condition from the initial conditions without the CONTINUE=YES parameter",
+    "***WARNING: For 63 beam elements either the average curvature about the local 1-direction differs by more than 0.1 degrees per unit length as compared to the default curvature or the approximate integrated curvature for the entire beam differs by more than 5 degrees as compared to the approximate integrated default curvature. This may be due to a user-specified normal or due to the nodal averaging routine used by Abaqus. This difference may cause unexpected behavior of the beam and you may want to verify that the beam normals are correct for your problem. The elements have been identified in element set WarnBeamCurvature1.",
+    "***WARNING: For 129 beam elements either the average curvature about the beam tangent differs by more than 0.1 degrees per unit length as compared to the default curvature or the approximate integrated curvature for the entire beam differs by more than 5 degrees as compared to the approximate integrated default curvature. This may be due to a user-specified normal or due to the nodal averaging routine used by Abaqus. This difference may cause unexpected behavior of the beam and you may want to verify that the beam normals are correct for your problem. The elements have been identified in element set WarnBeamTwist."
+  ],
+  "same_nonmodal_warnings_as_source_plus_one_initial_warning_per_step": true,
+  "MSG_warnings": [],
+  "errors": [],
+  "dat_wall_seconds": 10117,
+  "dynamic_increments": {
+    "4": 48000,
+    "5": 48000,
+    "6": 29766,
+    "7": 119990,
+    "8": 119990,
+    "9": 119990,
+    "10": 23979
+  },
+  "analysis_errors": 0,
+  "analysis_warnings": 0,
+  "odb_bytes": 1340935396,
+  "dat_sta_markers": true,
+  "log_marker": true,
+  "sha256": {
+    "dat": "4cded099de8b25647875da6150739be9da6e1bdf84b4d52ecf18f05417bf5dd5",
+    "msg": "bc81be4335048e3e6ea0f451d6a948a90abaf55900b14b4257f70ef4e7acc406",
+    "log": "8f0f6e3875b045a633a96c7cdb2f468cd348ae475004969691f14eadaa5b6556",
+    "sta": "5240f2ad26affc7ff517a9e51c26e0442b747c9b6bf8acc6fc796d826936f82c"
+  },
+  "passed": true
+}
