@@ -1,0 +1,112 @@
+{
+ "name": "Sanya_rotation_01.zip",
+ "private": false,
+ "bytes": 549639,
+ "sha256": "a27965e025727fed63f0ac4b9ec2fb3b093ac4160d356a92fb93de9be21c90ec",
+ "files": {
+  "A90_bend_modes.csv": {
+   "bytes": 18523,
+   "sha256": "5d6c9be9857d919c1e7a91e27540f2aaf9ada654ca2155a10dc48cccca862404"
+  },
+  "A90_bend_sections.csv": {
+   "bytes": 528,
+   "sha256": "6aae651ff2c7465ee56ebcbd63ad25793021fa878cdc3202ed99abf49de28eb5"
+  },
+  "A90_coefficients.csv": {
+   "bytes": 320,
+   "sha256": "411e792af1fda75abba1731cdf3c291e8c3e6b3a3b8d48e50863d2f5d1944300"
+  },
+  "A90_E_flexure.csv": {
+   "bytes": 9385,
+   "sha256": "4c01203a2f0eba924a9baf17dd77f775929e460af8637c4cb83dd9184c74c803"
+  },
+  "A90_E_paired_modes.csv": {
+   "bytes": 9028,
+   "sha256": "5a69deecc4ed00da71e57a46c367c39f3b5652481a74a23b50c1d7d798057425"
+  },
+  "A90_E_rotation.csv": {
+   "bytes": 70155,
+   "sha256": "834ae82bff7604500ad3794bc72d41829e81aa149b2d4b53096e96d282a3d7d4"
+  },
+  "A90_E_single_modes.csv": {
+   "bytes": 66213,
+   "sha256": "5df1bd8744856a9a5a1f448c69bf23c37a5fe783823d9fa46ac971c78acdbb47"
+  },
+  "B90_bend_modes.csv": {
+   "bytes": 18492,
+   "sha256": "b89fd97b4895eb45b648d94e14d9b45d8ab5800f79b5eb85ee4e74db024c09da"
+  },
+  "B90_bend_sections.csv": {
+   "bytes": 527,
+   "sha256": "bcd36667a1b047ced215b9b41fe44cab0e50685c59a264f317233ebe00d9e9f1"
+  },
+  "B90_coefficients.csv": {
+   "bytes": 319,
+   "sha256": "aa6581a9e2e812849f329f6e3266bc04c76c69407ab9866e21227a49f6674f10"
+  },
+  "B90_E_flexure.csv": {
+   "bytes": 9341,
+   "sha256": "b6787aa3195d113071b2218778172c59aff84232d51f22c07c25ba418f78472d"
+  },
+  "B90_E_paired_modes.csv": {
+   "bytes": 8974,
+   "sha256": "638e2df45fb9ab4f47348b7ae8875886ceafc31e76ce2a1a358548b365fc61dc"
+  },
+  "B90_E_rotation.csv": {
+   "bytes": 70535,
+   "sha256": "00567d6c54543344e0e482adeb2d9284959d8d5493c6ba7db95bd0fe58075881"
+  },
+  "B90_E_single_modes.csv": {
+   "bytes": 64999,
+   "sha256": "9619d1908d05987b100a58edc6c259e30efa4f187e8d86b1df7ca7e69545eacf"
+  },
+  "B90_W11_flexure.csv": {
+   "bytes": 55605,
+   "sha256": "6f7a55024d164fafa97ee75e6793b06587794200b3ffcdb4ca0616b93603af19"
+  },
+  "B90_W11_paired_modes.csv": {
+   "bytes": 54072,
+   "sha256": "552b7d44436f45a1e8ce7f0725982cb3855b36b31558c4dc206c9b2f9a6ebb25"
+  },
+  "B90_W11_rotation.csv": {
+   "bytes": 434290,
+   "sha256": "28c4f7821dc577f4efa669a0bbed2169339b1d9d1fd37161dabeca14e3bea32f"
+  },
+  "B90_W11_single_modes.csv": {
+   "bytes": 14983,
+   "sha256": "1eefd56cf2d201e2f4e9fa49871582835dbaf148c04ac6f268efbc2eb762d718"
+  },
+  "B90_W25_flexure.csv": {
+   "bytes": 55901,
+   "sha256": "95eda820acae6c23d8a8a021a47fb7e45ed979c9b9fc21069b9c73c4e10ae326"
+  },
+  "B90_W25_paired_modes.csv": {
+   "bytes": 54259,
+   "sha256": "da40595b2882a8a4ca6fecd3c64ac1d5f986ef3086f79de232feb66cc548b59c"
+  },
+  "B90_W25_rotation.csv": {
+   "bytes": 435692,
+   "sha256": "e19fa212774fce1fc3288abd8086ddd4e6c6d87de403878602ee375a99f5ee86"
+  },
+  "B90_W25_single_modes.csv": {
+   "bytes": 32281,
+   "sha256": "288682d7da3e4d56895fcefd16da13631896fa84b9cb5b8e83ff2f719edd654e"
+  },
+  "B90_W50_flexure.csv": {
+   "bytes": 56210,
+   "sha256": "27ac402e617668a2ad0503bb7a78812989bb436ba7c82f3c5641c3f698047fa2"
+  },
+  "B90_W50_paired_modes.csv": {
+   "bytes": 54785,
+   "sha256": "f8650245e69bec4d5a22e1ad1440a96f4f351369dbb93d96909d4c964dd4dbfe"
+  },
+  "B90_W50_rotation.csv": {
+   "bytes": 437776,
+   "sha256": "d6e398986827c79f4f55d29b86d4c642c4e11dca35bdd755f7d23a8285be2481"
+  },
+  "B90_W50_single_modes.csv": {
+   "bytes": 15199,
+   "sha256": "85e47d6c2220945d517157a6f2b3369e9c0a882c8e86ca7798014b8a18dcf541"
+  }
+ }
+}

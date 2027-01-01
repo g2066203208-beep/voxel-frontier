@@ -1,0 +1,356 @@
+{
+ "pptx_sha256": "b770592364053ec2890cb040a7d63c86af860ace0aacb3b1981e9023c3395757",
+ "pdf_sha256": "2f109d43f4a0a44ef882a81d2d95b37e2e4e97dfa8f1a767d5bf4f596e739520",
+ "render_engine": "LibreOffice Impress",
+ "notes_and_sources_verified": true,
+ "pages": 24,
+ "native_charts": 11,
+ "tables": 18,
+ "workbook_cells": 1602,
+ "source_hashes_verified": 25,
+ "slides": [
+  {
+   "page": 1,
+   "title": "风与地震荷载作用下钢—混凝土混合塔筒动力响应及结构性能研究",
+   "table_count": 0,
+   "table_cells": 0,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 0,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 2,
+   "title": "12 月 29 日讨论的问题与复核结果",
+   "table_count": 1,
+   "table_cells": 10,
+   "notes": 1,
+   "sources": 3,
+   "image_count": 0,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 3,
+   "title": "论文框架",
+   "table_count": 1,
+   "table_cells": 21,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 0,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 4,
+   "title": "技术路线与两类敏感性分析",
+   "table_count": 1,
+   "table_cells": 12,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 2,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 5,
+   "title": "原塔的一阶弯曲频率为 0.149 Hz",
+   "table_count": 1,
+   "table_cells": 9,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 1,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 6,
+   "title": "运行风与停驻极端风的取值依据",
+   "table_count": 1,
+   "table_cells": 16,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 0,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 7,
+   "title": "六至八度各取多遇、设防和罕遇三个地震水准",
+   "table_count": 1,
+   "table_cells": 16,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 0,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 8,
+   "title": "重现期、设计组合系数与动力时程的用法",
+   "table_count": 1,
+   "table_cells": 15,
+   "notes": 1,
+   "sources": 3,
+   "image_count": 0,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 9,
+   "title": "同步输入得到的弯矩比两项峰值之和小 60.91 MN·m",
+   "table_count": 1,
+   "table_cells": 15,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 0,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 10,
+   "title": "塔顶位移最大，123.5 m 处加速度最大",
+   "table_count": 0,
+   "table_cells": 0,
+   "notes": 1,
+   "sources": 1,
+   "image_count": 0,
+   "chart_count": 3,
+   "bounds": 0
+  },
+  {
+   "page": 11,
+   "title": "前两阶振型对塔顶位移的贡献高于对过渡段弯矩的贡献",
+   "table_count": 0,
+   "table_cells": 0,
+   "notes": 1,
+   "sources": 1,
+   "image_count": 0,
+   "chart_count": 3,
+   "bounds": 0
+  },
+  {
+   "page": 12,
+   "title": "过渡段弯矩比塔顶位移早 2.850 s 达到峰值",
+   "table_count": 1,
+   "table_cells": 12,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 0,
+   "chart_count": 1,
+   "bounds": 0
+  },
+  {
+   "page": 13,
+   "title": "同一时刻，塔顶位移和过渡段弯矩由不同振型主导",
+   "table_count": 1,
+   "table_cells": 16,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 0,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 14,
+   "title": "钢塔、法兰和混凝土的应力峰值相差 0.015 s",
+   "table_count": 0,
+   "table_cells": 0,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 4,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 15,
+   "title": "按转角差选时刻，62 组风震组合的局部应力低估超过 1%",
+   "table_count": 1,
+   "table_cells": 20,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 0,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 16,
+   "title": "上次汇报第 23 页的最大应力在法兰内区",
+   "table_count": 1,
+   "table_cells": 12,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 2,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 17,
+   "title": "壁厚对照以原塔的受力位置和截面尺寸为依据",
+   "table_count": 1,
+   "table_cells": 20,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 0,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 18,
+   "title": "混凝土顶节加厚后，21 组单震的主拉应力全部下降",
+   "table_count": 0,
+   "table_cells": 0,
+   "notes": 1,
+   "sources": 1,
+   "image_count": 0,
+   "chart_count": 3,
+   "bounds": 0
+  },
+  {
+   "page": 19,
+   "title": "混凝土加厚后，法兰外区的最大应力移到对侧",
+   "table_count": 1,
+   "table_cells": 9,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 0,
+   "chart_count": 1,
+   "bounds": 0
+  },
+  {
+   "page": 20,
+   "title": "峰值位置不变时，应力方向的变化也能使峰值升高",
+   "table_count": 1,
+   "table_cells": 15,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 0,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 21,
+   "title": "钢塔底节加厚能降低钢壁应力，提高屈服强度则增加裕度",
+   "table_count": 1,
+   "table_cells": 25,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 0,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 22,
+   "title": "112 m 的钢混承托面与 109.2 m 的混凝土水平缝",
+   "table_count": 0,
+   "table_cells": 0,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 2,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 23,
+   "title": "两项研究结果与已有工作的区别",
+   "table_count": 1,
+   "table_cells": 9,
+   "notes": 1,
+   "sources": 3,
+   "image_count": 0,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 24,
+   "title": "本次会议拟确定的论文安排",
+   "table_count": 1,
+   "table_cells": 8,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 0,
+   "chart_count": 0,
+   "bounds": 0
+  }
+ ],
+ "plots": [
+  {
+   "slide": 10,
+   "name": "水平位移（m）",
+   "series_count": 1,
+   "cells_checked": 144,
+   "workbook_source_verified": true
+  },
+  {
+   "slide": 10,
+   "name": "水平加速度（m/s²）",
+   "series_count": 1,
+   "cells_checked": 144,
+   "workbook_source_verified": true
+  },
+  {
+   "slide": 10,
+   "name": "弯矩增量（MN·m）",
+   "series_count": 1,
+   "cells_checked": 294,
+   "workbook_source_verified": true
+  },
+  {
+   "slide": 11,
+   "name": "多遇地震",
+   "series_count": 2,
+   "cells_checked": 28,
+   "workbook_source_verified": true
+  },
+  {
+   "slide": 11,
+   "name": "设防地震",
+   "series_count": 2,
+   "cells_checked": 28,
+   "workbook_source_verified": true
+  },
+  {
+   "slide": 11,
+   "name": "罕遇地震",
+   "series_count": 2,
+   "cells_checked": 28,
+   "workbook_source_verified": true
+  },
+  {
+   "slide": 12,
+   "name": "归一化时程",
+   "series_count": 2,
+   "cells_checked": 780,
+   "workbook_source_verified": true
+  },
+  {
+   "slide": 18,
+   "name": "加厚后峰值差值0",
+   "series_count": 2,
+   "cells_checked": 28,
+   "workbook_source_verified": true
+  },
+  {
+   "slide": 18,
+   "name": "加厚后峰值差值1",
+   "series_count": 2,
+   "cells_checked": 28,
+   "workbook_source_verified": true
+  },
+  {
+   "slide": 18,
+   "name": "加厚后峰值差值2",
+   "series_count": 2,
+   "cells_checked": 28,
+   "workbook_source_verified": true
+  },
+  {
+   "slide": 19,
+   "name": "周向外区变化",
+   "series_count": 1,
+   "cells_checked": 72,
+   "workbook_source_verified": true
+  }
+ ]
+}

@@ -1,0 +1,240 @@
+[
+  {
+    "instance": "FLANGE_SOLID-1",
+    "step": "PT_BALANCE",
+    "frame": 1,
+    "progress": 0.05000000074505806,
+    "variable": "COPEN    ASSEMBLY_FLANGE_SOLID-1_SURF_BEARING/ASSEMBLY_CSEG_31-1_SURF_TOP",
+    "file": "native\\finite\\FLANGE_COPEN_001.png",
+    "bounds": [
+      0.0,
+      0.024
+    ],
+    "refinement": "None",
+    "state": "undeformed"
+  },
+  {
+    "instance": "FLANGE_SOLID-1",
+    "step": "PT_BALANCE",
+    "frame": 1,
+    "progress": 0.05000000074505806,
+    "variable": "CPRESS   ASSEMBLY_FLANGE_SOLID-1_SURF_BEARING/ASSEMBLY_CSEG_31-1_SURF_TOP",
+    "file": "native\\finite\\FLANGE_CPRESS_001.png",
+    "bounds": [
+      0.0,
+      180000000.0
+    ],
+    "refinement": "None",
+    "state": "undeformed"
+  },
+  {
+    "instance": "FLANGE_SOLID-1",
+    "step": "PT_BALANCE",
+    "frame": 5,
+    "progress": 0.25,
+    "variable": "COPEN    ASSEMBLY_FLANGE_SOLID-1_SURF_BEARING/ASSEMBLY_CSEG_31-1_SURF_TOP",
+    "file": "native\\finite\\FLANGE_COPEN_005.png",
+    "bounds": [
+      0.0,
+      0.024
+    ],
+    "refinement": "None",
+    "state": "undeformed"
+  },
+  {
+    "instance": "FLANGE_SOLID-1",
+    "step": "PT_BALANCE",
+    "frame": 5,
+    "progress": 0.25,
+    "variable": "CPRESS   ASSEMBLY_FLANGE_SOLID-1_SURF_BEARING/ASSEMBLY_CSEG_31-1_SURF_TOP",
+    "file": "native\\finite\\FLANGE_CPRESS_005.png",
+    "bounds": [
+      0.0,
+      180000000.0
+    ],
+    "refinement": "None",
+    "state": "undeformed"
+  },
+  {
+    "instance": "FLANGE_SOLID-1",
+    "step": "PT_BALANCE",
+    "frame": 10,
+    "progress": 0.5,
+    "variable": "COPEN    ASSEMBLY_FLANGE_SOLID-1_SURF_BEARING/ASSEMBLY_CSEG_31-1_SURF_TOP",
+    "file": "native\\finite\\FLANGE_COPEN_010.png",
+    "bounds": [
+      0.0,
+      0.024
+    ],
+    "refinement": "None",
+    "state": "undeformed"
+  },
+  {
+    "instance": "FLANGE_SOLID-1",
+    "step": "PT_BALANCE",
+    "frame": 10,
+    "progress": 0.5,
+    "variable": "CPRESS   ASSEMBLY_FLANGE_SOLID-1_SURF_BEARING/ASSEMBLY_CSEG_31-1_SURF_TOP",
+    "file": "native\\finite\\FLANGE_CPRESS_010.png",
+    "bounds": [
+      0.0,
+      180000000.0
+    ],
+    "refinement": "None",
+    "state": "undeformed"
+  },
+  {
+    "instance": "FLANGE_SOLID-1",
+    "step": "PT_BALANCE",
+    "frame": 15,
+    "progress": 0.75,
+    "variable": "COPEN    ASSEMBLY_FLANGE_SOLID-1_SURF_BEARING/ASSEMBLY_CSEG_31-1_SURF_TOP",
+    "file": "native\\finite\\FLANGE_COPEN_015.png",
+    "bounds": [
+      0.0,
+      0.024
+    ],
+    "refinement": "None",
+    "state": "undeformed"
+  },
+  {
+    "instance": "FLANGE_SOLID-1",
+    "step": "PT_BALANCE",
+    "frame": 15,
+    "progress": 0.75,
+    "variable": "CPRESS   ASSEMBLY_FLANGE_SOLID-1_SURF_BEARING/ASSEMBLY_CSEG_31-1_SURF_TOP",
+    "file": "native\\finite\\FLANGE_CPRESS_015.png",
+    "bounds": [
+      0.0,
+      180000000.0
+    ],
+    "refinement": "None",
+    "state": "undeformed"
+  },
+  {
+    "instance": "FLANGE_SOLID-1",
+    "step": "PT_BALANCE",
+    "frame": 18,
+    "progress": 0.8999999761581421,
+    "variable": "COPEN    ASSEMBLY_FLANGE_SOLID-1_SURF_BEARING/ASSEMBLY_CSEG_31-1_SURF_TOP",
+    "file": "native\\finite\\FLANGE_COPEN_018.png",
+    "bounds": [
+      0.0,
+      0.024
+    ],
+    "refinement": "None",
+    "state": "undeformed"
+  },
+  {
+    "instance": "FLANGE_SOLID-1",
+    "step": "PT_BALANCE",
+    "frame": 18,
+    "progress": 0.8999999761581421,
+    "variable": "CPRESS   ASSEMBLY_FLANGE_SOLID-1_SURF_BEARING/ASSEMBLY_CSEG_31-1_SURF_TOP",
+    "file": "native\\finite\\FLANGE_CPRESS_018.png",
+    "bounds": [
+      0.0,
+      180000000.0
+    ],
+    "refinement": "None",
+    "state": "undeformed"
+  },
+  {
+    "instance": "FLANGE_SOLID-1",
+    "step": "PT_BALANCE",
+    "frame": 20,
+    "progress": 1.0,
+    "variable": "COPEN    ASSEMBLY_FLANGE_SOLID-1_SURF_BEARING/ASSEMBLY_CSEG_31-1_SURF_TOP",
+    "file": "native\\finite\\FLANGE_COPEN_020.png",
+    "bounds": [
+      0.0,
+      0.024
+    ],
+    "refinement": "None",
+    "state": "undeformed"
+  },
+  {
+    "instance": "FLANGE_SOLID-1",
+    "step": "PT_BALANCE",
+    "frame": 20,
+    "progress": 1.0,
+    "variable": "CPRESS   ASSEMBLY_FLANGE_SOLID-1_SURF_BEARING/ASSEMBLY_CSEG_31-1_SURF_TOP",
+    "file": "native\\finite\\FLANGE_CPRESS_020.png",
+    "bounds": [
+      0.0,
+      180000000.0
+    ],
+    "refinement": "None",
+    "state": "undeformed"
+  },
+  {
+    "instance": "FLANGE_SOLID-1",
+    "step": "PT_BALANCE",
+    "frame": 20,
+    "progress": 1.0,
+    "variable": "U",
+    "file": "native\\finite\\FLANGE_U_020_actual.png",
+    "bounds": [
+      null,
+      null
+    ],
+    "refinement": "(COMPONENT, 'U2')",
+    "state": "deformed x1"
+  },
+  {
+    "instance": "FLANGE_SOLID-1",
+    "step": "PT_BALANCE",
+    "frame": 20,
+    "progress": 1.0,
+    "variable": "S",
+    "file": "native\\finite\\FLANGE_S_020.png",
+    "bounds": [
+      null,
+      null
+    ],
+    "refinement": "(INVARIANT, 'Mises')",
+    "state": "undeformed"
+  },
+  {
+    "instance": "FLANGE_SOLID-1",
+    "step": "PT_BALANCE",
+    "frame": 20,
+    "progress": 1.0,
+    "variable": "PEEQ",
+    "file": "native\\finite\\FLANGE_PEEQ_020_actual.png",
+    "bounds": [
+      null,
+      null
+    ],
+    "refinement": "None",
+    "state": "deformed x1"
+  },
+  {
+    "instance": "CSEG_31-1",
+    "step": "PT_BALANCE",
+    "frame": 20,
+    "progress": 1.0,
+    "variable": "S",
+    "file": "native\\finite\\CSEG_S_020.png",
+    "bounds": [
+      null,
+      null
+    ],
+    "refinement": "(INVARIANT, 'Max. Principal')",
+    "state": "undeformed"
+  },
+  {
+    "instance": "SSEG_01-1",
+    "step": "PT_BALANCE",
+    "frame": 20,
+    "progress": 1.0,
+    "variable": "S",
+    "file": "native\\finite\\SSEG_S_020.png",
+    "bounds": [
+      null,
+      null
+    ],
+    "refinement": "(INVARIANT, 'Mises')",
+    "state": "undeformed"
+  }
+]

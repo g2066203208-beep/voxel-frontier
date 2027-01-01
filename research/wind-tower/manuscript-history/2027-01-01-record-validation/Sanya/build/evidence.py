@@ -1,0 +1,108 @@
+"""Read-only derivation of every plotted series for the Sanya talk. Files relative to this archive."""
+import csv,json,hashlib,sys,statistics as stat
+from pathlib import Path as P
+import numpy as np
+root=P(__file__).resolve().parents[2]
+dst=root/'Sanya'/'data'
+dst.mkdir(exist_ok=True,parents=True)
+proof={}
+def register(rel):
+ p=root/rel
+ proof[rel]=hashlib.sha256(p.read_bytes()).hexdigest()
+ return p
+def read(name):
+ with register(name+'.csv').open(encoding='utf-8-sig',newline='') as f:
+  return list(csv.DictReader(f))
+def q(x):return round(float(x),7)
+def flat(vals):return [q(x) for x in vals]
+def tab(rows,key):return {r[key]:r for r in rows}
+def take(rows,**kw):return [r for r in rows if all(str(r[k])==str(v) for k,v in kw.items())]
+def row(rows,**kw):
+ x=take(rows,**kw)
+ assert len(x)==1,kw
+ return x[0]
+s={}
+s['order']=[g+('%02d'%x) for g in 'FDR' for x in range(1,8)]
+keys=['E_8'+i for i in s['order']]
+cases=tab(read('A90_E_cases'),'key'); assert len(cases)==63
+a=cases['E_8R02']
+def dec(d):
+ z={}
+ for k,v in d.items():
+  try:z[k]=float(v)
+  except:z[k]=v
+ return z
+s['r2']=dec(a);s['r6']=dec(cases['E_8R06'])
+r=read('A90_E_vector_split')
+def bvec(metric):return flat(float(row(r,key=i,metric=metric)['fraction_bending'])*100 for i in keys)
+s['modeU']=bvec('topU')
+s['modeM']=bvec('MF')
+assert all(u>v for u,v in zip(s['modeU'],s['modeM']))
+for t in ('topU','MF'):
+ s[t]=dec(row(r,key='E_8R02',metric=t))
+theta=np.load(register('A90_E_profiles.npz'))
+li=int(np.where(theta['keys']=='E_8R02')[0][0])
+le=read('A90_levels')
+se=read('A90_sections')
+for field,d in [('U',le),('A',le),('M',se)]:
+ pts=sorted([(float(ent['y_m']),float(theta[field][li,i,0]))for i,ent in enumerate(d)if ent['y_m']!=''])
+ assert len(pts)==(147 if field=='M' else 72)
+ s['profiles'+field]=[flat(ent)for ent in pts]
+assert abs(max(x[1]for x in s['profilesA'])-float(a['Amax_mps2']))<1e-6
+assert abs(max(x[1]for x in s['profilesM'])-float(a['Mmax_MNm']))<1e-6
+w=take(read('A90_E_modal_curves'),key='E_8R02')
+# Choose a regular 25 ms plot grid containing BOTH 64.040 and 66.890, while numerical extrema stay at full 5 ms.
+s['curve']=[flat([x['t_s'],float(x['topU'])/float(a['top_U_m'])*100,float(x['MF'])/float(a['M_F'])*100])for x in w if (round(float(x['t_s'])*200)-12808)%5==0]
+assert all(max(pt[i]for pt in s['curve'])==100 for i in (1,2))
+s['joint']=[dec(z)for z in read('A90_E_joint_ticks')if z['key']=='E_8R02']
+d=read('B90_E_effects')
+for m in ('Ct','Fo','S','Fi'):
+ s['delta'+m]=flat(row(d,key=i,metric=m)['delta_peak'] for i in keys)
+s['meanFo']=flat(row(d,key=i,metric='Fo')['vol_dmean'] for i in keys)
+assert sum(x>0 for x in s['deltaFo'])==7 and max(s['deltaCt'])<0 and max(s['meanFo'])<0
+s['D07']=[dec(z) for z in take(read('B90_E_rival_points'),key='E_8D07',metric='Fo')]
+s['R03']=dec(row(read('B90_E_terms'),key='E_8R03',metric='Fo'))
+s['R03x']=dec(row(read('B90_E_rival_points'),key='E_8R03',metric='Fo',point='reference'))
+s['labels']=[dict(zip('FDR',['多','设','罕']))[v[0]]+v[-1]for v in s['order']]
+s['metrics']={tag:dict(minimum=min(s[tag]),median=stat.median(s[tag]),maximum=max(s[tag]))for tag in ['deltaCt','deltaFo','meanFo','modeU','modeM']}
+s['maps']=json.loads(register('solver_images/A90_ER02.json').read_text(encoding='utf-8-sig'))
+for t in s['maps']:
+ if t['field']=='peak':
+  rlab=t['quantity']
+  assert abs(float(a[rlab])-t['value_MPa'])<1e-5, (rlab,a[rlab],t['value_MPa'])
+  assert abs(float(a[rlab+'_s'])-t['time_s'])<.0001
+  register('solver_images/'+t['plot']+'.png')
+
+# Each sector reports a local maximum at the original global peak time. A sector's two maxima may come from different points.
+a=read('B90_E_azimuth')
+for k in ('E_8D07','E_8R03'):
+ l=[]
+ for j in range(5,360,10):
+  orig=row(a,case='A90',key=k,sector_deg=j)
+  chg=row(a,case='B90',key=k,sector_deg=j)
+  assert orig['reference_s']==chg['reference_s']
+  l.append([j,q(orig['total']),q(chg['total']),q(float(chg['total'])-float(orig['total']))])
+ s[k+'_sectors']=l
+# No scaling of the spectral response when a horizontal wind is present.
+RR=[]
+for code,gps in [('A90',['E']),('B90',['E','W11','W25','W50'])]:
+ groups=sum([read(code+'_'+gp+'_rotation')for gp in gps],[])
+ for name in ['E','W','WE']:
+  for lab in ('ring_time','top_time','M_time','ring_fixed','ring_own','top_fixed'):
+   records=take(groups,category=name,indicator=lab)
+   if not records:continue
+   err=[abs(float(f['amplitude_error_pct']))for f in records if f['amplitude_error_pct']!='']
+   loss=[float(f['loss_pct'])for f in records]
+   RR.append(dict(code=code,load=name,which=lab,n=len(records),M_pass=sum(x<=1 for x in loss),joint=sum(int(f['four_within_1pct'])for f in records),
+       median_loss=q(stat.median(loss)),max_loss=q(max(loss)),median_peak_err=q(stat.median(err))if err else None,max_peak_err=q(max(err))if err else None))
+s['by_rotation']=RR
+s['bend']=take(read("A90_E_paired_modes"),key="E_8R02")
+s['r2seven']=sum(float(r["M_MNm"])for r in read("A90_E_single_modes") if r["key"]=="E_8R02" and r['at']=="MF" and int(r["mode"]) in (7,10,16))
+s['windE']=dec(row(read("B90_wind_eq_vectors"),key="W25_30_7D07"))
+s['sample_wind']=list(map(dec,take(read("B90_all_cases"),category='W')))
+
+s['sha256']=proof
+def dump(d,stem):
+ (dst/(stem+'.json')).write_text(json.dumps(d,ensure_ascii=False,allow_nan=False,indent=1),encoding='utf-8')
+dump(s,'evidence')
+print(len(proof),'sources',len(s['curve']),'time steps',s['metrics'])
