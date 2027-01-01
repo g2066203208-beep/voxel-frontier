@@ -1,0 +1,38 @@
+{
+ "case": "IA9",
+ "parent": "A90",
+ "parent_sha256": "5db8581a2a0023e4ad157286f557069c14bd41214ee9a4db1331dac97e0f5125",
+ "mesh_source": "I4B",
+ "mesh_input_sha256": "1cc26b28046b1ee0d2bd2ed5ce24a722453a9e879b42de395f941093afe88cd3",
+ "prior_input_sha256": "523d019edb01c9737aff409613bc0d09f8cd9f92778e94fb9d60786da54b1e86",
+ "only_top_mesh_and_output_sets": true,
+ "C31_element": "C3D8I",
+ "C31_nodes": 2160,
+ "C31_elements": 1536,
+ "C31_reference_volume": 19.01687219426725,
+ "C31_new_volume": 19.01687219426725,
+ "max_parent_volume_error": 6.938893903907228e-17,
+ "top_child_labels": [
+  648,
+  552,
+  744,
+  696
+ ],
+ "unchanged_outside_C31": "8c9fbbae48a4c80e5cb0a1e02d3d7c6716ee215d626b6008ccf1dda17f29d1bd",
+ "unchanged_initial_modal_impulse_ER02_sha256": "b0e042795eb6d37ba0c6656c477962c2475bc1b35d98965455319c9c7935b00a",
+ "inputs": {
+  "ER": {
+   "id": "NEW21_I8R_R02",
+   "sha256": "9d3db1c9e0c6f8edddb4a6128fd4b6641ef82e9fbdfe97784cfe0503bd57df89",
+   "delay": 0.0,
+   "npts": 29767
+  }
+ },
+ "increments": {
+  "PX": 48000,
+  "PZ": 48000,
+  "ER02": 29766
+ },
+ "bytes": 5742481,
+ "new_sha256": "b1714ae2b6464c89d1299194e6753aae72b23acfe4fadcf9a65d3fd85d8b1e4c"
+}

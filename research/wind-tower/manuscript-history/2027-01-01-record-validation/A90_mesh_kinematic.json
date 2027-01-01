@@ -1,0 +1,36 @@
+{
+ "case": "A90",
+ "formulation": "C3D8R",
+ "layers": 4,
+ "radial_intervals": 2,
+ "ring_outer_vs_archived": 3.7005874968505726e-10,
+ "uniform_normal_component_relative_L2": [
+  1.1918622526337012e-05,
+  5.688780493951185e-07,
+  1.167119024351358e-05
+ ],
+ "levels": [
+  {
+   "level": 1,
+   "h": 109.55000000000001,
+   "U_Eyy_rel": 1.8283294681457922e-07
+  },
+  {
+   "level": 2,
+   "h": 110.25,
+   "U_Eyy_rel": 1.550436863834078e-07
+  },
+  {
+   "level": 3,
+   "h": 110.94999999999999,
+   "U_Eyy_rel": 2.3044546623378103e-07
+  },
+  {
+   "level": 4,
+   "h": 111.65,
+   "U_Eyy_rel": 2.5179126486278113e-07
+  }
+ ],
+ "eps_equilibrium_rel": 2.1017426856749125e-07,
+ "delta_field_rel": 4.5774608620919915e-17
+}

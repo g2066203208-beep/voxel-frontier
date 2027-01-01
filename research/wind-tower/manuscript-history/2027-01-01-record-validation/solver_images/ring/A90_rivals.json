@@ -1,0 +1,56 @@
+[
+  {
+    "image": "A90_8D07_outer.png",
+    "model": "A90",
+    "record": "8D07",
+    "field": "MPa",
+    "flange_midplane_m": 112.05,
+    "frame_time_s": 62.995,
+    "lower": 0.0,
+    "upper": 420.0,
+    "readback": [
+      {
+        "element": 13674,
+        "ip": 6,
+        "azimuth_deg": 109.8962281230526,
+        "expected_MPa": 315.62997286173567,
+        "viewer_MPa": 315.6299133300781
+      },
+      {
+        "element": 13782,
+        "ip": 6,
+        "azimuth_deg": 289.8962281230526,
+        "expected_MPa": 315.15129487972945,
+        "viewer_MPa": 315.1512756347656
+      }
+    ],
+    "description": "Abaqus Viewer. Top view. Undeformed. Native modes times reconstructed coordinates plus gravity. Difference is subtracting Mises at matching integration points. Nodal contour values are visual only."
+  },
+  {
+    "image": "A90_8R03_outer.png",
+    "model": "A90",
+    "record": "8R03",
+    "field": "MPa",
+    "flange_midplane_m": 112.05,
+    "frame_time_s": 54.55,
+    "lower": 0.0,
+    "upper": 240.0,
+    "readback": [
+      {
+        "element": 13584,
+        "ip": 4,
+        "azimuth_deg": 319.8962288433878,
+        "expected_MPa": 181.29998199876266,
+        "viewer_MPa": 181.2999725341797
+      },
+      {
+        "element": 13584,
+        "ip": 4,
+        "azimuth_deg": 319.8962288433878,
+        "expected_MPa": 181.29998199876266,
+        "viewer_MPa": 181.2999725341797
+      }
+    ],
+    "description": "Abaqus Viewer. Top view. Undeformed. Native modes times reconstructed coordinates plus gravity. Difference is subtracting Mises at matching integration points. Nodal contour values are visual only."
+  }
+]
