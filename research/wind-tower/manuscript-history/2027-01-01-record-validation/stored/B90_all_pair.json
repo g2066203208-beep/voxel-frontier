@@ -1,0 +1,152 @@
+{
+ "name": "B90_all_pair.zip",
+ "private": false,
+ "bytes": 4723330,
+ "sha256": "70817ee333bf4234673ffb56746d9489596e6e30439886d0594fcd061b035b31",
+ "files": {
+  "A90_E_angle.csv": {
+   "bytes": 10168,
+   "sha256": "655fa708d050d9a1972ef439db1efd7e6991923d4f2d04a030968eb1a8a8c777"
+  },
+  "A90_E_angle_layers.csv": {
+   "bytes": 20825,
+   "sha256": "5599ac9f71bb4c074e42051247c9ce448f58214170d179cae0b26f5195f09422"
+  },
+  "A90_kinematic_check.json": {
+   "bytes": 672,
+   "sha256": "6c982380cacd4ac4ae024c61877dd3b7405da36f3ccbdf516386f4d9870863e1"
+  },
+  "A90_modes/proof.json": {
+   "bytes": 1832,
+   "sha256": "40c480163c9d792809f4c875dfece3fcf860238f0dc445db155afd29f2e90dc8"
+  },
+  "A90_W11_angle.csv": {
+   "bytes": 59228,
+   "sha256": "cbe3946e6a2ab3a43bdda27b344ec2d8b2820b21fe6f250b7911d182c1bb3e6d"
+  },
+  "A90_W11_angle_layers.csv": {
+   "bytes": 129606,
+   "sha256": "e8753e90116e06f18b73da628454f5167a90b6e407da3dd4f1c58bacac953c04"
+  },
+  "A90_W25_angle.csv": {
+   "bytes": 59911,
+   "sha256": "e9fcd8029a76e7e4c7bcb133d763d1765ff4e2848e15b2a0747eefe5dbd2c264"
+  },
+  "A90_W25_angle_layers.csv": {
+   "bytes": 130093,
+   "sha256": "9a4222b12d2df5fa03789aa3d9cbdf0aa69cdb74c58f0791c532dd3194759fd2"
+  },
+  "A90_W50_angle.csv": {
+   "bytes": 62753,
+   "sha256": "aa4b1da933a70b5c63737df9d803b03a5727d5a451b80dec3c3815cc30b5b788"
+  },
+  "A90_W50_angle_layers.csv": {
+   "bytes": 130242,
+   "sha256": "d9e3448ae9bde91842bb5737007d22eccc8d3b6ef2d6064f7930a77651c0a4bf"
+  },
+  "B90_all_azimuth.csv": {
+   "bytes": 59292,
+   "sha256": "c7dc84c95782818ffdcc8302bdd3f753ab9d12c4e90f538b1eacdaf794094d6b"
+  },
+  "B90_all_concrete.csv": {
+   "bytes": 188552,
+   "sha256": "ea91315bd0dd12972fae8c91d0df5f3621e907f96fd5275158d580b7bf4cce98"
+  },
+  "B90_all_effects.csv": {
+   "bytes": 692706,
+   "sha256": "1178bae202c7fdec3df328092e18fb10322a9813fd2aaf62154b1b02c26553df"
+  },
+  "B90_all_projected.csv": {
+   "bytes": 458955,
+   "sha256": "dd5f7e545fcda222ff7b8205b9592e79720955109a363ab50d8749a255799f8c"
+  },
+  "B90_all_review_envelope.csv": {
+   "bytes": 1243,
+   "sha256": "178d5ba2e46a533386603d210352ff6317e5fdc8d7702748cad9ffd5acb2a7b8"
+  },
+  "B90_all_review_joint.csv": {
+   "bytes": 10742,
+   "sha256": "8de8ddeab65f373823c7dae2bbb78b69cf5012a7ecccae01ddb934abd1b9123e"
+  },
+  "B90_all_review_paired.csv": {
+   "bytes": 82267,
+   "sha256": "9da6beb158a0729ae09402bc99ad26e7c77fe3c13347a94ecef2b67420140c8a"
+  },
+  "B90_all_review_rotation.csv": {
+   "bytes": 65780,
+   "sha256": "7784a3e5f4c06bf93fce2f32f41de9fdf7c6801a6b969cb5e8fc62fd9eb5cddc"
+  },
+  "B90_all_review_sign_examples.csv": {
+   "bytes": 2622,
+   "sha256": "1c8f80fdda6746d0560a18f0671d47752d5fff0c62c55fdd79cdefd785b993c2"
+  },
+  "B90_all_rival_points.csv": {
+   "bytes": 535447,
+   "sha256": "50cb485d079093a7b8e28e8dea6737173acd51b8743946c3adec9c6f0763b208"
+  },
+  "B90_all_rivals.csv": {
+   "bytes": 86510,
+   "sha256": "3763a51c7d9bde44c49f5db70e863433b92840b2010dd2eaf577d166b700878c"
+  },
+  "B90_all_sign.csv": {
+   "bytes": 4788744,
+   "sha256": "1da3300ccc9dbbb0894fb8d5a10325a2a4b4f7e1bb7e83761b217fd2b5df4156"
+  },
+  "B90_all_sign_summary.csv": {
+   "bytes": 5752,
+   "sha256": "c988b2ed8543a2932524e415e6319b081b6bf25f0b48cc3f536ad1f7f688e7ac"
+  },
+  "B90_all_slices.npz": {
+   "bytes": 2454668,
+   "sha256": "53c985d9bf6cc01964cab654a7a20072a105db4d5bbcbfa01f70867155edf1f5"
+  },
+  "B90_all_tensors.csv": {
+   "bytes": 1415832,
+   "sha256": "755b7e030cf8e1e85a76ff96acde82e0fb372ede62c5b6ea3a827095f3cec8d6"
+  },
+  "B90_all_terms.csv": {
+   "bytes": 691289,
+   "sha256": "681734b1f7ec1092aff82959ad7680c49d3ae4248f32519de7057f48bbc7b353"
+  },
+  "B90_E_angle.csv": {
+   "bytes": 10324,
+   "sha256": "2818d62deac632f43c42b9e331a14f1013b78932e0a9acd3e7bc7bdb3460e7be"
+  },
+  "B90_E_angle_layers.csv": {
+   "bytes": 20819,
+   "sha256": "34d27a1018a61e7519a0efe730e2983bebf809a09ced7fc793bd483582ce8d3a"
+  },
+  "B90_kinematic_check.json": {
+   "bytes": 672,
+   "sha256": "35b278424ddd749aed1aacd056d4a0a4e93daa93a1cf98df1c2ba29ebfce56e9"
+  },
+  "B90_modes/proof.json": {
+   "bytes": 1832,
+   "sha256": "68f089160fbd33e5552f3871a8ecca4c42fa4b5ecec94f99232a942b7ac121eb"
+  },
+  "B90_W11_angle.csv": {
+   "bytes": 59654,
+   "sha256": "96718c9809bd0012d692ad85bd1a80276d149866420e1296f58e7ac36a45c965"
+  },
+  "B90_W11_angle_layers.csv": {
+   "bytes": 129955,
+   "sha256": "52eae426d4792a3350833f5c1b33b4dd5eb1f1b70f143af372d2c1df55954bfd"
+  },
+  "B90_W25_angle.csv": {
+   "bytes": 60621,
+   "sha256": "bbc4e5c8f9dfef079b9111074c909c2fc72f128b1641aa332feb4f1378e50f79"
+  },
+  "B90_W25_angle_layers.csv": {
+   "bytes": 130225,
+   "sha256": "bf1c8996e3fbb6dc14fd7a871e3dcc3bb9481841e1f976772d6baa354e290daa"
+  },
+  "B90_W50_angle.csv": {
+   "bytes": 63609,
+   "sha256": "141775e7f947c7b27ba74cdc93ddc40d37851594183038fab71d3d4f3ffb28da"
+  },
+  "B90_W50_angle_layers.csv": {
+   "bytes": 130116,
+   "sha256": "4744375db5f1d081597baa92f090f4ba65688c27680e22cef14f73934f3655c4"
+  }
+ }
+}
