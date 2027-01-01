@@ -1,9 +1,9 @@
-param([ValidateSet('R60','B60','RB60','R606','RB606','M4','M6','GR','GB','G0','GM')][string]$Case,[ValidateSet('check','run')][string]$Phase)
+param([ValidateSet('R60','B60','RB60','R606','RB606','M4','M6','GR','GB','G0','GM','ZR','ZB')][string]$Case,[ValidateSet('check','run')][string]$Phase)
 $ErrorActionPreference='Stop'
 $PSNativeCommandUseErrorActionPreference=$false
 Set-Location -LiteralPath $PSScriptRoot
 if((Get-Location).Drive.Name -ne 'D'){throw 'Use project disk D'}
-$configfile=if($Case -in 'GR','GB','G0','GM'){'geometry_grid.json'}elseif($Case -in 'M4','M6'){'geometry_matched.json'}else{'geometry.json'}
+$configfile=if($Case -in 'ZR','ZB'){'geometry_tangent.json'}elseif($Case -in 'GR','GB','G0','GM'){'geometry_grid.json'}elseif($Case -in 'M4','M6'){'geometry_matched.json'}else{'geometry.json'}
 $config=Get-Content -Raw -Encoding UTF8 -LiteralPath $configfile|ConvertFrom-Json
 if(!$config.$Case.sha256){throw 'Unknown case'}
 Set-Location -LiteralPath $Case

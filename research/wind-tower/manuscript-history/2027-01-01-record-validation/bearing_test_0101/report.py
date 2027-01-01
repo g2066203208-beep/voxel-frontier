@@ -6,7 +6,7 @@ import numpy as np, math, sys, csv, hashlib, json, re
 import build as b
 from projection import bilinear,interp
 tags=sys.argv[1:] or ['REF','R60','B60','RB60']
-out=P('data_fine' if 'GR' in tags else 'data_matched' if 'M4' in tags else 'data');out.mkdir(exist_ok=True)
+out=P('data_tangent' if 'ZR'in tags else 'data_fine' if 'GR' in tags else 'data_matched' if 'M4' in tags else 'data');out.mkdir(exist_ok=True)
 def readjson(f):return json.loads(P(f).read_text('utf-8-sig'))
 def export(file,rows):
  with (out/(file+'.csv')).open('w',newline='',encoding='utf8')as fp:
@@ -47,7 +47,7 @@ def mapweights(t,fe):
 def at(x,ii,ww):return np.einsum('ijk,ij->ik',x[ii],ww)
 def allstats(tag):
  base=P('extract')/tag;inp=P(tag)/'trial.inp'
- geom=readjson('geometry_grid.json' if tag in ('GR','GB','G0','GM')else 'geometry_matched.json' if tag in ('M4','M6')else 'geometry.json')[tag];ch=readjson(base/'check.json')
+ geom=readjson('geometry_tangent.json' if tag in ('ZR','ZB')else 'geometry_grid.json' if tag in ('GR','GB','G0','GM','ZR','ZB')else 'geometry_matched.json' if tag in ('M4','M6')else 'geometry.json')[tag];ch=readjson(base/'check.json')
  assert geom['sha256']==hashf(inp)==ch['input_sha256']and ch['initial_max_abs_gap_m']<1e-9
  assert ch['frames_after_zero']>=20
  for k,v in ch['data'].items():assert hashf(base/k)==v,k
@@ -136,7 +136,7 @@ def allstats(tag):
   assert abs(res)<100 and gv[-1]>0 and np.max(abs(rec['steel_PEEQ']))<1
   for lab,d in [('vertical',vert),('normal',orth)]:
    rec[lab+'_valid']=int(np.isfinite(d).sum());rec[lab+'_max_mm']=np.nanmax(d)
-   rec[lab+'_outer_N']=int(np.isfinite(d[-216:]).sum());rec[lab+'_outer_mean_mm']=np.nanmean(d[-216:])
+   rec[lab+'_outer_N']=int(np.isfinite(d[-216:]).sum());rec[lab+'_outer_mean_mm']=np.nanmean(d[-216:]) if rec[lab+'_outer_N'] else ''
   finals[tag]=rec.copy();projs[tag]=(g,vert,orth)
   for i in range(1296):
    def val(v):return v if np.isfinite(v)else ''
