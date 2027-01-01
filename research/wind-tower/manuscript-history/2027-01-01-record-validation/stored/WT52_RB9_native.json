@@ -1,0 +1,72 @@
+{
+ "name": "WT52_RB9_native.zip",
+ "private": true,
+ "bytes": 406141655,
+ "sha256": "170f1c070908b34dc32dc74e3a9ea0472771374d1dbf18458b2c524db80a657e",
+ "files": {
+  "RB9/run.inp": {
+   "bytes": 5749865,
+   "sha256": "6fde2dbf153b8a9839d399c6461a5b054f3ccffa18b34924c4fe139dba7d11ab"
+  },
+  "RB9_extract/ER02_field.npy": {
+   "bytes": 65433440,
+   "sha256": "85feec297ef09e6335ff7552505c9be797c5979d942b57f0bffb510ad2deb90e"
+  },
+  "RB9_extract/ER02_GA.npy": {
+   "bytes": 10716248,
+   "sha256": "75d7e6ae76e6a718a21567d17f727fef59a677a8871966a5ce9257f2001d7c8e"
+  },
+  "RB9_extract/ER02_GU.npy": {
+   "bytes": 10716248,
+   "sha256": "e43bf7adfe253a86eb87641d312efacc4e361c79a21d160d96581a06e20683b4"
+  },
+  "RB9_extract/ER02_qa.npz": {
+   "bytes": 5600239,
+   "sha256": "2b9f5389f969d8201f92c8bc92c80dae9b7e7eb4ec5365f2ba5c7b03d49c7415"
+  },
+  "RB9_extract/geom.npz": {
+   "bytes": 3999058,
+   "sha256": "3a91e718cd79bce361d54495ef4a465e4a03a448815b3b00b9549a1195958c1a"
+  },
+  "RB9_extract/modal_S.npy": {
+   "bytes": 280428608,
+   "sha256": "57aafdae5cf09bdad82397266e9faf3e5003fa4e7e58da483ddfbb1546ead4bb"
+  },
+  "RB9_extract/PX_GA.npy": {
+   "bytes": 17280488,
+   "sha256": "dfc6d01b27c1d8cca796efe8ef7b8383cc35e3c1b9f64db781a4a221ee58382c"
+  },
+  "RB9_extract/PX_GU.npy": {
+   "bytes": 17280488,
+   "sha256": "fc56d1b3f1ec1358300353423becbfd614c3def515b167591fe7e96432120b6c"
+  },
+  "RB9_extract/PX_qa.npz": {
+   "bytes": 705347,
+   "sha256": "17315d09d4f75419017d19483b57dc6839652efa25bad2eaa76e21d8ff6d00d4"
+  },
+  "RB9_extract/PZ_GA.npy": {
+   "bytes": 17280488,
+   "sha256": "541ba0124ab06f6558565fe96cc72ff76b785c0f75ec2226aae48439b7f36d27"
+  },
+  "RB9_extract/PZ_GU.npy": {
+   "bytes": 17280488,
+   "sha256": "7667ca3cf6a7504b67e7e2d5a556dff52c48c73ba4f970d3d01e2d42b1bd4980"
+  },
+  "RB9_extract/PZ_qa.npz": {
+   "bytes": 706085,
+   "sha256": "d3835432dc784b0479b4f450f9d74b3e62b359cb1aed972abf00bea88149303c"
+  },
+  "RB9_extract/receipt.json": {
+   "bytes": 7420,
+   "sha256": "541ebdee3c4f12c47b00be1fa11bc05618a1548ae10c3cefd09ac6c7661db300"
+  },
+  "RB9_input.json": {
+   "bytes": 1174,
+   "sha256": "89e0edf6e8c08cd3be24e7488609e6eef47190cd4a1efd222c4264ca0af6bd65"
+  },
+  "RB9_quality.json": {
+   "bytes": 403,
+   "sha256": "c3563858111edd605991cc1c7cc84429a61ee8e5ac3a38e1bf52208c9731d8fd"
+  }
+ }
+}

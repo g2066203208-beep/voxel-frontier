@@ -1,0 +1,22 @@
+{
+ "steps": {
+  "PX": {
+   "increments": 48000,
+   "field_frames": 2,
+   "t_end": 240.0
+  },
+  "PZ": {
+   "increments": 48000,
+   "field_frames": 2,
+   "t_end": 240.0
+  },
+  "ER02": {
+   "increments": 29766,
+   "field_frames": 21,
+   "t_end": 148.8300018310547,
+   "max_Mises_error_MPa": 3.420592553913593e-06
+  }
+ },
+ "max_relative_error_L2": 5.1156330888273616e-08,
+ "ok": true
+}

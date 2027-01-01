@@ -1,0 +1,43 @@
+{
+  "native": {
+    "case": "RB9",
+    "job": "run_dc",
+    "start": "2027-01-01T18:15:13.0504857+08:00",
+    "end": "2027-01-01T18:15:59.0189658+08:00",
+    "seconds": 45.9684801,
+    "rc": 0,
+    "input": "6fde2dbf153b8a9839d399c6461a5b054f3ccffa18b34924c4fe139dba7d11ab",
+    "command": "abaqus job=run_dc input=run.inp cpus=4 memory=3200mb scratch=./scratch interactive datacheck"
+  },
+  "version": "Abaqus 2025",
+  "deck": "6fde2dbf153b8a9839d399c6461a5b054f3ccffa18b34924c4fe139dba7d11ab",
+  "DAT_warnings": 14,
+  "warning_text": [
+    "***WARNING: in keyword *ROTARYINERTIA, file \"run.inp\", line 73041: Orientation parameter is ignored while writing data to the output database. However, this does NOT affect analysis results.",
+    "***WARNING: FOR TWO-DIMENSIONAL MODELS, IF A NON-UNITY THICKNESS IS SPECIFIED FOR TWO-DIMENSIONAL SOLID ELEMENTS AND THESE ELEMENTS ARE INVOLVED IN AN INTERACTION SUCH AS CONTACT, THE SAME THICKNESS SHOULD BE SPECIFIED FOR THE OUT-OF-PLANE THICKNESS OF THE CORRESPONDING SURFACE UNDER *SURFACE INTERACTION.",
+    "***WARNING: PLEASE MAKE SURE THAT THE MESH DENSITY OF THE SECONDARY SURFACE IN THE TIE PAIR (ASSEMBLY_CSEG_31-1_SURF_TOP,ASSEMBLY_FLANGE_SOLID-1_SURF_BEARING) IS FINER THAN THE MAIN SURFACE. THE ANALYSIS MAY RUN SLOWER, MAY YIELD INACCURATE RESULTS, AND MAY REQUIRE MORE MEMORY IF THIS IS NOT THE CASE.",
+    "***WARNING: PLEASE MAKE SURE THAT THE MESH DENSITY OF THE SECONDARY SURFACE IN THE TIE PAIR (ASSEMBLY_SSEG_01-1_SURF_BOTTOM,ASSEMBLY_FLANGE_SOLID-1_SURF_TOP) IS FINER THAN THE MAIN SURFACE. THE ANALYSIS MAY RUN SLOWER, MAY YIELD INACCURATE RESULTS, AND MAY REQUIRE MORE MEMORY IF THIS IS NOT THE CASE.",
+    "***WARNING: FOR *TIE PAIR (ASSEMBLY_SSEG_02-1_SURF_BOTTOM-ASSEMBLY_SSEG_01-1_SURF_TOP), ADJUSTED NODES WITH VERY SMALL ADJUSTMENTS WERE NOT PRINTED. SPECIFY *PREPRINT,MODEL=YES FOR COMPLETE PRINTOUT.",
+    "***WARNING: FOR *TIE PAIR (ASSEMBLY_SSEG_03-1_SURF_BOTTOM-ASSEMBLY_SSEG_02-1_SURF_TOP), ADJUSTED NODES WITH VERY SMALL ADJUSTMENTS WERE NOT PRINTED. SPECIFY *PREPRINT,MODEL=YES FOR COMPLETE PRINTOUT.",
+    "***WARNING: FOR *TIE PAIR (ASSEMBLY_SSEG_04-1_SURF_BOTTOM-ASSEMBLY_SSEG_03-1_SURF_TOP), ADJUSTED NODES WITH VERY SMALL ADJUSTMENTS WERE NOT PRINTED. SPECIFY *PREPRINT,MODEL=YES FOR COMPLETE PRINTOUT.",
+    "***WARNING: STRAIN OUTPUT REQUEST LE IS NOT VALID FOR SOME ELEMENTS IN THIS ANALYSIS. THIS REQUEST IS SWITCHED TO THE STRAIN MEASURE, E.",
+    "***WARNING: STRAIN OUTPUT REQUEST LE IS NOT VALID FOR SOME ELEMENTS IN THIS ANALYSIS. THIS REQUEST IS SWITCHED TO THE STRAIN MEASURE, E.",
+    "***WARNING: Interpretation of input data is new with this release: modal dynamics step 4 is taking its velocity initial condition from the initial conditions without the CONTINUE=YES parameter",
+    "***WARNING: Interpretation of input data is new with this release: modal dynamics step 5 is taking its velocity initial condition from the initial conditions without the CONTINUE=YES parameter",
+    "***WARNING: Interpretation of input data is new with this release: modal dynamics step 6 is taking its velocity initial condition from the initial conditions without the CONTINUE=YES parameter",
+    "***WARNING: For 63 beam elements either the average curvature about the local 1-direction differs by more than 0.1 degrees per unit length as compared to the default curvature or the approximate integrated curvature for the entire beam differs by more than 5 degrees as compared to the approximate integrated default curvature. This may be due to a user-specified normal or due to the nodal averaging routine used by Abaqus. This difference may cause unexpected behavior of the beam and you may want to verify that the beam normals are correct for your problem. The elements have been identified in element set WarnBeamCurvature1.",
+    "***WARNING: For 129 beam elements either the average curvature about the beam tangent differs by more than 0.1 degrees per unit length as compared to the default curvature or the approximate integrated curvature for the entire beam differs by more than 5 degrees as compared to the approximate integrated default curvature. This may be due to a user-specified normal or due to the nodal averaging routine used by Abaqus. This difference may cause unexpected behavior of the beam and you may want to verify that the beam normals are correct for your problem. The elements have been identified in element set WarnBeamTwist."
+  ],
+  "same_nonmodal_warnings_as_source_plus_one_initial_warning_per_step": true,
+  "MSG_warnings": [],
+  "errors": [],
+  "dat_wall_seconds": 8,
+  "dat_sta_markers": true,
+  "log_marker": true,
+  "sha256": {
+    "dat": "5d68f38fb88b764725f60d78961d79e9fc48bdf4627f4e476100b8a3e4b02f31",
+    "msg": "2faddc6b68a79e6e92ec700ec2a4eb55aa29ff2c60362cd4aed09161a573be3f",
+    "log": "a47a023d442b2803612b3e5898485b336a09855f861edff461f5371dbdfa26ac"
+  },
+  "passed": true
+}

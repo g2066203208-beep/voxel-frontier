@@ -1,0 +1,62 @@
+{
+ "method": "nodal interpolant",
+ "element": "C3D8R",
+ "errors": [
+  {
+   "mid_m": 109.375,
+   "geometric_relative": 2.1990229392137006e-14,
+   "independent_relative": 3.174504554649342e-16,
+   "strain_relative": 1.6105090395120113e-16,
+   "boundary_relative": 2.9728164514719003e-16
+  },
+  {
+   "mid_m": 109.725,
+   "geometric_relative": 2.22623434790138e-14,
+   "independent_relative": 2.714526226982136e-16,
+   "strain_relative": 1.756730125540875e-16,
+   "boundary_relative": 2.0646385512657892e-16
+  },
+  {
+   "mid_m": 110.075,
+   "geometric_relative": 1.805995536469713e-14,
+   "independent_relative": 4.791659430773744e-16,
+   "strain_relative": 4.0290274305503592e-16,
+   "boundary_relative": 2.8473684419330245e-16
+  },
+  {
+   "mid_m": 110.425,
+   "geometric_relative": 2.7586482984979518e-14,
+   "independent_relative": 3.6187538546245015e-16,
+   "strain_relative": 2.160706437081314e-16,
+   "boundary_relative": 2.9450538804740924e-16
+  },
+  {
+   "mid_m": 110.775,
+   "geometric_relative": 2.2405479136815677e-14,
+   "independent_relative": 3.366592864494931e-16,
+   "strain_relative": 1.5839970538429361e-16,
+   "boundary_relative": 3.3513027593970007e-16
+  },
+  {
+   "mid_m": 111.125,
+   "geometric_relative": 3.0868147912108707e-14,
+   "independent_relative": 2.8264145865285225e-16,
+   "strain_relative": 1.9791616515117057e-16,
+   "boundary_relative": 1.9447741035809644e-16
+  },
+  {
+   "mid_m": 111.475,
+   "geometric_relative": 2.441775883629797e-14,
+   "independent_relative": 5.014052352002386e-16,
+   "strain_relative": 4.4008371881649803e-16,
+   "boundary_relative": 3.232284801193579e-16
+  },
+  {
+   "mid_m": 111.825,
+   "geometric_relative": 4.092070455089664e-14,
+   "independent_relative": 6.153725695207059e-16,
+   "strain_relative": 3.152757255930977e-16,
+   "boundary_relative": 5.707992900113872e-16
+  }
+ ]
+}
