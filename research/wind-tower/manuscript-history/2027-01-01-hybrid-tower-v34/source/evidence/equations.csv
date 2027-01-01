@@ -1,0 +1,123 @@
+﻿number,chapter,section,folio,pdfPage,id,latex
+2-1,02,2.5.2 首阶频率对照与阻尼,21,28,s2-rayleigh,(2\pi f)^2=\frac{\boldsymbol\phi^{\mathrm T}\mathbf K_t\boldsymbol\phi}{\boldsymbol\phi^{\mathrm T}\mathbf M\boldsymbol\phi}
+2-2,02,2.5.2 首阶频率对照与阻尼,22,29,v32a-rayleigh-matrix,\mathbf C=\alpha_R\mathbf M+\beta_R\mathbf K
+2-3,02,2.5.2 首阶频率对照与阻尼,22,29,v32a-rayleigh-modal,\xi_j=\frac{\alpha_R}{2\omega_j}+\frac{\beta_R\omega_j}{2}
+2-4,02,2.5.3 整机前四阶振型辨识,26,33,v32-2-decay-004,y(s)=c+\mathrm e^{-hs}\left[a\cos(2\pi fs)+b\sin(2\pi fs)\right]
+3-1,03,3.2.1 参考区域及风速外推,32,39,v7-0317-01,U_{10}(t)=\sqrt{u_{10}^{2}(t)+v_{10}^{2}(t)}
+3-2,03,3.2.1 参考区域及风速外推,32,39,v7-0317-02,U_{100}(t)=\sqrt{u_{100}^{2}(t)+v_{100}^{2}(t)}
+3-3,03,3.2.1 参考区域及风速外推,32,39,v7-0317-03,\alpha(t)=\frac{\ln[U_{100}(t)/U_{10}(t)]}{\ln(100/10)}
+3-4,03,3.2.1 参考区域及风速外推,33,40,v7-0317-04,"U_{\mathrm{hub}}(t)=U_{100}(t)\left(\frac{z_{\mathrm{hub}}}{100\,\mathrm{m}}\right)^{\alpha(t)}"
+3-5,03,3.3.1 湍流参数与目标谱,36,43,v7-0352-03,"\mathbf V(y,z,t)=[\overline U(z)+u',\,v',\,w']^{\mathsf T}"
+3-6,03,3.3.1 湍流参数与目标谱,36,43,v7-0352-05,\overline U(z)=U_{\mathrm{ref}}\left(\frac{z}{z_{\mathrm{hub}}}\right)^{\alpha_p}
+3-7,03,3.3.1 湍流参数与目标谱,36,43,v7-0352-09,"\sigma_{u,\mathrm{NTM}}=I_{\mathrm{ref}}(0.75U_{\mathrm{ref}}+5.6\,\mathrm{m/s})"
+3-8,03,3.3.1 湍流参数与目标谱,36,43,v7-0352-10,"\sigma_{u,\mathrm{ETM}}=cI_{\mathrm{ref}}\left[0.072\left(\frac{V_{\mathrm{ave}}}{c}+3\right)\left(\frac{U_{\mathrm{ref}}}{c}-4\right)+10\right]"
+3-9,03,3.3.1 湍流参数与目标谱,36,43,v7-0352-14,"S_k(f)=\frac{4\sigma_k^2L_k/U_{\mathrm{ref}}}{(1+6fL_k/U_{\mathrm{ref}})^{5/3}},\quad k=u,v,w"
+3-10,03,3.3.1 湍流参数与目标谱,36,43,v7-0352-15,"\sigma_k^2=\int_0^\infty S_k(f)\,\mathrm df"
+3-11,03,3.3.1 湍流参数与目标谱,37,44,v7-0352-24,\gamma_{ij}(f)=\exp\left[-12\sqrt{(fr_{ij}/U_{\mathrm{ref}})^2+(0.12r_{ij}/L_c)^2}\right]
+3-12,03,3.3.1 湍流参数与目标谱,37,44,v7-0352-25,S_{ij}(f)=\gamma_{ij}(f)\sqrt{S_{ii}(f)S_{jj}(f)}
+3-13,03,3.4.1 风轮气动力与力矩,41,48,v8-018,"W=\sqrt{W_n^2+W_t^2},\quad \phi=\operatorname{atan2}(W_n,W_t)"
+3-14,03,3.4.1 风轮气动力与力矩,41,48,v8-026,"C_n=C_L\cos\phi+C_D\sin\phi,\quad C_\tau=C_L\sin\phi-C_D\cos\phi"
+3-15,03,3.4.1 风轮气动力与力矩,41,48,v8-028,"q_n=\frac{1}{2}\rho W^2cC_n,\quad q_\tau=\frac{1}{2}\rho W^2cC_\tau"
+3-16,03,3.4.1 风轮气动力与力矩,41,48,v8-058,"\mathbf F_O=\sum_{b=1}^{B}\int\mathbf\Phi_b\mathbf f_b\,\mathrm ds"
+3-17,03,3.4.1 风轮气动力与力矩,41,48,v8-059,"\mathbf M_O=\sum_{b=1}^{B}\int[(\mathbf x_b-\mathbf x_O)\times(\mathbf\Phi_b\mathbf f_b)+\mathbf\Phi_b\mathbf m_b]\,\mathrm ds"
+3-18,03,3.4.2 塔身分布风阻,42,49,v8-083,"\mathbf p_{\mathrm t}(z,t)=\frac12\rho C_{D,\mathrm t}(z)D(z)\left\|\mathbf v_{\mathrm{rel},\perp}(z,t)\right\|\mathbf v_{\mathrm{rel},\perp}(z,t)"
+3-19,03,3.4.3 外荷载等效与平衡校核,43,50,r55-rna-003,\mathbf M_Q=\mathbf M_P+(\mathbf r_{P0}-\mathbf r_{Q0})\times\mathbf F
+3-20,03,3.4.3 外荷载等效与平衡校核,43,50,v18-wind-integrals,"F_i=\int_{z_l}^{z_u}q(z)\,\mathrm dz,\qquad J_i=\int_{z_l}^{z_u}zq(z)\,\mathrm dz"
+3-21,03,3.4.3 外荷载等效与平衡校核,43,50,v18-wind-edgeforces,"F_u=\frac{J_i-z_l F_i}{z_u-z_l},\qquad F_l=F_i-F_u"
+3-22,03,3.5.1 设防烈度、地震水准与长周期研究谱,48,55,v18-spectrum-branches,"\frac{S_0(T)}{\alpha_m g}=\begin{cases}1,&T\le T_g\\(T_g/T)^{0.9},&T_g<T\le5T_g\\5^{-0.9}-0.02(T-5T_g),&5T_g<T\le6\\\left[5^{-0.9}-0.02(6-5T_g)\right]6/T,&6<T\le10\end{cases}"
+3-23,03,3.5.2 双水平记录与调幅参数,48,55,v18-amplitude-scale,"k=\frac{a_0}{\max\{\max_t|a_u(t)|,\max_t|a_v(t)|\}}"
+3-24,03,3.5.3 方向谱、记录离散性与固定轴检验,50,57,v18-rotD50-equation,"S_a(T,\theta)=\omega^2\max_t\left|u_X(t)\cos\theta+u_Z(t)\sin\theta\right|"
+3-25,03,3.5.3 方向谱、记录离散性与固定轴检验,50,57,v18-average-error,\delta_{\max}=\max_{1\le j\le 10}\left|\frac{\sum_{i=1}^7 S_i(T_j)}{7S_0(T_j)}-1\right|\times100\%
+3-26,03,3.5.4 谱值计算的复核与共同转角的影响,52,59,v32-3-rotate-005,"h_{ij}(\theta)=\max_t|\mathbf p_{ij}(t)\cdot\mathbf n(\theta)|,\qquad R_{ij}=\max_t\|\mathbf p_{ij}(t)\|_2"
+3-27,03,3.5.4 谱值计算的复核与共同转角的影响,53,60,v32-3-rotate-007,"D_m-\frac{L\Delta\theta}{2}\le\min_\theta D(\theta)\le D_m,\qquad L=\max_j\frac{\sum_{i=1}^{7}R_{ij}}{7S_0(T_j)}"
+3-28,03,3.6.1 重现期与条件组合概率,55,62,acad31-prob1,P_n=1-\left(1-\frac{1}{T}\right)^n
+3-29,03,3.6.1 重现期与条件组合概率,55,62,acad31-prob3,P_{WE}(t)=1-\exp(-\lambda q t)
+3-30,03,3.6.3 双水平基底运动与风荷载同步施加,58,65,eq-r10-028,\mathbf M\ddot{\mathbf u}+\mathbf C\dot{\mathbf u}+\mathbf f_{\mathrm{int}}(\mathbf u;\mathbf z)-\mathbf f_{\mathrm{int}}(\mathbf 0;\mathbf z_0)=-\mathbf M(\mathbf r_X a_X+\mathbf r_Z a_Z)
+3-31,03,3.6.3 双水平基底运动与风荷载同步施加,58,65,v331-combined-equation,\mathbf M\ddot{\mathbf u}+\mathbf C\dot{\mathbf u}+\mathbf f_{\mathrm{int}}(\mathbf u;\mathbf z)-\mathbf f_{\mathrm{int}}(\mathbf 0;\mathbf z_0)=\mathbf F_w(t)-\mathbf M(\mathbf r_X a_X+\mathbf r_Z a_Z)
+3-32,03,3.6.3 双水平基底运动与风荷载同步施加,58,65,v18-stress-sum,\boldsymbol{\sigma}_{WE}(t_0+\tau)=\boldsymbol{\sigma}_G+\Delta\boldsymbol{\sigma}_{W}(t_0+\tau)+\Delta\boldsymbol{\sigma}_{E}(\tau)
+4-1,04,4.1 比较工况与输出截面,63,70,v18-ch4-009,"U(y)=\max_{t\in I}\|\mathbf{u}(y,t)\|_2,\qquad A(y)=\max_{t\in I}\|\mathbf{a}(y,t)+\mathbf{a}_g(t)\|_2"
+4-2,04,4.1 比较工况与输出截面,63,70,v18-ch4-011,"B(y,t)=\sqrt{(\Delta M_X)^2+(\Delta M_Z)^2},\qquad V(y,t)=\sqrt{(\Delta F_X)^2+(\Delta F_Z)^2}"
+4-3,04,4.2.1 运行风及切出风速处的湍流影响,64,71,v18-ch4-016,M_{\mathrm{rms}}^2=\|\overline{\mathbf M}\|_2^2+\overline{\|\mathbf M-\overline{\mathbf M}\|_2^2}
+4-4,04,4.2.1 运行风及切出风速处的湍流影响,65,72,dec28-eq-log,"r_i=\ln\frac{Y_{i1}}{Y_{i0}},\qquad G=100\left[\exp\left(\frac{1}{n}\sum_{i=1}^{n}r_i\right)-1\right]"
+4-5,04,4.2.2 固定风轮荷载下的塔身风切变效应,68,75,dec28-eq-profile,\Delta U(z)=U_{\mathrm{ref}}\left[\left(\frac{z}{H}\right)^{\alpha_p}-\left(\frac{z}{H}\right)^{0.2}\right]
+4-6,04,4.2.2 固定风轮荷载下的塔身风切变效应,69,76,dec28-eq-static,\Delta\overline{\mathbf u}^{(m)}=\sum_{r=1}^{m}\frac{\boldsymbol{\phi}_r\boldsymbol{\phi}_r^{\mathrm T}\Delta\overline{\mathbf F}}{\omega_r^2}
+4-7,04,4.2.2 固定风轮荷载下的塔身风切变效应,69,76,dec28-eq-frob,"\varepsilon_\Omega=100\,\frac{\max_{j\in\Omega}\|\Delta\boldsymbol{\sigma}_j^{(30)}-\Delta\boldsymbol{\sigma}_j^{(90)}\|_F}{\max_{j\in\Omega}\|\Delta\boldsymbol{\sigma}_j^{(90)}\|_F}"
+4-8,04,4.2.3 停驻风中的偏航效应,70,77,v18-ch4-022,"d_i=100\frac{Y_{i,+}-Y_{i,-}}{Y_{i,-}},\qquad C=\frac{100}{\overline Y}\sqrt{\frac{1}{4n}\sum_{i=1}^n(Y_{i,+}-Y_{i,-})^2}"
+4-9,04,4.3.2 沿高分布与方向影响,76,83,dec28-eq-slope,"\eta=\frac{\ln[Y(a_2)/Y(a_1)]}{\ln(a_2/a_1)},\qquad L=100\left[1-\frac{Y(0^\circ)}{\max_{\theta}Y(\theta)}\right]"
+4-10,04,4.4.1 运行风下的同步输入与同窗重建,77,84,v18-ch4-052,\Delta\mathbf q_{WE}(t)=\Delta\mathbf q_W(t)+\Delta\mathbf q_E(t-t_0)
+4-11,04,4.4.1 运行风下的同步输入与同窗重建,81,88,dec28-eq-rms,"C_W=\frac{100}{\mu}\sqrt{\frac{1}{21}\sum_{i,j}(Y_{ij}-\overline{Y}_{\cdot j})^2},\quad C_E=\frac{100}{\mu}\sqrt{\frac{1}{21}\sum_{i,j}(Y_{ij}-\overline{Y}_{i\cdot})^2}"
+4-12,04,4.4.1 运行风下的同步输入与同窗重建,81,88,dec28-eq-int,"e_{ij}=Y_{ij}-\overline{Y}_{i\cdot}-\overline{Y}_{\cdot j}+\mu,\qquad C_I=\frac{100}{\mu}\sqrt{\frac{1}{21}\sum_{i,j}e_{ij}^2}"
+4-13,04,4.4.1 运行风下的同步输入与同窗重建,84,91,dec28-eq-lost,"u=\|\mathbf g+\mathbf w\|,\qquad v=\|\mathbf g+\mathbf e\|,\qquad Q=(W^2-u^2)+(E^2-v^2)"
+4-14,04,4.4.1 运行风下的同步输入与同窗重建,84,91,dec28-eq-cross,"\frac{Y^2-P^2}{P^2}=\frac{\min(W,E)^2-\|\mathbf g\|^2-Q+2\langle\mathbf w,\mathbf e\rangle}{P^2}"
+4-15,04,4.4.1 运行风下的同步输入与同窗重建,84,91,v34-addition-003,W^*+E^*-R^*=\left[W^*-W(t_r)+E^*-E(t_r)\right]+\left[W(t_r)+E(t_r)-R^*\right]
+4-16,04,4.4.3 风震组合中影响交界应力的主要因素,89,96,v32-4-factors-006,"\phi_j=\sum_{S\subseteq N,\,j\notin S}\frac{|S|!\,(d-|S|-1)!}{d!}\left[v(S\cup\{j\})-v(S)\right]"
+4-17,04,4.5.2 塔顶位移的沿高分解与交界受力,92,99,v32-4-kinematics-003,"\mathbf b_j=(H-\bar y_j)\Delta\mathbf s_j,\qquad \mathbf e_j=\Delta\mathbf u_j-\bar{\mathbf s}_j\Delta y_j"
+4-18,04,4.5.2 塔顶位移的沿高分解与交界受力,92,99,v32-4-kinematics-005,\mathbf u_{72}=\mathbf u_1+H\mathbf s_1+\sum_{j=1}^{71}(\mathbf b_j+\mathbf e_j)
+4-19,04,4.5.2 塔顶位移的沿高分解与交界受力,92,99,v32-4-kinematics-009,"\widetilde{\mathbf u}_H=\sum_{l=1}^{143}(-\Delta M_{Zl},\Delta M_{Xl})\int_{y_l^-}^{y_l^+}\frac{H-y}{E_l I_l(y)}\,\mathrm dy"
+4-20,04,4.5.4 分项控制工况的选取,98,105,v34-simultaneous-002,"\varepsilon(T)=100\,\max_{1\leq k\leq 4}\left[1-\frac{\max_{t\in T}p_k(t)}{P_k}\right]"
+4-21,04,4.5.4 分项控制工况的选取,100,107,v34-simultaneous-016,"q_1-q_2=\sum_{j=W,E}\frac{3\,\mathrm{dev}(\boldsymbol{\sigma}_1+\boldsymbol{\sigma}_2):\mathrm{dev}(\Delta\boldsymbol{\sigma}_{j,1}-\Delta\boldsymbol{\sigma}_{j,2})}{2(q_1+q_2)}"
+4-22,04,4.6.1 组合比例改变时的峰时切换,101,108,v32-4-selection-005,"s=\frac{\beta}{\alpha+\beta},\qquad q_i(s)=\left\|(1-s)\mathbf w_i+s\mathbf e_i\right\|_2^2"
+4-23,04,4.6.1 组合比例改变时的峰时切换,101,108,v32-4-selection-006,q_i(s)=(1-s)^2\|\mathbf w_i\|^2+2s(1-s)\mathbf w_i^{\mathrm T}\mathbf e_i+s^2\|\mathbf e_i\|^2
+4-24,04,4.6.2 同时约束多个截面的最少帧数,103,110,v32-4-selection-018,"D(J)=\max_{c,\,s\in[0,1]}\left(1-\sqrt{\frac{\max_{i\in J}q_{ci}(s)}{\max_{i\in I}q_{ci}(s)}}\right)"
+4-25,04,4.6.2 同时约束多个截面的最少帧数,103,110,v32-4-selection-020,A_c(s)=\left\{i:q_{ci}(s)\ge(1-\varepsilon)^2\max_{j\in I}q_{cj}(s)\right\}
+4-26,04,4.6.2 同时约束多个截面的最少帧数,103,110,v32-4-selection-021,"\min_{x_i\in\{0,1\}}\sum_{i\in I}x_i,\qquad\sum_{i\in A_c(s)}x_i\ge1\quad\forall c,s"
+4-27,04,4.6.2 同时约束多个截面的最少帧数,103,110,v32-4-selection-025,"\max_{s\in[l,u]}\left[(1-\varepsilon)^2q_{ci}(s)-q_{ch}(s)\right]\le0\qquad\forall i"
+4-28,04,4.6.3 三截面选帧与等帧数对照,105,112,v32-4-allocation-002,d^{\ast}(K)=\min_{\sum_g k_g\le K}\max_g d_g(k_g)=\min\left\{\varepsilon:\sum_{g=1}^{G} k_g(\varepsilon)\le K\right\}
+4-29,04,4.6.4 截面弯矩与局部应力的多间隔联合选取,107,114,v32-4-selection-040,q_{ip}(r)=\frac{3}{2}\operatorname{dev}(\mathbf A_{ip}+r\mathbf B_{ip}):\operatorname{dev}(\mathbf A_{ip}+r\mathbf B_{ip})
+4-30,04,4.6.6 已知两个端点的全板极值时如何控制空间遗漏,110,117,v32-4-spatial-003,"\frac{M_h}{F_p}=\frac{F_h}{F_p}\,\frac{M_h}{F_h}"
+4-31,04,4.6.6 已知两个端点的全板极值时如何控制空间遗漏,111,118,v32-4-spatial-011,"L_i(r)=\max\{M_i(r),\left|(1-r)a_i-rb_i\right|\}"
+4-32,04,4.6.6 已知两个端点的全板极值时如何控制空间遗漏,111,118,v32-4-spatial-012,L_i(r)\le F_i(r)\le U_i(r)=(1-r)a_i+rb_i
+4-33,04,4.6.6 已知两个端点的全板极值时如何控制空间遗漏,112,119,v32-4-spatial-015,i\in J\quad\text{或}\quad \max_{j\in J}L_j(r)\ge(1-\varepsilon)U_i(r)
+5-1,05,5.1.2 同步截面与局部需求,117,124,v18-ch5-011,\begin{bmatrix}\Delta N\\\Delta M_x\\\Delta M_z\end{bmatrix}=\sum_j A_j s_j\begin{bmatrix}1\\-z_j\\x_j\end{bmatrix}+\sum_i\Delta T_i\begin{bmatrix}1\\-z_i\\x_i\end{bmatrix}
+5-2,05,5.1.2 同步截面与局部需求,117,124,v18-ch5-017,\varepsilon_R(t_0)=100\left[1-\frac{R(t_0)}{R_m}\right]\%\qquad R_m>0
+5-3,05,5.1.2 同步截面与局部需求,119,126,v18-ch5-027,"\left(B^{\mathrm T}WB\right)\widehat{\boldsymbol\beta}=B^{\mathrm T}W\mathbf s,\qquad\mathbf e=\mathbf s-B\widehat{\boldsymbol\beta}"
+5-4,05,5.1.2 同步截面与局部需求,119,126,v18-ch5-030,"\rho=100\frac{\sum_k q_k\sum_j w_j e_{jk}^{\,2}}{\sum_k q_k\sum_j w_j(s_{jk}-\bar{s}_k)^2}\%"
+5-5,05,5.1.3 有限标距转角梯度与有符号弯矩分量,120,127,v18-mech-02,"u_y=a-\theta_x z+\theta_z x,\qquad \boldsymbol\kappa=\frac{\boldsymbol\theta(123.5)-\boldsymbol\theta(109.2)}{14.3},\qquad \boldsymbol\theta=(\theta_x,\theta_z)^{\mathrm T}"
+5-6,05,5.1.3 有限标距转角梯度与有符号弯矩分量,121,128,v18-mech-04,D_0=L\left[\int_{y_1}^{y_2}\frac{\mathrm dy}{E(y)I(y)}\right]^{-1}
+5-7,05,5.1.3 有限标距转角梯度与有符号弯矩分量,121,128,v18-mech-07,"D=\frac{\sum_i\boldsymbol\kappa_i^{\mathrm T}\Delta\mathbf M_i}{\sum_i\boldsymbol\kappa_i^{\mathrm T}\boldsymbol\kappa_i},\qquad e_M=100\sqrt{\frac{\sum_i\|D\boldsymbol\kappa_i-\Delta\mathbf M_i\|^2}{\sum_i\|\Delta\mathbf M_i\|^2}}\%"
+5-8,05,5.1.3 有限标距转角梯度与有符号弯矩分量,123,130,v34-angle-003,"\mathbf{G}(y)=\int_{A(y)}\mathbf{r}\mathbf{r}^{\mathsf{T}}\,\mathrm{d}A,\quad \mathbf{G}(y)\mathbf{b}(y)=\int_{A(y)}\mathbf{r}u\,\mathrm{d}A"
+5-9,05,5.1.3 有限标距转角梯度与有符号弯矩分量,123,130,v34-angle-005,"\frac{\mathrm{d}\mathbf{b}}{\mathrm{d}y}=\mathbf{G}^{-1}\left[\int_{A(y)}\mathbf{r}\frac{\partial u}{\partial y}\,\mathrm{d}A+\oint_{\partial A(y)}\mathbf{r}(u-\mathbf{r}^{\mathsf{T}}\mathbf{b})v_n\,\mathrm{d}s\right]"
+5-10,05,5.1.4 相同选帧上限下的局部应力对照,128,135,v34-match-002,L_1-\frac{L_0}{1-\varepsilon}\leq P_1-P_0\leq\frac{L_1}{1-\varepsilon}-L_0
+5-11,05,5.1.4 相同选帧上限下的局部应力对照,129,136,v34-limit-011,"\varepsilon<\varepsilon_{\mathrm{cr}}=\frac{|L_1-L_0|}{\max(L_0,L_1)}"
+5-12,05,5.2.1 初态和动力张量重建,130,137,v18-ch5-037,"\boldsymbol\sigma(t)=\boldsymbol\sigma^0+\Delta\boldsymbol\sigma(t),\qquad \sigma_{\mathrm{eq}}(t)=\sqrt{\frac{3}{2}\,\mathbf s_d(t):\mathbf s_d(t)}"
+5-13,05,5.2.2 法兰分区与厚向应力,132,139,v18-ch5-046,"\mathbf S_m=\sum_i p_i\boldsymbol\sigma_i,\quad \mathbf S_b=3\sum_i p_i\eta_i\boldsymbol\sigma_i,\quad\mathbf R_i=\boldsymbol\sigma_i-\mathbf S_m-\eta_i\mathbf S_b"
+5-14,05,5.2.3 钢塔底节、混凝土顶节和束力,135,142,v34-tendons-002,\sigma_j=\bar{\sigma}+a\cos\theta_j+b\sin\theta_j+e_j
+5-15,05,5.2.3 钢塔底节、混凝土顶节和束力,135,142,v34-tendons-004,"N_p=36A_p\bar{\sigma},\qquad M_p=18A_pR_p\sqrt{a^2+b^2}"
+5-16,05,5.3.1 张拉初应力及相邻塔壁弹性模量,137,144,v18-ch5-062,"S_p^R=\frac{R[(1+\delta)p_0]-R[(1-\delta)p_0]}{2\delta R(p_0)},\qquad \delta=0.01"
+5-17,05,5.3.3 钢混承托区的径向受力与名义截面应力,139,146,joint-ring-equation,"I=\frac{\pi(D^4-d^4)}{64},\qquad W=\frac{2I}{D},\qquad\frac{\partial\ln W}{\partial\ln t}=\frac{8td^3}{D^4-d^4}"
+5-18,05,5.3.3 钢混承托区的径向受力与名义截面应力,139,146,joint-decompression-equation,"\sigma_{\max}=-\frac{P}{A}+\frac{M}{W},\qquad M_0=\frac{PW}{A},\qquad \chi=\frac{M}{M_0}"
+5-19,05,5.4.3 不同偏航方向下的构造效果,145,152,v18-joint-yaw-formula,"I_s=(R_{s,+,\mathrm{IR120}}-R_{s,+,\mathrm{A100}})-(R_{s,-,\mathrm{IR120}}-R_{s,-,\mathrm{A100}})"
+5-20,05,5.4.4 按板弯曲刚度调整过渡段厚度,146,153,prof-eqD,"D_p=\frac{Eh^3}{12(1-\nu^2)},\qquad |\sigma_b|=\frac{6|m|}{h^2}"
+5-21,05,5.4.4 按板弯曲刚度调整过渡段厚度,147,154,prof-eqh,"\lambda=\frac{r_m-r_0}{r_1-r_0},\qquad h_m=h_0\left(\frac{h_1}{h_0}\right)^\lambda"
+5-22,05,5.4.5 保持筋端位置不变时的内悬臂增厚,148,155,v32-5-plate-004,"h_B=h_A\sqrt{\frac{|m_A(59.25)|}{|m_A^G|}}=100\sqrt{\frac{528.439}{490.040}}\,\mathrm{mm}=103.844\,\mathrm{mm}"
+5-23,05,5.4.5 保持筋端位置不变时的内悬臂增厚,149,156,v32-5-plate-007,"n=\sum_i p_i\sigma_{\theta i},\qquad m=h\sum_i p_i z_i\sigma_{\theta i},\qquad b=\frac{6m}{h^2}"
+5-24,05,5.4.5 保持筋端位置不变时的内悬臂增厚,149,156,v32-5-plate-010,|b_B|<|b_A|\quad\Longleftrightarrow\quad \frac{|m_B|}{|m_A|}<k^2
+5-25,05,5.4.5 保持筋端位置不变时的内悬臂增厚,149,156,v32-5-plate-012,b_B-b_A=6m_A\left(\frac{1}{h_B^2}-\frac{1}{h_A^2}\right)+\frac{6(m_B^G-m_A^G)}{h_B^2}+\frac{6(\Delta m_B-\Delta m_A)}{h_B^2}
+5-26,05,5.4.6 弯曲应力变化方向的空间分布,152,159,v32-5-plate-030,"R=\frac{k^3(1+\lambda)}{1+k^3\lambda},\qquad 1\le R\le k^3\quad(k>1,\;\lambda\ge0)"
+5-27,05,5.4.6 弯曲应力变化方向的空间分布,152,159,v32-5-plate-033,"\widetilde b_B=b_B^G+(b_A-b_A^G),\qquad |d-\widetilde d|\le |(b_B-b_B^G)-(b_A-b_A^G)|"
+5-28,05,5.4.8 混凝土顶节增厚前后的单风、单震与组合响应,154,161,v33-wall-003,I(t)=\frac{\pi}{4}\left[R^4-(R-t)^4\right]
+5-29,05,5.4.9 混凝土顶节受拉区的网格与取样范围,158,165,v34-wall_term-003,"\sigma_{\mathrm{n}}=\mathbf{l}\mathbf{f},\quad \mathbf{l}=\mathbf{r}_P^{\mathsf{T}}\mathbf{G}^{-1},\quad\mathbf{f}=\int_A\mathbf{r}\sigma_{yy}\,\mathrm{d}A"
+5-30,05,5.4.9 混凝土顶节受拉区的网格与取样范围,158,165,v34-wall_term-005,"\Delta\sigma_{\mathrm{n}}=\Delta\mathbf{l}\,\overline{\mathbf{f}}+\overline{\mathbf{l}}\,\Delta\mathbf{f}"
+5-31,05,5.4.9 混凝土顶节受拉区的网格与取样范围,158,165,v34-wall_term-007,\Delta P=s\Delta\sigma_{\mathrm{n}}+s\Delta(\sigma_{yy}-\sigma_{\mathrm{n}})+\Delta(p-s\sigma_{yy})+\delta
+5-32,05,5.4.10 法兰外区峰值与体积均值的反向变化,164,171,v33-wall-029,Q^2(g+d)=Q^2(g)+Q^2(d)+3g:d
+5-33,05,5.4.10 法兰外区峰值与体积均值的反向变化,164,171,v33-wall-031,Q_B-Q_A=\frac{\Delta[Q^2(g)]+\Delta[Q^2(d)]+3\Delta(g:d)}{Q_A+Q_B}
+5-34,05,5.4.10 法兰外区峰值与体积均值的反向变化,167,174,v34-opposite-009,"q_1-q_0=\sum_{X\in\{P,H,D\}}\frac{3\,\mathrm{dev}(\boldsymbol{\sigma}_1+\boldsymbol{\sigma}_0):\mathrm{dev}(\mathbf{X}_1-\mathbf{X}_0)}{2(q_1+q_0)}"
+5-35,05,5.4.11 方案适用条件与代价,172,179,v34-four-006,I=P_{11}-P_{10}-P_{01}+P_{00}
+5-36,05,5.4.11 方案适用条件与代价,174,181,v34-position-023,I=\Delta F+\Delta(H-F)+\Delta(P-H)
+5-37,05,5.5.1 利用静力周向分量估计改造后的应力变化,177,184,v32-5-transfer-006,"\mathcal H(\mathbf v)=\frac{2}{N}\sum_{j=0}^{N-1}\mathbf v_j e^{-\mathrm i\varphi_j},\qquad \mathcal R_j(\mathbf z)=\operatorname{Re}(\mathbf z e^{\mathrm i\varphi_j})"
+5-38,05,5.5.1 利用静力周向分量估计改造后的应力变化,177,184,v32-5-transfer-008,"\frac{1}{2}\int_{-1}^{1}(n+\eta b)^2\,\mathrm d\eta=n^2+\frac{b^2}{3}=\|\mathbf D\mathbf v\|_2^2"
+5-39,05,5.5.1 利用静力周向分量估计改造后的应力变化,177,184,v32-5-transfer-010,"\mathbf g_X=\mathbf D\mathcal H(\mathbf v_X^G-\mathbf v_X^P),\quad X\in\{A,B\},\qquad \mathbf x=\mathbf D\mathcal H(\mathbf v_A(t)-\mathbf v_A^G)"
+5-40,05,5.5.1 利用静力周向分量估计改造后的应力变化,177,184,v32-5-transfer-012,"\mathbf T=\mathbf I+\frac{\Delta\mathbf g\,\mathbf g_A^{*}}{\mathbf g_A^{*}\mathbf g_A},\qquad \mathbf g_A\ne\mathbf 0"
+5-41,05,5.5.1 利用静力周向分量估计改造后的应力变化,177,184,v32-5-transfer-015,\widehat{\mathbf v}_{Bj}(t)=\mathbf v_{Bj}^G+\mathbf v_{Aj}(t)-\mathbf v_{Aj}^G+\mathcal R_j\!\left[\mathbf D^{-1}(\mathbf T-\mathbf I)\mathbf x\right]
+5-42,05,5.5.1 利用静力周向分量估计改造后的应力变化,178,185,v32-5-transfer-020,"E(t)=\sqrt{\frac{\sum_l A_l(e_{n,l}^2+e_{b,l}^2/3)}{\sum_l A_l}}"
+5-43,05,5.5.2 跨构造检验与误差来源,180,187,v32-5-transfer-029,\|(\mathbf T-\mathbf I)\delta\mathbf x\|_2\le\frac{\|\Delta\mathbf g\|_2}{\|\mathbf g_A\|_2}\|\delta\mathbf x\|_2
+5-44,05,5.5.2 跨构造检验与误差来源,180,187,v32-5-transfer-032,E_{\mathrm{grp}}^2=R_0+\frac{1}{2}\|\mathbf y_\perp\|_2^2+\frac{1}{2}\|\mathbf y_\parallel-\mathbf p\|_2^2
+5-45,05,5.5.3 校准时刻的选择与方向覆盖,182,189,v32-5-pilot-004,"\boldsymbol\lambda(t)=\mathbf q(t)\mathbf Q^{-1},\qquad \widehat{\mathbf d}(t)=\lambda_1(t)\mathbf d(i)+\lambda_2(t)\mathbf d(j)"
+5-46,05,5.5.3 校准时刻的选择与方向覆盖,183,190,v32-5-pilot-008,\|\widehat{\mathbf d}(t)-\mathbf d(t)\|\le\|\mathbf e(t)\|+\delta\left(|\lambda_1(t)|+|\lambda_2(t)|\right)
+5-47,05,5.5.3 校准时刻的选择与方向覆盖,183,190,v32-5-pilot-011,"L_2=\min_{i,j\in C,\ \det\mathbf Q\ne0}\ \max_{t\in V}\left\|\mathbf q(t)\mathbf Q^{-1}\right\|_1"
+5-48,05,5.5.3 校准时刻的选择与方向覆盖,183,190,v32-5-pilot-014,L_\ast=\max_{t\in V}\min\{a\ge0:\mathbf q(t)\in aK\}\ \le L_2
+5-49,05,5.5.5 达到多帧下界所需的最少校准时刻,186,193,v32-5-coverage-003,"k(L)=\min_{J\subseteq C}\{|J|:V_0\subseteq L K_J\},\qquad K_J=\mathrm{conv}\{\pm\mathbf q(i):i\in J\}"
+5-50,05,5.5.5 达到多帧下界所需的最少校准时刻,187,194,v32-5-coverage-006,"\mathbf H_{\pm}=\pm\delta\,\mathbf u\mathbf v,\qquad \mathbf e_{\pm}(i)=-\mathbf q(i)\mathbf H_{\pm},\quad i\in J"
+5-51,05,5.5.5 达到多帧下界所需的最少校准时刻,187,194,v32-5-coverage-009,"\max_{t\in V}\left|[\mathbf b-\mathbf a,\mathbf q(t)]\right|\le L[\mathbf a,\mathbf b],\qquad [\mathbf a,\mathbf b]>0"
+5-52,05,5.5.6 整条荷载留出检验与校准残差,190,197,v32-5-exclusion-009,"\mathbf p(t)=\sum_{i\in J}\lambda_i(t)\mathbf r(i),\qquad \widehat{\mathbf d}(t)-\mathbf d(t)=\mathbf p(t)-\mathbf r(t)"
+5-53,05,5.5.6 整条荷载留出检验与校准残差,190,197,v32-5-exclusion-011,\left\langle\|\widehat{\mathbf d}-\mathbf d\|_F^2\right\rangle=\left\langle\|\mathbf r\|_F^2\right\rangle+\left\langle\|\mathbf p\|_F^2\right\rangle-2\left\langle\mathbf r:\mathbf p\right\rangle

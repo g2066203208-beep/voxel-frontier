@@ -1,0 +1,204 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="698" viewBox="0 0 1080 698"><title>八度单震下混凝土顶节加厚前后的峰值差</title><rect width="1080" height="698" fill="white"/>
+<circle cx="74" cy="25" r="6" fill="#1e567f" stroke="white" stroke-width="1"/>
+<text x="92.0" y="33.0" fill="#151f28" font-family="SimSun" font-size="23" text-anchor="start">原网格，减缩积分</text>
+<rect x="391" y="19" width="12" height="12" fill="white" stroke="#b34125" stroke-width="3"/>
+<text x="415.0" y="33.0" fill="#151f28" font-family="SimSun" font-size="23" text-anchor="start">细网格，减缩积分</text>
+<path d="M720,18 L714,30 L726,30Z" stroke="#0c766e" stroke-width="2" fill="#0c766e"/>
+<text x="738.0" y="33.0" fill="#151f28" font-family="SimSun" font-size="23" text-anchor="start">细网格，非协调单元</text>
+<text x="41.0" y="93.0" fill="#151f28" font-family="SimSun" font-size="24" text-anchor="start">混凝土顶节外半壁分区平均轴向应力峰值差（MPa）</text>
+<line x1="102.00" y1="295.00" x2="1054.00" y2="295.00" stroke="#d6dde1" stroke-width="1.5"/>
+<text x="88.0" y="302.0" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="end">−0.6</text>
+<line x1="102.00" y1="236.67" x2="1054.00" y2="236.67" stroke="#d6dde1" stroke-width="1.5"/>
+<text x="88.0" y="243.7" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="end">−0.4</text>
+<line x1="102.00" y1="178.33" x2="1054.00" y2="178.33" stroke="#d6dde1" stroke-width="1.5"/>
+<text x="88.0" y="185.3" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="end">−0.2</text>
+<line x1="102.00" y1="120.00" x2="1054.00" y2="120.00" stroke="#516270" stroke-width="1.5"/>
+<text x="88.0" y="127.0" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="end">0</text>
+<line x1="102.00" y1="120.00" x2="102.00" y2="295.00" stroke="#151f28" stroke-width="1.5"/>
+<line x1="416.30" y1="120.00" x2="416.30" y2="295.00" stroke="#516270" stroke-width="1.4" stroke-dasharray="5 4"/>
+<line x1="739.70" y1="120.00" x2="739.70" y2="295.00" stroke="#516270" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="116.0" y="323.0" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="middle">1</text>
+<text x="162.2" y="323.0" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="middle">2</text>
+<text x="208.4" y="323.0" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="middle">3</text>
+<text x="254.6" y="323.0" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="middle">4</text>
+<text x="300.8" y="323.0" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="middle">5</text>
+<text x="347.0" y="323.0" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="middle">6</text>
+<text x="393.2" y="323.0" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="middle">7</text>
+<text x="439.4" y="323.0" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="middle">1</text>
+<text x="485.6" y="323.0" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="middle">2</text>
+<text x="531.8" y="323.0" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="middle">3</text>
+<text x="578.0" y="323.0" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="middle">4</text>
+<text x="624.2" y="323.0" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="middle">5</text>
+<text x="670.4" y="323.0" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="middle">6</text>
+<text x="716.6" y="323.0" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="middle">7</text>
+<text x="762.8" y="323.0" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="middle">1</text>
+<text x="809.0" y="323.0" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="middle">2</text>
+<text x="855.2" y="323.0" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="middle">3</text>
+<text x="901.4" y="323.0" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="middle">4</text>
+<text x="947.6" y="323.0" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="middle">5</text>
+<text x="993.8" y="323.0" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="middle">6</text>
+<text x="1040.0" y="323.0" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="middle">7</text>
+<circle cx="106.0" cy="145.51699472334911" r="5" fill="#1e567f" stroke="white" stroke-width="1"/>
+<circle cx="152.2" cy="144.46059983114824" r="5" fill="#1e567f" stroke="white" stroke-width="1"/>
+<circle cx="198.4" cy="145.94242553335357" r="5" fill="#1e567f" stroke="white" stroke-width="1"/>
+<circle cx="244.6" cy="149.41508640181647" r="5" fill="#1e567f" stroke="white" stroke-width="1"/>
+<circle cx="290.8" cy="166.34274357499825" r="5" fill="#1e567f" stroke="white" stroke-width="1"/>
+<circle cx="337.0" cy="151.39125302196146" r="5" fill="#1e567f" stroke="white" stroke-width="1"/>
+<circle cx="383.2" cy="145.50205439329696" r="5" fill="#1e567f" stroke="white" stroke-width="1"/>
+<circle cx="429.4" cy="146.3155840279726" r="5" fill="#1e567f" stroke="white" stroke-width="1"/>
+<circle cx="475.6" cy="154.78591350239668" r="5" fill="#1e567f" stroke="white" stroke-width="1"/>
+<circle cx="521.8" cy="146.7920716718221" r="5" fill="#1e567f" stroke="white" stroke-width="1"/>
+<circle cx="568.0" cy="171.21352170212774" r="5" fill="#1e567f" stroke="white" stroke-width="1"/>
+<circle cx="614.2" cy="164.87672447730236" r="5" fill="#1e567f" stroke="white" stroke-width="1"/>
+<circle cx="660.4" cy="146.84262541103826" r="5" fill="#1e567f" stroke="white" stroke-width="1"/>
+<circle cx="706.6" cy="206.9346949937899" r="5" fill="#1e567f" stroke="white" stroke-width="1"/>
+<circle cx="752.8" cy="149.54648545753733" r="5" fill="#1e567f" stroke="white" stroke-width="1"/>
+<circle cx="799.0" cy="165.84399176441954" r="5" fill="#1e567f" stroke="white" stroke-width="1"/>
+<circle cx="845.2" cy="178.79855122981547" r="5" fill="#1e567f" stroke="white" stroke-width="1"/>
+<circle cx="891.4" cy="217.7107856777293" r="5" fill="#1e567f" stroke="white" stroke-width="1"/>
+<circle cx="937.6" cy="280.4715376840945" r="5" fill="#1e567f" stroke="white" stroke-width="1"/>
+<circle cx="983.8" cy="151.98014968126898" r="5" fill="#1e567f" stroke="white" stroke-width="1"/>
+<circle cx="1030.0" cy="167.96917726659444" r="5" fill="#1e567f" stroke="white" stroke-width="1"/>
+<rect x="111.0" y="132.55287675605817" width="10" height="10" fill="white" stroke="#b34125" stroke-width="3"/>
+<rect x="157.2" y="131.56373519148482" width="10" height="10" fill="white" stroke="#b34125" stroke-width="3"/>
+<rect x="203.4" y="132.82829141753405" width="10" height="10" fill="white" stroke="#b34125" stroke-width="3"/>
+<rect x="249.6" y="136.49917618804142" width="10" height="10" fill="white" stroke="#b34125" stroke-width="3"/>
+<rect x="295.8" y="152.94726256567307" width="10" height="10" fill="white" stroke="#b34125" stroke-width="3"/>
+<rect x="342.0" y="138.79078619111567" width="10" height="10" fill="white" stroke="#b34125" stroke-width="3"/>
+<rect x="388.2" y="132.45476270595879" width="10" height="10" fill="white" stroke="#b34125" stroke-width="3"/>
+<rect x="434.4" y="133.2136903531892" width="10" height="10" fill="white" stroke="#b34125" stroke-width="3"/>
+<rect x="480.6" y="142.32593698212162" width="10" height="10" fill="white" stroke="#b34125" stroke-width="3"/>
+<rect x="526.8" y="134.13732131508434" width="10" height="10" fill="white" stroke="#b34125" stroke-width="3"/>
+<rect x="573.0" y="158.72548850535875" width="10" height="10" fill="white" stroke="#b34125" stroke-width="3"/>
+<rect x="619.2" y="152.06738762818608" width="10" height="10" fill="white" stroke="#b34125" stroke-width="3"/>
+<rect x="665.4" y="133.97912955510031" width="10" height="10" fill="white" stroke="#b34125" stroke-width="3"/>
+<rect x="711.6" y="194.40197151177335" width="10" height="10" fill="white" stroke="#b34125" stroke-width="3"/>
+<rect x="757.8" y="136.59960117692023" width="10" height="10" fill="white" stroke="#b34125" stroke-width="3"/>
+<rect x="804.0" y="153.39829414118927" width="10" height="10" fill="white" stroke="#b34125" stroke-width="3"/>
+<rect x="850.2" y="166.16179580494773" width="10" height="10" fill="white" stroke="#b34125" stroke-width="3"/>
+<rect x="896.4" y="205.46540829164792" width="10" height="10" fill="white" stroke="#b34125" stroke-width="3"/>
+<rect x="942.6" y="267.30705509899894" width="10" height="10" fill="white" stroke="#b34125" stroke-width="3"/>
+<rect x="988.8" y="139.10558309338649" width="10" height="10" fill="white" stroke="#b34125" stroke-width="3"/>
+<rect x="1035.0" y="155.99896602387696" width="10" height="10" fill="white" stroke="#b34125" stroke-width="3"/>
+<path d="M126.0,130.98070166523513 L121.0,140.98070166523513 L131.0,140.98070166523513Z" stroke="#0c766e" stroke-width="2" fill="#0c766e"/>
+<path d="M172.2,130.01136090202237 L167.2,140.01136090202237 L177.2,140.01136090202237Z" stroke="#0c766e" stroke-width="2" fill="#0c766e"/>
+<path d="M218.4,131.31433115725727 L213.4,141.31433115725727 L223.4,141.31433115725727Z" stroke="#0c766e" stroke-width="2" fill="#0c766e"/>
+<path d="M264.6,134.84854284932447 L259.6,144.84854284932447 L269.6,144.84854284932447Z" stroke="#0c766e" stroke-width="2" fill="#0c766e"/>
+<path d="M310.8,150.93536803784198 L305.8,160.93536803784198 L315.8,160.93536803784198Z" stroke="#0c766e" stroke-width="2" fill="#0c766e"/>
+<path d="M357.0,137.13903917684527 L352.0,147.13903917684527 L362.0,147.13903917684527Z" stroke="#0c766e" stroke-width="2" fill="#0c766e"/>
+<path d="M403.2,130.9510171060838 L398.2,140.9510171060838 L408.2,140.9510171060838Z" stroke="#0c766e" stroke-width="2" fill="#0c766e"/>
+<path d="M449.4,131.69061587942508 L444.4,141.69061587942508 L454.4,141.69061587942508Z" stroke="#0c766e" stroke-width="2" fill="#0c766e"/>
+<path d="M495.6,140.53264833676286 L490.6,150.53264833676286 L500.6,150.53264833676286Z" stroke="#0c766e" stroke-width="2" fill="#0c766e"/>
+<path d="M541.8,132.52394383369946 L536.8,142.52394383369946 L546.8,142.52394383369946Z" stroke="#0c766e" stroke-width="2" fill="#0c766e"/>
+<path d="M588.0,156.72821748657026 L583.0,166.72821748657026 L593.0,166.72821748657026Z" stroke="#0c766e" stroke-width="2" fill="#0c766e"/>
+<path d="M634.2,150.12264019073692 L629.2,160.12264019073692 L639.2,160.12264019073692Z" stroke="#0c766e" stroke-width="2" fill="#0c766e"/>
+<path d="M680.4,132.4172704118563 L675.4,142.4172704118563 L685.4,142.4172704118563Z" stroke="#0c766e" stroke-width="2" fill="#0c766e"/>
+<path d="M726.6,191.37851267469125 L721.6,201.37851267469125 L731.6,201.37851267469125Z" stroke="#0c766e" stroke-width="2" fill="#0c766e"/>
+<path d="M772.8,134.95598061798432 L767.8,144.95598061798432 L777.8,144.95598061798432Z" stroke="#0c766e" stroke-width="2" fill="#0c766e"/>
+<path d="M819.0,151.42278942168622 L814.0,161.42278942168622 L824.0,161.42278942168622Z" stroke="#0c766e" stroke-width="2" fill="#0c766e"/>
+<path d="M865.2,163.94480180534907 L860.2,173.94480180534907 L870.2,173.94480180534907Z" stroke="#0c766e" stroke-width="2" fill="#0c766e"/>
+<path d="M911.4,202.54186822219953 L906.4,212.54186822219953 L916.4,212.54186822219953Z" stroke="#0c766e" stroke-width="2" fill="#0c766e"/>
+<path d="M957.6,263.78171295095655 L952.6,273.78171295095655 L962.6,273.78171295095655Z" stroke="#0c766e" stroke-width="2" fill="#0c766e"/>
+<path d="M1003.8,137.36591980352506 L998.8,147.36591980352506 L1008.8,147.36591980352506Z" stroke="#0c766e" stroke-width="2" fill="#0c766e"/>
+<path d="M1050.0,154.36701881160423 L1045.0,164.36701881160423 L1055.0,164.36701881160423Z" stroke="#0c766e" stroke-width="2" fill="#0c766e"/>
+<text x="41.0" y="376.0" fill="#151f28" font-family="SimSun" font-size="24" text-anchor="start">法兰外区等效应力峰值差（MPa）</text>
+<line x1="102.00" y1="578.00" x2="1054.00" y2="578.00" stroke="#d6dde1" stroke-width="1.5"/>
+<text x="88.0" y="585.0" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="end">−2</text>
+<line x1="102.00" y1="519.67" x2="1054.00" y2="519.67" stroke="#d6dde1" stroke-width="1.5"/>
+<text x="88.0" y="526.7" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="end">−1</text>
+<line x1="102.00" y1="461.33" x2="1054.00" y2="461.33" stroke="#516270" stroke-width="1.5"/>
+<text x="88.0" y="468.3" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="end">0</text>
+<line x1="102.00" y1="403.00" x2="1054.00" y2="403.00" stroke="#d6dde1" stroke-width="1.5"/>
+<text x="88.0" y="410.0" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="end">1</text>
+<line x1="102.00" y1="403.00" x2="102.00" y2="578.00" stroke="#151f28" stroke-width="1.5"/>
+<line x1="416.30" y1="403.00" x2="416.30" y2="578.00" stroke="#516270" stroke-width="1.4" stroke-dasharray="5 4"/>
+<line x1="739.70" y1="403.00" x2="739.70" y2="578.00" stroke="#516270" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="116.0" y="606.0" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="middle">1</text>
+<text x="162.2" y="606.0" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="middle">2</text>
+<text x="208.4" y="606.0" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="middle">3</text>
+<text x="254.6" y="606.0" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="middle">4</text>
+<text x="300.8" y="606.0" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="middle">5</text>
+<text x="347.0" y="606.0" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="middle">6</text>
+<text x="393.2" y="606.0" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="middle">7</text>
+<text x="439.4" y="606.0" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="middle">1</text>
+<text x="485.6" y="606.0" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="middle">2</text>
+<text x="531.8" y="606.0" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="middle">3</text>
+<text x="578.0" y="606.0" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="middle">4</text>
+<text x="624.2" y="606.0" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="middle">5</text>
+<text x="670.4" y="606.0" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="middle">6</text>
+<text x="716.6" y="606.0" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="middle">7</text>
+<text x="762.8" y="606.0" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="middle">1</text>
+<text x="809.0" y="606.0" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="middle">2</text>
+<text x="855.2" y="606.0" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="middle">3</text>
+<text x="901.4" y="606.0" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="middle">4</text>
+<text x="947.6" y="606.0" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="middle">5</text>
+<text x="993.8" y="606.0" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="middle">6</text>
+<text x="1040.0" y="606.0" fill="#151f28" font-family="Times New Roman" font-size="21" text-anchor="middle">7</text>
+<circle cx="106.0" cy="548.4042745885575" r="5" fill="#1e567f" stroke="white" stroke-width="1"/>
+<circle cx="152.2" cy="548.0593304754424" r="5" fill="#1e567f" stroke="white" stroke-width="1"/>
+<circle cx="198.4" cy="548.0414286247479" r="5" fill="#1e567f" stroke="white" stroke-width="1"/>
+<circle cx="244.6" cy="549.6568292369042" r="5" fill="#1e567f" stroke="white" stroke-width="1"/>
+<circle cx="290.8" cy="472.021592112405" r="5" fill="#1e567f" stroke="white" stroke-width="1"/>
+<circle cx="337.0" cy="474.4228880188935" r="5" fill="#1e567f" stroke="white" stroke-width="1"/>
+<circle cx="383.2" cy="548.0067027461099" r="5" fill="#1e567f" stroke="white" stroke-width="1"/>
+<circle cx="429.4" cy="547.985168381457" r="5" fill="#1e567f" stroke="white" stroke-width="1"/>
+<circle cx="475.6" cy="467.4232420403126" r="5" fill="#1e567f" stroke="white" stroke-width="1"/>
+<circle cx="521.8" cy="548.3363735514946" r="5" fill="#1e567f" stroke="white" stroke-width="1"/>
+<circle cx="568.0" cy="423.76901709656954" r="5" fill="#1e567f" stroke="white" stroke-width="1"/>
+<circle cx="614.2" cy="463.3071959286235" r="5" fill="#1e567f" stroke="white" stroke-width="1"/>
+<circle cx="660.4" cy="548.6428001435312" r="5" fill="#1e567f" stroke="white" stroke-width="1"/>
+<circle cx="706.6" cy="429.3356097787588" r="5" fill="#1e567f" stroke="white" stroke-width="1"/>
+<circle cx="752.8" cy="549.0584887231996" r="5" fill="#1e567f" stroke="white" stroke-width="1"/>
+<circle cx="799.0" cy="459.84426948780344" r="5" fill="#1e567f" stroke="white" stroke-width="1"/>
+<circle cx="845.2" cy="422.1011157388988" r="5" fill="#1e567f" stroke="white" stroke-width="1"/>
+<circle cx="891.4" cy="431.58031315632365" r="5" fill="#1e567f" stroke="white" stroke-width="1"/>
+<circle cx="937.6" cy="431.2554350049187" r="5" fill="#1e567f" stroke="white" stroke-width="1"/>
+<circle cx="983.8" cy="485.7911745076669" r="5" fill="#1e567f" stroke="white" stroke-width="1"/>
+<circle cx="1030.0" cy="411.7813653359302" r="5" fill="#1e567f" stroke="white" stroke-width="1"/>
+<rect x="111.0" y="572.3114459409104" width="10" height="10" fill="white" stroke="#b34125" stroke-width="3"/>
+<rect x="157.2" y="572.3576235422717" width="10" height="10" fill="white" stroke="#b34125" stroke-width="3"/>
+<rect x="203.4" y="570.6440331191437" width="10" height="10" fill="white" stroke="#b34125" stroke-width="3"/>
+<rect x="249.6" y="572.3801545368881" width="10" height="10" fill="white" stroke="#b34125" stroke-width="3"/>
+<rect x="295.8" y="522.8302439382036" width="10" height="10" fill="white" stroke="#b34125" stroke-width="3"/>
+<rect x="342.0" y="570.5119271176866" width="10" height="10" fill="white" stroke="#b34125" stroke-width="3"/>
+<rect x="388.2" y="570.9896240564278" width="10" height="10" fill="white" stroke="#b34125" stroke-width="3"/>
+<rect x="434.4" y="571.4671189729142" width="10" height="10" fill="white" stroke="#b34125" stroke-width="3"/>
+<rect x="480.6" y="510.54771366020634" width="10" height="10" fill="white" stroke="#b34125" stroke-width="3"/>
+<rect x="526.8" y="569.8552332932009" width="10" height="10" fill="white" stroke="#b34125" stroke-width="3"/>
+<rect x="573.0" y="513.3604816292292" width="10" height="10" fill="white" stroke="#b34125" stroke-width="3"/>
+<rect x="619.2" y="515.1562886589522" width="10" height="10" fill="white" stroke="#b34125" stroke-width="3"/>
+<rect x="665.4" y="570.9697181977934" width="10" height="10" fill="white" stroke="#b34125" stroke-width="3"/>
+<rect x="711.6" y="509.4198075017356" width="10" height="10" fill="white" stroke="#b34125" stroke-width="3"/>
+<rect x="757.8" y="572.3204538379855" width="10" height="10" fill="white" stroke="#b34125" stroke-width="3"/>
+<rect x="804.0" y="514.1211020463093" width="10" height="10" fill="white" stroke="#b34125" stroke-width="3"/>
+<rect x="850.2" y="514.3718540960479" width="10" height="10" fill="white" stroke="#b34125" stroke-width="3"/>
+<rect x="896.4" y="506.671225965179" width="10" height="10" fill="white" stroke="#b34125" stroke-width="3"/>
+<rect x="942.6" y="531.9828248996184" width="10" height="10" fill="white" stroke="#b34125" stroke-width="3"/>
+<rect x="988.8" y="572.0873669487352" width="10" height="10" fill="white" stroke="#b34125" stroke-width="3"/>
+<rect x="1035.0" y="501.1749394744513" width="10" height="10" fill="white" stroke="#b34125" stroke-width="3"/>
+<path d="M126.0,564.2974938626481 L121.0,574.2974938626481 L131.0,574.2974938626481Z" stroke="#0c766e" stroke-width="2" fill="#0c766e"/>
+<path d="M172.2,564.1965842570249 L167.2,574.1965842570249 L177.2,574.1965842570249Z" stroke="#0c766e" stroke-width="2" fill="#0c766e"/>
+<path d="M218.4,565.0402784878765 L213.4,575.0402784878765 L223.4,575.0402784878765Z" stroke="#0c766e" stroke-width="2" fill="#0c766e"/>
+<path d="M264.6,560.4127347639068 L259.6,570.4127347639068 L269.6,570.4127347639068Z" stroke="#0c766e" stroke-width="2" fill="#0c766e"/>
+<path d="M310.8,519.4714920290477 L305.8,529.4714920290477 L315.8,529.4714920290477Z" stroke="#0c766e" stroke-width="2" fill="#0c766e"/>
+<path d="M357.0,554.2336105949464 L352.0,564.2336105949464 L362.0,564.2336105949464Z" stroke="#0c766e" stroke-width="2" fill="#0c766e"/>
+<path d="M403.2,565.2113639852864 L398.2,575.2113639852864 L408.2,575.2113639852864Z" stroke="#0c766e" stroke-width="2" fill="#0c766e"/>
+<path d="M449.4,565.0025688120485 L444.4,575.0025688120485 L454.4,575.0025688120485Z" stroke="#0c766e" stroke-width="2" fill="#0c766e"/>
+<path d="M495.6,507.4089472041369 L490.6,517.4089472041369 L500.6,517.4089472041369Z" stroke="#0c766e" stroke-width="2" fill="#0c766e"/>
+<path d="M541.8,564.159262572053 L536.8,574.159262572053 L546.8,574.159262572053Z" stroke="#0c766e" stroke-width="2" fill="#0c766e"/>
+<path d="M588.0,511.30336954383074 L583.0,521.3033695438307 L593.0,521.3033695438307Z" stroke="#0c766e" stroke-width="2" fill="#0c766e"/>
+<path d="M634.2,511.787467065682 L629.2,521.787467065682 L639.2,521.787467065682Z" stroke="#0c766e" stroke-width="2" fill="#0c766e"/>
+<path d="M680.4,563.4951045231195 L675.4,573.4951045231195 L685.4,573.4951045231195Z" stroke="#0c766e" stroke-width="2" fill="#0c766e"/>
+<path d="M726.6,505.19353089692027 L721.6,515.1935308969203 L731.6,515.1935308969203Z" stroke="#0c766e" stroke-width="2" fill="#0c766e"/>
+<path d="M772.8,563.2088979120444 L767.8,573.2088979120444 L777.8,573.2088979120444Z" stroke="#0c766e" stroke-width="2" fill="#0c766e"/>
+<path d="M819.0,511.01065494167995 L814.0,521.01065494168 L824.0,521.01065494168Z" stroke="#0c766e" stroke-width="2" fill="#0c766e"/>
+<path d="M865.2,510.90371611440196 L860.2,520.903716114402 L870.2,520.903716114402Z" stroke="#0c766e" stroke-width="2" fill="#0c766e"/>
+<path d="M911.4,501.6321895749126 L906.4,511.6321895749127 L916.4,511.6321895749127Z" stroke="#0c766e" stroke-width="2" fill="#0c766e"/>
+<path d="M957.6,526.897637331996 L952.6,536.897637331996 L962.6,536.897637331996Z" stroke="#0c766e" stroke-width="2" fill="#0c766e"/>
+<path d="M1003.8,561.7662279536893 L998.8,571.7662279536893 L1008.8,571.7662279536893Z" stroke="#0c766e" stroke-width="2" fill="#0c766e"/>
+<path d="M1050.0,497.8431998489492 L1045.0,507.8431998489492 L1055.0,507.8431998489492Z" stroke="#0c766e" stroke-width="2" fill="#0c766e"/>
+<text x="254.6" y="645.0" fill="#151f28" font-family="SimSun" font-size="24" text-anchor="middle">多遇地震</text>
+<text x="578.0" y="645.0" fill="#151f28" font-family="SimSun" font-size="24" text-anchor="middle">设防地震</text>
+<text x="901.4" y="645.0" fill="#151f28" font-family="SimSun" font-size="24" text-anchor="middle">罕遇地震</text>
+<text x="559.0" y="684.0" fill="#151f28" font-family="SimSun" font-size="22" text-anchor="middle">各水准内的地震动编号</text>
+</svg>
