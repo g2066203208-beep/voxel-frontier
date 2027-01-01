@@ -1,0 +1,40 @@
+{
+ "name": "timing_T90.zip",
+ "private": false,
+ "bytes": 982192,
+ "sha256": "3dff5ad5445b0d8c8bd72c3baa649a389be58ac447d4046a3e6ff9b561e8fe0f",
+ "files": {
+  "T90_four_readings.csv": {
+   "bytes": 759635,
+   "sha256": "14a6179be871e16a9da5e9ccd6caab48ec299711ba8e54a5ee96b61e5c254444"
+  },
+  "T90_outcomes.csv": {
+   "bytes": 2959,
+   "sha256": "a1e05fc521df37b4565874ced0e36a6ccf58097e1fcf7ca3909950ae7a917f06"
+  },
+  "T90_phase_clocks.csv": {
+   "bytes": 368982,
+   "sha256": "da2ccf28a154ebae6dabf235a5950d0ba50018f117a8355054805afb6ffa5cf9"
+  },
+  "T90_phase_fields.csv": {
+   "bytes": 60287,
+   "sha256": "ccec0d41e9831ca4c46dc091877f52f354e759d1b2880d0fc62dc316fdff0db9"
+  },
+  "T90_phase_loss.csv": {
+   "bytes": 2222871,
+   "sha256": "16137e9a9a263d430a91aa600c7e3c58b73a6d568b9e4f872d72cb694ed9e6f9"
+  },
+  "T90_severity.csv": {
+   "bytes": 6507,
+   "sha256": "3004844d972cbb4a38c5c70e826131c7290d6fb37964c93cf6b0af50771dafe8"
+  },
+  "T90_time_choices.csv": {
+   "bytes": 80839,
+   "sha256": "9e8c4dbeac2fa7d3844e0a13055bf6514a3832425dd3a5c09108513fe945a595"
+  },
+  "T90_time_groups.csv": {
+   "bytes": 507,
+   "sha256": "5c56bb20422f9a43f41b21b0887a11c5a26f389b76ea1b42a6f1ff3d5f669ac0"
+  }
+ }
+}
