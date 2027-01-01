@@ -1,0 +1,110 @@
+[
+ {
+  "image": "D07_total_parent.png",
+  "png_sha256": "2731fa176f940e33b17ba63aa372a782cf436c2ab48d0665f112b0a40d48d756",
+  "csv_sha256": "61aee9d2a63ae16c8a5b1aad70ce92cc4b6a881e1e793f00dbb7008a2459d937",
+  "instance": "FLANGE_SOLID-1",
+  "region": "Fo",
+  "time_s": 62.995,
+  "points": 20736,
+  "limit": 2.1,
+  "readback_max_abs_MPa": 5.934872149282455e-08,
+  "interpretation": "Abaqus Viewer on the undeformed reference mesh. Signed scalar from integration points using matching element and Gauss labels, native stresses and modal fields on unchanged flange mesh. Thicker concrete minus original. E8D07 at 62.995 s or initial prestress. Separate invariants are not additive. Nodal contours are for display only."
+ },
+ {
+  "image": "D07_initial_parent.png",
+  "png_sha256": "09fdedfa2287e9e0d147faf93f17e8b01a307494709a77784fa35024425a3033",
+  "csv_sha256": "2d9e15864f259bc4943600b5a59c2c8884b4c39067a863f5fc965ba78f481ce7",
+  "instance": "FLANGE_SOLID-1",
+  "region": "Fo",
+  "time_s": 0,
+  "points": 20736,
+  "limit": 2.1,
+  "readback_max_abs_MPa": 5.765159016846155e-08,
+  "interpretation": "Abaqus Viewer on the undeformed reference mesh. Signed scalar from integration points using matching element and Gauss labels, native stresses and modal fields on unchanged flange mesh. Thicker concrete minus original. E8D07 at 62.995 s or initial prestress. Separate invariants are not additive. Nodal contours are for display only."
+ },
+ {
+  "image": "D07_dynamic_parent.png",
+  "png_sha256": "bdaa89e6db0159a6fc270f7c889f5cf4b4bf75de2987881485aca7b87b4a0254",
+  "csv_sha256": "fe44262ed3c962708bdb14be4b37dae3ab3ee4bd805837ae590d2dd8a3633ea7",
+  "instance": "FLANGE_SOLID-1",
+  "region": "Fo",
+  "time_s": 62.995,
+  "points": 20736,
+  "limit": 0.48,
+  "readback_max_abs_MPa": 1.4892165722812933e-08,
+  "interpretation": "Abaqus Viewer on the undeformed reference mesh. Signed scalar from integration points using matching element and Gauss labels, native stresses and modal fields on unchanged flange mesh. Thicker concrete minus original. E8D07 at 62.995 s or initial prestress. Separate invariants are not additive. Nodal contours are for display only."
+ },
+ {
+  "image": "D07_total_reduced.png",
+  "png_sha256": "6267480b260c454badc0e4918f8d5e138d5da79b883bc6fca7311ef4287b9d47",
+  "csv_sha256": "cbfd2503fb9a340c9147437e31e9d62ff576834e7fdbd6be66d65ca025423514",
+  "instance": "FLANGE_SOLID-1",
+  "region": "Fo",
+  "time_s": 62.995,
+  "points": 20736,
+  "limit": 2.1,
+  "readback_max_abs_MPa": 8.777993798503303e-08,
+  "interpretation": "Abaqus Viewer on the undeformed reference mesh. Signed scalar from integration points using matching element and Gauss labels, native stresses and modal fields on unchanged flange mesh. Thicker concrete minus original. E8D07 at 62.995 s or initial prestress. Separate invariants are not additive. Nodal contours are for display only."
+ },
+ {
+  "image": "D07_initial_reduced.png",
+  "png_sha256": "4651f32033a2ceffcb978585f7e72e74a1fd84558d8946b7f72b149deca0030a",
+  "csv_sha256": "5c9f1ac395ca6a29d2951266604bf8a03cbf866c24c64071491055194250a3a1",
+  "instance": "FLANGE_SOLID-1",
+  "region": "Fo",
+  "time_s": 0,
+  "points": 20736,
+  "limit": 2.1,
+  "readback_max_abs_MPa": 5.951707748863555e-08,
+  "interpretation": "Abaqus Viewer on the undeformed reference mesh. Signed scalar from integration points using matching element and Gauss labels, native stresses and modal fields on unchanged flange mesh. Thicker concrete minus original. E8D07 at 62.995 s or initial prestress. Separate invariants are not additive. Nodal contours are for display only."
+ },
+ {
+  "image": "D07_dynamic_reduced.png",
+  "png_sha256": "41b7de58d24dc787d0530d83cad984ff15b86540c468c3dcb7f60b4e10a7078a",
+  "csv_sha256": "ab154a9510f01c41ffab7cf4cd098a893057f2729bdec8c7f778da8699583e2d",
+  "instance": "FLANGE_SOLID-1",
+  "region": "Fo",
+  "time_s": 62.995,
+  "points": 20736,
+  "limit": 0.48,
+  "readback_max_abs_MPa": 1.4900777500770346e-08,
+  "interpretation": "Abaqus Viewer on the undeformed reference mesh. Signed scalar from integration points using matching element and Gauss labels, native stresses and modal fields on unchanged flange mesh. Thicker concrete minus original. E8D07 at 62.995 s or initial prestress. Separate invariants are not additive. Nodal contours are for display only."
+ },
+ {
+  "image": "D07_total_incompatible.png",
+  "png_sha256": "42062c2d0affe6c89acabac13480fea98651f5c694b924fcc0ea985140f1c0c7",
+  "csv_sha256": "8190f1b5e5fe78dee0828353724a247a7f222667b0b5ef98e720bc04d2fd2770",
+  "instance": "FLANGE_SOLID-1",
+  "region": "Fo",
+  "time_s": 62.995,
+  "points": 20736,
+  "limit": 2.1,
+  "readback_max_abs_MPa": 5.9366868754295865e-08,
+  "interpretation": "Abaqus Viewer on the undeformed reference mesh. Signed scalar from integration points using matching element and Gauss labels, native stresses and modal fields on unchanged flange mesh. Thicker concrete minus original. E8D07 at 62.995 s or initial prestress. Separate invariants are not additive. Nodal contours are for display only."
+ },
+ {
+  "image": "D07_initial_incompatible.png",
+  "png_sha256": "a87bc84620244e51d29bda65527918e7cc37398ab8b8297aaf57f74d5bf48f14",
+  "csv_sha256": "5c24b1ff73eff9b222ff8b5cc5301f09b8a1af28bd97dcbfd8291288d68c3016",
+  "instance": "FLANGE_SOLID-1",
+  "region": "Fo",
+  "time_s": 0,
+  "points": 20736,
+  "limit": 2.1,
+  "readback_max_abs_MPa": 5.946495917896755e-08,
+  "interpretation": "Abaqus Viewer on the undeformed reference mesh. Signed scalar from integration points using matching element and Gauss labels, native stresses and modal fields on unchanged flange mesh. Thicker concrete minus original. E8D07 at 62.995 s or initial prestress. Separate invariants are not additive. Nodal contours are for display only."
+ },
+ {
+  "image": "D07_dynamic_incompatible.png",
+  "png_sha256": "dd7857e9a2bb5d5a4c7102425c6cf31765373a76525ca9fc7c1d8cffeb3be9ea",
+  "csv_sha256": "8a80f7c87be904784ddc0ba76371ebfec974ea218d6299fb7b7ac7de1c2ee69b",
+  "instance": "FLANGE_SOLID-1",
+  "region": "Fo",
+  "time_s": 62.995,
+  "points": 20736,
+  "limit": 0.48,
+  "readback_max_abs_MPa": 1.4615139320994786e-08,
+  "interpretation": "Abaqus Viewer on the undeformed reference mesh. Signed scalar from integration points using matching element and Gauss labels, native stresses and modal fields on unchanged flange mesh. Thicker concrete minus original. E8D07 at 62.995 s or initial prestress. Separate invariants are not additive. Nodal contours are for display only."
+ }
+]
