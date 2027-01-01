@@ -1,0 +1,22 @@
+{
+ "Modes": 90,
+ "frequency_max_rel": 0.0,
+ "gravity_max_error_MPa": 4e-06,
+ "normalized_gram_condition": 4.441215584808691e+17,
+ "identity": false,
+ "axis_signs": false,
+ "offdiagonal_max": 0.9563667617921714,
+ "T_condition": 1.0000000000000007,
+ "S_rel_max_by_mode": 7.598219764372784e-07,
+ "S_rel_total": 2.0724517152165915e-07,
+ "S_error_MPa_per_generalized_unit": 5.56250000005587e-06,
+ "U_rel": 1.5841966429486414e-08,
+ "R_rel": 1.0571435470235556e-08,
+ "method": "orthogonal Procrustes using all modal nodal U by equal eigenvalue",
+ "node_count": 42765,
+ "unique_eigenvalues": 87,
+ "nodes_residual": 4.041225718049149e-07,
+ "orthogonal_error": 8.881784197001252e-16,
+ "PF_rel": 5.5030602892671635e-08,
+ "passed": true
+}

@@ -1,0 +1,30 @@
+{
+ "steps": {
+  "W11": {
+   "increments": 119990,
+   "field_frames": 2,
+   "t_end": 599.9500122070312,
+   "max_Mises_error_MPa": 7.54390449821949e-06
+  },
+  "W25": {
+   "increments": 119990,
+   "field_frames": 2,
+   "t_end": 599.9500122070312,
+   "max_Mises_error_MPa": 3.82543134689331e-06
+  },
+  "W50": {
+   "increments": 119990,
+   "field_frames": 2,
+   "t_end": 599.9500122070312,
+   "max_Mises_error_MPa": 7.2148737609386445e-06
+  },
+  "W25D07": {
+   "increments": 23979,
+   "field_frames": 17,
+   "t_end": 119.8949966430664,
+   "max_Mises_error_MPa": 1.4497943356633185e-05
+  }
+ },
+ "max_relative_error_L2": 1.225664430849499e-07,
+ "ok": true
+}

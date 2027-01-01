@@ -1,0 +1,104 @@
+{
+ "name": "WT52_AW90_native.zip",
+ "private": true,
+ "bytes": 646329129,
+ "sha256": "73bb52854e9dd54442f9d7247af2e7d79fdbf66610c3f6aa70f909340ace3efb",
+ "files": {
+  "alignment.json": {
+   "bytes": 749,
+   "sha256": "65de243a52b73162d3a5ddd20edb239763d487674eb5ca03f9bd02fb6f458192"
+  },
+  "AW90/run.inp": {
+   "bytes": 174555051,
+   "sha256": "4b5a8dfaad4ab6ea00fe0ece6001787e849a1a4ef46d4396cb8419236690468e"
+  },
+  "AW90_extract/geom.npz": {
+   "bytes": 3882605,
+   "sha256": "5a2b0d59b270788137c7c3bd7952dae4e26ba738331d42f7aec225c7f1977022"
+  },
+  "AW90_extract/modal_S.npy": {
+   "bytes": 277940288,
+   "sha256": "b0f437f882fd4c7620fc73878f04cefd247aacf2431ccf9886e6eb65265ffa93"
+  },
+  "AW90_extract/receipt.json": {
+   "bytes": 8081,
+   "sha256": "86d1f7c128a0c2ba36a4edb606757da0ce12d8c54f68abd03255e6ea24a036df"
+  },
+  "AW90_extract/W11_field.npy": {
+   "bytes": 6176576,
+   "sha256": "03b24e6da7ad720431d3a22cfa5ad0e904932094505e51f0d68f64663ff1ba5c"
+  },
+  "AW90_extract/W11_GA.npy": {
+   "bytes": 43196888,
+   "sha256": "0f5966b2391536521ce3f5ff6857eec42b707d19fb4eb0f9e536cb3c7dc0b648"
+  },
+  "AW90_extract/W11_GU.npy": {
+   "bytes": 43196888,
+   "sha256": "fb5c770282b2b576a1572d3454f8bee4d03f7fdfe4701fbc01393c89e41b64fa"
+  },
+  "AW90_extract/W11_qa.npz": {
+   "bytes": 1699176,
+   "sha256": "b2d4edeb74654bbd6985fb541c15c659d02c49c66aa731ded5afc0872b330704"
+  },
+  "AW90_extract/W25_field.npy": {
+   "bytes": 6176576,
+   "sha256": "d44b22ec84b672a2c64d73190a0f080ffe4775f4b8667c943b5e848ffa8b15c3"
+  },
+  "AW90_extract/W25_GA.npy": {
+   "bytes": 43196888,
+   "sha256": "f4ebbbbbe52ebc690fc6ca61b0a83c46621d477e49288661cb1df4a9b6d31c57"
+  },
+  "AW90_extract/W25_GU.npy": {
+   "bytes": 43196888,
+   "sha256": "fdbb9dbd1eeb7d1ab36ff40384693e44fd5b59e6a3b14610d6c27255dd215610"
+  },
+  "AW90_extract/W25_qa.npz": {
+   "bytes": 1746801,
+   "sha256": "190c44441eaa0376a846e891792184e831c147c8c34bf87c7718b0b6723b2a74"
+  },
+  "AW90_extract/W25D07_field.npy": {
+   "bytes": 52499936,
+   "sha256": "843ff3904f0be5fa7549151f3c32c8862dacfffad79118ee30f0791aea2bed8a"
+  },
+  "AW90_extract/W25D07_GA.npy": {
+   "bytes": 8632928,
+   "sha256": "a64d60937933cd1dfe77c099014a55b3071fe8ee48bb75f37a72bfdd66cc8d5d"
+  },
+  "AW90_extract/W25D07_GU.npy": {
+   "bytes": 8632928,
+   "sha256": "86043572e2accd48065bc44f2fc8c306add72d9637ea45a203afc631db18cde9"
+  },
+  "AW90_extract/W25D07_qa.npz": {
+   "bytes": 4456586,
+   "sha256": "b8f1cb4c21e98335562be989931f4ab59cc9a3464cfae54d1a8c6e421414199c"
+  },
+  "AW90_extract/W50_field.npy": {
+   "bytes": 6176576,
+   "sha256": "644c0f8b5f7ccf0f260820f1cad3f727aff7ac10adaab884b7294d7ff2928805"
+  },
+  "AW90_extract/W50_GA.npy": {
+   "bytes": 43196888,
+   "sha256": "7223b0e66b0148b867cf501cf39f85557b3785d1b0a1ee9f76db360699b243e7"
+  },
+  "AW90_extract/W50_GU.npy": {
+   "bytes": 43196888,
+   "sha256": "bef1aebd418f6d2000865b547de13cd310e9c92e816cbd3ca2ce2883c176245c"
+  },
+  "AW90_extract/W50_qa.npz": {
+   "bytes": 1749915,
+   "sha256": "70224f8d2b514e52eb3ee5b639f39db7567610fc65c1eb0603102592c5e478ac"
+  },
+  "AW90_input.json": {
+   "bytes": 2669,
+   "sha256": "1a2cf22cfb147a05e23c00f0d45bfe2375e006bf66db999e741973615f23cf27"
+  },
+  "AW90_quality.json": {
+   "bytes": 681,
+   "sha256": "21f9da34d0dbc8e40d76650c9c3893d607221762ecab8b5fc203b89f974b4086"
+  },
+  "AW_to_A.npy": {
+   "bytes": 64928,
+   "sha256": "aa1d3a50fe95b8c2b8e2459d9d2970ee150f311bb54a16896603fc63c879c91d"
+  }
+ }
+}
