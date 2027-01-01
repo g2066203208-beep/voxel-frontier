@@ -1,0 +1,622 @@
+{
+ "pptx_sha256": "6acf0bf87d25e907b4621591adbc30414f49523c1482e77a1ff59113183efe65",
+ "pdf_sha256": "a22edbad0abbece1f0c682d2b69c40d33b80402d3603d8e755f566aa9ee425ba",
+ "render_engine": "LibreOffice Impress",
+ "notes_and_sources_verified": true,
+ "pages": 45,
+ "native_charts": 16,
+ "tables": 36,
+ "workbook_cells": 5826,
+ "source_hashes_verified": 104,
+ "slides": [
+  {
+   "page": 1,
+   "title": "风与地震荷载作用下钢—混凝土混合塔筒动力响应及结构性能研究",
+   "table_count": 0,
+   "table_cells": 0,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 0,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 2,
+   "title": "上次讨论的问题与本次进展",
+   "table_count": 1,
+   "table_cells": 10,
+   "notes": 1,
+   "sources": 3,
+   "image_count": 0,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 3,
+   "title": "论文框架与章节安排",
+   "table_count": 1,
+   "table_cells": 21,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 0,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 4,
+   "title": "技术路线与两类敏感性分析",
+   "table_count": 1,
+   "table_cells": 12,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 2,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 5,
+   "title": "原塔的一阶弯曲频率为 0.149 Hz",
+   "table_count": 1,
+   "table_cells": 9,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 1,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 6,
+   "title": "运行风与停驻极端风的取值依据",
+   "table_count": 1,
+   "table_cells": 16,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 0,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 7,
+   "title": "六至八度各取多遇、设防和罕遇三个地震水准",
+   "table_count": 1,
+   "table_cells": 16,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 0,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 8,
+   "title": "重现期、设计组合系数与动力时程的用法",
+   "table_count": 1,
+   "table_cells": 15,
+   "notes": 1,
+   "sources": 3,
+   "image_count": 0,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 9,
+   "title": "25 m/s 风与七度设防地震组合时的法兰弯矩",
+   "table_count": 1,
+   "table_cells": 15,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 0,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 10,
+   "title": "塔顶位移最大，123.5 m 处加速度最大",
+   "table_count": 0,
+   "table_cells": 0,
+   "notes": 1,
+   "sources": 1,
+   "image_count": 0,
+   "chart_count": 3,
+   "bounds": 0
+  },
+  {
+   "page": 11,
+   "title": "前两阶振型对塔顶位移的贡献高于对过渡段弯矩的贡献",
+   "table_count": 0,
+   "table_cells": 0,
+   "notes": 1,
+   "sources": 1,
+   "image_count": 0,
+   "chart_count": 3,
+   "bounds": 0
+  },
+  {
+   "page": 12,
+   "title": "过渡段弯矩比塔顶位移早 2.850 s 达到峰值",
+   "table_count": 1,
+   "table_cells": 12,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 0,
+   "chart_count": 1,
+   "bounds": 0
+  },
+  {
+   "page": 13,
+   "title": "同一时刻，塔顶位移和过渡段弯矩由不同振型主导",
+   "table_count": 1,
+   "table_cells": 16,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 0,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 14,
+   "title": "钢塔、法兰和混凝土的应力峰值相差 0.015 s",
+   "table_count": 0,
+   "table_cells": 0,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 4,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 15,
+   "title": "混凝土顶节外壁转角差大于全截面转角差",
+   "table_count": 2,
+   "table_cells": 22,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 0,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 16,
+   "title": "378 个风震组合时段中，只有 2 个时段四处同时达峰",
+   "table_count": 1,
+   "table_cells": 30,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 0,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 17,
+   "title": "钢塔底节比法兰内区早 47.090 s 达到最大应力",
+   "table_count": 1,
+   "table_cells": 15,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 0,
+   "chart_count": 1,
+   "bounds": 0
+  },
+  {
+   "page": 18,
+   "title": "上次汇报第 23 页的最大应力在法兰内区",
+   "table_count": 1,
+   "table_cells": 12,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 2,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 19,
+   "title": "壁厚对照以原塔的受力位置和截面尺寸为依据",
+   "table_count": 1,
+   "table_cells": 20,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 0,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 20,
+   "title": "同一组风震荷载下，钢塔、法兰与混凝土的应力变化",
+   "table_count": 1,
+   "table_cells": 25,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 0,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 21,
+   "title": "两侧塔壁分别加厚后，法兰外区同一位置的应力均升高",
+   "table_count": 0,
+   "table_cells": 0,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 4,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 22,
+   "title": "两侧同时加厚后，钢底和混凝土顶节应力下降，法兰外区升高",
+   "table_count": 0,
+   "table_cells": 0,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 4,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 23,
+   "title": "36 束筋总拉力增加 0.025%，两侧单束应力相差 168 MPa",
+   "table_count": 1,
+   "table_cells": 18,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 0,
+   "chart_count": 1,
+   "bounds": 0
+  },
+  {
+   "page": 24,
+   "title": "单帧读数升高 0.230 MPa，全时程峰值降低 0.127 MPa",
+   "table_count": 1,
+   "table_cells": 15,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 0,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 25,
+   "title": "同一时刻的云图，能看出加厚后的应力升降吗？",
+   "table_count": 1,
+   "table_cells": 25,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 0,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 26,
+   "title": "钢塔底节加厚后，378 个组合时段的钢壁应力均减小",
+   "table_count": 1,
+   "table_cells": 42,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 0,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 27,
+   "title": "两侧塔壁同时加厚，378 个组合时段的两侧应力均降低",
+   "table_count": 1,
+   "table_cells": 20,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 0,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 28,
+   "title": "两侧加厚后，法兰外区在 288 个风震时段内应力升高",
+   "table_count": 1,
+   "table_cells": 42,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 0,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 29,
+   "title": "两处加厚的效果能否直接相加？",
+   "table_count": 1,
+   "table_cells": 25,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 0,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 30,
+   "title": "只加厚混凝土顶节后，法兰外区的最大应力转到对侧",
+   "table_count": 1,
+   "table_cells": 15,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 0,
+   "chart_count": 1,
+   "bounds": 0
+  },
+  {
+   "page": 31,
+   "title": "钢壁加厚与混凝土壁加厚的降应力原因不同",
+   "table_count": 0,
+   "table_cells": 0,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 0,
+   "chart_count": 2,
+   "bounds": 0
+  },
+  {
+   "page": 32,
+   "title": "混凝土顶节加厚后，21 组单震的主拉应力全部下降",
+   "table_count": 0,
+   "table_cells": 0,
+   "notes": 1,
+   "sources": 1,
+   "image_count": 0,
+   "chart_count": 3,
+   "bounds": 0
+  },
+  {
+   "page": 33,
+   "title": "混凝土顶节加厚后，法兰外区最大应力的位置改变了 180°",
+   "table_count": 1,
+   "table_cells": 9,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 0,
+   "chart_count": 1,
+   "bounds": 0
+  },
+  {
+   "page": 34,
+   "title": "法兰两侧的应力为什么一升一降？",
+   "table_count": 1,
+   "table_cells": 15,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 1,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 35,
+   "title": "峰值位置不变时，应力方向的变化也能使峰值升高",
+   "table_count": 1,
+   "table_cells": 15,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 0,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 36,
+   "title": "混凝土顶节同一小块区域，峰值点和平均值相差多少？",
+   "table_count": 1,
+   "table_cells": 24,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 0,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 37,
+   "title": "顶节加厚后，混凝土受拉减小，法兰峰值对网格更敏感",
+   "table_count": 1,
+   "table_cells": 24,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 0,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 38,
+   "title": "混凝土顶节加厚后，外壁受拉为什么减小？",
+   "table_count": 1,
+   "table_cells": 12,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 0,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 39,
+   "title": "加厚后法兰原峰值处的应力下降，对侧应力上升",
+   "table_count": 0,
+   "table_cells": 0,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 3,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 40,
+   "title": "预应力张拉对法兰两侧应力差的影响",
+   "table_count": 1,
+   "table_cells": 24,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 0,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 41,
+   "title": "钢混界面的绑定方式对局部应力有多大影响？",
+   "table_count": 1,
+   "table_cells": 35,
+   "notes": 1,
+   "sources": 3,
+   "image_count": 0,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 42,
+   "title": "钢塔底节加厚能降低钢壁应力，提高屈服强度则增加裕度",
+   "table_count": 1,
+   "table_cells": 25,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 0,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 43,
+   "title": "112 m 的钢混承托面与 109.2 m 的混凝土水平缝",
+   "table_count": 0,
+   "table_cells": 0,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 2,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 44,
+   "title": "两项研究结果与已有工作的区别",
+   "table_count": 1,
+   "table_cells": 9,
+   "notes": 1,
+   "sources": 3,
+   "image_count": 0,
+   "chart_count": 0,
+   "bounds": 0
+  },
+  {
+   "page": 45,
+   "title": "本次会议拟确定的论文安排",
+   "table_count": 1,
+   "table_cells": 8,
+   "notes": 1,
+   "sources": 2,
+   "image_count": 0,
+   "chart_count": 0,
+   "bounds": 0
+  }
+ ],
+ "plots": [
+  {
+   "slide": 10,
+   "name": "水平位移（m）",
+   "series_count": 1,
+   "cells_checked": 144,
+   "workbook_source_verified": true
+  },
+  {
+   "slide": 10,
+   "name": "水平加速度（m/s²）",
+   "series_count": 1,
+   "cells_checked": 144,
+   "workbook_source_verified": true
+  },
+  {
+   "slide": 10,
+   "name": "弯矩增量（MN·m）",
+   "series_count": 1,
+   "cells_checked": 294,
+   "workbook_source_verified": true
+  },
+  {
+   "slide": 11,
+   "name": "多遇地震",
+   "series_count": 2,
+   "cells_checked": 28,
+   "workbook_source_verified": true
+  },
+  {
+   "slide": 11,
+   "name": "设防地震",
+   "series_count": 2,
+   "cells_checked": 28,
+   "workbook_source_verified": true
+  },
+  {
+   "slide": 11,
+   "name": "罕遇地震",
+   "series_count": 2,
+   "cells_checked": 28,
+   "workbook_source_verified": true
+  },
+  {
+   "slide": 12,
+   "name": "归一化时程",
+   "series_count": 2,
+   "cells_checked": 780,
+   "workbook_source_verified": true
+  },
+  {
+   "slide": 17,
+   "name": "两处应力的峰值时差",
+   "series_count": 2,
+   "cells_checked": 2352,
+   "workbook_source_verified": true
+  },
+  {
+   "slide": 23,
+   "name": "同一时刻各束的应力增量",
+   "series_count": 2,
+   "cells_checked": 144,
+   "workbook_source_verified": true
+  },
+  {
+   "slide": 30,
+   "name": "三种构造的周向峰值差",
+   "series_count": 3,
+   "cells_checked": 216,
+   "workbook_source_verified": true
+  },
+  {
+   "slide": 31,
+   "name": "钢塔底节等效应力变化（MPa）",
+   "series_count": 3,
+   "cells_checked": 756,
+   "workbook_source_verified": true
+  },
+  {
+   "slide": 31,
+   "name": "混凝土顶节主拉应力变化（MPa）",
+   "series_count": 3,
+   "cells_checked": 756,
+   "workbook_source_verified": true
+  },
+  {
+   "slide": 32,
+   "name": "加厚后峰值差值0",
+   "series_count": 2,
+   "cells_checked": 28,
+   "workbook_source_verified": true
+  },
+  {
+   "slide": 32,
+   "name": "加厚后峰值差值1",
+   "series_count": 2,
+   "cells_checked": 28,
+   "workbook_source_verified": true
+  },
+  {
+   "slide": 32,
+   "name": "加厚后峰值差值2",
+   "series_count": 2,
+   "cells_checked": 28,
+   "workbook_source_verified": true
+  },
+  {
+   "slide": 33,
+   "name": "周向外区变化",
+   "series_count": 1,
+   "cells_checked": 72,
+   "workbook_source_verified": true
+  }
+ ]
+}
