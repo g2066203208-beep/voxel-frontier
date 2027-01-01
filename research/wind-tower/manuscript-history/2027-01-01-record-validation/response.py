@@ -102,7 +102,11 @@ def audit(code):
   if step=='ER02' or step=='W25D07':
    pair=record('8R02'if step=='ER02'else'7D07')
    for k,x in [('GU',u),('GA',g)]:
-    z=conv(d,pair,k);pred=z
+    if code=='AW90':
+     assert js('alignment.json')['passed']
+     z=np.linalg.solve(np.load('AW_to_A.npy'),conv(P('A90_extract'),pair,k))
+    else:z=conv(d,pair,k)
+    pred=z
     if step=='W25D07':
      pred=history(d,'W25',k)[:,:x.shape[1]].astype(float);pred[:,6000:]+=z
     judge(k+' convolution',pred,x,'modal')

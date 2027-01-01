@@ -1,0 +1,62 @@
+{
+ "code": "R4B",
+ "initial": {
+  "PT_BALANCE": {
+   "AC YIELD": 116736,
+   "AC YIELDT": 13056,
+   "E": 129828,
+   "PEEQ": 116736,
+   "PEEQT": 13056,
+   "RF": 43897,
+   "RM": 43897,
+   "S": 129828,
+   "U": 43897,
+   "UR": 43897
+  },
+  "Gravity": {
+   "AC YIELD": 116736,
+   "AC YIELDT": 13056,
+   "E": 129828,
+   "PEEQ": 116736,
+   "PEEQT": 13056,
+   "RF": 43897,
+   "RM": 43897,
+   "S": 129828,
+   "U": 43897,
+   "UR": 43897
+  }
+ },
+ "modes": {
+  "CD": 30,
+  "EIGFREQ": 30,
+  "EIGVAL": 30,
+  "EM1": 30,
+  "EM2": 30,
+  "EM3": 30,
+  "EM4": 30,
+  "EM5": 30,
+  "EM6": 30,
+  "GM": 30,
+  "PF1": 30,
+  "PF2": 30,
+  "PF3": 30,
+  "PF4": 30,
+  "PF5": 30,
+  "PF6": 30
+ },
+ "dynamic": {
+  "WE_114_D05": {
+   "frames": 541,
+   "labels": {
+    "V_RNA_0": 1,
+    "U_CSEG_31-1_0": 48,
+    "U_SSEG_01-1_1": 24
+   }
+  }
+ },
+ "original_sha256": "b81cee242bab193d4f03c8af2491b7c14d472fb5b6df1f25b60c446fa9c80087",
+ "units": "N m s Pa",
+ "frames": "End of PT and gravity, 30 frequencies and shapes, all available RNA V and joint U in dynamic steps",
+ "sha256": "0ebe4673e5686c1c04b6f93f3936f0d47da50690dd2c4ae03674a41bbdf379b2",
+ "bytes": 24133537
+}

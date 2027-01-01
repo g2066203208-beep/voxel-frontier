@@ -58,7 +58,7 @@ def rings(odb):
   dom.append((k,st.instanceNames[0],ids,x,H))
  return dom
 def extract(code):
- assert P.cwd().drive.upper()=='D:' and __debug__ and code in ['A90','AW90','B90']
+ assert P.cwd().drive.upper()=='D:' and __debug__ and code in ['A90','AW90','B90','S90','T90']
  f=P(code)/'run.odb'; d=P(code+'_extract');d.mkdir(exist_ok=True)
  inputs=js(P(code+'_input.json'))
  if code=='A90':

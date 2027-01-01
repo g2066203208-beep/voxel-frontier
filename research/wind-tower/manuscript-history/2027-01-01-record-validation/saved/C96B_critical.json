@@ -1,0 +1,21 @@
+{
+ "verified": true,
+ "sha256": "9571ba69fd09957142d7cf8c55aa9f67448e9120b1b1913b5773e29623eac6f8",
+ "bytes": 10433107,
+ "steps": [
+  {
+   "code": "C96B",
+   "step": "WE_114_D05",
+   "frame_count": 541,
+   "full_fields": [
+    237,
+    242,
+    373,
+    374
+   ],
+   "all_peak_points_of_A_and_B": 41,
+   "max_error_MPa": 5.684341886080802e-14,
+   "source_sha256": "f8da5f98a376c23e4ad64a630977ff9b1cfc10a6861bd490d7f2a534167876c0"
+  }
+ ]
+}

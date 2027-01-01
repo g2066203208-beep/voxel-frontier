@@ -1,0 +1,20 @@
+{
+ "verified": true,
+ "sha256": "87737b2b965760115a14426d480f7fe07a5b86839a51c7b28880f1fe074bcdda",
+ "bytes": 7863351,
+ "steps": [
+  {
+   "code": "G624",
+   "step": "WE_114_D05",
+   "frame_count": 541,
+   "full_fields": [
+    237,
+    242,
+    374
+   ],
+   "all_peak_points_of_A_and_B": 34,
+   "max_error_MPa": 5.684341886080802e-14,
+   "source_sha256": "f4709ecae6d598de70487dd0b53b93e93e4c15d0060dc290789d25809101e19b"
+  }
+ ]
+}

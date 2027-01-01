@@ -1,0 +1,56 @@
+{
+ "case": "I4B",
+ "job": "run",
+ "raw_sha256": "4e3b0d29b9023df1dff8178e812378a5b0cd7d35087a53202a33f7b1f4af8744",
+ "raw_bytes": 341144372,
+ "input_sha256": "523d019edb01c9737aff409613bc0d09f8cd9f92778e94fb9d60786da54b1e86",
+ "old_fields": {
+  "I4B_local.npz": "7e1b9b31e0fe86856731daa66351d6659039991c98dc573032763284bd93cbdc"
+ },
+ "step": {
+  "WE_114_D05": {
+   "frames": 541,
+   "last_s": 134.9949951171875,
+   "U": {
+    "R46_31_L": 48,
+    "R46_33_U": 24,
+    "R46_36_U": 24,
+    "RNA": 1
+   },
+   "A": {
+    "R46_36_U": 24,
+    "RNA": 1
+   },
+   "RF": {
+    "CSEG_01-1": 144,
+    "PT_36X15P2-1": 36
+   },
+   "histories": 292
+  }
+ },
+ "rings": {
+  "R46_31_L": {
+   "instance": "CSEG_31-1",
+   "count": 48,
+   "height_m": 109.19999694824219
+  },
+  "R46_33_U": {
+   "instance": "SSEG_01-1",
+   "count": 24,
+   "height_m": 123.5
+  },
+  "R46_36_U": {
+   "instance": "SSEG_04-1",
+   "count": 24,
+   "height_m": 158.0
+  }
+ },
+ "scope": "All available tower ring displacements, ring accelerations and reactions; modal frequencies, wind and seismic history channels. Existing signed joint stresses stay in separate files. Relative acceleration under moving base.",
+ "verified_original_hash": true,
+ "files": {
+  "WE_114_D05_history.json": "53cb7cfc4aac47e839d7a8bec4edcb236c0f224d22fcf305cb59099e0700b276",
+  "WE_114_D05_history.npz": "fad110c66f9219214987f5bc857a37330ee1832de23cfa7bf59dbc59069531c1",
+  "WE_114_D05_rings.npz": "523dbb22daaa5ab40a5af3336721656117e842274b6fe8df94909648e6c70142",
+  "WE_114_D05_solid.zip": "5bd68afb9b16516a16c39e71a55383f9c393c48b96370e3b6b6b479720287453"
+ }
+}

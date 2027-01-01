@@ -1,0 +1,45 @@
+{
+ "verified": true,
+ "sha256": "5989047a84d8a61582fb0bbb8eef37253dfc4229896aa8fcb0802f4666c83cb9",
+ "bytes": 11610111,
+ "steps": [
+  {
+   "code": "G324",
+   "step": "E_D05",
+   "frame_count": 421,
+   "full_fields": [
+    241,
+    254
+   ],
+   "all_peak_points_of_A_and_B": 110,
+   "max_error_MPa": 5.684341886080802e-14,
+   "source_sha256": "63853b9a8e15be0b4352b3deb4adf865c15ba1918a64067ef5bc0fcc8315c1b1"
+  },
+  {
+   "code": "G324",
+   "step": "W_114",
+   "frame_count": 541,
+   "full_fields": [
+    69,
+    70,
+    237
+   ],
+   "all_peak_points_of_A_and_B": 17,
+   "max_error_MPa": 5.684341886080802e-14,
+   "source_sha256": "401e28979d6762f5cd03ff2c1f1e74cbee02d17773dfc7e6dded31ed46707f94"
+  },
+  {
+   "code": "G324",
+   "step": "WE_114_D05",
+   "frame_count": 541,
+   "full_fields": [
+    237,
+    242,
+    374
+   ],
+   "all_peak_points_of_A_and_B": 34,
+   "max_error_MPa": 5.684341886080802e-14,
+   "source_sha256": "2f5e42099c935bf2e8f68560c33261ef06c548a82c3eebc096add68e8abfac4b"
+  }
+ ]
+}

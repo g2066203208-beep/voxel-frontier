@@ -1,0 +1,21 @@
+{
+ "code": "C96B",
+ "original": "1a59bd07aec503cd887051859c68006d9e8818c0877c8a44ae7f4a4a106d2fc3",
+ "sha256": "9306221ea9948a7682be6496292b2453999faba61a2fc6629b5a19def1f54b82",
+ "bytes": 76976851,
+ "bulk": [
+  {
+   "path": "saved/C96B/WE_114_D05_solid.zip",
+   "bytes": 454373292,
+   "sha256": "209fea3a6ebd8d44763964e601a1aae1d044b2e6e931af0c2082e004e3018758",
+   "key": "C96B_WE_114_D05_solid.zip"
+  },
+  {
+   "path": "../C96B_data/WE_114_D05/F.npy",
+   "bytes": 1435926656,
+   "sha256": "f8da5f98a376c23e4ad64a630977ff9b1cfc10a6861bd490d7f2a534167876c0",
+   "key": "C96B_WE_114_D05_F.npy"
+  }
+ ],
+ "full_checks": true
+}

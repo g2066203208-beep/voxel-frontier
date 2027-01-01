@@ -83,7 +83,7 @@ class Space:
 class Target:
  def __init__(self,code):
   d,g,ns,S=fields(code)
-  assert js(code+'_quality.json')['ok'] and code in ('A90','B90')
+  assert js(code+'_quality.json')['ok'] and code in ('A90','B90','S90','T90')
   self.code=code;self.d=d;self.geom=g;self.ns=ns
   self.x={};self.pos={};self.sets={};self.part={}
   # Raw and reduced spaces refer to the same signed native fields.

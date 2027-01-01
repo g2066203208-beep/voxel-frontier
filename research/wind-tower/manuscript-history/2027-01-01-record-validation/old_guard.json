@@ -1,0 +1,76 @@
+{
+ "github": "65d4d5aa086a09c9e9c9c965d18887e0b4103f19",
+ "drive": "WT52_J31_20270101",
+ "jobs": [
+  {
+   "case": "R4B",
+   "odb_bytes": 197328560,
+   "odb_sha256": "b81cee242bab193d4f03c8af2491b7c14d472fb5b6df1f25b60c446fa9c80087",
+   "input_sha256": "8219c7e6b532c24bc5001c747b61f8414a9c0b6e152aaead96bffa33e02f211d",
+   "sources": [
+    "R4B_states.zip",
+    "R4B_assets.zip",
+    "R4B_local.npz"
+   ],
+   "bulk_bytes_on_D": 38344873,
+   "frames": 541,
+   "verified": true
+  },
+  {
+   "case": "I4B",
+   "odb_bytes": 341144372,
+   "odb_sha256": "4e3b0d29b9023df1dff8178e812378a5b0cd7d35087a53202a33f7b1f4af8744",
+   "input_sha256": "523d019edb01c9737aff409613bc0d09f8cd9f92778e94fb9d60786da54b1e86",
+   "sources": [
+    "I4B_states.zip",
+    "I4B_assets.zip",
+    "I4B_local.npz"
+   ],
+   "bulk_bytes_on_D": 169101481,
+   "frames": 541,
+   "verified": true
+  },
+  {
+   "case": "G324",
+   "odb_bytes": 4716338104,
+   "odb_sha256": "c41eab98aa51125ab94e1699633ef8a7e1eda7cec2b9766004b822ff6c898737",
+   "input_sha256": "d511a1c0829dd209961d4c0d448cd9452e4da8cde4f7cbe7107ed77ac5123af0",
+   "sources": [
+    "G324_states.zip",
+    "G324_assets.zip",
+    "G324_critical.zip"
+   ],
+   "bulk_bytes_on_D": 3021924713,
+   "frames": 1503,
+   "verified": true
+  },
+  {
+   "case": "G624",
+   "odb_bytes": 2613831372,
+   "odb_sha256": "eb776a4c38a89f17414f0262fee094395dd3cd2557d1dc04c5da14d03ca7060c",
+   "input_sha256": "f3377d2fdbdf318815686165aca04c88c762294c67db5e356d4248083a9d7cb3",
+   "sources": [
+    "G624_states.zip",
+    "G624_assets.zip",
+    "G624_critical.zip"
+   ],
+   "bulk_bytes_on_D": 1805643301,
+   "frames": 541,
+   "verified": true
+  },
+  {
+   "case": "C96B",
+   "odb_bytes": 2728723020,
+   "odb_sha256": "1a59bd07aec503cd887051859c68006d9e8818c0877c8a44ae7f4a4a106d2fc3",
+   "input_sha256": "c3c273e76277d6a193549257d79de9d5f5fe8763073cdb6a79f198dc14f7649f",
+   "sources": [
+    "C96B_states.zip",
+    "C96B_assets.zip",
+    "C96B_critical.zip"
+   ],
+   "bulk_bytes_on_D": 1890299948,
+   "frames": 541,
+   "verified": true
+  }
+ ]
+}

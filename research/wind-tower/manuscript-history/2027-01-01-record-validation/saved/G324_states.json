@@ -1,0 +1,84 @@
+{
+ "code": "G324",
+ "initial": {
+  "PT_BALANCE": {
+   "AC YIELD": 58368,
+   "AC YIELDT": 11904,
+   "E": 70308,
+   "PEEQ": 58368,
+   "PEEQT": 11904,
+   "RF": 33721,
+   "RM": 33721,
+   "S": 70308,
+   "U": 33721,
+   "UR": 33721
+  },
+  "Gravity": {
+   "AC YIELD": 58368,
+   "AC YIELDT": 11904,
+   "E": 70308,
+   "PEEQ": 58368,
+   "PEEQT": 11904,
+   "RF": 33721,
+   "RM": 33721,
+   "S": 70308,
+   "U": 33721,
+   "UR": 33721
+  }
+ },
+ "modes": {
+  "CD": 30,
+  "EIGFREQ": 30,
+  "EIGVAL": 30,
+  "EM1": 30,
+  "EM2": 30,
+  "EM3": 30,
+  "EM4": 30,
+  "EM5": 30,
+  "EM6": 30,
+  "GM": 30,
+  "PF1": 30,
+  "PF2": 30,
+  "PF3": 30,
+  "PF4": 30,
+  "PF5": 30,
+  "PF6": 30
+ },
+ "dynamic": {
+  "E_D05": {
+   "frames": 421,
+   "labels": {
+    "V_RNA_0": 1,
+    "U_FLANGE_SOLID-1_1": 10368,
+    "U_PT_36X15P2-1_2": 72,
+    "U_SSEG_01-1_31": 240,
+    "U_CSEG_31-1_38": 720
+   }
+  },
+  "W_114": {
+   "frames": 541,
+   "labels": {
+    "V_RNA_0": 1,
+    "U_FLANGE_SOLID-1_1": 10368,
+    "U_PT_36X15P2-1_2": 72,
+    "U_SSEG_01-1_31": 240,
+    "U_CSEG_31-1_38": 720
+   }
+  },
+  "WE_114_D05": {
+   "frames": 541,
+   "labels": {
+    "V_RNA_0": 1,
+    "U_FLANGE_SOLID-1_1": 10368,
+    "U_PT_36X15P2-1_2": 72,
+    "U_SSEG_01-1_31": 240,
+    "U_CSEG_31-1_38": 720
+   }
+  }
+ },
+ "original_sha256": "c41eab98aa51125ab94e1699633ef8a7e1eda7cec2b9766004b822ff6c898737",
+ "units": "N m s Pa",
+ "frames": "End of PT and gravity, 30 frequencies and shapes, all available RNA V and joint U in dynamic steps",
+ "sha256": "99965305ba1a095de849e39fec0d0e4f456d83ca7b463cf12e9a97474739dabc",
+ "bytes": 182457969
+}

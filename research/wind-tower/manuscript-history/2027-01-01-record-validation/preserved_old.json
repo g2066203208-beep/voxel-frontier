@@ -1,0 +1,226 @@
+{
+ "folder": "WT52_J31_20270101",
+ "checks": "Google Drive files.get -> title, parent, size, sha256Checksum, not shared. Ordered numbered parts concatenate to named file.",
+ "receipts": [
+  {
+   "name": "G324_states.zip",
+   "verified": true,
+   "bytes": 182457969,
+   "sha256": "99965305ba1a095de849e39fec0d0e4f456d83ca7b463cf12e9a97474739dabc",
+   "parts": [
+    {
+     "name": "G324_states.zip.001",
+     "bytes": 98000000,
+     "sha256": "d87266cc4a31b29906682f8b50b6c867aa03f6dddd9f5ba2f3e0ffd2a3466d63"
+    },
+    {
+     "name": "G324_states.zip.002",
+     "bytes": 84457969,
+     "sha256": "666b034e6d091b72c5471052736d31569f71384a0156821d2b9e82e6cbedfbef"
+    }
+   ]
+  },
+  {
+   "name": "G324_assets.zip",
+   "verified": true,
+   "bytes": 167453222,
+   "sha256": "227e4bf4fc336359a91a12b18e3c661b4db44db390e6fc073a60d99c5c9706eb",
+   "parts": [
+    {
+     "name": "G324_assets.zip.001",
+     "bytes": 98000000,
+     "sha256": "e22f4d4398a4ef95936ac05f8c45449e8befc175bffe4c984a08e93ef30849f2"
+    },
+    {
+     "name": "G324_assets.zip.002",
+     "bytes": 69453222,
+     "sha256": "a9be485b1f3e6cbc0373debbe7d3495637bdbad27aa24ea82148e8b70827de4f"
+    }
+   ]
+  },
+  {
+   "name": "G324_critical.zip",
+   "verified": true,
+   "bytes": 11610111,
+   "sha256": "5989047a84d8a61582fb0bbb8eef37253dfc4229896aa8fcb0802f4666c83cb9",
+   "parts": [
+    {
+     "name": "G324_critical.zip",
+     "bytes": 11610111,
+     "sha256": "5989047a84d8a61582fb0bbb8eef37253dfc4229896aa8fcb0802f4666c83cb9"
+    }
+   ]
+  },
+  {
+   "name": "G624_states.zip",
+   "verified": true,
+   "bytes": 124744047,
+   "sha256": "a051400fb497059cca5032eb9d654206ccc37ffcd487cfd4c66a5ca30bb37f4a",
+   "parts": [
+    {
+     "name": "G624_states.zip.001",
+     "bytes": 98000000,
+     "sha256": "b85ea1139118afc7ab406e2d05abe838ddf1b5d9e843b23056dbdd9926cfd1ad"
+    },
+    {
+     "name": "G624_states.zip.002",
+     "bytes": 26744047,
+     "sha256": "e83f3d2b88df3d769cff1417db143102007da45b2b743dac3deebb7a2f43894a"
+    }
+   ]
+  },
+  {
+   "name": "G624_assets.zip",
+   "verified": true,
+   "bytes": 62748081,
+   "sha256": "efc03ec6b149a58e926ebe976cbfd1ae5729f79ea8f12e5c9b7363a47a553926",
+   "parts": [
+    {
+     "name": "G624_assets.zip",
+     "bytes": 62748081,
+     "sha256": "efc03ec6b149a58e926ebe976cbfd1ae5729f79ea8f12e5c9b7363a47a553926"
+    }
+   ]
+  },
+  {
+   "name": "G624_critical.zip",
+   "verified": true,
+   "bytes": 7863351,
+   "sha256": "87737b2b965760115a14426d480f7fe07a5b86839a51c7b28880f1fe074bcdda",
+   "parts": [
+    {
+     "name": "G624_critical.zip",
+     "bytes": 7863351,
+     "sha256": "87737b2b965760115a14426d480f7fe07a5b86839a51c7b28880f1fe074bcdda"
+    }
+   ]
+  },
+  {
+   "name": "C96B_states.zip",
+   "verified": true,
+   "bytes": 131164750,
+   "sha256": "b5cca4c4c63d132ae6a690355966b27b22382ec00a2fe4cf5a28eb0477681596",
+   "parts": [
+    {
+     "name": "C96B_states.zip.001",
+     "bytes": 98000000,
+     "sha256": "5e28d11e1609679e8112b63550687482dc875d33b37a2e27c2e04ad6a25736f4"
+    },
+    {
+     "name": "C96B_states.zip.002",
+     "bytes": 33164750,
+     "sha256": "76b04872286126b4e49de42565e9cb802eb4d3d737f5d821693ad86c84ebe4c7"
+    }
+   ]
+  },
+  {
+   "name": "C96B_assets.zip",
+   "verified": true,
+   "bytes": 76976851,
+   "sha256": "9306221ea9948a7682be6496292b2453999faba61a2fc6629b5a19def1f54b82",
+   "parts": [
+    {
+     "name": "C96B_assets.zip",
+     "bytes": 76976851,
+     "sha256": "9306221ea9948a7682be6496292b2453999faba61a2fc6629b5a19def1f54b82"
+    }
+   ]
+  },
+  {
+   "name": "C96B_critical.zip",
+   "verified": true,
+   "bytes": 10433107,
+   "sha256": "9571ba69fd09957142d7cf8c55aa9f67448e9120b1b1913b5773e29623eac6f8",
+   "parts": [
+    {
+     "name": "C96B_critical.zip",
+     "bytes": 10433107,
+     "sha256": "9571ba69fd09957142d7cf8c55aa9f67448e9120b1b1913b5773e29623eac6f8"
+    }
+   ]
+  },
+  {
+   "name": "R4B_states.zip",
+   "verified": true,
+   "bytes": 24133537,
+   "sha256": "0ebe4673e5686c1c04b6f93f3936f0d47da50690dd2c4ae03674a41bbdf379b2",
+   "parts": [
+    {
+     "name": "R4B_states.zip",
+     "bytes": 24133537,
+     "sha256": "0ebe4673e5686c1c04b6f93f3936f0d47da50690dd2c4ae03674a41bbdf379b2"
+    }
+   ]
+  },
+  {
+   "name": "R4B_assets.zip",
+   "verified": true,
+   "bytes": 7443552,
+   "sha256": "ad5c4c33eff2554df75afb054ebf50a8c812d1aa216f439373514340be3ccbfa",
+   "parts": [
+    {
+     "name": "R4B_assets.zip",
+     "bytes": 7443552,
+     "sha256": "ad5c4c33eff2554df75afb054ebf50a8c812d1aa216f439373514340be3ccbfa"
+    }
+   ]
+  },
+  {
+   "name": "R4B_local.npz",
+   "verified": true,
+   "bytes": 38344873,
+   "sha256": "c7fe76436bbdf4d30ea8d32aa1f5a59dad357f7545a25d8a610a3328f82526f3",
+   "parts": [
+    {
+     "name": "R4B_local.npz",
+     "bytes": 38344873,
+     "sha256": "c7fe76436bbdf4d30ea8d32aa1f5a59dad357f7545a25d8a610a3328f82526f3"
+    }
+   ]
+  },
+  {
+   "name": "I4B_states.zip",
+   "verified": true,
+   "bytes": 24758524,
+   "sha256": "162e95d109a9a5903bc74e9b0274ca8631dfa0ac153672f509e6e4981614784c",
+   "parts": [
+    {
+     "name": "I4B_states.zip",
+     "bytes": 24758524,
+     "sha256": "162e95d109a9a5903bc74e9b0274ca8631dfa0ac153672f509e6e4981614784c"
+    }
+   ]
+  },
+  {
+   "name": "I4B_assets.zip",
+   "verified": true,
+   "bytes": 7440174,
+   "sha256": "96a0fab0bba9f52581d2e23650121158116a834a8dd83ea0e700cdfa7f166c8a",
+   "parts": [
+    {
+     "name": "I4B_assets.zip",
+     "bytes": 7440174,
+     "sha256": "96a0fab0bba9f52581d2e23650121158116a834a8dd83ea0e700cdfa7f166c8a"
+    }
+   ]
+  },
+  {
+   "name": "I4B_local.npz",
+   "verified": true,
+   "bytes": 169101481,
+   "sha256": "7e1b9b31e0fe86856731daa66351d6659039991c98dc573032763284bd93cbdc",
+   "parts": [
+    {
+     "name": "I4B_local.npz.001",
+     "bytes": 98000000,
+     "sha256": "5ef49e4144498ab482da35e8e2296297da75e6e478bb973498af5e384785403f"
+    },
+    {
+     "name": "I4B_local.npz.002",
+     "bytes": 71101481,
+     "sha256": "9bbdd2b400dae856ea04ae78b6b948872d1bb585250e99c54221513bfd35f324"
+    }
+   ]
+  }
+ ]
+}

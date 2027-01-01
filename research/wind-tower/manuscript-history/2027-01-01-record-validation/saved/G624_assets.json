@@ -1,0 +1,21 @@
+{
+ "code": "G624",
+ "original": "eb776a4c38a89f17414f0262fee094395dd3cd2557d1dc04c5da14d03ca7060c",
+ "sha256": "efc03ec6b149a58e926ebe976cbfd1ae5729f79ea8f12e5c9b7363a47a553926",
+ "bytes": 62748081,
+ "bulk": [
+  {
+   "path": "saved/G624/WE_114_D05_solid.zip",
+   "bytes": 369716645,
+   "sha256": "4b1d08d3b9201c6eb190691e40f20be146cbb0865162e9f7617e5f9a2efab145",
+   "key": "G624_WE_114_D05_solid.zip"
+  },
+  {
+   "path": "../G624_data/WE_114_D05/F.npy",
+   "bytes": 1435926656,
+   "sha256": "f4709ecae6d598de70487dd0b53b93e93e4c15d0060dc290789d25809101e19b",
+   "key": "G624_WE_114_D05_F.npy"
+  }
+ ],
+ "full_checks": true
+}

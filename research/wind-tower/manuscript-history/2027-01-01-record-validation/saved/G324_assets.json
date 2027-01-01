@@ -1,0 +1,45 @@
+{
+ "code": "G324",
+ "original": "c41eab98aa51125ab94e1699633ef8a7e1eda7cec2b9766004b822ff6c898737",
+ "sha256": "227e4bf4fc336359a91a12b18e3c661b4db44db390e6fc073a60d99c5c9706eb",
+ "bytes": 167453222,
+ "bulk": [
+  {
+   "path": "saved/G324/E_D05_solid.zip",
+   "bytes": 287847127,
+   "sha256": "a25e5144cabf50583d87a8797eff1a4baa58cef1b75519b0d7615ea120ccf5b7",
+   "key": "G324_E_D05_solid.zip"
+  },
+  {
+   "path": "saved/G324/WE_114_D05_solid.zip",
+   "bytes": 369717778,
+   "sha256": "5f29aabb7aae6a1d535888ed3f84e650a31266b3c323feef6a3afa30cd90df49",
+   "key": "G324_WE_114_D05_solid.zip"
+  },
+  {
+   "path": "saved/G324/W_114_solid.zip",
+   "bytes": 369722112,
+   "sha256": "e1ad96322aa42b38fdaaacde354fb6261e164959b307e3382b3c0de80570ba08",
+   "key": "G324_W_114_solid.zip"
+  },
+  {
+   "path": "../G324_data/E_D05/F.npy",
+   "bytes": 558710912,
+   "sha256": "63853b9a8e15be0b4352b3deb4adf865c15ba1918a64067ef5bc0fcc8315c1b1",
+   "key": "G324_E_D05_F.npy"
+  },
+  {
+   "path": "../G324_data/W_114/F.npy",
+   "bytes": 717963392,
+   "sha256": "401e28979d6762f5cd03ff2c1f1e74cbee02d17773dfc7e6dded31ed46707f94",
+   "key": "G324_W_114_F.npy"
+  },
+  {
+   "path": "../G324_data/WE_114_D05/F.npy",
+   "bytes": 717963392,
+   "sha256": "2f5e42099c935bf2e8f68560c33261ef06c548a82c3eebc096add68e8abfac4b",
+   "key": "G324_WE_114_D05_F.npy"
+  }
+ ],
+ "full_checks": true
+}

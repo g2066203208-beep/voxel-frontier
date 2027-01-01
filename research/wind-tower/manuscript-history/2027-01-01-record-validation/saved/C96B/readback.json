@@ -1,0 +1,613 @@
+{
+ "case": "C96B",
+ "job": "run",
+ "raw_sha256": "1a59bd07aec503cd887051859c68006d9e8818c0877c8a44ae7f4a4a106d2fc3",
+ "raw_bytes": 2728723020,
+ "input_sha256": "c3c273e76277d6a193549257d79de9d5f5fe8763073cdb6a79f198dc14f7649f",
+ "old_fields": {},
+ "step": {
+  "WE_114_D05": {
+   "frames": 541,
+   "last_s": 134.9949951171875,
+   "U": {
+    "R46_01_L": 48,
+    "R46_01_U": 48,
+    "R46_02_L": 48,
+    "R46_02_U": 48,
+    "R46_03_L": 48,
+    "R46_03_U": 48,
+    "R46_04_L": 48,
+    "R46_04_U": 48,
+    "R46_05_L": 48,
+    "R46_05_U": 48,
+    "R46_06_L": 48,
+    "R46_06_U": 48,
+    "R46_07_L": 48,
+    "R46_07_U": 48,
+    "R46_08_L": 48,
+    "R46_08_U": 48,
+    "R46_09_L": 48,
+    "R46_09_U": 48,
+    "R46_10_L": 48,
+    "R46_10_U": 48,
+    "R46_11_L": 48,
+    "R46_11_U": 48,
+    "R46_12_L": 48,
+    "R46_12_U": 48,
+    "R46_13_L": 48,
+    "R46_13_U": 48,
+    "R46_14_L": 48,
+    "R46_14_U": 48,
+    "R46_15_L": 48,
+    "R46_15_U": 48,
+    "R46_16_L": 48,
+    "R46_16_U": 48,
+    "R46_17_L": 48,
+    "R46_17_U": 48,
+    "R46_18_L": 48,
+    "R46_18_U": 48,
+    "R46_19_L": 48,
+    "R46_19_U": 48,
+    "R46_20_L": 48,
+    "R46_20_U": 48,
+    "R46_21_L": 48,
+    "R46_21_U": 48,
+    "R46_22_L": 48,
+    "R46_22_U": 48,
+    "R46_23_L": 48,
+    "R46_23_U": 48,
+    "R46_24_L": 48,
+    "R46_24_U": 48,
+    "R46_25_L": 48,
+    "R46_25_U": 48,
+    "R46_26_L": 48,
+    "R46_26_U": 48,
+    "R46_27_L": 48,
+    "R46_27_U": 48,
+    "R46_28_L": 48,
+    "R46_28_U": 48,
+    "R46_29_L": 48,
+    "R46_29_U": 48,
+    "R46_30_L": 48,
+    "R46_30_U": 48,
+    "R46_31_L": 48,
+    "R46_31_U": 48,
+    "R46_32_L": 48,
+    "R46_32_U": 48,
+    "R46_33_L": 24,
+    "R46_33_U": 24,
+    "R46_34_L": 24,
+    "R46_34_U": 24,
+    "R46_35_L": 24,
+    "R46_35_U": 24,
+    "R46_36_L": 24,
+    "R46_36_U": 24,
+    "RNA": 1
+   },
+   "A": {
+    "R46_01_L": 48,
+    "R46_01_U": 48,
+    "R46_02_L": 48,
+    "R46_02_U": 48,
+    "R46_03_L": 48,
+    "R46_03_U": 48,
+    "R46_04_L": 48,
+    "R46_04_U": 48,
+    "R46_05_L": 48,
+    "R46_05_U": 48,
+    "R46_06_L": 48,
+    "R46_06_U": 48,
+    "R46_07_L": 48,
+    "R46_07_U": 48,
+    "R46_08_L": 48,
+    "R46_08_U": 48,
+    "R46_09_L": 48,
+    "R46_09_U": 48,
+    "R46_10_L": 48,
+    "R46_10_U": 48,
+    "R46_11_L": 48,
+    "R46_11_U": 48,
+    "R46_12_L": 48,
+    "R46_12_U": 48,
+    "R46_13_L": 48,
+    "R46_13_U": 48,
+    "R46_14_L": 48,
+    "R46_14_U": 48,
+    "R46_15_L": 48,
+    "R46_15_U": 48,
+    "R46_16_L": 48,
+    "R46_16_U": 48,
+    "R46_17_L": 48,
+    "R46_17_U": 48,
+    "R46_18_L": 48,
+    "R46_18_U": 48,
+    "R46_19_L": 48,
+    "R46_19_U": 48,
+    "R46_20_L": 48,
+    "R46_20_U": 48,
+    "R46_21_L": 48,
+    "R46_21_U": 48,
+    "R46_22_L": 48,
+    "R46_22_U": 48,
+    "R46_23_L": 48,
+    "R46_23_U": 48,
+    "R46_24_L": 48,
+    "R46_24_U": 48,
+    "R46_25_L": 48,
+    "R46_25_U": 48,
+    "R46_26_L": 48,
+    "R46_26_U": 48,
+    "R46_27_L": 48,
+    "R46_27_U": 48,
+    "R46_28_L": 48,
+    "R46_28_U": 48,
+    "R46_29_L": 48,
+    "R46_29_U": 48,
+    "R46_30_L": 48,
+    "R46_30_U": 48,
+    "R46_31_L": 48,
+    "R46_31_U": 48,
+    "R46_32_L": 48,
+    "R46_32_U": 48,
+    "R46_33_L": 24,
+    "R46_33_U": 24,
+    "R46_34_L": 24,
+    "R46_34_U": 24,
+    "R46_35_L": 24,
+    "R46_35_U": 24,
+    "R46_36_L": 24,
+    "R46_36_U": 24,
+    "RNA": 1
+   },
+   "RF": {
+    "CSEG_01-1": 144,
+    "PT_36X15P2-1": 36
+   },
+   "histories": 292,
+   "available_tower_fields": [
+    "E_CSEG_01-1",
+    "E_CSEG_02-1",
+    "E_CSEG_03-1",
+    "E_CSEG_04-1",
+    "E_CSEG_05-1",
+    "E_CSEG_06-1",
+    "E_CSEG_07-1",
+    "E_CSEG_08-1",
+    "E_CSEG_09-1",
+    "E_CSEG_10-1",
+    "E_CSEG_11-1",
+    "E_CSEG_12-1",
+    "E_CSEG_13-1",
+    "E_CSEG_14-1",
+    "E_CSEG_15-1",
+    "E_CSEG_16-1",
+    "E_CSEG_17-1",
+    "E_CSEG_18-1",
+    "E_CSEG_19-1",
+    "E_CSEG_20-1",
+    "E_CSEG_21-1",
+    "E_CSEG_22-1",
+    "E_CSEG_23-1",
+    "E_CSEG_24-1",
+    "E_CSEG_25-1",
+    "E_CSEG_26-1",
+    "E_CSEG_27-1",
+    "E_CSEG_28-1",
+    "E_CSEG_29-1",
+    "E_CSEG_30-1",
+    "E_CSEG_31-1",
+    "E_PT_36X15P2-1",
+    "E_SSEG_01-1",
+    "E_SSEG_02-1",
+    "E_SSEG_03-1",
+    "E_SSEG_04-1",
+    "S_CSEG_01-1",
+    "S_CSEG_02-1",
+    "S_CSEG_03-1",
+    "S_CSEG_04-1",
+    "S_CSEG_05-1",
+    "S_CSEG_06-1",
+    "S_CSEG_07-1",
+    "S_CSEG_08-1",
+    "S_CSEG_09-1",
+    "S_CSEG_10-1",
+    "S_CSEG_11-1",
+    "S_CSEG_12-1",
+    "S_CSEG_13-1",
+    "S_CSEG_14-1",
+    "S_CSEG_15-1",
+    "S_CSEG_16-1",
+    "S_CSEG_17-1",
+    "S_CSEG_18-1",
+    "S_CSEG_19-1",
+    "S_CSEG_20-1",
+    "S_CSEG_21-1",
+    "S_CSEG_22-1",
+    "S_CSEG_23-1",
+    "S_CSEG_24-1",
+    "S_CSEG_25-1",
+    "S_CSEG_26-1",
+    "S_CSEG_27-1",
+    "S_CSEG_28-1",
+    "S_CSEG_29-1",
+    "S_CSEG_30-1",
+    "S_CSEG_31-1",
+    "S_PT_36X15P2-1",
+    "S_SSEG_01-1",
+    "S_SSEG_02-1",
+    "S_SSEG_03-1",
+    "S_SSEG_04-1"
+   ]
+  }
+ },
+ "rings": {
+  "R46_01_L": {
+   "instance": "CSEG_01-1",
+   "count": 48,
+   "height_m": 0.0
+  },
+  "R46_01_U": {
+   "instance": "CSEG_01-1",
+   "count": 48,
+   "height_m": 3.640000104904175
+  },
+  "R46_02_L": {
+   "instance": "CSEG_02-1",
+   "count": 48,
+   "height_m": 3.640000104904175
+  },
+  "R46_02_U": {
+   "instance": "CSEG_02-1",
+   "count": 48,
+   "height_m": 7.28000020980835
+  },
+  "R46_03_L": {
+   "instance": "CSEG_03-1",
+   "count": 48,
+   "height_m": 7.28000020980835
+  },
+  "R46_03_U": {
+   "instance": "CSEG_03-1",
+   "count": 48,
+   "height_m": 10.920000076293945
+  },
+  "R46_04_L": {
+   "instance": "CSEG_04-1",
+   "count": 48,
+   "height_m": 10.920000076293945
+  },
+  "R46_04_U": {
+   "instance": "CSEG_04-1",
+   "count": 48,
+   "height_m": 14.5600004196167
+  },
+  "R46_05_L": {
+   "instance": "CSEG_05-1",
+   "count": 48,
+   "height_m": 14.5600004196167
+  },
+  "R46_05_U": {
+   "instance": "CSEG_05-1",
+   "count": 48,
+   "height_m": 18.200000762939453
+  },
+  "R46_06_L": {
+   "instance": "CSEG_06-1",
+   "count": 48,
+   "height_m": 18.200000762939453
+  },
+  "R46_06_U": {
+   "instance": "CSEG_06-1",
+   "count": 48,
+   "height_m": 21.84000015258789
+  },
+  "R46_07_L": {
+   "instance": "CSEG_07-1",
+   "count": 48,
+   "height_m": 21.84000015258789
+  },
+  "R46_07_U": {
+   "instance": "CSEG_07-1",
+   "count": 48,
+   "height_m": 25.479999542236328
+  },
+  "R46_08_L": {
+   "instance": "CSEG_08-1",
+   "count": 48,
+   "height_m": 25.479999542236328
+  },
+  "R46_08_U": {
+   "instance": "CSEG_08-1",
+   "count": 48,
+   "height_m": 29.1200008392334
+  },
+  "R46_09_L": {
+   "instance": "CSEG_09-1",
+   "count": 48,
+   "height_m": 29.1200008392334
+  },
+  "R46_09_U": {
+   "instance": "CSEG_09-1",
+   "count": 48,
+   "height_m": 32.7599983215332
+  },
+  "R46_10_L": {
+   "instance": "CSEG_10-1",
+   "count": 48,
+   "height_m": 32.7599983215332
+  },
+  "R46_10_U": {
+   "instance": "CSEG_10-1",
+   "count": 48,
+   "height_m": 36.400001525878906
+  },
+  "R46_11_L": {
+   "instance": "CSEG_11-1",
+   "count": 48,
+   "height_m": 36.400001525878906
+  },
+  "R46_11_U": {
+   "instance": "CSEG_11-1",
+   "count": 48,
+   "height_m": 40.040000915527344
+  },
+  "R46_12_L": {
+   "instance": "CSEG_12-1",
+   "count": 48,
+   "height_m": 40.040000915527344
+  },
+  "R46_12_U": {
+   "instance": "CSEG_12-1",
+   "count": 48,
+   "height_m": 43.68000030517578
+  },
+  "R46_13_L": {
+   "instance": "CSEG_13-1",
+   "count": 48,
+   "height_m": 43.68000030517578
+  },
+  "R46_13_U": {
+   "instance": "CSEG_13-1",
+   "count": 48,
+   "height_m": 47.31999969482422
+  },
+  "R46_14_L": {
+   "instance": "CSEG_14-1",
+   "count": 48,
+   "height_m": 47.31999969482422
+  },
+  "R46_14_U": {
+   "instance": "CSEG_14-1",
+   "count": 48,
+   "height_m": 50.959999084472656
+  },
+  "R46_15_L": {
+   "instance": "CSEG_15-1",
+   "count": 48,
+   "height_m": 50.959999084472656
+  },
+  "R46_15_U": {
+   "instance": "CSEG_15-1",
+   "count": 48,
+   "height_m": 54.599998474121094
+  },
+  "R46_16_L": {
+   "instance": "CSEG_16-1",
+   "count": 48,
+   "height_m": 54.599998474121094
+  },
+  "R46_16_U": {
+   "instance": "CSEG_16-1",
+   "count": 48,
+   "height_m": 58.2400016784668
+  },
+  "R46_17_L": {
+   "instance": "CSEG_17-1",
+   "count": 48,
+   "height_m": 58.2400016784668
+  },
+  "R46_17_U": {
+   "instance": "CSEG_17-1",
+   "count": 48,
+   "height_m": 61.880001068115234
+  },
+  "R46_18_L": {
+   "instance": "CSEG_18-1",
+   "count": 48,
+   "height_m": 61.880001068115234
+  },
+  "R46_18_U": {
+   "instance": "CSEG_18-1",
+   "count": 48,
+   "height_m": 65.5199966430664
+  },
+  "R46_19_L": {
+   "instance": "CSEG_19-1",
+   "count": 48,
+   "height_m": 65.5199966430664
+  },
+  "R46_19_U": {
+   "instance": "CSEG_19-1",
+   "count": 48,
+   "height_m": 69.16000366210938
+  },
+  "R46_20_L": {
+   "instance": "CSEG_20-1",
+   "count": 48,
+   "height_m": 69.16000366210938
+  },
+  "R46_20_U": {
+   "instance": "CSEG_20-1",
+   "count": 48,
+   "height_m": 72.77999877929688
+  },
+  "R46_21_L": {
+   "instance": "CSEG_21-1",
+   "count": 48,
+   "height_m": 72.77999877929688
+  },
+  "R46_21_U": {
+   "instance": "CSEG_21-1",
+   "count": 48,
+   "height_m": 76.44000244140625
+  },
+  "R46_22_L": {
+   "instance": "CSEG_22-1",
+   "count": 48,
+   "height_m": 76.44000244140625
+  },
+  "R46_22_U": {
+   "instance": "CSEG_22-1",
+   "count": 48,
+   "height_m": 80.08000183105469
+  },
+  "R46_23_L": {
+   "instance": "CSEG_23-1",
+   "count": 48,
+   "height_m": 80.08000183105469
+  },
+  "R46_23_U": {
+   "instance": "CSEG_23-1",
+   "count": 48,
+   "height_m": 83.72000122070312
+  },
+  "R46_24_L": {
+   "instance": "CSEG_24-1",
+   "count": 48,
+   "height_m": 83.72000122070312
+  },
+  "R46_24_U": {
+   "instance": "CSEG_24-1",
+   "count": 48,
+   "height_m": 87.36000061035156
+  },
+  "R46_25_L": {
+   "instance": "CSEG_25-1",
+   "count": 48,
+   "height_m": 87.36000061035156
+  },
+  "R46_25_U": {
+   "instance": "CSEG_25-1",
+   "count": 48,
+   "height_m": 91.0
+  },
+  "R46_26_L": {
+   "instance": "CSEG_26-1",
+   "count": 48,
+   "height_m": 91.0
+  },
+  "R46_26_U": {
+   "instance": "CSEG_26-1",
+   "count": 48,
+   "height_m": 94.63999938964844
+  },
+  "R46_27_L": {
+   "instance": "CSEG_27-1",
+   "count": 48,
+   "height_m": 94.63999938964844
+  },
+  "R46_27_U": {
+   "instance": "CSEG_27-1",
+   "count": 48,
+   "height_m": 98.27999877929688
+  },
+  "R46_28_L": {
+   "instance": "CSEG_28-1",
+   "count": 48,
+   "height_m": 98.27999877929688
+  },
+  "R46_28_U": {
+   "instance": "CSEG_28-1",
+   "count": 48,
+   "height_m": 101.91999816894531
+  },
+  "R46_29_L": {
+   "instance": "CSEG_29-1",
+   "count": 48,
+   "height_m": 101.91999816894531
+  },
+  "R46_29_U": {
+   "instance": "CSEG_29-1",
+   "count": 48,
+   "height_m": 105.55999755859375
+  },
+  "R46_30_L": {
+   "instance": "CSEG_30-1",
+   "count": 48,
+   "height_m": 105.55999755859375
+  },
+  "R46_30_U": {
+   "instance": "CSEG_30-1",
+   "count": 48,
+   "height_m": 109.19999694824219
+  },
+  "R46_31_L": {
+   "instance": "CSEG_31-1",
+   "count": 48,
+   "height_m": 109.19999694824219
+  },
+  "R46_31_U": {
+   "instance": "CSEG_31-1",
+   "count": 48,
+   "height_m": 112.0
+  },
+  "R46_32_L": {
+   "instance": "FLANGE_SOLID-1",
+   "count": 48,
+   "height_m": 112.0
+  },
+  "R46_32_U": {
+   "instance": "FLANGE_SOLID-1",
+   "count": 48,
+   "height_m": 112.0999984741211
+  },
+  "R46_33_L": {
+   "instance": "SSEG_01-1",
+   "count": 24,
+   "height_m": 112.0999984741211
+  },
+  "R46_33_U": {
+   "instance": "SSEG_01-1",
+   "count": 24,
+   "height_m": 123.5
+  },
+  "R46_34_L": {
+   "instance": "SSEG_02-1",
+   "count": 24,
+   "height_m": 123.5
+  },
+  "R46_34_U": {
+   "instance": "SSEG_02-1",
+   "count": 24,
+   "height_m": 135.0
+  },
+  "R46_35_L": {
+   "instance": "SSEG_03-1",
+   "count": 24,
+   "height_m": 135.0
+  },
+  "R46_35_U": {
+   "instance": "SSEG_03-1",
+   "count": 24,
+   "height_m": 146.5
+  },
+  "R46_36_L": {
+   "instance": "SSEG_04-1",
+   "count": 24,
+   "height_m": 146.5
+  },
+  "R46_36_U": {
+   "instance": "SSEG_04-1",
+   "count": 24,
+   "height_m": 158.0
+  }
+ },
+ "scope": "All available tower ring displacements, ring accelerations and reactions; modal frequencies, wind and seismic history channels. Existing signed joint stresses stay in separate files. Relative acceleration under moving base.",
+ "verified_original_hash": true,
+ "files": {
+  "WE_114_D05_history.json": "53cb7cfc4aac47e839d7a8bec4edcb236c0f224d22fcf305cb59099e0700b276",
+  "WE_114_D05_history.npz": "6abfd700d4168a690ff44a8c533537e9f4df7dfe98dc8b951d30fa8c87ea5954",
+  "WE_114_D05_rings.npz": "74851552e0146375c7d59b8d44c1df4dff9968402ad9d7020a4b781d1600f255",
+  "WE_114_D05_solid.zip": "209fea3a6ebd8d44763964e601a1aae1d044b2e6e931af0c2082e004e3018758"
+ }
+}

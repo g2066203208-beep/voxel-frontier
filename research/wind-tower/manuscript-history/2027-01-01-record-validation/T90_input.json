@@ -1,0 +1,124 @@
+{
+  "base": "c9b35fe1c448093203e5ba92a5346bb8ad72710997e6057221b8bba3c5575a50",
+  "source": "6136752d380505bc380b22fce359a91c60e08cf31ed0a26e06f2ec8abea116e5",
+  "parent_code": "B90",
+  "parent_sha256": "902284d1e670e8ef9b8e88102c4d95aed179ad2c98dbb40303b76aa0ec1eec02",
+  "reference_pulse": "6c491bf68b011303a195c90525c05c43e40b2718253e0348f1e6a054477450b6",
+  "balance": "e25f1c450e5e4f85b991c33633a6297209ca9eec68b671a062dc36b80da8ea3c",
+  "winds": {
+    "W11": {
+      "source": "c9b35fe1c448093203e5ba92a5346bb8ad72710997e6057221b8bba3c5575a50",
+      "amplitudes": "93be21cdf9e0e49146a5088378ae93ff86fbed9231d3aa6b266c64ce4162414e",
+      "cload": "ebb57200cd976147a37165bb9f88e40d96ecc6f33df10338a80d6df2e180b960",
+      "renamed": "5f3bd6a927eeebf18bb0f63886c51e42654988ab2c31775a3c58a7035312b524"
+    },
+    "W25": {
+      "source": "7c3cb6ef32ce8685b24634c3e9ba8d3ba82980cf1d7fa4eb64cefc54e15781b8",
+      "amplitudes": "7b3e06c0de54083eb33749580ad8ffc4f914eef1f34bb033385ebf695828246e",
+      "cload": "ebb57200cd976147a37165bb9f88e40d96ecc6f33df10338a80d6df2e180b960",
+      "renamed": "19540de016ff39fc8c94a6615ae90cb932cec2b661812f06727be70ed4e023ce"
+    },
+    "W50": {
+      "source": "7159562cbfa567b87cff06a2a98528c4fd81e41c616777395fe458b43b56d11c",
+      "amplitudes": "580b0d4ab1ab5e5bfff0d9765fb5dff68b5573db182588b8cb27f746b2c0e4c0",
+      "cload": "ebb57200cd976147a37165bb9f88e40d96ecc6f33df10338a80d6df2e180b960",
+      "renamed": "6216ec451ba92f983ca353610aa9e97206982d743906ea204e1ac2d50561e776"
+    }
+  },
+  "inputs": {
+    "ED": {
+      "id": "NEW21_I7D_D07",
+      "sha256": "b4ad743df8813e704dbee9ecad6a76c30ca781f1d899bca19e75ac00d3ee366a",
+      "delay": 30.0,
+      "npts": 17980
+    },
+    "ER": {
+      "id": "NEW21_I8R_R02",
+      "sha256": "9d3db1c9e0c6f8edddb4a6128fd4b6641ef82e9fbdfe97784cfe0503bd57df89",
+      "delay": 0.0,
+      "npts": 29767
+    }
+  },
+  "increments": {
+    "PX": 48000,
+    "PZ": 48000,
+    "ER02": 29766,
+    "W11": 119990,
+    "W25": 119990,
+    "W50": 119990,
+    "W25D07": 23979
+  },
+  "new_sha256": "05874f50b67786e75da05fa7f26f1cf37be5c15300169923a6497ac6c3a03cec",
+  "bytes": 174557998,
+  "identical_assembly_and_steps": "4ce61b54d35d572977f0aac02ca2aa165f75f9d6d61f06ad5886ba3b4331a061",
+  "steel_nodes": 192,
+  "C31_nodes": 288,
+  "steel_profile": [
+    {
+      "y_m": 0.100000001,
+      "old_mm": 38.99102413237188,
+      "new_mm": 40.0,
+      "delta_mm": 1.0089758676281244
+    },
+    {
+      "y_m": 2.875,
+      "old_mm": 38.74993302419938,
+      "new_mm": 39.513302924116566,
+      "delta_mm": 0.7633698999171881
+    },
+    {
+      "y_m": 5.75,
+      "old_mm": 38.50000160099887,
+      "new_mm": 39.00891486761033,
+      "delta_mm": 0.5089132666114585
+    },
+    {
+      "y_m": 8.625,
+      "old_mm": 38.25011577795845,
+      "new_mm": 38.50457241126418,
+      "delta_mm": 0.25445663330572926
+    },
+    {
+      "y_m": 11.5,
+      "old_mm": 37.99985433831221,
+      "new_mm": 37.99985433831221,
+      "delta_mm": 0.0
+    }
+  ],
+  "C31_profile": [
+    {
+      "y_m": 0.0,
+      "old_mm": 413.9998140798311,
+      "new_mm": 413.9998140798311,
+      "delta_mm": 0.0
+    },
+    {
+      "y_m": 0.699999988,
+      "old_mm": 435.4999007899312,
+      "new_mm": 442.9999007935026,
+      "delta_mm": 7.5000000035714285
+    },
+    {
+      "y_m": 1.39999998,
+      "old_mm": 456.999974085631,
+      "new_mm": 466.999974085631,
+      "delta_mm": 10.0
+    },
+    {
+      "y_m": 2.0999999,
+      "old_mm": 478.4999586937744,
+      "new_mm": 485.9999591402029,
+      "delta_mm": 7.500000446428562
+    },
+    {
+      "y_m": 2.79999995,
+      "old_mm": 499.99988185340106,
+      "new_mm": 499.99988185340106,
+      "delta_mm": 0.0
+    }
+  ],
+  "steel_mass_increment_kg": 671.2045238454612,
+  "concrete_mass_increment_kg": 564.2177360344363,
+  "minJ_steel": 0.0040904729888670225,
+  "minJ_concrete": 0.005605815373730361
+}
