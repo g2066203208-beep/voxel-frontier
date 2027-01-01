@@ -1,0 +1,418 @@
+{
+ "code": "S90",
+ "status": "complete native job",
+ "deck": "5bf06cc6f8f2f0d87f5883f4c436ac689b89fc455a3705358bb4821278048309",
+ "odb_bytes": 1340935396,
+ "steps": {
+  "PX": {
+   "increments": 48000,
+   "field_frames": 2,
+   "t_end": 240.0
+  },
+  "PZ": {
+   "increments": 48000,
+   "field_frames": 2,
+   "t_end": 240.0
+  },
+  "ER02": {
+   "increments": 29766,
+   "field_frames": 21,
+   "t_end": 148.8300018310547
+  },
+  "W11": {
+   "increments": 119990,
+   "field_frames": 2,
+   "t_end": 599.9500122070312
+  },
+  "W25": {
+   "increments": 119990,
+   "field_frames": 2,
+   "t_end": 599.9500122070312
+  },
+  "W50": {
+   "increments": 119990,
+   "field_frames": 2,
+   "t_end": 599.9500122070312
+  },
+  "W25D07": {
+   "increments": 23979,
+   "field_frames": 17,
+   "t_end": 119.8949966430664
+  }
+ },
+ "read_only": true,
+ "regions": {
+  "C01": {
+   "instance": "CSEG_01-1",
+   "n": 384,
+   "nnode": 720,
+   "element": "C3D8R",
+   "nip": 1,
+   "start": 0,
+   "stop": 384
+  },
+  "C02": {
+   "instance": "CSEG_02-1",
+   "n": 384,
+   "nnode": 720,
+   "element": "C3D8R",
+   "nip": 1,
+   "start": 384,
+   "stop": 768
+  },
+  "C03": {
+   "instance": "CSEG_03-1",
+   "n": 384,
+   "nnode": 720,
+   "element": "C3D8R",
+   "nip": 1,
+   "start": 768,
+   "stop": 1152
+  },
+  "C04": {
+   "instance": "CSEG_04-1",
+   "n": 384,
+   "nnode": 720,
+   "element": "C3D8R",
+   "nip": 1,
+   "start": 1152,
+   "stop": 1536
+  },
+  "C05": {
+   "instance": "CSEG_05-1",
+   "n": 384,
+   "nnode": 720,
+   "element": "C3D8R",
+   "nip": 1,
+   "start": 1536,
+   "stop": 1920
+  },
+  "C06": {
+   "instance": "CSEG_06-1",
+   "n": 384,
+   "nnode": 720,
+   "element": "C3D8R",
+   "nip": 1,
+   "start": 1920,
+   "stop": 2304
+  },
+  "C07": {
+   "instance": "CSEG_07-1",
+   "n": 384,
+   "nnode": 720,
+   "element": "C3D8R",
+   "nip": 1,
+   "start": 2304,
+   "stop": 2688
+  },
+  "C08": {
+   "instance": "CSEG_08-1",
+   "n": 384,
+   "nnode": 720,
+   "element": "C3D8R",
+   "nip": 1,
+   "start": 2688,
+   "stop": 3072
+  },
+  "C09": {
+   "instance": "CSEG_09-1",
+   "n": 384,
+   "nnode": 720,
+   "element": "C3D8R",
+   "nip": 1,
+   "start": 3072,
+   "stop": 3456
+  },
+  "C10": {
+   "instance": "CSEG_10-1",
+   "n": 384,
+   "nnode": 720,
+   "element": "C3D8R",
+   "nip": 1,
+   "start": 3456,
+   "stop": 3840
+  },
+  "C11": {
+   "instance": "CSEG_11-1",
+   "n": 384,
+   "nnode": 720,
+   "element": "C3D8R",
+   "nip": 1,
+   "start": 3840,
+   "stop": 4224
+  },
+  "C12": {
+   "instance": "CSEG_12-1",
+   "n": 384,
+   "nnode": 720,
+   "element": "C3D8R",
+   "nip": 1,
+   "start": 4224,
+   "stop": 4608
+  },
+  "C13": {
+   "instance": "CSEG_13-1",
+   "n": 384,
+   "nnode": 720,
+   "element": "C3D8R",
+   "nip": 1,
+   "start": 4608,
+   "stop": 4992
+  },
+  "C14": {
+   "instance": "CSEG_14-1",
+   "n": 384,
+   "nnode": 720,
+   "element": "C3D8R",
+   "nip": 1,
+   "start": 4992,
+   "stop": 5376
+  },
+  "C15": {
+   "instance": "CSEG_15-1",
+   "n": 384,
+   "nnode": 720,
+   "element": "C3D8R",
+   "nip": 1,
+   "start": 5376,
+   "stop": 5760
+  },
+  "C16": {
+   "instance": "CSEG_16-1",
+   "n": 384,
+   "nnode": 720,
+   "element": "C3D8R",
+   "nip": 1,
+   "start": 5760,
+   "stop": 6144
+  },
+  "C17": {
+   "instance": "CSEG_17-1",
+   "n": 384,
+   "nnode": 720,
+   "element": "C3D8R",
+   "nip": 1,
+   "start": 6144,
+   "stop": 6528
+  },
+  "C18": {
+   "instance": "CSEG_18-1",
+   "n": 384,
+   "nnode": 720,
+   "element": "C3D8R",
+   "nip": 1,
+   "start": 6528,
+   "stop": 6912
+  },
+  "C19": {
+   "instance": "CSEG_19-1",
+   "n": 384,
+   "nnode": 720,
+   "element": "C3D8R",
+   "nip": 1,
+   "start": 6912,
+   "stop": 7296
+  },
+  "C20": {
+   "instance": "CSEG_20-1",
+   "n": 384,
+   "nnode": 720,
+   "element": "C3D8R",
+   "nip": 1,
+   "start": 7296,
+   "stop": 7680
+  },
+  "C21": {
+   "instance": "CSEG_21-1",
+   "n": 384,
+   "nnode": 720,
+   "element": "C3D8R",
+   "nip": 1,
+   "start": 7680,
+   "stop": 8064
+  },
+  "C22": {
+   "instance": "CSEG_22-1",
+   "n": 384,
+   "nnode": 720,
+   "element": "C3D8R",
+   "nip": 1,
+   "start": 8064,
+   "stop": 8448
+  },
+  "C23": {
+   "instance": "CSEG_23-1",
+   "n": 384,
+   "nnode": 720,
+   "element": "C3D8R",
+   "nip": 1,
+   "start": 8448,
+   "stop": 8832
+  },
+  "C24": {
+   "instance": "CSEG_24-1",
+   "n": 384,
+   "nnode": 720,
+   "element": "C3D8R",
+   "nip": 1,
+   "start": 8832,
+   "stop": 9216
+  },
+  "C25": {
+   "instance": "CSEG_25-1",
+   "n": 384,
+   "nnode": 720,
+   "element": "C3D8R",
+   "nip": 1,
+   "start": 9216,
+   "stop": 9600
+  },
+  "C26": {
+   "instance": "CSEG_26-1",
+   "n": 384,
+   "nnode": 720,
+   "element": "C3D8R",
+   "nip": 1,
+   "start": 9600,
+   "stop": 9984
+  },
+  "C27": {
+   "instance": "CSEG_27-1",
+   "n": 384,
+   "nnode": 720,
+   "element": "C3D8R",
+   "nip": 1,
+   "start": 9984,
+   "stop": 10368
+  },
+  "C28": {
+   "instance": "CSEG_28-1",
+   "n": 384,
+   "nnode": 720,
+   "element": "C3D8R",
+   "nip": 1,
+   "start": 10368,
+   "stop": 10752
+  },
+  "C29": {
+   "instance": "CSEG_29-1",
+   "n": 384,
+   "nnode": 720,
+   "element": "C3D8R",
+   "nip": 1,
+   "start": 10752,
+   "stop": 11136
+  },
+  "C30": {
+   "instance": "CSEG_30-1",
+   "n": 384,
+   "nnode": 720,
+   "element": "C3D8R",
+   "nip": 1,
+   "start": 11136,
+   "stop": 11520
+  },
+  "C31": {
+   "instance": "CSEG_31-1",
+   "n": 384,
+   "nnode": 720,
+   "element": "C3D8R",
+   "nip": 1,
+   "start": 11520,
+   "stop": 11904
+  },
+  "F": {
+   "instance": "FLANGE_SOLID-1",
+   "n": 13824,
+   "nnode": 18144,
+   "element": "C3D8I",
+   "nip": 8,
+   "start": 11904,
+   "stop": 122496
+  },
+  "P": {
+   "instance": "PT_36X15P2-1",
+   "n": 36,
+   "nnode": 72,
+   "element": "T3D2",
+   "nip": 1,
+   "start": 122496,
+   "stop": 122532
+  },
+  "S01": {
+   "instance": "SSEG_01-1",
+   "n": 192,
+   "nnode": 480,
+   "element": "C3D8I",
+   "nip": 8,
+   "start": 122532,
+   "stop": 124068
+  },
+  "S02": {
+   "instance": "SSEG_02-1",
+   "n": 192,
+   "nnode": 480,
+   "element": "C3D8I",
+   "nip": 8,
+   "start": 124068,
+   "stop": 125604
+  },
+  "S03": {
+   "instance": "SSEG_03-1",
+   "n": 192,
+   "nnode": 480,
+   "element": "C3D8I",
+   "nip": 8,
+   "start": 125604,
+   "stop": 127140
+  },
+  "S04": {
+   "instance": "SSEG_04-1",
+   "n": 192,
+   "nnode": 480,
+   "element": "C3D8I",
+   "nip": 8,
+   "start": 127140,
+   "stop": 128676
+  }
+ },
+ "PT_BALANCE": {
+  "increment": 20,
+  "last_s": 1.0
+ },
+ "Gravity": {
+  "increment": 24,
+  "last_s": 1.0
+ },
+ "odb_sha256": "9852a1fda7f079fa162c045746e303bef4402e451bec104272ea22e76f41e9e4",
+ "artifacts": {
+  "ER02_field.npy": "e14316c8f2b0e873341524d19df4f1d26af2e8587158857de07aaaaeabc8086b",
+  "ER02_GA.npy": "49f065b64d64f0ea7e13549ee9989500bdabc67792a6e424b7f40523c010cd27",
+  "ER02_GU.npy": "f13581fc4477eb935927cabd69b6fd06ff616caf4ede1e8b421225596a252423",
+  "ER02_qa.npz": "c7f40335f3d10051bad82ad75bc40e696f56534df5c12412f477bd956f594f11",
+  "geom.npz": "6ce85ecd1c2bda55ac1d7ccf39f16160d95feae42233d0dfc2d12977b92f86de",
+  "modal_S.npy": "c68c9220ce9b00903a3ebe10ddff21484b1f6b857d3955f050f75157f3cb6f84",
+  "PX_GA.npy": "722c370c16f469e0d69c09d751426180c7fbf58f7fbfa79d56c0d8315abdde27",
+  "PX_GU.npy": "ff0d302266ea80b1333b585d9e79bfaeecd201c21ec798d14c24229eaaf459f8",
+  "PX_qa.npz": "fbeac8eb2946a4f234731ffb67eb7c3bd1d319bb052b9e7f33842565aa934c69",
+  "PZ_GA.npy": "701e05c108beef96a183eb22d3b4ad7dcaccaa0145112b62651bc7a5df41bc00",
+  "PZ_GU.npy": "e456249cea2be9365f1234bf373d3612c0456274b7f64ef1c6845a87427ec102",
+  "PZ_qa.npz": "e904c0a879078e36e419f3fb37bc25b5df0229c68d92a5f3f1f6c1a71b0c2334",
+  "W11_field.npy": "700a436cda67fe38345c0fc7326830eeb00aa06d918e45527895cc6823a24a29",
+  "W11_GA.npy": "757259f5e9e8827ca7951296ebbaad184824135eb4f85f93c56a67bf4e8aebbc",
+  "W11_GU.npy": "c97d292d27149a203551332433899073e0f811771cf852c9632bdc467eb2e258",
+  "W11_qa.npz": "9c7dbaa48b77857f62399ff25a4d26203b1e7c9d22c44bdb56ed8e26829acb9c",
+  "W25_field.npy": "222e769784d2c202a35db8066423a8e7ca231b47ba451e6063d1656f07b809cf",
+  "W25_GA.npy": "5ad7e4439696ce0778b98e0082137dfee6f54fdd12b2a3feec2dfa09d0a2b3ca",
+  "W25_GU.npy": "a08dfb0b2604c31ed6c307212759a09c021c4d9d5ce7bf0bd00e8bd5556f65d7",
+  "W25_qa.npz": "35d25ed6470396b2b551f0501e777667b2b5f0983d2b18f6c7f10ac5d918fc29",
+  "W25D07_field.npy": "2d382dda228dcfa54e0b0816db3d88f0838ed495161f5033a055ada631e8b71a",
+  "W25D07_GA.npy": "58b9e91433235af452e22bf25f5b69397b21cc4d43f9a74120c6482771052844",
+  "W25D07_GU.npy": "c9813f1a691ac26e584b47ed39367a1260234d19b0e87a1be1b7b0250cb83c33",
+  "W25D07_qa.npz": "4b1ea6ac22d5c7f5a42f9ae75eca6f955efae00ee04d8680eae44010e96c5193",
+  "W50_field.npy": "df7307b258bab0de832efea988eaedf54a048be416bbe7966c94ebf22c974a1a",
+  "W50_GA.npy": "4e39c34f1b00a22ec467a972dd719b54418acb76964a71da2f1ec47b6ebc45c6",
+  "W50_GU.npy": "c68b31af57f381a9c99625ba73ea42614a1de9062213bea4c7016ea21bf508d6",
+  "W50_qa.npz": "07379a7178c32eea321754eada5c5d66ee74d2b7464ad17cd5618363a3cbeab2"
+ }
+}

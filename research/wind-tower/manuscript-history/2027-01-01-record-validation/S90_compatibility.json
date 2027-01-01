@@ -1,0 +1,34 @@
+{
+ "method": "nodal interpolant",
+ "element": "C3D8R",
+ "errors": [
+  {
+   "mid_m": 109.55,
+   "geometric_relative": 8.512684171179533e-15,
+   "independent_relative": 2.3404942911965034e-16,
+   "strain_relative": 1.8778557966836909e-16,
+   "boundary_relative": 1.4124170739677922e-16
+  },
+  {
+   "mid_m": 110.25,
+   "geometric_relative": 1.052516336800244e-14,
+   "independent_relative": 3.882934255009539e-16,
+   "strain_relative": 1.9187974314620026e-16,
+   "boundary_relative": 3.7873930473464696e-16
+  },
+  {
+   "mid_m": 110.95,
+   "geometric_relative": 1.076040344588258e-14,
+   "independent_relative": 2.8099282235809397e-16,
+   "strain_relative": 1.5564744933317643e-16,
+   "boundary_relative": 1.7889293753761934e-16
+  },
+  {
+   "mid_m": 111.65,
+   "geometric_relative": 2.274955109642337e-14,
+   "independent_relative": 4.1757976412069586e-16,
+   "strain_relative": 2.3765186630888584e-16,
+   "boundary_relative": 3.616675899723891e-16
+  }
+ ]
+}

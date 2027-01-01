@@ -1,0 +1,204 @@
+{
+ "name": "S90_readings.zip",
+ "private": false,
+ "bytes": 12378093,
+ "sha256": "b42b8dce7d3b3b18e6be0d9603a2d4c22651f4a68170bb26b0179b2dfe6e0488",
+ "files": {
+  "S90_all_cases.csv": {
+   "bytes": 586538,
+   "sha256": "726aac5edc3a73f314080a96ba50859a4aa079168c06fe89eef75443c2f2223c"
+  },
+  "S90_all_ledger.csv": {
+   "bytes": 75207,
+   "sha256": "1370199f45982d5a2a70a7487515d5f8b00e082c5017422d070768ba131618dc"
+  },
+  "S90_all_peaks.csv": {
+   "bytes": 4450233,
+   "sha256": "18820e985798b075e4a6989c34642986e63736c45b4484d482b1b6cf01b95c97"
+  },
+  "S90_all_profiles.npz": {
+   "bytes": 2661817,
+   "sha256": "fac299481643b6f19c42b702101b020a475b162180f2939f6b81f1bdf6218582"
+  },
+  "S90_E_coverage.csv": {
+   "bytes": 365182,
+   "sha256": "deacdae435726e1473cf2332698d6cffb8ac6f2bd9d929afbc469dc6b1fc4bc5"
+  },
+  "S90_E_joint_ticks.csv": {
+   "bytes": 3106,
+   "sha256": "c2e4e23df7906c34a5e106201dc849530e7e064997972ec0a4e1e9c43c093e52"
+  },
+  "S90_E_modal_curves.csv": {
+   "bytes": 609648,
+   "sha256": "637598b745f8613e8610041fd2f2725c2c941f45d8b3562ac8eae971ff189e11"
+  },
+  "S90_E_mode_split.csv": {
+   "bytes": 262454,
+   "sha256": "4f8a539e4ccd709dd511ab67abcdd3ec951c6af0852c2877ff48723858c1ec97"
+  },
+  "S90_E_overlap.csv": {
+   "bytes": 3859,
+   "sha256": "6467155ca71e7b97516b1207109776a451f203dcfc4c41adc7569d83d1fd53e5"
+  },
+  "S90_E_range.csv": {
+   "bytes": 20989,
+   "sha256": "d92d667cd9d5bb2a3643118b770bf38fda35bad48a0e490b3905e490930d855e"
+  },
+  "S90_E_simultaneous.csv": {
+   "bytes": 158750,
+   "sha256": "4ed030577ea74e9ef184cd61b584f62d79a305ff91787b89a75dd1ff7409d91a"
+  },
+  "S90_E_stress_split.csv": {
+   "bytes": 185315,
+   "sha256": "63f4f719d25d58e1eb6ef08576d6776266fe1912cac9ff4344211337f68856b7"
+  },
+  "S90_E_triggers.csv": {
+   "bytes": 176260,
+   "sha256": "15e4a5d682f5aac69621d59fa514ec22f8b78e45c4eacb84e84dac11e9144766"
+  },
+  "S90_E_vector_split.csv": {
+   "bytes": 117072,
+   "sha256": "00a42a286767167e1c18571f553deded1da4638fa25163a07f91c7e680fc50bf"
+  },
+  "S90_levels.csv": {
+   "bytes": 2035,
+   "sha256": "bb33ed6c862571ea52abc530b81bec28ac17507b30308981fe77869575c18a08"
+  },
+  "S90_modal_transfer.csv": {
+   "bytes": 33601,
+   "sha256": "783f10ee2325f5d6a7c1c80da68b4746f10b34f6cb9b1485cd84a2f6d18784c5"
+  },
+  "S90_operators.npz": {
+   "bytes": 389778,
+   "sha256": "ad490cee0a8a6059da2a6978475118ad337990ceeeb477fc5b9b4346418ad3fa"
+  },
+  "S90_sections.csv": {
+   "bytes": 14844,
+   "sha256": "278c5a66ac405c142c68bc1f06cb3c6930a497fbc5760ee3fb2458585953a1e5"
+  },
+  "S90_W11_coverage.csv": {
+   "bytes": 1038898,
+   "sha256": "ddca33673497f9fb6149e3ff8eb8fe661616667c4b5a467786669ed1c58ea6cb"
+  },
+  "S90_W11_joint_ticks.csv": {
+   "bytes": 8550,
+   "sha256": "4753099b640e40575ed3451702a10670ffd1773e3dd567fe8bedfb066d70d377"
+  },
+  "S90_W11_mode_split.csv": {
+   "bytes": 715773,
+   "sha256": "a0f200eb895287a1ea4193957d31bd68fd8153cbc8fca60f08b8fdbf98520b13"
+  },
+  "S90_W11_overlap.csv": {
+   "bytes": 11099,
+   "sha256": "d5a71a9823dbd38b8605e676a9fd29f8c0ed5d29fe3688966a11375461798bb3"
+  },
+  "S90_W11_range.csv": {
+   "bytes": 57817,
+   "sha256": "ed67250c4c2c8ff7ee64b8db4ac7be4880fa2f4b649cee2a6058f3437b90f068"
+  },
+  "S90_W11_simultaneous.csv": {
+   "bytes": 439040,
+   "sha256": "4d6f9a92524e27f92e349d0e7a5a4071b413e0abf2196dda84e10e07f0103f43"
+  },
+  "S90_W11_stress_split.csv": {
+   "bytes": 508855,
+   "sha256": "d473a5bb4f978aca6f3bbf79abab53d06d65845e5ae04270711a63a206e73b89"
+  },
+  "S90_W11_triggers.csv": {
+   "bytes": 495369,
+   "sha256": "fd84bc4e0d20120785d38a43d7fb2429fba0364ea18cd291caf47797959f2532"
+  },
+  "S90_W11_vector_split.csv": {
+   "bytes": 320716,
+   "sha256": "2100fff48edf54507846eda559583f2b087600a0b5005220613be1a2ea572bb5"
+  },
+  "S90_W25_coverage.csv": {
+   "bytes": 1063915,
+   "sha256": "2da68189bef471a1eed19b5d155074d585054e5abb4747b8e6b45f3f74b55454"
+  },
+  "S90_W25_joint_ticks.csv": {
+   "bytes": 6431,
+   "sha256": "e2f36c7a547a15518cdf3d3f1126b03f0be10effe1b045734732726dff2d11e7"
+  },
+  "S90_W25_modal_curves.csv": {
+   "bytes": 866849,
+   "sha256": "1b8a924fb4b3ce7b1adf6ae6a0601850dec40712461b5e54d13c556fb3ee9250"
+  },
+  "S90_W25_mode_split.csv": {
+   "bytes": 714281,
+   "sha256": "bc7fe249db5c827411ac711d46fc5898cf604e097b382a33238fef5531f18a57"
+  },
+  "S90_W25_overlap.csv": {
+   "bytes": 11052,
+   "sha256": "8865dd481571884baee4575eb495c66de3a7d5a9766259c99761195d66fcfbd3"
+  },
+  "S90_W25_range.csv": {
+   "bytes": 56053,
+   "sha256": "c04a1b6291fa9d8188212eff43fd3807696a908d45680c59c1811e0049999f0f"
+  },
+  "S90_W25_simultaneous.csv": {
+   "bytes": 187126,
+   "sha256": "b756b0d4756c325d8dde78d7e121f501397ea95c282d8d0dd29180213744243b"
+  },
+  "S90_W25_stress_split.csv": {
+   "bytes": 508873,
+   "sha256": "9f7f286bef7b1108a98c17b6aecf59011829722d81f01e803fe86cef3f5ba201"
+  },
+  "S90_W25_triggers.csv": {
+   "bytes": 500519,
+   "sha256": "8b0dcf93bf87335ed322b6ff476deea7fb35c48c28230b311c02edd834d3b992"
+  },
+  "S90_W25_vector_split.csv": {
+   "bytes": 318486,
+   "sha256": "7e3dfe19d7b3580d3786a91d2bbfc658883d2a546ba16c2a246ddd1db6f0c798"
+  },
+  "S90_W50_coverage.csv": {
+   "bytes": 1050933,
+   "sha256": "9a2a5e73c4d83391f740664072ec2c7f002c11034d9108dba683e4c7b9e9d4f6"
+  },
+  "S90_W50_joint_ticks.csv": {
+   "bytes": 9883,
+   "sha256": "13d9f82c2cdc06e2e29c860fcee4e3e4d402dd980f3aa0b0f5da9e70d7a3ee17"
+  },
+  "S90_W50_mode_split.csv": {
+   "bytes": 715452,
+   "sha256": "c5d5799d8a1cc15b1373cf234bb8ecd2d46447de2929d4be978314aba1506cbd"
+  },
+  "S90_W50_overlap.csv": {
+   "bytes": 11085,
+   "sha256": "4b7d8726ea9908894107cc2f35b04b6c4e61582a757faf30844dca65bc06c0d3"
+  },
+  "S90_W50_range.csv": {
+   "bytes": 57580,
+   "sha256": "0caa1d24411a76831f969716d8bcfe61e61fb98f239e89506cd00301998c3809"
+  },
+  "S90_W50_simultaneous.csv": {
+   "bytes": 382087,
+   "sha256": "8f59a7290ebf2acbf7662dbfc0ca515652ddec389a1cfa161c7761f2738c0908"
+  },
+  "S90_W50_stress_split.csv": {
+   "bytes": 507268,
+   "sha256": "7204f55fe775e80d6acde3b8c8e18b91aa549e272ffa10c42daa0cd2bc285153"
+  },
+  "S90_W50_triggers.csv": {
+   "bytes": 490772,
+   "sha256": "9f2eeaa371ca4d63a1885dd8e914249c65b2f18a651ac8e4c8d46c50d7890639"
+  },
+  "S90_W50_vector_split.csv": {
+   "bytes": 319252,
+   "sha256": "c5b9df4619eacc98ac7294ad66d86577ecb5edf63a178a09c025bf4159174d1d"
+  },
+  "S90_wind_eq_curves.csv.gz": {
+   "bytes": 4335758,
+   "sha256": "b0014c78169b810801b4d635c1530fb023b31d37b7d07d15d1e4c34f6c5e2c64"
+  },
+  "S90_wind_eq_vectors.csv": {
+   "bytes": 170146,
+   "sha256": "503db7961a909f329627f722cac0493a76cdc433bb4f7cd46ec9dd2c628d2cad"
+  },
+  "S90_window_tests.csv": {
+   "bytes": 912961,
+   "sha256": "7c818aa492e942324922553d20995ebc178fc15ef3a614a4aebafce4d5fb56c9"
+  }
+ }
+}
