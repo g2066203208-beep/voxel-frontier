@@ -1,0 +1,48 @@
+{
+  "status": "incomplete native job",
+  "parents": {
+    "run.dat": "b773768a9725a69ada41a1f5bc4e6716d934cf29c69bc6bee47f02c886ed5fc1",
+    "run.inp": "5db8581a2a0023e4ad157286f557069c14bd41214ee9a4db1331dac97e0f5125",
+    "run.log": "ad62129c9d520c9ee453898a03f8d27e8d095c67f7afad2078abce84597d9dad",
+    "run.msg": "0a6638a5a7ae83f0c0c0fe75b587f8f5dff08b48df4b50e4131991e0ed5202c4",
+    "run.sta": "1b1c16564bdfec5de47fa5d182e80aec3b304b146c18e706ffca71ecdca3b31b"
+  },
+  "original_odb": "f50c6d13be0ca9eaf5b4a1996331bf564c4219714ed59b24b93236eb17831b30",
+  "data_retained": {
+    "PX": {
+      "increments": 48000,
+      "field_frames": 2,
+      "t_end": 240.0
+    },
+    "PZ": {
+      "increments": 48000,
+      "field_frames": 2,
+      "t_end": 240.0
+    },
+    "ER02": {
+      "increments": 29766,
+      "field_frames": 21,
+      "t_end": 148.8300018310547
+    }
+  },
+  "sta_last_10": [
+    "   6 29757   1     0     0     0  2.00       149.       0.005000  ",
+    "   6 29758   1     0     0     0  2.00       149.       0.005000  ",
+    "   6 29759   1     0     0     0  2.00       149.       0.005000  ",
+    "   6 29760   1     0     0     0  2.00       149.       0.005000  ",
+    "   6 29761   1     0     0     0  2.00       149.       0.005000  ",
+    "   6 29762   1     0     0     0  2.00       149.       0.005000  ",
+    "   6 29763   1     0     0     0  2.00       149.       0.005000  ",
+    "   6 29764   1     0     0     0  2.00       149.       0.005000  ",
+    "   6 29765   1     0     0     0  2.00       149.       0.005000  ",
+    "   6 29766   1     0     0     0  2.00       149.       0.005000  "
+  ],
+  "sta_final_marker": false,
+  "remaining": [
+    "W11",
+    "W25",
+    "W50",
+    "W25D07"
+  ],
+  "native_time_step_seconds": 0.005
+}

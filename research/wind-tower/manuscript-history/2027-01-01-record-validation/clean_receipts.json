@@ -1,0 +1,179 @@
+{
+  "completed_odb_count": 7,
+  "odb_bytes": 14373254048,
+  "intermediate_count": 60,
+  "intermediate_bytes": 11418354626,
+  "items": [
+    {
+      "case": "mesh_20261226",
+      "original_odb_sha256": "5B84A7356D47B70646546BDE6C8DFF6FBF75BBE272713FB7B174E4AD1E16BDD7",
+      "bytes": 2613831372,
+      "deck_sha256": "8ab1d5e0b41feef7b76d86917f24855029f011f8552e96ad72bbcd3819f1559b",
+      "native_evidence": "mesh_evidence",
+      "prior_verified_transfer": "archives_checked",
+      "local_zip_verification": {
+        "archive": "mesh_20261226_report.zip",
+        "sha256": "C62BE30160715070A625D60C18A8DF79D93BAA1C83F667641EBFA9C5B07189E4",
+        "bytes": 24433005
+      },
+      "retained_extractions": [
+        "mesh_frames.csv",
+        "critical.npz",
+        "initial.npz"
+      ],
+      "removed": true
+    },
+    {
+      "case": "mode90_20261227",
+      "original_odb_sha256": "66D33D0F5653519DEAFF50FC6E716BA1EFF8A37A0C1C6072F80ADC00DD8CB72D",
+      "bytes": 788340472,
+      "deck_sha256": "4cff881160574353d039df5a09230ed1649d0cd4cfda8ec7a259f0b228a4cc29",
+      "native_evidence": "mode_review",
+      "prior_verified_transfer": "native_verified",
+      "local_zip_verification": {
+        "archive": "mode90_20261227_native.zip",
+        "sha256": "42BD645FD5CB766CE5D0730C8065D951A0633566C53CADC4335044FF1D1DE1B8",
+        "bytes": 95408885
+      },
+      "retained_extractions": [
+        "initial90.npz",
+        "E_D05.npz",
+        "W_114.npz",
+        "WE_114_D05.npz"
+      ],
+      "removed": true
+    },
+    {
+      "case": "operating_20261226",
+      "original_odb_sha256": "421879240A994B666AEB3D2B8EBBABF52A1FB20155BD1E6F74404DBDC1754B07",
+      "bytes": 4716338104,
+      "deck_sha256": "5b650a41fc013712024e51d50e030fb96a6232293e33d6ffcb366c7e9cabebf7",
+      "native_evidence": "native_evidence",
+      "prior_verified_transfer": "archive_receipt",
+      "local_zip_verification": [
+        {
+          "archive": "operating_20261226_E_D05.zip",
+          "sha256": "5E8AA685F872C70996C7CFCFDBDEE0D43486AEF56858344229E062F3AAB5FE78",
+          "bytes": 21405490
+        },
+        {
+          "archive": "operating_20261226_logs.zip",
+          "sha256": "41966FBBBDF48ACB1D28C11BEB17B953D0BA3EA5AD0C768BE8EE601628536389",
+          "bytes": 871581
+        },
+        {
+          "archive": "operating_20261226_report.zip",
+          "sha256": "CAC400EC537E35B5A9F8CA1FB93594390A7CFC25D2FF59D6D5325D45820C9DF7",
+          "bytes": 39922519
+        },
+        {
+          "archive": "operating_20261226_W_114.zip",
+          "sha256": "51507DEF2454A1C0D68B0FD1F07EB7C2C3098FF6ABCEACD21F683710BAD288F1",
+          "bytes": 24934962
+        },
+        {
+          "archive": "operating_20261226_WE_114_D05.zip",
+          "sha256": "F7A1CCCFDF7EB43ED686AEC272F96E7CAD5CE32AD6EFF560AE312D71ABD6C7BA",
+          "bytes": 26765130
+        }
+      ],
+      "retained_extractions": [
+        "whole_frames.npz",
+        "critical.npz",
+        "ring_history.csv",
+        "PT_stress_frames.csv",
+        "section_resultants.csv"
+      ],
+      "removed": true
+    },
+    {
+      "case": "pulse90_20261227",
+      "original_odb_sha256": "04BA0A33FDF49595D0C1E4F56C3C360B593E9E6813040A4367D689ABC6D3C087",
+      "bytes": 265872288,
+      "deck_sha256": "6c491bf68b011303a195c90525c05c43e40b2718253e0348f1e6a054477450b6",
+      "native_evidence": "basis_review",
+      "prior_verified_transfer": "native_verified",
+      "local_zip_verification": {
+        "archive": "pulse90_20261227_native.zip",
+        "sha256": "B0EE8DB188AEAE6AE0CC2EFAFCA4B84B988B229280EE71C462450425DEEC8A07",
+        "bytes": 76553435
+      },
+      "retained_extractions": [
+        "basis90.npz",
+        "basis90_X.npz",
+        "basis90_Z.npz"
+      ],
+      "removed": true
+    },
+    {
+      "case": "stage1_synthesis_20261226",
+      "original_odb_sha256": "A46454A98B1C286BD615DD3014E0531DB2B003A94ECA14BCCFB0697DCACCE7B0",
+      "bytes": 2708391468,
+      "deck_sha256": "c9b35fe1c448093203e5ba92a5346bb8ad72710997e6057221b8bba3c5575a50",
+      "native_evidence": "circ_evidence",
+      "prior_verified_transfer": "archives_checked",
+      "local_zip_verification": {
+        "archive": "stage1_synthesis_20261226_report.zip",
+        "sha256": "B2041594DFDDA4802240D7097C64FF138B51248E9BB5009D32D78B6DAAF06C4F",
+        "bytes": 19015445
+      },
+      "retained_extractions": [
+        "circ_frames.csv",
+        "critical.npz",
+        "initial.npz"
+      ],
+      "removed": true
+    },
+    {
+      "case": "stage2_identification_20261226",
+      "original_odb_sha256": "D8750A10014877A63A3F6220023686D5D0E36105DC32A5966177A54338C9A02C",
+      "bytes": 2728723020,
+      "deck_sha256": "6d53754d00ea3ecebe7314775ef0801274d5f0bc2d063062509137cbce99e9b4",
+      "native_evidence": "c31_evidence",
+      "prior_verified_transfer": "archive_receipt",
+      "local_zip_verification": [
+        {
+          "archive": "stage2_identification_20261226_logs.zip",
+          "sha256": "EFD7ED8D552ACD3DAA680DED27E0B78D87C13898D1EDE89987231A34AA62A160",
+          "bytes": 57443990
+        },
+        {
+          "archive": "stage2_identification_20261226_report.zip",
+          "sha256": "EF2DBBB1F915568D545BCA5F23782871E816E3F4B7B97AB80608813727A2235C",
+          "bytes": 110888238
+        }
+      ],
+      "retained_extractions": [
+        "c31_compare_frames.csv",
+        "c31_compare_keyframes.csv",
+        "pt_common.npz"
+      ],
+      "removed": true
+    },
+    {
+      "case": "stage2_material_20261227",
+      "original_odb_sha256": "DA342555857124CCC11FBD5D19C13D15930B4B35F5DCB41A11EE953967AA73D6",
+      "bytes": 551757324,
+      "deck_sha256": "c5633eb77c7c1ce9acd0f19269508dafcd6aba056e6d0d5e9faca498574563c3",
+      "native_evidence": "mat_evidence",
+      "prior_verified_transfer": "archive_receipt",
+      "local_zip_verification": [
+        {
+          "archive": "stage2_material_20261227_logs.zip",
+          "sha256": "2C0B073BEC4DAD2056989D304E7BCD7E19E46B98C16B3E47CAECD9A257D0D74A",
+          "bytes": 30207690
+        },
+        {
+          "archive": "stage2_material_20261227_report.zip",
+          "sha256": "0E67538C4C94788319BBC7CA3E2FC5E616AE71EDD1AD43E021CDF09E5C24B559",
+          "bytes": 5107723
+        }
+      ],
+      "retained_extractions": [
+        "mat_field_frames.csv",
+        "mat_critical.npz"
+      ],
+      "removed": true
+    }
+  ]
+}
