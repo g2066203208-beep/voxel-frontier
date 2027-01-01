@@ -1,0 +1,46 @@
+{
+ "steps": {
+  "PX": {
+   "increments": 48000,
+   "field_frames": 2,
+   "t_end": 240.0
+  },
+  "PZ": {
+   "increments": 48000,
+   "field_frames": 2,
+   "t_end": 240.0
+  },
+  "ER02": {
+   "increments": 29766,
+   "field_frames": 21,
+   "t_end": 148.8300018310547,
+   "max_Mises_error_MPa": 3.1003927439451215e-06
+  },
+  "W11": {
+   "increments": 119990,
+   "field_frames": 2,
+   "t_end": 599.9500122070312,
+   "max_Mises_error_MPa": 7.217711225152015e-06
+  },
+  "W25": {
+   "increments": 119990,
+   "field_frames": 2,
+   "t_end": 599.9500122070312,
+   "max_Mises_error_MPa": 4.223494455218315e-06
+  },
+  "W50": {
+   "increments": 119990,
+   "field_frames": 2,
+   "t_end": 599.9500122070312,
+   "max_Mises_error_MPa": 7.388805262744426e-06
+  },
+  "W25D07": {
+   "increments": 23979,
+   "field_frames": 17,
+   "t_end": 119.8949966430664,
+   "max_Mises_error_MPa": 1.410995253920555e-05
+  }
+ },
+ "max_relative_error_L2": 1.139042607180844e-07,
+ "ok": true
+}
