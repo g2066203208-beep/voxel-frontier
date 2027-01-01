@@ -1,0 +1,52 @@
+{
+ "name": "timing_A90.zip",
+ "private": false,
+ "bytes": 3310517,
+ "sha256": "718d25dd4f2a580f7dc0a6980ffe26a3d6205a4c0b7904ec1d7ab5e2287995f9",
+ "files": {
+  "A90_four_readings.csv": {
+   "bytes": 761095,
+   "sha256": "408fd596e71f8747ec1450407085c2ea91b2004c84a4533f862d14addb10c6e5"
+  },
+  "A90_outcomes.csv": {
+   "bytes": 2963,
+   "sha256": "3d6ed2916585572d88aaa6676c376f7dce65359742146836b9109bc5f653d5c9"
+  },
+  "A90_phase_clocks.csv": {
+   "bytes": 368826,
+   "sha256": "84318c5394233cf5467bf60edc47d8542aea826311c3b007831c838922f33b81"
+  },
+  "A90_phase_fields.csv": {
+   "bytes": 60405,
+   "sha256": "74115aa58a7dc89eaef97c01f17e8125c79a06d942a06f0f4ae523f3807a7df7"
+  },
+  "A90_phase_loss.csv": {
+   "bytes": 2226417,
+   "sha256": "1f3cfe2ea875361f591dfca72187d1b2e2353ed47c3dbd08fe53a1500f0a6191"
+  },
+  "A90_severity.csv": {
+   "bytes": 6496,
+   "sha256": "5f719c3257b31472db18e2fc4fb669414c24a1b196755f094be194a447afb762"
+  },
+  "A90_time_choices.csv": {
+   "bytes": 81143,
+   "sha256": "b2f21e21a5f1a0e7dc853b945e0ab23ec399a7e1f87df93839eb052b378ae5d9"
+  },
+  "A90_time_groups.csv": {
+   "bytes": 511,
+   "sha256": "7afb3d462b600f098ef70a7d0ab38f880fffe1d45910f4a7c6987cbff05189e2"
+  },
+  "A90_W25_30_8R02_whole.csv.gz": {
+   "bytes": 2328620,
+   "sha256": "ec344e40581c890659f6b9d192ff7ef0d21d0e6e69caf8ef621e57337bc69714"
+  },
+  "A90_W25_30_8R02_whole.json": {
+   "bytes": 738,
+   "sha256": "b556a5b5fd9a5773d70c0357563bca1574631e33cb8e60520057a69c1e7a4b06"
+  },
+  "A90_W25_30_8R02_whole_ticks.csv": {
+   "bytes": 3441,
+   "sha256": "abf793850039396f6f7738e613baa24065a7927032c2ed1f56fd16b927af0401"
+  }
+ }
+}

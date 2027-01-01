@@ -1,0 +1,23 @@
+{
+ "model": "A90",
+ "key": "W25_30_8R02",
+ "ticks": 29767,
+ "loc": "region maximum at every tick plus complete trace at controlling point",
+ "Rna_excluded": true,
+ "points": 112512,
+ "n_four_within_one_pct": 0,
+ "first_best_t": 143.87,
+ "minimum_worst_loss_pct": 2.9485636768507018,
+ "loss_at_best": {
+  "S": 2.8639241958716144,
+  "Fi": 0.0,
+  "Fo": 2.9485636768507018,
+  "Ct": 1.0046848959538224
+ },
+ "peak_checks": "time, location and regional maxima",
+ "sha256": {
+  ".csv.gz": "ec344e40581c890659f6b9d192ff7ef0d21d0e6e69caf8ef621e57337bc69714",
+  ".npz": "6ebc7f3f4cedc82abb3c26039409ba78c5a582ad5bdcac20d90c4d50c6c59496",
+  "_ticks.csv": "abf793850039396f6f7738e613baa24065a7927032c2ed1f56fd16b927af0401"
+ }
+}
