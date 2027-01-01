@@ -1,0 +1,15 @@
+{
+ "cases": 444,
+ "reference_n": 36,
+ "point_checks": 180,
+ "direct_field_samples": 468,
+ "max_saved_MPa": 8.344388561454252e-06,
+ "sample_differences": {
+  "mean_MPa": 1.2483565114962403e-07,
+  "harmonic_MPa": 2.3180133723599283e-06,
+  "min_MPa": 8.13161705082166e-07,
+  "max_MPa": 4.457631575860432e-06,
+  "total_MN": 5.033371053286828e-09,
+  "tendon_moment_MNm": 8.177950983068172e-08
+ }
+}
