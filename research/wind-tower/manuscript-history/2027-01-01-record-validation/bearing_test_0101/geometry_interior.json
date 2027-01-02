@@ -1,0 +1,471 @@
+{
+  "REF": {
+    "case": "REF",
+    "RT_mm": 1750,
+    "Ri_mm": 1985,
+    "e_mm": 235,
+    "hole_min_mm2": 899.9989397260322,
+    "hole_max_mm2": 900.001292515995,
+    "minimum_hole_clearance_mm": 215.7499191053389,
+    "axis_to_inner_face_lower_bound_mm": 230.74996262862803,
+    "inclination_deg": 0.0,
+    "max_mismatch_um": 0.06963453569319711,
+    "flange": {
+      "volume_m3": 1.1271757070806814,
+      "min_det": 2.1249918286412158e-06,
+      "min_scaled": 0.9978584229763734
+    },
+    "concrete": {
+      "volume_m3": 19.01687219426725,
+      "min_det": 0.005463557200059769,
+      "min_scaled": 0.99116353561052
+    },
+    "moved_FLANGE_SOLID": 0,
+    "moved_CSEG_31": 0,
+    "moved_PT_36X15P2": 0,
+    "sha256": "d0623e20af5b0fbbe59419c3170ad64fcba6e01071ea7e852e617b6cbefe0082",
+    "bytes": 3010125,
+    "weight_delta_kg": 0.0,
+    "strip_ratio": 1.852246029491604
+  },
+  "R60": {
+    "case": "R60",
+    "RT_mm": 1810,
+    "Ri_mm": 1985,
+    "e_mm": 175,
+    "hole_min_mm2": 899.998939725144,
+    "hole_max_mm2": 900.0012925164391,
+    "minimum_hole_clearance_mm": 155.74991910533888,
+    "axis_to_inner_face_lower_bound_mm": 170.74996262862803,
+    "inclination_deg": 0.03066678360843345,
+    "max_mismatch_um": 0.06963453569319711,
+    "flange": {
+      "volume_m3": 1.1271757070806814,
+      "min_det": 2.5214171248179386e-06,
+      "min_scaled": 0.9978584229763734
+    },
+    "concrete": {
+      "volume_m3": 19.01687219426725,
+      "min_det": 0.005463557200059769,
+      "min_scaled": 0.99116353561052
+    },
+    "moved_FLANGE_SOLID": 4320,
+    "moved_CSEG_31": 0,
+    "moved_PT_36X15P2": 36,
+    "sha256": "37496af34f900dbbec0aeaf2f914909b1174f04b8edeece4bf6db63b10c5043c",
+    "bytes": 3019611,
+    "weight_delta_kg": 0.0,
+    "strip_ratio": 1.3793321496214073
+  },
+  "B60": {
+    "case": "B60",
+    "RT_mm": 1750,
+    "Ri_mm": 1925,
+    "e_mm": 175,
+    "hole_min_mm2": 899.9989397260322,
+    "hole_max_mm2": 900.001292515995,
+    "minimum_hole_clearance_mm": 155.8783837110227,
+    "axis_to_inner_face_lower_bound_mm": 170.8784272343118,
+    "inclination_deg": 0.0,
+    "max_mismatch_um": 0.06752971337675717,
+    "flange": {
+      "volume_m3": 1.1271757070806814,
+      "min_det": 2.1249918286412158e-06,
+      "min_scaled": 0.9978584229763731
+    },
+    "concrete": {
+      "volume_m3": 20.10820480700813,
+      "min_det": 0.005463557200059769,
+      "min_scaled": 0.9885099258523672
+    },
+    "moved_FLANGE_SOLID": 5184,
+    "moved_CSEG_31": 384,
+    "moved_PT_36X15P2": 0,
+    "sha256": "2dddca70df4c0af34251d448c6f2b2d7acdeea54aa8117e695d43c59bea57c5c",
+    "bytes": 3022349,
+    "weight_delta_kg": 2619.1982705781074,
+    "strip_ratio": 1.422324320518698
+  },
+  "RB60": {
+    "case": "RB60",
+    "RT_mm": 1810,
+    "Ri_mm": 1925,
+    "e_mm": 115,
+    "hole_min_mm2": 899.998939725144,
+    "hole_max_mm2": 900.0012925164391,
+    "minimum_hole_clearance_mm": 95.87838371102264,
+    "axis_to_inner_face_lower_bound_mm": 110.8784272343118,
+    "inclination_deg": 0.03066678360843345,
+    "max_mismatch_um": 0.06752971337675717,
+    "flange": {
+      "volume_m3": 1.1271757070806814,
+      "min_det": 1.5758851373362456e-06,
+      "min_scaled": 0.9978584229763731
+    },
+    "concrete": {
+      "volume_m3": 20.10820480700813,
+      "min_det": 0.005463557200059769,
+      "min_scaled": 0.9885099258523672
+    },
+    "moved_FLANGE_SOLID": 7776,
+    "moved_CSEG_31": 384,
+    "moved_PT_36X15P2": 36,
+    "sha256": "3fd0f12b34a1fa0994d9601cea7e504424bae25ae92330c252e0bd5bd470ad9b",
+    "bytes": 3027787,
+    "weight_delta_kg": 2619.1982705781074,
+    "strip_ratio": 0.9346702677694301
+  },
+  "REF6": {
+    "case": "REF6",
+    "RT_mm": 1750,
+    "Ri_mm": 1985,
+    "e_mm": 235,
+    "hole_min_mm2": 899.9989397260322,
+    "hole_max_mm2": 900.001292515995,
+    "minimum_hole_clearance_mm": 215.7499191053389,
+    "axis_to_inner_face_lower_bound_mm": 230.74996262862803,
+    "inclination_deg": 0.0,
+    "max_mismatch_um": 0.06963453569319711,
+    "flange": {
+      "volume_m3": 1.1271757070806814,
+      "min_det": 2.1249918286412158e-06,
+      "min_scaled": 0.9978584229763734
+    },
+    "concrete": {
+      "volume_m3": 19.01687219426725,
+      "min_det": 0.005463557200059769,
+      "min_scaled": 0.99116353561052
+    },
+    "moved_FLANGE_SOLID": 0,
+    "moved_CSEG_31": 0,
+    "moved_PT_36X15P2": 0,
+    "sha256": "c0da21087f0e07f7c5fa3234e35192371de3a599bdae71756baf225801a14a54",
+    "bytes": 3022893,
+    "weight_delta_kg": 0.0,
+    "strip_ratio": 1.852246029491604,
+    "transfer": 6
+  },
+  "R606": {
+    "case": "R606",
+    "RT_mm": 1810,
+    "Ri_mm": 1985,
+    "e_mm": 175,
+    "hole_min_mm2": 899.998939725144,
+    "hole_max_mm2": 900.0012925164391,
+    "minimum_hole_clearance_mm": 155.74991910533888,
+    "axis_to_inner_face_lower_bound_mm": 170.74996262862803,
+    "inclination_deg": 0.03066678360843345,
+    "max_mismatch_um": 0.06963453569319711,
+    "flange": {
+      "volume_m3": 1.1271757070806814,
+      "min_det": 2.5214171248179386e-06,
+      "min_scaled": 0.9978584229763734
+    },
+    "concrete": {
+      "volume_m3": 19.01687219426725,
+      "min_det": 0.005463557200059769,
+      "min_scaled": 0.99116353561052
+    },
+    "moved_FLANGE_SOLID": 4320,
+    "moved_CSEG_31": 0,
+    "moved_PT_36X15P2": 36,
+    "sha256": "daee7acdbe8c366dcdde0c39f12cb0e2ea32fe70311ce0c0015fef75d1ea5118",
+    "bytes": 3032379,
+    "weight_delta_kg": 0.0,
+    "strip_ratio": 1.3793321496214073,
+    "transfer": 6
+  },
+  "RB606": {
+    "case": "RB606",
+    "RT_mm": 1810,
+    "Ri_mm": 1925,
+    "e_mm": 115,
+    "hole_min_mm2": 899.998939725144,
+    "hole_max_mm2": 900.0012925164391,
+    "minimum_hole_clearance_mm": 95.87838371102264,
+    "axis_to_inner_face_lower_bound_mm": 110.8784272343118,
+    "inclination_deg": 0.03066678360843345,
+    "max_mismatch_um": 0.06752971337675717,
+    "flange": {
+      "volume_m3": 1.1271757070806814,
+      "min_det": 1.5758851373362456e-06,
+      "min_scaled": 0.9978584229763731
+    },
+    "concrete": {
+      "volume_m3": 20.10820480700813,
+      "min_det": 0.005463557200059769,
+      "min_scaled": 0.9885099258523672
+    },
+    "moved_FLANGE_SOLID": 7776,
+    "moved_CSEG_31": 384,
+    "moved_PT_36X15P2": 36,
+    "sha256": "304d6ba0d668fe214ac303c9121684f3ce6e0e941d7fcb03f746cb97ed14aeca",
+    "bytes": 3040555,
+    "weight_delta_kg": 2619.1982705781074,
+    "strip_ratio": 0.9346702677694301,
+    "transfer": 6
+  },
+  "M4": {
+    "case": "M4",
+    "RT_mm": 1810,
+    "Ri_mm": 1925,
+    "e_mm": 115,
+    "hole_min_mm2": 899.998939725144,
+    "hole_max_mm2": 900.0012925164391,
+    "minimum_hole_clearance_mm": 95.87838371102264,
+    "axis_to_inner_face_lower_bound_mm": 110.8784272343118,
+    "inclination_deg": 0.03066678360843345,
+    "max_mismatch_um": 0.06752971337675717,
+    "flange": {
+      "volume_m3": 1.1271757070806814,
+      "min_det": 1.8234658535531541e-06,
+      "min_scaled": 0.9978584229756382
+    },
+    "concrete": {
+      "volume_m3": 20.10820480700813,
+      "min_det": 0.005463557200059769,
+      "min_scaled": 0.9885099258523672
+    },
+    "moved_FLANGE_SOLID": 7776,
+    "moved_CSEG_31": 384,
+    "moved_PT_36X15P2": 36,
+    "sha256": "11e4d2ba9ef2d66ae8ae06b7158072089bee1d04e4f8ee35badbfe0cb6420fec",
+    "bytes": 3027819,
+    "weight_delta_kg": 2619.1982705781074,
+    "strip_ratio": 0.9346702677694301,
+    "matched_to": "R60",
+    "mesh_nodes_moved_after_parent": 1728,
+    "transfer": 4
+  },
+  "M6": {
+    "case": "M6",
+    "RT_mm": 1810,
+    "Ri_mm": 1925,
+    "e_mm": 115,
+    "hole_min_mm2": 899.998939725144,
+    "hole_max_mm2": 900.0012925164391,
+    "minimum_hole_clearance_mm": 95.87838371102264,
+    "axis_to_inner_face_lower_bound_mm": 110.8784272343118,
+    "inclination_deg": 0.03066678360843345,
+    "max_mismatch_um": 0.06752971337675717,
+    "flange": {
+      "volume_m3": 1.1271757070806814,
+      "min_det": 1.8234658535531541e-06,
+      "min_scaled": 0.9978584229756382
+    },
+    "concrete": {
+      "volume_m3": 20.10820480700813,
+      "min_det": 0.005463557200059769,
+      "min_scaled": 0.9885099258523672
+    },
+    "moved_FLANGE_SOLID": 7776,
+    "moved_CSEG_31": 384,
+    "moved_PT_36X15P2": 36,
+    "sha256": "414421920eca28ceaea47e8acda627f30ddcc8cc59e4c8349992a017cbb0c0e5",
+    "bytes": 3040587,
+    "weight_delta_kg": 2619.1982705781074,
+    "strip_ratio": 0.9346702677694301,
+    "transfer": 6,
+    "matched_to": "R606",
+    "mesh_nodes_moved_after_parent": 1728
+  },
+  "GR": {
+    "case": "GR",
+    "RT_mm": 1810,
+    "Ri_mm": 1985,
+    "e_mm": 175,
+    "hole_min_mm2": 899.998939725144,
+    "hole_max_mm2": 900.0012925164391,
+    "minimum_hole_clearance_mm": 155.74991910533888,
+    "axis_to_inner_face_lower_bound_mm": 170.74996262862803,
+    "inclination_deg": 0.03066678360843345,
+    "max_mismatch_um": 0.06963453569319711,
+    "flange": {
+      "volume_m3": 1.1271757070806814,
+      "min_det": 2.5214171248179386e-06,
+      "min_scaled": 0.9978584229763734
+    },
+    "concrete": {
+      "volume_m3": 19.01687219426725,
+      "min_det": 0.001365889300014942,
+      "min_scaled": 0.9911635356105188
+    },
+    "moved_FLANGE_SOLID": 4320,
+    "moved_CSEG_31": 0,
+    "moved_PT_36X15P2": 36,
+    "sha256": "3d1e3d92ea2f0259dcf573d20743240d32186b7d70927b3caaa619d7568e49f8",
+    "bytes": 3142170,
+    "weight_delta_kg": 0.0,
+    "strip_ratio": 1.3793321496214073,
+    "parent": "R60",
+    "parent_volume_error_m3": 6.938893903907228e-17,
+    "C31_grid": "48 x 4 x 8"
+  },
+  "GB": {
+    "case": "GB",
+    "RT_mm": 1750,
+    "Ri_mm": 1925,
+    "e_mm": 175,
+    "hole_min_mm2": 899.9989397260322,
+    "hole_max_mm2": 900.001292515995,
+    "minimum_hole_clearance_mm": 155.8783837110227,
+    "axis_to_inner_face_lower_bound_mm": 170.8784272343118,
+    "inclination_deg": 0.0,
+    "max_mismatch_um": 0.06752971337675717,
+    "flange": {
+      "volume_m3": 1.1271757070806814,
+      "min_det": 2.1249918286412158e-06,
+      "min_scaled": 0.9978584229763731
+    },
+    "concrete": {
+      "volume_m3": 20.10820480700871,
+      "min_det": 0.001365889300014942,
+      "min_scaled": 0.9885099258524732
+    },
+    "moved_FLANGE_SOLID": 5184,
+    "moved_CSEG_31": 384,
+    "moved_PT_36X15P2": 0,
+    "sha256": "3c151f21e4a74ae40b72ffdacc01aa320d653c93f9edb6fc71d12101e823d933",
+    "bytes": 3155460,
+    "weight_delta_kg": 2619.1982705781074,
+    "strip_ratio": 1.422324320518698,
+    "parent": "B60",
+    "parent_volume_error_m3": 4.718447854656915e-15,
+    "C31_grid": "48 x 4 x 8"
+  },
+  "G0": {
+    "case": "G0",
+    "RT_mm": 1750,
+    "Ri_mm": 1985,
+    "e_mm": 235,
+    "hole_min_mm2": 899.9989397260322,
+    "hole_max_mm2": 900.001292515995,
+    "minimum_hole_clearance_mm": 215.7499191053389,
+    "axis_to_inner_face_lower_bound_mm": 230.74996262862803,
+    "inclination_deg": 0.0,
+    "max_mismatch_um": 0.06963453569319711,
+    "flange": {
+      "volume_m3": 1.1271757070806814,
+      "min_det": 2.1249918286412158e-06,
+      "min_scaled": 0.9978584229763734
+    },
+    "concrete": {
+      "volume_m3": 19.01687219426725,
+      "min_det": 0.001365889300014942,
+      "min_scaled": 0.9911635356105188
+    },
+    "moved_FLANGE_SOLID": 0,
+    "moved_CSEG_31": 0,
+    "moved_PT_36X15P2": 0,
+    "sha256": "a6f94f630956c14b757ca98c7c0d8f2592e73d76b3e217796ddf2dcaf338f55f",
+    "bytes": 3132684,
+    "weight_delta_kg": 0.0,
+    "strip_ratio": 1.852246029491604,
+    "parent": "REF",
+    "parent_volume_error_m3": 6.938893903907228e-17,
+    "C31_grid": "48 x 4 x 8"
+  },
+  "GM": {
+    "case": "GM",
+    "RT_mm": 1810,
+    "Ri_mm": 1925,
+    "e_mm": 115,
+    "hole_min_mm2": 899.998939725144,
+    "hole_max_mm2": 900.0012925164391,
+    "minimum_hole_clearance_mm": 95.87838371102264,
+    "axis_to_inner_face_lower_bound_mm": 110.8784272343118,
+    "inclination_deg": 0.03066678360843345,
+    "max_mismatch_um": 0.06752971337675717,
+    "flange": {
+      "volume_m3": 1.1271757070806814,
+      "min_det": 1.8234658535531541e-06,
+      "min_scaled": 0.9978584229756382
+    },
+    "concrete": {
+      "volume_m3": 20.10820480700871,
+      "min_det": 0.001365889300014942,
+      "min_scaled": 0.9885099258524732
+    },
+    "moved_FLANGE_SOLID": 7776,
+    "moved_CSEG_31": 384,
+    "moved_PT_36X15P2": 36,
+    "sha256": "6e82feebde7e59ee6d57fbf80cbf6b581d0ce65eb067d94b78d98065b216c554",
+    "bytes": 3160930,
+    "weight_delta_kg": 2619.1982705781074,
+    "strip_ratio": 0.9346702677694301,
+    "matched_to": "R60",
+    "mesh_nodes_moved_after_parent": 1728,
+    "transfer": 4,
+    "parent": "M4",
+    "parent_volume_error_m3": 4.718447854656915e-15,
+    "C31_grid": "48 x 4 x 8"
+  },
+  "IR": {
+    "case": "IR",
+    "RT_mm": 1810,
+    "Ri_mm": 1985,
+    "e_mm": 175,
+    "hole_min_mm2": 899.998939725144,
+    "hole_max_mm2": 900.0012925164391,
+    "minimum_hole_clearance_mm": 155.74991910533888,
+    "axis_to_inner_face_lower_bound_mm": 170.74996262862803,
+    "inclination_deg": 0.03066678360843345,
+    "max_mismatch_um": 0.06963453569319711,
+    "flange": {
+      "volume_m3": 1.1271757070806814,
+      "min_det": 2.5214171248179386e-06,
+      "min_scaled": 0.9978584229763734
+    },
+    "concrete": {
+      "volume_m3": 19.01687219426725,
+      "min_det": 0.001365889300014942,
+      "min_scaled": 0.9911635356105188
+    },
+    "moved_FLANGE_SOLID": 4320,
+    "moved_CSEG_31": 0,
+    "moved_PT_36X15P2": 36,
+    "sha256": "e350112436f12c1fe7ffea85103fcaaf70b13a8888ca1f97f94fe96e06fa8565",
+    "bytes": 3142170,
+    "weight_delta_kg": 0.0,
+    "strip_ratio": 1.3793321496214073,
+    "parent": "GR",
+    "parent_volume_error_m3": 6.938893903907228e-17,
+    "C31_grid": "48 x 4 x 8",
+    "change": "only SC_DRY_REF, tangential friction 0.57 to 0.25",
+    "normal": "HARD"
+  },
+  "IB": {
+    "case": "IB",
+    "RT_mm": 1750,
+    "Ri_mm": 1925,
+    "e_mm": 175,
+    "hole_min_mm2": 899.9989397260322,
+    "hole_max_mm2": 900.001292515995,
+    "minimum_hole_clearance_mm": 155.8783837110227,
+    "axis_to_inner_face_lower_bound_mm": 170.8784272343118,
+    "inclination_deg": 0.0,
+    "max_mismatch_um": 0.06752971337675717,
+    "flange": {
+      "volume_m3": 1.1271757070806814,
+      "min_det": 2.1249918286412158e-06,
+      "min_scaled": 0.9978584229763731
+    },
+    "concrete": {
+      "volume_m3": 20.10820480700871,
+      "min_det": 0.001365889300014942,
+      "min_scaled": 0.9885099258524732
+    },
+    "moved_FLANGE_SOLID": 5184,
+    "moved_CSEG_31": 384,
+    "moved_PT_36X15P2": 0,
+    "sha256": "b5d3fefa65169d300dfb0451854d5f235ef0c86a864d620a44d7ef9b3f731654",
+    "bytes": 3155460,
+    "weight_delta_kg": 2619.1982705781074,
+    "strip_ratio": 1.422324320518698,
+    "parent": "GB",
+    "parent_volume_error_m3": 4.718447854656915e-15,
+    "C31_grid": "48 x 4 x 8",
+    "change": "only SC_DRY_REF, tangential friction 0.57 to 0.25",
+    "normal": "HARD"
+  }
+}

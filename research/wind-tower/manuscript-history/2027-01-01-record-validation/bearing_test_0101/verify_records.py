@@ -12,7 +12,10 @@ def hashfile(path):
  return h.hexdigest()
 sets={'four':['REF','R60','B60','RB60'],'matched':['REF6','R606','M4','M6'],'grid':['G0','GR','GB','GM'],'tangent':['ZR','ZB']}
 def main():
+ extra='--include-interior'in sys.argv
  geom=json.loads(P('geometry_tangent.json').read_text())
+ if extra:
+  sets['interior']=['IR','IB'];geom.update(json.loads(P('geometry_interior.json').read_text()))
  rows=[];alln=0
  for lab,tags in sets.items():
   dest=P('records')
@@ -73,9 +76,10 @@ def main():
   assert a['hash']==b['sha256']==geom['RB606']['sha256']==r['input_sha256']and a['approved']
   if '--live'in sys.argv:assert hashfile(P('RB606/run.odb'))==r['odb_sha256']
   rows.append(dict(case='RB606',source='diagnostic_stop',archive='diagnostic',version=a['version'],sha256=r['input_sha256'],odb_sha256=r['odb_sha256'],datacheck='pass',seconds_check=a['seconds'],seconds_run=b['seconds'],input_warnings=r['input_warnings'],analysis_warnings=r['analysis_warnings'],errors=r['errors'],step_end=r['step_time'],accepted=r['last_accepted'],contact_rows='',max_open_mm='',vertical_imbalance_N='',use_end_state='no',check_command=a['command'],run_command=b['command']))
- assert len(rows)==15 and len({r['sha256']for r in rows})==15 and len({r['odb_sha256']for r in rows})==15
- assert alln==282
- with P('case_register.csv').open('w',newline='',encoding='utf-8')as f:
+ nall=17 if extra else 15
+ assert len(rows)==nall and len({r['sha256']for r in rows})==nall and len({r['odb_sha256']for r in rows})==nall
+ assert alln==282+sum(x['accepted']for x in rows if x['archive']=='interior')
+ with P('all_cases.csv'if extra else 'case_register.csv').open('w',newline='',encoding='utf-8')as f:
   w=csv.DictWriter(f,list(rows[0]),lineterminator='\n');w.writeheader();w.writerows(rows)
- print('Verified',len(rows),'distinct inputs,',sum(r['datacheck']=='pass'for r in rows),'new checks, 12 new + 2 inherited equilibria, 1 exclusion,',alln,'accepted increments in complete cases,',alln*1296,'contact rows')
+ print('Verified',len(rows),'distinct inputs,',sum(r['datacheck']=='pass'for r in rows),'new checks,',nall-3,'new + 2 inherited equilibria, 1 exclusion,',alln,'accepted increments in complete cases,',alln*1296,'contact rows')
 if __name__=='__main__':main()

@@ -28,3 +28,5 @@ if __name__=='__main__':
  archive('grid',['REF','R60','B60','M4','G0','GR','GB','GM'])
  archive('tangent',['ZR','ZB'])
  archive('pair',['GR','GB','ZR','ZB'],'interface')
+
+ archive('interior',['IR','IB'],'interface')

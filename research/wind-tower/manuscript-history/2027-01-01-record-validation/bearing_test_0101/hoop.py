@@ -8,7 +8,7 @@ import hashlib,zipfile,csv,json,sys,io
 import numpy as np
 import build as b
 def aszip(tag):
- lab='four' if tag in ('REF','R60','B60')else 'matched'if tag=='M4'else 'tangent'if tag.startswith('Z')else 'grid'
+ lab='interior' if tag in ('IR','IB') else 'four' if tag in ('REF','R60','B60')else 'matched'if tag=='M4'else 'tangent'if tag.startswith('Z')else 'grid'
  archive=P('records')/(lab+'_fields.zip')
  def obj(name):
   if not archive.is_file():return (P('extract')/tag/name).read_bytes()
