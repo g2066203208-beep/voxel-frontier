@@ -1,0 +1,819 @@
+{
+ "blocks": [
+  {
+   "kind": "title",
+   "text": "钢混塔筒过渡段的弯矩响应与预压传力"
+  },
+  {
+   "kind": "text",
+   "text": "10 MW 级混合塔筒高 158 m。31 节混凝土塔筒与 4 节钢塔筒通过法兰连接。本文研究风震作用下法兰中面的弯矩和张拉时钢混承托面的受力。"
+  },
+  {
+   "kind": "heading",
+   "level": 1,
+   "text": "2.5.4　过渡段弯矩的振型选择与误差指标"
+  },
+  {
+   "kind": "text",
+   "text": "预应力和自重平衡后，整机模型一阶频率为 0.149 Hz。OpenFAST 校准梁模型为 0.132 Hz。两模型的机组自由度和塔身离散方式不同，以下分析均采用整机模型。"
+  },
+  {
+   "kind": "text",
+   "text": "振型贡献随响应量而异[1]。已有研究分析了临时支承塔架的高阶响应[2]。本文取法兰中面（高程 112.05 m）的水平弯矩增量为考察量。沿两个水平方向同时施加基底加速度时，第 $i$ 阶振型的运动方程和弯矩增量为"
+  },
+  {
+   "kind": "equation",
+   "tex": "\\ddot q_i+2\\zeta_i\\omega_i\\dot q_i+\\omega_i^2 q_i=-\\boldsymbol\\Gamma_i^{\\mathsf T}\\boldsymbol a_g,\\qquad \\Delta\\boldsymbol M_i=\\boldsymbol m_i q_i",
+   "label": "1"
+  },
+  {
+   "kind": "text",
+   "text": "式中，$q_i$ 为广义坐标，$\\zeta_i$ 为阻尼比，$\\omega_i$ 为圆频率，$\\boldsymbol\\Gamma_i$ 为两水平向的参与系数向量，$\\boldsymbol m_i$ 为单位广义坐标产生的截面弯矩向量。取零频极限，单位基底加速度对应的弯矩映射及其范数为"
+  },
+  {
+   "kind": "equation",
+   "tex": "\\boldsymbol H_i=-\\frac{\\boldsymbol m_i\\boldsymbol\\Gamma_i^{\\mathsf T}}{\\omega_i^2},\\qquad A_i=\\|\\boldsymbol H_i\\|_F=\\frac{\\|\\boldsymbol m_i\\|_2\\|\\boldsymbol\\Gamma_i\\|_2}{\\omega_i^2}",
+   "label": "2"
+  },
+  {
+   "kind": "text",
+   "text": "振型缩放时，两向量按相反比例变化，$A_i$ 不变。相邻频率相对差不超过 $10^{-5}$ 时，先对映射矩阵求和，再取 Frobenius 范数并整组选入。风荷载及动力放大另由时程检验。"
+  },
+  {
+   "kind": "text",
+   "text": "对振型集合 $S$，定义合弯矩增量峰值及相对 90 阶解的两项误差。"
+  },
+  {
+   "kind": "equation",
+   "tex": "P_S=\\max_t\\|\\Delta\\boldsymbol M_S(t)\\|_2,\\qquad e_P=\\left|1-\\frac{P_S}{P_{90}}\\right|\\times 100\\%",
+   "label": "3"
+  },
+  {
+   "kind": "equation",
+   "tex": "e_M=\\sqrt{\\frac{\\sum_t\\|\\Delta\\boldsymbol M_S(t)-\\Delta\\boldsymbol M_{90}(t)\\|_2^2}{\\sum_t\\|\\Delta\\boldsymbol M_{90}(t)\\|_2^2}}\\times100\\%",
+   "label": "4"
+  },
+  {
+   "kind": "text",
+   "text": "峰值差按各自最大值计算。时程差逐时比较两个水平弯矩分量。"
+  },
+  {
+   "kind": "heading",
+   "level": 1,
+   "text": "4.5.3　塔顶位移与过渡段弯矩的截断误差"
+  },
+  {
+   "kind": "text",
+   "text": "50 m/s 停驻风作用 30 s 后施加八度设防第 5 对地震动。前 30 阶与 90 阶的塔顶位移峰值差为 0.017%，过渡段弯矩峰值差为 5.805%。"
+  },
+  {
+   "kind": "text",
+   "text": "前 30 阶的弯矩峰值为 79.771 MN·m（93.420 s），90 阶为 75.395 MN·m（93.395 s）。沿后者方向投影，第 37、38 阶合计贡献 −2.314 MN·m。补入这两阶后，峰值降至 77.384 MN·m，峰时与 90 阶一致。"
+  },
+  {
+   "kind": "text",
+   "text": "第 38 阶的水平有效质量比第 46 阶小，但静力弯矩贡献为其 6.64 倍。改补第 37、46 阶，同刻仅抵消 0.061 MN·m。"
+  },
+  {
+   "kind": "figure",
+   "tag": "1",
+   "title": "原塔过渡段弯矩的峰值相对差与保留振型数",
+   "en": "Relative peak moment differences for alternative modal subsets",
+   "paths": [
+    "section_modes_0101/modes.png"
+   ],
+   "labels": null
+  },
+  {
+   "kind": "text",
+   "text": "取三段风样，分别为 11.4 m/s 正常湍流、25 m/s 极端湍流和 50 m/s 停驻极端风。在 30 s 或 300 s 起震。六、七、八度各分多遇、设防、罕遇，21 对双水平记录各按三档调幅，形成 63 个输入。每种构造共有 378 个风震时段。"
+  },
+  {
+   "kind": "table",
+   "tag": "1",
+   "title": "保留 32 个振型时原塔弯矩峰值相对差",
+   "en": "Peak moment differences for three sets of 32 modes",
+   "rows": [
+    [
+     "选取依据",
+     "增加阶次",
+     "中位数",
+     "最大值",
+     "超过 1% 的时段"
+    ],
+    [
+     "按频率",
+     "31、32",
+     "1.662%",
+     "5.805%",
+     "253"
+    ],
+    [
+     "按水平有效质量",
+     "37、46",
+     "0.691%",
+     "5.681%",
+     "155"
+    ],
+    [
+     "按过渡段弯矩贡献",
+     "37、38",
+     "0.398%",
+     "2.639%",
+     "72"
+    ]
+   ],
+   "widths": [
+    37,
+    23,
+    23,
+    24,
+    39
+   ]
+  },
+  {
+   "kind": "text",
+   "text": "相对连续取阶，按弯矩增选后有 357 段改善、21 段变差。先在事件内平均，再对 14 个地震事件等权平均，三者依次为 1.720%、1.047% 和 0.558%。"
+  },
+  {
+   "kind": "heading",
+   "level": 1,
+   "text": "地震方向对振型截断误差的影响"
+  },
+  {
+   "kind": "text",
+   "text": "在前 30 阶基础上按弯矩贡献增选。要求三条单风、21 对单震的峰值差均不超过 1%，继续增选仍满足此条件。原塔需增选第 37、38、57、60、80、59、76、43、40 阶，共保留 39 个振型。"
+  },
+  {
+   "kind": "text",
+   "text": "考虑地震动入射方向变化[3]。将原记录的两个水平分量整体旋转 $\\theta$，固定风样、风向、幅值及起震时刻。保留起震以前的风致振动状态。在线性模态模型中，各时刻的合成弯矩向量满足"
+  },
+  {
+   "kind": "equation",
+   "tex": "\\Delta\\boldsymbol M(t,\\theta)=\\boldsymbol w(t)+\\boldsymbol a(t)\\cos\\theta+\\boldsymbol b(t)\\sin\\theta",
+   "label": "5"
+  },
+  {
+   "kind": "text",
+   "text": "式中，三项依次对应风致弯矩、原方向与旋转 90° 后的地震弯矩。任一时刻合弯矩的平方可写成二阶三角多项式。对各时刻曲线取上包络，即可在整个圆周内搜索两模型峰值之比的极值。"
+  },
+  {
+   "kind": "figure",
+   "tag": "2",
+   "title": "七度罕遇第 6 对地震动与 50 m/s 风下的峰值差及峰时变化",
+   "en": "Directional variation in peak error and a change of controlling time",
+   "paths": [
+    "section_modes_0101/direction/directions.png"
+   ],
+   "labels": null
+  },
+  {
+   "kind": "text",
+   "text": "风开始 30 s 后起震。取连续前 39 阶时，0°、90°、180° 和 270° 的最大峰值相对差仅 0.778%，转至 304.708° 附近却达到 2.098%。该方向的 90 阶与前 39 阶弯矩峰值分别约为 48.160 和 47.149 MN·m。"
+  },
+  {
+   "kind": "text",
+   "text": "图2 中，简化解在 108.380 s 和 62.925 s 的弯矩于 304.708° 附近相等。角度由 304.50° 增至 304.75° 时，两次峰值都约为 47.152 MN·m。两峰交换大小次序，控制时刻提前 45.455 s。"
+  },
+  {
+   "kind": "text",
+   "text": "原塔连续取前 39 阶时，原方向有 68 段峰值差超过 1%。四向检查共检出 120 段，旋转一周可检出 154 段。"
+  },
+  {
+   "kind": "heading",
+   "level": 1,
+   "text": "风致分量与地震分量对峰值差的贡献"
+  },
+  {
+   "kind": "text",
+   "text": "图2 中 304.708° 对应截断误差最大，未必对应整塔受力最大。即使风荷载保持不变，地震方向也可能改变峰值时刻风致分量的大小。为分清两者，取 90 阶解峰值时刻 $t_r$ 的合弯矩单位向量 $\\boldsymbol n$，把简化解的弯矩投影至该方向。以 $d$ 表示遗漏的模态分量在此方向上的投影，有"
+  },
+  {
+   "kind": "equation",
+   "tex": "d=\\boldsymbol n^{\\mathsf T}[\\Delta\\boldsymbol M_{90}(t_r)-\\Delta\\boldsymbol M_S(t_r)]=d_\\mathrm{w}+d_\\mathrm{e}",
+   "label": "6"
+  },
+  {
+   "kind": "equation",
+   "tex": "P_{90}-P_S=d-\\delta_\\mathrm{dir}-\\delta_\\mathrm{time}",
+   "label": "7"
+  },
+  {
+   "kind": "text",
+   "text": "方向修正项为 $\\delta_\\mathrm{dir}=\\|\\Delta\\boldsymbol M_S(t_r)\\|_2-\\boldsymbol n^{\\mathsf T}\\Delta\\boldsymbol M_S(t_r)$，峰时修正项为 $\\delta_\\mathrm{time}=P_S-\\|\\Delta\\boldsymbol M_S(t_r)\\|_2$。两项均非负。"
+  },
+  {
+   "kind": "text",
+   "text": "在交点附近取 304.707184° 复核，90 阶解于 108.375 s 达峰。遗漏的风致与地震投影分别为 +1.0316 和 −0.0031 MN·m。方向与峰时修正分别约为 0.00001 和 0.01787 MN·m。两峰相差约 1.011 MN·m。该例中，地震方向改变了控制时刻，而该时刻的弯矩差主要来自被截去的风致分量。"
+  },
+  {
+   "kind": "table",
+   "tag": "2",
+   "title": "原塔保留 39 个振型的全周对照",
+   "en": "Worst errors over all orientations for the original tower with 39 modes",
+   "rows": [
+    [
+     "选择依据",
+     "峰值差最大值",
+     "时程差最大值",
+     "两项均不超过 1%"
+    ],
+    [
+     "按频率",
+     "5.579%",
+     "7.567%",
+     "5 / 378"
+    ],
+    [
+     "按水平有效质量",
+     "0.805%",
+     "1.342%",
+     "331 / 378"
+    ],
+    [
+     "按过渡段弯矩贡献",
+     "0.979%",
+     "0.899%",
+     "378 / 378"
+    ]
+   ],
+   "widths": [
+    38,
+    33,
+    33,
+    42
+   ]
+  },
+  {
+   "kind": "text",
+   "text": "表2 中各项单独取最大值。按有效质量选阶，峰值最大相对差最小，但有 47 段在部分方向上的时程差超过 1%。按截面弯矩选阶，原塔及混顶、钢底、两侧同时加厚三种构造的最大峰值差依次约为 0.979%、0.977%、0.993% 和 0.994%，相应最大时程差均不超过 0.905%。"
+  },
+  {
+   "kind": "text",
+   "text": "搜索时以每一角段两端的峰值平方连线作比较。对任一采样时刻的平方曲线，线性插值余项由角宽平方与二阶导数上界之积除以 8 估计。下界同时保留两端各自的控制时刻，从而允许峰时切换。逐段二分后，最大误差的上下界相差不超过 0.00004 个百分点。"
+  },
+  {
+   "kind": "note",
+   "text": "注　时程间隔为 0.005 s。先旋转输入再卷积的 24 次复核中，96 项峰时均相符。各自的 90 阶解作为数值参照，1% 用于本次方法比较。"
+  },
+  {
+   "kind": "heading",
+   "level": 1,
+   "text": "双轴反应谱与过渡段弯矩的同向检验"
+  },
+  {
+   "kind": "text",
+   "text": "七度罕遇组在所有转角下均超出研究筛选线。现将同一情景的 7 对记录转动相同角度，保留双轴 10 个周期的组均谱与目标谱偏差均在 20% 以内的角度。"
+  },
+  {
+   "kind": "text",
+   "text": "取阻尼比 5% 的双向拟加速度时程。按峰时切换角分段求均谱与上下限的交点，在各轴、各周期允许角域的交集内搜索弯矩误差。"
+  },
+  {
+   "kind": "table",
+   "tag": "3",
+   "title": "原塔前 39 阶与 90 阶的弯矩峰值相对差超过 1% 的时段数",
+   "en": "Counts of windows with peak moment discrepancies exceeding 1%",
+   "rows": [
+    [
+     "情景",
+     "时段数",
+     "四向检出",
+     "符合谱条件的方向检出",
+     "四向漏检"
+    ],
+    [
+     "六度多遇",
+     "42",
+     "12",
+     "13",
+     "1"
+    ],
+    [
+     "七度多遇",
+     "42",
+     "15",
+     "16",
+     "1"
+    ],
+    [
+     "八度多遇",
+     "42",
+     "16",
+     "18",
+     "2"
+    ],
+    [
+     "七度设防",
+     "42",
+     "18",
+     "21",
+     "3"
+    ],
+    [
+     "合计",
+     "168",
+     "61",
+     "68",
+     "7"
+    ]
+   ],
+   "widths": [
+    25,
+    18,
+    25,
+    54,
+    24
+   ]
+  },
+  {
+   "kind": "text",
+   "text": "四向漏检的 7 段来自 5 个地震事件。另有六度和八度设防共 84 段仅部分斜向满足谱条件，三类罕遇 126 段没有满足谱条件的方向，均未计入表3。"
+  },
+  {
+   "kind": "figure",
+   "tag": "3",
+   "title": "八度多遇第 3 对地震动旋转 156° 后与 50 m/s 风组合的弯矩时程",
+   "en": "Two local maxima for the same rotated ground motion and parked wind case",
+   "paths": [
+    "section_modes_0101/direction/spectrum/peaks.png"
+   ],
+   "labels": null
+  },
+  {
+   "kind": "text",
+   "text": "停驻风作用 30 s 后起震。四向最大峰值差 0.874%。转至 156°，组均谱最大偏差 19.804%。前 39 阶在 34.505 s 取峰，低估 1.412%。按弯矩选 39 个振型，差 0.056%，与 90 阶同在 108.380 s 达峰。"
+  },
+  {
+   "kind": "note",
+   "text": "注　对同一批 168 个时段，按有效质量选阶时，24 段时程差超过 1%。按弯矩选阶，最大峰值差、时程差分别约为 0.805%、0.886%。"
+  },
+  {
+   "kind": "heading",
+   "level": 1,
+   "text": "5.4　钢塔与混凝土塔壁加厚后的应力重分布"
+  },
+  {
+   "kind": "text",
+   "text": "钢塔底节下缘由约 39 mm 加厚至 40 mm，混凝土顶节中部由 457 mm 加厚至 467 mm，两处共增重 1 235 kg。法兰、材料和张拉输入不变。"
+  },
+  {
+   "kind": "text",
+   "text": "各构造均在自身的张拉和重力平衡态上提取 90 阶振型。逐积分点将平衡态应力张量与动力增量相加，再求钢件等效应力或混凝土最大主应力。对每组输入，取加厚后的峰值减去原塔峰值，再统计组间中位数。"
+  },
+  {
+   "kind": "table",
+   "tag": "4",
+   "title": "两侧加厚前后各部位应力峰值配对差的中位数（MPa）",
+   "en": "Median paired changes in peak stresses after wall thickening (MPa)",
+   "rows": [
+    [
+     "荷载",
+     "时段数",
+     "钢塔底节",
+     "法兰内区",
+     "法兰外区",
+     "混凝土顶节"
+    ],
+    [
+     "单风",
+     "3",
+     "−1.847",
+     "−0.154",
+     "+0.903",
+     "−0.226"
+    ],
+    [
+     "单震",
+     "63",
+     "−0.732",
+     "−0.068",
+     "−1.066",
+     "−0.108"
+    ],
+    [
+     "风震组合",
+     "378",
+     "−2.044",
+     "−0.146",
+     "+0.896",
+     "−0.217"
+    ]
+   ],
+   "widths": [
+    21,
+    15,
+    26,
+    26,
+    26,
+    32
+   ]
+  },
+  {
+   "kind": "text",
+   "text": "原网格 378 个风震时段的钢塔底节和混凝土顶节峰值均降低。法兰外区有 288 段升高、90 段降低。若将变化幅度不超过 0.1 MPa 的 75 段单列，余下 303 段中有 275 段升高、28 段降低。"
+  },
+  {
+   "kind": "figure",
+   "tag": "4",
+   "title": "两侧加厚后原峰值时刻的应力变化（MPa）",
+   "en": "Local stress changes at the original peak times (MPa)",
+   "paths": [
+    "solver_images/alterations/W25D07_T90_minus_original_S.png",
+    "solver_images/alterations/W25D07_T90_minus_original_Fo.png",
+    "solver_images/alterations/W25D07_T90_minus_original_Ct.png"
+   ],
+   "labels": [
+    "钢塔底节　77.630 s",
+    "法兰外区　77.665 s",
+    "混凝土顶节　77.645 s"
+   ]
+  },
+  {
+   "kind": "text",
+   "text": "25 m/s 极端湍流风与七度设防第 7 对记录组合时，钢塔底节、混凝土顶节原控制点的应力分别降低 2.999 和 0.254 MPa。法兰外区第 13477 号单元第 3 积分点在 77.665 s 从 215.544 升至 217.086 MPa。改后峰值提前至 77.660 s，两个模型各自的外区峰值相差 1.543 MPa。"
+  },
+  {
+   "kind": "text",
+   "text": "另以八度单震 21 组检验仅加厚混凝土的影响。三套网格中混凝土主拉峰值均降低。原网格出现的 7 次法兰外区峰值升高，在两套细网格上均未复现。"
+  },
+  {
+   "kind": "note",
+   "text": "注　图4 由 Abaqus 广义位移和模态应力恢复。三图量程不同，均在原塔网格显示同点差值。表中采用原方向的线性时程，界面保持绑定。"
+  },
+  {
+   "kind": "heading",
+   "level": 1,
+   "text": "5.6.2　筋端偏心与法兰承托面的开距"
+  },
+  {
+   "kind": "text",
+   "text": "将 112 m 法兰底面与混凝土顶面改为可分离接触，考虑法兰弹塑性和大变形，混凝土保持线弹性。仅计算 36 束筋张拉平衡，不施加重力和风震荷载。"
+  },
+  {
+   "kind": "text",
+   "text": "原塔筋端半径 $r_t$ 为 1.750 m，承托内半径 $R_i$ 为 1.985 m。按单束名义张拉力 $P_0=1.4336$ MN、法兰厚度 $t=100$ mm 和屈服参数 $f_y=315$ MPa，将偏心弯矩与板条初屈服弯矩比较。每束对应弧宽为 $b=2\\pi R_i/36$，比值为"
+  },
+  {
+   "kind": "equation",
+   "tex": "\\chi=\\frac{6P_0(R_i-r_t)}{bt^2 f_y}",
+   "label": "8"
+  },
+  {
+   "kind": "text",
+   "text": "筋端向外、承托内缘向内同步各移 50 和 60 mm 时，比值依次为 1.092 和 0.935。以 10 mm 为步距，取比值首次低于 1 的 60 mm 做分项试算。板条估算未计环向传力及孔边集中力。"
+  },
+  {
+   "kind": "figure",
+   "tag": "5",
+   "title": "张拉末态的钢混承托面剖面与最大开距",
+   "en": "Bearing interface after prestressing, shown at the actual deformation scale",
+   "paths": [
+    "bearing_test_0101/native/REF/section_020.png",
+    "bearing_test_0101/native/M4/section_020.png"
+   ],
+   "labels": [
+    "原塔　16.812 mm",
+    "筋端与承托各调 60 mm　6.159 mm"
+   ]
+  },
+  {
+   "kind": "table",
+   "tag": "5",
+   "title": "混凝土顶节网格加密后的预压响应",
+   "en": "Preload response with a refined concrete mesh",
+   "rows": [
+    [
+     "构造",
+     "偏心距\n（mm）",
+     "最大开距\n（mm）",
+     "钢塔等效应力\n（MPa）",
+     "混凝土主拉应力\n（MPa）"
+    ],
+    [
+     "原塔",
+     "235",
+     "16.825",
+     "113.553",
+     "11.153"
+    ],
+    [
+     "仅外移筋端",
+     "175",
+     "8.592",
+     "65.418",
+     "10.328"
+    ],
+    [
+     "仅加宽承托",
+     "175",
+     "10.381",
+     "67.356",
+     "8.528"
+    ],
+    [
+     "两处同时调整",
+     "115",
+     "6.223",
+     "45.587",
+     "6.436"
+    ]
+   ],
+   "widths": [
+    30,
+    21,
+    24,
+    35,
+    36
+   ]
+  },
+  {
+   "kind": "note",
+   "text": "注　图5 采用原混凝土网格，按实际变形显示竖向位移，单位 m。表5 沿壁厚由 2 层加至 4 层，沿高度由 4 层加至 8 层。"
+  },
+  {
+   "kind": "text",
+   "text": "同为 175 mm 偏心距，外移筋端比加宽承托少张开 1.789 mm，混凝土主拉峰值却高 1.800 MPa。原网格的开距差为 1.785 mm。"
+  },
+  {
+   "kind": "heading",
+   "level": 1,
+   "text": "承托面摩擦对法兰弯曲和混凝土环向受力的影响"
+  },
+  {
+   "kind": "text",
+   "text": "两种等偏心构造均采用法向硬接触。以无摩擦模型对照原模型。原摩擦系数 0.57 与文献[4]中干燥界面的建议值相同。"
+  },
+  {
+   "kind": "text",
+   "text": "以高程 112 m 的承托内缘为矩心，取法兰底面接触力和筋端等效力。以 $r_j$ 和 $y_j$ 表示第 $j$ 个力作用点变形后的径向和竖向坐标，单位为 m。$F_{rj}$ 向外为正，$F_{yj}$ 向上为正。沿周向累加各点局部力矩，再折算至每束筋。"
+  },
+  {
+   "kind": "equation",
+   "tex": "M_{\\mathrm{loc}}=\\frac{1}{36}\\sum_j\\big[(r_j-R_i)F_{yj}-(y_j-112)F_{rj}\\big]",
+   "label": "9"
+  },
+  {
+   "kind": "table",
+   "tag": "6",
+   "title": "预压末态法兰每束筋对应的局部弯矩",
+   "en": "Local bending moments per tendon at the end of prestressing",
+   "rows": [
+    [
+     "每束力矩（kN·m）",
+     "仅移筋\n有摩擦",
+     "仅移筋\n无摩擦",
+     "加宽承托\n有摩擦",
+     "加宽承托\n无摩擦"
+    ],
+    [
+     "竖向力项",
+     "278.660",
+     "278.833",
+     "284.136",
+     "284.358"
+    ],
+    [
+     "径向力项",
+     "−21.503",
+     "−1.228",
+     "−21.654",
+     "−1.463"
+    ],
+    [
+     "其中的摩擦项",
+     "−20.621",
+     "0",
+     "−20.620",
+     "0"
+    ],
+    [
+     "两项合计",
+     "257.157",
+     "277.605",
+     "262.481",
+     "282.895"
+    ]
+   ],
+   "widths": [
+    42,
+    26,
+    26,
+    26,
+    26
+   ]
+  },
+  {
+   "kind": "text",
+   "text": "去掉摩擦后，约 20.62 kN·m 的反向力矩消失。竖向力矩变化均小于 0.23 kN·m，最大开距分别增加 31.40% 和 39.04%。"
+  },
+  {
+   "kind": "figure",
+   "tag": "6",
+   "title": "筋端外移后，混凝土顶节同一剖面的环向正应力（MPa）",
+   "en": "Hoop stress in the upper concrete segment with the tendon shifted outwards (MPa)",
+   "paths": [
+    "bearing_test_0101/interface/GR/Hoop_MPa.png",
+    "bearing_test_0101/interface/ZR/Hoop_MPa.png"
+   ],
+   "labels": [
+    "摩擦系数 0.57",
+    "无摩擦"
+   ]
+  },
+  {
+   "kind": "text",
+   "text": "图6 顶行左起第 2 个单元的径向位移由无摩擦时的 −0.518 mm 变为 +0.677 mm，环向应力由 −7.785 MPa 变为 +10.328 MPa。该层 192 个积分点均由环向受压转为受拉。"
+  },
+  {
+   "kind": "heading",
+   "level": 1,
+   "text": "5.6.3　混凝土顶节受拉位置与峰值迁移"
+  },
+  {
+   "kind": "text",
+   "text": "各自跟踪原摩擦下主拉应力最大的第 548 号单元。以 $s_0$、$s_{0.57}$ 表示无摩擦、原摩擦时该点的环向应力。按两端点连线估算应力过零时的摩擦系数。"
+  },
+  {
+   "kind": "equation",
+   "tex": "\\widehat{\\mu}_0=-\\frac{0.57s_0}{s_{0.57}-s_0}",
+   "label": "10"
+  },
+  {
+   "kind": "text",
+   "text": "两案估计值为 0.24499 和 0.26311。取中点并保留两位小数，在 0.25 另算两组。移筋与加宽承托的预测环向应力为 +0.159 和 −0.364 MPa，计算值为 +0.037 和 −0.482 MPa，移筋时已接近零。"
+  },
+  {
+   "kind": "text",
+   "text": "高程 111.825 m 的 192 个积分点环向应力均值分别为 −1.634 和 −2.205 MPa。移筋后第 2、4 圈共 96 点仍受拉，加宽承托后全部点受压。"
+  },
+  {
+   "kind": "table",
+   "tag": "7",
+   "title": "各构造法兰开距与混凝土顶节主拉峰值",
+   "en": "Peak flange opening and maximum principal stress in the upper concrete segment",
+   "rows": [
+    [
+     "构造",
+     "摩擦系数",
+     "开距峰值\n（mm）",
+     "主拉峰值\n（MPa）",
+     "峰值高程\n（m）",
+     "主拉方向"
+    ],
+    [
+     "仅移筋",
+     "0",
+     "11.289",
+     "4.792",
+     "111.475",
+     "近竖向"
+    ],
+    [
+     "仅移筋",
+     "0.25",
+     "9.797",
+     "3.802",
+     "111.125",
+     "近环向"
+    ],
+    [
+     "仅移筋",
+     "0.57",
+     "8.592",
+     "10.328",
+     "111.825",
+     "近环向"
+    ],
+    [
+     "加宽承托",
+     "0",
+     "14.433",
+     "4.360",
+     "111.475",
+     "近竖向"
+    ],
+    [
+     "加宽承托",
+     "0.25",
+     "12.166",
+     "3.657",
+     "111.125",
+     "近环向"
+    ],
+    [
+     "加宽承托",
+     "0.57",
+     "10.381",
+     "8.528",
+     "111.825",
+     "近环向"
+    ]
+   ],
+   "widths": [
+    24,
+    22,
+    25,
+    25,
+    25,
+    25
+   ]
+  },
+  {
+   "kind": "figure",
+   "tag": "7",
+   "title": "仅移筋时三种摩擦条件下的混凝土最大主应力（MPa）",
+   "en": "Maximum principal stresses for the shifted tendon at three friction levels (MPa)",
+   "paths": [
+    "bearing_test_0101/interface/ZR/Smax_MPa.png",
+    "bearing_test_0101/interface/IR/Smax_MPa.png",
+    "bearing_test_0101/interface/GR/Smax_MPa.png"
+   ],
+   "labels": [
+    "无摩擦",
+    "摩擦系数 0.25",
+    "摩擦系数 0.57"
+   ]
+  },
+  {
+   "kind": "text",
+   "text": "移筋后，混凝土所受切向力沿各自半径向外的投影之和为 0、12.412 和 28.553 MN。开距逐步减小，主拉峰值先降后升，控制位置移回顶层。"
+  },
+  {
+   "kind": "heading",
+   "level": 1,
+   "text": "6.2　主要创新点"
+  },
+  {
+   "kind": "text",
+   "text": "（1）根据截面弯矩贡献选取振型。沿合弯矩方向投影，识别了高阶振型对峰值的抵消作用。原塔连续取前 39 阶时，四向检查漏掉 34 个峰值差超过 1% 的时段。按弯矩贡献取同样数量，四种构造各 378 个风震时段的峰值差和时程差在各地震方向均小于 1%。"
+  },
+  {
+   "kind": "text",
+   "text": "（2）解释了法兰开距减小而混凝土主拉应力升高的条件。两种等偏心构造的界面切向力均抵消部分法兰弯矩，同时向外牵拉混凝土。对比固定点和全域峰值，发现受拉区沿高度迁移，顶层平均受压时局部仍可受拉。"
+  },
+  {
+   "kind": "heading",
+   "level": 2,
+   "text": "6.3　研究局限与展望"
+  },
+  {
+   "kind": "text",
+   "text": "90 阶解为数值基准。九类地震输入中，仅四类的两个固定水平向组均谱均满足本研究 20% 偏差限值。原方向单震按弯矩取 39 个振型时，原塔最大时程差仍达 1.917%。新场址须用独立风样和地震动复核。"
+  },
+  {
+   "kind": "text",
+   "text": "Dong 等[5]考察了过渡段与预埋锚板之间的抗滑性能。本文考察法兰直接支承于混凝土上的预压状态。界面压力及构造与文献[4]的试验不同。三个摩擦取值不能确定最优值。实际开裂须结合构造与材料试验判断。"
+  },
+  {
+   "kind": "heading",
+   "level": 2,
+   "text": "参考文献"
+  },
+  {
+   "kind": "reference",
+   "text": "[1] CHOPRA A K. Modal analysis of linear dynamic systems: physical interpretation[J]. Journal of Structural Engineering, 1996, 122(5): 517–527. DOI: 10.1061/(ASCE)0733-9445(1996)122:5(517)."
+  },
+  {
+   "kind": "reference",
+   "text": "[2] TORRIELLI A, GIUSTI A, BRUSCO S, et al. The contribution of higher order modes in the dynamic response of slender vertical structures with application to wind turbine towers[J]. Engineering Structures, 2024, 308: 117886. DOI: 10.1016/j.engstruct.2024.117886."
+  },
+  {
+   "kind": "reference",
+   "text": "[3] ATHANATOPOULOU A M. Critical orientation of three correlated seismic components[J]. Engineering Structures, 2005, 27(2): 301–312. DOI: 10.1016/j.engstruct.2004.10.011."
+  },
+  {
+   "kind": "reference",
+   "text": "[4] RABBAT B G, RUSSELL H G. Friction coefficient of steel on concrete or grout[J]. Journal of Structural Engineering, 1985, 111(3): 505–515. DOI: 10.1061/(ASCE)0733-9445(1985)111:3(505)."
+  },
+  {
+   "kind": "reference",
+   "text": "[5] DONG Y, HE M, ZENG K, et al. Structural analysis methods and key influencing factors on the performance of segmented steel–concrete hybrid wind turbine towers[J]. Buildings, 2025, 15(20): 3786. DOI: 10.3390/buildings15203786."
+  }
+ ],
+ "linked_sources": {
+  "振型选择": "https://github.com/g2066203208-beep/voxel-frontier/blob/df62730a61c8a9e262cbae854ab74e021569733a/research/wind-tower/manuscript-history/2027-01-01-record-validation/section_modes_0101/direction/README.md",
+  "同向检验": "https://github.com/g2066203208-beep/voxel-frontier/blob/df62730a61c8a9e262cbae854ab74e021569733a/research/wind-tower/manuscript-history/2027-01-01-record-validation/section_modes_0101/direction/spectrum/README.md",
+  "塔壁改型": "https://github.com/g2066203208-beep/voxel-frontier/blob/df62730a61c8a9e262cbae854ab74e021569733a/research/wind-tower/manuscript-history/2027-01-01-record-validation/BOTH_WALLS.md",
+  "承托面接触": "https://github.com/g2066203208-beep/voxel-frontier/blob/df62730a61c8a9e262cbae854ab74e021569733a/research/wind-tower/manuscript-history/2027-01-01-record-validation/bearing_test_0101/TANGENT.md",
+  "预压预测复核": "https://github.com/g2066203208-beep/voxel-frontier/blob/df62730a61c8a9e262cbae854ab74e021569733a/research/wind-tower/manuscript-history/2027-01-01-record-validation/bearing_test_0101/INTERIOR.md"
+ },
+ "images": {
+  "section_modes_0101/modes.png": "4d3fa45e57079b5de59c45af56d1f0ad329bb39b48178363ba89ae0a72086c21",
+  "section_modes_0101/direction/directions.png": "187a1e904745b1eb735dd8f9b8bee5e6743e31ed539af3d711b64449ef03c687",
+  "section_modes_0101/direction/spectrum/peaks.png": "0e8c4beae3da7bffbf70d0e7f234d64ee6aaf7d9a98d97331b734755d7309423",
+  "solver_images/alterations/W25D07_T90_minus_original_S.png": "2aa9dda90c904275048e15370c7b788157e778e16c720f02143452b91d026703",
+  "solver_images/alterations/W25D07_T90_minus_original_Fo.png": "f79a159f255e0b4facf5c2cbc82d6e6d62ca3270d141dcc5cae0bc0335e50160",
+  "solver_images/alterations/W25D07_T90_minus_original_Ct.png": "8e9b3d80e978b278aea05da314648b1f7f12862b6667fe166928bba655502f6e",
+  "bearing_test_0101/native/REF/section_020.png": "e8755a69a727404788ddbb84a0869a65bf622fda765550afdc5c7138a0a01dae",
+  "bearing_test_0101/native/M4/section_020.png": "727289424ede75751d60eb93061046ae224c291f427dee4a88f9335922c2735e",
+  "bearing_test_0101/interface/GR/Hoop_MPa.png": "c6185e95eb04367576a9a60eb4d4f29df453ea2a649ef1f496d51a8a36688e35",
+  "bearing_test_0101/interface/ZR/Hoop_MPa.png": "992a6f3788bdfab88f4066b6650279f71dee2b72f839f56d572e59b3e2c8fa9f",
+  "bearing_test_0101/interface/ZR/Smax_MPa.png": "c3098787af85d9e77361b1b491f2140153a7f0751cb4bad35331ea7a28e73b75",
+  "bearing_test_0101/interface/IR/Smax_MPa.png": "f611a5bfaa7d2e53fa226b1bebbc72ae7b989c68d643465c45f7022170c34e44",
+  "bearing_test_0101/interface/GR/Smax_MPa.png": "e77d084c5659912166cce5742e47fa7acc955a28e3e6e08981ee814ef6f6b10a"
+ },
+ "display_equations": 10,
+ "math_count": 38,
+ "tables": 7
+}
