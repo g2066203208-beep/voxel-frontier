@@ -1,0 +1,43 @@
+{
+ "angular_samples": 8,
+ "checked_rows": 3024,
+ "distinct_missed_events": 5,
+ "distinct_missed_pairs": 5,
+ "example": "W50_30_8F03",
+ "example_direction": 156,
+ "files": {
+  "A90_valid.csv": "9668a6683229486335492d8e230dc279069e2c355506600f2547703c4f3146e7",
+  "B90_valid.csv": "b92617eef70c06118da55243dd25e96f5d4cbd093982f69accaf02a4232fa44c",
+  "S90_valid.csv": "83f55baca5b9852214e12031ba633f55790d01e86d3fbcf80f296850c5f3d014",
+  "T90_valid.csv": "cd75d3e043abf776209afb505c1666463429d065d67688500b202cabf2b6820f",
+  "axis_checks.csv": "6554c0246628803736c115b67b4c74d106145fbe9220a02aee76310ae2ed55cb",
+  "basis.json": "1d23d9d5ee3b846027085f902a5a5e61e08c364934fe647fddaf3d17b5b170de",
+  "by_scenario.csv": "f37030630bd01d17aa279172e444384358a47147f030767bfc88bb7b3e179e1a",
+  "curves.csv": "8af81b86fd76665314c8c81692d04c7c89235566650a0ca3a35693b7f10a55df",
+  "groups.csv": "1022b535f1b0e62598c2a01a5227969b955c2b6b31cb0d04b2878f23fb34527f",
+  "hulls.csv.gz": "154091201850d07358ed3cca9971e5741177c50ec7da567271336915e50fd46a",
+  "intervals.csv": "50d54cdac1f429cadf9d2aa8f2801d03579f38f695a30ff2a09c2c9673b3be94",
+  "missed.csv": "d9f99f79a5d2702b22585a073b686e25285ef64d6aa350a25275dbd08b913aa3",
+  "omitted_modes.csv": "f3dcbd4c77e84bd96099104ebf3619fb2cc8fb6c03c2ad3a2c551e8ffab6c79f",
+  "paired_moments.npz": "05a184589191c2935c2b05da238f26bea7c6d89f86ee260a025859eb8d7136b5",
+  "peak_windows.csv": "b6bdcf90e0bcb6765beb6f5feedcb481eba931740fa7ab3f000c3e632f3ff121",
+  "recheck_peaks.csv": "b30986e78195249b6e08e1b46bfdd7131d7cc375360e137308f87c61558ec8e6",
+  "recheck_spectra.csv": "80c48b6a129072efc46321cc72ccb686c5a2d2ab952dca6b7a12204c4e677afa",
+  "summary.csv": "9f904b3f2321fbe48e2625ef5cb4c365eeff83a0e14d2937d7c3fe76c35b3bb9",
+  "two_peaks.csv": "b88ec5f80984dd2aa2ace89af63428f8dd3d596de05ba99dab38d97420141f73",
+  "window_maxima.csv": "5efc280cfc095b63607a7b08f9c8ef431dd08b8aca7fc87b89e4ef47ea3e454e"
+ },
+ "max_bound_width_pp": 3.9998263279272805e-05,
+ "max_input_rebuild_MNm": 3.410605131648481e-13,
+ "missed_original": 7,
+ "spectrum": {
+  "checked_common_rotations": 31,
+  "grid_angles_per_scenario": 9000,
+  "largest_checked_pct": 19.999999999999996,
+  "max_independent_spectrum_gap_pp": 1.808890814913866e-10,
+  "scenarios": 9,
+  "seven_pair_axis_period_values": 620
+ },
+ "time_samples": 21278,
+ "verified_rotations": 43
+}

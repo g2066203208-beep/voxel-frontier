@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="580" viewBox="0 0 1600 580"><rect width="100%" height="100%" fill="white"/><g font-family="Microsoft YaHei">
+<text x="10" y="41" font-weight="600" font-size="31" text-anchor="start" fill="#172e4a">水平合弯矩增量（MN·m）</text>
+<line x1="855" y1="31" x2="928" y2="31" stroke-width="5" stroke="#004586" stroke-dasharray="none"/>
+<text x="950" y="41" font-weight="600" font-size="29" text-anchor="start" fill="#004586">90 阶参照</text>
+<line x1="1148" y1="31" x2="1221" y2="31" stroke-width="5" stroke="#a6360c" stroke-dasharray="15 9"/>
+<text x="1243" y="41" font-weight="600" font-size="29" text-anchor="start" fill="#a6360c">按频率取前 39 阶</text>
+<line x1="95" y1="450.0" x2="733" y2="450.0" stroke-width="2" stroke="#c7d1dc" stroke-dasharray="none"/>
+<text x="77" y="459.0" font-weight="400" font-size="28" text-anchor="end" fill="#172e4a">43</text>
+<line x1="95" y1="377.0" x2="733" y2="377.0" stroke-width="2" stroke="#c7d1dc" stroke-dasharray="none"/>
+<text x="77" y="386.0" font-weight="400" font-size="28" text-anchor="end" fill="#172e4a">44</text>
+<line x1="95" y1="304.0" x2="733" y2="304.0" stroke-width="2" stroke="#c7d1dc" stroke-dasharray="none"/>
+<text x="77" y="313.0" font-weight="400" font-size="28" text-anchor="end" fill="#172e4a">45</text>
+<line x1="95" y1="231.0" x2="733" y2="231.0" stroke-width="2" stroke="#c7d1dc" stroke-dasharray="none"/>
+<text x="77" y="240.0" font-weight="400" font-size="28" text-anchor="end" fill="#172e4a">46</text>
+<line x1="95" y1="158.0" x2="733" y2="158.0" stroke-width="2" stroke="#c7d1dc" stroke-dasharray="none"/>
+<text x="77" y="167.0" font-weight="400" font-size="28" text-anchor="end" fill="#172e4a">47</text>
+<line x1="95" y1="85.0" x2="733" y2="85.0" stroke-width="2" stroke="#c7d1dc" stroke-dasharray="none"/>
+<text x="77" y="94.0" font-weight="400" font-size="28" text-anchor="end" fill="#172e4a">48</text>
+<line x1="95.0" y1="450" x2="95.0" y2="462" stroke-width="2" stroke="#172e4a" stroke-dasharray="none"/>
+<text x="95.0" y="501" font-weight="400" font-size="27" text-anchor="middle" fill="#172e4a">34.40</text>
+<line x1="254.49999999999093" y1="450" x2="254.49999999999093" y2="462" stroke-width="2" stroke="#172e4a" stroke-dasharray="none"/>
+<text x="254.49999999999093" y="501" font-weight="400" font-size="27" text-anchor="middle" fill="#172e4a">34.45</text>
+<line x1="414.0000000000045" y1="450" x2="414.0000000000045" y2="462" stroke-width="2" stroke="#172e4a" stroke-dasharray="none"/>
+<text x="414.0000000000045" y="501" font-weight="400" font-size="27" text-anchor="middle" fill="#172e4a">34.50</text>
+<line x1="573.4999999999955" y1="450" x2="573.4999999999955" y2="462" stroke-width="2" stroke="#172e4a" stroke-dasharray="none"/>
+<text x="573.4999999999955" y="501" font-weight="400" font-size="27" text-anchor="middle" fill="#172e4a">34.55</text>
+<line x1="733.000000000009" y1="450" x2="733.000000000009" y2="462" stroke-width="2" stroke="#172e4a" stroke-dasharray="none"/>
+<text x="733.000000000009" y="501" font-weight="400" font-size="27" text-anchor="middle" fill="#172e4a">34.60</text>
+<line x1="95" y1="85" x2="95" y2="450" stroke-width="2" stroke="#172e4a" stroke-dasharray="none"/>
+<line x1="95" y1="450" x2="733" y2="450" stroke-width="2" stroke="#172e4a" stroke-dasharray="none"/>
+<text x="414.0" y="557" font-weight="400" font-size="30" text-anchor="middle" fill="#172e4a">（a）绝对时间（s）</text>
+<polyline points="95.00,291.92 110.95,283.52 126.90,275.48 142.85,267.88 158.80,260.77 174.75,254.15 190.70,247.94 206.65,242.02 222.60,236.20 238.55,230.29 254.50,224.06 270.45,217.39 286.40,210.18 302.35,202.49 318.30,194.46 334.25,186.30 350.20,178.34 366.15,170.91 382.10,164.33 398.05,158.91 414.00,154.87 429.95,152.35 445.90,151.28 461.85,151.53 477.80,152.97 493.75,155.49 509.70,159.00 525.65,163.40 541.60,168.65 557.55,174.67 573.50,181.42 589.45,188.82 605.40,196.82 621.35,205.37 637.30,214.35 653.25,223.65 669.20,233.19 685.15,242.87 701.10,252.65 717.05,262.54 733.00,272.60" stroke="#004586" stroke-width="5" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<line x1="445.89999999999816" y1="151.2788223872173" x2="362.89999999999816" y2="125.2788223872173" stroke-width="2.7" stroke="#004586" stroke-dasharray="none"/>
+<circle r="8" cx="445.89999999999816" cy="151.2788223872173" fill="#004586" stroke="white" stroke-width="2"/>
+<text x="354.89999999999816" y="133.2788223872173" font-weight="600" font-size="30" text-anchor="end" fill="#004586">47.092</text>
+<polyline points="95.00,316.88 110.95,310.47 126.90,304.34 142.85,298.39 158.80,292.51 174.75,286.56 190.70,280.41 206.65,273.96 222.60,267.12 238.55,259.83 254.50,252.11 270.45,243.98 286.40,235.58 302.35,227.04 318.30,218.58 334.25,210.43 350.20,202.82 366.15,196.02 382.10,190.27 398.05,185.80 414.00,182.78 429.95,181.35 445.90,181.52 461.85,183.26 477.80,186.46 493.75,190.99 509.70,196.70 525.65,203.39 541.60,210.86 557.55,218.93 573.50,227.41 589.45,236.13 605.40,245.00 621.35,253.93 637.30,262.89 653.25,271.89 669.20,280.98 685.15,290.21 701.10,299.71 717.05,309.58 733.00,319.96" stroke="#a6360c" stroke-width="5" stroke-dasharray="15 9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<line x1="429.95000000001266" y1="181.34992214673616" x2="474.95000000001266" y2="341.9600000000002" stroke-width="2.7" stroke="#a6360c" stroke-dasharray="none"/>
+<circle r="8" cx="429.95000000001266" cy="181.34992214673616" fill="#a6360c" stroke="white" stroke-width="2"/>
+<text x="482.95000000001266" y="349.9600000000002" font-weight="600" font-size="30" text-anchor="start" fill="#a6360c">46.680</text>
+<line x1="894" y1="450.0" x2="1532" y2="450.0" stroke-width="2" stroke="#c7d1dc" stroke-dasharray="none"/>
+<text x="876" y="459.0" font-weight="400" font-size="28" text-anchor="end" fill="#172e4a">43</text>
+<line x1="894" y1="377.0" x2="1532" y2="377.0" stroke-width="2" stroke="#c7d1dc" stroke-dasharray="none"/>
+<text x="876" y="386.0" font-weight="400" font-size="28" text-anchor="end" fill="#172e4a">44</text>
+<line x1="894" y1="304.0" x2="1532" y2="304.0" stroke-width="2" stroke="#c7d1dc" stroke-dasharray="none"/>
+<text x="876" y="313.0" font-weight="400" font-size="28" text-anchor="end" fill="#172e4a">45</text>
+<line x1="894" y1="231.0" x2="1532" y2="231.0" stroke-width="2" stroke="#c7d1dc" stroke-dasharray="none"/>
+<text x="876" y="240.0" font-weight="400" font-size="28" text-anchor="end" fill="#172e4a">46</text>
+<line x1="894" y1="158.0" x2="1532" y2="158.0" stroke-width="2" stroke="#c7d1dc" stroke-dasharray="none"/>
+<text x="876" y="167.0" font-weight="400" font-size="28" text-anchor="end" fill="#172e4a">47</text>
+<line x1="894" y1="85.0" x2="1532" y2="85.0" stroke-width="2" stroke="#c7d1dc" stroke-dasharray="none"/>
+<text x="876" y="94.0" font-weight="400" font-size="28" text-anchor="end" fill="#172e4a">48</text>
+<line x1="894.0" y1="450" x2="894.0" y2="462" stroke-width="2" stroke="#172e4a" stroke-dasharray="none"/>
+<text x="894.0" y="501" font-weight="400" font-size="27" text-anchor="middle" fill="#172e4a">108.28</text>
+<line x1="1053.499999999991" y1="450" x2="1053.499999999991" y2="462" stroke-width="2" stroke="#172e4a" stroke-dasharray="none"/>
+<text x="1053.499999999991" y="501" font-weight="400" font-size="27" text-anchor="middle" fill="#172e4a">108.33</text>
+<line x1="1212.9999999999818" y1="450" x2="1212.9999999999818" y2="462" stroke-width="2" stroke="#172e4a" stroke-dasharray="none"/>
+<text x="1212.9999999999818" y="501" font-weight="400" font-size="27" text-anchor="middle" fill="#172e4a">108.38</text>
+<line x1="1372.5000000000182" y1="450" x2="1372.5000000000182" y2="462" stroke-width="2" stroke="#172e4a" stroke-dasharray="none"/>
+<text x="1372.5000000000182" y="501" font-weight="400" font-size="27" text-anchor="middle" fill="#172e4a">108.43</text>
+<line x1="1532.000000000009" y1="450" x2="1532.000000000009" y2="462" stroke-width="2" stroke="#172e4a" stroke-dasharray="none"/>
+<text x="1532.000000000009" y="501" font-weight="400" font-size="27" text-anchor="middle" fill="#172e4a">108.48</text>
+<line x1="894" y1="85" x2="894" y2="450" stroke-width="2" stroke="#172e4a" stroke-dasharray="none"/>
+<line x1="894" y1="450" x2="1532" y2="450" stroke-width="2" stroke="#172e4a" stroke-dasharray="none"/>
+<text x="1213.0" y="557" font-weight="400" font-size="30" text-anchor="middle" fill="#172e4a">（b）绝对时间（s）</text>
+<polyline points="894.00,271.21 909.95,266.80 925.90,263.13 941.85,259.90 957.80,256.71 973.75,253.16 989.70,248.79 1005.65,243.19 1021.60,236.15 1037.55,227.61 1053.50,217.68 1069.45,206.63 1085.40,194.87 1101.35,182.87 1117.30,171.12 1133.25,160.16 1149.20,150.54 1165.15,142.75 1181.10,137.07 1197.05,133.67 1213.00,132.54 1228.95,133.56 1244.90,136.54 1260.85,141.23 1276.80,147.37 1292.75,154.77 1308.70,163.37 1324.65,173.16 1340.60,184.14 1356.55,196.27 1372.50,209.49 1388.45,223.64 1404.40,238.45 1420.35,253.57 1436.30,268.57 1452.25,282.92 1468.20,295.93 1484.15,306.98 1500.10,315.66 1516.05,321.80 1532.00,325.44" stroke="#004586" stroke-width="5" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<line x1="1212.9999999999818" y1="132.540411006405" x2="1129.9999999999818" y2="106.54041100640501" stroke-width="2.7" stroke="#004586" stroke-dasharray="none"/>
+<circle r="8" cx="1212.9999999999818" cy="132.540411006405" fill="#004586" stroke="white" stroke-width="2"/>
+<text x="1121.9999999999818" y="114.54041100640501" font-weight="600" font-size="30" text-anchor="end" fill="#004586">47.349</text>
+<polyline points="894.00,347.07 909.95,341.48 925.90,336.05 941.85,330.67 957.80,325.21 973.75,319.55 989.70,313.51 1005.65,306.96 1021.60,299.80 1037.55,291.98 1053.50,283.53 1069.45,274.52 1085.40,265.08 1101.35,255.41 1117.30,245.75 1133.25,236.38 1149.20,227.65 1165.15,219.92 1181.10,213.54 1197.05,208.80 1213.00,205.94 1228.95,205.11 1244.90,206.41 1260.85,209.82 1276.80,215.28 1292.75,222.61 1308.70,231.64 1324.65,242.14 1340.60,253.82 1356.55,266.37 1372.50,279.43 1388.45,292.68 1404.40,305.79 1420.35,318.46 1436.30,330.44 1452.25,341.51 1468.20,351.45 1484.15,360.06 1500.10,367.24 1516.05,372.97 1532.00,377.30" stroke="#a6360c" stroke-width="5" stroke-dasharray="15 9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<line x1="1228.9500000000126" y1="205.10973617507958" x2="1273.9500000000126" y2="341.9600000000002" stroke-width="2.7" stroke="#a6360c" stroke-dasharray="none"/>
+<circle r="8" cx="1228.9500000000126" cy="205.10973617507958" fill="#a6360c" stroke="white" stroke-width="2"/>
+<text x="1281.9500000000126" y="349.9600000000002" font-weight="600" font-size="30" text-anchor="start" fill="#a6360c">46.355</text>
+</g></svg>
