@@ -1,0 +1,18 @@
+{
+  "model": "S90",
+  "ref_peak_difference_MNm": 5.115907697472721e-13,
+  "zero_degree_max_gap_pp": 2.27678986775004e-13,
+  "rows": 1134,
+  "array_version": "2.3.5",
+  "source_sha256": {
+    "S90_windows.csv": "d64e1af6017a0015d2b34f7741b3dfaf52604f762d2e5d150e5db6f7e772d392",
+    "S90_sweep.npz": "0a94657a2f01f68a1996acfeb259950758d7dc1a3ba6d74b69c1602652f23c8f",
+    "S90_input.json": "eb1ce51cf5ef9e36be03e2aba48e541b985e7282104ee742515fc3b4b1110846",
+    "S90_ranking.csv": "62c6824bc0883ff48f4e9b7cd79aeb588e3ae8987e77b641b21b558dbbf9246b",
+    "run.py": "a1087f9c7c1d0f6d04fe002dcafe8fbe92ec39f9ae1abc024c969a3db0744a2e",
+    "circle.py": "7315b400ed6bda091b614ba11d603ef8172c5947890fafa57ab3ebe9c65464d8",
+    "analyse.py": "4b48b4cce320628df2b551a3bdc0fefe292d9a29a440fdc053e6b20746f3693c",
+    "S90_bounds.csv": "bac17b6832f881abe7d297f0393181873eb713ee4c91738e9721efdc387a4881"
+  },
+  "max_arc_gap_pp": 3.999586626335372e-05
+}
